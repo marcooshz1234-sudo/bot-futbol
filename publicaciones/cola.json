@@ -10355,5 +10355,19 @@
     "forzar": true,
     "nota": "15/12 23:21 Marcos: «así» (escalera fallada por un gol) · 23:27: quitado «todo dentro» (el Málaga marca 2+ falló)",
     "caducada": "post de Claude sin «sel»: el bot no lo podría seguir ni sacar su verde"
+  },
+  {
+    "id": "2026-12-15-balance-auto",
+    "fecha": "2026-12-16T00:02",
+    "texto": "📊 RESUMEN DEL MARTES 🍀\n\n✅ 4 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Más de 3,5 goles en Zaragoza–Barcelona @1,57\nAcabó Zaragoza 0-3 Barcelona.\n🔸 Málaga marca 2 o más @1,91\nAcabó Europa Fc 1-0 Málaga.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-15-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram",
+      "threads"
+    ]
   }
 ]
