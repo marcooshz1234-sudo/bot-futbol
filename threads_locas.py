@@ -274,6 +274,8 @@ def vestir(texto, semilla, ticks):
             lineas[i] = "🆚" + l[1:]
             continue
         lineas[i] = (patron_flecha if "➜" in l else patron).sub(cambia, l)
+    if not ticks:   # 15/12 (Marcos: «que no ponga ticks verdes en todas»): sin ✅, las patas van con ➡️
+        lineas = [("➡️ " + l[2:]) if l.startswith("✅ ") else l for l in lineas]
     return "\n".join(lineas)
 
 
@@ -848,16 +850,86 @@ def tarjeta(pt):
             "liga": pa.get("league", {}).get("name")}
 
 
-ESPECIALES = {"ganaambos": gana_y_ambos, "duelo": duelo_tiros, "empates": empates, "hora": misma_hora,
+
+# 15/12 (Marcos, con la foto de «PICKS DE MAX | LUNES»: «cambia alguno de los formatos de Threads por este, que va bien»;
+# «y que no ponga ticks verdes en todas»): una línea por partido, «➡️ 🇮🇹 Juventus — GANA», sin ✅ ni cuotas.
+DIAS_ES = ("LUNES", "MARTES", "MIÉRCOLES", "JUEVES", "VIERNES", "SÁBADO", "DOMINGO")
+
+
+def fila_max(pt, p):
+    """(sujeto, pick) a lo Max: «Juventus», «GANA» · «Atalanta–Genoa», «+2.5 goles». None si el mercado no encaja."""
+    m, o = p["mercado"], p["opcion"]
+    loc, vis = nombre_corto(pt["local"]), nombre_corto(pt["visitante"])
+    eq = loc if ("Home" in m or o in ("Home", "Home/Draw")) else vis if ("Away" in m or o in ("Away", "Draw/Away")) else None
+    num = re.search(r"(\d+(?:\.\d)?)", o)
+    n = num.group(1) if num else ""
+    if m == "Match Winner" and o in ("Home", "Away"):
+        return eq, "GANA"
+    if m == "Double Chance" and o in ("Home/Draw", "Draw/Away"):
+        return eq, "GANA O EMPATA"
+    if m in ("Total - Home", "Total - Away") and o.startswith("Over"):
+        return eq, "MARCA" if n == "0.5" else f"+{n} goles"
+    if m in ("Home Corners Over/Under", "Away Corners Over/Under") and o.startswith("Over"):
+        return eq, f"+{n} córners"
+    if m == "To Score In Both Halves By Teams":
+        return eq, "MARCA EN LAS 2 PARTES"
+    if m == "Win Both Halves":
+        return eq, "GANA LAS 2 PARTES"
+    if "Player Shots" in m and " - " in o:
+        jug, k = o.rsplit(" - ", 1)
+        return jug.split()[-1], f"{k}+ tiros"
+    if m == "Both Teams Score" and o == "Yes":
+        return f"{loc}–{vis}", "AMBOS MARCAN"
+    if m == "Goals Over/Under" and o.startswith("Over"):
+        return f"{loc}–{vis}", f"+{n} goles"
+    if m == "Corners Over Under" and o.startswith("Over"):
+        return f"{loc}–{vis}", f"+{n} córners"
+    return None
+
+
+def _fem(pt, s):
+    return f"{s} (fem.)" if "Women" in (pt.get("liga") or "") and "(fem.)" not in s else s
+
+
+def _bandera_max(pt):
+    b = _bandera_pt(pt)
+    return "⭐" if b == "🆚" and re.search(r"Champions|Europa|Conference", pt.get("liga") or "") else b
+
+
+def picks_max(partidos, semilla, usados):
+    filas = []
+    for pt in sorted(partidos, key=lambda x: x["ini"]):
+        for p in sorted(pt["patas"], key=lambda q: -q["prob"]):
+            if p["prob"] >= 0.55 and libre(pt["fid"], p["mercado"], p["opcion"], usados) and fila_max(pt, p):
+                filas.append((pt, p))
+                break
+    if len(filas) < 5:
+        return None
+    dia = DIAS_ES[filas[0][0]["ini"].weekday()]
+    filas = filas[:15]
+    while True:
+        lineas = [f"🔥 PICKS DE COMBILOCAS | {dia} ⚽", ""]
+        for pt, p in filas:
+            s, k = fila_max(pt, p)
+            lineas.append(f"➡️ {_bandera_max(pt)} {_fem(pt, s) if 'tiros' not in k else s} — {k}")
+        texto = "\n".join(lineas)
+        if len(texto) <= MAX_CARACTERES or len(filas) <= 5:
+            break
+        filas = filas[:-1]
+    return filas, cuota_bet(filas), texto
+
+ESPECIALES = {"picks": picks_max, "ganaambos": gana_y_ambos, "duelo": duelo_tiros, "empates": empates, "hora": misma_hora,
               "tapados": tapados, "reto": reto_euro, "tiros": lambda v, s, u: (lambda r: r and (r[0], r[1], r[2]))(tiros_partido(v, s, u))}
 MAX_DIA = {"x50": 2, "x100": 2, "x500": 2, "x1000": 1, "reto": 1, "empates": 1, "tapados": 2, "hora": 2,
-           "ganaambos": 3, "duelo": 3, "tiros": 2, "lista": 6}
+           "ganaambos": 3, "duelo": 3, "tiros": 2, "lista": 6, "picks": 3}
 MAX_DIA_LLENO = {k: v * 2 for k, v in MAX_DIA.items()}   # día de Europa/Conference: el doble de cada tipo
 # 07/12 (Marcos: «en Threads hay que subir contenido a punta pala como antes… ponlo igual que estaba antes»):
 # vuelve todo lo de antes del 04/12 (rotación completa, cada media hora, también de madrugada, sin tope)
-ROTACION = ("x100", "ganaambos", "lista", "duelo", "x50", "hora", "tapados", "x500", "lista", "empates", "ganaambos",
-            "reto", "tiros", "lista", "duelo", "x100", "hora", "x50", "tapados", "lista", "ganaambos", "x500", "duelo",
-            "x1000", "lista")
+# 15/12 (Marcos: «cambia alguno de los formatos de Threads por este [PICKS DE MAX]»): la «lista» era el que peor iba
+# (272 vistas de mediana) → 3 de sus 5 huecos pasan a «picks» (picks_max)
+ROTACION = ("x100", "ganaambos", "picks", "duelo", "x50", "hora", "tapados", "x500", "lista", "empates", "ganaambos",
+            "reto", "tiros", "picks", "duelo", "x100", "hora", "x50", "tapados", "lista", "ganaambos", "x500", "duelo",
+            "x1000", "picks")
 FUERA_THREADS = ()
 
 

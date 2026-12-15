@@ -79,6 +79,9 @@ Texto completo: `docs_internos/ORDEN_SISTEMA_PICKS_11dic.md`. Resumen:
 - 🎯 **Más picks si hay cuotas buenas** (16/11, Marcos: «si hay más cuotas buenas, que las meta también, y si son de diferente mercado, mejor»; los repetidos pueden salir): hasta 2 picks más en Telegram (12:30 y 16:30, `pick-seguro-3/4`; desde el 20/11, hasta 8: ver arriba), solo con cuota 1,50-1,70 y prob. ≥ 62 % (sin plan B), sin chocar con lo de hoy; se prefiere un mercado que no haya salido ese día.
 - 📊 **Resumen semanal por privado** (16/11, Marcos): domingo 22:00, acierto de los picks de Telegram por tipo y de las copias; ⚠️ si un tipo baja del 55 % → Marcos decide si se le sube el listón (resumen_semanal.py).
 
+- 🧵 **Formato «PICKS DE COMBILOCAS» en Threads** (15/12, Marcos, con la foto de «PICKS DE MAX | LUNES»: «cambia alguno de los formatos de Threads por este que va bien»): «🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽» y una línea por partido «➡️ 🇮🇹 Juventus — GANA» (sin cuotas ni ✅), hasta 15. Sustituye a 3 de los 5 huecos de la «lista» (la que peor iba). (threads_locas.picks_max)
+- ✅ **Ticks verdes, no en todas** (15/12, Marcos: «que no ponga ticks verdes en todas»): los posts sin ✅ llevan ➡️ en las patas (un post sí y otro no). (threads_locas.vestir)
+
 ## 1. Cuotas
 - 🤖 Un pick solo: **mínimo 1,35** (12/11: «nadie coge un 1,11»).
 - 🤖 Cada pata de una combi: **mínimo 1,20** (12/11). Excepción: UNA pata de 1,15–1,20 si es gana/no pierde de un
