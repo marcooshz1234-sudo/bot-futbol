@@ -35956,7 +35956,7 @@
       "1654364|Win Both Halves|Away"
     ],
     "cuotas": [
-      1.62,
+      1.57,
       1.67,
       1.67,
       2.1,
@@ -35971,7 +35971,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-15T09:36"
   },
   {
     "id": "2026-12-15-loca-th-1030-hora",
