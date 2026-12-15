@@ -1,21 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37061",
-   "fecha": "2026-11-12T10:29",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-12T12:02"
-  },
-  {
-   "id": "Tipsanalistas/37062",
-   "fecha": "2026-11-12T10:29",
-   "texto": "",
-   "foto": true,
-   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37062.jpg",
-   "visto": "2026-11-12T12:02"
-  },
-  {
    "id": "Tipsanalistas/37063",
    "fecha": "2026-11-12T10:31",
    "texto": "Buenos días!! 🌞 ¡Vamos a ganar pasta! 💸 Activad las notificaciones del canal 🔔\n\nMil gracias por los mensajes 🙌\n\nEse mensaje describe perfectamente lo que es este canal! Sois muy grandes! 🤩\n\nTras forrarnos en octubre, así vamos: 📈\n\n•✅Lyon Femenino\n•✅Accrington +1,5\n•✅Gana Jaen \n•✅Empate o Racing\n•🔵Espanyol DNB (devuelven el 💰)\n•✅ Gana Córdoba\n•✅ Empate o Albacete\n•✅ Madrid + goles\n•✅ Doble Betis X2 + Celta 1X\n•❌ Atlético o empate",
@@ -1486,6 +1471,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-15T18:57"
+  },
+  {
+   "id": "Tipsanalistas/37272",
+   "fecha": "2026-12-15T20:10",
+   "texto": "",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37272.jpg",
+   "visto": "2026-12-15T21:21"
+  },
+  {
+   "id": "Tipsanalistas/37273",
+   "fecha": "2026-12-15T20:10",
+   "texto": "En 5 pasos con cuota 1,6 estaríamos en el objetivo! Un buen extra para Navidad! 🎁! \n\n🧠Lo haremos con cabeza y responsabilidad! Analizando cada paso 🔞\n\n👆🏽La información del acceso arriba👆🏽",
+   "foto": false,
+   "visto": "2026-12-15T21:21"
   }
  ],
  "Tipster Pérez": [
@@ -22697,36 +22697,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197289",
-   "fecha": "2026-12-11T18:25",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T18:36",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197289.jpg"
-  },
-  {
-   "id": "-1001233274610/197291",
-   "fecha": "2026-12-11T18:38",
-   "texto": "¡EL PRIMER STAKAZO GRATIS DEL MUNDIAL! 🏆\n\n🎯🌏 Dardos - Mundial de Dardos:\n\n💶 Mas de 7.5 180s en el partido\n\n📃 Error de Línea, tanto Hopp como Ritchie tienen una capcidad absurda para hacer 180s. Hoy, en una cita tan importante y siendo un partido tan igualado, vamos a tener tiempo de sobra para que vayan entrando esos 180 🙌",
-   "foto": false,
-   "visto": "2026-12-11T18:47"
-  },
-  {
-   "id": "-1001233274610/197292",
-   "fecha": "2026-12-11T21:55",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T22:01",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197292.jpg"
-  },
-  {
-   "id": "-1001233274610/197293",
-   "fecha": "2026-12-11T22:10",
-   "texto": "¡STAKAZO PARA DENTROOO! 🏆✅\n\nAsi se empieza el Mundial 🙌",
-   "foto": false,
-   "visto": "2026-12-11T22:12"
-  },
-  {
    "id": "-1001233274610/197294",
    "fecha": "2026-12-11T22:14",
    "texto": "",
@@ -24183,6 +24153,37 @@
    "texto": "✖️Ridículo de Cristo. Vamos con mas 🔥",
    "foto": false,
    "visto": "2026-12-15T21:10"
+  },
+  {
+   "id": "-1001233274610/197498",
+   "fecha": "2026-12-15T21:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T21:21",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197498.jpg"
+  },
+  {
+   "id": "-1001233274610/197497",
+   "fecha": "2026-12-15T21:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T21:21",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197497.jpg"
+  },
+  {
+   "id": "-1001233274610/197496",
+   "fecha": "2026-12-15T21:13",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-15T21:21"
+  },
+  {
+   "id": "-1001233274610/197495",
+   "fecha": "2026-12-15T21:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T21:21",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197495.jpg"
   }
  ],
  "Pick Maestro": [
