@@ -34509,7 +34509,7 @@
   {
     "id": "2026-12-15-combi-loca",
     "fecha": "2026-12-15T16:00",
-    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇪🇸 Gana el Real Betis\n🇪🇸 Europa Fc o empate\n🇪🇸 Sevilla marca 2 o más\n🇮🇹 Bologna marca 2 o más\n\n📈 Cuota @5,98",
+    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇪🇸 Gana el Real Betis\n🇪🇸 Europa Fc o empate\n🇪🇸 Sevilla marca 2 o más\n🇮🇹 Bologna marca 2 o más\n\n📈 Cuota @5,80",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -34521,11 +34521,12 @@
     ],
     "cuotas": [
       1.38,
-      1.67,
+      1.62,
       1.5,
       1.73
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-15T15:36"
   },
   {
     "id": "2026-12-15-loca-th-1630-x50",
@@ -34539,7 +34540,7 @@
       "1654364|Win Both Halves|Away"
     ],
     "cuotas": [
-      1.62,
+      1.67,
       1.67,
       1.67,
       2.2,
@@ -34555,7 +34556,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-15T15:04"
+    "cuotas_revisadas": "2026-12-15T15:36"
   },
   {
     "id": "2026-12-15-loca-th-1700-hora",
