@@ -34363,7 +34363,7 @@
   {
     "id": "2026-12-15-pick-seguro-4",
     "fecha": "2026-12-15T13:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇪🇸 Antequera – Villarreal · 21:00\n\n🍀 Más de 2,5 goles en Antequera–Villarreal @1,53\n\n👨‍💻 2 categorías de diferencia: el Villarreal juega en Primera y el Antequera en Primera Federación\n👨‍💻 Los partidos del Villarreal llevan 3,2 goles de media (últimos 8).\n👨‍💻 El Antequera llega lanzado: 4 victorias en sus últimos 6\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n\n🇪🇸 Antequera – Villarreal · 21:00\n\n🍀 Más de 2,5 goles en Antequera–Villarreal @1,50\n\n👨‍💻 2 categorías de diferencia: el Villarreal juega en Primera y el Antequera en Primera Federación\n👨‍💻 Los partidos del Villarreal llevan 3,2 goles de media (últimos 8).\n👨‍💻 El Antequera llega lanzado: 4 victorias en sus últimos 6\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -34371,13 +34371,14 @@
       "1654363|Goals Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.53
-    ]
+      1.5
+    ],
+    "cuotas_revisadas": "2026-12-15T12:03"
   },
   {
     "id": "2026-12-15-combi-tres",
     "fecha": "2026-12-15T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n\n🇪🇸 Gana el Villarreal\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City ve más de 0,5 tarjetas\n\n📈 Cuota @2,52\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del martes familia 🔥\n\n🇪🇸 Gana el Villarreal\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City ve más de 0,5 tarjetas\n\n📈 Cuota @2,67\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -34387,9 +34388,10 @@
     ],
     "cuotas": [
       1.4,
-      1.8
+      1.91
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-15T12:03"
   },
   {
     "id": "2026-12-15-loca-th-1400-x50",

@@ -5909,14 +5909,14 @@
   },
   "2026-12-15": {
     "dia": "2026-12-15",
-    "total": 9,
+    "total": 10,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 9,
+      "pendiente": 10,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 10
     },
     "combis": [
       {
@@ -5972,6 +5972,12 @@
         "titulo": "🪜 Reto escalera · Día 5/7",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-15-loca-th-1200-x50",
+        "titulo": "🎰 LA DE x18,29 🎰",
+        "estado": "pendiente",
+        "cuota": 18.29
       }
     ],
     "picks": {
@@ -5979,6 +5985,6 @@
       "rojo": 0,
       "total": 19
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n⏳ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 COMBI x18,29 🧨 · 18,29 · pendiente\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n⏳ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 COMBI x18,29 🧨 · 18,29 · pendiente\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n⏳ 🎰 LA DE x18,29 🎰 · 18,29 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
   }
 }
