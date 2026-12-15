@@ -11017,5 +11017,25 @@
    "liga": "Copa del Rey",
    "prob_cuota": 0.476
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/274",
+  "dia": "2026-12-15",
+  "local": "Antequera",
+  "visitante": "Villarreal",
+  "partido_id": 1654363,
+  "texto": "Gana el Villarreal",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 11.45,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.087
+  }
  }
 ]

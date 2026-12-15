@@ -46,7 +46,7 @@
    "prob_cuota": 3.138
   },
   "MERIDIANPICKS 🌐": {
-   "n": 25,
+   "n": 26,
    "verdes": 13,
    "rojos": 12,
    "nulos": 0,
@@ -276,7 +276,7 @@
    "prob_cuota": 15.894
   },
   "Match Winner Away": {
-   "n": 26,
+   "n": 27,
    "verdes": 14,
    "rojos": 11,
    "nulos": 0,
@@ -1631,7 +1631,7 @@
    "prob_cuota": 2.518
   },
   "Villarreal": {
-   "n": 5,
+   "n": 6,
    "verdes": 5,
    "rojos": 0,
    "nulos": 0,
@@ -2286,7 +2286,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 247,
+   "n": 248,
    "verdes": 109,
    "rojos": 47,
    "nulos": 0,
@@ -2369,7 +2369,7 @@
    "prob_cuota": 51.024
   },
   ">2,20": {
-   "n": 93,
+   "n": 94,
    "verdes": 13,
    "rojos": 11,
    "nulos": 0,
@@ -2441,7 +2441,7 @@
    "prob_cuota": 15.066
   },
   "Copa del Rey": {
-   "n": 37,
+   "n": 38,
    "verdes": 16,
    "rojos": 9,
    "nulos": 0,
@@ -2594,7 +2594,7 @@
    "prob_cuota": 51.852
   },
   "visitante": {
-   "n": 61,
+   "n": 62,
    "verdes": 35,
    "rojos": 19,
    "nulos": 0,
@@ -2605,7 +2605,7 @@
  },
  "por_que": {
   "—": {
-   "n": 335,
+   "n": 336,
    "verdes": 107,
    "rojos": 60,
    "nulos": 0,
@@ -2679,7 +2679,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 396,
+   "n": 397,
    "verdes": 143,
    "rojos": 67,
    "nulos": 0,
