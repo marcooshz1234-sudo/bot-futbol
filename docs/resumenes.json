@@ -5789,14 +5789,14 @@
   },
   "2026-12-16": {
     "dia": "2026-12-16",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -5822,13 +5822,19 @@
         "titulo": "🃏 LA DE LOS TAPADOS 🃏",
         "estado": "pendiente",
         "cuota": 22.57
+      },
+      {
+        "id": "2026-12-16-loca-th-0400-x500",
+        "titulo": "💰🚀 LA LOCURA DE x197 💰🚀",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 19
+      "total": 25
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤑 COMBI x63,03 🤑 · 63,03 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤑 COMBI x63,03 🤑 · 63,03 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · pendiente\n⏳ 💰🚀 LA LOCURA DE x197 💰🚀 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
