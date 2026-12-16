@@ -1,5 +1,5 @@
 """16/12 (orden de Marcos, punto 3.1: «Registro obligatorio de cada pick»). Un solo registro de TODOS los picks de
-Telegram (publicados o no) en datos/registro_picks.json, con los campos de la orden:
+Telegram (publicados o no) en datos/registro_telegram.json, con los campos de la orden:
 
     id, fecha, partido, mercado, cuota, prob_estimada, fuente_stats, publicado, resultado (verde/rojo/anulado/
     pendiente), cuota_correcta, borrado, notas
@@ -18,7 +18,7 @@ from datetime import datetime, timedelta
 
 from bot import DATOS, MADRID, RAIZ, leer
 
-REGISTRO = DATOS / "registro_picks.json"
+REGISTRO = DATOS / "registro_telegram.json"
 PUB = RAIZ / "publicaciones"
 DESDE = "2026-12-11"          # desde el sistema de picks del 11/12
 TOLERANCIA_CUOTA = 0.08       # la cuota publicada vale si no se aleja más de un 8 % de la de bet365

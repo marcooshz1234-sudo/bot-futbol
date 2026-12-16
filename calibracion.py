@@ -1,6 +1,6 @@
 """16/12 (orden de Marcos, punto 3.2: «Bucle de aprendizaje»). Esqueleto de la calibración del bot.
 
-Lee datos/registro_picks.json (registro_picks.py, se actualiza cada hora con los resultados) y, cada 40-50 picks
+Lee datos/registro_telegram.json (registro_picks.py, se actualiza cada hora con los resultados) y, cada 40-50 picks
 cerrados nuevos o cada domingo, mira:
   - sobre/infraestimación: % estimado frente al acierto real, por tramos;
   - rendimiento por mercado (familia: goles, resultado, córners, jugador…);
@@ -19,7 +19,7 @@ from datetime import datetime
 
 from bot import DATOS, MADRID, leer
 
-REGISTRO = DATOS / "registro_picks.json"
+REGISTRO = DATOS / "registro_telegram.json"
 ESTADO = DATOS / "calibracion_estado.json"
 INFORME = DATOS / "calibracion_informe.md"
 CADA = 40                     # «cada 40-50 picks»
