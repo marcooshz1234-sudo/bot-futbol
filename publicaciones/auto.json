@@ -37713,5 +37713,116 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-16-loca-th-1300-x100",
+    "fecha": "2026-12-16T13:00",
+    "texto": "🤑 LA CENTENARIA x65,76 🤑\n\n🆚 ROMA (FEM.) – MADRID · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🆚 INTER – ARSENAL (FEM.) · 21:00\n✅ Arsenal (fem.) +5,5 córners\n\n🆚 KØGE (FEM.) – BENFICA · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🆚 PARIS – JUVENTUS (FEM.) · 21:00\n✅ Ambos marcan\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 NAPOLI – FIORENTINA · 21:00\n✅ Ambos marcan\n✅ +9 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – BOURNEMOUTH · 21:00\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 65,76 aprox. · 10€ → 658€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1638290|Goals Over/Under - Second Half|Over 1.5",
+      "1638307|Away Corners Over/Under|Over 5.5",
+      "1638314|Goals Over/Under - Second Half|Over 1.5",
+      "1638329|Both Teams Score|Yes",
+      "1638329|Goals Over/Under - Second Half|Over 1.5",
+      "1639883|Both Teams Score|Yes",
+      "1639883|Corners Over Under|Over 9",
+      "1647902|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.73,
+      1.67,
+      1.73,
+      1.83,
+      1.67,
+      1.82,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 65.76,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-16-loca-th-1600-picks",
+    "fecha": "2026-12-16T16:00",
+    "texto": "🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽\n\n➡️ 🇳🇱 Feyenoord — MARCA EN LAS 2 PARTES\n➡️ 🇳🇱 PSV Eindhoven — MARCA EN LAS 2 PARTES\n➡️ 🇮🇹 McTominay — 3+ tiros\n➡️ ⭐ Bayern (fem.) — +2.5 córners\n➡️ ⭐ Juventus (fem.) — MARCA\n➡️ ⭐ Servette (fem.) — +2.5 córners\n➡️ ⭐ Køge (fem.) — GANA O EMPATA\n➡️ ⭐ Inter (fem.) — MARCA\n➡️ ⭐ OH Leuven (fem.) — +1.5 córners\n➡️ 🇪🇸 Atlético — MARCA EN LAS 2 PARTES\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wirtz — 2+ tiros\n➡️ 🇵🇹 Sporting — MARCA EN LAS 2 PARTES",
+    "sel": [
+      "1648194|To Score In Both Halves By Teams|Away",
+      "1638298|Home Corners Over/Under|Over 2.5",
+      "1638307|Total - Home|Over 0.5",
+      "1638314|Double Chance|Home/Draw",
+      "1638316|Home Corners Over/Under|Over 1.5",
+      "1638329|Total - Away|Over 0.5",
+      "1638336|Home Corners Over/Under|Over 2.5",
+      "1639883|Home Player Shots|Scott McTominay - 3",
+      "1647902|Home Player Shots|Florian Wirtz - 2",
+      "1648198|To Score In Both Halves By Teams|Home",
+      "1654370|To Score In Both Halves By Teams|Away",
+      "1651286|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      1.4,
+      1.62,
+      1.53,
+      1.5,
+      1.62,
+      1.53,
+      1.62,
+      1.5,
+      1.4,
+      1.4,
+      1.5,
+      1.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-16-loca-th-1820-x50",
+    "fecha": "2026-12-16T18:20",
+    "texto": "🤑 LA DE x37,53 🤑\n\n🇳🇱 GVVV VEENENDAAL – FEYENOORD · 18:45\n✅ Feyenoord +6,5 córners\n\n🆚 ROMA (FEM.) – MADRID · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🆚 KØGE (FEM.) – BENFICA · 21:00\n✅ Køge (fem.) o empate\n\n🆚 MANCHESTER – AUSTRIA · 21:00\n✅ Ambos marcan\n\n🆚 SERVETTE – PARIS FC (FEM.) · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 NAPOLI – FIORENTINA · 21:00\n✅ Ambos marcan\n\n🇵🇹 SPORTING – ATLÉTICO CP · 21:45\n✅ Sporting marca en las dos partes\n\n💰 CUOTA 37,53 · 10€ → 375€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1648194|Away Corners Over/Under|Over 6.5",
+      "1638290|Goals Over/Under - Second Half|Over 1.5",
+      "1638314|Double Chance|Home/Draw",
+      "1638320|Both Teams Score|Yes",
+      "1638336|Goals Over/Under - Second Half|Over 1.5",
+      "1639883|Both Teams Score|Yes",
+      "1651286|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      1.73,
+      1.62,
+      1.5,
+      2.2,
+      1.62,
+      1.67,
+      1.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 37.53,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
