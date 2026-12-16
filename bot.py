@@ -226,7 +226,7 @@ def mercado_prohibido(post):
     # 14/12: la escalera es un pick suelto de Telegram más (sistema del 11/12): «más de 2,5» vale si pasa el listón
     # (la de Juventus–Monza se quedó sin salir a las 11:00 por esta regla vieja de combis)
     if ("-pick-" in pid and (len(post.get("sel") or []) == 1 or "-doble-" in pid)
-            or pid.endswith("-escalera") and len(post.get("sel") or []) == 1) and not es_copia:
+            or (pid.endswith("-escalera") or "-escalera-r" in pid) and len(post.get("sel") or []) == 1) and not es_copia:   # 16/12: también la escalera repuesta (-escalera-r)
         from picks import excluido, solo_para_pick
         for s in post.get("sel") or []:
             partes = str(s).split("|")

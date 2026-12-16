@@ -10397,5 +10397,26 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
+  },
+  {
+    "id": "2026-12-16-escalera-r",
+    "fecha": "2026-12-16T11:12",
+    "texto": "🪜 Reto escalera · Día 1/7\n\nAyer se nos escapó en el día 5 por un gol 🥲. Volvemos desde 20€ y con más ganas que nunca 💪\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Sunderland · 20:30 (Copa de la Liga)\n⚽ Gol en la 1ª parte\n\n🔎 Por qué: el Palace ha tenido gol antes del descanso en 6 de sus últimos 8 en casa, y el Sunderland en 7 de sus últimos 8 fuera.\n\n📈 Cuota @1,36\n💶 20,00€ → 27,20€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1647901|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.36
+    ],
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "prob_estimada": 0.77,
+    "repuesto_de": "2026-12-16-escalera",
+    "nota": "16/12 11:12 Marcos: «sube lo que tengas que subir, pero ya»; la del bot (Lourosa) la borró él"
   }
 ]
