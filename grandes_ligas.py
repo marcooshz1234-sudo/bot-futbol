@@ -56,6 +56,21 @@ def dia_de_grandes(dia, datos=None):
     return _calendario(datos)[1].get(dia, 0) >= MIN_PARTIDOS
 
 
+def dia_flojo(dia, datos=None):
+    """16/12 (segunda orden, punto 9). «Día flojo» = sin Champions/Europa League/Conference y con menos de DIA_FLOJO (8)
+    partidos de las 5 grandes ligas (copas nacionales, parones, viernes y lunes con 3-5 partidos). Esos días entra
+    también la Segunda española, con EL MISMO listón (nunca se baja el de las grandes)."""
+    cal = _calendario(datos)
+    return not cal[2].get(dia, 0) and cal[1].get(dia, 0) < DIA_FLOJO
+
+
+def dia_grande(dia, datos=None):
+    """16/12 (segunda orden, punto 3). «Día grande» = jornada europea (4+ partidos de Champions/EL/Conference) o 8+
+    partidos de las 5 grandes: los límites de cantidad se relajan (sistema_picks.limites)."""
+    cal = _calendario(datos)
+    return cal[2].get(dia, 0) >= 4 or cal[1].get(dia, 0) >= DIA_FLOJO
+
+
 def permitidas(dia, datos=None):
     """Ligas permitidas en Telegram ese día, o None si vale cualquiera."""
     cal = _calendario(datos)

@@ -122,7 +122,7 @@ class RegistroPicks(unittest.TestCase):
         import registro_picks as R
         post = {"id": "2026-12-17-pick-claude-x", "fecha": "2026-12-17T19:00", "sel": ["1|Total - Home|Over 0.5"],
                 "cuotas": [1.5], "prob_estimada": 0.8, "origen": "claude", "mensaje_id": 900}
-        with mock.patch.object(R, "_posts", return_value=[post]), mock.patch.object(R, "cuota_feed", return_value=1.53), \
+        with mock.patch.object(R, "_posts", return_value=[post]), mock.patch.object(R, "linea_feed", return_value=(1.53, None)), \
                 mock.patch.object(R, "resultado_sel", return_value="verde"), \
                 mock.patch.object(R, "partido", return_value=("A – B", {"id": 140, "name": "LaLiga"})):
             r = R.construir(previo={})[post["id"]]
@@ -137,7 +137,7 @@ class RegistroPicks(unittest.TestCase):
         import registro_picks as R
         post = {"id": "2026-12-17-pick-seguro-2", "fecha": "2026-12-17T19:00", "sel": ["1|Total - Home|Over 0.5"],
                 "cuotas": [1.5], "caducada": "no pasa el listón", "_de": "auto"}
-        with mock.patch.object(R, "_posts", return_value=[post]), mock.patch.object(R, "cuota_feed", return_value=None), \
+        with mock.patch.object(R, "_posts", return_value=[post]), mock.patch.object(R, "linea_feed", return_value=(None, None)), \
                 mock.patch.object(R, "resultado_sel", return_value="rojo"), mock.patch.object(R, "partido", return_value=(None, {})):
             r = R.construir(previo={})[post["id"]]
         self.assertFalse(r["publicado"])

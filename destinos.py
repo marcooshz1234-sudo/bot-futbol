@@ -29,6 +29,8 @@ ENV = {OPERACIONES: "TELEGRAM_CHAT_OPERACIONES", TECNICO: "TELEGRAM_CHAT_TECNICO
 # claves de aviso (avisos.py, vigilante…) que son técnicas; el resto es de Operaciones
 TECNICAS = re.compile(r"^(fallo-|api-|claves?-|redes-|bucle-|retraso-|foto-|ig-|threads-|buffer-|x-|meta-|error-)")
 TEXTO_TECNICO = re.compile(r"(?i)^(⚠️ fallo|🚨 el bucle|🚨 no ha salido|🔑|💳|⚠️ api|⚠️ aviso de las redes|🛠️)")
+FRASES_TECNICAS = re.compile(r"(?i)no se pudo hacer su foto|sin mercado reconocido|no consigue guardar|API-Football|Buffer|"
+                             r"token|caduca|Chromium|error|traceback")
 
 
 def _control():
@@ -50,7 +52,10 @@ def configurado(tipo, control=None):
 
 def tipo_de(clave="", texto=""):
     """'tecnico' u 'operaciones' para un aviso, por su clave o por cómo empieza el texto."""
-    if TECNICAS.search(str(clave or "")) or TEXTO_TECNICO.search(str(texto or "").lstrip()):
+    t = str(texto or "").lstrip()
+    if re.match(r"^(tabla-manana-|calibracion-|sin-escalera-|tiro-)", str(clave or "")):
+        return OPERACIONES
+    if TECNICAS.search(str(clave or "")) or TEXTO_TECNICO.search(t) or FRASES_TECNICAS.search(t[:300]):
         return TECNICO
     return OPERACIONES
 

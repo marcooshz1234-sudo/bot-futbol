@@ -213,6 +213,22 @@ def minimo_dia(dia):
     return MINIMO["finde"] if datetime.fromisoformat(dia).weekday() >= 5 else MINIMO["semana"]
 
 
+# 16/12 (segunda orden, punto 3: «los límites de cantidad deben ser más flexibles, especialmente en jornadas grandes»).
+# El LISTÓN de calidad no cambia; lo que se relaja en un día grande es el TOPE de cantidad y de variedad.
+LIMITES_DIA_GRANDE = {"max_dia": 7, "max_por_tipo": 3}
+
+
+def limites(dia):
+    """(máximo de picks al día, máximo del mismo tipo) para ese día."""
+    try:
+        import grandes_ligas
+        if grandes_ligas.dia_grande(dia):
+            return LIMITES_DIA_GRANDE["max_dia"], LIMITES_DIA_GRANDE["max_por_tipo"]
+    except Exception:
+        pass
+    return MAX_DIA, MAX_POR_TIPO
+
+
 def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
     """posts: los picks del bot de ese día (sin publicar). → {id: ("sale"|"menor", None) o ("no", motivo)}.
     ya_sels: selecciones ya publicadas hoy en Telegram; n_manuales: picks sueltos de ese día puestos a mano."""
@@ -228,13 +244,14 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
     porid = {p["id"]: p for p in posts}
     es_j = lambda post: any("Player" in str(s) for s in post.get("sel") or [])
     ya_jug = sum(1 for s in ya_sels if "Player" in str(s))
+    max_dia, max_tipo = limites(dia)   # 16/12: en días grandes, hasta 7 y 3 del mismo tipo
     def lleno(post):   # 11/12 21:42: máximo 5 al día y como mucho 2 del mismo tipo; 13/12: 1 de jugador al día
         hay = n_manuales + sum(1 for v in plan.values() if v[0] in ("sale", "menor")) - sum(1 for v in plan.values() if v[0] == "doble") / 2
         jugs = ya_jug + sum(1 for k, v in plan.items() if v[0] in ("sale", "menor") and k in porid and es_j(porid[k]))
-        return hay >= MAX_DIA or tipos.get(tipo(post), 0) >= MAX_POR_TIPO or (es_j(post) and jugs >= MAX_JUGADOR_DIA)
+        return hay >= max_dia or tipos.get(tipo(post), 0) >= max_tipo or (es_j(post) and jugs >= MAX_JUGADOR_DIA)
     buenos = sorted([(p, e) for p, e in evs if e.get("ok")], key=lambda x: -(x[1].get("prob") or 0))
     for p, e in buenos:
-        mot = correlacion(p, usadas) or ("ya hay 5 en el día, 2 de ese tipo o 1 de jugador" if lleno(p) else None)
+        mot = correlacion(p, usadas) or (f"ya hay {max_dia} en el día, {max_tipo} de ese tipo o 1 de jugador" if lleno(p) else None)
         if mot:
             plan[p["id"]] = ("no", mot)
             continue
@@ -255,7 +272,7 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
     for p, e in resto:
         rellenable = (e.get("clase") != "prohibido" and e.get("prob") is not None and "cuota" not in (e.get("motivo") or "")
                       and _cuota(p) >= CUOTA_DOBLE)
-        mot = correlacion(p, usadas) or ("ya hay 5 en el día, 2 de ese tipo o 1 de jugador" if lleno(p) else None)
+        mot = correlacion(p, usadas) or (f"ya hay {max_dia} en el día, {max_tipo} de ese tipo o 1 de jugador" if lleno(p) else None)
         if falta > 0 and rellenable and not mot:
             plan[p["id"]] = ("menor", None)
             tipos[tipo(p)] = tipos.get(tipo(p), 0) + 1

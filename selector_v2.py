@@ -38,6 +38,26 @@ PESO_PROPIO = 0.55  # Claude: 55-60 % lo propio + 40-45 % lo que concede el riva
 SUELO_LADO = 0.60   # ningún lado puede estar por debajo del 60 % (si uno falla mucho, fuera)
 MERCADOS_NUEVOS = ("Corners 1x2", "Results/Both Teams Score", "Total Goals/Both Teams To Score")
 NECESITA_OK = ("Results/Both Teams Score", "Total Goals/Both Teams To Score")
+# 16/12 (segunda orden, punto 2.3: «cada mercado debe tener su propio listón»). Mínimo de probabilidad por mercado; manda
+# el más alto entre este y el de sistema_picks (75 %, 78 % para +2,5 goles, 85 % jugador). Los de resultado van más
+# altos porque en el canal van 3 de 6 (registro del 11-15/12); los combinados nuevos, al 80 %.
+LISTON_MERCADO = {
+    "Match Winner": 0.78, "Double Chance": 0.78, "To Win Either Half": 0.78,
+    "Both Teams Score": 0.77, "Goals Over/Under First Half": 0.77,
+    "Goals Over/Under": 0.75, "Total - Home": 0.75, "Total - Away": 0.75,
+    "Corners Over Under": 0.76, "Home Corners Over/Under": 0.75, "Away Corners Over/Under": 0.75,
+    "Corners 1x2": 0.78, "Results/Both Teams Score": 0.80, "Total Goals/Both Teams To Score": 0.80,
+}
+# 16/12 (segunda orden, punto 4): líneas que el feed de bet365 casi nunca trae (una sola línea por equipo en córners):
+# se miden igual y la línea MÁS ALTA que da 77 %+ sale como «sin cuota en el feed: mirar en bet365» (no se descarta)
+LINEAS_SIN_FEED = {"Home Corners Over/Under": (1.5, 2.5, 3.5, 4.5, 5.5, 6.5),
+                   "Away Corners Over/Under": (1.5, 2.5, 3.5, 4.5, 5.5),
+                   "Corners Over Under": (6.5, 7.5, 8.5, 9.5, 10.5)}
+PROB_SIN_FEED = 0.77   # el «Fiorentina más de 2 córners» del 16/12 (@1,40 en bet365) daba 77-78 %
+
+
+def liston(m, o):
+    return LISTON_MERCADO.get(m, SP.LISTON)
 
 
 def filas_venue(hist, eq, casa):
@@ -103,7 +123,7 @@ def de_partido(ex, hist, lo, hi, dia, desbloquear=False):
         # 16/12: en Telegram, como la escalera: 5 grandes, Europa y sus copas (+ Segunda los días que toca);
         # nada de Copa de Portugal (Lourosa) ni ligas menores
         import escalera as E
-        if liga not in E.ESCALERA_LIGAS and not (liga == grandes_ligas.SEGUNDA_ESP and grandes_ligas.permitidas(dia)):
+        if liga not in E.ESCALERA_LIGAS and not (liga == grandes_ligas.SEGUNDA_ESP and grandes_ligas.dia_flojo(dia)):
             return []
     except Exception:
         from combis_dia import nombre_es
@@ -141,6 +161,8 @@ def de_partido(ex, hist, lo, hi, dia, desbloquear=False):
                 prob = PD.ajuste_europa(prob, lado, m, o, mw)
             sel = f"{fid}|{m}|{o}"
             ev = SP.evaluar(sel, c, prob)
+            if ev.get("ok") and prob < liston(m, o):   # listón propio del mercado
+                ev = dict(ev, ok=False, motivo=f"listón de {m}: {liston(m, o):.0%}")
             if desbloquear == "todo":   # escalera_propuesta: todo lo permitido, sin listón (lo filtra ella)
                 if ev.get("clase") != "prohibido" and m not in NECESITA_OK:
                     (e1, c1), (e2, c2) = ((Vn + " fuera", b), (Ln + " en casa", a)) if lado == "visitante" else \
@@ -166,6 +188,52 @@ def de_partido(ex, hist, lo, hi, dia, desbloquear=False):
     return out
 
 
+def sin_cuota_en_feed(dia):
+    """Líneas fuertes por datos que el feed de bet365 no trae (para mirarlas en bet365 a mano)."""
+    hist = PD._hist()
+    out = []
+    for f in sorted((DATOS / "proximos").glob("*.json")):
+        try:
+            ex = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        pa = ex.get("partido") or {}
+        if not pa or not str(pa.get("fixture", {}).get("date", "")).startswith(dia):
+            continue
+        liga = (pa.get("league") or {}).get("id")
+        import escalera as E
+        import grandes_ligas
+        if liga not in E.ESCALERA_LIGAS and not (liga == grandes_ligas.SEGUNDA_ESP and grandes_ligas.dia_flojo(dia)):
+            continue
+        from combis_dia import nombre_es
+        L, V = pa["teams"]["home"], pa["teams"]["away"]
+        Ln, Vn = nombre_es(L["name"]), nombre_es(V["name"])
+        casa_l, fuera_v = filas_venue(hist, L["id"], True), filas_venue(hist, V["id"], False)
+        for m, lineas in LINEAS_SIN_FEED.items():
+            en_feed = {o for o, _ in (ex.get("cuotas") or {}).get(m) or []}
+            mejor = None
+            for n in lineas:
+                o = f"Over {n}"
+                if o in en_feed:
+                    continue
+                r = PD.reglas(m, o, Ln, Vn)
+                if not r:
+                    continue
+                fl, fv, txt, lado = r
+                a, b = PD.cuenta(casa_l, fl), PD.cuenta(fuera_v, fv)
+                if a[1] < MIN_CASOS or b[1] < MIN_CASOS:
+                    continue
+                propio, rival = (encoge(*b), encoge(*a)) if lado == "visitante" else (encoge(*a), encoge(*b))
+                prob = prob_claude(propio, rival)
+                if prob >= PROB_SIN_FEED:   # se queda la línea más alta que pasa (la más cerca de @1,40)
+                    mejor = {"partido_id": pa["fixture"]["id"], "texto": txt, "mercado": m, "opcion": o, "prob": prob,
+                             "local": Ln, "visitante": Vn, "detalle": f"{Ln} en casa {a[0]}/{a[1]} · {Vn} fuera {b[0]}/{b[1]}",
+                             "cuota_justa": round(1 / prob, 2)}
+            if mejor:
+                out.append(mejor)
+    return sorted(out, key=lambda p: (p["prob"]))
+
+
 def candidatos(dia, lo=None, hi=None, desbloquear=False):
     lo, hi = lo or SP.CUOTA[0], hi or 1.80   # canal: de 1,40 a 1,80 (Marcos 16/12)
     hist = PD._hist()
@@ -184,16 +252,17 @@ def candidatos(dia, lo=None, hi=None, desbloquear=False):
     return sorted(out, key=lambda p: (-p["prob"], -p["ventaja"]))
 
 
-def plan(cands, maximo=None):
+def plan(cands, maximo=None, dia=None):
     """Lo que saldría: las mismas normas de volumen que sistema_picks (máx. 5, 2 por tipo, 2 por partido y nunca dos
     de la misma familia en un partido)."""
-    maximo = maximo or SP.MAX_DIA
+    max_dia, max_tipo = SP.limites(dia) if dia else (SP.MAX_DIA, SP.MAX_POR_TIPO)
+    maximo = maximo or max_dia
     tipos, por_partido, fam, sale = Counter(), Counter(), set(), []
     for p in cands:
         if p.get("necesita_ok"):
             continue
         t = SP.familia(p["mercado"], p["opcion"])
-        if len(sale) >= maximo or tipos[t] >= SP.MAX_POR_TIPO or por_partido[p["partido_id"]] >= 2 \
+        if len(sale) >= maximo or tipos[t] >= max_tipo or por_partido[p["partido_id"]] >= 2 \
                 or (p["partido_id"], t) in fam:
             continue
         sale.append(p)
@@ -246,7 +315,7 @@ def _c(x):
 def vista_previa(dia):
     """Texto para Marcos: qué saldría con el selector nuevo frente al actual."""
     cs = candidatos(dia)
-    sale = plan(cs)
+    sale = plan(cs, dia=dia)
     viejo = [p for p in PD.candidatos(dia, SP.CUOTA[0], 1.80)
              if p.get("tipo") != "jugador" and SP.evaluar(f"{p['partido_id']}|{p['mercado']}|{p['opcion']}",
                                                          p["cuota"], p["fuerza"]).get("ok")]
@@ -262,6 +331,11 @@ def vista_previa(dia):
     e = escalera(dia)
     lin += ["", "Escalera (@1,80-2,20): " + (f"{e['texto']} {_c(e['cuota'])} ({e['prob']:.0%}; {e['detalle']})" if e
                                             else "ninguna pasa el listón")]
+    sf = sin_cuota_en_feed(dia)
+    if sf:
+        lin += ["", "Líneas fuertes que el feed de bet365 NO trae (mirar la cuota en bet365 a mano):"]
+        lin += [f"  • {p['texto']} ({p['local']}–{p['visitante']}): {p['prob']:.0%} · {p['detalle']} · cuota justa ~@{p['cuota_justa']:.2f}".replace(".", ",", 1)
+                for p in sf[:8]]
     ep = escalera_propuesta(dia)
     lin.append("Escalera con listón propio PROPUESTO (62 % y 8 puntos de ventaja, no activo): " +
                ("; ".join(f"{p['texto']} {_c(p['cuota'])} ({p['prob']:.0%}; {p['detalle']})" for p in ep[:3]) or "ninguna"))

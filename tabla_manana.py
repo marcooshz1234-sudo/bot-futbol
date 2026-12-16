@@ -67,7 +67,7 @@ def generar_bot(dia):
                                                      p["cuota"], p["fuerza"]).get("ok"):
             jug.append(dict(p, prob=p["fuerza"], familia=SP.familia(p["mercado"], p["opcion"])))
     filas = cs[:MAX_FILAS - (1 if jug else 0)] + jug[:1]
-    sale = S2.plan(filas)
+    sale = S2.plan(filas, dia=dia)
     lin = [f"☀️ TABLA DE LA MAÑANA · {dia} (la del bot: Claude no ha dejado la suya)", "", CABECERA, SEPARADOR]
     for i, p in enumerate(filas, 1):
         lin.append(f"| {i} | {p['texto']} | {p['local']}–{p['visitante']} · {p['fecha'][11:16]} | {_c(p['cuota'])} | "

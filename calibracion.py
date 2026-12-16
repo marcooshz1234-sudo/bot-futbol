@@ -73,6 +73,8 @@ def analisis(reg):
     out["por_competicion"] = agrupa(f, lambda r: r.get("competicion") or (f"liga {r['liga_id']}" if r.get("liga_id") else "?"))
     out["por_fuente"] = agrupa(f, lambda r: r.get("fuente_stats"))
     out["publicado_vs_no"] = agrupa(f, lambda r: "publicado" if r.get("publicado") else "no publicado")
+    # 16/12 (segunda orden, punto 4): los picks cuya línea no venía en el feed de bet365, aparte
+    out["linea_sin_feed"] = agrupa(f, lambda r: "línea no estaba en el feed" if r.get("linea_sin_feed") else "línea en el feed")
     return out
 
 
@@ -112,6 +114,7 @@ def texto(a, ahora):
     lin += [""] + bloque("Por mercado:", a["por_mercado"]) + [""] + bloque("Por cuota:", a["por_cuota"])
     lin += [""] + bloque("Jugador vs equipo:", a["jugador_vs_equipo"]) + [""] + bloque("Competiciones:", a["por_competicion"])
     lin += [""] + bloque("Fuente:", a["por_fuente"]) + [""] + bloque("Filtro:", a["publicado_vs_no"])
+    lin += [""] + bloque("Cuota de bet365 en el feed:", a.get("linea_sin_feed") or {})
     lin += ["", "🛠️ Propuestas (no se aplica nada sin tu OK):"] + [f"  {i}. {x}" for i, x in enumerate(propuestas(a), 1)]
     return "\n".join(lin)
 

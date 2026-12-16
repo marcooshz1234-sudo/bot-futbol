@@ -53,15 +53,28 @@ def fuente(p):
 
 def cuota_feed(sel):
     """Cuota de bet365 que trae el feed (datos/proximos) para esa selección, o None."""
+    return linea_feed(sel)[0]
+
+
+def linea_feed(sel):
+    """(cuota, nota): la cuota del feed, o None con la nota de por qué falta. 16/12 (segunda orden, punto 4): si el
+    partido está en el feed pero esa LÍNEA no, se dice cuál falta y qué trae («Fiorentina más de 2 córners»: el feed
+    solo traía Over 3.5). Si el partido ya no está en el feed (archivo borrado tras jugarse), nota None."""
     try:
         fid, m, o = sel.split("|", 2)
-        ex = leer(DATOS / "proximos" / f"{int(fid)}.json", {}) or {}
-        for oo, c in (ex.get("cuotas") or {}).get(m) or []:
+        ruta = DATOS / "proximos" / f"{int(fid)}.json"
+        if not ruta.exists():
+            return None, None
+        ex = leer(ruta, {}) or {}
+        ops = (ex.get("cuotas") or {}).get(m)
+        for oo, c in ops or []:
             if oo == o:
-                return float(c)
+                return float(c), None
+        if not ops:
+            return None, f"el mercado {m} no viene en el feed de bet365"
+        return None, f"la línea {o} de {m} no viene en el feed de bet365 (trae: {', '.join(x for x, _ in ops[:6])})"
     except Exception:
-        pass
-    return None
+        return None, None
 
 
 def resultado_sel(sel):
@@ -122,14 +135,19 @@ def construir(previo=None, ahora=None):
             except Exception:
                 prob = None
         publicado = bool(p.get("mensaje_id"))
-        feed = cuota_feed(sels[0]) if len(sels) == 1 else None
+        feed, falta = linea_feed(sels[0]) if len(sels) == 1 else (None, None)
         cc = viejo.get("cuota_correcta")
         if cc is None and feed and cuota:
             cc = abs(float(cuota) - feed) / feed <= TOLERANCIA_CUOTA
+        if cc is None and falta:   # la línea existe en bet365 pero no en el feed: no se pudo comprobar con el feed
+            cc = False
         nom, liga = partido(sels[0])
         motivo = p.get("caducada") or ("cancelado" if p["id"] in control.get("cancelados", []) else None) or \
             ("espera el OK de Marcos" if p.get("requiere_ok") and not publicado else None)
         notas = viejo.get("notas") or p.get("nota") or ""
+        falta_ = viejo.get("linea_sin_feed") or falta
+        if falta_ and falta_ not in notas:
+            notas = (notas + " · " if notas else "") + falta_
         out[p["id"]] = {
             "id": p["id"], "fecha": p.get("fecha"), "partido": nom or viejo.get("partido"), "mercado": m, "opcion": o,
             "sel": sel, "cuota": cuota, "prob_estimada": prob, "fuente_stats": fuente(p), "publicado": publicado,
@@ -139,6 +157,7 @@ def construir(previo=None, ahora=None):
             "motivo_no_publicado": None if publicado else motivo, "origen": p.get("origen"),
             "competicion": liga.get("name") or viejo.get("competicion"), "liga_id": liga.get("id") or viejo.get("liga_id"),
             "familia": SP.familia(m, o) if len(sels) == 1 else "doble", "cuota_bet365": feed or viejo.get("cuota_bet365"),
+            "linea_sin_feed": falta_,
             "actualizado": ahora.strftime("%Y-%m-%dT%H:%M")}
     # lo que ya no está en las colas (se limpian) se conserva tal cual
     for k, v in previo.items():

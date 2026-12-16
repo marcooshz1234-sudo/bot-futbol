@@ -55,7 +55,7 @@ def num(x):
 _ACTUAL = {"p": None}   # 18/11: el post que se está mirando (para avisar solo de los de Telegram)
 
 
-def dm(texto):
+def dm(texto, tipo=None):
     token, canal = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CANAL")
     print(texto)
     import privado
@@ -64,8 +64,8 @@ def dm(texto):
     if not (token and canal):
         return
     from publicar_telegram import api
-    import destinos   # 16/12: alineación que toca un post = decisión → «Operaciones»
-    destinos.enviar(token, canal, destinos.OPERACIONES, texto[:3900])
+    import destinos   # 16/12: decisiones → «Operaciones»; fallos (foto, sel, guardar…) → «Técnico»
+    destinos.enviar(token, canal, tipo or destinos.tipo_de("", texto), texto[:3900])
 
 
 def alineacion(api, fid, est, ahora):

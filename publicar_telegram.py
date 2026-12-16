@@ -533,6 +533,31 @@ def main(objetivo=None):
         if p.get("tarjeta") and not (RAIZ / "publicaciones" / "media" / f"{p['id']}.tarjeta.jpg").exists():
             print(f"Esperando la foto del partido: {p['id']}")   # 28/10 (Marcos): combi de partido SIEMPRE con foto
             continue
+        if es_pick(p):   # 16/12 (segunda orden): la revisión común para bot, Claude y tipsters (filtros.revisar)
+            import filtros
+            dia_ = ahora.strftime("%Y-%m-%d")
+            bor_ = borrados_tg()
+            publicados_ = [q for q in cola + auto if q is not p and q.get("mensaje_id")
+                           and str(q.get("enviado", ""))[:10] == dia_ and q["id"] not in bor_]
+            publicados_ = [dict(q, _de="cola") if any(q is c for c in cola) else q for q in publicados_]
+            manuales_ = [dict(q, _de="cola") for q in cola if filtros.es_manual(dict(q, _de="cola"))
+                         and q["id"] not in control.get("cancelados", []) and q["id"] not in bor_ and not q.get("caducada")]
+            aprobado_ = bool((control.get("aprobados") or {}).get(p["id"])) or bool(ok_automatico(p, ahora))
+            de_ = "cola" if any(p is c for c in cola) else "auto"
+            res_, mot_ = filtros.revisar(dict(p, _de=de_, ok_marcos=p.get("ok_marcos") or aprobado_), publicados_, manuales_, ahora)
+            if res_ == "espera":
+                print(f"{p['id']}: espera ({mot_})")
+                continue
+            if res_ == "no":
+                p["caducada"] = mot_
+                cambios += 1
+                print(f"No se publica {p['id']}: {mot_}")
+                continue
+            if res_ == "requiere_ok":
+                p["requiere_ok"], p["aviso"] = True, f"🧐 No pasa nuestro filtro ({mot_}). Solo sale si le das a Publicar."
+                cambios += 1
+                print(f"{p['id']}: espera tu OK ({mot_})")
+                continue
         if es_pick(p):   # 23/11 (Marcos: «no puede haber el mismo día "Marsella marca 2" y "gana el Marsella"»)
             # 24/11 (Marcos: «ajústalo»): solo se frenan dos de goles/resultado del mismo partido, o un 3.º pick del partido.
             # Antes se frenaba cualquier 2.º pick y se perdieron Dortmund remates (12) y ambos marcan Madrid–PSV (5-1).

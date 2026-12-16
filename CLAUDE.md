@@ -21,6 +21,8 @@ copias de tipsters, que son las que se olvidaban (15/12, Marcos: «siempre se te
 - Nunca decir que algo está hecho sin comprobarlo. Nunca pedir, ver ni pegar tokens o contraseñas (las pone él).
 - Nunca borrar publicaciones ni editar un post de Telegram ya publicado. bet365 solo lectura.
 - Lo que Marcos tenga que abrir o hacer él, en su **Escritorio**.
+- Post que Marcos ya aprobó («súbelo»): en la cola con `"ok_marcos": true` (si no, el filtro común puede dejarlo esperando su OK).
+  La escalera propuesta, siempre con `python3 proponer_escalera.py` (cola + requiere_ok + salida 10:30), nunca solo como pregunta.
 - Antes de commit: `timeout 300 python3 -m unittest discover -s tests` y `node tests/test_panel.cjs`.
   Push: `for i in 1 2 3 4; do git pull -q --rebase --autostash -X theirs; git push -q && break; sleep 10; done`.
 
