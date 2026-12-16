@@ -66315,7 +66315,7 @@
   "dia": "2026-12-16",
   "escalon": 1,
   "stake": 20.0,
-  "cuota": 1.83,
+  "cuota": 1.8,
   "picks": [
    {
     "partido_id": 1651283,
@@ -66327,7 +66327,7 @@
     "por_datos": true,
     "mercado": "Double Chance",
     "opcion": "Draw/Away",
-    "cuota": 1.83,
+    "cuota": 1.8,
     "texto": "Lusitânia Lourosa o empate",
     "tipo": "equipo",
     "detalle": "Lusitânia Lourosa 9/10 · Maritimo 9/10",

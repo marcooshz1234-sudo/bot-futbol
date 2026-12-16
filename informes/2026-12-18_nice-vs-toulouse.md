@@ -1,10 +1,10 @@
 # Nice – Toulouse
 **Coupe de France** · Round of 64 · 18/12/2026 18:00 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:18_
+_Actualizadas: 16/12 06:56_
 
 - **1X2:** 1 **2.00**  ·  X **3.70**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.25**  ·  X2 **1.67**
@@ -29,7 +29,7 @@ _Actualizadas: 16/12 00:18_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.90** · menos **1.90**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.50**
 - **1X2 descanso:** 1 **2.60**  ·  X **2.40**  ·  2 **3.60**
 - **Goals Over/Under - Second Half:**
@@ -49,6 +49,7 @@ _Actualizadas: 16/12 00:18_
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
+- **Anytime Goal Scorer:** Ilyas Azizi **4.00**  ·  Jonathan Clauss **4.50**  ·  Aron Donnum **5.00**  ·  Thomas Jorgensen **4.50**  ·  Jacen Russell-Rowe **3.40**  ·  Mohamed Amoura **2.62**  ·  Hicham Boudaoui **4.00**  ·  Rasmus Nicolaisen **10.00**  ·  Cristian Casseres Jr **7.00**  ·  Mohamed Abdelmonem **10.00**  ·  Christ Tape **8.00**  ·  Djibril Coulibaly **6.00**  ·  Seny Koumbassa **9.00**  ·  Alexis Vossah **6.00**  ·  Julien Vignolo **3.00**  ·  Mark McKenzie **11.00**  ·  Gauthier Hein **2.75**  ·  Elye Wahi **2.50**  ·  Santiago Hidalgo **3.10**  ·  Morgan Sanson **4.50**  ·  Issiaga Camara **4.00**  ·  Sofiane Diop **2.75**  ·  Ali Abdi **6.50**  ·  Youssouf Ndayishimiye **7.00**  ·  Antoine Mendy **10.00**  ·  Mathis Amougou **6.50**  ·  Alidu Seidu **10.00**  ·  Niklas Schmidt **6.50**  ·  Abu Francis **6.50**  ·  Isak Jansson **3.60**  ·  Casper Tengstedt **2.75**  ·  Nathan Ngoumou **3.40**  ·  Niko Sigur **7.00**  ·  Pereira Everton **7.00**  ·  Rafik Messali **8.00**  ·  Hamza Koutone **9.00**  ·  Ismail Diallo **9.00**  ·  Xavier Mandza **10.00**  ·  Aboulaye Camara **4.50**  ·  Djelan Morana **3.00**  ·  Aymen Amaaouch **6.00**  ·  Salis Abdul Samed **7.00**  ·  Axel Witsel **10.00**  ·  Mathis Saka **6.00**  ·  Niels Nkounkou **7.00**  ·  David Odogu **7.00**  ·  Zoumana Diallo **3.40**  ·  Sion Oppong **4.33**
 
 ## Estadísticas de equipo
 | | Nice (total) | Nice en casa | Toulouse (total) | Toulouse fuera |

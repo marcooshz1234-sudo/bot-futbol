@@ -1,7 +1,7 @@
 # Norwich – Wolves
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Carrow Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 11:03_

@@ -1,14 +1,14 @@
 # Stade Bordelais – Lorient
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Sainte-Germaine
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:18_
+_Actualizadas: 16/12 06:56_
 
-- **1X2:** 1 **15.00**  ·  X **12.00**  ·  2 **1.06**
-- **Doble oportunidad:** 1X **10.00**  ·  12 **1.04**  ·  X2 **1.02**
-- **Ambos marcan:** Sí **2.62**  ·  No **1.44**
+- **1X2:** 1 **26.00**  ·  X **11.00**  ·  2 **1.06**
+- **Doble oportunidad:** 1X **10.00**  ·  12 **1.05**  ·  X2 **1.01**
+- **Ambos marcan:** Sí **2.25**  ·  No **1.57**
 - **Goles más/menos:**
     - 1,5: más **1.06** · menos **10.00**
     - 2,5: más **1.25** · menos **4.00**
@@ -25,17 +25,17 @@ _Actualizadas: 16/12 00:18_
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
-- **1X2 descanso:** 1 **21.00**  ·  X **4.33**  ·  2 **1.25**
+- **1X2 descanso:** 1 **19.00**  ·  X **4.00**  ·  2 **1.28**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.08** · menos **8.00**
     - 1,5: más **1.44** · menos **2.62**
     - 2,5: más **2.25** · menos **1.57**
-    - 3,5: más **4.33** · menos **1.20**
+    - 3,5: más **4.50** · menos **1.18**
     - 4,5: más **10.00** · menos **1.06**
-- **To Win Either Half:** 1 **11.00**  ·  2 **1.03**
-- **To Score In Both Halves By Teams:** 1 **19.00**  ·  2 **1.33**
-- **Win Both Halves:** 1 **101.00**  ·  2 **1.57**
-- **Results/Both Teams Score:** Home/Yes **29.00**  ·  Draw/Yes **15.00**  ·  Away/Yes **3.00**  ·  Home/No **51.00**  ·  Draw/No **29.00**  ·  Away/No **1.50**
+- **To Win Either Half:** 1 **9.00**  ·  2 **1.04**
+- **To Score In Both Halves By Teams:** 1 **15.00**  ·  2 **1.36**
+- **Win Both Halves:** 1 **101.00**  ·  2 **1.67**
+- **Results/Both Teams Score:** Home/Yes **41.00**  ·  Draw/Yes **13.00**  ·  Away/Yes **2.62**  ·  Home/No **41.00**  ·  Draw/No **29.00**  ·  Away/No **1.67**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 
 ## Estadísticas de equipo

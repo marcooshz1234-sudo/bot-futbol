@@ -1,7 +1,7 @@
 # FC Botosani – FCSB
 **Liga I** · Regular Season - 20 · 19/12/2026 18:00 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 11:03_

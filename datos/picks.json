@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16 00:39",
+ "generado": "2026-12-16 07:17",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -24,30 +24,34 @@
      "frecuencia": 0.857,
      "ventaja": 0.204,
      "detalle": "Servette Chênois W 7/9 · Paris FC W (en contra) 5/5",
-     "valor_mercado": 0.02,
+     "valor_mercado": 0.055,
      "movimiento": -0.116,
      "cuota_inicial": 1.73,
-     "prob_aprendida": 0.674
+     "arbitro": "M. Caputi",
+     "arbitro_tarjetas": 1.8,
+     "prob_aprendida": 0.66
     },
     {
-     "partido_id": 1573635,
-     "fecha": "2026-12-16T20:00",
-     "competicion": "Liga F",
-     "liga_id": 142,
-     "local": "Granad. Tenerife W",
-     "visitante": "Deportivo Alavés W",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Granad. Tenerife W",
-     "cuota": 1.8,
-     "frecuencia": 0.6,
-     "ventaja": 0.044,
-     "detalle": "Granad. Tenerife W 6/10 · Deportivo Alavés W 6/10",
-     "valor_mercado": 0.091,
-     "arbitro": "Alicia Espinosa Rios",
-     "arbitro_tarjetas": 0.0,
-     "prob_aprendida": 0.598
+     "partido_id": 1647901,
+     "fecha": "2026-12-16T20:30",
+     "competicion": "Carabao Cup",
+     "liga_id": 48,
+     "local": "Crystal Palace",
+     "visitante": "Sunderland",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Crystal Palace ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Crystal Palace 8/10 · Sunderland (en contra) 8/10",
+     "valor_mercado": -0.144,
+     "movimiento": -0.205,
+     "cuota_inicial": 2.1,
+     "arbitro": "Thomas Bramall",
+     "arbitro_tarjetas": 3.8,
+     "prob_aprendida": 0.625
     }
    ],
    "mejores_por_partido": [
@@ -66,30 +70,34 @@
      "frecuencia": 0.857,
      "ventaja": 0.204,
      "detalle": "Servette Chênois W 7/9 · Paris FC W (en contra) 5/5",
-     "valor_mercado": 0.02,
+     "valor_mercado": 0.055,
      "movimiento": -0.116,
      "cuota_inicial": 1.73,
-     "prob_aprendida": 0.674
+     "arbitro": "M. Caputi",
+     "arbitro_tarjetas": 1.8,
+     "prob_aprendida": 0.66
     },
     {
-     "partido_id": 1573635,
-     "fecha": "2026-12-16T20:00",
-     "competicion": "Liga F",
-     "liga_id": 142,
-     "local": "Granad. Tenerife W",
-     "visitante": "Deportivo Alavés W",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Granad. Tenerife W",
-     "cuota": 1.8,
-     "frecuencia": 0.6,
-     "ventaja": 0.044,
-     "detalle": "Granad. Tenerife W 6/10 · Deportivo Alavés W 6/10",
-     "valor_mercado": 0.091,
-     "arbitro": "Alicia Espinosa Rios",
-     "arbitro_tarjetas": 0.0,
-     "prob_aprendida": 0.598
+     "partido_id": 1647901,
+     "fecha": "2026-12-16T20:30",
+     "competicion": "Carabao Cup",
+     "liga_id": 48,
+     "local": "Crystal Palace",
+     "visitante": "Sunderland",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Crystal Palace ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Crystal Palace 8/10 · Sunderland (en contra) 8/10",
+     "valor_mercado": -0.144,
+     "movimiento": -0.205,
+     "cuota_inicial": 2.1,
+     "arbitro": "Thomas Bramall",
+     "arbitro_tarjetas": 3.8,
+     "prob_aprendida": 0.625
     }
    ],
    "combis": {
@@ -101,46 +109,6 @@
    "estilos": {
     "atreve": {
      "picks": [
-      {
-       "partido_id": 1573635,
-       "fecha": "2026-12-16T20:00",
-       "competicion": "Liga F",
-       "liga_id": 142,
-       "local": "Granad. Tenerife W",
-       "visitante": "Deportivo Alavés W",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el Granad. Tenerife W",
-       "cuota": 1.8,
-       "frecuencia": 0.6,
-       "ventaja": 0.044,
-       "detalle": "Granad. Tenerife W 6/10 · Deportivo Alavés W 6/10",
-       "valor_mercado": 0.091,
-       "arbitro": "Alicia Espinosa Rios",
-       "arbitro_tarjetas": 0.0,
-       "prob_aprendida": 0.598
-      },
-      {
-       "partido_id": 1638314,
-       "fecha": "2026-12-16T21:00",
-       "competicion": "Champions Femenina",
-       "liga_id": 525,
-       "local": "Køge W",
-       "visitante": "SL Benfica W",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Køge W–SL Benfica W",
-       "cuota": 1.83,
-       "frecuencia": 0.727,
-       "ventaja": 0.181,
-       "detalle": "Køge W 5/6 · SL Benfica W 3/5",
-       "valor_mercado": 0.011,
-       "movimiento": -0.011,
-       "cuota_inicial": 1.85,
-       "prob_aprendida": 0.617
-      },
       {
        "partido_id": 1639883,
        "fecha": "2026-12-16T21:00",
@@ -156,13 +124,53 @@
        "frecuencia": 0.7,
        "ventaja": 0.176,
        "detalle": "Napoli (en contra) 7/10 · Fiorentina 7/10",
-       "valor_mercado": 0.032,
+       "valor_mercado": 0.016,
        "movimiento": -0.132,
        "cuota_inicial": 2.2,
-       "prob_aprendida": 0.542
+       "prob_aprendida": 0.557
+      },
+      {
+       "partido_id": 1638314,
+       "fecha": "2026-12-16T21:00",
+       "competicion": "Champions Femenina",
+       "liga_id": 525,
+       "local": "Køge W",
+       "visitante": "SL Benfica W",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Køge W–SL Benfica W",
+       "cuota": 1.85,
+       "frecuencia": 0.727,
+       "ventaja": 0.187,
+       "detalle": "Køge W 5/6 · SL Benfica W 3/5",
+       "valor_mercado": -0.005,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.85,
+       "arbitro": "I. Martincic",
+       "arbitro_tarjetas": 3.7,
+       "prob_aprendida": 0.617
+      },
+      {
+       "partido_id": 1651283,
+       "fecha": "2026-12-16T19:00",
+       "competicion": "Taça de Portugal",
+       "liga_id": 96,
+       "local": "Maritimo",
+       "visitante": "Lusitânia Lourosa",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Maritimo–Lusitânia Lourosa",
+       "cuota": 1.8,
+       "frecuencia": 0.7,
+       "ventaja": 0.144,
+       "detalle": "Maritimo 7/10 · Lusitânia Lourosa 7/10",
+       "valor_mercado": 0.029,
+       "prob_aprendida": 0.577
       }
      ],
-     "cuota": 6.29
+     "cuota": 6.36
     }
    },
    "combis_partido": []
@@ -180,12 +188,16 @@
      "opcion": "Over 8.5",
      "tipo": "corners",
      "texto": "Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë",
-     "cuota": 1.73,
+     "cuota": 1.67,
      "frecuencia": 0.765,
-     "ventaja": 0.187,
+     "ventaja": 0.166,
      "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-     "valor_mercado": -0.075,
-     "prob_aprendida": 0.638
+     "valor_mercado": 0.012,
+     "movimiento": -0.035,
+     "cuota_inicial": 1.73,
+     "arbitro": "Martin Matosa",
+     "arbitro_tarjetas": 6.5,
+     "prob_aprendida": 0.63
     }
    ],
    "mejores_por_partido": [
@@ -200,12 +212,16 @@
      "opcion": "Over 8.5",
      "tipo": "corners",
      "texto": "Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë",
-     "cuota": 1.73,
+     "cuota": 1.67,
      "frecuencia": 0.765,
-     "ventaja": 0.187,
+     "ventaja": 0.166,
      "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-     "valor_mercado": -0.075,
-     "prob_aprendida": 0.638
+     "valor_mercado": 0.012,
+     "movimiento": -0.035,
+     "cuota_inicial": 1.73,
+     "arbitro": "Martin Matosa",
+     "arbitro_tarjetas": 6.5,
+     "prob_aprendida": 0.63
     }
    ],
    "combis": {
@@ -232,7 +248,9 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Kauno Žalgiris 6/10 · SC Freiburg (en contra) 7/10",
-       "valor_mercado": -0.035,
+       "valor_mercado": -0.045,
+       "arbitro": "Urs Schnyder",
+       "arbitro_tarjetas": 3.8,
        "prob_xg": 0.661,
        "xg_esperado": 3.11,
        "prob_aprendida": 0.649
@@ -255,6 +273,8 @@
        "valor_mercado": 0.031,
        "movimiento": 0.031,
        "cuota_inicial": 1.62,
+       "arbitro": "Juan Martinez Munuera",
+       "arbitro_tarjetas": 3.8,
        "prob_aprendida": 0.62
       }
      ],
@@ -279,7 +299,9 @@
        "frecuencia": 0.706,
        "ventaja": 0.182,
        "detalle": "Atalanta 7/10 · Mjallby AIF 5/7",
-       "valor_mercado": 0.326,
+       "valor_mercado": 0.032,
+       "arbitro": "Manfredas Lukjancukas",
+       "arbitro_tarjetas": 3.9,
        "prob_aprendida": 0.612
       },
       {
@@ -293,12 +315,16 @@
        "opcion": "Over 8.5",
        "tipo": "corners",
        "texto": "Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë",
-       "cuota": 1.73,
+       "cuota": 1.67,
        "frecuencia": 0.765,
-       "ventaja": 0.187,
+       "ventaja": 0.166,
        "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-       "valor_mercado": -0.075,
-       "prob_aprendida": 0.638
+       "valor_mercado": 0.012,
+       "movimiento": -0.035,
+       "cuota_inicial": 1.73,
+       "arbitro": "Martin Matosa",
+       "arbitro_tarjetas": 6.5,
+       "prob_aprendida": 0.63
       },
       {
        "partido_id": 1636413,
@@ -318,10 +344,12 @@
        "valor_mercado": 0.0,
        "movimiento": -0.022,
        "cuota_inicial": 2.25,
+       "arbitro": "Nikola Dabanovic",
+       "arbitro_tarjetas": 3.5,
        "prob_aprendida": 0.512
       }
      ],
-     "cuota": 7.27,
+     "cuota": 7.02,
      "titulo": "🟢 COMBI CONFERENCE",
      "liga": "Conference"
     }
@@ -338,14 +366,16 @@
      "local": "Frosinone",
      "visitante": "Lazio",
      "mercado": "Corners Over Under",
-     "opcion": "Over 10",
+     "opcion": "Over 10.5",
      "tipo": "corners",
-     "texto": "Más de 10 córners en Frosinone–Lazio",
-     "cuota": 1.78,
+     "texto": "Más de 10,5 córners en Frosinone–Lazio",
+     "cuota": 1.8,
      "frecuencia": 0.8,
-     "ventaja": 0.238,
+     "ventaja": 0.244,
      "detalle": "Frosinone 8/10 · Lazio 8/10",
-     "valor_mercado": -0.011,
+     "valor_mercado": 0.011,
+     "movimiento": -0.109,
+     "cuota_inicial": 2.02,
      "posiciones": [
       6,
       1,
@@ -353,9 +383,7 @@
      ],
      "contexto": "total_lejos_arriba",
      "prob_aprendida": 0.621
-    }
-   ],
-   "mejores_por_partido": [
+    },
     {
      "partido_id": 1550241,
      "fecha": "2026-12-18T18:30",
@@ -371,7 +399,35 @@
      "frecuencia": 0.8,
      "ventaja": 0.238,
      "detalle": "Frosinone 8/10 · Lazio 8/10",
-     "valor_mercado": -0.011,
+     "valor_mercado": -0.022,
+     "posiciones": [
+      6,
+      1,
+      20
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.63
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1550241,
+     "fecha": "2026-12-18T18:30",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Frosinone",
+     "visitante": "Lazio",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 10.5",
+     "tipo": "corners",
+     "texto": "Más de 10,5 córners en Frosinone–Lazio",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Frosinone 8/10 · Lazio 8/10",
+     "valor_mercado": 0.011,
+     "movimiento": -0.109,
+     "cuota_inicial": 2.02,
      "posiciones": [
       6,
       1,
@@ -391,6 +447,32 @@
     "atreve": {
      "picks": [
       {
+       "partido_id": 1550241,
+       "fecha": "2026-12-18T18:30",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Frosinone",
+       "visitante": "Lazio",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Frosinone–Lazio",
+       "cuota": 1.8,
+       "frecuencia": 0.8,
+       "ventaja": 0.244,
+       "detalle": "Frosinone 8/10 · Lazio 8/10",
+       "valor_mercado": 0.011,
+       "movimiento": -0.109,
+       "cuota_inicial": 2.02,
+       "posiciones": [
+        6,
+        1,
+        20
+       ],
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.621
+      },
+      {
        "partido_id": 1550243,
        "fecha": "2026-12-18T20:45",
        "competicion": "Serie A",
@@ -401,12 +483,12 @@
        "opcion": "Over 4",
        "tipo": "corners",
        "texto": "Más de 4 córners en la 1ª parte en Lecce–Inter",
-       "cuota": 2.1,
+       "cuota": 1.95,
        "frecuencia": 0.7,
-       "ventaja": 0.224,
+       "ventaja": 0.187,
        "detalle": "Lecce 6/10 · Inter 8/10",
-       "valor_mercado": 0.221,
-       "movimiento": 0.221,
+       "valor_mercado": 0.134,
+       "movimiento": 0.134,
        "cuota_inicial": 1.72,
        "posiciones": [
         15,
@@ -414,31 +496,7 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.602
-      },
-      {
-       "partido_id": 1550241,
-       "fecha": "2026-12-18T18:30",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Frosinone",
-       "visitante": "Lazio",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10",
-       "tipo": "corners",
-       "texto": "Más de 10 córners en Frosinone–Lazio",
-       "cuota": 1.78,
-       "frecuencia": 0.8,
-       "ventaja": 0.238,
-       "detalle": "Frosinone 8/10 · Lazio 8/10",
-       "valor_mercado": -0.011,
-       "posiciones": [
-        6,
-        1,
-        20
-       ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.621
+       "prob_aprendida": 0.604
       },
       {
        "partido_id": 1563345,
@@ -467,7 +525,7 @@
        "prob_aprendida": 0.589
       }
      ],
-     "cuota": 6.84
+     "cuota": 6.42
     }
    },
    "combis_partido": []
@@ -499,6 +557,48 @@
      "prob_aprendida": 0.666
     },
     {
+     "partido_id": 1576567,
+     "fecha": "2026-12-19T15:00",
+     "competicion": "Segunda Liga",
+     "liga_id": 95,
+     "local": "Amarante",
+     "visitante": "Chaves",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Amarante hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
+     "valor_mercado": 0.0,
+     "prob_aprendida": 0.68
+    },
+    {
+     "partido_id": 1570072,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Burgos",
+     "visitante": "Girona",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 8.5",
+     "tipo": "corners",
+     "texto": "Más de 8,5 córners en Burgos–Girona",
+     "cuota": 1.73,
+     "frecuencia": 0.812,
+     "ventaja": 0.234,
+     "detalle": "Burgos 7/8 · Girona 6/8",
+     "valor_mercado": -0.011,
+     "posiciones": [
+      6,
+      4,
+      22
+     ],
+     "contexto": "total_igualado_arriba",
+     "prob_aprendida": 0.634
+    },
+    {
      "partido_id": 1575259,
      "fecha": "2026-12-19T15:30",
      "competicion": "Bundesliga",
@@ -602,6 +702,48 @@
      "prob_aprendida": 0.666
     },
     {
+     "partido_id": 1576567,
+     "fecha": "2026-12-19T15:00",
+     "competicion": "Segunda Liga",
+     "liga_id": 95,
+     "local": "Amarante",
+     "visitante": "Chaves",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Amarante hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
+     "valor_mercado": 0.0,
+     "prob_aprendida": 0.68
+    },
+    {
+     "partido_id": 1570072,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Burgos",
+     "visitante": "Girona",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 8.5",
+     "tipo": "corners",
+     "texto": "Más de 8,5 córners en Burgos–Girona",
+     "cuota": 1.73,
+     "frecuencia": 0.812,
+     "ventaja": 0.234,
+     "detalle": "Burgos 7/8 · Girona 6/8",
+     "valor_mercado": -0.011,
+     "posiciones": [
+      6,
+      4,
+      22
+     ],
+     "contexto": "total_igualado_arriba",
+     "prob_aprendida": 0.634
+    },
+    {
      "partido_id": 1575259,
      "fecha": "2026-12-19T15:30",
      "competicion": "Bundesliga",
@@ -682,7 +824,130 @@
    "combis": {
     "segura": null,
     "cuota_3": null,
-    "loca": null,
+    "loca": {
+     "picks": [
+      {
+       "partido_id": 1575258,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "RB Leipzig",
+       "visitante": "Borussia Dortmund",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "RB Leipzig hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.8,
+       "ventaja": 0.222,
+       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+       "valor_mercado": 0.018,
+       "posiciones": [
+        5,
+        1,
+        18
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.666
+      },
+      {
+       "partido_id": 1576567,
+       "fecha": "2026-12-19T15:00",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Amarante",
+       "visitante": "Chaves",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Amarante hace más de 4,5 córners",
+       "cuota": 1.67,
+       "frecuencia": 0.8,
+       "ventaja": 0.201,
+       "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
+       "valor_mercado": 0.0,
+       "prob_aprendida": 0.68
+      },
+      {
+       "partido_id": 1570072,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Burgos",
+       "visitante": "Girona",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 8.5",
+       "tipo": "corners",
+       "texto": "Más de 8,5 córners en Burgos–Girona",
+       "cuota": 1.73,
+       "frecuencia": 0.812,
+       "ventaja": 0.234,
+       "detalle": "Burgos 7/8 · Girona 6/8",
+       "valor_mercado": -0.011,
+       "posiciones": [
+        6,
+        4,
+        22
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.634
+      },
+      {
+       "partido_id": 1563344,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Watford",
+       "visitante": "Bolton",
+       "mercado": "Home Player Shots",
+       "opcion": "Edo Kayembe - 1",
+       "cuota": 1.25,
+       "frecuencia": 0.9,
+       "ventaja": 0.1,
+       "tipo": "jugador",
+       "jugador": "Edo Kayembe",
+       "equipo": "Watford",
+       "jugador_id": 1424,
+       "campo": "tiros",
+       "n": 1,
+       "texto": "Edo Kayembe: 1+ tiros",
+       "detalle": "Edo Kayembe 9/10",
+       "temporada": "14/17",
+       "posiciones": [
+        22,
+        11,
+        24
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.655
+      },
+      {
+       "partido_id": 1570077,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Real Sociedad II",
+       "visitante": "Cordoba",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Cordoba",
+       "cuota": 2.25,
+       "frecuencia": 0.65,
+       "ventaja": 0.206,
+       "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
+       "valor_mercado": 0.014,
+       "posiciones": [
+        20,
+        8,
+        22
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.507
+      }
+     ],
+     "cuota": 14.06
+    },
     "doble": null
    },
    "estilos": {
@@ -713,31 +978,33 @@
        "prob_aprendida": 0.559
       },
       {
-       "partido_id": 1570077,
+       "partido_id": 1570072,
        "fecha": "2026-12-19T18:30",
        "competicion": "Segunda",
        "liga_id": 141,
-       "local": "Real Sociedad II",
-       "visitante": "Cordoba",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Cordoba",
-       "cuota": 2.25,
+       "local": "Burgos",
+       "visitante": "Girona",
+       "mercado": "Total - Away",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Girona marca 2 o más",
+       "cuota": 2.5,
        "frecuencia": 0.65,
-       "ventaja": 0.206,
-       "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-       "valor_mercado": 0.014,
+       "ventaja": 0.25,
+       "detalle": "Burgos (en contra) 6/10 · Girona 7/10",
+       "valor_mercado": 0.033,
+       "prob_xg": 0.409,
+       "xg_esperado": 2.92,
        "posiciones": [
-        20,
-        8,
+        6,
+        4,
         22
        ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.507
+       "contexto": "mejor_igualado_arriba",
+       "prob_aprendida": 0.485
       }
      ],
-     "cuota": 4.3,
+     "cuota": 4.77,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -849,28 +1116,28 @@
        "prob_aprendida": 0.663
       },
       {
-       "partido_id": 1575258,
-       "fecha": "2026-12-19T18:30",
+       "partido_id": 1575261,
+       "fecha": "2026-12-19T15:30",
        "competicion": "Bundesliga",
        "liga_id": 78,
-       "local": "RB Leipzig",
-       "visitante": "Borussia Dortmund",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
+       "local": "FC Augsburg",
+       "visitante": "SC Paderborn 07",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
        "tipo": "corners",
-       "texto": "RB Leipzig hace más de 4,5 córners",
+       "texto": "FC Augsburg hace más córners",
        "cuota": 1.73,
-       "frecuencia": 0.8,
-       "ventaja": 0.222,
-       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "FC Augsburg 6/10 · SC Paderborn 07 7/10",
        "valor_mercado": 0.018,
        "posiciones": [
-        5,
-        1,
+        9,
+        15,
         18
        ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.666
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.648
       },
       {
        "partido_id": 1563335,
@@ -898,6 +1165,260 @@
       }
      ],
      "cuota": 5.7
+    },
+    "500": {
+     "picks": [
+      {
+       "partido_id": 1563337,
+       "fecha": "2026-12-19T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Burnley",
+       "visitante": "Stoke City",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4",
+       "tipo": "corners",
+       "texto": "Más de 4 córners en la 1ª parte en Burnley–Stoke City",
+       "cuota": 1.91,
+       "frecuencia": 0.65,
+       "ventaja": 0.126,
+       "detalle": "Burnley 7/10 · Stoke City 6/10",
+       "valor_mercado": 0.299,
+       "posiciones": [
+        23,
+        3,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.609
+      },
+      {
+       "partido_id": 1575258,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "RB Leipzig",
+       "visitante": "Borussia Dortmund",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "RB Leipzig hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.8,
+       "ventaja": 0.222,
+       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+       "valor_mercado": 0.018,
+       "posiciones": [
+        5,
+        1,
+        18
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.666
+      },
+      {
+       "partido_id": 1575261,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "FC Augsburg",
+       "visitante": "SC Paderborn 07",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "FC Augsburg hace más córners",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "FC Augsburg 6/10 · SC Paderborn 07 7/10",
+       "valor_mercado": 0.018,
+       "posiciones": [
+        9,
+        15,
+        18
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.648
+      },
+      {
+       "partido_id": 1563335,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Birmingham",
+       "visitante": "West Ham",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Birmingham o empate",
+       "cuota": 1.57,
+       "frecuencia": 0.7,
+       "ventaja": 0.063,
+       "detalle": "Birmingham 6/10 · West Ham 8/10",
+       "valor_mercado": 0.019,
+       "movimiento": -0.06,
+       "cuota_inicial": 1.67,
+       "posiciones": [
+        5,
+        10,
+        24
+       ],
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.639
+      },
+      {
+       "partido_id": 1575573,
+       "fecha": "2026-12-19T21:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Arouca",
+       "visitante": "Casa Pia",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Arouca–Casa Pia",
+       "cuota": 1.9,
+       "frecuencia": 0.688,
+       "ventaja": 0.161,
+       "detalle": "Arouca 5/8 · Casa Pia 6/8",
+       "valor_mercado": 0.016,
+       "posiciones": [
+        5,
+        16,
+        18
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.619
+      },
+      {
+       "partido_id": 1563336,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Bristol City",
+       "visitante": "Cardiff",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bristol City–Cardiff",
+       "cuota": 1.9,
+       "frecuencia": 0.75,
+       "ventaja": 0.224,
+       "detalle": "Bristol City 8/10 · Cardiff 7/10",
+       "valor_mercado": -0.021,
+       "posiciones": [
+        20,
+        16,
+        24
+       ],
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.636
+      },
+      {
+       "partido_id": 1563343,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Swansea",
+       "visitante": "Preston",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Swansea–Preston",
+       "cuota": 2.0,
+       "frecuencia": 0.7,
+       "ventaja": 0.2,
+       "detalle": "Swansea 6/10 · Preston 8/10",
+       "valor_mercado": -0.048,
+       "posiciones": [
+        7,
+        24,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.638
+      },
+      {
+       "partido_id": 1563344,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Watford",
+       "visitante": "Bolton",
+       "mercado": "Home Player Shots",
+       "opcion": "Edo Kayembe - 1",
+       "cuota": 1.25,
+       "frecuencia": 0.9,
+       "ventaja": 0.1,
+       "tipo": "jugador",
+       "jugador": "Edo Kayembe",
+       "equipo": "Watford",
+       "jugador_id": 1424,
+       "campo": "tiros",
+       "n": 1,
+       "texto": "Edo Kayembe: 1+ tiros",
+       "detalle": "Edo Kayembe 9/10",
+       "temporada": "14/17",
+       "posiciones": [
+        22,
+        11,
+        24
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.655
+      },
+      {
+       "partido_id": 1570072,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Burgos",
+       "visitante": "Girona",
+       "mercado": "Total - Away",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Girona marca 2 o más",
+       "cuota": 2.5,
+       "frecuencia": 0.65,
+       "ventaja": 0.25,
+       "detalle": "Burgos (en contra) 6/10 · Girona 7/10",
+       "valor_mercado": 0.033,
+       "prob_xg": 0.409,
+       "xg_esperado": 2.92,
+       "posiciones": [
+        6,
+        4,
+        22
+       ],
+       "contexto": "mejor_igualado_arriba",
+       "prob_aprendida": 0.485
+      },
+      {
+       "partido_id": 1570077,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Real Sociedad II",
+       "visitante": "Cordoba",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Cordoba",
+       "cuota": 2.25,
+       "frecuencia": 0.65,
+       "ventaja": 0.206,
+       "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
+       "valor_mercado": 0.014,
+       "posiciones": [
+        20,
+        8,
+        22
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.507
+      }
+     ],
+     "cuota": 455.61
     }
    },
    "combis_partido": []
@@ -919,14 +1440,32 @@
      "frecuencia": 0.765,
      "ventaja": 0.166,
      "detalle": "Tenerife 6/8 · Oviedo (en contra) 7/9",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.044,
      "posiciones": [
       13,
       11,
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.678
+     "prob_aprendida": 0.664
+    },
+    {
+     "partido_id": 1608416,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Serie C",
+     "liga_id": 138,
+     "local": "Giana Erminio",
+     "visitante": "Arzignano Valchiampo",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Giana Erminio marca",
+     "cuota": 1.57,
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
+     "valor_mercado": 0.026,
+     "prob_aprendida": 0.652
     },
     {
      "partido_id": 1552261,
@@ -1115,6 +1654,35 @@
      "prob_aprendida": 0.664
     },
     {
+     "partido_id": 1570079,
+     "fecha": "2026-12-20T16:15",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Tenerife",
+     "visitante": "Oviedo",
+     "mercado": "Away Player Shots",
+     "opcion": "Mikel Goti - 1",
+     "cuota": 1.3,
+     "frecuencia": 0.9,
+     "ventaja": 0.131,
+     "tipo": "jugador",
+     "jugador": "Mikel Goti",
+     "equipo": "Oviedo",
+     "jugador_id": 288384,
+     "campo": "tiros",
+     "n": 1,
+     "texto": "Mikel Goti: 1+ tiros",
+     "detalle": "Mikel Goti 9/10",
+     "temporada": "11/13",
+     "posiciones": [
+      13,
+      11,
+      22
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.652
+    },
+    {
      "partido_id": 1570497,
      "fecha": "2026-12-20T21:00",
      "competicion": "LaLiga",
@@ -1215,14 +1783,32 @@
      "frecuencia": 0.765,
      "ventaja": 0.166,
      "detalle": "Tenerife 6/8 · Oviedo (en contra) 7/9",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.044,
      "posiciones": [
       13,
       11,
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.678
+     "prob_aprendida": 0.664
+    },
+    {
+     "partido_id": 1608416,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Serie C",
+     "liga_id": 138,
+     "local": "Giana Erminio",
+     "visitante": "Arzignano Valchiampo",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Giana Erminio marca",
+     "cuota": 1.57,
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
+     "valor_mercado": 0.026,
+     "prob_aprendida": 0.652
     },
     {
      "partido_id": 1552261,
@@ -1447,8 +2033,7 @@
    ],
    "combis": {
     "segura": null,
-    "cuota_3": null,
-    "loca": {
+    "cuota_3": {
      "picks": [
       {
        "partido_id": 1570079,
@@ -1465,15 +2050,67 @@
        "frecuencia": 0.765,
        "ventaja": 0.166,
        "detalle": "Tenerife 6/8 · Oviedo (en contra) 7/9",
-       "valor_mercado": 0.0,
+       "valor_mercado": 0.044,
        "posiciones": [
         13,
         11,
         22
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.678
+       "prob_aprendida": 0.664
       },
+      {
+       "partido_id": 1608416,
+       "fecha": "2026-12-20T14:30",
+       "competicion": "Serie C",
+       "liga_id": 138,
+       "local": "Giana Erminio",
+       "visitante": "Arzignano Valchiampo",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Giana Erminio marca",
+       "cuota": 1.57,
+       "frecuencia": 0.75,
+       "ventaja": 0.113,
+       "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
+       "valor_mercado": 0.026,
+       "prob_aprendida": 0.652
+      },
+      {
+       "partido_id": 1575577,
+       "fecha": "2026-12-20T16:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Nacional",
+       "visitante": "Moreirense",
+       "mercado": "Home Player Shots",
+       "opcion": "Miguel Baeza - 1",
+       "cuota": 1.25,
+       "frecuencia": 1.0,
+       "ventaja": 0.2,
+       "tipo": "jugador",
+       "jugador": "Miguel Baeza",
+       "equipo": "Nacional",
+       "jugador_id": 162212,
+       "campo": "tiros",
+       "n": 1,
+       "texto": "Miguel Baeza: 1+ tiros",
+       "detalle": "Miguel Baeza 10/10",
+       "temporada": "11/12",
+       "posiciones": [
+        11,
+        12,
+        18
+       ],
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.664
+      }
+     ],
+     "cuota": 3.28
+    },
+    "loca": {
+     "picks": [
       {
        "partido_id": 1552261,
        "fecha": "2026-12-20T14:30",
@@ -1580,9 +2217,38 @@
        ],
        "contexto": "mejor_igualado_abajo",
        "prob_aprendida": 0.59
+      },
+      {
+       "partido_id": 1570497,
+       "fecha": "2026-12-20T21:00",
+       "competicion": "LaLiga",
+       "liga_id": 140,
+       "local": "Deportivo La Coruna",
+       "visitante": "Real Madrid",
+       "mercado": "Away Player Shots",
+       "opcion": "Jude Bellingham - 2",
+       "cuota": 1.3,
+       "frecuencia": 0.9,
+       "ventaja": 0.131,
+       "tipo": "jugador",
+       "jugador": "Jude Bellingham",
+       "equipo": "Real Madrid",
+       "jugador_id": 129718,
+       "campo": "tiros",
+       "n": 2,
+       "texto": "Jude Bellingham: 2+ tiros",
+       "detalle": "Jude Bellingham 9/10",
+       "temporada": "15/20",
+       "posiciones": [
+        11,
+        2,
+        20
+       ],
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.648
       }
      ],
-     "cuota": 12.3
+     "cuota": 9.57
     },
     "doble": null
    },

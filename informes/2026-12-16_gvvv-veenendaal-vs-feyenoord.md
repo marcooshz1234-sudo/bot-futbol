@@ -1,55 +1,55 @@
 # GVVV Veenendaal – Feyenoord
 **KNVB Beker** · Round of 32 · 16/12/2026 18:45 (hora España) · Sportpark Panhuis
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:17_
+_Actualizadas: 16/12 06:55_
 
-- **1X2:** 1 **19.00**  ·  X **8.00**  ·  2 **1.14**
+- **1X2:** 1 **13.00**  ·  X **8.00**  ·  2 **1.14**
 - **Doble oportunidad:** 1X **5.50**  ·  12 **1.08**  ·  X2 **1.02**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 1,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.05** · menos **11.00**
     - 2,5: más **1.22** · menos **4.20**
-    - 3,5: más **1.57** · menos **2.25**
-    - 4,5: más **2.25** · menos **1.57**
-    - 5,5: más **3.75** · menos **1.25**
+    - 3,5: más **1.53** · menos **2.38**
+    - 4,5: más **2.20** · menos **1.62**
+    - 5,5: más **3.50** · menos **1.28**
     - 6,5: más **6.50** · menos **1.11**
-    - 7,5: más **13.00** · menos **1.04**
+    - 7,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.14** · menos **5.50**
+    - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.25** · menos **1.33**
-    - 3,5: más **7.00** · menos **1.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.73** · menos **2.00**
-    - 1,5: más **5.00** · menos **1.17**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
 - **Goles del visitante:**
-    - 1,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.12** · menos **6.00**
     - 2,5: más **1.44** · menos **2.62**
     - 3,5: más **2.10** · menos **1.67**
     - 4,5: más **3.50** · menos **1.28**
-    - 5,5: más **7.00** · menos **1.10**
+    - 5,5: más **6.50** · menos **1.11**
     - 6,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **1.95** · menos **1.85**
 - **Córners 1X2:** 1 **6.00**  ·  X **12.00**  ·  2 **1.17**
-- **1X2 descanso:** 1 **11.00**  ·  X **3.60**  ·  2 **1.40**
+- **1X2 descanso:** 1 **10.00**  ·  X **3.60**  ·  2 **1.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.08** · menos **8.00**
     - 1,5: más **1.44** · menos **2.62**
     - 2,5: más **2.25** · menos **1.57**
     - 3,5: más **4.33** · menos **1.20**
     - 4,5: más **10.00** · menos **1.06**
-- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **6.00**  ·  2 **1.07**
-- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.44**
-- **Win Both Halves:** 1 **67.00**  ·  2 **1.91**
-- **Results/Both Teams Score:** Home/Yes **21.00**  ·  Draw/Yes **9.00**  ·  Away/Yes **2.30**  ·  Home/No **29.00**  ·  Draw/No **34.00**  ·  Away/No **2.10**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **2.88**  ·  u/yes 2.5 **17.00**  ·  u/no 2.5 **4.75**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **5.50**  ·  2 **1.07**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.40**
+- **Win Both Halves:** 1 **51.00**  ·  2 **1.91**
+- **Results/Both Teams Score:** Home/Yes **23.00**  ·  Draw/Yes **8.50**  ·  Away/Yes **2.20**  ·  Home/No **34.00**  ·  Draw/No **34.00**  ·  Away/No **2.20**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **3.00**  ·  u/yes 2.5 **17.00**  ·  u/no 2.5 **5.00**
 - **Home Corners Over/Under:**
     - 2,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**

@@ -1,10 +1,10 @@
 # Borac Banja Luka – Riga
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Gradski stadion Banja Luka
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:17_
+_Actualizadas: 16/12 06:56_
 
 - **1X2:** 1 **2.00**  ·  X **3.75**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.25**  ·  X2 **1.80**
@@ -13,7 +13,7 @@ _Actualizadas: 16/12 00:17_
     - 1,5: más **1.18** · menos **4.50**
     - 2,5: más **1.62** · menos **2.25**
     - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.50** · menos **1.18**
+    - 4,5: más **4.33** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**

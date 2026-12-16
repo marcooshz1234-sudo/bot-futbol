@@ -1,10 +1,45 @@
 # Giana Erminio – Arzignano Valchiampo
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Citta di Gorgonzola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 16/12 06:57_
+
+- **1X2:** 1 **4.50**  ·  X **3.30**  ·  2 **1.70**
+- **Doble oportunidad:** 1X **1.95**  ·  12 **1.25**  ·  X2 **1.12**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **2.00** · menos **1.80**
+    - 3,5: más **3.40** · menos **1.30**
+    - 4,5: más **6.00** · menos **1.11**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **9.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.17** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **7.50** · menos **1.07**
+- **1X2 descanso:** 1 **4.75**  ·  X **2.20**  ·  2 **2.25**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **2.62**  ·  2 **1.40**
+- **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.75**
+- **Win Both Halves:** 1 **19.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **9.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.00**  ·  Home/No **8.00**  ·  Draw/No **9.50**  ·  Away/No **2.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.30**
 
 ## Estadísticas de equipo
 | | Giana Erminio (total) | Giana Erminio en casa | Arzignano Valchiampo (total) | Arzignano Valchiampo fuera |

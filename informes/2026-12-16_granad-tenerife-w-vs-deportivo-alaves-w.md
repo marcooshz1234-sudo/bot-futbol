@@ -1,17 +1,17 @@
 # Granad. Tenerife W – Deportivo Alavés W
 **Liga F** · Regular Season - 10 · 16/12/2026 20:00 (hora España) · Estadio Francisco Suarez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:17_
+_Actualizadas: 16/12 06:55_
 
-- **1X2:** 1 **1.80**  ·  X **3.20**  ·  2 **4.10**
-- **Doble oportunidad:** 1X **1.17**  ·  12 **1.28**  ·  X2 **1.83**
+- **1X2:** 1 **1.62**  ·  X **3.40**  ·  2 **5.00**
+- **Doble oportunidad:** 1X **1.11**  ·  12 **1.25**  ·  X2 **2.10**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.85** · menos **1.95**
+    - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
     - 4,5: más **5.50** · menos **1.12**
     - 5,5: más **9.00** · menos **1.04**
@@ -30,22 +30,21 @@ _Actualizadas: 16/12 00:17_
     - 2,5: más **8.00** · menos **1.06**
 - **Córners más/menos:**
     - 8: más **1.88** · menos **1.92**
-    - 8,5: más **1.98** · menos **1.82**
-- **1X2 descanso:** 1 **2.30**  ·  X **2.25**  ·  2 **4.33**
+    - 8,5: más **1.91** · menos **1.80**
+- **1X2 descanso:** 1 **2.20**  ·  X **2.30**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.10** · menos **1.67**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.50**
-- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **5.50**
-- **Win Both Halves:** 1 **5.00**  ·  2 **17.00**
-- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **8.00**  ·  Home/No **3.25**  ·  Draw/No **10.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
-- **Total Corners (1st Half):**
-    - 3,5: más **1.78** · menos **2.02**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **6.00**
+- **Win Both Halves:** 1 **4.50**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **3.60**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.50**  ·  Home/No **2.75**  ·  Draw/No **11.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **Total Corners (1st Half):** Más de 3.5 **1.78**  ·  Menos de 3.5 **2.02**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.10**
 
 ## Estadísticas de equipo
 | | Granad. Tenerife W (total) | Granad. Tenerife W en casa | Deportivo Alavés W (total) | Deportivo Alavés W fuera |

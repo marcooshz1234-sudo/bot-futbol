@@ -1,20 +1,20 @@
 # Liverpool – Bournemouth
 **Carabao Cup** · Quarter-finals · 16/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:17_
+_Actualizadas: 16/12 06:55_
 
 - **1X2:** 1 **1.85**  ·  X **3.90**  ·  2 **3.75**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
-    - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
-    - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.50** · menos **1.18**
-    - 5,5: más **10.00** · menos **1.06**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.38** · menos **1.53**
@@ -25,11 +25,11 @@ _Actualizadas: 16/12 00:17_
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.36** · menos **3.00**
+    - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 10,5: más **1.90** · menos **1.90**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.62**  ·  X **8.50**  ·  2 **2.62**
 - **Tarjetas más/menos:**
     - 3,5: más **1.83** · menos **1.83**
@@ -50,7 +50,7 @@ _Actualizadas: 16/12 00:17_
     - 5,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.02**  ·  Menos de 5 **1.78**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**
 - **Home Team Total Cards:**
     - 1,5: más **1.91** · menos **1.80**
 - **Away Team Total Cards:**
@@ -69,7 +69,7 @@ _Actualizadas: 16/12 00:17_
     - 1,5: más **1.73** · menos **2.00**
 - **Offsides Away Total:**
     - 1,5: más **1.73** · menos **2.00**
-- **Away Player Shots On Target Total:** Bradley Barcola **26.00**  ·  Alvaro Rodriguez **10.00**  ·  Lewis Koumas **9.00**  ·  Konstantinos Tsimikas **81.00**  ·  Luke Chambers **41.00**  ·  Ben Doak **34.00**  ·  Antonio Silva **17.00**  ·  Eli Junior Kroupi **12.00**  ·  Julio Soler **101.00**  ·  Bafode Diakite **17.00**  ·  Daniel Jebbison **12.00**  ·  Adrien Truffert **126.00**  ·  Ronald Araujo **12.00**  ·  Juanlu Sanchez **81.00**  ·  Tyler Adams **81.00**  ·  Veljko Milosavljevic **26.00**  ·  Talla Ndiaye **15.00**  ·  Alexis Mac Allister **23.00**  ·  Cody Gakpo **15.00**  ·  Dominik Szoboszlai **41.00**  ·  Federico Chiesa **15.00**  ·  Joe Gomez **23.00**  ·  Ryan Gravenberch **51.00**  ·  Virgil van Dijk **11.00**  ·  Wataru Endo **29.00**  ·  Adam Smith **151.00**  ·  Alex Scott **67.00**  ·  Justin Kluivert **81.00**  ·  Lewis Cook **101.00**  ·  Marcus Tavernier **23.00**  ·  Milos Kerkez **81.00**  ·  Ryan Christie **67.00**  ·  Alexander Isak **9.00**  ·  Rayan Vitor **26.00**  ·  David Brooks **29.00**  ·  James Hill **15.00**  ·  Evanilson **12.00**  ·  Amine Adli **26.00**  ·  Florian Wirtz **21.00**  ·  Jeremie Frimpong **101.00**  ·  Trey Nyoni **23.00**  ·  James McConnell **29.00**  ·  Victor Munoz **41.00**  ·  Jayden Danns **10.00**  ·  Rio Ngumoha **19.00**  ·  Jeremy Jacquet **17.00**
+- **Away Player Shots On Target Total:** Bradley Barcola **26.00**  ·  Alvaro Rodriguez **9.50**  ·  Lewis Koumas **9.00**  ·  Konstantinos Tsimikas **81.00**  ·  Luke Chambers **41.00**  ·  Ben Doak **34.00**  ·  Antonio Silva **17.00**  ·  Eli Junior Kroupi **12.00**  ·  Julio Soler **101.00**  ·  Bafode Diakite **17.00**  ·  Daniel Jebbison **12.00**  ·  Adrien Truffert **126.00**  ·  Ronald Araujo **12.00**  ·  Juanlu Sanchez **81.00**  ·  Tyler Adams **81.00**  ·  Veljko Milosavljevic **26.00**  ·  Talla Ndiaye **15.00**  ·  Alexis Mac Allister **23.00**  ·  Cody Gakpo **15.00**  ·  Dominik Szoboszlai **41.00**  ·  Federico Chiesa **15.00**  ·  Joe Gomez **23.00**  ·  Ryan Gravenberch **51.00**  ·  Virgil van Dijk **11.00**  ·  Wataru Endo **29.00**  ·  Adam Smith **151.00**  ·  Alex Scott **67.00**  ·  Justin Kluivert **81.00**  ·  Lewis Cook **101.00**  ·  Marcus Tavernier **23.00**  ·  Milos Kerkez **81.00**  ·  Ryan Christie **67.00**  ·  Alexander Isak **9.00**  ·  Rayan Vitor **26.00**  ·  David Brooks **29.00**  ·  James Hill **15.00**  ·  Evanilson **12.00**  ·  Amine Adli **23.00**  ·  Florian Wirtz **21.00**  ·  Jeremie Frimpong **101.00**  ·  Trey Nyoni **23.00**  ·  James McConnell **29.00**  ·  Victor Munoz **41.00**  ·  Jayden Danns **10.00**  ·  Rio Ngumoha **19.00**  ·  Jeremy Jacquet **17.00**
 - **Away Player Shots Total:**
     - 10,5: más **1.91** · menos **1.80**
     - 11,5: más **2.00** · menos **1.73**

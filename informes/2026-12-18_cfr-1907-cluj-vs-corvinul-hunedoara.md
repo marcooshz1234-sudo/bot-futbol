@@ -1,10 +1,10 @@
 # CFR 1907 Cluj – Corvinul Hunedoara
 **Liga I** · Regular Season - 20 · 18/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:18_
+_Actualizadas: 16/12 06:56_
 
 - **1X2:** 1 **2.50**  ·  X **3.10**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
@@ -49,7 +49,7 @@ _Actualizadas: 16/12 00:18_
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
 
 ## Estadísticas de equipo
 | | CFR 1907 Cluj (total) | CFR 1907 Cluj en casa | Corvinul Hunedoara (total) | Corvinul Hunedoara fuera |

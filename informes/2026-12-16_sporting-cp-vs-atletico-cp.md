@@ -1,13 +1,13 @@
 # Sporting CP – Atlético CP
 **Taça de Portugal** · Round of 16 · 16/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:17_
+_Actualizadas: 16/12 06:55_
 
-- **1X2:** 1 **1.10**  ·  X **8.50**  ·  2 **21.00**
-- **Doble oportunidad:** 1X **1.02**  ·  12 **1.08**  ·  X2 **6.00**
+- **1X2:** 1 **1.09**  ·  X **8.50**  ·  2 **23.00**
+- **Doble oportunidad:** 1X **1.01**  ·  12 **1.08**  ·  X2 **7.00**
 - **Ambos marcan:** Sí **2.25**  ·  No **1.57**
 - **Goles más/menos:**
     - 1,5: más **1.10** · menos **7.00**
@@ -31,6 +31,7 @@ _Actualizadas: 16/12 00:17_
     - 0,5: más **2.20** · menos **1.62**
     - 1,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
+    - 10: más **1.85** · menos **1.95**
     - 10,5: más **2.00** · menos **1.73**
     - 11: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **1.36**  ·  X **3.50**  ·  2 **15.00**
@@ -47,7 +48,7 @@ _Actualizadas: 16/12 00:17_
 - **Win Both Halves:** 1 **1.83**  ·  2 **101.00**
 - **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **11.00**  ·  Away/Yes **34.00**  ·  Home/No **1.67**  ·  Draw/No **21.00**  ·  Away/No **29.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **2.50**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **3.60**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.02**  ·  Menos de 5 **1.78**
 
 ## Estadísticas de equipo
 | | Sporting CP (total) | Sporting CP en casa | Atlético CP (total) | Atlético CP fuera |

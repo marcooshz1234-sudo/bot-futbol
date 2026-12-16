@@ -1,16 +1,16 @@
 # Albacete – Mallorca
 **Segunda División** · Regular Season - 19 · 20/12/2026 14:00 (hora España) · Estadio Carlos Belmonte
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:37_
+_Actualizadas: 16/12 06:56_
 
 - **1X2:** 1 **2.40**  ·  X **3.25**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.53**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.08** · menos **1.73**
     - 3,5: más **3.75** · menos **1.25**
