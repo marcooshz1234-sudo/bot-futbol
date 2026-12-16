@@ -49,7 +49,7 @@ LIMITE_THREADS = 500
 CORTO = ((r" hace más de ", " +"), (r" ve más de ", " +"), (r" comete (\d+)\+ faltas", r" \1+ faltas"),
          (r": (\d+)\+ tiros a puerta", r" \1+ a puerta"), (r": (\d+)\+ tiros", r" \1+ tiros"), (r"Borussia ", ""))
 BANDERA = re.compile("(?:[\U0001F1E6-\U0001F1FF]{2}|\U0001F3F4[\U000E0020-\U000E007F]+) ?")
-TEMA_THREADS = None   # 26/10: con etiqueta de apuestas los posts se veían 3-10 veces menos; sin etiqueta
+TEMA_THREADS = "Apuestas deportivas"   # 16/12 tarde (Marcos, Threads norma 10: el tema en cada post). El 26/10 se quitó: con él se veían 3-10 veces menos
 
 THREADS = "https://graph.threads.net/v1.0"
 INSTAGRAM = "https://graph.instagram.com/v21.0"
@@ -230,8 +230,7 @@ def threads(p, token):
     foto = foto_threads(p)
     if (p.get("resultado") or p.get("verde_de") or re.search(r"-(verde|rojo)-auto-", p["id"])) and not p.get("foto_en_threads"):
         foto = None   # 10/11 (Marcos): los verdes y rojos en Threads, solo el texto
-    if foto:
-        datos = {"media_type": "IMAGE", "image_url": foto, "text": t, "access_token": token}
+    foto = None   # 16/12 tarde (Marcos, Threads norma 10: «Threads va solo con texto»): ninguna foto en Threads
     origen = hilo_original(p)
     if origen:   # 12/11 (Marcos): el verde/rojo va como primer comentario del post de la combi, no como post nuevo
         datos["reply_to_id"] = origen

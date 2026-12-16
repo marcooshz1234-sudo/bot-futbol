@@ -14,8 +14,8 @@ class Bloques(unittest.TestCase):
               {"texto": "Malaga más de 2,5 córners", "cuota": 1.62}]
         l = T.bloques([(PT, ps), (PT, ps[:1])])
         self.assertEqual(l[0], "🇪🇸 SEVILLA – MÁLAGA · 21:00")
-        self.assertEqual(l[1], "✅ +1,5 goles en la 2ª parte")
-        self.assertEqual(l[2], "✅ Málaga +2,5 córners")
+        self.assertEqual(l[1], "✅ Más de 1,5 goles en la 2ª parte")   # 16/12 tarde: en español, «más de»
+        self.assertEqual(l[2], "✅ Málaga más de 2,5 córners")
         self.assertEqual(l[3], "")          # línea en blanco entre partidos
         self.assertNotIn("·", l[1])          # una pata por línea
 

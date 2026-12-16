@@ -8,6 +8,7 @@ Con los datos que hay (cuotas de bet365 en resumen_proximos.json): quién gana y
 «ambos reciben tarjeta» solo cuando los dos ven ≥2 amarillas por partido y el total de tarjetas sube de 3,5/4,5
 (cuota estimada, marcada como aprox.). Tiro a puerta no se pone solo (sin alineaciones es un riesgo).
 """
+import re
 import json
 from datetime import datetime, timedelta
 
@@ -113,8 +114,15 @@ def montar(partidos, desde, usadas, mitad=None):
         if libres:
             puntua = lambda o: o[4] - 0.25 * cuenta.get(o[7], 0) + (0.6 if o[7] == "BTTS" and cuenta.get("BTTS", 0) < 3 else 0)
             sel, txt, cu, aprox, _, eq, nombre, etiqueta = max(libres, key=puntua)
+            # 16/12 tarde (Marcos, Threads norma 6): en español y con el partido («🇪🇸 Girona – Betis: ambos marcan»),
+            # nada de «Girona — BTTS», «Win», «Over 2.5», «X2» (eso fue el 15/11)
+            from plantillas import es as _es
+            L_, V_ = limpio(_es(p["local"])), limpio(_es(p["visitante"]))
+            fem_ = " (fem.)" if re.search(r"\s+W$|\(fem", p["local"]) else ""
+            frase_ = re.sub(r"\s+en\s+" + re.escape(f"{L_}–{V_}") + r"$", "", txt)
+            frase_ = frase_[0].lower() + frase_[1:] if frase_ else frase_
             patas.append({"sel": sel, "texto": txt, "cuota": cu, "aprox": aprox, "ini": ini, "etiqueta": etiqueta,
-                          "fila": f"➡️ {bandera(eq)} {nombre} — {etiqueta}"})
+                          "fila": f"➡️ {bandera(eq)} {L_} – {V_}{fem_.upper()}: {frase_}"})
         tot = 1.0
         for x in patas:
             tot *= x["cuota"]

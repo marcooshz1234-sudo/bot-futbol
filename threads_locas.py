@@ -225,8 +225,17 @@ CABECERAS = ((r"TAPADOS", ["🐶", "🕵️", "🫣", "🃏"]), (r"DUELO", ["⚔
 MARCAS = "🏆|🛡️|🛡|⚽|🎯|🔥|🚩|🤝|🦵|🍀"
 
 
+def es_fem(pt):
+    """16/12 tarde (Threads, norma 7): partido femenino."""
+    return "(fem.)" in (pt.get("local") or "") or str(pt.get("local_en", "")).endswith(" W") or "Women" in (pt.get("liga") or "")
+
+
+def sin_fem(n):
+    return re.sub(r"\s*\((?:fem|FEM)\.\)|\s+W$", "", n or "").strip()
+
+
 def _bandera_pt(pt):
-    b = _bandera(pt["local_en"])
+    b = _bandera(sin_fem(pt["local_en"]) if es_fem(pt) else pt["local_en"])
     if b != "⚽":
         return b
     for rx, f in BANDERA_LIGA:
@@ -274,6 +283,8 @@ def vestir(texto, semilla, ticks):
             lineas[i] = "🆚" + l[1:]
             continue
         lineas[i] = (patron_flecha if "➜" in l else patron).sub(cambia, l)
+    # 16/12 tarde (Threads, norma 6): todo en palabras: «2+ tiros» → «2 o más tiros», «marca 2+» → «marca 2 o más»
+    lineas = [re.sub(r"(?<![\d,])(\d+)\+(?=\s|$)", r"\1 o más", l) for l in lineas]
     if not ticks:   # 15/12 (Marcos: «que no ponga ticks verdes en todas»): sin ✅, las patas van con ➡️
         lineas = [("➡️ " + l[2:]) if l.startswith("✅ ") else l for l in lineas]
     return "\n".join(lineas)
@@ -321,26 +332,49 @@ def nombre_corto(eq):
     return eq
 
 
+def nombre_partido(pt):
+    """«🇮🇹 ROMA – REAL MADRID (FEM.)» (16/12 tarde, Threads norma 7: en los femeninos nombre completo, bandera y
+    (FEM.) al final; antes salía «🆚 PARIS – JUVENTUS (FEM.)» o «⭐ Inter (fem.)»)."""
+    if es_fem(pt):
+        try:
+            from combis_dia import nombre_es
+        except Exception:
+            nombre_es = lambda x: x
+        L, V = (sin_fem(nombre_es(sin_fem(pt[k + "_en"]))) or sin_fem(pt[k]) for k in ("local", "visitante"))
+        L, V = (NOMBRE_COMPLETO_FEM.get(x.lower(), x) for x in (L, V))
+        b = _bandera_pt(pt)
+        return f"{b if b != '🆚' else _bandera(V)} {L.upper()} – {V.upper()} (FEM.)"
+    return f"{_bandera_pt(pt)} {nombre_corto(pt['local']).upper()} – {nombre_corto(pt['visitante']).upper()}"
+
+
+NOMBRE_COMPLETO_FEM = {"paris saint germain": "PSG", "paris saint-germain": "PSG", "manchester city": "Manchester City",
+                       "manchester united": "Manchester United", "fk austria wien": "Austria de Viena",
+                       "austria wien": "Austria de Viena", "inter": "Inter", "inter milano": "Inter"}
+
+
 def cabeza(pt, hora=True):
-    t = f"{_bandera_pt(pt)} {nombre_corto(pt['local']).upper()} – {nombre_corto(pt['visitante']).upper()}"
+    t = nombre_partido(pt)
     return f"{t} · {pt['ini'].strftime('%H:%M')}" if hora else t
 
 
 def pata_limpia(pt, p):
-    """La pata sin el partido detrás ni emoji: «+1,5 goles en la 2ª parte», «Málaga +2,5 córners»."""
+    """La pata sin el partido detrás ni emoji: «Más de 1,5 goles en la 2ª parte», «Málaga más de 2,5 córners».
+    16/12 tarde (Threads, norma 6): todo en español («más de», no «+») y sin «(fem.)» (va en la cabeza del partido)."""
     t = _corto(pt, p)
     for a, b in ((pt["local"], nombre_corto(pt["local"])), (pt["visitante"], nombre_corto(pt["visitante"]))):
         t = re.sub(r"\s+(?:del?|en(?: el)?)\s+" + re.escape(pt["local"]) + r"\s*[–-]\s*" + re.escape(pt["visitante"]) + r"\s*$", "", t)
         t = t.replace(a, b)
-    t = re.sub(r"^[^\w+¡¿]+\s*", "", _abreviar(t)).replace("más de ", "+").replace(" más córners", " más córners")
+    t = re.sub(r"^[^\w+¡¿]+\s*", "", _abreviar(t))
+    t = re.sub(r"(?<![\w])\+(\d)", r"más de \1", sin_fem(t)).replace(" (fem.)", "")
     return t[0].upper() + t[1:] if t else t
 
 
-def bloques(grupos, con_cuota=False):
-    """[(pt, [patas])] → líneas: cabeza del partido, ✅ una pata por línea y una línea en blanco entre partidos."""
+def bloques(grupos, con_cuota=False, hora=True):
+    """[(pt, [patas])] → líneas: cabeza del partido, ✅ una pata por línea y una línea en blanco entre partidos.
+    16/12 tarde (Threads, norma 9): las listas de picks (córners, tapados) van sin hora; las combis, con hora."""
     out = []
     for pt, ps in grupos:
-        out.append(cabeza(pt))
+        out.append(cabeza(pt, hora=hora))
         out += [f"✅ {pata_limpia(pt, p)}" + (f" @{coma(p['cuota'])}" if con_cuota else "") for p in ps]
         out.append("")
     return out[:-1]
@@ -356,6 +390,22 @@ def variadas(patas):
     return primero + resto
 
 
+def espaniol(pt):
+    return bool(re.search(r"La Liga|Segunda|Copa del Rey|Primera|Liga F|Spain", pt.get("liga") or "")) \
+        or _bandera(pt.get("local_en", "")) == "🇪🇸" or _bandera(pt.get("visitante_en", "")) == "🇪🇸"
+
+
+def fresco(pt, usados):
+    """El partido aún no ha salido en ningún post de Threads hoy."""
+    return not any(k[0] == pt["fid"] and v for k, v in usados.items())
+
+
+def extra_partido(pt, usados):
+    """16/12 tarde (Threads, norma 4): los huecos se rellenan con combis nuevas de partidos que aún no han salido,
+    sobre todo de equipos españoles."""
+    return (0.06 if fresco(pt, usados) else 0) + (0.04 if espaniol(pt) else 0)
+
+
 def combi_cuota(partidos, objetivo, semilla, usados):
     """Combi que se acerca a la cuota objetivo con las patas más probables (como mucho 2 por partido, de
     familias distintas), variando cuáles según la semilla para que no salgan siempre las mismas."""
@@ -369,7 +419,8 @@ def combi_cuota(partidos, objetivo, semilla, usados):
             if usados.get((pt["fid"], p["mercado"], p["opcion"]), 0) >= MAX_USOS:
                 continue
             ruido = ((rnd >> ((i * 7 + j) % 60)) & 7) / 100   # un poco de variedad
-            cand.append((p["prob"] - ruido - 0.04 * usados.get((pt["fid"], p["mercado"], p["opcion"]), 0), pt, p))
+            cand.append((p["prob"] - ruido - 0.04 * usados.get((pt["fid"], p["mercado"], p["opcion"]), 0)
+                         + extra_partido(pt, usados), pt, p))
     cand.sort(key=lambda x: -x[0])
     sel, por_partido, fams, cuota = [], {}, {}, 1.0
     for _, pt, p in cand:
@@ -394,7 +445,9 @@ def combi_cuota(partidos, objetivo, semilla, usados):
 
 
 MAX_CARACTERES = 490   # Threads no deja más de 500
-MAX_USOS = 3           # 18/11: en Threads (contenido constante) un pick hasta en 3 posts; los demás posts no cuentan
+MAX_USOS = 2           # 16/12 tarde (Threads, norma 3): una selección en 2 posts al día como mucho, contando TODOS
+                       # los de Threads (también los que se rehacen cada hora). Antes 3 y los rellenos no contaban
+MAX_LISTA = {"corners": 2}   # 16/12 tarde (norma 5): «CÓRNERS DEL DÍA» como mucho 2 veces al día (salía 5)
 
 
 def cuota_bet(sel):
@@ -599,7 +652,7 @@ def lista(partidos, clave, titulo, mercados, usados):
         return None
     filas = filas[:10]
     while True:
-        lineas = [titulo, ""] + bloques([(pt, [p]) for pt, p in filas], con_cuota=True)   # 07/12: en bloques
+        lineas = [titulo, ""] + bloques([(pt, [p]) for pt, p in filas], con_cuota=True, hora=False)   # 07/12: en bloques
         lineas += ["", "👇 ¿Con cuál os quedáis? 👇"]
         if len("\n".join(lineas)) <= MAX_CARACTERES or len(filas) <= 3:
             break
@@ -697,8 +750,9 @@ def duelo_tiros(partidos, semilla, usados):
             continue
         sel = [(pt, _pata(pt, m, o, c, f"{nom}: {n}+ tiros", "jugador")) for m, (o, c, nom, n, _f) in lados]
         cuota = cuota_bet(sel)
-        lineas = ["⚔️ EL DUELO DE TIROS ⚔️", "", f"⭐ {pt['local']} vs {pt['visitante']} · {pt['ini'].strftime('%H:%M')}", ""]
-        lineas += [f"🎯 {p['texto']} ({eq})" for (_, p), eq in zip(sel, (pt["local"], pt["visitante"]))]
+        lineas = ["⚔️ EL DUELO DE TIROS ⚔️", "", (cabeza(pt) if es_fem(pt) else   # 16/12 tarde: femenino, norma 7
+                                                  f"⭐ {pt['local']} vs {pt['visitante']} · {pt['ini'].strftime('%H:%M')}"), ""]
+        lineas += [f"🎯 {p['texto']} ({sin_fem(eq)})" for (_, p), eq in zip(sel, (pt["local"], pt["visitante"]))]
         lineas += ["", f"🎯 CUOTA {coma(cuota)} aprox. 💎 · 10€ → {coma(cuota * 10)}€", "", "👇 ¿Quién dispara más? 👇"]
         return sel, cuota, "\n".join(lineas)
     return None
@@ -764,7 +818,7 @@ def tapados(partidos, semilla, usados):
         return None
     cuota = cuota_bet(filas)
     lineas = ["🐶 LA DE LOS TAPADOS 🐶", "", "Hoy vamos con los que nadie ve 👀", ""]
-    lineas += bloques([(pt, [p]) for pt, p in filas], con_cuota=True)   # 07/12: en bloques
+    lineas += bloques([(pt, [p]) for pt, p in filas], con_cuota=True, hora=False)   # 07/12: en bloques (16/12: sin hora)
     lineas += ["", f"💰 CUOTA {coma(cuota)} · 10€ → {coma(cuota * 10)}€", "", "🤫 Si sale esta, nos retiramos 🤫"]
     return filas, cuota, "\n".join(lineas)
 
@@ -833,9 +887,10 @@ def escudos(pt, usados):
     if len(sel) < lo:
         return None
     cuota = cuota_bet(sel)
-    lineas = [f"🔥 COMBI {pt['local'].upper()} – {pt['visitante'].upper()} 🔥", "",
-              f"⭐ {pt['local']} vs {pt['visitante']} · {pt['ini'].strftime('%H:%M')}", ""]
-    lineas += [_abreviar(_linea(pt, p)) for _, p in sel]
+    lineas = [(f"🔥 COMBI {nombre_partido(pt).split(' ', 1)[1]} 🔥" if es_fem(pt) else
+               f"🔥 COMBI {pt['local'].upper()} – {pt['visitante'].upper()} 🔥"), "",
+              cabeza(pt) if es_fem(pt) else f"⭐ {pt['local']} vs {pt['visitante']} · {pt['ini'].strftime('%H:%M')}", ""]
+    lineas += [_abreviar(_linea(pt, p)).replace(" (fem.)", "") for _, p in sel]
     lineas += ["", f"🎯 CUOTA {coma(cuota)} aprox. 💎 10€ → {coma(cuota * 10)}€", "🍀 ¿LA PINTAMOS DE VERDE? 👀💚"]
     return sel, cuota, "\n".join(lineas)
 
@@ -896,26 +951,68 @@ def _bandera_max(pt):
     return "⭐" if b == "🆚" and re.search(r"Champions|Europa|Conference", pt.get("liga") or "") else b
 
 
+def frase_max(pt, p):
+    """16/12 tarde (Threads, norma 6): el pick en español y con su equipo: «gana el Feyenoord», «Depor o empate»,
+    «ambos marcan», «más de 2,5 goles», «McTominay: 3 o más tiros». None si el mercado no encaja."""
+    r = fila_max(pt, p)
+    if not r:
+        return None
+    suj, k = r
+    suj = sin_fem(suj)
+    el = lambda e: e if e in _paises_es() else f"el {e}"
+    n = (re.search(r"(\d+(?:\.\d)?)", p["opcion"]) or [None, ""])[1].replace(".", ",")
+    if k == "GANA":
+        return f"gana {el(suj)}"
+    if k == "GANA O EMPATA":
+        return f"{suj} o empate"
+    if k == "MARCA":
+        return f"marca {el(suj)}"
+    if k == "MARCA EN LAS 2 PARTES":
+        return f"{el(suj)} marca en las 2 partes"
+    if k == "GANA LAS 2 PARTES":
+        return f"{el(suj)} gana las 2 partes"
+    if k == "AMBOS MARCAN":
+        return "ambos marcan"
+    if k.endswith("tiros"):
+        return f"{suj}, {k.split('+')[0]} o más tiros"
+    if k.endswith("goles"):
+        return f"más de {n} goles" if "–" in suj else f"{el(suj)} marca más de {n}"
+    if k.endswith("córners"):
+        return f"más de {n} córners" if "–" in suj else f"más de {n} córners del {suj}"
+    return None
+
+
+def _paises_es():
+    try:
+        from nombres import PAISES
+        return set(PAISES)
+    except Exception:
+        return set()
+
+
 def picks_max(partidos, semilla, usados):
+    """«🔥 PICKS DE COMBILOCAS | DÍA» (15/12). 16/12 tarde (Threads, normas 6-8): «✅1., ✅2.…» ordenados por hora del
+    partido y sin horas, cada uno con su partido («🇳🇱 FEYENOORD – HERACLES: gana el Feyenoord»)."""
     filas = []
     for pt in sorted(partidos, key=lambda x: x["ini"]):
         for p in sorted(pt["patas"], key=lambda q: -q["prob"]):
-            if p["prob"] >= 0.55 and libre(pt["fid"], p["mercado"], p["opcion"], usados) and fila_max(pt, p):
+            if p["prob"] >= 0.55 and libre(pt["fid"], p["mercado"], p["opcion"], usados) and frase_max(pt, p):
                 filas.append((pt, p))
                 break
     if len(filas) < 5:
         return None
     dia = DIAS_ES[filas[0][0]["ini"].weekday()]
-    filas = filas[:15]
+    filas = filas[:12]
     while True:
         lineas = [f"🔥 PICKS DE COMBILOCAS | {dia} ⚽", ""]
-        for pt, p in filas:
-            s, k = fila_max(pt, p)
-            lineas.append(f"➡️ {_bandera_max(pt)} {_fem(pt, s) if 'tiros' not in k else s} — {k}")
+        for i, (pt, p) in enumerate(filas, 1):
+            lineas.append(f"✅{i}. {nombre_partido(pt)}: {frase_max(pt, p)}")
         texto = "\n".join(lineas)
         if len(texto) <= MAX_CARACTERES or len(filas) <= 5:
             break
         filas = filas[:-1]
+    if len(texto) > MAX_CARACTERES:
+        return None
     return filas, cuota_bet(filas), texto
 
 ESPECIALES = {"picks": picks_max, "ganaambos": gana_y_ambos, "duelo": duelo_tiros, "empates": empates, "hora": misma_hora,
@@ -948,14 +1045,19 @@ def choca_con(sel, usados):
     return False
 
 
-def plan(dia, desde=None, ya_horas=(), usados_previos=None, con_escudos=None, horas=None, max_escudos=None):
+def plan(dia, desde=None, ya_horas=(), usados_previos=None, con_escudos=None, horas=None, max_escudos=None,
+         veces_previas=None, firmas_previas=None, textos_previos=None, choque_previos=None):
     """[(hora, tipo, texto, sel)] del día. ya_horas: horas que ya tienen post en Threads (no se pisan).
     16/11: horas = huecos concretos (p. ej. la noche de antes con los partidos de «dia»); max_escudos = tope de escudos."""
     from bot import MADRID
     desde = desde or datetime.now(MADRID)
     todos = partidos_del_dia(dia)
     out, usados, i_lista, n = [], dict(usados_previos or {}), 0, 0
-    veces, ultimo, firmas = {}, None, set()
+    # 16/12 tarde (normas 2, 3 y 5): lo que ya va hoy en Threads cuenta (los rellenos de cada hora se hacían «de cero»)
+    veces, ultimo, firmas = dict(veces_previas or {}), None, set(firmas_previas or ())
+    textos = set(textos_previos or ())
+    # el choque (gana X / X o empate…) se mira como antes: con lo que no es loca y con lo de este mismo plan
+    choque = dict(choque_previos if choque_previos is not None else usados)
     lleno = dia_lleno(todos)
     max_esc = ESCUDOS_DIA_LLENO if lleno else ESCUDOS_DIA[1]
     if max_escudos is not None:
@@ -974,12 +1076,13 @@ def plan(dia, desde=None, ya_horas=(), usados_previos=None, con_escudos=None, ho
         objetivo = pt["ini"] - timedelta(hours=HORAS_ANTES)
         h = min(cand, key=lambda x: abs((x - objetivo).total_seconds()))
         r = escudos(pt, usados)
-        if not r or choca_con(r[0], usados):
+        if not r or choca_con(r[0], choque):
             continue
         sel, cuota, texto = r
         for _, p in sel:
             k = (pt["fid"], p["mercado"], p["opcion"])
             usados[k] = usados.get(k, 0) + 1
+            choque[k] = choque.get(k, 0) + 1
         out.append((h, "escudos", texto, [f"{pt['fid']}|{p['mercado']}|{p['opcion']}" for _, p in sel],
                     [p["cuota"] for _, p in sel]))
         escudos_de[h] = tarjeta(pt)
@@ -1007,17 +1110,30 @@ def plan(dia, desde=None, ya_horas=(), usados_previos=None, con_escudos=None, ho
             else:
                 for j in range(len(LISTAS)):
                     clave, titulo, mercados = LISTAS[(i_lista + j) % len(LISTAS)]
+                    if veces.get(f"lista-{clave}", 0) >= MAX_LISTA.get(clave, 99):
+                        continue
                     r = lista(vivos, clave, titulo, mercados, usados)
                     if r:
                         i_lista += j + 1
                         hecho = (f"lista-{clave}", r[2], r[0])
                         break
-            if hecho and choca_con(hecho[2], usados):   # 16/11: si choca, se prueba el tipo siguiente
+            if hecho and choca_con(hecho[2], choque):   # 16/11: si choca, se prueba el tipo siguiente
                 print("No sale", h.strftime("%H:%M"), hecho[0], "→ choca con otro post de hoy")
                 hecho = None
             if hecho:
                 n += k + 1
                 break
+        if not hecho:   # 16/12 tarde (normas 1 y 4): no se publica menos: combi nueva con partidos que aún no han salido
+            frescos = [pt for pt in vivos if fresco(pt, usados)]
+            for grupo, obj in ((frescos, 50), (frescos, 100), (vivos, 50), (vivos, 100)):   # primero los que no han salido
+                r = combi_cuota(grupo, obj, semilla + "fresca", usados) if len(grupo) >= 2 else None
+                if r:
+                    sel_, _, texto_ = combi_que_quepa(obj, r[0], semilla + "fresca")
+                    hecho = (f"x{obj}", texto_, sel_)
+                    if choca_con(sel_, choque):
+                        hecho = None
+                        continue
+                    break
         if not hecho:
             continue
         tipo, texto, sel = hecho
@@ -1040,45 +1156,89 @@ def plan(dia, desde=None, ya_horas=(), usados_previos=None, con_escudos=None, ho
             print("No sale", h.strftime("%H:%M"), tipo, "→ más de 500 caracteres")
             continue
         firma = frozenset((pt["fid"], p["mercado"], p["opcion"]) for pt, p in sel)
-        if firma in firmas:
-            continue   # el mismo post otra vez, no
+        if firma in firmas or re.sub(r"\s+", " ", texto) in textos:
+            continue   # el mismo post otra vez, no (16/12 tarde: tampoco con uno de antes del mismo día)
         firmas.add(firma)
+        textos.add(re.sub(r"\s+", " ", texto))
         if any(usados.get((pt["fid"], p["mercado"], p["opcion"]), 0) >= MAX_USOS for pt, p in sel):
             print("No sale", h.strftime("%H:%M"), tipo, "→ un pick ya va en 2 posts")
             continue
         for pt, p in sel:
             k = (pt["fid"], p["mercado"], p["opcion"])
             usados[k] = usados.get(k, 0) + 1
+            choque[k] = choque.get(k, 0) + 1
         veces[base_tipo] = veces.get(base_tipo, 0) + 1
+        if tipo.startswith("lista-"):
+            veces[tipo] = veces.get(tipo, 0) + 1
         ultimo = base_tipo
         out.append((h, tipo, texto, [f"{pt['fid']}|{p['mercado']}|{p['opcion']}" for pt, p in sel],
                     [p["cuota"] for _, p in sel]))
     out = sorted(out, key=lambda x: x[0])
-    vestidos = []
+    vestidos, previo = [], None
     for i, (h, tipo, texto, sels, cuotas) in enumerate(out):
         nuevo = vestir(texto, f"{dia}{h.isoformat()}", ticks=(i % 2 == 0))   # ✅ un post sí y otro no
+        for extra in "abcdef":   # 16/12 tarde (Threads, norma 11): nunca el mismo emoji de cabecera dos posts seguidos
+            if previo is None or nuevo.split(" ", 1)[0] != previo:
+                break
+            nuevo = vestir(texto, f"{dia}{h.isoformat()}{extra}", ticks=(i % 2 == 0))
+        previo = nuevo.split(" ", 1)[0]
         if len(nuevo) > MAX_CARACTERES:
             nuevo = vestir(texto, f"{dia}{h.isoformat()}", ticks=False)
         vestidos.append((h, tipo, nuevo if len(nuevo) <= MAX_CARACTERES else texto, sels, cuotas))
     return vestidos
 
 
-def previos_de(dia):
-    """Picks que ya van en los posts de «dia» (no locas, salvo las de la noche de antes) y partidos con escudos."""
+def previos_de(dia, sin_locas=False, sin_locas_del_dia=False):
+    """Picks que ya van en los posts de Threads de «dia» y partidos con escudos.
+    16/12 tarde (Threads, normas 2, 3 y 5): cuentan TODOS los de Threads de ese día, también las locas que ya hay (los
+    rellenos de cada hora no las contaban: la misma selección salía en 5 posts y «CÓRNERS DEL DÍA» 5 veces).
+    sin_locas (rehacer): las locas que aún no han salido no cuentan (se van a quitar)."""
     previos, con_esc = {}, set()
+    cancelados = set((leer(PUB / "control.json", {}) or {}).get("cancelados") or [])
     for f in ("auto.json", "cola.json"):
         for p in leer(PUB / f, []) or []:
             if p.get("solo_en") and "threads" not in p["solo_en"]:
                 continue   # 19/11 (Marcos): lo de Telegram puede chocar con Threads; solo cuenta lo de la misma red
-            if p["id"].startswith(dia) and ("-loca-th-" not in p["id"] or "-loca-th-noche-" in p["id"]) and not p.get("verde_de") \
-                    and not re.search(r"verde|rojo|balance|resumen|ganadores", p["id"]):
-                for s_ in set(p.get("sel") or []):
-                    f_, m_, o_ = (str(s_).split("|") + ["", ""])[:3]
-                    if f_.isdigit():
-                        previos[(int(f_), m_, o_)] = previos.get((int(f_), m_, o_), 0) + 1
-                        if "combi-partido" in p["id"] or p["id"].endswith("-escudos"):   # ese partido ya tiene escudos
-                            con_esc.add(int(f_))
+            if p["id"] in cancelados or not p["id"].startswith(dia) or p.get("verde_de") \
+                    or re.search(r"verde|rojo|balance|resumen|ganadores", p["id"]):
+                continue
+            if sin_locas and _loca_del_dia(p) and not any((p.get("redes") or {}).values()):
+                continue
+            if sin_locas_del_dia and _loca_del_dia(p):
+                continue
+            for s_ in set(p.get("sel") or []):
+                f_, m_, o_ = (str(s_).split("|") + ["", ""])[:3]
+                if f_.isdigit():
+                    previos[(int(f_), m_, o_)] = previos.get((int(f_), m_, o_), 0) + 1
+                    if "combi-partido" in p["id"] or p["id"].endswith("-escudos"):   # ese partido ya tiene escudos
+                        con_esc.add(int(f_))
     return previos, con_esc
+
+
+def _loca_del_dia(p):
+    return "-loca-th-" in p.get("id", "") and "-loca-th-noche-" not in p.get("id", "")
+
+
+def ya_hoy(dia, sin_locas=False):
+    """(veces por tipo, firmas, textos) de las locas que ya hay ese día en Threads (para no repetir ni pasar topes)."""
+    cancelados = set((leer(PUB / "control.json", {}) or {}).get("cancelados") or [])
+    veces, firmas, textos = {}, set(), set()
+    for f in ("auto.json", "cola.json"):
+        for p in leer(PUB / f, []) or []:
+            if not p["id"].startswith(dia) or "-loca-th-" not in p["id"] or p["id"] in cancelados:
+                continue
+            if sin_locas and _loca_del_dia(p) and not any((p.get("redes") or {}).values()):
+                continue
+            m = re.search(r"-loca-th-(?:noche-)?\d{4}-(.+)$", p["id"])
+            t = m.group(1) if m else ""
+            base = "lista" if t.startswith("lista") else t
+            veces[base] = veces.get(base, 0) + 1
+            if t.startswith("lista-"):
+                veces[t] = veces.get(t, 0) + 1
+            fs = [str(x).split("|") for x in p.get("sel") or []]
+            firmas.add(frozenset((int(a[0]), a[1], a[2]) for a in fs if len(a) >= 3 and a[0].isdigit()))
+            textos.add(re.sub(r"\s+", " ", p.get("texto") or ""))
+    return veces, firmas, textos
 
 
 NOCHE = {"desde": (21, 0), "hasta": (23, 30), "escudos": 1}   # 16/11 (Marcos): por la noche, lo de mañana
@@ -1115,9 +1275,11 @@ def posts_noche(hoy, ahora=None):
                     and not re.search(r"verde|rojo|balance|resumen", p["id"]) and not solo_telegram(p):
                 ya.append(datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID))
     previos, con_esc = previos_de(manana)
+    veces_, firmas_, textos_ = ya_hoy(manana)
     salida = []
     for i, (h, tipo, texto, sel, cuotas) in enumerate(plan(manana, ahora, ya, previos, con_esc, horas=horas,
-                                                            max_escudos=NOCHE["escudos"])):
+                                                            max_escudos=NOCHE["escudos"], veces_previas=veces_,
+                                                            firmas_previas=firmas_, textos_previos=textos_)):
         for a, b in MANANA:
             texto = texto.replace(a, b)
         p = {"id": f"{manana}-loca-th-noche-{h.strftime('%H%M')}-{tipo}", "fecha": h.strftime("%Y-%m-%dT%H:%M"),
@@ -1146,9 +1308,13 @@ def posts(dia, desde=None, sin_locas=False):
                     and not re.search(r"verde|rojo|balance|resumen", p["id"]) and not solo_telegram(p):
                 from bot import MADRID
                 ya.append(datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID))
-    previos, con_esc = previos_de(dia)
+    previos, con_esc = previos_de(dia, sin_locas=sin_locas)
+    veces_, firmas_, textos_ = ya_hoy(dia, sin_locas=sin_locas)
+    choque_, _ = previos_de(dia, sin_locas=sin_locas, sin_locas_del_dia=True)
     salida = []
-    for i, (h, tipo, texto, sel, cuotas) in enumerate(plan(dia, desde, ya, previos, con_esc)):
+    for i, (h, tipo, texto, sel, cuotas) in enumerate(plan(dia, desde, ya, previos, con_esc, veces_previas=veces_,
+                                                            firmas_previas=firmas_, textos_previos=textos_,
+                                                            choque_previos=choque_)):
         if tipo == "escudos":
             salida.append({"id": f"{dia}-loca-th-{h.strftime('%H%M')}-escudos", "fecha": h.strftime("%Y-%m-%dT%H:%M"),
                            "texto": texto, "sel": sel, "cuotas": cuotas, "solo_redes": True, "origen": "threads_locas",

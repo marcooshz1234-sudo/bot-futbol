@@ -12,6 +12,7 @@ el día anterior. Si sale verde, sube un escalón; si falla, se reinicia con 20 
 """
 
 import json
+import re
 import math
 from datetime import datetime, timedelta
 
@@ -329,6 +330,22 @@ def pata_alta(act):
     return any(float(p.get("cuota") or 0) > CUOTA_MAXIMA_PATA for p in act.get("picks") or [])
 
 
+def rechazada(dia, control=None):
+    """16/12 tarde (Marcos: «Si rechazo una con ❌, no se prepara otra en su lugar»): ¿Marcos ha dado ❌ (control.json
+    «cancelados») a alguna escalera de ese día (la del bot o una repuesta -escalera-rN)?"""
+    if control is None:
+        control = leer(DATOS.parent / "publicaciones" / "control.json", {}) or {}
+    return any(re.match(rf"^{re.escape(dia)}-escalera(-r\d*)?$", str(x)) for x in control.get("cancelados") or [])
+
+
+def publicada(dia):
+    env = leer(DATOS.parent / "publicaciones" / "enviados.json", {}) or {}
+    cola = leer(DATOS.parent / "publicaciones" / "cola.json", []) or []
+    if (env.get(f"{dia}-escalera") or {}).get("mensaje_id"):
+        return True
+    return any(re.match(rf"^{re.escape(dia)}-escalera(-r\d*)?$", p.get("id", "")) and p.get("mensaje_id") for p in cola)
+
+
 def main():
     picks = leer(DATOS / "picks.json")
     estado = leer(ESTADO) or {"escalon": 1, "stake": INICIAL, "historial": [], "actual": None}
@@ -336,6 +353,13 @@ def main():
 
     # 1) corregir el escalón en juego
     act = estado.get("actual")
+    if act and rechazada(act["dia"]) and not publicada(act["dia"]):
+        # 16/12 tarde: Marcos la rechazó con ❌ y no salió: no cuenta (ni verde ni roja), el escalón sigue igual y ese
+        # día no se prepara otra (se apunta en «rechazadas», fuera del historial del reto)
+        estado.setdefault("rechazadas", []).append(act["dia"])
+        estado["actual"] = None
+        print(f"Escalera del {act['dia']}: rechazada por Marcos, no se prepara otra")
+        act = None
     if act:
         res = [resultado(p) for p in act["picks"]]
         ultimo = max(datetime.fromisoformat(p["fecha"][:16]) for p in act["picks"]).replace(tzinfo=MADRID)
@@ -372,7 +396,8 @@ def main():
         for dia in sorted(set(picks["dias"]) | dias_con_partidos()):   # 08/11: también días sin picks (parón)
             if dia < max(hoy, DESDE):
                 continue
-            ya = any(h["dia"] == dia for h in estado["historial"])
+            ya = any(h["dia"] == dia for h in estado["historial"]) or dia in (estado.get("rechazadas") or []) \
+                or (dia == hoy and rechazada(dia))
             if ya:
                 continue
             elegido = elegir(picks["dias"].get(dia) or {"picks": [], "mejores_por_partido": []}, fecha=dia)

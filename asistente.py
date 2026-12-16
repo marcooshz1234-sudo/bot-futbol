@@ -300,9 +300,12 @@ class Asistente:
         c = self.control()
         nuevos = False
         for p in self.programados():
+            import visto as V
             if (not p.get("requiere_ok") or p.get("enviado") or p.get("mensaje_id") or p.get("caducada")
-                    or p["id"] in c["avisados"] or p["id"] in c["cancelados"]):
+                    or V.clave_aviso(p) in c["avisados"] or p["id"] in c["cancelados"]):
                 continue
+            if V.necesita_visto(p) and not V.ya_enseniado(p):
+                continue   # 16/12 tarde: espera a que publicar_telegram prepare su vista previa (texto y foto finales)
             import privado   # 18/11 (Marcos): solo lo de Telegram (los verdes de Threads con dudas no se mandan)
             if privado.solo_telegram() and not privado.es_tg(p):
                 continue
@@ -314,17 +317,20 @@ class Asistente:
                 "💚 ¡VERDE! Revísalo: solo sale cuando le des a Publicar.\n\n" if p.get("verde_de") or "verde" in p["id"]
                 else "⏸️ Post en espera: solo sale cuando le des a Publicar.\n\n")   # 11/11: cuotazas
             chat, etq = self.destino("operaciones")   # 16/12: todo lo de requiere_ok, a Operaciones
-            aviso = etq + cab + c["textos"].get(p["id"], p["texto"])
-            foto = (RAIZ / p["foto"]) if isinstance(p.get("foto"), str) else None
+            cuerpo_ = p.get("texto_aviso") or c["textos"].get(p["id"], p["texto"])   # 16/12 tarde: tal cual saldrá
+            aviso = etq + cab + cuerpo_
+            foto = (RAIZ / p["foto"]) if isinstance(p.get("foto"), str) else \
+                (RAIZ / p["foto_aviso"]) if isinstance(p.get("foto_aviso"), str) else None
             if foto and foto.exists() and len(aviso) <= 1024:
                 api(self.t, "sendPhoto", {"chat_id": chat, "caption": aviso, "reply_markup": json.dumps(
                     {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in fila] for fila in botones]})},
                     archivo=foto)
             else:
                 if foto and foto.exists():
-                    api(self.t, "sendPhoto", {"chat_id": chat, "caption": etq + "💚 Imagen del verde"}, archivo=foto)
-                self.enviar(cab + c["textos"].get(p["id"], p["texto"]), botones, tipo="operaciones")
-            c["avisados"].append(p["id"])
+                    api(self.t, "sendPhoto", {"chat_id": chat, "caption": etq + ("📸 Foto del post" if p.get("foto_aviso") else "💚 Imagen del verde")},
+                        archivo=foto)
+                self.enviar(cab + cuerpo_, botones, tipo="operaciones")
+            c["avisados"].append(V.clave_aviso(p))
             nuevos = True
         if nuevos:
             c["avisados"] = c["avisados"][-200:]
@@ -340,8 +346,10 @@ class Asistente:
         ahora = datetime.now(MADRID)
         cambios = False
         # 03/11 (Marcos: «el bot no para de mandarme mensajes»): si salen varios a la vez, UN solo mensaje con todos
+        import visto as V   # 16/12 tarde: picks/escalera/copias van con su vista previa y ✅ (avisar_verdes)
         juntos = [p for p in self.programados()
-                  if not (p.get("enviado") or p.get("caducada") or p["id"] in c["avisados"] or p["id"] in c["cancelados"])
+                  if not (p.get("enviado") or p.get("caducada") or p["id"] in c["avisados"] or p["id"] in c["cancelados"]
+                          or V.necesita_visto(p))
                   and timedelta(0) < datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) - ahora <= AVISO_ANTES]
         if len(juntos) >= 2:
             partes, botones = [], []
@@ -368,7 +376,8 @@ class Asistente:
             guardar("avisos enviados")
             return
         for p in self.programados():
-            if p.get("enviado") or p.get("caducada") or p["id"] in c["avisados"] or p["id"] in c["cancelados"]:
+            if p.get("enviado") or p.get("caducada") or p["id"] in c["avisados"] or p["id"] in c["cancelados"] \
+                    or V.necesita_visto(p):
                 continue
             cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)
             if timedelta(0) < cuando - ahora <= AVISO_ANTES:
@@ -549,17 +558,23 @@ class Asistente:
             pid = (c.get("por_aprobar") or {}).get(resto[0])
             if not pid:
                 return self.enviar("⚠️ No encuentro ese verde. Dímelo y lo miro.")
+            p_ = next((x for x in self.programados() if x["id"] == pid), {})
+            import visto as V
             if accion == "apno":
                 c["cancelados"].append(pid)
                 escribir(CONTROL, c)
-                guardar(f"verde no sale {pid}")
-                return self.enviar("❌ Vale, ese verde no sale.")
-            p_ = next((x for x in self.programados() if x["id"] == pid), {})
+                guardar(f"no sale {pid}")
+                # 16/12 tarde (Marcos: «si rechazo una con ❌, no se prepara otra en su lugar»)
+                return self.enviar("❌ Vale, no sale (y no se prepara otro en su lugar)." if V.necesita_visto(p_)
+                                   else "❌ Vale, ese verde no sale.")
             if p_.get("pide_cuota") and pid not in (c.get("cuota_dada") or {}):   # 12/11: combi de un partido sin cuota real
                 return self.enviar("🧮 Antes de publicarla, mándame la cuota de bet365 «Crear apuesta» (solo la cifra, p. ej. 1,60).")
             c.setdefault("aprobados", {})[pid] = datetime.now(MADRID).strftime("%Y-%m-%dT%H:%M")
             escribir(CONTROL, c)
-            guardar(f"verde aprobado {pid}")
+            guardar(f"aprobado {pid}")
+            if V.necesita_visto(p_):   # 16/12 tarde: el pick aprobado sale a su hora, no al momento
+                h_ = max(str(p_.get("fecha", ""))[11:16], datetime.now(MADRID).strftime("%H:%M"))
+                return self.enviar(f"✅ Aprobado: sale a las {h_} (antes se vuelve a mirar la cuota en bet365).")
             return self.enviar("✅ Sale ahora en el canal y en las redes.")
         if accion == "capt" and self.borrador and self.borrador.get("foto"):
             return self.elegir_post_captura()

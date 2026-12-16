@@ -50,11 +50,12 @@ class Destinos(unittest.TestCase):
 
 
 class OkAutomatico(unittest.TestCase):
-    def test_escalera_sale_sola_a_las_1030(self):
+    def test_escalera_ya_no_sale_sola(self):
+        # 16/12 tarde (Marcos: «la escalera no sale sola: ni la tuya de las 10:30 si no contesto»)
         import publicar_telegram as PT
         p = {"id": "2026-12-17-escalera", "fecha": "2026-12-17T11:00", "requiere_ok": True, "ok_auto": "10:30"}
         self.assertIsNone(PT.ok_automatico(p, t("10:29")))
-        self.assertEqual(PT.ok_automatico(p, t("10:31")), "2026-12-17T10:30")
+        self.assertIsNone(PT.ok_automatico(p, t("10:31")))
         self.assertIsNone(PT.ok_automatico({"fecha": "2026-12-17T11:00", "requiere_ok": True}, t("12:00")))
 
 
@@ -96,7 +97,7 @@ class ProponerEscalera(unittest.TestCase):
             p = PE.proponer("2026-12-17", 999, "Goals Over/Under", "Over 2.5", 1.95, "Más de 2,5 goles", "datos", "21:00")
         self.assertEqual(p["id"], "2026-12-17-escalera")
         self.assertTrue(p["requiere_ok"])
-        self.assertEqual(p["ok_auto"], "10:30")
+        self.assertNotIn("ok_auto", p)   # 16/12 tarde: nunca sale sola
         self.assertIn("28,00€ → 54,60€", p["texto"])
         est = json.loads(self.est.read_text(encoding="utf-8"))
         self.assertTrue(est["actual"]["manual"])
@@ -211,7 +212,8 @@ class SelectorV2(unittest.TestCase):
         r = subprocess.run(["grep", "-rl", "selector_v2", "--include=*.py", "."], capture_output=True, text=True,
                            cwd=Path(__file__).resolve().parents[1])
         usan = {x.strip("./") for x in r.stdout.split() if "tests/" not in x}
-        self.assertTrue(usan <= {"selector_v2.py", "tabla_manana.py"}, usan)
+        # 16/12 tarde: selector_v2_paralelo solo lo apunta (una semana en paralelo, sin publicar)
+        self.assertTrue(usan <= {"selector_v2.py", "tabla_manana.py", "selector_v2_paralelo.py"}, usan)
 
 
 if __name__ == "__main__":

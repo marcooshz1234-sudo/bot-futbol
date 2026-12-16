@@ -73,8 +73,9 @@ class MinimoDiario(unittest.TestCase):
         plan = SP.plan_dia("2026-12-14", posts)
         self.assertEqual(plan["2026-12-14-pick-seguro-1"][0], "sale")
         self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "no")      # 21:42: ya hay 2 de goles
-        self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "menor")
-        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "menor")
+        # 16/12 tarde (Marcos: «no se rellena con picks flojos»): los que no pasan, no salen
+        self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "no")
+        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "no")
         self.assertEqual(plan["2026-12-14-pick-seguro-5"][0], "sale")    # 21:42: ambos marcan sí vuelve
 
     def test_los_manuales_cuentan(self):
@@ -87,7 +88,8 @@ class MinimoDiario(unittest.TestCase):
         self.assertIn("Stake 2/10", SP.con_etiqueta("Pick\n🧠 Stake 3/10"))
         src = open(Path(__file__).resolve().parent.parent / "publicar_telegram.py", encoding="utf-8").read()
         self.assertIn("SP.plan_dia(", src)
-        self.assertIn("SP.con_etiqueta(texto)", src)
+        self.assertNotIn("SP.con_etiqueta(texto)", src)   # 16/12 tarde: ya no hay relleno
+        self.assertIn("V.quitar_etiquetas(texto)", src)
 
 
 class Muestra(unittest.TestCase):

@@ -361,7 +361,7 @@ def texto_seguro(p, dia=""):
         if motivos:
             lineas += [""] + [f"👨‍💻 {m}" for m in motivos]   # 09/11 (Marcos): sin la palabra «Argumento»
         # 13/12: fuera la línea del historial («28 de 51 · −15 %»): salía en casi todos los picks y restaba
-        lineas += ["", "🔞 Juega con cabeza", CIERRE_TELEGRAM]
+        lineas += ["", CIERRE_TELEGRAM]   # 16/12 tarde (Marcos): fuera «🔞 Juega con cabeza»
         return "\n".join(lineas)
     lineas = ["🍀 PICK DEL DÍA 🍀", "",
               f"{band} {es(p['local'])} – {es(p['visitante'])} · {p['fecha'][11:16]}",

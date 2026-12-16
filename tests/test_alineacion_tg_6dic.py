@@ -68,4 +68,5 @@ class FalloCerrado(unittest.TestCase):
         src = (Path(__file__).resolve().parent.parent / "alineacion_tg.py").read_text(encoding="utf-8")
         self.assertIn('API(os.environ["API_FOOTBALL_KEY"])', src)
         pt = (Path(__file__).resolve().parent.parent / "publicar_telegram.py").read_text(encoding="utf-8")
-        self.assertIn('al = ("espera", None) if _A.es_de_jugador(p) else None', pt)
+        # 16/12 tarde: igual, salvo en la vista previa para Marcos (no sale: solo se le enseña)
+        self.assertIn('al = ("espera", None) if _A.es_de_jugador(p) and not previa else None', pt)

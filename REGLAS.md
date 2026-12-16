@@ -11,6 +11,24 @@
 
 ---
 
+## 🆕 ÓRDENES DEL 16/12 TARDE (Marcos) — mandan sobre todo lo de abajo. Hechas en la rama `orden-16dic-tarde`; se activan cuando Marcos dé el OK
+**Telegram**
+1. Nada sale sin que Marcos lo vea: picks, escalera, copias y combis necesitan su ✅ (o ok_marcos). Vista previa con la foto del post a «Operaciones» desde las 10:25 (lo de Claude, en cuanto entra). Lo aprobado sale a SU hora. (visto.py)
+2. La escalera no sale sola (ni la de Claude a las 10:30 ni la del bot a las 11:00). ❌ a una escalera → no se prepara otra ese día.
+3. Picks del canal @1,40-1,80 (el bot ya no acepta 1,90). Hasta @2 solo si hay bajas y sin costumbre (a mano, con su OK).
+4-5. Solo sueltos: ni dobles ni relleno de «menor confianza». Manda el acierto, no la cantidad; si no hay picks buenos, solo la escalera.
+6. Justo antes de salir se vuelve a mirar la cuota de bet365 (también lo de Claude, la escalera y las copias): si cambió, se corrige; un pick por debajo de 1,40 no sale; la escalera fuera de 1,80-2,20 vuelve a pedir OK; una línea que no está en el feed solo sale si Claude la miró a mano hace menos de 4 h (`cuota_comprobada`). (cuota_al_salir.py)
+7. Copias de tipsters: todos los filtros; si no pasan o el partido no está en los datos del bot, esperan su ✅ con el motivo.
+8. Un post sin texto se salta sin parar el resto.
+9. Si se cambia un dato de algo ya aprobado, se le enseña otra vez (la aprobación va con la huella del texto; las cuotas no cuentan).
+10. Fuera «🔞 Juega con cabeza» y cualquier «menor confianza».
+11. selector_v2 una semana en paralelo sin publicar (17-23/12, `datos/selector_v2_paralelo/`; `python3 selector_v2_paralelo.py --comparar`).
+25. La pausa de Telegram (13:02) sigue hasta que Marcos diga.
+
+**Threads**: mismos tipos, número y horas; ningún post dos veces igual; una selección en 2 posts al día como mucho (contando los rellenos de cada hora); los huecos, con combis nuevas de partidos que no han salido (sobre todo españoles); «CÓRNERS DEL DÍA» 2 veces como mucho; todo en español y con el partido (nada de BTTS, Win, Over, X1, X2, «2+»); femeninos «🇮🇹 ROMA – REAL MADRID (FEM.)»; picks «✅1., ✅2.…» por hora y sin horas; listas (córners, tapados) sin horas y combis con hora; solo texto, tema «Apuestas deportivas», máx. 500; emojis de cabecera distintos seguidos. Comprobar con `python3 auditar_threads.py DIA`.
+
+---
+
 ## ⭐ SISTEMA DE PICKS DE TELEGRAM (11/12, Marcos: «ORDEN_CLAUDE_SISTEMA_PICKS») — manda sobre cualquier norma de volumen de abajo
 
 ### 🔄 REAJUSTE 11/12 21:42 (Marcos: «sí») — manda sobre lo de debajo

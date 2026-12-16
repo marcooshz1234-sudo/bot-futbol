@@ -23,7 +23,7 @@ LISTON = 0.75   # 11/12 13:24 (Marcos: «más de un 75 % yo creo que está bien�
 VENTAJA = 0.05
 LISTON_DURO = 0.78   # 11/12 21:42 (Marcos): antes 82
 VENTAJA_DURA = 0.08
-CUOTA = (1.40, 1.90)   # 15/12 (Marcos: «muchas dobles… centrarnos en cuotas entre 1,40 y 1,80 o 90»): sueltos, sin dobles
+CUOTA = (1.40, 1.80)   # 16/12 tarde (Marcos: «el bot todavía acepta hasta 1,90: bájalo a 1,80»). 15/12: sueltos, sin dobles
 MAX_DIA = 5             # 11/12 21:42 (Marcos: «con 4 o 5 me vale»)
 MAX_POR_TIPO = 2        # variedad: como mucho 2 del mismo tipo al día
 LISTON_JUGADOR = 0.85   # 13/12 (Marcos: «arréglalo todo»): el finde, equipos 10/10 y jugadores 1/4
@@ -256,30 +256,13 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
             plan[p["id"]] = ("no", mot)
             continue
         plan[p["id"]] = ("sale", None)
-        if _cuota(p) >= CUOTA_DOBLE:   # los de la doble no gastan tipo
-            tipos[tipo(p)] = tipos.get(tipo(p), 0) + 1
+        tipos[tipo(p)] = tipos.get(tipo(p), 0) + 1
         usadas += list(p.get("sel") or [])
-    # 11/12 13:24: los buenos de menos de 1,40 van de dos en dos (doble); el que no tiene pareja no sale
-    ok_posts = [p for p, _ in evs if plan.get(p["id"], ("",))[0] == "sale"]
-    pares, solos = parejas(ok_posts)
-    for a, b in pares:
-        plan[a["id"]] = ("doble", b["id"])
-        plan[b["id"]] = ("no", f"va en la doble con {a['id']}")
-    for a in solos:
-        plan[a["id"]] = ("no", "cuota de menos de 1,40 sin pareja buena para la doble")
-    falta = minimo_dia(dia) - n_manuales - sum(1 for v in plan.values() if v[0] in ("sale", "doble"))
-    resto = sorted([(p, e) for p, e in evs if not e.get("ok")], key=lambda x: -(x[1].get("prob") or 0))
-    for p, e in resto:
-        rellenable = (e.get("clase") != "prohibido" and e.get("prob") is not None and "cuota" not in (e.get("motivo") or "")
-                      and _cuota(p) >= CUOTA_DOBLE)
-        mot = correlacion(p, usadas) or (f"ya hay {max_dia} en el día, {max_tipo} de ese tipo o 1 de jugador" if lleno(p) else None)
-        if falta > 0 and rellenable and not mot:
-            plan[p["id"]] = ("menor", None)
-            tipos[tipo(p)] = tipos.get(tipo(p), 0) + 1
-            usadas += list(p.get("sel") or [])
-            falta -= 1
-        else:
-            plan[p["id"]] = ("no", mot or e.get("motivo"))
+    # 16/12 tarde (Marcos: «solo picks sueltos, nada de dobles» y «no se rellena con picks flojos: manda el acierto,
+    # no la cantidad»): ni dobles de dos cuotas bajas ni relleno hasta un mínimo. Lo que no pasa el listón, no sale
+    for p, e in evs:
+        if p["id"] not in plan:
+            plan[p["id"]] = ("no", e.get("motivo") or "no pasa el listón")
     return plan
 
 
@@ -336,4 +319,4 @@ def texto_doble(a, b):
     pa, ka = partes(a)
     pb, kb = partes(b)
     c = f"{total:.2f}".replace(".", ",")
-    return f"Doble del día, dos que vemos muy claros 🍀\n\n{pa}\n{ka}\n\n{pb}\n{kb}\n\n📈 Cuota @{c}\n🧠 Stake 3/10\n\n🔞 Juega con cabeza"
+    return f"Doble del día, dos que vemos muy claros 🍀\n\n{pa}\n{ka}\n\n{pb}\n{kb}\n\n📈 Cuota @{c}\n🧠 Stake 3/10"

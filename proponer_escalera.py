@@ -20,7 +20,7 @@ from bot import DATOS, MADRID, RAIZ
 
 COLA = RAIZ / "publicaciones" / "cola.json"
 ESTADO = DATOS / "escalera.json"
-OK_AUTO = "10:30"
+OK_AUTO = None   # 16/12 tarde (Marcos: «la escalera no sale sola: ni la tuya de las 10:30 si no contesto»)
 
 
 def _c(x):
@@ -40,13 +40,16 @@ def bandera(liga):
 
 
 def proponer(dia, fid, mercado, opcion, cuota, texto_pick, porque, hora_partido=None, ok_auto=OK_AUTO, ahora=None,
-             pid=None, prob=None):
+             pid=None, prob=None, forzar=False):
     """pid: otro id si el de hoy ya se usó (repuesta: -escalera-r3…). ok_auto=None: solo sale con el ✅ de Marcos."""
     import escalera as E
     cuota = float(cuota)
     if not (E.ESCALERA_CUOTA[0] <= cuota <= E.ESCALERA_CUOTA[1]):
         raise ValueError(f"cuota {cuota} fuera de la escalera ({E.ESCALERA_CUOTA[0]}-{E.ESCALERA_CUOTA[1]}); "
                          "para el plan B de 2 picks fáciles, usa proponer_plan_b()")
+    if E.rechazada(dia) and not forzar:   # 16/12 tarde: «si rechazo una con ❌, no se prepara otra en su lugar»
+        raise ValueError(f"Marcos rechazó (❌) la escalera del {dia}: no se prepara otra salvo que él la pida (forzar=True)")
+    ok_auto = None   # nunca sale sola
     est = json.loads(ESTADO.read_text(encoding="utf-8"))
     act = est.get("actual") or {}
     if act and act.get("dia") and act["dia"] < dia and not act.get("resultado"):
@@ -111,4 +114,4 @@ if __name__ == "__main__":
         print(__doc__)
         sys.exit(1)
     p = proponer(*a[:7], hora_partido=a[7] if len(a) > 7 else None)
-    print(f"✅ En cola {p['id']} (requiere_ok, sale sola a las {p['ok_auto']} si no hay respuesta)\n\n{p['texto']}")
+    print(f"✅ En cola {p['id']} (requiere_ok: solo sale con el ✅ de Marcos)\n\n{p['texto']}")

@@ -26,7 +26,7 @@ class EmojisVariados(unittest.TestCase):
 
     def test_bandera_de_la_liga(self):
         self.assertEqual(T._bandera_pt({"local_en": "Mallorca", "liga": "Copa del Rey"}), "🇪🇸")
-        self.assertEqual(T._bandera_pt({"local_en": "Paris FC W", "liga": "UEFA Champions League Women"}), "🆚")
+        self.assertEqual(T._bandera_pt({"local_en": "Paris FC W", "liga": "UEFA Champions League Women"}), "🇫🇷")   # 16/12 tarde: femenino con bandera
 
     def test_cabecera_variada(self):
         cab = {T.vestir("🐶 LA DE LOS TAPADOS 🐶\n\nx", f"c{i}", False).split("\n")[0] for i in range(30)}

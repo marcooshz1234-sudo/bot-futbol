@@ -127,7 +127,7 @@ class Fallos16Nov(unittest.TestCase):
         import inspect
         src = inspect.getsource(T.plan)
         self.assertIn('sorted(sel, key=lambda x: (x[0]["ini"]', src)
-        self.assertIn("choca_con(hecho[2], usados)", src)
+        self.assertIn("choca_con(hecho[2], choque)", src)   # 16/12 tarde: el choque, aparte del tope de usos
 
 
 class Noche16Nov(unittest.TestCase):
@@ -141,7 +141,7 @@ class Noche16Nov(unittest.TestCase):
         from bot import MADRID
         visto = {}
 
-        def plan(dia, desde, ya, previos, con_esc, horas=None, max_escudos=None):
+        def plan(dia, desde, ya, previos, con_esc, horas=None, max_escudos=None, **k):
             visto.update(dia=dia, horas=[h.strftime("%H:%M") for h in horas], max_escudos=max_escudos)
             return [(horas[0], "lista-ambos", "⚽ AMBOS MARCAN HOY ⚽\n\n1. A–B ➜ Ambos marcan @1,60", ["1|Both Teams Score|Yes"], [1.6])]
         with mock.patch.object(T, "plan", plan), mock.patch.object(T, "leer", lambda *a: []):

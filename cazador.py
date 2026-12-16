@@ -159,7 +159,7 @@ def texto_post(x):
         "🚨 CUOTAZA EN BET365 🚨", "", f"⚽ {x['local']} – {x['visitante']} · {x['inicio'][11:16]}", "",
         f"🍀 {t} @{num(x['cuota'])}", "",
         f"👀 Lo normal sería @{num(x['justa'])}: está mal puesta. Corred antes de que la bajen ⚡",
-        "", "🔞 Juega con cabeza", "🔔 Activad las notificaciones 👀"])
+        "", "🔔 Activad las notificaciones 👀"])   # 16/12 tarde: sin «Juega con cabeza»
 
 
 def main(ahora=None):

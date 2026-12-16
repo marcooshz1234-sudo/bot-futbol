@@ -29,6 +29,21 @@ CORTO = {"Bayer Leverkusen": "Leverkusen", "AC Milan": "Milan", "NEC Nijmegen": 
          "Hamburger SV": "Hamburgo", "Famalicao": "Famalicão", "Cordoba": "Córdoba", "VfB Stuttgart": "Stuttgart", "1899 Hoffenheim": "Hoffenheim", "AZ Alkmaar": "AZ", "Atletico Madrid": "Atlético", "Alaves": "Alavés", "Cadiz": "Cádiz", "Leganes": "Leganés", "Malaga": "Málaga", "Almeria": "Almería", "Atletico Madrid": "Atlético"}
 
 
+def frase_gana(nombre, rival=None):
+    """«Gana el Arsenal al Inter», «Gana España a Italia» (femenino: el nombre sin «(fem.)», ya va en el título)."""
+    import re
+    from combis_dia import nombre_es
+    from nombres import PAISES
+    limpio = lambda n: re.sub(r"\s*\(fem\.\)|\s+W$", "", n or "").strip()
+    n = limpio(nombre)
+    art = "" if n in PAISES else "el "
+    if not rival:
+        return f"Gana {art}{n}"
+    r = limpio(CORTO.get(rival.get("name"), nombre_es(rival.get("name", ""))))
+    a = "a " if r in PAISES else "al "
+    return f"Gana {art}{n} {a}{r}"
+
+
 def candidatos(dia, minimo=None, excluir=()):
     import picks as P
     from plantillas import GRANDES
@@ -61,7 +76,8 @@ def candidatos(dia, minimo=None, excluir=()):
         eq = pa["teams"]["home" if lado == "Home" else "away"]
         grande = any(g in eq["name"].lower() for g in GRANDES)
         salida.append({"fid": pa["fixture"]["id"], "liga": pa["league"]["id"], "ini": ini, "lado": lado, "prob": prob,
-                       "cuota": mw[lado], "equipo": eq, "grande": grande})
+                       "cuota": mw[lado], "equipo": eq, "grande": grande,
+                       "rival": pa["teams"]["away" if lado == "Home" else "home"]})
     return salida
 
 
@@ -164,7 +180,8 @@ def post(dia, hora=HORA, excluir=(), sufijo="", sel=None, frase=None):
         seleccion = semana.SELECCIONES.get(n, n) in semana.BANDERAS   # 11/11: selección → solo su bandera, sin escudo
         filas.append({"pais": pais, "bandera": bandera, "escudo_url": x["equipo"].get("logo"), "nombre": nombre, "pick": "WIN",
                       "seleccion": seleccion})
-        lineas.append(f"{i}. {bandera} {nombre} - Win")
+        # 16/12 tarde (Marcos, Threads norma 6): en español y contra quién juega («Gana el Arsenal al Inter»), no «- Win»
+        lineas.append(f"{i}. {bandera} {frase_gana(nombre, x.get('rival'))}")
     from plantillas import lema as _lema
     frase = frase or _lema(f"{dia}-ganadores-{sufijo}")   # 12/11 (Marcos): no siempre «¿LA PINTAMOS DE VERDE?»
     dias_es = ("LUNES", "MARTES", "MIÉRCOLES", "JUEVES", "VIERNES", "SÁBADO", "DOMINGO")

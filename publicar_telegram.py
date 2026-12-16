@@ -119,11 +119,8 @@ def ok_automatico(p, ahora):
     """16/12 (orden de Marcos, punto 1: «Si a las 10:30 no he contestado, sale la tuya»): un post con requiere_ok y
     «ok_auto»: "HH:MM" (la escalera que propone Claude) sale solo a esa hora de su día si Marcos no ha dicho nada.
     Si lo cancela (control.json «cancelados») no sale. Devuelve la hora ISO de salida o None."""
-    h = p.get("ok_auto")
-    if not h or not re.match(r"^\d\d:\d\d$", str(h)):
-        return None
-    cuando = datetime.fromisoformat(f"{p['fecha'][:10]}T{h}").replace(tzinfo=MADRID)
-    return cuando.strftime("%Y-%m-%dT%H:%M") if ahora >= cuando else None
+    # 16/12 tarde (Marcos: «La escalera no sale sola: ni la tuya de las 10:30 si no contesto…»): ya nada sale solo
+    return None
 
 
 def foto_de_marca(p, texto):
@@ -222,6 +219,15 @@ FRASES_OTRO = ["Vamos con otro pick, familia 👇", "Seguimos con otro que nos g
 
 
 HORA_MANANA = "21:00"   # 23/11 (Marcos: «¿por qué sube un pick para mañana si todavía no ha dado ni los de hoy?»)
+
+
+def aviso_operaciones(token, canal, texto):
+    """16/12 tarde: avisos de cuota (corregida, por debajo de 1,40, línea sin mirar) al grupo «Operaciones»."""
+    try:
+        import destinos
+        destinos.enviar(token, canal, "operaciones", texto)
+    except Exception as e:
+        print("aviso a Operaciones:", str(e)[:150])
 
 
 def dia_del_pick(p):
@@ -373,7 +379,9 @@ def main(objetivo=None):
     def guardar_estado():
         COLA.write_text(json.dumps(cola, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         for p in auto:
-            estado = {k: p[k] for k in ("enviado", "mensaje_id", "caducada", "error", "foto_tg") if k in p}
+            estado = {k: p[k] for k in ("enviado", "mensaje_id", "caducada", "error", "foto_tg", "requiere_ok", "aviso",
+                                        "foto_aviso", "texto_aviso", "visto_hash", "visto_desde", "ok_hash",
+                                        "previa_hash", "motivo_filtro", "cambiado", "cuota_corregida", "aviso_sin_linea") if k in p}
             if p.get("doble_con") and p.get("mensaje_id"):   # 11/12: la doble publicada guarda sus dos patas (verdes)
                 estado.update({k: p[k] for k in ("sel", "cuotas", "texto", "doble_con", "pedida") if k in p})
             if estado:
@@ -419,7 +427,17 @@ def main(objetivo=None):
         if not p.get("texto"):   # 16/12: un post sin texto (error al meterlo a mano) tumbaba TODO el bucle (KeyError)
             print(f"Sin texto, no sale: {p['id']}")
             continue
-        if pausa_contenido(p, control):   # 16/12 (Marcos: «páralo todo y vamos a revisarlo»): solo Telegram
+        # 16/12 tarde (Marcos, punto 1: «nada sale en Telegram sin que yo lo haya visto antes»): picks, escalera,
+        # copias y combis necesitan su ✅ (o ok_marcos) con ESTE texto (punto 9: si cambia, se le enseña otra vez)
+        import visto as V
+        nv = V.necesita_visto(p)
+        if nv and V.registrar(p, ahora):
+            cambios += 1
+        ok_visto = (not nv) or V.aprobado(p, control)
+        previa = nv and not ok_visto   # aún no lo ha aprobado: solo se prepara su vista previa para Operaciones
+        if previa and (V.ya_enseniado(p) or not V.toca_previa(p, ahora, dia_del_pick(p) if es_pick(p) else None)):
+            continue
+        if pausa_contenido(p, control) and not (nv and ok_visto) and not previa:   # 16/12: «páralo todo»: solo Telegram
             continue
         try:   # 21/11 (Marcos): los días de las 5 grandes, en Telegram solo picks de ellas (nada de Eredivisie…)
             import grandes_ligas
@@ -460,27 +478,20 @@ def main(objetivo=None):
                     cambios += 1
                     print(f"{p['id']}: no sale ({p['caducada']})")
                     continue
-                if dec == "menor":
-                    p["menor_confianza"] = True
-                if dec == "doble":   # 11/12: dos buenos de menos de 1,40 juntos (Marcos)
-                    otro = next((x for x in cola + auto if x["id"] == mot), None)
-                    if otro and "doble_con" not in p:
-                        p["texto"] = SP.texto_doble(p, otro)
-                        p["sel"] = list(p.get("sel") or []) + list(otro.get("sel") or [])
-                        p["cuotas"] = list(p.get("cuotas") or []) + list(otro.get("cuotas") or [])
-                        p["pedida"] = True
-                        p["doble_con"] = otro["id"]
+                # 16/12 tarde (Marcos): ni relleno de «menor confianza» ni dobles: solo «sale» o «no»
         except Exception as e:
             print("sistema_picks:", e)
         cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)
         rel = (control.get("aprobados") or {}).get(p["id"])
         if rel and not p.get("requiere_ok"):   # 22/11: relanzar un post que caducó por retraso (el cron se saltó 3 h)
             cuando = max(cuando, datetime.fromisoformat(rel).replace(tzinfo=MADRID))
-        if p.get("requiere_ok"):   # 09/11 (Marcos): los verdes solo salen cuando él le da a «✅ Publicar»
-            ok = (control.get("aprobados") or {}).get(p["id"]) or ok_automatico(p, ahora)
+        if p.get("requiere_ok") and not previa:   # 09/11 (Marcos): los verdes solo salen cuando él le da a «✅ Publicar»
+            ok = (control.get("aprobados") or {}).get(p["id"]) or (p["fecha"] if nv and ok_visto else None)
             if not ok:
                 continue
-            cuando = datetime.fromisoformat(ok).replace(tzinfo=MADRID)
+            ok_dt = datetime.fromisoformat(ok).replace(tzinfo=MADRID)
+            # 16/12 tarde: un pick aprobado por la mañana sale a SU hora (antes salía en cuanto le daba a ✅)
+            cuando = max(cuando, ok_dt) if nv else ok_dt
         d_ = dia_del_pick(p) if es_pick(p) else None
         if d_ and d_ > cuando.strftime("%Y-%m-%d"):   # 23/11: de otro día → cuenta desde las 21:00 de la víspera
             vispera = datetime.fromisoformat(d_ + "T" + HORA_MANANA).replace(tzinfo=MADRID) - timedelta(days=1)
@@ -488,16 +499,16 @@ def main(objetivo=None):
         # 06/12 (Marcos): los picks de jugador (remates, faltas…) esperan a la alineación y solo salen si es titular
         try:
             import alineacion_tg
-            al = alineacion_tg.estado(p, ahora) if cuando <= ahora else None
+            al = alineacion_tg.estado(p, ahora) if cuando <= ahora and not previa else None
         except Exception as e:
             # 06/12: el Merino salió sin mirar la alineación porque aquí falló (API sin clave) y se dejaba pasar.
             # Ahora, si es pick de jugador y no se puede mirar, NO sale (espera; a la hora del partido, caduca)
             print("alineacion_tg:", e)
             try:
                 import alineacion_tg as _A
-                al = ("espera", None) if _A.es_de_jugador(p) else None
+                al = ("espera", None) if _A.es_de_jugador(p) and not previa else None
             except Exception:
-                al = ("espera", None)
+                al = None if previa else ("espera", None)
         if al and al[0] == "espera":
             continue
         if al and al[0] == "no":
@@ -512,9 +523,9 @@ def main(objetivo=None):
             continue
         if al and al[0] == "sale":
             cuando = ahora   # ha esperado a la alineación: no cuenta como retraso
-        if cuando > ahora:
+        if cuando > ahora and not previa:
             continue
-        if espera_buenos_dias(p, ahora):
+        if not previa and espera_buenos_dias(p, ahora):
             continue
         if cuando.hour < HASTA_BUENOS[0] and cuando.date() == ahora.date() and cuando.hour >= DESDE_BUENOS[0]:
             try:   # esperó al buenos días: cuenta desde que salió
@@ -522,7 +533,7 @@ def main(objetivo=None):
                 cuando = max(cuando, datetime.fromisoformat(bd).replace(tzinfo=MADRID)) if bd else cuando
             except Exception:
                 pass
-        if ahora - cuando > MAX_RETRASO:
+        if ahora - cuando > MAX_RETRASO:   # (también la vista previa: no se enseña lo que ya no puede salir)
             p["caducada"] = True
             cambios += 1
             print(f"Caducada (no se publica): {p['id']}")
@@ -557,7 +568,10 @@ def main(objetivo=None):
                          and q["id"] not in control.get("cancelados", []) and q["id"] not in bor_ and not q.get("caducada")]
             aprobado_ = bool((control.get("aprobados") or {}).get(p["id"])) or bool(ok_automatico(p, ahora))
             de_ = "cola" if any(p is c for c in cola) else "auto"
-            res_, mot_ = filtros.revisar(dict(p, _de=de_, ok_marcos=p.get("ok_marcos") or aprobado_), publicados_, manuales_, ahora)
+            res_, mot_ = filtros.revisar(dict(p, _de=de_, ok_marcos=p.get("ok_marcos") or aprobado_), publicados_, manuales_,
+                                         None if previa else ahora)
+            if res_ == "requiere_ok" and previa:   # 16/12 tarde: se le enseña igual, con el motivo
+                p["motivo_filtro"], res_ = mot_, "ok"
             if res_ == "espera":
                 print(f"{p['id']}: espera ({mot_})")
                 continue
@@ -586,10 +600,41 @@ def main(objetivo=None):
         if espera_a_la_noche(p, ahora):
             print(f"{p['id']}: es de otro día, espera a las {HORA_MANANA}")
             continue
+        if es_pick(p):   # 16/12 tarde (Marcos, punto 6): la cuota de bet365 otra vez, justo antes de salir
+            import cuota_al_salir as CS
+            rc, dc = CS.revisar(p, ahora)
+            if rc == "no":
+                p["caducada"] = dc
+                cambios += 1
+                print(f"No se publica {p['id']}: {dc}")
+                aviso_operaciones(token, canal, f"⛔ {p['id']} no sale: {dc}.")
+                continue
+            if rc == "revisar":
+                if not previa:
+                    V.invalidar(p, ahora, f"⚠️ {dc}. ¿Sale igual? Solo sale si le das a ✅ Publicar.")
+                    cambios += 1
+                    print(f"{p['id']}: {dc}; vuelve a esperar el OK")
+                    continue
+                p["aviso"] = f"⚠️ {dc}."
+            if rc == "sin_linea":
+                if not previa:
+                    if not p.get("aviso_sin_linea"):
+                        p["aviso_sin_linea"] = True
+                        cambios += 1
+                        aviso_operaciones(token, canal, f"🔎 {p['id']} espera: {dc}. Que Claude la mire en bet365.")
+                    print(f"{p['id']}: espera ({dc})")
+                    continue
+                p["nota_cuota"] = dc
+            if rc == "corregida":
+                nuevo_texto, nuevas, vieja_, nueva_ = dc
+                p["texto"], p["cuotas"] = nuevo_texto, nuevas
+                p["cuota_corregida"] = f"@{CS.num(vieja_)} → @{CS.num(nueva_)} ({ahora:%H:%M})"
+                cambios += 1
+                print(f"{p['id']}: cuota corregida {vieja_} → {nueva_}")
+                if not previa:
+                    aviso_operaciones(token, canal, f"🔁 Cuota corregida en {p['id']}: @{CS.num(vieja_)} → @{CS.num(nueva_)} (bet365). Sale con la nueva.")
         texto = preparar_texto(con_porque(p, control.get("textos", {}).get(p["id"], p["texto"])))
-        if p.get("menor_confianza"):   # 11/12: relleno hasta el mínimo del día, marcado
-            import sistema_picks as SP
-            texto = SP.con_etiqueta(texto)
+        texto = V.quitar_etiquetas(texto)   # 16/12 tarde (punto 10): sin «🔞 Juega con cabeza» ni «menor confianza»
         if es_pick(p):   # 23/11: «empezamos el día» / «otro pick» según haya salido ya alguno hoy
             hoy_ = ahora.strftime("%Y-%m-%d")
             primero = not any(es_pick(q) and q.get("mensaje_id") and str(q.get("enviado", ""))[:10] == hoy_
@@ -626,6 +671,19 @@ def main(objetivo=None):
                     alineaciones_posts.dm(f"⏸️ {p['id']} no sale: no se pudo hacer su foto con banderas/escudos. Lo mira Claude.")
                 except Exception as e:
                     print(f"Aviso sin foto: {e}")
+            continue
+        if previa:   # 16/12 tarde: no sale; se guarda tal cual saldría para enseñárselo a Marcos en Operaciones
+            p.pop("foto_tg", None)
+            p["requiere_ok"] = True
+            p["foto_aviso"], p["texto_aviso"] = (str(foto) if foto else None), texto
+            p["previa_hash"] = p.get("visto_hash")
+            cab_ = p.get("aviso") if p.get("cambiado") else None
+            nota_ = " · ".join(x for x in (p.get("motivo_filtro") and f"no pasa nuestro filtro: {p['motivo_filtro']}",
+                                           p.get("nota_cuota"), p.get("cuota_corregida") and f"cuota corregida {p['cuota_corregida']}") if x)
+            p["aviso"] = cab_ or ("👀 Para subir hoy a las " + max(p["fecha"][11:16], ahora.strftime("%H:%M"))
+                                   + (f" ({nota_})" if nota_ else "") + ". Solo sale si le das a ✅ Publicar.")
+            cambios += 1
+            print(f"{p['id']}: vista previa lista; espera el ✅ de Marcos")
             continue
         try:
             if foto:

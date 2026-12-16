@@ -23,7 +23,8 @@ class PicksMax(unittest.TestCase):
         ps = [pt(i, f"Local{i}", f"Visita{i}", "Serie A", [pata("Match Winner", "Home")]) for i in range(6)]
         r = TL.picks_max(ps, "s", {})
         self.assertTrue(r[2].startswith("🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽"))
-        self.assertIn("➡️", r[2]); self.assertIn("— GANA", r[2]); self.assertNotIn("✅", r[2])
+        # 16/12 tarde (Marcos, Threads norma 8): «✅1., ✅2.…» y con el partido
+        self.assertIn("✅1. 🇮🇹 LOCAL0 – VISITA0: gana el Local0", r[2]); self.assertNotIn("— GANA", r[2])
         self.assertLessEqual(len(r[2]), TL.MAX_CARACTERES)
 
     def test_pocos_no_sale(self):

@@ -238,10 +238,6 @@ def aviso_caducidad(ahora, hecho, avisos, api_get=None):
                        "Renuévala en dashboard.api-football.com o el bot se queda sin marcadores, verdes ni resúmenes."))
 
 
-if __name__ == "__main__":
-    main()
-
-
 def tiros_dudosos(publicados):
     """13/12: picks de tiros de jugador con el partido acabado que siguen sin resolver (picks.tiro_dudoso): la fuente
     no le da el tiro, pero su equipo tiene tiros bloqueados sin dueño. Se avisa para mirarlo en bet365/SofaScore."""
@@ -267,8 +263,13 @@ def sin_escalera_hoy(esc, ahora, hora="10:30"):
         return None
     if (esc.get("actual") or {}).get("dia") == hoy or any(h.get("dia") == hoy for h in esc.get("historial") or []):
         return None
+    if hoy in (esc.get("rechazadas") or []):   # 16/12 tarde: la rechazó Marcos con ❌; no se pide otra
+        return None
     cola = leer(RAIZ / "publicaciones" / "cola.json", []) or []
     if any(x.get("id") == f"{hoy}-escalera" for x in cola):
         return None
     return hoy
 
+
+if __name__ == "__main__":   # 16/12: al final (estaba en medio y main() caía: tiros_dudosos sin definir)
+    main()
