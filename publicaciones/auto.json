@@ -35502,10 +35502,10 @@
     ],
     "cuotas": [
       1.85,
+      3.5,
+      2.25,
       2.75,
-      2.3,
-      3.0,
-      1.62,
+      1.53,
       2.4
     ],
     "solo_en": [
@@ -35517,7 +35517,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T11:15"
   },
   {
     "id": "2026-12-16-pick-seguro-4",
