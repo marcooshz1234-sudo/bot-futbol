@@ -1,10 +1,10 @@
 # Vizela – Penafiel
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 12:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:29_
+_Actualizadas: 16/12 18:09_
 
 - **1X2:** 1 **2.45**  ·  X **3.30**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.50**
@@ -27,6 +27,9 @@ _Actualizadas: 15/12 17:29_
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 8,5: más **1.90** · menos **1.90**
+- **Córners 1X2:** 1 **1.67**  ·  X **7.50**  ·  2 **2.62**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.05**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -39,6 +42,11 @@ _Actualizadas: 15/12 17:29_
 - **Win Both Halves:** 1 **10.00**  ·  2 **10.00**
 - **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **9.00**  ·  Away/No **4.33**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.80** · menos **1.91**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.20**
 
 ## Estadísticas de equipo
 | | Vizela (total) | Vizela en casa | Penafiel (total) | Penafiel fuera |

@@ -11223,7 +11223,12 @@
    "Eliminatoria a partido único en Nápoles, con el factor campo a favor",
    "Si hay empate siguen teniendo prórroga y penaltis para sacarla"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1639883,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "prob_cuota": 0.714
+  }
  },
  {
   "tipster": "Tipster Pérez",
@@ -11259,7 +11264,12 @@
    "En casa el Nápoles suele mandar y cuesta verle perder al descanso",
    "Pasar la ronda le vale incluso por la prórroga, lo que da margen"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1639883,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "prob_cuota": 0.641
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",

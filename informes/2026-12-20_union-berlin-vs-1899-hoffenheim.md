@@ -1,7 +1,7 @@
 # Union Berlin – 1899 Hoffenheim
 **Bundesliga** · Regular Season - 14 · 20/12/2026 17:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
 _Actualizadas: 16/12 00:19_

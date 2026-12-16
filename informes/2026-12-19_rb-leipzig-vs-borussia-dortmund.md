@@ -1,7 +1,7 @@
 # RB Leipzig – Borussia Dortmund
 **Bundesliga** · Regular Season - 14 · 19/12/2026 18:30 (hora España) · Red Bull Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
 _Actualizadas: 16/12 13:09_

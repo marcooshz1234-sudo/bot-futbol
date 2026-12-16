@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16 13:13",
+ "generado": "2026-12-16 18:13",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -105,6 +105,8 @@
        "valor_mercado": 0.016,
        "movimiento": -0.132,
        "cuota_inicial": 2.2,
+       "arbitro": "Gianluca Manganiello",
+       "arbitro_tarjetas": 3.0,
        "prob_aprendida": 0.557
       },
       {
@@ -301,7 +303,7 @@
        "movimiento": 0.031,
        "cuota_inicial": 1.62,
        "arbitro": "Juan Martinez Munuera",
-       "arbitro_tarjetas": 3.8,
+       "arbitro_tarjetas": 4.0,
        "prob_aprendida": 0.62
       }
      ],
@@ -596,6 +598,30 @@
      "prob_aprendida": 0.652
     },
     {
+     "partido_id": 1575259,
+     "fecha": "2026-12-19T15:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Bayer Leverkusen",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Total Corners (1st Half)",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+     "cuota": 1.75,
+     "frecuencia": 0.75,
+     "ventaja": 0.179,
+     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
+     "valor_mercado": 0.122,
+     "posiciones": [
+      2,
+      6,
+      18
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.584
+    },
+    {
      "partido_id": 1570072,
      "fecha": "2026-12-19T18:30",
      "competicion": "Segunda",
@@ -618,30 +644,6 @@
      ],
      "contexto": "total_igualado_arriba",
      "prob_aprendida": 0.634
-    },
-    {
-     "partido_id": 1575259,
-     "fecha": "2026-12-19T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "Bayer Leverkusen",
-     "visitante": "Eintracht Frankfurt",
-     "mercado": "Total Corners (1st Half)",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
-     "cuota": 1.75,
-     "frecuencia": 0.75,
-     "ventaja": 0.179,
-     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
-     "valor_mercado": 0.036,
-     "posiciones": [
-      2,
-      6,
-      18
-     ],
-     "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.584
     },
     {
      "partido_id": 1563344,
@@ -741,6 +743,30 @@
      "prob_aprendida": 0.652
     },
     {
+     "partido_id": 1575259,
+     "fecha": "2026-12-19T15:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Bayer Leverkusen",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Total Corners (1st Half)",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+     "cuota": 1.75,
+     "frecuencia": 0.75,
+     "ventaja": 0.179,
+     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
+     "valor_mercado": 0.122,
+     "posiciones": [
+      2,
+      6,
+      18
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.584
+    },
+    {
      "partido_id": 1570072,
      "fecha": "2026-12-19T18:30",
      "competicion": "Segunda",
@@ -763,30 +789,6 @@
      ],
      "contexto": "total_igualado_arriba",
      "prob_aprendida": 0.634
-    },
-    {
-     "partido_id": 1575259,
-     "fecha": "2026-12-19T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "Bayer Leverkusen",
-     "visitante": "Eintracht Frankfurt",
-     "mercado": "Total Corners (1st Half)",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
-     "cuota": 1.75,
-     "frecuencia": 0.75,
-     "ventaja": 0.179,
-     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
-     "valor_mercado": 0.036,
-     "posiciones": [
-      2,
-      6,
-      18
-     ],
-     "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.584
     },
     {
      "partido_id": 1563344,
@@ -890,28 +892,28 @@
        "prob_aprendida": 0.652
       },
       {
-       "partido_id": 1570072,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Burgos",
-       "visitante": "Girona",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 8.5",
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
        "tipo": "corners",
-       "texto": "Más de 8,5 córners en Burgos–Girona",
-       "cuota": 1.73,
-       "frecuencia": 0.812,
-       "ventaja": 0.234,
-       "detalle": "Burgos 7/8 · Girona 6/8",
-       "valor_mercado": -0.011,
+       "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.75,
+       "frecuencia": 0.75,
+       "ventaja": 0.179,
+       "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
+       "valor_mercado": 0.122,
        "posiciones": [
+        2,
         6,
-        4,
-        22
+        18
        ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.634
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.584
       },
       {
        "partido_id": 1563344,
@@ -967,7 +969,7 @@
        "prob_aprendida": 0.507
       }
      ],
-     "cuota": 14.06
+     "cuota": 14.22
     },
     "doble": null
    },
@@ -999,33 +1001,33 @@
        "prob_aprendida": 0.559
       },
       {
-       "partido_id": 1570072,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Burgos",
-       "visitante": "Girona",
-       "mercado": "Total - Away",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Girona marca 2 o más",
-       "cuota": 2.5,
-       "frecuencia": 0.65,
-       "ventaja": 0.25,
-       "detalle": "Burgos (en contra) 6/10 · Girona 7/10",
-       "valor_mercado": 0.033,
-       "prob_xg": 0.409,
-       "xg_esperado": 2.92,
+       "partido_id": 1563336,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Bristol City",
+       "visitante": "Cardiff",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Cardiff",
+       "cuota": 2.45,
+       "frecuencia": 0.6,
+       "ventaja": 0.192,
+       "detalle": "Bristol City 7/10 · Cardiff 5/10",
+       "valor_mercado": -0.008,
+       "movimiento": -0.065,
+       "cuota_inicial": 2.62,
        "posiciones": [
-        6,
-        4,
-        22
+        20,
+        16,
+        24
        ],
-       "contexto": "mejor_igualado_arriba",
-       "prob_aprendida": 0.485
+       "contexto": "mejor_igualado_abajo",
+       "prob_aprendida": 0.49
       }
      ],
-     "cuota": 4.77,
+     "cuota": 4.68,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -1137,28 +1139,30 @@
        "prob_aprendida": 0.663
       },
       {
-       "partido_id": 1575261,
+       "partido_id": 1575259,
        "fecha": "2026-12-19T15:30",
        "competicion": "Bundesliga",
        "liga_id": 78,
-       "local": "FC Augsburg",
-       "visitante": "SC Paderborn 07",
-       "mercado": "Corners 1x2",
-       "opcion": "Home",
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
        "tipo": "corners",
-       "texto": "FC Augsburg hace más córners",
-       "cuota": 1.73,
+       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.95,
        "frecuencia": 0.65,
-       "ventaja": 0.072,
-       "detalle": "FC Augsburg 6/10 · SC Paderborn 07 7/10",
-       "valor_mercado": 0.018,
+       "ventaja": 0.137,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.102,
+       "movimiento": -0.025,
+       "cuota_inicial": 2.0,
        "posiciones": [
-        9,
-        15,
+        2,
+        6,
         18
        ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.648
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.586
       },
       {
        "partido_id": 1563335,
@@ -1185,7 +1189,7 @@
        "prob_aprendida": 0.632
       }
      ],
-     "cuota": 5.7
+     "cuota": 6.42
     },
     "500": {
      "picks": [
@@ -1212,6 +1216,32 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.609
+      },
+      {
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.95,
+       "frecuencia": 0.65,
+       "ventaja": 0.137,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.102,
+       "movimiento": -0.025,
+       "cuota_inicial": 2.0,
+       "posiciones": [
+        2,
+        6,
+        18
+       ],
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.586
       },
       {
        "partido_id": 1575258,
@@ -1252,14 +1282,14 @@
        "frecuencia": 0.65,
        "ventaja": 0.072,
        "detalle": "FC Augsburg 6/10 · SC Paderborn 07 7/10",
-       "valor_mercado": 0.018,
+       "valor_mercado": 0.042,
        "posiciones": [
         9,
         15,
         18
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.648
+       "prob_aprendida": 0.633
       },
       {
        "partido_id": 1563335,
@@ -1342,22 +1372,24 @@
        "liga_id": 40,
        "local": "Swansea",
        "visitante": "Preston",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Swansea–Preston",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "Swansea 6/10 · Preston 8/10",
-       "valor_mercado": -0.048,
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Swansea–Preston",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Swansea 7/10 · Preston 6/10",
+       "valor_mercado": 0.03,
+       "prob_xg": 0.674,
+       "xg_esperado": 3.45,
        "posiciones": [
         7,
         24,
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.638
+       "prob_aprendida": 0.59
       },
       {
        "partido_id": 1563344,
@@ -1439,7 +1471,7 @@
        "prob_aprendida": 0.507
       }
      ],
-     "cuota": 455.61
+     "cuota": 768.5
     }
    },
    "combis_partido": []

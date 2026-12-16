@@ -1,7 +1,7 @@
 # Maritimo – Lusitânia Lourosa
 **Taça de Portugal** · Round of 16 · 16/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
 _Actualizadas: 16/12 13:08_

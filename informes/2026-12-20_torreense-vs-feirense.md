@@ -1,16 +1,16 @@
 # Torreense – Feirense
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 19:00 (hora España) · Estadio Manuel Marques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:29_
+_Actualizadas: 16/12 18:10_
 
 - **1X2:** 1 **1.73**  ·  X **3.40**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.28**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.05** · menos **1.75**
     - 3,5: más **3.75** · menos **1.25**
@@ -28,6 +28,9 @@ _Actualizadas: 15/12 17:29_
     - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9,5: más **1.82** · menos **1.98**
+- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
 - **1X2 descanso:** 1 **2.40**  ·  X **2.20**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -40,6 +43,11 @@ _Actualizadas: 15/12 17:29_
 - **Win Both Halves:** 1 **5.50**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **9.00**  ·  Home/No **2.75**  ·  Draw/No **9.00**  ·  Away/No **7.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.20**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.73** · menos **2.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 
 ## Estadísticas de equipo
 | | Torreense (total) | Torreense en casa | Feirense (total) | Feirense fuera |

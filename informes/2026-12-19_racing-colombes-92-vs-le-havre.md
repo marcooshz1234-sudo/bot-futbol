@@ -1,10 +1,10 @@
 # Racing Colombes 92 – Le Havre
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España) · Stade Alphonse Le Gallo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:29_
+_Actualizadas: 16/12 18:09_
 
 - **1X2:** 1 **4.33**  ·  X **3.50**  ·  2 **1.67**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.25**  ·  X2 **1.18**

@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 43,
+   "n": 44,
    "verdes": 20,
    "rojos": 7,
    "nulos": 0,
@@ -19,7 +19,7 @@
    "prob_cuota": 17.431
   },
   "Tipster Pérez": {
-   "n": 36,
+   "n": 38,
    "verdes": 10,
    "rojos": 7,
    "nulos": 0,
@@ -145,7 +145,7 @@
    "prob_cuota": 4.037
   },
   "TipsPro": {
-   "n": 9,
+   "n": 10,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
@@ -258,7 +258,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 67,
+   "n": 68,
    "verdes": 45,
    "rojos": 17,
    "nulos": 0,
@@ -1587,11 +1587,32 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "To Qualify Napoli": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta 1ª parte Napoli o empate + Napoli clasifica": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Team To Score In Both Halves Home Yes": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 272,
+   "n": 274,
    "verdes": 66,
    "rojos": 32,
    "nulos": 0,
@@ -1850,6 +1871,13 @@
    "unidades": 1.58,
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.118
+  },
+  "PSG": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   },
   "Celta Vigo": {
    "n": 1,
@@ -2300,7 +2328,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 250,
+   "n": 251,
    "verdes": 110,
    "rojos": 50,
    "nulos": 0,
@@ -2309,7 +2337,7 @@
    "prob_cuota": 75.732
   },
   "goles": {
-   "n": 106,
+   "n": 107,
    "verdes": 27,
    "rojos": 14,
    "nulos": 0,
@@ -2318,7 +2346,7 @@
    "prob_cuota": 28.438
   },
   "casa/fuera": {
-   "n": 96,
+   "n": 98,
    "verdes": 26,
    "rojos": 13,
    "nulos": 0,
@@ -2374,7 +2402,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 150,
+   "n": 152,
    "verdes": 53,
    "rojos": 29,
    "nulos": 0,
@@ -2392,7 +2420,7 @@
    "prob_cuota": 8.554
   },
   "<1,50": {
-   "n": 72,
+   "n": 74,
    "verdes": 36,
    "rojos": 13,
    "nulos": 0,
@@ -2419,7 +2447,7 @@
  },
  "liga": {
   "?": {
-   "n": 77,
+   "n": 79,
    "verdes": 25,
    "rojos": 7,
    "nulos": 0,
@@ -2517,6 +2545,15 @@
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.251
   },
+  "Coppa Italia": {
+   "n": 8,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.25,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.444
+  },
   "Ligue 1": {
    "n": 7,
    "verdes": 0,
@@ -2525,15 +2562,6 @@
    "unidades": -3.0,
    "resueltos_con_cuota": 3,
    "prob_cuota": 0.835
-  },
-  "Coppa Italia": {
-   "n": 6,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.25,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.444
   },
   "DFB Pokal": {
    "n": 2,
@@ -2599,7 +2627,7 @@
  },
  "lado": {
   "partido": {
-   "n": 247,
+   "n": 250,
    "verdes": 50,
    "rojos": 25,
    "nulos": 0,
@@ -2608,7 +2636,7 @@
    "prob_cuota": 40.622
   },
   "local": {
-   "n": 110,
+   "n": 111,
    "verdes": 72,
    "rojos": 29,
    "nulos": 0,
@@ -2628,7 +2656,7 @@
  },
  "por_que": {
   "—": {
-   "n": 341,
+   "n": 345,
    "verdes": 109,
    "rojos": 63,
    "nulos": 0,
@@ -2702,7 +2730,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 400,
+   "n": 404,
    "verdes": 143,
    "rojos": 70,
    "nulos": 0,

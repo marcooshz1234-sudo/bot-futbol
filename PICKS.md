@@ -1,6 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-16 13:13 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-16 18:13 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Miércoles 16/12
 
@@ -23,10 +23,10 @@ _Generado el 2026-12-16 13:13 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 ## Sábado 19/12
 
-**🤪 Combi loca · cuota 14,06**
+**🤪 Combi loca · cuota 14,22**
 - Amarante hace más de 4,5 córners (1,67) · Amarante 7/8 · Chaves (en contra) 5/7
 - RB Leipzig hace más de 4,5 córners (1,73) · RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10
-- Más de 8,5 córners en Burgos–Girona (1,73) · Burgos 7/8 · Girona 6/8
+- Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt (1,75) · Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10
 - Edo Kayembe: 1+ tiros (1,25) · Edo Kayembe 9/10
 - Gana el Cordoba (2,25) · Real Sociedad II 6/10 · Cordoba 7/10
 
@@ -34,8 +34,8 @@ _Generado el 2026-12-16 13:13 (hora España). Cuotas de Bet365. Criterio: cuota 
 |---|---|---|---|---|---|
 | 15:00 | Amarante hace más de 4,5 córners | corners | 1.67 | 80% | Amarante 7/8 · Chaves (en contra) 5/7 |
 | 18:30 | RB Leipzig hace más de 4,5 córners | corners | 1.73 | 80% | RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10 |
-| 18:30 | Más de 8,5 córners en Burgos–Girona | corners | 1.73 | 81% | Burgos 7/8 · Girona 6/8 |
 | 15:30 | Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt | corners | 1.75 | 75% | Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10 |
+| 18:30 | Más de 8,5 córners en Burgos–Girona | corners | 1.73 | 81% | Burgos 7/8 · Girona 6/8 |
 | 13:30 | Edo Kayembe: 1+ tiros | jugador | 1.25 | 90% | Edo Kayembe 9/10 |
 | 18:30 | Gana el Cordoba | resultado | 2.25 | 65% | Real Sociedad II 6/10 · Cordoba 7/10 |
 

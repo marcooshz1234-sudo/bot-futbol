@@ -1,10 +1,10 @@
 # Alcione – Juventus U23
 **Serie C** · Girone A - 19 · 19/12/2026 14:30 (hora España) · Stadio Ferruccio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 18:09_
 
 - **1X2:** 1 **2.30**  ·  X **3.20**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.50**
