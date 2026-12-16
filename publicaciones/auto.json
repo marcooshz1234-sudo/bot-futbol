@@ -37061,7 +37061,7 @@
       1.67,
       1.62,
       2.2,
-      1.67,
+      1.62,
       1.83,
       1.91
     ],
@@ -37074,7 +37074,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T09:50"
   },
   {
     "id": "2026-12-16-loca-th-1200-picks",
