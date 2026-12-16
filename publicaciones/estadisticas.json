@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 10:25",
+ "actualizado": "2026-12-16 10:36",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -58,9 +58,9 @@
  "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:30",
+  "hora": "11:00",
   "dia": "2026-12-16",
-  "titulo": "Miércoles | partidos de hoy - ganadore"
+  "titulo": "Reto escalera · día 1/7"
  },
  "ayer": null,
  "escalera": {
@@ -400,13 +400,13 @@
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 39,
+   "posts": 40,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 7,
-   "likes_media": 0.1,
+   "posts": 6,
+   "likes_media": 0.2,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {

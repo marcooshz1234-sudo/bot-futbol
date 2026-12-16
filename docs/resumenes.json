@@ -5789,14 +5789,14 @@
   },
   "2026-12-16": {
     "dia": "2026-12-16",
-    "total": 11,
+    "total": 12,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -5864,13 +5864,19 @@
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
         "estado": "pendiente",
         "cuota": 16.11
+      },
+      {
+        "id": "2026-12-16-ganadores-resto",
+        "titulo": "🏆 MIÉRCOLES | PARTIDOS DE HOY - GANADORES ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 45
+      "total": 50
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤑 COMBI x63,03 🤑 · 63,03 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · pendiente\n⏳ 💰🚀 LA LOCURA DE x197 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 667€ 💶 · pendiente\n⏳ 💰🚀 COMBI POR 93,38 💰🚀 · 93,38 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS FEMENINA - GANADORES ⚽ · pendiente\n⏳ 🤑💸 COMBI x63,40 🤑💸 · 63,40 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,11 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤑 COMBI x63,03 🤑 · 63,03 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · pendiente\n⏳ 💰🚀 LA LOCURA DE x197 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 667€ 💶 · pendiente\n⏳ 💰🚀 COMBI POR 93,38 💰🚀 · 93,38 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS FEMENINA - GANADORES ⚽ · pendiente\n⏳ 🤑💸 COMBI x63,40 🤑💸 · 63,40 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,11 · pendiente\n⏳ 🏆 MIÉRCOLES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
   }
 }
