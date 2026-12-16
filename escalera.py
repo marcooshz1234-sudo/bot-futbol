@@ -143,6 +143,28 @@ def elegir_pool_(fecha, prob_min, comb_min, relajado=False):
     return mejor
 
 
+# 16/12: competiciones de las que puede salir la escalera: 5 grandes, Europa y las copas de esos países
+ESCALERA_LIGAS = {140, 39, 135, 78, 61, 2, 3, 848, 143, 45, 48, 137, 81, 66}
+
+
+def escalera_valida(sel, cuota):
+    """16/12: la escalera del bot, de una competición grande y con cuota total de 1,40 a 1,90 (Marcos 15/12)."""
+    import sistema_picks as SP
+    if not (SP.CUOTA[0] <= float(cuota or 0) <= SP.CUOTA[1]):
+        return False
+    for p in sel or []:
+        liga = p.get("liga_id")
+        if liga is None:
+            try:
+                import grandes_ligas
+                liga = grandes_ligas.liga_de(p.get("partido_id"))
+            except Exception:
+                liga = None
+        if liga not in ESCALERA_LIGAS:
+            return False
+    return True
+
+
 def elegir(dia, compartir=False, fecha=None):
     """Dos picks de partidos distintos con cuota total en rango, los más fiables primero.
     No comparte selección con la combi segura del mismo día; si así no sale ninguna pareja, se permite
@@ -152,7 +174,13 @@ def elegir(dia, compartir=False, fecha=None):
         # por datos de los últimos 10 de los dos equipos (picks_datos), sin jugadores (la escalera no espera alineación)
         try:
             import picks_datos as PD
-            cs = PD.candidatos(fecha, 1.60, 2.10)
+            # 16/12 (Marcos: «el bot tiene que llegar a los mismos picks que tú»; salió «Lusitânia Lourosa o empate»
+            # @1,80 de la Copa de Portugal): mismo filtro que los picks de Telegram (sistema_picks: 75 %, @1,40-1,90,
+            # mercados permitidos) y solo competiciones grandes (ESCALERA_LIGAS)
+            import sistema_picks as SP
+            cs = [p for p in PD.candidatos(fecha, *SP.CUOTA)
+                  if p.get("liga_id") in ESCALERA_LIGAS
+                  and SP.evaluar(f"{p.get('partido_id')}|{p.get('mercado')}|{p.get('opcion')}", p["cuota"], p["fuerza"]).get("ok")]
             eu = any(p.get("liga_id") in PD.EUROPA for p in cs)
             cs = sorted(cs, key=lambda p: (p["fuerza"] + (0.05 if eu and p.get("liga_id") in PD.EUROPA else 0),
                                            p["cuota"]), reverse=True)
@@ -301,6 +329,9 @@ def main():
             if ya:
                 continue
             elegido = elegir(picks["dias"].get(dia) or {"picks": [], "mejores_por_partido": []}, fecha=dia)
+            if elegido and not escalera_valida(elegido[1], elegido[2]):   # 16/12: nada de Copa de Portugal ni cuotas fuera
+                print("Escalera: la elegida no pasa (competición o cuota); se avisa al privado para ponerla a mano")
+                elegido = None
             if elegido:
                 _, sel, cuota = elegido
                 ahora = datetime.now(MADRID)
