@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 10:57",
+ "actualizado": "2026-12-16 11:07",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -58,9 +58,9 @@
  "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "11:20",
   "dia": "2026-12-16",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Combi por 114"
  },
  "ayer": null,
  "escalera": {
@@ -399,19 +399,19 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 4,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 40,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.2,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 3,
-   "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Picks": {
