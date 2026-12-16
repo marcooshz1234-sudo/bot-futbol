@@ -107,6 +107,13 @@ def cuota_de_verde(p, texto):
     return float(m.group(1).replace(",", ".")) if m else None
 
 
+def pausa_contenido(p, control):
+    """16/12 13:00 (Marcos: «páralo todo y vamos a revisarlo con lo nuevo»). control.json «pausa_telegram»: true para
+    el contenido NUEVO de Telegram (picks, escalera, combis, copias, buenos días…) pero no los verdes, rojos, resúmenes
+    ni el directo de lo ya publicado. A diferencia de «pausa», no toca Threads/Instagram (van aparte)."""
+    return bool(control.get("pausa_telegram")) and not ES_RESULTADO.search(p.get("id", "")) and not p.get("verde_de")
+
+
 def ok_automatico(p, ahora):
     """16/12 (orden de Marcos, punto 1: «Si a las 10:30 no he contestado, sale la tuya»): un post con requiere_ok y
     «ok_auto»: "HH:MM" (la escalera que propone Claude) sale solo a esa hora de su día si Marcos no ha dicho nada.
@@ -407,6 +414,8 @@ def main(objetivo=None):
         if p.get("solo_en") and "telegram" not in p["solo_en"]:   # 12/11: la combi de solo Threads salió en Telegram
             continue
         if ambiguo(p.get("error")):
+            continue
+        if pausa_contenido(p, control):   # 16/12 (Marcos: «páralo todo y vamos a revisarlo»): solo Telegram
             continue
         try:   # 21/11 (Marcos): los días de las 5 grandes, en Telegram solo picks de ellas (nada de Eredivisie…)
             import grandes_ligas

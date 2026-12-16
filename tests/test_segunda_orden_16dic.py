@@ -166,3 +166,14 @@ class JugadorConAlineacion(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PausaTelegram(unittest.TestCase):
+    def test_para_lo_nuevo_no_los_verdes(self):
+        import publicar_telegram as PT
+        c = {"pausa_telegram": True}
+        self.assertTrue(PT.pausa_contenido({"id": "2026-12-16-pick-claude-x"}, c))
+        self.assertTrue(PT.pausa_contenido({"id": "2026-12-16-escalera-r3"}, c))
+        self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-verde-auto-x", "verde_de": "x"}, c))
+        self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-balance-auto"}, c))
+        self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-pick-claude-x"}, {}))
