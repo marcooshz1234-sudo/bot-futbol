@@ -146,13 +146,48 @@ def elegir_pool_(fecha, prob_min, comb_min, relajado=False):
 # 16/12: competiciones de las que puede salir la escalera: 5 grandes, Europa y las copas de esos países
 # 16/12 11:20 (Marcos: «la gracia de la escalera es doblar y doblar: cuotas entre 1,80 y 2,20; las de 1,40 son para el canal»)
 ESCALERA_CUOTA = (1.80, 2.20)
+# 16/12 12:28 (Marcos: «activa el listón propio de la escalera… solo a la escalera, no a los picks del canal»)
+LISTON_ESCALERA = 0.62     # probabilidad estimada mínima
+VENTAJA_ESCALERA = 0.08    # y al menos 8 puntos sobre 1/cuota
+# Regla final de la escalera (16/12 12:28, manda sobre las anteriores): obligatoria todos los días; preferencia 1 pick
+# de @1,80 a @2,20; plan B (solo si es difícil encontrar uno): 2 picks FÁCILES de partidos distintos cuya cuota juntos
+# se acerque a doblar; prohibido @1,40-1,60 o dejar el día sin escalera.
+PLAN_B_CUOTA = (1.75, 2.20)    # «acercarse a doblar»: nunca por debajo de 1,75
+PLAN_B_PROB_PATA = 0.80        # cada pata, fácil (80 %+)
+PLAN_B_CUOTA_PATA = (1.20, 1.55)
+
+
+def pasa_liston_escalera(prob, cuota):
+    """62 % y 8 puntos de ventaja sobre 1/cuota (solo escalera)."""
+    try:
+        prob, cuota = float(prob), float(cuota)
+    except (TypeError, ValueError):
+        return False
+    return prob >= LISTON_ESCALERA and prob - 1 / cuota >= VENTAJA_ESCALERA
+
+
+def plan_b_valido(picks):
+    """2 patas de partidos distintos, cada una fácil (80 %+, @1,20-1,55), y juntas de @1,75 a @2,20."""
+    if len(picks) != 2 or picks[0].get("partido_id") == picks[1].get("partido_id"):
+        return False
+    total = 1.0
+    for p in picks:
+        c, pr = float(p.get("cuota") or 0), p.get("prob", p.get("fuerza"))
+        if not (PLAN_B_CUOTA_PATA[0] <= c <= PLAN_B_CUOTA_PATA[1]) or pr is None or float(pr) < PLAN_B_PROB_PATA:
+            return False
+        total *= c
+    return PLAN_B_CUOTA[0] <= round(total, 2) <= PLAN_B_CUOTA[1]
 ESCALERA_LIGAS = {140, 39, 135, 78, 61, 2, 3, 848, 143, 45, 48, 137, 81, 66}
 
 
 def escalera_valida(sel, cuota):
     """16/12: la escalera del bot, de una competición grande y con cuota de 1,80 a 2,20 (Marcos 16/12 11:20)."""
     import sistema_picks as SP
-    if not (ESCALERA_CUOTA[0] <= float(cuota or 0) <= ESCALERA_CUOTA[1]):
+    sel = list(sel or [])
+    if len(sel) == 2:   # 16/12 12:28: plan B, dos patas fáciles que se acerquen a doblar
+        if not plan_b_valido(sel):
+            return False
+    elif len(sel) > 2 or not (ESCALERA_CUOTA[0] <= float(cuota or 0) <= ESCALERA_CUOTA[1]):
         return False
     for p in sel or []:
         liga = p.get("liga_id")
@@ -180,15 +215,25 @@ def elegir(dia, compartir=False, fecha=None):
             # @1,80 de la Copa de Portugal): mismo filtro que los picks de Telegram (sistema_picks: 75 %, @1,40-1,90,
             # mercados permitidos) y solo competiciones grandes (ESCALERA_LIGAS)
             import sistema_picks as SP
+            # 16/12 12:28: listón propio de la escalera (62 % y 8 de ventaja); mercados prohibidos fuera igual
             cs = [p for p in PD.candidatos(fecha, *ESCALERA_CUOTA)
-                  if p.get("liga_id") in ESCALERA_LIGAS
-                  and SP.evaluar(f"{p.get('partido_id')}|{p.get('mercado')}|{p.get('opcion')}", min(p["cuota"], SP.CUOTA[1]), p["fuerza"]).get("ok")]   # la cuota de escalera pasa de 1,90: se evalúa con el tope (más estricto)
+                  if p.get("liga_id") in ESCALERA_LIGAS and p.get("tipo") != "jugador"
+                  and SP.clase(p.get("mercado"), p.get("opcion")) != "prohibido"
+                  and pasa_liston_escalera(p["fuerza"], p["cuota"])]
             eu = any(p.get("liga_id") in PD.EUROPA for p in cs)
             cs = sorted(cs, key=lambda p: (p["fuerza"] + (0.05 if eu and p.get("liga_id") in PD.EUROPA else 0),
                                            p["cuota"]), reverse=True)
             for p in cs:
-                if p["tipo"] != "jugador" and p["fuerza"] >= 0.70:
-                    return None, [dict(p)], round(p["cuota"], 2)
+                return None, [dict(p)], round(p["cuota"], 2)
+            # plan B: 2 fáciles de partidos distintos que juntos se acerquen a doblar
+            faciles = sorted([p for p in PD.candidatos(fecha, *PLAN_B_CUOTA_PATA)
+                              if p.get("liga_id") in ESCALERA_LIGAS and p.get("tipo") != "jugador"
+                              and SP.clase(p.get("mercado"), p.get("opcion")) != "prohibido"
+                              and p["fuerza"] >= PLAN_B_PROB_PATA], key=lambda p: -p["fuerza"])
+            for i, a in enumerate(faciles):
+                for b in faciles[i + 1:]:
+                    if plan_b_valido([a, b]):
+                        return None, [dict(a), dict(b)], round(a["cuota"] * b["cuota"], 2)
         except Exception as e:
             print("escalera (datos):", str(e)[:150])
     if fecha:

@@ -272,12 +272,11 @@ def plan(cands, maximo=None, dia=None):
     return sale
 
 
-LISTON_ESCALERA_PROPUESTO = 0.62   # propuesta (NO activa): a @1,80-2,20 la casa da 45-55 %; 75 % no aparece nunca
-
-
-def escalera_propuesta(dia, liston=LISTON_ESCALERA_PROPUESTO, ventaja=0.08):
-    """Lo que saldría de escalera con un listón propio (62 % y 8 puntos de ventaja). Solo para enseñarlo."""
+def escalera_propuesta(dia, liston=None, ventaja=None):
+    """16/12 12:28 (Marcos: activado): candidatos de escalera con su listón propio (62 % y 8 puntos), @1,80-2,20."""
     import escalera as E
+    liston = E.LISTON_ESCALERA if liston is None else liston
+    ventaja = E.VENTAJA_ESCALERA if ventaja is None else ventaja
     lo, hi = E.ESCALERA_CUOTA
     hist = PD._hist()
     out = []
@@ -296,10 +295,23 @@ def escalera_propuesta(dia, liston=LISTON_ESCALERA_PROPUESTO, ventaja=0.08):
 
 
 def escalera(dia):
-    """Propuesta de escalera con la misma lógica, de @1,80 a @2,20 (Marcos 16/12)."""
-    import escalera as E
-    cs = [p for p in candidatos(dia, *E.ESCALERA_CUOTA) if p.get("liga_id") in E.ESCALERA_LIGAS and not p.get("necesita_ok")]
+    """Propuesta de escalera (listón propio 62 % / 8 puntos, @1,80-2,20)."""
+    cs = escalera_propuesta(dia)
     return cs[0] if cs else None
+
+
+def escalera_plan_b(dia):
+    """Plan B: 2 picks fáciles (80 %+, @1,20-1,55) de partidos distintos que juntos se acerquen a doblar."""
+    import escalera as E
+    fac = [p for p in candidatos(dia, *E.PLAN_B_CUOTA_PATA, desbloquear="todo") if p["prob"] >= E.PLAN_B_PROB_PATA
+           and p.get("liga_id") in E.ESCALERA_LIGAS]
+    fac = sorted(fac, key=lambda p: -p["prob"])
+    out = []
+    for i, a in enumerate(fac):
+        for b in fac[i + 1:]:
+            if E.plan_b_valido([a, b]):
+                out.append((a, b, round(a["cuota"] * b["cuota"], 2)))
+    return sorted(out, key=lambda x: -(x[0]["prob"] * x[1]["prob"]))
 
 
 def desbloqueos(dia):
@@ -329,15 +341,14 @@ def vista_previa(dia):
         lin.append(f"| {i} | {p['texto']} | {p['local']}–{p['visitante']} · {p['fecha'][11:16]} | {_c(p['cuota'])} | "
                    f"{p['detalle']} | {p['prob']:.0%} | {p['familia']}{' · NUEVO' if p.get('mercado_nuevo') else ''} | {estado} |")
     e = escalera(dia)
-    lin += ["", "Escalera (@1,80-2,20): " + (f"{e['texto']} {_c(e['cuota'])} ({e['prob']:.0%}; {e['detalle']})" if e
-                                            else "ninguna pasa el listón")]
+    lin += [""]
     sf = sin_cuota_en_feed(dia)
     if sf:
         lin += ["", "Líneas fuertes que el feed de bet365 NO trae (mirar la cuota en bet365 a mano):"]
         lin += [f"  • {p['texto']} ({p['local']}–{p['visitante']}): {p['prob']:.0%} · {p['detalle']} · cuota justa ~@{p['cuota_justa']:.2f}".replace(".", ",", 1)
                 for p in sf[:8]]
     ep = escalera_propuesta(dia)
-    lin.append("Escalera con listón propio PROPUESTO (62 % y 8 puntos de ventaja, no activo): " +
+    lin.append("Escalera (listón propio 62 % y 8 puntos): " +
                ("; ".join(f"{p['texto']} {_c(p['cuota'])} ({p['prob']:.0%}; {p['detalle']})" for p in ep[:3]) or "ninguna"))
     d = desbloqueos(dia)
     if d:

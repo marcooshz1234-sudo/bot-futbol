@@ -150,8 +150,16 @@ def calidad(p):
         total = 1.0
         for c in cs:
             total *= c
-        if not (E.ESCALERA_CUOTA[0] <= round(total, 2) <= E.ESCALERA_CUOTA[1]):
+        if len(cs) == 2:   # plan B (16/12 12:28): dos fáciles que se acerquen a doblar
+            if not (E.PLAN_B_CUOTA[0] <= round(total, 2) <= E.PLAN_B_CUOTA[1]) or \
+                    not all(E.PLAN_B_CUOTA_PATA[0] <= c <= E.PLAN_B_CUOTA_PATA[1] for c in cs):
+                return f"escalera de 2 patas a @{total:.2f}: el plan B pide dos fáciles y juntas de {E.PLAN_B_CUOTA[0]} a {E.PLAN_B_CUOTA[1]}"
+            return None
+        if len(cs) > 2 or not (E.ESCALERA_CUOTA[0] <= round(total, 2) <= E.ESCALERA_CUOTA[1]):
             return f"escalera a @{total:.2f}: fuera de {E.ESCALERA_CUOTA[0]}-{E.ESCALERA_CUOTA[1]}"
+        prob = p.get("prob_estimada")
+        if prob is not None and not E.pasa_liston_escalera(prob, total):
+            return f"escalera al {float(prob):.0%} con @{total:.2f}: no llega al 62 % y 8 puntos de ventaja"
         return None
     r = SP.evaluar_post(p)
     return None if r.get("ok") else (r.get("motivo") or "no pasa el listón")

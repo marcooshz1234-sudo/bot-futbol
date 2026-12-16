@@ -35,7 +35,8 @@ def proponer(dia, fid, mercado, opcion, cuota, texto_pick, porque, hora_partido=
     import escalera as E
     cuota = float(cuota)
     if not (E.ESCALERA_CUOTA[0] <= cuota <= E.ESCALERA_CUOTA[1]):
-        raise ValueError(f"cuota {cuota} fuera de la escalera ({E.ESCALERA_CUOTA[0]}-{E.ESCALERA_CUOTA[1]})")
+        raise ValueError(f"cuota {cuota} fuera de la escalera ({E.ESCALERA_CUOTA[0]}-{E.ESCALERA_CUOTA[1]}); "
+                         "para el plan B de 2 picks fáciles, usa proponer_plan_b()")
     est = json.loads(ESTADO.read_text(encoding="utf-8"))
     act = est.get("actual") or {}
     if act and act.get("dia") and act["dia"] < dia:
