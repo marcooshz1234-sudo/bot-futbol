@@ -222,7 +222,8 @@
   "bucle-avisos-2026121601": "2026-12-16T01:09",
   "prensa-1651286-d82c14f9": "2026-12-16T01:21",
   "prensa-1651283-edc81658": "2026-12-16T01:21",
-  "bucle-avisos-2026121602": "2026-12-16T02:01"
+  "bucle-avisos-2026121602": "2026-12-16T02:01",
+  "prensa-1636432-ef4bc9ad": "2026-12-16T02:22"
  },
  "abiertos": [
   {
@@ -234,20 +235,20 @@
    "t": "📉 Inter Milano (fem.)–Arsenal (fem.) Home: la cuota ha pasado de 2.75 a 3.40 (+24%) desde que se hizo «🎰 COMBI POR 102 🎰» (12:40). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-12-16-1638298|Home Corners Over/Under|Over 2.5",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, loca-th-0040-picks)"
-  },
-  {
-   "clave": "repe-2026-12-16-1639883|Both Teams Score|Yes",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0700-x100, loca-th-0920-x50)"
-  },
-  {
    "clave": "repe-2026-12-16-1638336|Total - Home|Over 0.5",
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, combi-tres)"
   },
   {
    "clave": "repe-2026-12-16-1638314|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0700-x100, combi-partido-1638314)"
+  },
+  {
+   "clave": "repe-2026-12-16-1639883|Both Teams Score|Yes",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0700-x100, loca-th-0920-x50)"
+  },
+  {
+   "clave": "repe-2026-12-16-1638298|Home Corners Over/Under|Over 2.5",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, loca-th-0040-picks)"
   },
   {
    "clave": "repe-2026-12-16-1648198|Win Both Halves|Home",
@@ -258,8 +259,12 @@
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-0040-picks, combi-tres)"
   },
   {
-   "clave": "repe-2026-12-16-1639883|Home Player Shots|Scott McTominay - 3",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-0040-picks, loca-th-0100-x50)"
+   "clave": "repe-2026-12-16-1638307|Total - Home|Over 0.5",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-noche-2230-x50, loca-th-0040-picks)"
+  },
+  {
+   "clave": "repe-2026-12-16-1638329|Total - Away|Over 0.5",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-0040-picks, pick-seguro-6)"
   },
   {
    "clave": "repe-2026-12-16-1647902|Home Player Shots|Florian Wirtz - 2",
@@ -270,12 +275,8 @@
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-noche-2230-x50, loca-th-0040-picks)"
   },
   {
-   "clave": "repe-2026-12-16-1638329|Total - Away|Over 0.5",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-0040-picks, pick-seguro-6)"
-  },
-  {
-   "clave": "repe-2026-12-16-1638307|Total - Home|Over 0.5",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-noche-2230-x50, loca-th-0040-picks)"
+   "clave": "repe-2026-12-16-1639883|Home Player Shots|Scott McTominay - 3",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-picks, loca-th-0040-picks, loca-th-0100-x50)"
   },
   {
    "clave": "repe-2026-12-16-1647902|Away Player Shots|Evanilson - 2",
@@ -286,15 +287,15 @@
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0040-picks, loca-th-0500-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-16-1638290|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0100-x50, loca-th-0700-x100)"
-  },
-  {
    "clave": "repe-2026-12-16-1638336|Both Teams Score|Yes",
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0100-x50, loca-th-0700-x100)"
   },
   {
-   "clave": "repe-2026-12-16-1639883|Double Chance|Draw/Away",
+   "clave": "repe-2026-12-16-1638290|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0100-x50, loca-th-0700-x100)"
+  },
+  {
+   "clave": "repe-2026-12-16-1638307|Double Chance|Home/Draw",
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-tapados, loca-th-0300-tapados, loca-th-0940-tapados)"
   },
   {
@@ -306,7 +307,7 @@
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-tapados, loca-th-0100-x50, loca-th-0300-tapados)"
   },
   {
-   "clave": "repe-2026-12-16-1638307|Double Chance|Home/Draw",
+   "clave": "repe-2026-12-16-1639883|Double Chance|Draw/Away",
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-tapados, loca-th-0300-tapados, loca-th-0940-tapados)"
   },
   {
@@ -318,12 +319,12 @@
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-0400-x500, loca-th-0600-reto, loca-th-1240-x100)"
   },
   {
-   "clave": "repe-2026-12-16-1647902|To Win Either Half|Away",
-   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-0400-x500, loca-th-0600-reto, loca-th-0920-x50)"
-  },
-  {
    "clave": "repe-2026-12-16-1638314|Match Winner|Home",
    "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-0400-x500, loca-th-0600-reto, loca-th-1240-x100)"
+  },
+  {
+   "clave": "repe-2026-12-16-1647902|To Win Either Half|Away",
+   "t": "🔁 16/12: el mismo pronóstico en 3 posts (loca-th-0400-x500, loca-th-0600-reto, loca-th-0920-x50)"
   },
   {
    "clave": "repe-2026-12-16-1638307|Away Corners Over/Under|Over 5.5",
@@ -347,11 +348,15 @@
   },
   {
    "clave": "prensa-1639883-882e7de9",
-   "t": "📰 Napoli–Fiorentina: «De Bruyne y Beukema, en duda para el Napoli vs. Fiorentina de Copa Italia» (懂球帝) · tenemos 12 post(s) de este partido: loca-th-0300-tapados, loca-th-0400-x500, loca-th-0500-lista-corners, loca-th-0600-reto, loca-th-0700-x100, loca-th-0920-x50, loca-th-0940-tapados, loca-th-1000-lista-corners, ganadores-resto, loca-th-1100-x1000, loca-th-1140-lista-corners, loca-th-1240-x100"
+   "t": "📰 Napoli–Fiorentina: «De Bruyne y Beukema, en duda para el Napoli vs. Fiorentina de Copa Italia» (懂球帝) · tenemos 13 post(s) de este partido: pick-tip-1, loca-th-0300-tapados, loca-th-0400-x500, loca-th-0500-lista-corners, loca-th-0600-reto, loca-th-0700-x100, loca-th-0920-x50, loca-th-0940-tapados, loca-th-1000-lista-corners, ganadores-resto, loca-th-1100-x1000, loca-th-1140-lista-corners, loca-th-1240-x100"
   },
   {
    "clave": "prensa-1648198-de8050f3",
    "t": "📰 PSV Eindhoven–Vitesse: «PSV Eindhoven vs Vitesse: hora, canal de TV, forma, cara a cara y lesiones | Copa de los Países Bajos | All Fo» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
+  },
+  {
+   "clave": "prensa-1636432-ef4bc9ad",
+   "t": "📰 FK Jablonec–FC Iberia 1999: «FK Jablonec vs Iberia 1999 Tbilisi: hora, canal de TV, forma, cara a cara y lesiones | Conference League | All» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-conference"
   },
   {
    "clave": "bucle-avisos-2026121602",
@@ -362,8 +367,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-16T02:11",
+ "revisado": "2026-12-16T02:22",
  "historial": [
+  {
+   "hora": "2026-12-16T02:22",
+   "t": "📰 FK Jablonec–FC Iberia 1999: «FK Jablonec vs Iberia 1999 Tbilisi: hora, canal de TV, forma, cara a cara y lesiones | Conference League | All» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-conference",
+   "k": "prensa-1636432-ef4bc9ad"
+  },
   {
    "hora": "2026-12-16T02:01",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -658,11 +668,6 @@
    "hora": "2026-12-15T16:08",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026121516"
-  },
-  {
-   "hora": "2026-12-15T15:58",
-   "t": "📰 Bologna–Palermo: «Lesión de Lewis Ferguson: Bologna pierde a su medio dos meses» (KarloBag.eu) · tenemos 2 post(s) de este partido: pick-claude-palermo, combi-loca",
-   "k": "prensa-1638207-264c8ba6"
   }
  ]
 }

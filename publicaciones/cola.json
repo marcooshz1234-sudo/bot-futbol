@@ -10378,5 +10378,24 @@
       "facebook": null,
       "threads": "17909542737355867"
     }
+  },
+  {
+    "id": "2026-12-16-pick-tip-1",
+    "fecha": "2026-12-16T02:23",
+    "texto": "Vamos con otro pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🍀 Gana el Napoli @1,70\n\n⚽ Napoli – Fiorentina · hoy 21:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1639883|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.7
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
   }
 ]

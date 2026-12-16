@@ -11186,5 +11186,25 @@
    5,
    0
   ]
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7352",
+  "dia": "2026-12-16",
+  "local": "Napoli",
+  "visitante": "Fiorentina",
+  "partido_id": 1639883,
+  "texto": "Gana el Napoli",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.65,
+  "stake": 2,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "cuota_bet365": 1.7,
+   "prob_cuota": 0.606
+  }
  }
 ]

@@ -136,7 +136,7 @@
    "prob_cuota": 4.813
   },
   "ENZO TIPSTER🇦🇷": {
-   "n": 11,
+   "n": 12,
    "verdes": 4,
    "rojos": 3,
    "nulos": 0,
@@ -258,7 +258,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 66,
+   "n": 67,
    "verdes": 45,
    "rojos": 17,
    "nulos": 0,
@@ -1788,6 +1788,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.039
   },
+  "Napoli": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -1.0,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.5
+  },
   "AC Milan": {
    "n": 2,
    "verdes": 2,
@@ -2119,15 +2128,6 @@
    "nulos": 0,
    "unidades": 0.0
   },
-  "Napoli": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.5
-  },
   "Oviedo": {
    "n": 1,
    "verdes": 0,
@@ -2300,7 +2300,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 249,
+   "n": 250,
    "verdes": 110,
    "rojos": 50,
    "nulos": 0,
@@ -2374,7 +2374,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 149,
+   "n": 150,
    "verdes": 53,
    "rojos": 29,
    "nulos": 0,
@@ -2527,7 +2527,7 @@
    "prob_cuota": 0.835
   },
   "Coppa Italia": {
-   "n": 5,
+   "n": 6,
    "verdes": 1,
    "rojos": 0,
    "nulos": 0,
@@ -2608,7 +2608,7 @@
    "prob_cuota": 40.622
   },
   "local": {
-   "n": 109,
+   "n": 110,
    "verdes": 72,
    "rojos": 29,
    "nulos": 0,
@@ -2628,7 +2628,7 @@
  },
  "por_que": {
   "—": {
-   "n": 340,
+   "n": 341,
    "verdes": 109,
    "rojos": 63,
    "nulos": 0,
@@ -2702,7 +2702,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 399,
+   "n": 400,
    "verdes": 143,
    "rojos": 70,
    "nulos": 0,
