@@ -35456,7 +35456,7 @@
       "1647902|Corners Over Under|Over 10.5"
     ],
     "cuotas": [
-      1.8,
+      1.73,
       1.85,
       1.83,
       1.82,
@@ -35471,7 +35471,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T10:12"
   },
   {
     "id": "2026-12-16-pick-seguro-3",
