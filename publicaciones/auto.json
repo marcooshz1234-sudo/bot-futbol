@@ -36173,7 +36173,7 @@
       1.73,
       3.5,
       1.82,
-      3.0,
+      2.75,
       2.62
     ],
     "solo_en": [
@@ -36185,7 +36185,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T16:34"
   },
   {
     "id": "2026-12-16-loca-th-1820-x50",
