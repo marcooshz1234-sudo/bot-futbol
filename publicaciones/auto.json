@@ -36065,8 +36065,8 @@
       3.25,
       1.82,
       2.5,
-      2.62,
-      2.38
+      2.38,
+      2.3
     ],
     "solo_en": [
       "threads"
@@ -36077,7 +36077,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-16T15:30"
   },
   {
     "id": "2026-12-16-loca-th-1720-x1000",
