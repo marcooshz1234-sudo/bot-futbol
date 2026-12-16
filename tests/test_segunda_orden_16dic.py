@@ -177,3 +177,4 @@ class PausaTelegram(unittest.TestCase):
         self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-verde-auto-x", "verde_de": "x"}, c))
         self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-balance-auto"}, c))
         self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-pick-claude-x"}, {}))
+        self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-pick-claude-x", "ok_marcos": True}, c))
