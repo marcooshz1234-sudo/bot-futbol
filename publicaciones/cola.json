@@ -10512,7 +10512,14 @@
     "sel": [],
     "cuotas": [],
     "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1654366|Goals Over/Under|Over 1.5 · 1651283|Both Teams Score|Yes · 1647901|Double Chance|Home/Draw · 1638298|Goals Over/Under|Over 2.5 · 1638307|Match Winner|Away · 1638336|Both Teams Score|Yes · 1654372|Double Chance|Draw/Away · 1647902|Ambos tarjeta|Sí"
+    "nota": "patas: 1654366|Goals Over/Under|Over 1.5 · 1651283|Both Teams Score|Yes · 1647901|Double Chance|Home/Draw · 1638298|Goals Over/Under|Over 2.5 · 1638307|Match Winner|Away · 1638336|Both Teams Score|Yes · 1654372|Double Chance|Draw/Away · 1647902|Ambos tarjeta|Sí",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   },
   {
     "id": "2026-12-16-escalera-r3",
