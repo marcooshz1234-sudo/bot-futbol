@@ -144,13 +144,15 @@ def elegir_pool_(fecha, prob_min, comb_min, relajado=False):
 
 
 # 16/12: competiciones de las que puede salir la escalera: 5 grandes, Europa y las copas de esos países
+# 16/12 11:20 (Marcos: «la gracia de la escalera es doblar y doblar: cuotas entre 1,80 y 2,20; las de 1,40 son para el canal»)
+ESCALERA_CUOTA = (1.80, 2.20)
 ESCALERA_LIGAS = {140, 39, 135, 78, 61, 2, 3, 848, 143, 45, 48, 137, 81, 66}
 
 
 def escalera_valida(sel, cuota):
-    """16/12: la escalera del bot, de una competición grande y con cuota total de 1,40 a 1,90 (Marcos 15/12)."""
+    """16/12: la escalera del bot, de una competición grande y con cuota de 1,80 a 2,20 (Marcos 16/12 11:20)."""
     import sistema_picks as SP
-    if not (SP.CUOTA[0] <= float(cuota or 0) <= SP.CUOTA[1]):
+    if not (ESCALERA_CUOTA[0] <= float(cuota or 0) <= ESCALERA_CUOTA[1]):
         return False
     for p in sel or []:
         liga = p.get("liga_id")
@@ -178,9 +180,9 @@ def elegir(dia, compartir=False, fecha=None):
             # @1,80 de la Copa de Portugal): mismo filtro que los picks de Telegram (sistema_picks: 75 %, @1,40-1,90,
             # mercados permitidos) y solo competiciones grandes (ESCALERA_LIGAS)
             import sistema_picks as SP
-            cs = [p for p in PD.candidatos(fecha, *SP.CUOTA)
+            cs = [p for p in PD.candidatos(fecha, *ESCALERA_CUOTA)
                   if p.get("liga_id") in ESCALERA_LIGAS
-                  and SP.evaluar(f"{p.get('partido_id')}|{p.get('mercado')}|{p.get('opcion')}", p["cuota"], p["fuerza"]).get("ok")]
+                  and SP.evaluar(f"{p.get('partido_id')}|{p.get('mercado')}|{p.get('opcion')}", min(p["cuota"], SP.CUOTA[1]), p["fuerza"]).get("ok")]   # la cuota de escalera pasa de 1,90: se evalúa con el tope (más estricto)
             eu = any(p.get("liga_id") in PD.EUROPA for p in cs)
             cs = sorted(cs, key=lambda p: (p["fuerza"] + (0.05 if eu and p.get("liga_id") in PD.EUROPA else 0),
                                            p["cuota"]), reverse=True)

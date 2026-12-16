@@ -9,13 +9,13 @@ class EscaleraFiltro(unittest.TestCase):
         self.assertFalse(E.escalera_valida(sel, 1.8))
 
     def test_copa_italia_vale(self):
-        sel = [{"partido_id": 1639883, "liga_id": 137, "cuota": 1.5}]
-        self.assertTrue(E.escalera_valida(sel, 1.5))
+        sel = [{"partido_id": 1639883, "liga_id": 137, "cuota": 1.95}]
+        self.assertTrue(E.escalera_valida(sel, 1.95))   # 16/12 11:20: escalera de 1,80 a 2,20
 
     def test_cuota_fuera(self):
-        sel = [{"partido_id": 1, "liga_id": 140, "cuota": 2.1}]
-        self.assertFalse(E.escalera_valida(sel, 2.1))
-        self.assertFalse(E.escalera_valida(sel, 1.3))
+        sel = [{"partido_id": 1, "liga_id": 140, "cuota": 2.3}]
+        self.assertFalse(E.escalera_valida(sel, 2.3))
+        self.assertFalse(E.escalera_valida(sel, 1.40))   # las de 1,40 son para el canal
 
 
 if __name__ == "__main__":
