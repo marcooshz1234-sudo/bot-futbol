@@ -1,10 +1,10 @@
 # Twente – Kairat Almaty
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · De Grolsch Veste
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **1.18**  ·  X **7.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **4.50**

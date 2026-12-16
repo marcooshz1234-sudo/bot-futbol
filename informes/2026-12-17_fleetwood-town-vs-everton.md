@@ -1,18 +1,18 @@
 # Fleetwood Town – Everton
 **Carabao Cup** · Quarter-finals · 17/12/2026 21:00 (hora España) · Highbury Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:09_
 
-- **1X2:** 1 **11.00**  ·  X **6.00**  ·  2 **1.27**
+- **1X2:** 1 **10.00**  ·  X **5.75**  ·  2 **1.27**
 - **Doble oportunidad:** 1X **3.75**  ·  12 **1.12**  ·  X2 **1.05**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
-    - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
-    - 3,5: más **2.50** · menos **1.50**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **4.50** · menos **1.18**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
@@ -43,8 +43,8 @@ _Actualizadas: 16/12 06:56_
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
-- **To Win Either Half:** 1 **5.00**  ·  2 **1.14**
-- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.83**
+- **To Win Either Half:** 1 **4.50**  ·  2 **1.14**
+- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.91**
 - **Win Both Halves:** 1 **51.00**  ·  2 **2.62**
 - **Results/Both Teams Score:** Home/Yes **19.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **3.10**  ·  Home/No **17.00**  ·  Draw/No **15.00**  ·  Away/No **1.91**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **3.75**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **2.62**

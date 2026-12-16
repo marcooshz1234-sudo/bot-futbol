@@ -1,10 +1,10 @@
 # Atalanta – Mjallby AIF
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **1.18**  ·  X **7.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **4.50**
@@ -31,7 +31,7 @@ _Actualizadas: 16/12 06:56_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **4.50** · menos **1.18**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.92** · menos **1.88**
 - **Córners 1X2:** 1 **1.22**  ·  X **10.00**  ·  2 **5.00**
 - **1X2 descanso:** 1 **1.53**  ·  X **3.10**  ·  2 **9.50**
 - **Goals Over/Under - Second Half:**

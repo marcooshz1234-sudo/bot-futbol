@@ -1,10 +1,10 @@
 # Frosinone – Lazio
 **Serie A** · Regular Season - 16 · 18/12/2026 18:30 (hora España) · PSC Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:09_
 
 - **1X2:** 1 **2.90**  ·  X **4.00**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.25**  ·  X2 **1.40**

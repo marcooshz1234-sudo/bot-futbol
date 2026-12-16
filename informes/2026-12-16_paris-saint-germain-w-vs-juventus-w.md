@@ -1,10 +1,10 @@
 # Paris Saint Germain W – Juventus W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Parc des Princes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:55_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **1.48**  ·  X **4.75**  ·  2 **6.00**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.17**  ·  X2 **2.62**

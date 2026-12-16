@@ -1,20 +1,20 @@
 # Sporting CP – Atlético CP
 **Taça de Portugal** · Round of 16 · 16/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:55_
+_Actualizadas: 16/12 13:08_
 
-- **1X2:** 1 **1.09**  ·  X **8.50**  ·  2 **23.00**
+- **1X2:** 1 **1.10**  ·  X **8.50**  ·  2 **21.00**
 - **Doble oportunidad:** 1X **1.01**  ·  12 **1.08**  ·  X2 **7.00**
-- **Ambos marcan:** Sí **2.25**  ·  No **1.57**
+- **Ambos marcan:** Sí **2.38**  ·  No **1.53**
 - **Goles más/menos:**
     - 1,5: más **1.10** · menos **7.00**
-    - 2,5: más **1.33** · menos **3.40**
+    - 2,5: más **1.36** · menos **3.10**
     - 3,5: más **1.83** · menos **1.83**
-    - 4,5: más **2.75** · menos **1.40**
-    - 5,5: más **5.00** · menos **1.17**
+    - 4,5: más **3.00** · menos **1.36**
+    - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.18** · menos **4.50**
@@ -34,21 +34,21 @@ _Actualizadas: 16/12 06:55_
     - 10: más **1.85** · menos **1.95**
     - 10,5: más **2.00** · menos **1.73**
     - 11: más **1.98** · menos **1.82**
-- **1X2 descanso:** 1 **1.36**  ·  X **3.50**  ·  2 **15.00**
+- **1X2 descanso:** 1 **1.36**  ·  X **3.50**  ·  2 **17.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.11** · menos **6.50**
     - 1,5: más **1.57** · menos **2.25**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
     - 4,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
-- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **4.33**  ·  No **1.20**
 - **To Win Either Half:** 1 **1.06**  ·  2 **8.00**
 - **To Score In Both Halves By Teams:** 1 **1.50**  ·  2 **15.00**
 - **Win Both Halves:** 1 **1.83**  ·  2 **101.00**
-- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **11.00**  ·  Away/Yes **34.00**  ·  Home/No **1.67**  ·  Draw/No **21.00**  ·  Away/No **29.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **2.50**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **3.60**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.02**  ·  Menos de 5 **1.78**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **11.00**  ·  Away/Yes **41.00**  ·  Home/No **1.62**  ·  Draw/No **21.00**  ·  Away/No **34.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.62**  ·  o/no 2.5 **2.40**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **3.50**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**
 
 ## Estadísticas de equipo
 | | Sporting CP (total) | Sporting CP en casa | Atlético CP (total) | Atlético CP fuera |

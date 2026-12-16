@@ -1,10 +1,10 @@
 # Stade Bordelais – Lorient
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Sainte-Germaine
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:09_
 
 - **1X2:** 1 **26.00**  ·  X **11.00**  ·  2 **1.06**
 - **Doble oportunidad:** 1X **10.00**  ·  12 **1.05**  ·  X2 **1.01**

@@ -1,10 +1,10 @@
 # Pafos – Heart Of Midlothian
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stelios Kyriakides Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:09_
 
 - **1X2:** 1 **2.30**  ·  X **3.60**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.57**
@@ -30,7 +30,7 @@ _Actualizadas: 16/12 06:56_
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.92** · menos **1.88**
 - **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.10**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.40**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**

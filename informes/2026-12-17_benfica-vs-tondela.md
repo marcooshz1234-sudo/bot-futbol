@@ -1,10 +1,49 @@
 # Benfica – Tondela
 **Taça de Portugal** · Round of 16 · 17/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 16/12 13:09_
+
+- **1X2:** 1 **1.12**  ·  X **7.50**  ·  2 **19.00**
+- **Doble oportunidad:** 1X **1.02**  ·  12 **1.10**  ·  X2 **6.00**
+- **Ambos marcan:** Sí **2.38**  ·  No **1.53**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.70**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.73** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **2.62** · menos **1.44**
+    - 1,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **1.44**  ·  X **3.10**  ·  2 **17.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **7.00**  ·  No **1.10**
+- **Both Teams To Score - Second Half:** Sí **5.00**  ·  No **1.17**
+- **To Win Either Half:** 1 **1.08**  ·  2 **7.00**
+- **To Score In Both Halves By Teams:** 1 **1.62**  ·  2 **15.00**
+- **Win Both Halves:** 1 **2.00**  ·  2 **101.00**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **10.00**  ·  Away/Yes **29.00**  ·  Home/No **1.67**  ·  Draw/No **19.00**  ·  Away/No **26.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.10**  ·  o/no 2.5 **2.60**  ·  u/yes 2.5 **17.00**  ·  u/no 2.5 **2.75**
 
 ## Estadísticas de equipo
 | | Benfica (total) | Benfica en casa | Tondela (total) | Tondela fuera |

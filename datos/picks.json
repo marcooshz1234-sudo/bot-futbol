@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16 07:17",
+ "generado": "2026-12-16 13:13",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -30,28 +30,6 @@
      "arbitro": "M. Caputi",
      "arbitro_tarjetas": 1.8,
      "prob_aprendida": 0.66
-    },
-    {
-     "partido_id": 1647901,
-     "fecha": "2026-12-16T20:30",
-     "competicion": "Carabao Cup",
-     "liga_id": 48,
-     "local": "Crystal Palace",
-     "visitante": "Sunderland",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Crystal Palace ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Crystal Palace 8/10 · Sunderland (en contra) 8/10",
-     "valor_mercado": -0.144,
-     "movimiento": -0.205,
-     "cuota_inicial": 2.1,
-     "arbitro": "Thomas Bramall",
-     "arbitro_tarjetas": 3.8,
-     "prob_aprendida": 0.625
     }
    ],
    "mejores_por_partido": [
@@ -76,28 +54,6 @@
      "arbitro": "M. Caputi",
      "arbitro_tarjetas": 1.8,
      "prob_aprendida": 0.66
-    },
-    {
-     "partido_id": 1647901,
-     "fecha": "2026-12-16T20:30",
-     "competicion": "Carabao Cup",
-     "liga_id": 48,
-     "local": "Crystal Palace",
-     "visitante": "Sunderland",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Crystal Palace ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Crystal Palace 8/10 · Sunderland (en contra) 8/10",
-     "valor_mercado": -0.144,
-     "movimiento": -0.205,
-     "cuota_inicial": 2.1,
-     "arbitro": "Thomas Bramall",
-     "arbitro_tarjetas": 3.8,
-     "prob_aprendida": 0.625
     }
    ],
    "combis": {
@@ -109,6 +65,28 @@
    "estilos": {
     "atreve": {
      "picks": [
+      {
+       "partido_id": 1647901,
+       "fecha": "2026-12-16T20:30",
+       "competicion": "Carabao Cup",
+       "liga_id": 48,
+       "local": "Crystal Palace",
+       "visitante": "Sunderland",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Crystal Palace ve más de 1,5 tarjetas",
+       "cuota": 1.83,
+       "frecuencia": 0.8,
+       "ventaja": 0.254,
+       "detalle": "Crystal Palace 8/10 · Sunderland (en contra) 8/10",
+       "valor_mercado": -0.062,
+       "movimiento": -0.129,
+       "cuota_inicial": 2.1,
+       "arbitro": "Thomas Bramall",
+       "arbitro_tarjetas": 3.7,
+       "prob_aprendida": 0.623
+      },
       {
        "partido_id": 1639883,
        "fecha": "2026-12-16T21:00",
@@ -150,27 +128,9 @@
        "arbitro": "I. Martincic",
        "arbitro_tarjetas": 3.7,
        "prob_aprendida": 0.617
-      },
-      {
-       "partido_id": 1651283,
-       "fecha": "2026-12-16T19:00",
-       "competicion": "Taça de Portugal",
-       "liga_id": 96,
-       "local": "Maritimo",
-       "visitante": "Lusitânia Lourosa",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Maritimo–Lusitânia Lourosa",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Maritimo 7/10 · Lusitânia Lourosa 7/10",
-       "valor_mercado": 0.029,
-       "prob_aprendida": 0.577
       }
      ],
-     "cuota": 6.36
+     "cuota": 6.47
     }
    },
    "combis_partido": []
@@ -234,6 +194,24 @@
     "tema": {
      "picks": [
       {
+       "partido_id": 1651282,
+       "fecha": "2026-12-17T20:00",
+       "competicion": "Taça de Portugal",
+       "liga_id": 96,
+       "local": "União de Leiria",
+       "visitante": "FC Porto",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "União de Leiria marca",
+       "cuota": 2.5,
+       "frecuencia": 0.65,
+       "ventaja": 0.25,
+       "detalle": "União de Leiria 7/10 · FC Porto (en contra) 6/10",
+       "valor_mercado": 0.25,
+       "prob_aprendida": 0.635
+      },
+      {
        "partido_id": 1636436,
        "fecha": "2026-12-17T21:00",
        "competicion": "Conference",
@@ -254,31 +232,9 @@
        "prob_xg": 0.661,
        "xg_esperado": 3.11,
        "prob_aprendida": 0.649
-      },
-      {
-       "partido_id": 1636461,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "Pafos",
-       "visitante": "Heart Of Midlothian",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Pafos gana alguna de las dos partes",
-       "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "Pafos 6/10 · Heart Of Midlothian 8/10",
-       "valor_mercado": 0.031,
-       "movimiento": 0.031,
-       "cuota_inicial": 1.62,
-       "arbitro": "Juan Martinez Munuera",
-       "arbitro_tarjetas": 3.8,
-       "prob_aprendida": 0.62
       }
      ],
-     "cuota": 3.19,
+     "cuota": 4.77,
      "titulo": "🏠 JUEVES DE LOS DE CASA",
      "tema": "casa"
     },
@@ -327,6 +283,73 @@
        "prob_aprendida": 0.63
       },
       {
+       "partido_id": 1636461,
+       "fecha": "2026-12-17T21:00",
+       "competicion": "Conference",
+       "liga_id": 848,
+       "local": "Pafos",
+       "visitante": "Heart Of Midlothian",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Pafos gana alguna de las dos partes",
+       "cuota": 1.67,
+       "frecuencia": 0.7,
+       "ventaja": 0.101,
+       "detalle": "Pafos 6/10 · Heart Of Midlothian 8/10",
+       "valor_mercado": 0.031,
+       "movimiento": 0.031,
+       "cuota_inicial": 1.62,
+       "arbitro": "Juan Martinez Munuera",
+       "arbitro_tarjetas": 3.8,
+       "prob_aprendida": 0.62
+      }
+     ],
+     "cuota": 5.33,
+     "titulo": "🟢 COMBI CONFERENCE",
+     "liga": "Conference"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1636384,
+       "fecha": "2026-12-17T21:00",
+       "competicion": "Conference",
+       "liga_id": 848,
+       "local": "Atalanta",
+       "visitante": "Mjallby AIF",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en Atalanta–Mjallby AIF",
+       "cuota": 1.9,
+       "frecuencia": 0.706,
+       "ventaja": 0.18,
+       "detalle": "Atalanta 7/10 · Mjallby AIF 5/7",
+       "valor_mercado": 0.027,
+       "arbitro": "Manfredas Lukjancukas",
+       "arbitro_tarjetas": 3.9,
+       "prob_aprendida": 0.598
+      },
+      {
+       "partido_id": 1654374,
+       "fecha": "2026-12-17T19:00",
+       "competicion": "Copa del Rey",
+       "liga_id": 143,
+       "local": "Cadiz",
+       "visitante": "Sporting Gijon",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Cadiz gana alguna de las dos partes",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Cadiz 7/10 · Sporting Gijon 6/10",
+       "valor_mercado": -0.065,
+       "prob_aprendida": 0.636
+      },
+      {
        "partido_id": 1636413,
        "fecha": "2026-12-17T21:00",
        "competicion": "Conference",
@@ -349,9 +372,7 @@
        "prob_aprendida": 0.512
       }
      ],
-     "cuota": 7.02,
-     "titulo": "🟢 COMBI CONFERENCE",
-     "liga": "Conference"
+     "cuota": 7.23
     }
    },
    "combis_partido": []
@@ -533,30 +554,6 @@
   "2026-12-19": {
    "picks": [
     {
-     "partido_id": 1575258,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "Borussia Dortmund",
-     "mercado": "Home Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "RB Leipzig hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-     "valor_mercado": 0.018,
-     "posiciones": [
-      5,
-      1,
-      18
-     ],
-     "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.666
-    },
-    {
      "partido_id": 1576567,
      "fecha": "2026-12-19T15:00",
      "competicion": "Segunda Liga",
@@ -573,6 +570,30 @@
      "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
      "valor_mercado": 0.0,
      "prob_aprendida": 0.68
+    },
+    {
+     "partido_id": 1575258,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "RB Leipzig",
+     "visitante": "Borussia Dortmund",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "RB Leipzig hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+     "valor_mercado": 0.03,
+     "posiciones": [
+      5,
+      1,
+      18
+     ],
+     "contexto": "peor_lejos_arriba",
+     "prob_aprendida": 0.652
     },
     {
      "partido_id": 1570072,
@@ -666,7 +687,7 @@
      "frecuencia": 0.65,
      "ventaja": 0.206,
      "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-     "valor_mercado": 0.014,
+     "valor_mercado": 0.0,
      "posiciones": [
       20,
       8,
@@ -678,30 +699,6 @@
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1575258,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "Borussia Dortmund",
-     "mercado": "Home Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "RB Leipzig hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-     "valor_mercado": 0.018,
-     "posiciones": [
-      5,
-      1,
-      18
-     ],
-     "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.666
-    },
-    {
      "partido_id": 1576567,
      "fecha": "2026-12-19T15:00",
      "competicion": "Segunda Liga",
@@ -718,6 +715,30 @@
      "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
      "valor_mercado": 0.0,
      "prob_aprendida": 0.68
+    },
+    {
+     "partido_id": 1575258,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "RB Leipzig",
+     "visitante": "Borussia Dortmund",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "RB Leipzig hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+     "valor_mercado": 0.03,
+     "posiciones": [
+      5,
+      1,
+      18
+     ],
+     "contexto": "peor_lejos_arriba",
+     "prob_aprendida": 0.652
     },
     {
      "partido_id": 1570072,
@@ -811,7 +832,7 @@
      "frecuencia": 0.65,
      "ventaja": 0.206,
      "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-     "valor_mercado": 0.014,
+     "valor_mercado": 0.0,
      "posiciones": [
       20,
       8,
@@ -826,30 +847,6 @@
     "cuota_3": null,
     "loca": {
      "picks": [
-      {
-       "partido_id": 1575258,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "RB Leipzig",
-       "visitante": "Borussia Dortmund",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "RB Leipzig hace más de 4,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.8,
-       "ventaja": 0.222,
-       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-       "valor_mercado": 0.018,
-       "posiciones": [
-        5,
-        1,
-        18
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.666
-      },
       {
        "partido_id": 1576567,
        "fecha": "2026-12-19T15:00",
@@ -867,6 +864,30 @@
        "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
        "valor_mercado": 0.0,
        "prob_aprendida": 0.68
+      },
+      {
+       "partido_id": 1575258,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "RB Leipzig",
+       "visitante": "Borussia Dortmund",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "RB Leipzig hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.8,
+       "ventaja": 0.222,
+       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+       "valor_mercado": 0.03,
+       "posiciones": [
+        5,
+        1,
+        18
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.652
       },
       {
        "partido_id": 1570072,
@@ -936,7 +957,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.206,
        "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-       "valor_mercado": 0.014,
+       "valor_mercado": 0.0,
        "posiciones": [
         20,
         8,
@@ -1207,14 +1228,14 @@
        "frecuencia": 0.8,
        "ventaja": 0.222,
        "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-       "valor_mercado": 0.018,
+       "valor_mercado": 0.03,
        "posiciones": [
         5,
         1,
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.666
+       "prob_aprendida": 0.652
       },
       {
        "partido_id": 1575261,
@@ -1408,7 +1429,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.206,
        "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-       "valor_mercado": 0.014,
+       "valor_mercado": 0.0,
        "posiciones": [
         20,
         8,
@@ -1498,22 +1519,24 @@
      "liga_id": 135,
      "local": "Atalanta",
      "visitante": "Napoli",
-     "mercado": "Double Chance",
-     "opcion": "Home/Draw",
-     "tipo": "resultado",
-     "texto": "Atalanta o empate",
-     "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Atalanta 9/10 · Napoli 7/10",
-     "valor_mercado": 0.031,
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.78,
+     "frecuencia": 0.75,
+     "ventaja": 0.188,
+     "detalle": "Atalanta 7/10 · Napoli 8/10",
+     "valor_mercado": 0.079,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.78,
      "posiciones": [
       9,
       10,
       20
      ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.626
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.596
     },
     {
      "partido_id": 1552261,
@@ -1538,32 +1561,6 @@
      ],
      "contexto": "peor_lejos_medio",
      "prob_aprendida": 0.643
-    },
-    {
-     "partido_id": 1550239,
-     "fecha": "2026-12-20T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Atalanta",
-     "visitante": "Napoli",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.73,
-     "frecuencia": 0.75,
-     "ventaja": 0.172,
-     "detalle": "Atalanta 7/10 · Napoli 8/10",
-     "valor_mercado": -0.011,
-     "movimiento": -0.028,
-     "cuota_inicial": 1.78,
-     "posiciones": [
-      9,
-      10,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.612
     },
     {
      "partido_id": 1557517,
@@ -1722,11 +1719,13 @@
      "opcion": "Yes",
      "tipo": "goles",
      "texto": "Ambos marcan en FC Andorra–Cadiz",
-     "cuota": 1.67,
+     "cuota": 1.8,
      "frecuencia": 0.8,
-     "ventaja": 0.201,
+     "ventaja": 0.244,
      "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-     "valor_mercado": -0.046,
+     "valor_mercado": 0.029,
+     "movimiento": 0.078,
+     "cuota_inicial": 1.67,
      "prob_xg": 0.556,
      "xg_esperado": 2.74,
      "posiciones": [
@@ -1735,7 +1734,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.599
+     "prob_aprendida": 0.573
     },
     {
      "partido_id": 1550240,
@@ -1841,22 +1840,24 @@
      "liga_id": 135,
      "local": "Atalanta",
      "visitante": "Napoli",
-     "mercado": "Double Chance",
-     "opcion": "Home/Draw",
-     "tipo": "resultado",
-     "texto": "Atalanta o empate",
-     "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Atalanta 9/10 · Napoli 7/10",
-     "valor_mercado": 0.031,
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.78,
+     "frecuencia": 0.75,
+     "ventaja": 0.188,
+     "detalle": "Atalanta 7/10 · Napoli 8/10",
+     "valor_mercado": 0.079,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.78,
      "posiciones": [
       9,
       10,
       20
      ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.626
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.596
     },
     {
      "partido_id": 1557517,
@@ -1986,11 +1987,13 @@
      "opcion": "Yes",
      "tipo": "goles",
      "texto": "Ambos marcan en FC Andorra–Cadiz",
-     "cuota": 1.67,
+     "cuota": 1.8,
      "frecuencia": 0.8,
-     "ventaja": 0.201,
+     "ventaja": 0.244,
      "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-     "valor_mercado": -0.046,
+     "valor_mercado": 0.029,
+     "movimiento": 0.078,
+     "cuota_inicial": 1.67,
      "prob_xg": 0.556,
      "xg_esperado": 2.74,
      "posiciones": [
@@ -1999,7 +2002,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.599
+     "prob_aprendida": 0.573
     },
     {
      "partido_id": 1550240,
@@ -2142,22 +2145,24 @@
        "liga_id": 135,
        "local": "Atalanta",
        "visitante": "Napoli",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Atalanta o empate",
-       "cuota": 1.67,
-       "frecuencia": 0.8,
-       "ventaja": 0.201,
-       "detalle": "Atalanta 9/10 · Napoli 7/10",
-       "valor_mercado": 0.031,
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Atalanta–Napoli",
+       "cuota": 1.78,
+       "frecuencia": 0.75,
+       "ventaja": 0.188,
+       "detalle": "Atalanta 7/10 · Napoli 8/10",
+       "valor_mercado": 0.079,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.78,
        "posiciones": [
         9,
         10,
         20
        ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.626
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.596
       },
       {
        "partido_id": 1557517,
@@ -2248,120 +2253,13 @@
        "prob_aprendida": 0.648
       }
      ],
-     "cuota": 9.57
+     "cuota": 10.2
     },
     "doble": null
    },
    "estilos": {
     "liga": {
      "picks": [
-      {
-       "partido_id": 1575574,
-       "fecha": "2026-12-20T17:00",
-       "competicion": "Primeira Liga",
-       "liga_id": 94,
-       "local": "SC Braga",
-       "visitante": "Academico Viseu",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9",
-       "tipo": "corners",
-       "texto": "Más de 9 córners en SC Braga–Academico Viseu",
-       "cuota": 2.02,
-       "frecuencia": 0.667,
-       "ventaja": 0.172,
-       "detalle": "SC Braga 6/9 · Academico Viseu 6/9",
-       "valor_mercado": 0.02,
-       "posiciones": [
-        6,
-        8,
-        18
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.625
-      },
-      {
-       "partido_id": 1575576,
-       "fecha": "2026-12-20T17:00",
-       "competicion": "Primeira Liga",
-       "liga_id": 94,
-       "local": "Famalicao",
-       "visitante": "FC Porto",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Famalicao marca",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Famalicao 7/10 · FC Porto (en contra) 6/10",
-       "valor_mercado": 0.04,
-       "movimiento": 0.111,
-       "cuota_inicial": 1.62,
-       "prob_xg": 0.675,
-       "xg_esperado": 2.85,
-       "posiciones": [
-        10,
-        1,
-        18
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.626
-      },
-      {
-       "partido_id": 1575575,
-       "fecha": "2026-12-20T19:00",
-       "competicion": "Primeira Liga",
-       "liga_id": 94,
-       "local": "Estrela",
-       "visitante": "Maritimo",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Maritimo hace más de 4,5 córners",
-       "cuota": 2.1,
-       "frecuencia": 0.75,
-       "ventaja": 0.274,
-       "detalle": "Estrela (en contra) 6/8 · Maritimo 6/8",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        14,
-        17,
-        18
-       ],
-       "contexto": "peor_igualado_abajo",
-       "prob_aprendida": 0.552
-      }
-     ],
-     "cuota": 7.64,
-     "titulo": "🇵🇹 COMBI LIGA PORTUGAL",
-     "liga": "Primeira Liga"
-    },
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1550239,
-       "fecha": "2026-12-20T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Atalanta",
-       "visitante": "Napoli",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Atalanta hace más de 4,5 córners",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Atalanta 6/10 · Napoli (en contra) 7/10",
-       "valor_mercado": 0.028,
-       "posiciones": [
-        9,
-        10,
-        20
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.632
-      },
       {
        "partido_id": 1570069,
        "fecha": "2026-12-20T14:00",
@@ -2385,6 +2283,109 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.603
+      },
+      {
+       "partido_id": 1570079,
+       "fecha": "2026-12-20T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Tenerife",
+       "visitante": "Oviedo",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Tenerife gana alguna de las dos partes",
+       "cuota": 1.67,
+       "frecuencia": 0.7,
+       "ventaja": 0.101,
+       "detalle": "Tenerife 6/10 · Oviedo 8/10",
+       "valor_mercado": 0.031,
+       "movimiento": 0.031,
+       "cuota_inicial": 1.62,
+       "posiciones": [
+        13,
+        11,
+        22
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.616
+      },
+      {
+       "partido_id": 1570071,
+       "fecha": "2026-12-20T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "FC Andorra",
+       "visitante": "Cadiz",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en FC Andorra–Cadiz",
+       "cuota": 1.8,
+       "frecuencia": 0.8,
+       "ventaja": 0.244,
+       "detalle": "FC Andorra 7/10 · Cadiz 9/10",
+       "valor_mercado": 0.029,
+       "movimiento": 0.078,
+       "cuota_inicial": 1.67,
+       "prob_xg": 0.556,
+       "xg_esperado": 2.74,
+       "posiciones": [
+        16,
+        21,
+        22
+       ],
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.573
+      }
+     ],
+     "cuota": 5.35,
+     "titulo": "🇪🇸 COMBI SEGUNDA",
+     "liga": "Segunda"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1550239,
+       "fecha": "2026-12-20T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Atalanta",
+       "visitante": "Napoli",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Atalanta hace más de 4,5 córners",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Atalanta 6/10 · Napoli (en contra) 7/10",
+       "valor_mercado": 0.083,
+       "posiciones": [
+        9,
+        10,
+        20
+       ],
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.632
+      },
+      {
+       "partido_id": 1565342,
+       "fecha": "2026-12-20T16:00",
+       "competicion": "Liga I",
+       "liga_id": 283,
+       "local": "Uta Arad",
+       "visitante": "Universitatea Cluj",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en Uta Arad–Universitatea Cluj",
+       "cuota": 1.82,
+       "frecuencia": 0.75,
+       "ventaja": 0.201,
+       "detalle": "Uta Arad 8/10 · Universitatea Cluj 7/10",
+       "valor_mercado": 0.058,
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1552261,
@@ -2413,7 +2414,7 @@
        "prob_aprendida": 0.623
       }
      ],
-     "cuota": 5.96
+     "cuota": 6.09
     }
    },
    "combis_partido": []

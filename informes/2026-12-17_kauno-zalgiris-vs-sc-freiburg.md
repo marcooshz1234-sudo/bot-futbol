@@ -1,10 +1,10 @@
 # Kauno Žalgiris – SC Freiburg
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Darius and Girėnas Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:09_
 
 - **1X2:** 1 **11.00**  ·  X **6.50**  ·  2 **1.22**
 - **Doble oportunidad:** 1X **4.00**  ·  12 **1.11**  ·  X2 **1.05**
@@ -49,7 +49,7 @@ _Actualizadas: 16/12 06:56_
     - 2,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 5,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
 - **Away Player Shots On Target Total:** Yuito Suzuki **21.00**  ·  Rihito Yamamoto **41.00**  ·  Lucas Holer **8.00**  ·  Derry Scherhant **13.00**  ·  Lukas Kubler **29.00**  ·  Christian Gunter **67.00**  ·  Yannick Engelhardt **51.00**  ·  Berkay Yilmaz **67.00**  ·  Jan-Niklas Beste **23.00**  ·  Igor Matanovic **7.00**  ·  Philipp Treu **67.00**  ·  Anthony Jung **23.00**  ·  Bruno Ogbus **17.00**  ·  Jordy Makengo **81.00**  ·  Matthias Ginter **9.50**  ·  Max Rosenfelder **12.00**  ·  Maximilian Eggestein **29.00**  ·  Patrick Osterhage **41.00**  ·  Philipp Lienhart **12.00**  ·  Vincenzo Grifo **23.00**  ·  Cyriaque Irie **10.00**  ·  Keisuke Goto **13.00**
 - **Anytime Goal Scorer:** Fedor Cernych **8.00**  ·  Rokas Lekiatas **17.00**  ·  Vykintas Slivka **13.00**  ·  Gratas Sirgedas **11.00**  ·  Yuito Suzuki **2.30**  ·  Fabien Ourega **8.00**  ·  Amine Benchaib **7.00**  ·  Aldayr Hernandez **21.00**  ·  Tautvydas Burdzilauskas **17.00**  ·  Nosa Iyobosa Edokpolor **17.00**  ·  Anton Tolordava **21.00**  ·  Anthony Kalik **11.00**  ·  Luca Racic **21.00**  ·  Franco Baldassarra **11.00**  ·  Rihito Yamamoto **4.50**  ·  Lucas Holer **2.30**  ·  Derry Scherhant **2.62**  ·  Lukas Kubler **4.50**  ·  Christian Gunter **7.00**  ·  Yannick Engelhardt **6.50**  ·  Berkay Yilmaz **7.00**  ·  Ivan Fiolic **9.50**  ·  Lirim Kastrati **21.00**  ·  Jan-Niklas Beste **2.62**  ·  Motiejus Burba **7.00**  ·  Marko Konatar **21.00**  ·  Joris Moutachy **21.00**  ·  Leon Krekovic **7.00**  ·  Leonardo Ribeiro **7.00**  ·  Vejas Pocius **9.50**  ·  Adomas Uzkurnys **13.00**  ·  Igor Matanovic **1.91**  ·  Philipp Treu **7.00**  ·  Anthony Jung **9.50**  ·  Bruno Ogbus **7.00**  ·  Jordy Makengo **9.50**  ·  Matthias Ginter **6.00**  ·  Max Rosenfelder **8.50**  ·  Maximilian Eggestein **3.40**  ·  Patrick Osterhage **4.50**  ·  Philipp Lienhart **7.00**  ·  Vincenzo Grifo **2.50**  ·  Gabriel Debeljuh **6.00**  ·  Cyriaque Irie **3.10**  ·  Yukiyoshi Karashima **9.50**  ·  Keisuke Goto **2.62**  ·  Abner Renan Oliveira **6.50**
 

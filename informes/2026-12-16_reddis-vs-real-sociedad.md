@@ -1,26 +1,26 @@
 # Reddis – Real Sociedad
 **Copa del Rey** · Round of 32 · 16/12/2026 19:00 (hora España) · Estadi Municipal de Reus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:55_
+_Actualizadas: 16/12 13:08_
 
-- **1X2:** 1 **5.50**  ·  X **7.00**  ·  2 **1.33**
-- **Doble oportunidad:** 1X **3.75**  ·  12 **1.11**  ·  X2 **1.08**
-- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **1X2:** 1 **7.50**  ·  X **7.00**  ·  2 **1.25**
+- **Doble oportunidad:** 1X **3.25**  ·  12 **1.10**  ·  X2 **1.14**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
-    - 1,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.44** · menos **2.70**
     - 3,5: más **2.10** · menos **1.67**
     - 4,5: más **3.50** · menos **1.28**
-    - 5,5: más **6.50** · menos **1.11**
+    - 5,5: más **7.00** · menos **1.10**
     - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.33** · menos **1.20**
-    - 3,5: más **11.00** · menos **1.05**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **5.00** · menos **1.17**
@@ -33,19 +33,19 @@ _Actualizadas: 16/12 06:55_
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **1.98** · menos **1.82**
-- **1X2 descanso:** 1 **9.00**  ·  X **2.88**  ·  2 **1.62**
+- **1X2 descanso:** 1 **7.50**  ·  X **2.75**  ·  2 **1.67**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.12** · menos **6.00**
+    - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.67** · menos **2.10**
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **7.00** · menos **1.10**
-- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
-- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **4.33**  ·  2 **1.14**
-- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.80**
-- **Win Both Halves:** 1 **41.00**  ·  2 **2.50**
-- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **2.75**  ·  Home/No **17.00**  ·  Draw/No **21.00**  ·  Away/No **2.10**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **3.75**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.20**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **3.75**  ·  2 **1.17**
+- **To Score In Both Halves By Teams:** 1 **7.00**  ·  2 **1.83**
+- **Win Both Halves:** 1 **34.00**  ·  2 **2.75**
+- **Results/Both Teams Score:** Home/Yes **9.50**  ·  Draw/Yes **8.00**  ·  Away/Yes **2.75**  ·  Home/No **11.00**  ·  Draw/No **23.00**  ·  Away/No **2.38**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **4.33**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.20**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**
 
 ## Estadísticas de equipo

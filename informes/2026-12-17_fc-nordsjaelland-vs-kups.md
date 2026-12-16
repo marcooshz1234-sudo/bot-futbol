@@ -1,18 +1,18 @@
 # FC Nordsjaelland – KuPS
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Right to Dream Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **1.14**  ·  X **7.50**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.10**  ·  X2 **5.50**
 - **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
-    - 1,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.10** · menos **7.00**
     - 2,5: más **1.33** · menos **3.40**
-    - 3,5: más **1.80** · menos **1.91**
+    - 3,5: más **1.83** · menos **1.83**
     - 4,5: más **2.75** · menos **1.40**
     - 5,5: más **5.00** · menos **1.17**
     - 6,5: más **10.00** · menos **1.06**

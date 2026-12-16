@@ -1,10 +1,10 @@
 # Inter Club d'Escaldes – Aarhus
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **5.25**  ·  X **4.20**  ·  2 **1.55**
 - **Doble oportunidad:** 1X **2.38**  ·  12 **1.22**  ·  X2 **1.17**
@@ -13,7 +13,7 @@ _Actualizadas: 16/12 06:56_
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.57** · menos **2.35**
     - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.33** · menos **1.20**
+    - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**

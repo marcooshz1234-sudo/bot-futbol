@@ -1,10 +1,10 @@
 # Panathinaikos – Brighton
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Apostolos Nikolaidis Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **4.10**  ·  X **3.80**  ·  2 **1.83**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.25**  ·  X2 **1.22**
@@ -34,6 +34,7 @@ _Actualizadas: 16/12 06:56_
 - **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
 - **Tarjetas más/menos:**
     - 3,5: más **1.62** · menos **2.20**
+    - 4,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **4.50**  ·  X **2.30**  ·  2 **2.38**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**

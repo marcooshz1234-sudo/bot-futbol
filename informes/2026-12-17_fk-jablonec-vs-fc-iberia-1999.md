@@ -1,13 +1,13 @@
 # FK Jablonec – FC Iberia 1999
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadion Střelnice
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:56_
+_Actualizadas: 16/12 13:08_
 
 - **1X2:** 1 **1.40**  ·  X **5.00**  ·  2 **7.00**
-- **Doble oportunidad:** 1X **1.11**  ·  12 **1.17**  ·  X2 **2.75**
+- **Doble oportunidad:** 1X **1.10**  ·  12 **1.17**  ·  X2 **2.75**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.33**
@@ -43,7 +43,7 @@ _Actualizadas: 16/12 06:56_
 - **To Win Either Half:** 1 **1.22**  ·  2 **3.50**
 - **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **8.00**
 - **Win Both Halves:** 1 **3.40**  ·  2 **29.00**
-- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **6.00**  ·  Away/Yes **12.00**  ·  Home/No **2.38**  ·  Draw/No **15.00**  ·  Away/No **13.00**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **6.00**  ·  Away/Yes **12.00**  ·  Home/No **2.25**  ·  Draw/No **15.00**  ·  Away/No **13.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.62**
 - **Home Corners Over/Under:**
     - 5,5: más **1.80** · menos **1.91**

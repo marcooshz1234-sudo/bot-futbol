@@ -1,7 +1,7 @@
 # Bristol City – Cardiff
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · Ashton Gate Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 06:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 13:10._
 
 ## Cuotas Bet365
 _Actualizadas: 16/12 00:18_
