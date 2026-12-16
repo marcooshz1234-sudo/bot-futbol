@@ -10543,6 +10543,13 @@
     "nota": "proponer_escalera.py 16/12 12:33",
     "prob_estimada": 0.66,
     "enviado": "2026-12-16T12:36",
-    "mensaje_id": 895
+    "mensaje_id": 895,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
