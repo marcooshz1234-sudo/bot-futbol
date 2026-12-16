@@ -5789,14 +5789,14 @@
   },
   "2026-12-16": {
     "dia": "2026-12-16",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -5840,13 +5840,19 @@
         "titulo": "💶 RETO: DE 1€ A 667€ 💶",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-16-loca-th-0700-x100",
+        "titulo": "💰🚀 COMBI POR 93,38 💰🚀",
+        "estado": "pendiente",
+        "cuota": 93.38
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 31
+      "total": 36
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤑 COMBI x63,03 🤑 · 63,03 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · pendiente\n⏳ 💰🚀 LA LOCURA DE x197 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 667€ 💶 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤑 COMBI x63,03 🤑 · 63,03 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · pendiente\n⏳ 💰🚀 LA LOCURA DE x197 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 667€ 💶 · pendiente\n⏳ 💰🚀 COMBI POR 93,38 💰🚀 · 93,38 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
