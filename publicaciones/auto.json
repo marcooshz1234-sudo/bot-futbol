@@ -35001,9 +35001,9 @@
       "1647902|Anytime Goal Scorer|Alexander Isak"
     ],
     "cuotas": [
-      2.0,
-      2.3,
-      2.38,
+      1.83,
+      2.4,
+      2.5,
       2.2,
       2.25,
       1.83,
@@ -35018,7 +35018,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T02:33"
   },
   {
     "id": "2026-12-16-loca-th-0500-lista-corners",
