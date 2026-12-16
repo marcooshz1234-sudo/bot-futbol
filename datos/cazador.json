@@ -95,18 +95,7 @@
    "justa": 2.11,
    "ev": 0.04,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Inter Milano W",
-   "visitante": "Arsenal W",
-   "inicio": "2026-12-16T21:00",
-   "texto": "Ambos marcan en Inter Milano W–Arsenal W",
-   "cuota": 1.73,
-   "justa": 1.7,
-   "ev": 0.019,
-   "fuente": "las otras casas",
-   "edad_h": 4.7
+   "edad_h": 0.3
   },
   {
    "local": "Roma W",
@@ -114,10 +103,10 @@
    "inicio": "2026-12-16T21:00",
    "texto": "Más de 1,5 goles en la 2ª parte del Roma W–Real Madrid W",
    "cuota": 1.62,
-   "justa": 1.61,
-   "ev": 0.005,
+   "justa": 1.62,
+   "ev": 0.0,
    "fuente": "las otras casas",
-   "edad_h": 4.7
+   "edad_h": 0.0
   },
   {
    "local": "Roma W",
@@ -128,7 +117,7 @@
    "justa": 1.63,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 4.7
+   "edad_h": 0.0
   },
   {
    "local": "Maritimo",
@@ -139,7 +128,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Mirandes",
@@ -150,18 +139,18 @@
    "justa": 1.93,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
-   "local": "Roma W",
-   "visitante": "Real Madrid W",
+   "local": "Paris Saint Germain W",
+   "visitante": "Juventus W",
    "inicio": "2026-12-16T21:00",
-   "texto": "Roma W marca",
-   "cuota": 1.5,
-   "justa": 1.52,
-   "ev": -0.012,
+   "texto": "Más de 1,5 goles en la 2ª parte del Paris Saint Germain W–Juventus W",
+   "cuota": 1.83,
+   "justa": 1.86,
+   "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 4.7
+   "edad_h": 0.0
   },
   {
    "local": "Crystal Palace",
@@ -172,11 +161,22 @@
    "justa": 1.47,
    "ev": -0.018,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Roma W",
+   "visitante": "Real Madrid W",
+   "inicio": "2026-12-16T21:00",
+   "texto": "Roma W marca",
+   "cuota": 1.5,
+   "justa": 1.53,
+   "ev": -0.019,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-16T11:37",
+  "hora": "2026-12-16T11:58",
   "revisadas": 0,
   "mejor": null
  },
