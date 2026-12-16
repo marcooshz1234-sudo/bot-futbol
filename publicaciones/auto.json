@@ -36204,10 +36204,10 @@
     "cuotas": [
       1.73,
       1.62,
-      1.5,
+      1.4,
       2.2,
       1.62,
-      1.67,
+      1.62,
       1.5
     ],
     "solo_en": [
@@ -36219,7 +36219,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T16:53"
   },
   {
     "id": "2026-12-16-loca-th-1840-x500",
