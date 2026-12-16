@@ -134,10 +134,8 @@ def avisar(lineas):
     if not (token and canal and lineas):
         return
     from publicar_telegram import api
-    admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-    duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
-    api(token, "sendMessage", {"chat_id": duenio, "text": "📰 Noticias que tocan posts preparados:\n\n" + "\n\n".join(lineas)[:3900],
-                               "link_preview_options": {"is_disabled": True}})
+    import destinos   # 16/12: noticias que tocan posts = decisión → «Operaciones»
+    destinos.enviar(token, canal, destinos.OPERACIONES, "📰 Noticias que tocan posts preparados:\n\n" + "\n\n".join(lineas)[:3900])
 
 
 def main(forzar=False):

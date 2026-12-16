@@ -589,10 +589,10 @@ def main():
     if token and canal and not privado.solo_telegram():   # 18/11 (Marcos): las lecciones ya no van al privado
         try:
             from publicar_telegram import api
-            admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-            duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
+            import destinos   # 16/12: las lecciones son mantenimiento → «Técnico»
+            duenio = destinos.duenio_de(token, canal)
             for i in range(0, len(texto), 3900):
-                api(token, "sendMessage", {"chat_id": duenio, "text": texto[i:i + 3900]})
+                destinos.enviar(token, canal, destinos.TECNICO, texto[i:i + 3900], duenio=duenio)
         except Exception as e:
             print("No se pudo mandar la lección:", str(e)[:150])
 

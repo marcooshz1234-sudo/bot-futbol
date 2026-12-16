@@ -44,9 +44,8 @@ def main():
     if not (token and canal):
         return
     from publicar_telegram import api
-    admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-    duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
-    api(token, "sendMessage", {"chat_id": duenio, "text": texto})
+    import destinos   # 16/12: claves que caducan → «Técnico»
+    destinos.enviar(token, canal, destinos.TECNICO, texto)
     hechos = set(leer(ESTADO, []) or []) | {k for *_, k in lista}
     ESTADO.write_text(json.dumps(sorted(hechos), ensure_ascii=False) + "\n", encoding="utf-8")
 

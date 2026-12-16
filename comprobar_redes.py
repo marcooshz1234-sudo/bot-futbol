@@ -38,9 +38,8 @@ if fallos and estado["avisado"] != hoy and os.environ.get("TELEGRAM_TOKEN") and 
     try:
         from publicar_telegram import api
         tk, canal = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CANAL"]
-        duenio = next(a["user"]["id"] for a in api(tk, "getChatAdministrators", {"chat_id": canal})["result"]
-                      if a["status"] == "creator")
-        api(tk, "sendMessage", {"chat_id": duenio, "text": "⚠️ Aviso de las redes:\n\n" + "\n".join(fallos)})
+        import destinos   # 16/12: fallos de redes → privado «Técnico»
+        destinos.enviar(tk, canal, destinos.TECNICO, "⚠️ Aviso de las redes:\n\n" + "\n".join(fallos))
         estado["avisado"] = hoy
     except Exception as e:
         print(f"No se pudo avisar: {e}")

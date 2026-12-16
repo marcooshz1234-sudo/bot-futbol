@@ -344,7 +344,8 @@ def main(ahora=None, avisar=True):
     if nuevos and avisar:
         try:   # 18/11 (Marcos): solo lo de Telegram
             import privado
-            if privado.solo_telegram(leer(PUB / "control.json", {}) or {}):
+            import destinos   # 16/12: con el privado «Técnico» llegan también los de Threads/Instagram
+            if privado.solo_telegram(leer(PUB / "control.json", {}) or {}) and not destinos.configurado(destinos.TECNICO):
                 por_id = {p["id"]: p for p in todos()}
                 nuevos = [(k, t) for k, t in nuevos if privado.aviso_vigilante_tg(k, por_id)]
         except Exception as e:
@@ -385,12 +386,11 @@ def dm_botones(texto, botones):
     if not (token and canal):
         return
     from publicar_telegram import api
-    admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-    duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
-    datos = {"chat_id": duenio, "text": texto[:3900], "link_preview_options": {"is_disabled": True}}
+    import destinos   # 16/12: lo del vigilante es técnico; la revisión de la mañana, de Operaciones
+    extra = {}
     if botones:
-        datos["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": c[:64]} for t, c in fila] for fila in botones]}
-    api(token, "sendMessage", datos)
+        extra["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": c[:64]} for t, c in fila] for fila in botones]}
+    destinos.enviar(token, canal, destinos.tipo_de("", texto), texto[:3900], **extra)
 
 
 if __name__ == "__main__":

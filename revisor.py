@@ -164,10 +164,10 @@ def main():
     ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
     if mensajes and token and canal:
         from publicar_telegram import api
-        admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-        duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
+        import destinos   # 16/12: revisar un post antes de que salga = decisión → «Operaciones»
+        duenio = destinos.duenio_de(token, canal)
         for m in mensajes:
-            api(token, "sendMessage", {"chat_id": duenio, "text": m[:3900]})
+            destinos.enviar(token, canal, destinos.OPERACIONES, m[:3900], duenio=duenio)
     for m in mensajes:
         print(m)
 

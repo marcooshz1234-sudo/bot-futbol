@@ -107,6 +107,17 @@ def cuota_de_verde(p, texto):
     return float(m.group(1).replace(",", ".")) if m else None
 
 
+def ok_automatico(p, ahora):
+    """16/12 (orden de Marcos, punto 1: «Si a las 10:30 no he contestado, sale la tuya»): un post con requiere_ok y
+    «ok_auto»: "HH:MM" (la escalera que propone Claude) sale solo a esa hora de su día si Marcos no ha dicho nada.
+    Si lo cancela (control.json «cancelados») no sale. Devuelve la hora ISO de salida o None."""
+    h = p.get("ok_auto")
+    if not h or not re.match(r"^\d\d:\d\d$", str(h)):
+        return None
+    cuando = datetime.fromisoformat(f"{p['fecha'][:10]}T{h}").replace(tzinfo=MADRID)
+    return cuando.strftime("%Y-%m-%dT%H:%M") if ahora >= cuando else None
+
+
 def foto_de_marca(p, texto):
     """12/11 (Marcos: «activa todo menos el balance de la noche»): la escalera, el pick del día y los rojos, que
     salían sin foto en Telegram, llevan la imagen de la marca (publicaciones/media/marca)."""
@@ -453,7 +464,7 @@ def main(objetivo=None):
         if rel and not p.get("requiere_ok"):   # 22/11: relanzar un post que caducó por retraso (el cron se saltó 3 h)
             cuando = max(cuando, datetime.fromisoformat(rel).replace(tzinfo=MADRID))
         if p.get("requiere_ok"):   # 09/11 (Marcos): los verdes solo salen cuando él le da a «✅ Publicar»
-            ok = (control.get("aprobados") or {}).get(p["id"])
+            ok = (control.get("aprobados") or {}).get(p["id"]) or ok_automatico(p, ahora)
             if not ok:
                 continue
             cuando = datetime.fromisoformat(ok).replace(tzinfo=MADRID)

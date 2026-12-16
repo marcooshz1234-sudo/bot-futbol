@@ -79,9 +79,11 @@ def main():
             fallos["telegram"] = "no salió a su hora"
         import privado
         for red, e in fallos.items():
-            if red not in ("telegram", "threads"):   # 27/10: solo Telegram y Threads
+            import destinos
+            tecnico = destinos.configurado(destinos.TECNICO)   # 16/12: con el privado «Técnico», también Threads/IG
+            if red not in ("telegram", "threads") and not tecnico:   # 27/10: solo Telegram y Threads
                 continue
-            if red != "telegram" and privado.solo_telegram():   # 18/11 (Marcos): solo avisos de Telegram
+            if red != "telegram" and privado.solo_telegram() and not tecnico:   # 18/11 (Marcos): solo avisos de Telegram
                 continue
             k = f"fallo-{p['id']}-{red}"
             if k not in hecho:
@@ -169,6 +171,22 @@ def main():
         aviso_caducidad(ahora, hecho, avisos)
     except Exception as e:
         print("caducidad API:", e)
+    # 16/12 (orden de Marcos, punto 1): la tabla de la mañana, una sola, entre las 10:00 y las 10:25 → «Operaciones»
+    try:
+        import tabla_manana
+        x = tabla_manana.que_mandar(ahora, enviada=f"tabla-manana-{ahora:%Y-%m-%d}" in hecho)
+        if x:
+            avisos.insert(0, x)
+    except Exception as e:
+        print("tabla de la mañana:", str(e)[:200])
+    # 16/12 (orden de Marcos, punto 3.2): el resumen de cada calibración (calibracion.py) → «Operaciones»
+    try:
+        cal = leer(DATOS / "calibracion_estado.json", {}) or {}
+        inf = DATOS / "calibracion_informe.md"
+        if cal.get("hora") and inf.exists() and f"calibracion-{cal['hora']}" not in hecho:
+            avisos.append((f"calibracion-{cal['hora']}", inf.read_text(encoding="utf-8")[:3900]))
+    except Exception as e:
+        print("calibración (aviso):", str(e)[:200])
     # avisos sueltos que dejo yo a mano (p. ej. una prueba): datos/avisos_manuales.json = [{"k", "texto"}]
     for x in leer(DATOS / "avisos_manuales.json", []) or []:
         if x["k"] not in hecho:
@@ -181,9 +199,10 @@ def main():
         return
     admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
     duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
+    import destinos   # 16/12 (orden de Marcos, punto 4): técnico → «Técnico»; decisiones → «Operaciones»
     for k, texto in avisos[:8]:
         try:
-            api(token, "sendMessage", {"chat_id": duenio, "text": texto})
+            destinos.enviar(token, canal, destinos.tipo_de(k, texto), texto, duenio=duenio)
             hecho.add(k)
         except Exception as e:
             print("aviso no enviado:", e)

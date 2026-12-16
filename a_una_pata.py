@@ -64,10 +64,10 @@ def avisar(publicados_hoy, ahora=None):
     if token and canal:
         try:
             from publicar_telegram import api
-            admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-            duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
+            import destinos   # 16/12: decisión del día → «Operaciones»
+            duenio = destinos.duenio_de(token, canal)
             for t in nuevos:
-                api(token, "sendMessage", {"chat_id": duenio, "text": t})
+                destinos.enviar(token, canal, destinos.OPERACIONES, t, duenio=duenio)
         except Exception as e:
             print("a una pata:", str(e)[:150])
             return []   # no se apunta: se reintenta en la siguiente vuelta

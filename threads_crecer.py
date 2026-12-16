@@ -35,9 +35,8 @@ def dm(texto):
     if not (token and canal):
         return
     from publicar_telegram import api
-    admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-    duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
-    api(token, "sendMessage", {"chat_id": duenio, "text": texto[:3900], "link_preview_options": {"is_disabled": True}})
+    import destinos   # 16/12: Threads → «Técnico»
+    destinos.enviar(token, canal, destinos.TECNICO, texto[:3900])
 
 
 def mis_posts(tok, desde):

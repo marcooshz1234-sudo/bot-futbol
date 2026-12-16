@@ -231,8 +231,17 @@ class Asistente:
             {"command": "ayuda", "description": "Qué puedo hacer"}]})
 
     # ---------------------------------------------------------------- utilidades
-    def enviar(self, texto, botones=None, responder=None):
-        d = {"chat_id": self.duenio, "text": texto[:4096], "link_preview_options": {"is_disabled": True}}
+    def destino(self, tipo=None):
+        """16/12 (orden de Marcos, punto 4): (chat, etiqueta) del privado «operaciones»/«tecnico»; sin tipo, su chat
+        privado con el bot (respuestas a lo que él escribe)."""
+        if not tipo:
+            return self.duenio, ""
+        import destinos
+        return destinos.destino(tipo, self.duenio, self.control())
+
+    def enviar(self, texto, botones=None, responder=None, tipo=None):
+        chat, etq = self.destino(tipo)
+        d = {"chat_id": chat, "text": (etq + texto)[:4096], "link_preview_options": {"is_disabled": True}}
         if responder:
             d["reply_parameters"] = {"message_id": responder, "allow_sending_without_reply": True}
         if botones:
@@ -304,16 +313,17 @@ class Asistente:
             cab = (p["aviso"] + "\n\n") if p.get("aviso") else (
                 "💚 ¡VERDE! Revísalo: solo sale cuando le des a Publicar.\n\n" if p.get("verde_de") or "verde" in p["id"]
                 else "⏸️ Post en espera: solo sale cuando le des a Publicar.\n\n")   # 11/11: cuotazas
-            aviso = cab + c["textos"].get(p["id"], p["texto"])
+            chat, etq = self.destino("operaciones")   # 16/12: todo lo de requiere_ok, a Operaciones
+            aviso = etq + cab + c["textos"].get(p["id"], p["texto"])
             foto = (RAIZ / p["foto"]) if isinstance(p.get("foto"), str) else None
             if foto and foto.exists() and len(aviso) <= 1024:
-                api(self.t, "sendPhoto", {"chat_id": self.duenio, "caption": aviso, "reply_markup": json.dumps(
+                api(self.t, "sendPhoto", {"chat_id": chat, "caption": aviso, "reply_markup": json.dumps(
                     {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in fila] for fila in botones]})},
                     archivo=foto)
             else:
                 if foto and foto.exists():
-                    api(self.t, "sendPhoto", {"chat_id": self.duenio, "caption": "💚 Imagen del verde"}, archivo=foto)
-                self.enviar(aviso, botones)
+                    api(self.t, "sendPhoto", {"chat_id": chat, "caption": etq + "💚 Imagen del verde"}, archivo=foto)
+                self.enviar(cab + c["textos"].get(p["id"], p["texto"]), botones, tipo="operaciones")
             c["avisados"].append(p["id"])
             nuevos = True
         if nuevos:
@@ -377,16 +387,17 @@ class Asistente:
                 # también, para ver exactamente lo que va a salir
                 tarjeta = RAIZ / "publicaciones" / "media" / f"{p['id']}.tarjeta.jpg"
                 foto = (RAIZ / p["foto"]) if isinstance(p.get("foto"), str) else (tarjeta if tarjeta.exists() else None)
+                chat, etq = self.destino("operaciones")   # 16/12: decisiones del día, a Operaciones
                 aviso = f"📝 Sale a las {cuando:%H:%M}:\n\n{texto}{nota}"
-                if foto and foto.exists() and len(aviso) <= 1024:
-                    api(self.t, "sendPhoto", {"chat_id": self.duenio, "caption": aviso, "reply_markup": json.dumps(
+                if foto and foto.exists() and len(etq + aviso) <= 1024:
+                    api(self.t, "sendPhoto", {"chat_id": chat, "caption": etq + aviso, "reply_markup": json.dumps(
                         {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in fila] for fila in botones]})},
                         archivo=foto)
                 else:
                     if foto and foto.exists():
-                        api(self.t, "sendPhoto", {"chat_id": self.duenio, "caption": f"📝 Foto del post de las {cuando:%H:%M}"},
+                        api(self.t, "sendPhoto", {"chat_id": chat, "caption": f"{etq}📝 Foto del post de las {cuando:%H:%M}"},
                             archivo=foto)
-                    self.enviar(aviso, botones)
+                    self.enviar(aviso, botones, tipo="operaciones")
                 c["avisados"].append(p["id"])
                 cambios = True
         if cambios:
@@ -927,7 +938,7 @@ class Asistente:
                 if ahora - ultima > timedelta(minutes=35) and k not in avisados:
                     avisados.add(k)
                     self.enviar(f"🚨 El bucle de publicación no da señales desde las {ultima:%H:%M}. "
-                                "Los posts programados no están saliendo: díselo a Claude.")
+                                "Los posts programados no están saliendo: díselo a Claude.", tipo="tecnico")
         control = self.control()
         enviados = leer(ENVIADOS, {})
         desde = (ahora - timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M")
@@ -941,7 +952,7 @@ class Asistente:
             if k not in avisados:
                 avisados.add(k)
                 self.enviar(f"🚨 No ha salido a su hora ({p['fecha'][11:16]}):\n{p['texto'].splitlines()[0][:80]}\n"
-                            "Díselo a Claude.")
+                            "Díselo a Claude.", tipo="tecnico")
 
     def escuchar(self):
         fin = datetime.now(MADRID) + DURACION
@@ -976,6 +987,23 @@ class Asistente:
             for u in r.get("result", []):
                 offset = u["update_id"] + 1
                 quien = (u.get("message") or u.get("callback_query") or {}).get("from", {}).get("id")
+                gm = u.get("message") or {}
+                if quien == self.duenio and (gm.get("chat") or {}).get("type") in ("group", "supergroup") \
+                        and re.match(r"^/(operaciones|tecnico)\b", gm.get("text") or ""):
+                    # 16/12 (orden de Marcos, punto 4): /operaciones o /tecnico en un grupo → ese grupo recibe esos avisos
+                    try:
+                        import destinos
+                        tipo = re.match(r"^/(operaciones|tecnico)", gm["text"]).group(1)
+                        destinos.guardar_chat(tipo, gm["chat"]["id"])
+                        guardar(f"chat de {tipo}")
+                        api(self.t, "sendMessage", {"chat_id": gm["chat"]["id"], "text":
+                            "✅ Aquí llegarán los avisos de " + ("OPERACIONES (tabla de la mañana y todo lo que "
+                            "espera tu OK)." if tipo == "operaciones" else "TÉCNICO (fallos de publicación, API, fotos, "
+                            "Threads e Instagram).")})
+                        registrar(f"chat de {tipo} → {gm['chat']['id']}")
+                    except Exception as e:
+                        print("chat de avisos:", e)
+                    continue
                 if quien != self.duenio:
                     m = u.get("message") or {}
                     if (m.get("chat") or {}).get("type") == "private" and m.get("text"):

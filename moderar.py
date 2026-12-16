@@ -120,9 +120,8 @@ def avisar(lineas):
     if not (token and canal and lineas):
         return
     from publicar_telegram import api
-    admins = api(token, "getChatAdministrators", {"chat_id": canal})["result"]
-    duenio = next(a["user"]["id"] for a in admins if a["status"] == "creator")
-    api(token, "sendMessage", {"chat_id": duenio, "text": "🧹 Spam quitado de las redes:\n\n" + "\n\n".join(lineas)[:3900]})
+    import destinos   # 16/12: mantenimiento de redes → «Técnico»
+    destinos.enviar(token, canal, destinos.TECNICO, "🧹 Spam quitado de las redes:\n\n" + "\n\n".join(lineas)[:3900])
 
 
 def main():
