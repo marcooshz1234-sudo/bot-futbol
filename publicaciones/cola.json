@@ -10541,6 +10541,8 @@
     "requiere_ok": true,
     "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
     "nota": "proponer_escalera.py 16/12 12:33",
-    "prob_estimada": 0.66
+    "prob_estimada": 0.66,
+    "enviado": "2026-12-16T12:36",
+    "mensaje_id": 895
   }
 ]
