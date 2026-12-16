@@ -1410,7 +1410,9 @@
     "caducada": "no pasa el listón: mercado fuera por la orden del 11/12 (Total Corners (1st Half) Over 4.5)"
   },
   "2026-12-16-pick-seguro-3": {
-    "caducada": "no pasa el listón: ya hay 5 en el día, 2 de ese tipo o 1 de jugador"
+    "enviado": "2026-12-16T12:30",
+    "mensaje_id": 894,
+    "foto_tg": "publicaciones/media/2026-12-16-pick-seguro-3.tg.jpg"
   },
   "2026-12-16-pick-seguro-5": {
     "caducada": "no pasa el listón: sin datos para estimar la probabilidad"
