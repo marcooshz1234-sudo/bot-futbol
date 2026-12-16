@@ -10555,22 +10555,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45192",
-   "fecha": "2026-12-01T18:30",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-01T18:34",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45192.jpg"
-  },
-  {
-   "id": "-1001299202120/45191",
-   "fecha": "2026-12-01T18:30",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-01T18:34",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45191.jpg"
-  },
-  {
    "id": "-1001299202120/45190",
    "fecha": "2026-12-01T18:30",
    "texto": "",
@@ -12039,6 +12023,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-16T16:47"
+  },
+  {
+   "id": "-1001299202120/45411",
+   "fecha": "2026-12-16T16:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-16T17:00",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45411.jpg"
+  },
+  {
+   "id": "-1001299202120/45412",
+   "fecha": "2026-12-16T16:50",
+   "texto": "¡ INSIDERS A POR MÁS ! 😉 \nLA DE HOY QUE GUAPA ¡ OTRO REGALO !",
+   "foto": false,
+   "visto": "2026-12-16T17:00"
   }
  ],
  "PABLO ANALISTA": [
