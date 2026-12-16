@@ -37905,5 +37905,38 @@
     "solo_redes": true,
     "cuota_total": 4.68,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-16-loca-th-2000-x100",
+    "fecha": "2026-12-16T20:00",
+    "texto": "🎰 COMBI POR 56,47 🎰\n\n🆚 ROMA (FEM.) – MADRID · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🆚 INTER – ARSENAL (FEM.) · 21:00\n✅ Arsenal (fem.) +5,5 córners\n\n🆚 KØGE (FEM.) – BENFICA · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🆚 PARIS – JUVENTUS (FEM.) · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 NAPOLI – FIORENTINA · 21:00\n✅ Ambos marcan\n✅ Scott McTominay: 4+ tiros\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – BOURNEMOUTH · 21:00\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 56,47 aprox. · 10€ → 565€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1638290|Goals Over/Under - Second Half|Over 1.5",
+      "1638307|Away Corners Over/Under|Over 5.5",
+      "1638314|Goals Over/Under - Second Half|Over 1.5",
+      "1638329|Goals Over/Under - Second Half|Over 1.5",
+      "1639883|Both Teams Score|Yes",
+      "1639883|Home Player Shots|Scott McTominay - 4",
+      "1647902|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.73,
+      1.67,
+      1.83,
+      1.62,
+      2.2,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 56.47,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
