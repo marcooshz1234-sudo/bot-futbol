@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 11:27",
+ "actualizado": "2026-12-16 11:37",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -399,13 +399,13 @@
   }
  },
  "tipos_instagram": {
-  "Escalera (reel)": {
-   "posts": 4,
+  "Otros (reel)": {
+   "posts": 41,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 40,
+  "Escalera (reel)": {
+   "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -440,7 +440,7 @@
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
-   "posts": 3,
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
