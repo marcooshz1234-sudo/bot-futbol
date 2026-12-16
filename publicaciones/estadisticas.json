@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 00:59",
+ "actualizado": "2026-12-16 01:09",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4534,
-   "hoy": 2,
+   "seguidores": 4535,
+   "hoy": 3,
    "serie": [
     4477,
     4478,
@@ -24,7 +24,7 @@
     4487,
     4500,
     4532,
-    4534
+    4535
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5170,
- "total_hoy": 2,
+ "total": 5171,
+ "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "01:00",
+  "hora": "03:00",
   "dia": "2026-12-16",
-  "titulo": "Combi x63,03"
+  "titulo": "La de los tapados"
  },
  "ayer": null,
  "escalera": {
@@ -393,7 +393,7 @@
   },
   "2026-12-16": {
    "instagram": 62,
-   "threads": 4534,
+   "threads": 4535,
    "facebook": 1,
    "telegram": 573
   }

@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-16",
- "generado": "2026-12-16T00:37+01:00",
+ "generado": "2026-12-16T01:09+01:00",
  "rango": [
   "2026-12-16",
   "2026-12-19"
@@ -48,10 +48,10 @@
     {
      "sel": "1654373|Total - Home|Over 0.5",
      "texto": "Sant Andreu marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.925,
      "dato": "marca 3,0 por partido y el rival encaja 0,8",
-     "nota": 1.0528666736607601,
+     "nota": 1.0793709874685338,
      "partido": "Sant Andreu–Valencia",
      "hora": "2026-12-16T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/5277.png",
@@ -82,8 +82,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     }
    ],
-   "cuota": 12.41,
-   "media": 0.9741487028574749,
+   "cuota": 12.77,
+   "media": 0.9785660884921038,
    "dia": "2026-12-16"
   },
   {
@@ -589,10 +589,10 @@
     {
      "sel": "1654373|Total - Home|Over 0.5",
      "texto": "Sant Andreu marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.925,
      "dato": "marca 3,0 por partido y el rival encaja 0,8",
-     "nota": 1.0528666736607601,
+     "nota": 1.0793709874685338,
      "partido": "Sant Andreu–Valencia",
      "hora": "2026-12-16T21:00",
      "liga": "Copa del Rey",
@@ -641,7 +641,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     }
    ],
-   "cuota": 19.49,
+   "cuota": 20.04,
    "prob": 0.314
   },
   {
@@ -693,10 +693,10 @@
     {
      "sel": "1654373|Total - Home|Over 0.5",
      "texto": "Sant Andreu marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.925,
      "dato": "marca 3,0 por partido y el rival encaja 0,8",
-     "nota": 1.0528666736607601,
+     "nota": 1.0793709874685338,
      "partido": "Sant Andreu–Valencia",
      "hora": "2026-12-16T21:00",
      "liga": "Copa del Rey",
@@ -746,7 +746,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 26.32,
+   "cuota": 27.08,
    "prob": 0.123
   },
   {
@@ -797,10 +797,10 @@
     {
      "sel": "1654373|Total - Home|Over 0.5",
      "texto": "Sant Andreu marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.925,
      "dato": "marca 3,0 por partido y el rival encaja 0,8",
-     "nota": 1.0528666736607601,
+     "nota": 1.0793709874685338,
      "partido": "Sant Andreu–Valencia",
      "hora": "2026-12-16T21:00",
      "liga": "Copa del Rey",
@@ -848,7 +848,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     }
    ],
-   "cuota": 21.47,
+   "cuota": 22.09,
    "prob": 0.178
   },
   {
@@ -1674,21 +1674,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1557519|Away Player Shots|Lewis Hall - 1",
-     "texto": "Lewis Hall: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Newcastle",
-     "lado": "V",
-     "partido": "Brentford–Newcastle",
-     "hora": "2026-12-19T13:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
      "sel": "1570501|Corners 1x2|Home",
      "texto": "Sevilla saca más córners",
      "cuota": 1.4,
@@ -1732,10 +1717,10 @@
     {
      "sel": "1575265|Home Player Shots|Phillip Tietz - 3",
      "texto": "Phillip Tietz: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.57,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 3,17 por 90' (3-3-4-3-4-2)",
-     "nota": 0.84,
+     "nota": 0.9140000000000001,
      "equipo": "FSV Mainz 05",
      "lado": "L",
      "partido": "FSV Mainz 05–1. FC Köln",
@@ -1743,6 +1728,20 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/164.png",
      "logo_v": "https://media.api-sports.io/football/teams/192.png"
+    },
+    {
+     "sel": "1575259|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Bayer Leverkusen–Eintracht Frankfurt)",
+     "cuota": 1.36,
+     "p": 0.686,
+     "dato": "marcan los dos en el 45% y el 67% de sus partidos",
+     "nota": 0.686,
+     "partido": "Bayer Leverkusen–Eintracht Frankfurt",
+     "hora": "2026-12-19T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png",
+     "solo_todo": true
     },
     {
      "sel": "1557522|Away Player Shots|Rodrigo Muniz - 2",
@@ -1762,10 +1761,10 @@
     {
      "sel": "1557524|Total - Away|Over 0.5",
      "texto": "Hull City marca",
-     "cuota": 1.8,
-     "p": 0.702,
-     "dato": "marca 1,1 por partido y el rival encaja 1,5",
-     "nota": 0.7739871888655196,
+     "cuota": 1.73,
+     "p": 0.695,
+     "dato": "marca 1,1 por partido y el rival encaja 1,4",
+     "nota": 0.7493995126916608,
      "partido": "Manchester City–Hull City",
      "hora": "2026-12-19T16:00",
      "liga": "Premier League",
@@ -1872,8 +1871,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 295.96,
-   "prob": 0.05
+   "cuota": 250.76,
+   "prob": 0.043
   },
   {
    "patas": [
@@ -1891,12 +1890,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     },
     {
+     "sel": "1550244|Corners 1x2|Home",
+     "texto": "Sassuolo saca más córners",
+     "cuota": 1.5,
+     "p": 0.709,
+     "dato": "6,2 córners de Sassuolo contra 4,0 del rival",
+     "nota": 0.7400673737034621,
+     "partido": "Sassuolo–Parma",
+     "hora": "2026-12-19T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/488.png",
+     "logo_v": "https://media.api-sports.io/football/teams/523.png"
+    },
+    {
      "sel": "1575265|Home Player Shots|Phillip Tietz - 3",
      "texto": "Phillip Tietz: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.57,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 3,17 por 90' (3-3-4-3-4-2)",
-     "nota": 0.84,
+     "nota": 0.9140000000000001,
      "equipo": "FSV Mainz 05",
      "lado": "L",
      "partido": "FSV Mainz 05–1. FC Köln",
@@ -1904,19 +1916,6 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/164.png",
      "logo_v": "https://media.api-sports.io/football/teams/192.png"
-    },
-    {
-     "sel": "1575264|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.53,
-     "p": 0.723,
-     "dato": "más de 2,5 goles en el 71% y el 75% de sus partidos",
-     "nota": 0.7700195163786886,
-     "partido": "SV Elversberg–Hamburger SV",
-     "hora": "2026-12-19T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/175.png"
     },
     {
      "sel": "1557522|Away Player Shots|Rodrigo Muniz - 2",
@@ -2018,8 +2017,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 35.83,
-   "prob": 0.117,
+   "cuota": 39.4,
+   "prob": 0.115,
    "clave": "dia-2026-12-19-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2055,31 +2054,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     },
     {
-     "sel": "1550244|Corners 1x2|Home",
-     "texto": "Sassuolo saca más córners",
-     "cuota": 1.5,
-     "p": 0.709,
-     "dato": "6,2 córners de Sassuolo contra 4,0 del rival",
-     "nota": 0.7400673737034621,
-     "partido": "Sassuolo–Parma",
-     "hora": "2026-12-19T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/488.png",
-     "logo_v": "https://media.api-sports.io/football/teams/523.png"
-    },
-    {
-     "sel": "1575259|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Bayer Leverkusen–Eintracht Frankfurt)",
-     "cuota": 1.4,
-     "p": 0.676,
-     "dato": "marcan los dos en el 45% y el 67% de sus partidos",
-     "nota": 0.676,
-     "partido": "Bayer Leverkusen–Eintracht Frankfurt",
+     "sel": "1575264|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.53,
+     "p": 0.723,
+     "dato": "más de 2,5 goles en el 71% y el 75% de sus partidos",
+     "nota": 0.7700195163786886,
+     "partido": "SV Elversberg–Hamburger SV",
      "hora": "2026-12-19T15:30",
      "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/168.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png",
-     "solo_todo": true
+     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
+     "logo_v": "https://media.api-sports.io/football/teams/175.png"
     },
     {
      "sel": "1575261|Both Teams Score|Yes",
@@ -2098,10 +2083,10 @@
     {
      "sel": "1575265|Both Teams Score|Yes",
      "texto": "Ambos marcan",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.716,
      "dato": "marcan los dos en el 86% y el 75% de sus partidos",
-     "nota": 0.7569048919784955,
+     "nota": 0.7521719892138057,
      "partido": "FSV Mainz 05–1. FC Köln",
      "hora": "2026-12-19T15:30",
      "liga": "Bundesliga",
@@ -2136,6 +2121,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
+     "sel": "1575258|To Win Either Half|Home",
+     "texto": "RB Leipzig gana alguna de las dos partes",
+     "cuota": 1.57,
+     "p": 0.696,
+     "dato": "RB Leipzig: DVVDV en sus últimos 5",
+     "nota": 0.7284160209523245,
+     "partido": "RB Leipzig–Borussia Dortmund",
+     "hora": "2026-12-19T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/173.png",
+     "logo_v": "https://media.api-sports.io/football/teams/165.png"
+    },
+    {
      "sel": "1570495|Total - Away|Over 0.5",
      "texto": "Real Sociedad marca",
      "cuota": 1.57,
@@ -2149,11 +2147,57 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 35.26,
-   "prob": 0.032,
+   "cuota": 39.54,
+   "prob": 0.034,
    "clave": "dia-2026-12-19-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
+   "liga": "Varias"
+  },
+  {
+   "patas": [
+    {
+     "sel": "1575259|Results/Both Teams Score|Home/Yes",
+     "texto": "Gana Bayer Leverkusen y ambos marcan",
+     "cuota": 2.2,
+     "p": 0.393,
+     "dato": "Bayer Leverkusen: VVDVD en sus últimos 5 · se esperan 2,5-2,1 goles",
+     "partido": "Bayer Leverkusen–Eintracht Frankfurt",
+     "hora": "2026-12-19T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png"
+    },
+    {
+     "sel": "1557524|Results/Both Teams Score|Home/Yes",
+     "texto": "Gana Manchester City y ambos marcan",
+     "cuota": 2.5,
+     "p": 0.33,
+     "dato": "Manchester City: VEVEE en sus últimos 5 · se esperan 1,9-1,3 goles",
+     "partido": "Manchester City–Hull City",
+     "hora": "2026-12-19T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/64.png"
+    },
+    {
+     "sel": "1570495|Results/Both Teams Score|Home/Yes",
+     "texto": "Gana Barcelona y ambos marcan",
+     "cuota": 2.0,
+     "p": 0.453,
+     "dato": "Barcelona: VVVVV en sus últimos 5 · se esperan 2,8-1,6 goles",
+     "partido": "Barcelona–Real Sociedad",
+     "hora": "2026-12-19T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/548.png"
+    }
+   ],
+   "cuota": 11.0,
+   "prob": 0.059,
+   "clave": "tema-2026-12-19-gana_btts",
+   "titulo": "⚽🏆 Gana y ambos marcan · sábado",
+   "expl": "El favorito gana y marcan los dos · @10-15",
    "liga": "Varias"
   },
   {
@@ -2171,28 +2215,28 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     },
     {
-     "sel": "1575265|Both Teams Score|Yes",
-     "texto": "Ambos marcan (FSV Mainz 05–1. FC Köln)",
-     "cuota": 1.53,
-     "p": 0.679,
-     "dato": "marcan los dos en el 86% y el 75% de sus partidos",
-     "partido": "FSV Mainz 05–1. FC Köln",
-     "hora": "2026-12-19T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/164.png",
-     "logo_v": "https://media.api-sports.io/football/teams/192.png"
-    },
-    {
      "sel": "1575259|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayer Leverkusen–Eintracht Frankfurt)",
-     "cuota": 1.4,
-     "p": 0.676,
+     "cuota": 1.36,
+     "p": 0.686,
      "dato": "marcan los dos en el 45% y el 67% de sus partidos",
      "partido": "Bayer Leverkusen–Eintracht Frankfurt",
      "hora": "2026-12-19T15:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/169.png"
+    },
+    {
+     "sel": "1575265|Both Teams Score|Yes",
+     "texto": "Ambos marcan (FSV Mainz 05–1. FC Köln)",
+     "cuota": 1.5,
+     "p": 0.685,
+     "dato": "marcan los dos en el 86% y el 75% de sus partidos",
+     "partido": "FSV Mainz 05–1. FC Köln",
+     "hora": "2026-12-19T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/164.png",
+     "logo_v": "https://media.api-sports.io/football/teams/192.png"
     },
     {
      "sel": "1575264|Both Teams Score|Yes",
@@ -2231,8 +2275,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 11.7,
-   "prob": 0.071,
+   "cuota": 11.14,
+   "prob": 0.072,
    "clave": "tema-2026-12-19-btts",
    "titulo": "⚽⚽ Ambos marcan · sábado",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2288,10 +2332,10 @@
     {
      "sel": "1575265|Both Teams Score|Yes",
      "texto": "Ambos marcan",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.716,
      "dato": "marcan los dos en el 86% y el 75% de sus partidos",
-     "nota": 0.7569048919784955,
+     "nota": 0.7521719892138057,
      "partido": "FSV Mainz 05–1. FC Köln",
      "hora": "2026-12-19T15:30",
      "liga": "Bundesliga",
@@ -2301,10 +2345,10 @@
     {
      "sel": "1575259|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayer Leverkusen–Eintracht Frankfurt)",
-     "cuota": 1.4,
-     "p": 0.676,
+     "cuota": 1.36,
+     "p": 0.686,
      "dato": "marcan los dos en el 45% y el 67% de sus partidos",
-     "nota": 0.676,
+     "nota": 0.686,
      "partido": "Bayer Leverkusen–Eintracht Frankfurt",
      "hora": "2026-12-19T15:30",
      "liga": "Bundesliga",
@@ -2344,10 +2388,10 @@
     {
      "sel": "1557524|Total - Away|Over 0.5",
      "texto": "Hull City marca",
-     "cuota": 1.8,
-     "p": 0.702,
-     "dato": "marca 1,1 por partido y el rival encaja 1,5",
-     "nota": 0.7739871888655196,
+     "cuota": 1.73,
+     "p": 0.695,
+     "dato": "marca 1,1 por partido y el rival encaja 1,4",
+     "nota": 0.7493995126916608,
      "partido": "Manchester City–Hull City",
      "hora": "2026-12-19T16:00",
      "liga": "Premier League",
@@ -2436,7 +2480,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 369.54,
+   "cuota": 338.25,
    "prob": 0.013
   },
   {
@@ -2477,10 +2521,10 @@
     {
      "sel": "1575265|Home Player Shots|Phillip Tietz - 3",
      "texto": "Phillip Tietz: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.57,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 3,17 por 90' (3-3-4-3-4-2)",
-     "nota": 0.84,
+     "nota": 0.9140000000000001,
      "equipo": "FSV Mainz 05",
      "lado": "L",
      "partido": "FSV Mainz 05–1. FC Köln",
@@ -2492,10 +2536,10 @@
     {
      "sel": "1575259|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayer Leverkusen–Eintracht Frankfurt)",
-     "cuota": 1.4,
-     "p": 0.676,
+     "cuota": 1.36,
+     "p": 0.686,
      "dato": "marcan los dos en el 45% y el 67% de sus partidos",
-     "nota": 0.676,
+     "nota": 0.686,
      "partido": "Bayer Leverkusen–Eintracht Frankfurt",
      "hora": "2026-12-19T15:30",
      "liga": "Bundesliga",
@@ -2549,10 +2593,10 @@
     {
      "sel": "1557524|Total - Away|Over 0.5",
      "texto": "Hull City marca",
-     "cuota": 1.8,
-     "p": 0.702,
-     "dato": "marca 1,1 por partido y el rival encaja 1,5",
-     "nota": 0.7739871888655196,
+     "cuota": 1.73,
+     "p": 0.695,
+     "dato": "marca 1,1 por partido y el rival encaja 1,4",
+     "nota": 0.7493995126916608,
      "partido": "Manchester City–Hull City",
      "hora": "2026-12-19T16:00",
      "liga": "Premier League",
@@ -2644,8 +2688,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 342.37,
-   "prob": 0.014
+   "cuota": 358.46,
+   "prob": 0.015
   }
  ],
  "otras_ligas": false,
