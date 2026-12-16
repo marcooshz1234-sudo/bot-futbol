@@ -87,6 +87,17 @@
  },
  "top": [
   {
+   "local": "Crystal Palace",
+   "visitante": "Sunderland",
+   "inicio": "2026-12-16T20:30",
+   "texto": "Crystal Palace marca 2 o más",
+   "cuota": 2.2,
+   "justa": 2.11,
+   "ev": 0.04,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Inter Milano W",
    "visitante": "Arsenal W",
    "inicio": "2026-12-16T21:00",
@@ -95,7 +106,7 @@
    "justa": 1.73,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Roma W",
@@ -106,7 +117,7 @@
    "justa": 1.62,
    "ev": 0.0,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Bayern Munich W",
@@ -117,7 +128,7 @@
    "justa": 1.57,
    "ev": -0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Reddis",
@@ -128,7 +139,7 @@
    "justa": 1.96,
    "ev": -0.004,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Roma W",
@@ -139,7 +150,7 @@
    "justa": 1.63,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Maritimo",
@@ -150,7 +161,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Mirandes",
@@ -161,22 +172,11 @@
    "justa": 1.93,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Paris Saint Germain W",
-   "visitante": "Juventus W",
-   "inicio": "2026-12-16T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Paris Saint Germain W–Juventus W",
-   "cuota": 1.83,
-   "justa": 1.86,
-   "ev": -0.014,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-16T09:17",
+  "hora": "2026-12-16T09:38",
   "revisadas": 0,
   "mejor": null
  },
