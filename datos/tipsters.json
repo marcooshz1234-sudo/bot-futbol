@@ -11206,5 +11206,77 @@
    "cuota_bet365": 1.7,
    "prob_cuota": 0.606
   }
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48202",
+  "dia": "2026-12-16",
+  "hora": "21:00",
+  "local": "Napoli",
+  "visitante": "Fiorentina",
+  "texto": "Doble: Nápoles se clasifica + PSG gana (cuota total 1.55)",
+  "mercado": "To Qualify",
+  "opcion": "Napoli",
+  "cuota": 1.4,
+  "combinada": "perez_48202",
+  "argumento": [
+   "Eliminatoria a partido único en Nápoles, con el factor campo a favor",
+   "Si hay empate siguen teniendo prórroga y penaltis para sacarla"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48202",
+  "dia": "2026-12-16",
+  "hora": "17:00",
+  "local": "PSG",
+  "visitante": "Mamelodi Sundowns",
+  "texto": "Doble: Nápoles se clasifica + PSG gana (cuota total 1.55)",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.11,
+  "combinada": "perez_48202",
+  "argumento": [
+   "Enorme diferencia de plantilla entre el campeón europeo y el africano",
+   "Los grandes de Europa rara vez fallan en estos cruces intercontinentales"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro",
+  "fuente": "-1001262785423/10411",
+  "dia": "2026-12-16",
+  "hora": "21:00",
+  "local": "Napoli",
+  "visitante": "Fiorentina",
+  "texto": "Crear apuesta: Nápoles o empate al descanso + Nápoles se clasifica",
+  "mercado": "Crear apuesta",
+  "opcion": "1ª parte Napoli o empate + Napoli clasifica",
+  "cuota": 1.56,
+  "combinada": false,
+  "argumento": [
+   "En casa el Nápoles suele mandar y cuesta verle perder al descanso",
+   "Pasar la ronda le vale incluso por la prórroga, lo que da margen"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102484",
+  "dia": "2026-12-16",
+  "hora": "17:00",
+  "local": "PSG",
+  "visitante": "Mamelodi Sundowns",
+  "texto": "PSG anotará en ambas mitades",
+  "mercado": "Team To Score In Both Halves",
+  "opcion": "Home Yes",
+  "cuota": 1.5,
+  "combinada": false,
+  "argumento": [
+   "El PSG genera muchísimo volumen ofensivo y suele marcar en los dos tiempos ante rivales inferiores",
+   "El desgaste del rival en la segunda parte abre espacios para seguir marcando"
+  ],
+  "argumento_propio": true
  }
 ]

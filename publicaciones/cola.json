@@ -10593,5 +10593,35 @@
     "requiere_ok": true,
     "aviso": "✏️ Corregido un dato: al Nápoles le sacan 3+ córners en 9 de sus 10 últimos en casa (no 8). Sale al darle a ✅ Publicar.",
     "nota": "16/12 13:31 Marcos aprobó (vía Paco) la Fiorentina +2 córners @1,40, solo Telegram, 13:30 o antes de las 14:15. Cuota comprobada en bet365 Crear apuesta 13:35 (@1,40). Dato corregido 8→9 de 10 (StatsHub)."
+  },
+  {
+    "id": "2026-12-16-pick-tip-2",
+    "fecha": "2026-12-16T13:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🍀 Crear apuesta: Nápoles o empate al descanso + Nápoles se clasifica @1,56\n\n⚽ Napoli – Fiorentina · hoy 21:00\n\n👨‍💻 En casa el Nápoles suele mandar y cuesta verle perder al descanso\n👨‍💻 Pasar la ronda le vale incluso por la prórroga, lo que da margen",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-16-pick-tip-3",
+    "fecha": "2026-12-16T13:42",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n📋 Números en la mano antes de meterla\n\n🍀 PSG anotará en ambas mitades @1,50\n\n⚽ PSG – Mamelodi Sundowns · hoy 17:00\n\n👨‍💻 El PSG genera muchísimo volumen ofensivo y suele marcar en los dos tiempos ante rivales inferiores\n👨‍💻 El desgaste del rival en la segunda parte abre espacios para seguir marcando",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
