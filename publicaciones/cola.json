@@ -10417,8 +10417,26 @@
     "sin_instagram": true,
     "prob_estimada": 0.77,
     "repuesto_de": "2026-12-16-escalera",
-    "nota": "16/12 11:12 Marcos: «sube lo que tengas que subir, pero ya»; la del bot (Lourosa) la borró él",
-    "enviado": "2026-12-16T11:13",
-    "mensaje_id": 891
+    "nota": "16/12 11:12 Marcos: «sube lo que tengas que subir, pero ya»; la del bot (Lourosa) la borró él"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "prob_estimada": 0.88,
+    "id": "2026-12-16-pick-claude-mctominay",
+    "fecha": "2026-12-16T19:55",
+    "sel": [
+      "1639883|Home Player Shots|Scott McTominay - 3"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "nota": "16/12 11:14 Marcos: «sube lo que tengas que subir, pero ya»; cuota vista en bet365 (Chrome). Sale solo si es titular.",
+    "texto": "Pick para la noche de Copa ⚽\n\n🇮🇹 Nápoles – Fiorentina · 21:00 (Copa de Italia)\n\n🍀 Scott McTominay (Nápoles): 3 o más remates @1,40\n\n🔎 Por qué:\n• McTominay ha hecho 3 o más remates en sus 10 últimos partidos de titular (14 de los últimos 15).\n• El Nápoles tira 16 veces por partido en casa y la Fiorentina concede casi 16 fuera.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza"
   }
 ]
