@@ -10512,13 +10512,28 @@
     "sel": [],
     "cuotas": [],
     "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1654366|Goals Over/Under|Over 1.5 · 1651283|Both Teams Score|Yes · 1647901|Double Chance|Home/Draw · 1638298|Goals Over/Under|Over 2.5 · 1638307|Match Winner|Away · 1638336|Both Teams Score|Yes · 1654372|Double Chance|Draw/Away · 1647902|Ambos tarjeta|Sí",
-    "redes": {
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null,
-      "threads": "18037486457912326",
-      "instagram": "17880366342638374"
-    }
+    "nota": "patas: 1654366|Goals Over/Under|Over 1.5 · 1651283|Both Teams Score|Yes · 1647901|Double Chance|Home/Draw · 1638298|Goals Over/Under|Over 2.5 · 1638307|Match Winner|Away · 1638336|Both Teams Score|Yes · 1654372|Double Chance|Draw/Away · 1647902|Ambos tarjeta|Sí"
+  },
+  {
+    "id": "2026-12-16-escalera-r3",
+    "fecha": "2026-12-16T12:33",
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Sunderland · 20:30 (Copa de la Liga)\n🍀 Más de 2,5 goles en el partido\n\n🔎 Por qué: el Palace ha tenido 3 o más goles en 8 de sus últimos 10 partidos en casa (3,5 de media) y marca en casa en 9 de 10; el Sunderland encaja 1,8 por partido fuera.\n\n📈 Cuota @1,85\n💶 20,00€ → 37,00€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1647901|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.85
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "proponer_escalera.py 16/12 12:33",
+    "prob_estimada": 0.66
   }
 ]

@@ -144,6 +144,9 @@ def comprobar(p, texto=None, otros=None, red=None):
         # 16/11 (Marcos: «para Instagram y Threads no hace falta respetar lo del 1,8: puede ser desde 1,4 hasta 9»)
         solo_redes = p.get("solo_redes") or (p.get("solo_en") and "telegram" not in p["solo_en"])
         tope = TOPE_PATA_REDES if solo_redes else CUOTA_MAXIMA_PATA
+        if re.search(r"-escalera(-r\d*)?$", pid):   # 16/12 12:28 (Marcos): la escalera va de @1,80 a @2,20
+            import escalera as E
+            tope = E.ESCALERA_CUOTA[1]
         altas = [c for c in (p.get("cuotas") or []) if float(c) > tope]
         if altas and not p.get("excepcion_cuota"):   # 13/11 (Marcos: «patas de máximo 1,8»); 14/11: salvo OK suyo en ese post
             fallos.append(("cuota_alta", f"pata de más de {tope:.2f} (@{max(altas):.2f})".replace(".", ",")))
