@@ -35999,10 +35999,10 @@
     ],
     "cuotas": [
       1.73,
-      2.35,
+      2.25,
       1.82,
       2.5,
-      2.25
+      2.1
     ],
     "solo_en": [
       "threads"
@@ -36013,7 +36013,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T14:51"
   },
   {
     "id": "2026-12-16-loca-th-1640-lista-corners",
