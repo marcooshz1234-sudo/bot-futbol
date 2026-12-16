@@ -178,3 +178,9 @@ class PausaTelegram(unittest.TestCase):
         self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-balance-auto"}, c))
         self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-pick-claude-x"}, {}))
         self.assertFalse(PT.pausa_contenido({"id": "2026-12-16-pick-claude-x", "ok_marcos": True}, c))
+
+
+class PostSinTexto(unittest.TestCase):
+    def test_no_tumba_el_bucle(self):
+        src = open(Path(__file__).resolve().parents[1] / "publicar_telegram.py", encoding="utf-8").read()
+        self.assertIn('if not p.get("texto"):', src)

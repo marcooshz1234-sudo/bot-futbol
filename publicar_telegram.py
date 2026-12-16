@@ -416,6 +416,9 @@ def main(objetivo=None):
             continue
         if ambiguo(p.get("error")):
             continue
+        if not p.get("texto"):   # 16/12: un post sin texto (error al meterlo a mano) tumbaba TODO el bucle (KeyError)
+            print(f"Sin texto, no sale: {p['id']}")
+            continue
         if pausa_contenido(p, control):   # 16/12 (Marcos: «páralo todo y vamos a revisarlo»): solo Telegram
             continue
         try:   # 21/11 (Marcos): los días de las 5 grandes, en Telegram solo picks de ellas (nada de Eredivisie…)
