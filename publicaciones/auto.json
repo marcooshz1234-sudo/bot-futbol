@@ -35961,14 +35961,14 @@
       "1651286|To Score In Both Halves By Teams|Home"
     ],
     "cuotas": [
+      1.44,
+      1.62,
+      1.53,
       1.4,
       1.62,
       1.53,
-      1.5,
       1.62,
-      1.53,
-      1.62,
-      1.5,
+      1.4,
       1.4,
       1.4,
       1.5,
@@ -35983,7 +35983,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T14:32"
   },
   {
     "id": "2026-12-16-loca-th-1620-x50",
