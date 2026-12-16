@@ -35423,11 +35423,11 @@
       "1647902|Anytime Goal Scorer|Florian Wirtz"
     ],
     "cuotas": [
-      2.38,
+      2.2,
       2.0,
-      2.62,
+      3.25,
       2.0,
-      3.0,
+      2.75,
       2.5,
       2.62,
       2.88
@@ -35441,7 +35441,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-16T09:34"
   },
   {
     "id": "2026-12-16-loca-th-1140-lista-corners",
