@@ -11288,5 +11288,43 @@
    "El desgaste del rival en la segunda parte abre espacios para seguir marcando"
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "LOLITA BETS",
+  "fuente": "-1002851798450/4257",
+  "dia": "2026-12-16",
+  "hora": "21:00",
+  "local": "Liverpool",
+  "visitante": "Bournemouth",
+  "texto": "Crear apuesta: Barcola 2+ tiros a puerta + Wirtz 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Barcola 2+ tiros a puerta + Wirtz 2+ tiros a puerta",
+  "cuota": 10.52,
+  "stake": null,
+  "combinada": false,
+  "argumento": [
+   "Liverpool en Anfield suele encerrar al rival y sus atacantes acumulan muchos disparos",
+   "Bournemouth concede bastante fuera y deja huecos para chutar desde la frontal"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "LOLITA BETS",
+  "fuente": "-1002851798450/4258",
+  "dia": "2026-12-16",
+  "hora": "21:00",
+  "local": "Liverpool",
+  "visitante": "Bournemouth",
+  "texto": "Crear apuesta: Barcola 3+ tiros a puerta + Wirtz 3+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Barcola 3+ tiros a puerta + Wirtz 3+ tiros a puerta",
+  "cuota": 75.06,
+  "stake": null,
+  "combinada": false,
+  "argumento": [
+   "Versión más arriesgada: exige que los dos atacantes del Liverpool prueben al portero muchas veces",
+   "Solo tiene sentido si el Liverpool domina de principio a fin ante un Bournemouth replegado"
+  ],
+  "argumento_propio": true
  }
 ]
