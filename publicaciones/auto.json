@@ -36094,13 +36094,13 @@
       "1647902|Anytime Goal Scorer|Florian Wirtz"
     ],
     "cuotas": [
-      3.5,
+      3.4,
       2.0,
       3.4,
-      2.2,
-      3.2,
+      1.91,
+      3.1,
       2.62,
-      2.88
+      2.75
     ],
     "solo_en": [
       "threads"
@@ -36111,7 +36111,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T15:52"
   },
   {
     "id": "2026-12-16-loca-th-1740-x100",
