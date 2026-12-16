@@ -13,3 +13,11 @@ class EscaleraRepuesta(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FotoEscaleraRepuesta(unittest.TestCase):
+    def test_foto_de_marca(self):
+        import publicar_telegram as PT
+        for pid in ("2026-12-16-escalera", "2026-12-16-escalera-r", "2026-12-16-escalera-r2"):
+            f = PT.foto_de_marca({"id": pid}, "texto corto")
+            self.assertTrue(f and f.endswith("escalera.jpg"), pid)

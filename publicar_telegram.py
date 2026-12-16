@@ -113,7 +113,7 @@ def foto_de_marca(p, texto):
     pid = p.get("id", "")
     if len(texto) > LIMITE_PIE_FOTO:
         return None
-    nombre = ("hoy-no.jpg" if "rojo" in pid else "escalera.jpg" if pid.endswith("-escalera")
+    nombre = ("hoy-no.jpg" if "rojo" in pid else "escalera.jpg" if re.search(r"-escalera(-r\d*)?$", pid)   # 16/12: la repuesta salió sin foto
               else "pick-del-dia.jpg" if pid.endswith("-pick-seguro") else None)
     if not nombre or (p.get("verde_de") and "rojo" not in pid):
         return None

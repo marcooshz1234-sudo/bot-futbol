@@ -66315,21 +66315,21 @@
     "dia": "2026-12-16",
     "escalon": 1,
     "stake": 20.0,
-    "cuota": 1.36,
+    "cuota": 1.4,
     "picks": [
       {
-        "partido_id": 1647901,
-        "fecha": "2026-12-16T20:30",
-        "competicion": "Copa de la Liga",
-        "local": "Crystal Palace",
-        "visitante": "Sunderland",
-        "mercado": "Goals Over/Under First Half",
-        "opcion": "Over 0.5",
-        "cuota": 1.36,
-        "texto": "Gol en la 1ª parte del Crystal Palace–Sunderland",
-        "tipo": "goles",
+        "partido_id": 1639883,
+        "fecha": "2026-12-16T21:00",
+        "competicion": "Copa de Italia",
+        "local": "Napoli",
+        "visitante": "Fiorentina",
+        "mercado": "Away Corners Over/Under",
+        "opcion": "Over 2.5",
+        "cuota": 1.4,
+        "texto": "La Fiorentina saca 3 o más córners",
+        "tipo": "córners",
         "manual": true,
-        "detalle": "Palace en casa 6/8 · Sunderland fuera 7/8 con gol en la 1ª parte"
+        "detalle": "Fiorentina 3+ córners fuera 8/10; el Nápoles concede 3+ en 8/10"
       }
     ],
     "hora": null,
@@ -68726,7 +68726,7 @@
         false
       ]
     },
-    "nota": "16/12 11:12: cambiada a mano (Lourosa borrada por Marcos); cuota vista en bet365"
+    "nota": "16/12 11:18 Marcos: «sube esa» (Fiorentina más de 2 córners @1,40 en bet365)"
   },
   "correccion_manual": {
     "fecha": "2026-10-25",
