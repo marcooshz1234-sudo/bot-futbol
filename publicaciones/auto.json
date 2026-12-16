@@ -35829,7 +35829,7 @@
   {
     "id": "2026-12-16-pick-seguro-5",
     "fecha": "2026-12-16T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🇪🇸 Rayo Majadahonda – Osasuna · 21:00\n\n🍀 Osasuna gana alguna de las dos partes @1,44\n\n👨‍💻 2 categorías de diferencia: el Osasuna juega en Primera y el Rayo Majadahonda en Primera Federación\n👨‍💻 El Osasuna ha ganado 3 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🇪🇸 Rayo Majadahonda – Osasuna · 21:00\n\n🍀 Osasuna gana alguna de las dos partes @1,40\n\n👨‍💻 2 categorías de diferencia: el Osasuna juega en Primera y el Rayo Majadahonda en Primera Federación\n👨‍💻 El Osasuna ha ganado 3 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -35837,8 +35837,9 @@
       "1654372|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.44
-    ]
+      1.4
+    ],
+    "cuotas_revisadas": "2026-12-16T13:32"
   },
   {
     "id": "2026-12-16-loca-th-1500-reto",
@@ -35855,14 +35856,14 @@
       "1647902|To Win Either Half|Away"
     ],
     "cuotas": [
-      2.35,
+      2.25,
       2.2,
       2.0,
       2.2,
       2.5,
       2.62,
       2.38,
-      2.25
+      2.2
     ],
     "solo_en": [
       "threads"
@@ -35873,7 +35874,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T13:32"
   },
   {
     "id": "2026-12-16-loca-th-1520-picks",
