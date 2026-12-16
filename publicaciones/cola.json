@@ -10571,5 +10571,27 @@
     "ok_marcos": true,
     "nota": "16/12 13:02 Marcos: «sí» a las dos de jugador (excepción solo hoy a 1 de jugador al día). Cuota bet365 1,44 (StatsHub, bookmaker Bet365). Sale solo si es titular.",
     "texto": "Otro pick para la noche de Copa ⚽\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Bournemouth · 21:00 (Copa de la Liga)\n\n🍀 Florian Wirtz (Liverpool): 1 o más remates a puerta @1,44\n\n🔎 Por qué:\n• Wirtz ha hecho al menos un remate a puerta en sus 10 últimos partidos de titular.\n• El Liverpool remata 18 veces por partido en casa.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "prob_estimada": 0.83,
+    "id": "2026-12-16-pick-claude-fiorentina-corners",
+    "fecha": "2026-12-16T13:30",
+    "sel": [
+      "1639883|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "ok_marcos": true,
+    "requiere_ok": true,
+    "aviso": "✏️ Corregido un dato: al Nápoles le sacan 3+ córners en 9 de sus 10 últimos en casa (no 8). Sale al darle a ✅ Publicar.",
+    "nota": "16/12 13:31 Marcos aprobó (vía Paco) la Fiorentina +2 córners @1,40, solo Telegram, 13:30 o antes de las 14:15. Cuota comprobada en bet365 Crear apuesta 13:35 (@1,40). Dato corregido 8→9 de 10 (StatsHub)."
   }
 ]
