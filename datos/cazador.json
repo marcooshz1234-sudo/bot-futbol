@@ -95,7 +95,7 @@
    "justa": 1.49,
    "ev": 0.006,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.7
   },
   {
    "local": "Roma W",
@@ -106,7 +106,18 @@
    "justa": 1.61,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.7
+  },
+  {
+   "local": "Reddis",
+   "visitante": "Real Sociedad",
+   "inicio": "2026-12-16T19:00",
+   "texto": "Ambos marcan en Reddis–Real Sociedad",
+   "cuota": 1.95,
+   "justa": 1.96,
+   "ev": -0.004,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   },
   {
    "local": "Roma W",
@@ -117,7 +128,18 @@
    "justa": 1.63,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.7
+  },
+  {
+   "local": "Maritimo",
+   "visitante": "Lusitânia Lourosa",
+   "inicio": "2026-12-16T19:00",
+   "texto": "Maritimo marca 2 o más",
+   "cuota": 2.0,
+   "justa": 2.02,
+   "ev": -0.008,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Granad. Tenerife W",
@@ -128,7 +150,7 @@
    "justa": 1.82,
    "ev": -0.01,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.7
   },
   {
    "local": "Roma W",
@@ -139,7 +161,7 @@
    "justa": 1.52,
    "ev": -0.012,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.7
   },
   {
    "local": "Paris Saint Germain W",
@@ -150,33 +172,11 @@
    "justa": 1.75,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 6.4
-  },
-  {
-   "local": "Bayern Munich W",
-   "visitante": "Barcelona W",
-   "inicio": "2026-12-16T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Bayern Munich W–Barcelona W",
-   "cuota": 1.62,
-   "justa": 1.64,
-   "ev": -0.014,
-   "fuente": "las otras casas",
-   "edad_h": 6.4
-  },
-  {
-   "local": "Bayern Munich W",
-   "visitante": "Barcelona W",
-   "inicio": "2026-12-16T21:00",
-   "texto": "Ambos marcan en Bayern Munich W–Barcelona W",
-   "cuota": 1.53,
-   "justa": 1.55,
-   "ev": -0.015,
-   "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.7
   }
  ],
  "ultima": {
-  "hora": "2026-12-16T06:39",
+  "hora": "2026-12-16T07:01",
   "revisadas": 0,
   "mejor": null
  },
