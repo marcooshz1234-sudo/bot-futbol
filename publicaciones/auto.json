@@ -37740,9 +37740,9 @@
       1.67,
       1.73,
       1.83,
-      1.67,
+      1.62,
       1.82,
-      1.83
+      1.8
     ],
     "solo_en": [
       "threads"
@@ -37753,7 +37753,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T11:31"
   },
   {
     "id": "2026-12-16-loca-th-1600-picks",
