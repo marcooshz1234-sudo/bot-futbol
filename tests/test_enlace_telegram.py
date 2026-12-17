@@ -33,7 +33,7 @@ class EnlaceTelegram(unittest.TestCase):
         with patch.object(redes, "llamar", falso), patch.object(redes.time, "sleep", lambda s: None):
             redes.comentar_threads({"redes": {"threads": "999"}}, "tok")
         self.assertEqual(llamadas[0][1]["reply_to_id"], "999")
-        self.assertIn("https://t.me/+NMCCvWtZu842Mjhk", llamadas[0][1]["text"])
+        self.assertIn("https://t.me/tipscombilocas", llamadas[0][1]["text"])
         self.assertIn("threads_publish", llamadas[1][0])
 
 

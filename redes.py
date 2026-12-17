@@ -250,7 +250,7 @@ def threads(p, token):
 
 # 28/10 (Marcos): en los verdes y en el balance del día en positivo, primer comentario con el canal de Telegram
 # (solo en Threads: en Instagram no hace falta, Marcos 28/10)
-ENLACE_TELEGRAM = "https://t.me/+NMCCvWtZu842Mjhk"
+ENLACE_TELEGRAM = "https://t.me/tipscombilocas"
 TEXTO_ENLACE = f"💚 ¿Quieres más combis así? Únete GRATIS a nuestro canal de Telegram 👇\n{ENLACE_TELEGRAM}"
 
 

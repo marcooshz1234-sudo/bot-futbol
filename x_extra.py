@@ -14,7 +14,7 @@ aplicados a lo que x_buffer.py sube a @combilocass. Todo apagado hasta que Marco
 import re
 from datetime import datetime, timedelta
 
-TELEGRAM = "https://t.me/+NMCCvWtZu842Mjhk"
+TELEGRAM = "https://t.me/tipscombilocas"
 DIAS = ["LUNES", "MARTES", "MIÉRCOLES", "JUEVES", "VIERNES", "SÁBADO", "DOMINGO"]
 
 
