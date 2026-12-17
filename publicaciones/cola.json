@@ -11188,6 +11188,13 @@
       "telegram"
     ],
     "enviado": "2026-12-17T21:23",
-    "mensaje_id": 910
+    "mensaje_id": 910,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
