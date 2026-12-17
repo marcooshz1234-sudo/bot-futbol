@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 20:17",
+ "actualizado": "2026-12-17 20:28",
  "redes": {
   "instagram": {
    "seguidores": 64,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": -3,
+   "seguidores": 575,
+   "hoy": -2,
    "serie": [
     566,
     570,
@@ -50,17 +50,17 @@
     572,
     573,
     577,
-    574
+    575
    ]
   }
  },
- "total": 5177,
- "total_hoy": 5,
+ "total": 5178,
+ "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "20:23",
+  "hora": "20:40",
   "dia": "2026-12-17",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Picks de combilocas | jueves"
  },
  "ayer": {
   "aciertos": 2,
@@ -404,7 +404,7 @@
    "instagram": 64,
    "threads": 4538,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 575
   }
  },
  "tipos_instagram": {
