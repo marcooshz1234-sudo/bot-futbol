@@ -10725,7 +10725,7 @@
   },
   {
     "id": "2026-12-17-escalera",
-    "fecha": "2026-12-17T11:00",
+    "fecha": "2026-12-17T11:40",
     "texto": "🪜 Reto escalera · Día 1/7\n\n🏆 Panathinaikos – Brighton · 21:00 (UEFA Europa Conference League)\n🍀 Panathinaikos o empate\n\n🔎 Por qué: el Panathinaikos ha ganado sus 10 últimos partidos en casa (26 goles a favor y 6 en contra) y se juega meterse entre los 8 primeros. El Brighton no ha ganado en 6 de sus 10 últimos fuera y se quedó sin marcar en 5.\n\n📈 Cuota @1,95\n💶 20,00€ → 39,00€\n\n🔔 Activad las notificaciones 👀",
     "sel": [
       "1636463|Double Chance|Home/Draw"
@@ -10742,24 +10742,28 @@
     "sin_instagram": true,
     "requiere_ok": true,
     "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
-    "nota": "proponer_escalera.py 17/12 09:39",
-    "prob_estimada": 0.69
+    "nota": "proponer_escalera.py 17/12 09:39 · 17/12 11:33 Marcos: «Dale» (cuota bet365 1,95 vista en StatsHub 11:35)",
+    "prob_estimada": 0.69,
+    "ok_marcos": true
   },
   {
-    "id": "2026-12-17-combi-larga-a",
-    "fecha": "2026-12-17T11:33",
-    "texto": "🔥 COMBI LARGA DEL DÍA · 11 PARTIDOS 🔥\n\n➡️ 🇳🇱 Excelsior '31 — BTTS\n➡️ 🇵🇹 Porto — Win\n➡️ 🇵🇹 SC Braga — Win\n➡️ 🇳🇱 Twente — Win\n➡️ 🇷🇸 FK Crvena Zvezda — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton — X2\n➡️ 🇷🇴 Universitatea Craiova — BTTS\n➡️ 🇨🇿 FK Jablonec — Over 1.5\n➡️ 🇧🇦 Borac Banja Luka — BTTS\n➡️ 🇱🇹 Kauno Žalgiris — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton — Win\n\n📈 Cuota @34,51\n💶 10€ → 345€\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "texto_threads": "🔥 COMBI LARGA DEL DÍA · 11 PARTIDOS 🔥\n\n➡️ 🇳🇱 Excelsior '31 — BTTS\n➡️ 🇵🇹 Porto — Win\n➡️ 🇵🇹 SC Braga — Win\n➡️ 🇳🇱 Twente — Win\n➡️ 🇷🇸 FK Crvena Zvezda — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton — X2\n➡️ 🇷🇴 Universitatea Craiova — BTTS\n➡️ 🇨🇿 FK Jablonec — Over 1.5\n➡️ 🇧🇦 Borac Banja Luka — BTTS\n➡️ 🇱🇹 Kauno Žalgiris — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton — Win\n\n📈 Cuota @34,51\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "foto": null,
-    "origen": "bot",
-    "directo": true,
+    "id": "2026-12-17-pick-claude-craiova-gol1t",
+    "fecha": "2026-12-17T19:30",
+    "origen": "claude",
+    "ok_marcos": true,
     "solo_en": [
-      "threads",
-      "instagram"
+      "telegram"
     ],
-    "sel": [],
-    "cuotas": [],
-    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1648192|Both Teams Score|Yes · 1651282|Match Winner|Away · 1636390|Match Winner|Home · 1636479|Match Winner|Home · 1636398|Double Chance|Home/Draw · 1636463|Double Chance|Draw/Away · 1636481|Both Teams Score|Yes · 1636432|Goals Over/Under|Over 1.5 · 1636387|Both Teams Score|Yes · 1636436|Goals Over/Under|Over 2.5 · 1648238|Match Winner|Away"
+    "sin_instagram": true,
+    "directo": true,
+    "sel": [
+      "1636481|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "prob_estimada": 0.8,
+    "texto": "Pick para la noche de Conference ⚽\n\n🇷🇴 Universitatea Craiova – Copenhague · 21:00 (Conference League)\n\n🍀 Gol en la 1.ª parte @1,40\n\n🔎 Por qué:\n• El Craiova en casa ha visto gol antes del descanso en 8 de sus 10 últimos.\n• El Copenhague fuera, en 9 de sus 10 últimos.\n\n🧠 Stake 4/10",
+    "nota": "17/12 11:33 Marcos: «Dale» (tabla de la mañana #1)"
   }
 ]
