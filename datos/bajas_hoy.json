@@ -29109,9 +29109,24 @@
     "motivo": "Muscle Injury"
    }
   ],
-  "1653664": []
+  "1653664": [],
+  "1563345": [
+   {
+    "equipo": 62,
+    "jugador": "R. Donovan",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 62,
+    "jugador": "T. Chong",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1576566": []
  },
- "ultima": "2026-12-17T14:57:10.322405+01:00",
+ "ultima": "2026-12-17T15:28:35.840879+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
