@@ -11396,7 +11396,13 @@
    "Diferencia de categoría: el Athletic es de Primera y el Granada compite en Segunda",
    "Eliminatoria a partido único: el Athletic tiene plantilla para rotar sin perder mucho nivel"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1654375,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.65,
+   "prob_cuota": 0.625
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -11414,6 +11420,52 @@
    "El Ajax en casa necesita ganar para pelear el Top 8 y saldrá a por el partido",
    "El Getafe llega con mala racha reciente y le cuesta sostener a rivales ofensivos fuera"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1636380,
+  "analisis": {
+   "liga": "UEFA Europa Conference League",
+   "cuota_bet365": 1.53,
+   "prob_cuota": 0.667
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45419",
+  "dia": "2026-12-17",
+  "local": "Ajax",
+  "visitante": "Getafe",
+  "partido_id": 1636380,
+  "texto": "Ajax o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.13,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Europa Conference League",
+   "cuota_bet365": 1.12,
+   "prob_cuota": 0.885
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45420",
+  "dia": "2026-12-17",
+  "local": "Real Ávila",
+  "visitante": "Real Madrid",
+  "partido_id": 1654376,
+  "texto": "Más de 3,5 goles en Real Ávila–Real Madrid",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 3.5",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.752
+  }
  }
 ]

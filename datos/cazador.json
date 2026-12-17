@@ -95,6 +95,17 @@
    "justa": 1.47,
    "ev": 0.019,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "FC Midtjylland",
+   "visitante": "HNK Hajduk Split",
+   "inicio": "2026-12-17T21:00",
+   "texto": "HNK Hajduk Split marca",
+   "cuota": 1.67,
+   "justa": 1.66,
+   "ev": 0.006,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   },
   {
@@ -106,7 +117,7 @@
    "justa": 2.19,
    "ev": 0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Gent",
@@ -117,7 +128,7 @@
    "justa": 1.91,
    "ev": 0.003,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "FK Jablonec",
@@ -128,7 +139,7 @@
    "justa": 1.5,
    "ev": 0.0,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Atalanta",
@@ -139,7 +150,7 @@
    "justa": 2.01,
    "ev": -0.004,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Real Ávila",
@@ -150,7 +161,7 @@
    "justa": 1.58,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "CSKA Sofia",
@@ -161,22 +172,11 @@
    "justa": 1.74,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Panathinaikos",
-   "visitante": "Brighton",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Brighton marca 2 o más",
-   "cuota": 1.8,
-   "justa": 1.82,
-   "ev": -0.009,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T18:46",
+  "hora": "2026-12-17T19:06",
   "revisadas": 0,
   "mejor": null
  },
