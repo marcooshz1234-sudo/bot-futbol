@@ -10697,7 +10697,9 @@
     "verde_de": "2026-12-16-pick-claude-fiorentina-corners",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-12-17T02:31",
+    "mensaje_id": 902
   },
   {
     "id": "2026-12-16-balance-auto",
@@ -10710,6 +10712,7 @@
     "sin_instagram": true,
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "caducada": "cancelado"
   }
 ]
