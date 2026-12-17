@@ -87,37 +87,26 @@
  },
  "top": [
   {
-   "local": "FC Nordsjaelland",
-   "visitante": "KuPS",
-   "inicio": "2026-12-17T21:00",
-   "texto": "FC Nordsjaelland marca 3 o más",
-   "cuota": 1.5,
-   "justa": 1.47,
-   "ev": 0.019,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "FC Midtjylland",
-   "visitante": "HNK Hajduk Split",
-   "inicio": "2026-12-17T21:00",
-   "texto": "HNK Hajduk Split marca",
-   "cuota": 1.67,
-   "justa": 1.66,
-   "ev": 0.006,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "FC Nordsjaelland",
-   "visitante": "KuPS",
-   "inicio": "2026-12-17T21:00",
-   "texto": "FC Nordsjaelland marca 4 o más",
+   "local": "Academica",
+   "visitante": "AVS",
+   "inicio": "2026-12-18T21:15",
+   "texto": "AVS o empate",
    "cuota": 2.2,
-   "justa": 2.19,
-   "ev": 0.005,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "justa": 2.13,
+   "ev": 0.034,
+   "fuente": "las otras casas",
+   "edad_h": 0.2
+  },
+  {
+   "local": "Academica",
+   "visitante": "AVS",
+   "inicio": "2026-12-18T21:15",
+   "texto": "AVS marca",
+   "cuota": 1.57,
+   "justa": 1.55,
+   "ev": 0.015,
+   "fuente": "las otras casas",
+   "edad_h": 0.2
   },
   {
    "local": "Gent",
@@ -125,10 +114,21 @@
    "inicio": "2026-12-17T21:00",
    "texto": "Brann o empate",
    "cuota": 1.91,
-   "justa": 1.91,
-   "ev": 0.003,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "justa": 1.88,
+   "ev": 0.013,
+   "fuente": "las otras casas",
+   "edad_h": 0.2
+  },
+  {
+   "local": "FK Jablonec",
+   "visitante": "FC Iberia 1999",
+   "inicio": "2026-12-17T21:00",
+   "texto": "FK Jablonec marca 2 o más",
+   "cuota": 1.5,
+   "justa": 1.49,
+   "ev": 0.007,
+   "fuente": "las otras casas",
+   "edad_h": 0.2
   },
   {
    "local": "Real Ávila",
@@ -138,19 +138,19 @@
    "cuota": 1.57,
    "justa": 1.57,
    "ev": 0.0,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "fuente": "las otras casas",
+   "edad_h": 0.2
   },
   {
-   "local": "FK Jablonec",
-   "visitante": "FC Iberia 1999",
+   "local": "FC Nordsjaelland",
+   "visitante": "KuPS",
    "inicio": "2026-12-17T21:00",
-   "texto": "FK Jablonec marca 2 o más",
-   "cuota": 1.5,
-   "justa": 1.5,
-   "ev": 0.0,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "texto": "FC Nordsjaelland marca 4 o más",
+   "cuota": 2.2,
+   "justa": 2.21,
+   "ev": -0.004,
+   "fuente": "las otras casas",
+   "edad_h": 0.2
   },
   {
    "local": "Atalanta",
@@ -161,22 +161,22 @@
    "justa": 2.01,
    "ev": -0.004,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.2
   },
   {
-   "local": "CSKA Sofia",
-   "visitante": "FC Thun",
+   "local": "FC Nordsjaelland",
+   "visitante": "KuPS",
    "inicio": "2026-12-17T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del CSKA Sofia–FC Thun",
-   "cuota": 1.73,
-   "justa": 1.74,
+   "texto": "FC Nordsjaelland marca 3 o más",
+   "cuota": 1.5,
+   "justa": 1.51,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.2
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T19:49",
+  "hora": "2026-12-17T20:18",
   "revisadas": 0,
   "mejor": null
  },

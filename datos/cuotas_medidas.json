@@ -11558,13 +11558,13 @@
   ],
   "cuotas": [
    1.44,
-   1.57,
+   1.53,
    1.57,
    1.73
   ],
-  "real": 5.61,
-  "multiplicando": 6.141,
-  "aj": 0.723290455987947,
+  "real": 5.53,
+  "multiplicando": 5.984,
+  "aj": 0.7354048660692803,
   "parejas": [
    [
     "jugador+resultado/partido",
