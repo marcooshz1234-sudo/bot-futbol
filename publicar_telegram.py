@@ -112,7 +112,8 @@ def pausa_contenido(p, control):
     el contenido NUEVO de Telegram (picks, escalera, combis, copias, buenos días…) pero no los verdes, rojos, resúmenes
     ni el directo de lo ya publicado. A diferencia de «pausa», no toca Threads/Instagram (van aparte)."""
     return bool(control.get("pausa_telegram")) and not ES_RESULTADO.search(p.get("id", "")) and not p.get("verde_de") \
-        and not p.get("ok_marcos")   # lo que Marcos aprueba durante la pausa sí sale
+        and not p.get("ok_marcos") \
+        and not (control.get("aprobados") or {}).get(p.get("id"))   # lo que Marcos aprueba (chat o ✅) sí sale (17/12)
 
 
 def ok_automatico(p, ahora):
