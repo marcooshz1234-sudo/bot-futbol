@@ -11379,5 +11379,41 @@
    3,
    1
   ]
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10419",
+  "dia": "2026-12-17",
+  "hora": "21:00",
+  "local": "Granada",
+  "visitante": "Athletic Club",
+  "texto": "Gana el Athletic",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.6,
+  "stake": null,
+  "argumento": [
+   "Diferencia de categoría: el Athletic es de Primera y el Granada compite en Segunda",
+   "Eliminatoria a partido único: el Athletic tiene plantilla para rotar sin perder mucho nivel"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102590",
+  "dia": "2026-12-17",
+  "hora": "21:00",
+  "local": "Ajax",
+  "visitante": "Getafe",
+  "texto": "Más de 2,5 goles en Ajax–Getafe",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.5,
+  "stake": 3,
+  "argumento": [
+   "El Ajax en casa necesita ganar para pelear el Top 8 y saldrá a por el partido",
+   "El Getafe llega con mala racha reciente y le cuesta sostener a rivales ofensivos fuera"
+  ],
+  "argumento_propio": true
  }
 ]
