@@ -10,13 +10,13 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 44,
-   "verdes": 20,
+   "n": 45,
+   "verdes": 21,
    "rojos": 7,
    "nulos": 0,
-   "unidades": 4.93,
-   "resueltos_con_cuota": 27,
-   "prob_cuota": 17.431
+   "unidades": 5.76,
+   "resueltos_con_cuota": 28,
+   "prob_cuota": 17.977
   },
   "Tipster Pérez": {
    "n": 38,
@@ -258,13 +258,13 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 68,
-   "verdes": 45,
+   "n": 69,
+   "verdes": 46,
    "rojos": 18,
    "nulos": 0,
-   "unidades": 11.78,
-   "resueltos_con_cuota": 57,
-   "prob_cuota": 34.156
+   "unidades": 12.61,
+   "resueltos_con_cuota": 58,
+   "prob_cuota": 34.702
   },
   "Goals Over/Under Over 2.5": {
    "n": 36,
@@ -2338,17 +2338,26 @@
    "unidades": 1.21,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.452
+  },
+  "Castellón": {
+   "n": 1,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.83,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.546
   }
  },
  "razon": {
   "sin razón": {
-   "n": 253,
-   "verdes": 110,
+   "n": 254,
+   "verdes": 111,
    "rojos": 51,
    "nulos": 0,
-   "unidades": 34.17,
-   "resueltos_con_cuota": 133,
-   "prob_cuota": 76.338
+   "unidades": 35.0,
+   "resueltos_con_cuota": 134,
+   "prob_cuota": 76.884
   },
   "goles": {
    "n": 107,
@@ -2443,13 +2452,13 @@
    "prob_cuota": 39.066
   },
   "1,80-2,20": {
-   "n": 64,
-   "verdes": 33,
+   "n": 65,
+   "verdes": 34,
    "rojos": 13,
    "nulos": 0,
-   "unidades": 16.84,
-   "resueltos_con_cuota": 46,
-   "prob_cuota": 24.072
+   "unidades": 17.67,
+   "resueltos_con_cuota": 47,
+   "prob_cuota": 24.618
   },
   "?": {
    "n": 40,
@@ -2461,13 +2470,13 @@
  },
  "liga": {
   "?": {
-   "n": 79,
-   "verdes": 25,
+   "n": 80,
+   "verdes": 26,
    "rojos": 7,
    "nulos": 0,
-   "unidades": 4.42,
-   "resueltos_con_cuota": 19,
-   "prob_cuota": 12.078
+   "unidades": 5.25,
+   "resueltos_con_cuota": 20,
+   "prob_cuota": 12.624
   },
   "UEFA Nations League": {
    "n": 59,
@@ -2650,13 +2659,13 @@
    "prob_cuota": 40.622
   },
   "local": {
-   "n": 111,
-   "verdes": 72,
+   "n": 112,
+   "verdes": 73,
    "rojos": 30,
    "nulos": 0,
-   "unidades": 26.54,
-   "resueltos_con_cuota": 88,
-   "prob_cuota": 53.359
+   "unidades": 27.37,
+   "resueltos_con_cuota": 89,
+   "prob_cuota": 53.905
   },
   "visitante": {
    "n": 63,
@@ -2670,13 +2679,13 @@
  },
  "por_que": {
   "—": {
-   "n": 347,
-   "verdes": 109,
+   "n": 348,
+   "verdes": 110,
    "rojos": 64,
    "nulos": 0,
-   "unidades": 25.55,
-   "resueltos_con_cuota": 154,
-   "prob_cuota": 89.989
+   "unidades": 26.38,
+   "resueltos_con_cuota": 155,
+   "prob_cuota": 90.535
   },
   "goles": {
    "n": 43,
@@ -2744,13 +2753,13 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 406,
-   "verdes": 143,
+   "n": 407,
+   "verdes": 144,
    "rojos": 71,
    "nulos": 0,
-   "unidades": 27.51,
-   "resueltos_con_cuota": 184,
-   "prob_cuota": 112.584
+   "unidades": 28.34,
+   "resueltos_con_cuota": 185,
+   "prob_cuota": 113.13
   },
   "sin valor": {
    "n": 12,

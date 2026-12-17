@@ -11356,5 +11356,28 @@
    4,
    2
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102521",
+  "dia": "2026-12-16",
+  "local": "Castellón",
+  "visitante": "Albacete",
+  "partido_id": 1654366,
+  "texto": "Gana el Castellón",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.83,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "prob_cuota": 0.546
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   1
+  ]
  }
 ]
