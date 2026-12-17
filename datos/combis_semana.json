@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-17",
- "generado": "2026-12-17T12:31+01:00",
+ "generado": "2026-12-17T13:04+01:00",
  "rango": [
   "2026-12-17",
   "2026-12-20"
@@ -10,12 +10,12 @@
    "liga": "Conference League",
    "patas": [
     {
-     "sel": "1636463|Home Corners Over/Under|Over 3.5",
-     "texto": "Panathinaikos: más de 3,5 córners",
-     "cuota": 1.73,
-     "p": 0.898,
-     "dato": "Panathinaikos saca 9,0 córners y el rival concede 4,3",
-     "nota": 1.128889413514658,
+     "sel": "1636463|Total - Home|Over 0.5",
+     "texto": "Panathinaikos marca",
+     "cuota": 1.44,
+     "p": 0.872,
+     "dato": "marca 1,8 por partido y el rival encaja 0,9",
+     "nota": 0.987271731819942,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/617.png",
@@ -100,8 +100,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/2240.png"
     }
    ],
-   "cuota": 17.43,
-   "media": 0.9238814461567217,
+   "cuota": 14.51,
+   "media": 0.9036503487717622,
    "dia": "2026-12-17"
   },
   {
@@ -1309,36 +1309,6 @@
    "cuota": 2.16
   },
   {
-   "equipo": "Panathinaikos",
-   "liga": "Conference League",
-   "partido": "Panathinaikos–Brighton",
-   "hora": "2026-12-17T21:00",
-   "logo": "https://media.api-sports.io/football/teams/617.png",
-   "patas": [
-    {
-     "sel": "1636463|Home Corners Over/Under|Over 3.5",
-     "texto": "Panathinaikos: más de 3,5 córners",
-     "cuota": 1.73,
-     "p": 0.898,
-     "dato": "Panathinaikos saca 9,0 córners y el rival concede 4,3",
-     "nota": 1.128889413514658,
-     "partido": "Panathinaikos–Brighton",
-     "hora": "2026-12-17T21:00"
-    },
-    {
-     "sel": "1636463|Total - Home|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.872,
-     "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
-     "partido": "Panathinaikos–Brighton",
-     "hora": "2026-12-17T21:00"
-    }
-   ],
-   "cuota": 2.49
-  },
-  {
    "equipo": "Universitatea Craiova",
    "liga": "Conference League",
    "partido": "Universitatea Craiova–FC Copenhagen",
@@ -1916,12 +1886,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1636463|Home Corners Over/Under|Over 3.5",
-     "texto": "Panathinaikos: más de 3,5 córners",
-     "cuota": 1.73,
-     "p": 0.898,
-     "dato": "Panathinaikos saca 9,0 córners y el rival concede 4,3",
-     "nota": 1.128889413514658,
+     "sel": "1636463|Total - Home|Over 0.5",
+     "texto": "Panathinaikos marca",
+     "cuota": 1.44,
+     "p": 0.872,
+     "dato": "marca 1,8 por partido y el rival encaja 0,9",
+     "nota": 0.987271731819942,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -2065,8 +2035,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 122.37,
-   "prob": 0.027
+   "cuota": 101.86,
+   "prob": 0.026
   },
   {
    "clave": "todo-2026-12-17-3",
@@ -2074,19 +2044,6 @@
    "expl": "Una pata de cada partido del jueves 17 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1636463|Total - Home|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.872,
-     "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
-     "partido": "Panathinaikos–Brighton",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/617.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
     {
      "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
      "texto": "Thomas Kristensen: 1+ remate",
@@ -2209,6 +2166,20 @@
      "solo_todo": true
     },
     {
+     "sel": "1636463|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Panathinaikos–Brighton)",
+     "cuota": 1.73,
+     "p": 0.563,
+     "dato": "marcan los dos en el 100% y el 23% de sus partidos",
+     "nota": 0.563,
+     "partido": "Panathinaikos–Brighton",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/617.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1636446|Both Teams Score|Yes",
      "texto": "Ambos marcan (FC Lugano–St. Truiden)",
      "cuota": 1.44,
@@ -2223,8 +2194,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 92.99,
-   "prob": 0.021
+   "cuota": 111.72,
+   "prob": 0.014
   },
   {
    "clave": "todo-2026-12-19",
