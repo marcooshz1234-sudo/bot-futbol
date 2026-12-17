@@ -37567,10 +37567,10 @@
       "1636463|Home Corners Over/Under|Over 3.5"
     ],
     "cuotas": [
-      1.83,
+      1.91,
       2.5,
       2.1,
-      2.62,
+      2.5,
       2.0,
       1.73
     ],
@@ -37583,7 +37583,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T17:55"
   },
   {
     "id": "2026-12-17-loca-th-1940-x100",
