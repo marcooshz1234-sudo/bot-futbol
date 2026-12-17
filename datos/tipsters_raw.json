@@ -1491,20 +1491,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48044",
-   "fecha": "2026-12-12T17:50",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-12-12T17:53"
-  },
-  {
-   "id": "-1001468963672/48045",
-   "fecha": "2026-12-12T18:16",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-12T18:27"
-  },
-  {
    "id": "-1001468963672/48047",
    "fecha": "2026-12-12T19:13",
    "texto": "",
@@ -2980,6 +2966,21 @@
    "texto": "⏰… ¡Esto comienza, vamos al lío!",
    "foto": false,
    "visto": "2026-12-17T20:44"
+  },
+  {
+   "id": "-1001468963672/48261",
+   "fecha": "2026-12-17T22:13",
+   "texto": "✅ Ajax \npendiente Real Madrid segunda parte",
+   "foto": false,
+   "visto": "2026-12-17T22:21"
+  },
+  {
+   "id": "-1001468963672/48260",
+   "fecha": "2026-12-17T22:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T22:21",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48260.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -30104,6 +30105,14 @@
    "foto": true,
    "visto": "2026-12-17T20:23",
    "foto_ruta": "datos/tipsters_fotos/LOLITA_BETS_4271.jpg"
+  },
+  {
+   "id": "-1002851798450/4272",
+   "fecha": "2026-12-17T22:18",
+   "texto": "Hoy vamos a darle caña a la NBA🏀\n\nLolitabets ft @NBAGreen0\n\nNos hemos puesto a cocinar y ha salido esta funbet @16 🍀\n\nQue bonita que se ve😮‍💨\n\nPara ver su parte ➡️ https://t.me/+wiXhcXSOWsYzYWM0",
+   "foto": true,
+   "visto": "2026-12-17T22:21",
+   "foto_ruta": "datos/tipsters_fotos/LOLITA_BETS_4272.jpg"
   }
  ]
 }
