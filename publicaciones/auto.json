@@ -36690,10 +36690,10 @@
     ],
     "cuotas": [
       1.95,
-      1.8,
+      1.73,
       1.8,
       1.67,
-      2.0,
+      1.91,
       1.73,
       1.83
     ],
@@ -36706,7 +36706,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T09:51"
   },
   {
     "id": "2026-12-17-loca-th-1200-x50",
