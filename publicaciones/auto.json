@@ -36693,7 +36693,7 @@
       1.73,
       1.8,
       1.67,
-      1.91,
+      2.0,
       1.73,
       1.83
     ],
@@ -36707,7 +36707,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T09:51"
+    "cuotas_revisadas": "2026-12-17T10:30"
   },
   {
     "id": "2026-12-17-loca-th-1200-x50",
@@ -36723,7 +36723,7 @@
     ],
     "cuotas": [
       1.83,
-      1.8,
+      1.73,
       1.62,
       1.8,
       1.62,
@@ -36738,7 +36738,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T10:30"
   },
   {
     "id": "2026-12-17-pick-seguro-3",
