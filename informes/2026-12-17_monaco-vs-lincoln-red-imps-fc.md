@@ -1,14 +1,14 @@
 # Monaco – Lincoln Red Imps FC
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stade Louis II
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:00_
+_Actualizadas: 17/12 13:17_
 
-- **1X2:** 1 **1.04**  ·  X **15.00**  ·  2 **41.00**
-- **Doble oportunidad:** 1X **1.00**  ·  12 **1.03**  ·  X2 **15.00**
-- **Ambos marcan:** Sí **2.62**  ·  No **1.44**
+- **1X2:** 1 **1.04**  ·  X **13.00**  ·  2 **41.00**
+- **Doble oportunidad:** 1X **1.00**  ·  12 **1.04**  ·  X2 **13.00**
+- **Ambos marcan:** Sí **2.50**  ·  No **1.50**
 - **Goles más/menos:**
     - 1,5: más **1.04** · menos **13.00**
     - 2,5: más **1.18** · menos **4.50**
@@ -23,41 +23,41 @@ _Actualizadas: 17/12 01:00_
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 1,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.07** · menos **9.00**
     - 2,5: más **1.25** · menos **3.75**
-    - 3,5: más **1.62** · menos **2.20**
-    - 4,5: más **2.38** · menos **1.53**
+    - 3,5: más **1.67** · menos **2.10**
+    - 4,5: más **2.50** · menos **1.50**
     - 5,5: más **4.00** · menos **1.22**
-    - 6,5: más **7.00** · menos **1.10**
+    - 6,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **2.62** · menos **1.44**
-    - 1,5: más **13.00** · menos **1.04**
+    - 0,5: más **2.50** · menos **1.50**
+    - 1,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.88** · menos **1.92**
     - 10: más **1.98** · menos **1.82**
-- **Córners 1X2:** 1 **1.06**  ·  X **15.00**  ·  2 **10.00**
-- **1X2 descanso:** 1 **1.20**  ·  X **4.75**  ·  2 **23.00**
+- **Córners 1X2:** 1 **1.03**  ·  X **15.00**  ·  2 **13.00**
+- **1X2 descanso:** 1 **1.22**  ·  X **4.75**  ·  2 **23.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.06** · menos **10.00**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.00** · menos **1.73**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.67**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **6.50**  ·  No **1.11**
-- **Both Teams To Score - Second Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
 - **To Win Either Half:** 1 **1.02**  ·  2 **13.00**
-- **To Score In Both Halves By Teams:** 1 **1.28**  ·  2 **19.00**
-- **Win Both Halves:** 1 **1.44**  ·  2 **101.00**
-- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **17.00**  ·  Away/Yes **51.00**  ·  Home/No **1.50**  ·  Draw/No **34.00**  ·  Away/No **67.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.75**  ·  o/no 2.5 **1.83**  ·  u/yes 2.5 **29.00**  ·  u/no 2.5 **5.50**
+- **To Score In Both Halves By Teams:** 1 **1.28**  ·  2 **17.00**
+- **Win Both Halves:** 1 **1.50**  ·  2 **101.00**
+- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **17.00**  ·  Away/Yes **41.00**  ·  Home/No **1.53**  ·  Draw/No **34.00**  ·  Away/No **51.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **1.91**  ·  u/yes 2.5 **29.00**  ·  u/no 2.5 **5.50**
 - **Home Corners Over/Under:**
-    - 7,5: más **1.83** · menos **1.83**
+    - 7,5: más **1.73** · menos **2.00**
     - 8,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
-    - 1,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.50**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
-- **Away Player Shots On Target Total:** Vanderson Campos **12.00**  ·  Mika Biereth **4.33**  ·  Denis Zakaria **4.33**  ·  Folarin Balogun **6.00**  ·  Lamine Camara **29.00**  ·  Mohammed Salisu **8.00**  ·  Takumi Minamino **13.00**  ·  Pape Cabral **10.00**  ·  Ilane Toure **9.50**  ·  Matthis Abline **8.00**  ·  Jordan Teze **12.00**  ·  Christian Mawissa Elebi **8.00**  ·  Edan Diop **9.00**  ·  Alexandr Golovin **13.00**  ·  Paris Brunner **3.75**  ·  Flavio Nazinho **7.00**  ·  Stanis Idumbo-Muzambo **10.00**  ·  Mamadou Coulibaly **10.00**  ·  Mathys Detourbet **10.00**  ·  Safouane Benzahra **5.50**  ·  Anis Soubeir **12.00**  ·  Melvin Gomes **5.50**  ·  Samuel Nibombe **9.50**  ·  Eric Dier **6.50**  ·  Sadibou Sane **8.00**
-- **Anytime Goal Scorer:** Vanderson Campos **4.00**  ·  Mika Biereth **1.53**  ·  Denis Zakaria **2.62**  ·  Folarin Balogun **1.33**  ·  Lamine Camara **3.20**  ·  Mohammed Salisu **4.75**  ·  Takumi Minamino **2.05**  ·  Alvaro Romero **12.00**  ·  Lee Casciaro **8.50**  ·  Graeme Torrilla **19.00**  ·  Ethan Britto **17.00**  ·  Ethan Jolley **29.00**  ·  Bernardo Lopes **34.00**  ·  Pape Cabral **2.20**  ·  Toni Garcia **17.00**  ·  Kike Gomez **8.50**  ·  Christian Rutjens **34.00**  ·  Gonzalez Nano **17.00**  ·  Armando Mandi **19.00**  ·  Martinez Joe **19.00**  ·  Ayman El Ghobashy **7.00**  ·  Ilane Toure **4.00**  ·  Matthis Abline **1.44**  ·  Jordan Teze **3.40**  ·  Christian Mawissa Elebi **6.00**  ·  Edan Diop **2.40**  ·  Alexandr Golovin **2.05**  ·  Paris Brunner **1.28**  ·  Flavio Nazinho **3.20**  ·  Stanis Idumbo-Muzambo **2.20**  ·  Mamadou Coulibaly **2.40**  ·  Mathys Detourbet **2.40**  ·  Julliani Eersteling **29.00**  ·  Yussef Flalhi Idrissi **12.00**  ·  Leon Mason **12.00**  ·  Facundo Alvarez **12.00**  ·  Manu Toledano **7.00**  ·  Nico Pinto **12.00**  ·  Safouane Benzahra **1.73**  ·  Anis Soubeir **3.20**  ·  Aly Coulibaly **17.00**  ·  Jay Coombes **34.00**  ·  Cardoza Tomas Gabri **34.00**  ·  Ilies Belmokhtar **2.40**  ·  Melvin Gomes **4.33**  ·  Samuel Nibombe **4.00**  ·  Eric Dier **4.33**  ·  Sadibou Sane **4.75**  ·  Alex Mula **12.00**
+    - 1,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.50**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **6.00**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Away Player Shots On Target Total:** Vanderson Campos **12.00**  ·  Mika Biereth **4.33**  ·  Denis Zakaria **4.33**  ·  Folarin Balogun **6.00**  ·  Lamine Camara **29.00**  ·  Mohammed Salisu **8.00**  ·  Takumi Minamino **13.00**  ·  Pape Cabral **10.00**  ·  Ilane Toure **9.50**  ·  Matthis Abline **8.00**  ·  Jordan Teze **12.00**  ·  Christian Mawissa Elebi **8.00**  ·  Edan Diop **9.00**  ·  Alexandr Golovin **13.00**  ·  Paris Brunner **3.75**  ·  Flavio Nazinho **7.00**  ·  Stanis Idumbo-Muzambo **10.00**  ·  Mamadou Coulibaly **10.00**  ·  Mathys Detourbet **10.00**  ·  Safouane Benzahra **6.00**  ·  Anis Soubeir **12.00**  ·  Melvin Gomes **5.50**  ·  Samuel Nibombe **9.50**  ·  Eric Dier **6.50**  ·  Sadibou Sane **8.00**
+- **Anytime Goal Scorer:** Vanderson Campos **4.00**  ·  Mika Biereth **1.53**  ·  Denis Zakaria **2.62**  ·  Folarin Balogun **1.36**  ·  Lamine Camara **3.20**  ·  Mohammed Salisu **4.75**  ·  Takumi Minamino **2.05**  ·  Alvaro Romero **12.00**  ·  Lee Casciaro **8.50**  ·  Graeme Torrilla **19.00**  ·  Ethan Britto **12.00**  ·  Ethan Jolley **23.00**  ·  Bernardo Lopes **29.00**  ·  Pape Cabral **2.20**  ·  Toni Garcia **12.00**  ·  Kike Gomez **7.00**  ·  Christian Rutjens **34.00**  ·  Gonzalez Nano **17.00**  ·  Armando Mandi **19.00**  ·  Martinez Joe **19.00**  ·  Ayman El Ghobashy **6.50**  ·  Ilane Toure **4.00**  ·  Matthis Abline **1.44**  ·  Jordan Teze **3.40**  ·  Christian Mawissa Elebi **6.00**  ·  Edan Diop **2.40**  ·  Alexandr Golovin **2.05**  ·  Paris Brunner **1.28**  ·  Flavio Nazinho **3.20**  ·  Stanis Idumbo-Muzambo **2.20**  ·  Mamadou Coulibaly **2.40**  ·  Mathys Detourbet **2.40**  ·  Julliani Eersteling **23.00**  ·  Yussef Flalhi Idrissi **12.00**  ·  Leon Mason **10.00**  ·  Facundo Alvarez **12.00**  ·  Manu Toledano **6.50**  ·  Nico Pinto **12.00**  ·  Safouane Benzahra **1.73**  ·  Anis Soubeir **3.20**  ·  Aly Coulibaly **12.00**  ·  Jay Coombes **29.00**  ·  Cardoza Tomas Gabri **29.00**  ·  Ilies Belmokhtar **2.40**  ·  Melvin Gomes **4.33**  ·  Samuel Nibombe **4.00**  ·  Eric Dier **4.33**  ·  Sadibou Sane **4.75**  ·  Alex Mula **12.00**
 
 ## Estadísticas de equipo
 | | Monaco (total) | Monaco en casa | Lincoln Red Imps FC (total) | Lincoln Red Imps FC fuera |

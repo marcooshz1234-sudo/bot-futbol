@@ -1,40 +1,40 @@
 # Stade Bordelais – Lorient
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Sainte-Germaine
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:01_
+_Actualizadas: 17/12 13:18_
 
-- **1X2:** 1 **23.00**  ·  X **11.00**  ·  2 **1.07**
-- **Doble oportunidad:** 1X **10.00**  ·  12 **1.05**  ·  X2 **1.01**
+- **1X2:** 1 **23.00**  ·  X **10.00**  ·  2 **1.08**
+- **Doble oportunidad:** 1X **8.00**  ·  12 **1.06**  ·  X2 **1.01**
 - **Ambos marcan:** Sí **2.38**  ·  No **1.53**
 - **Goles más/menos:**
-    - 1,5: más **1.07** · menos **9.00**
-    - 2,5: más **1.28** · menos **3.60**
-    - 3,5: más **1.67** · menos **2.10**
-    - 4,5: más **2.50** · menos **1.50**
-    - 5,5: más **4.33** · menos **1.20**
-    - 6,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.08** · menos **8.00**
+    - 2,5: más **1.30** · menos **3.50**
+    - 3,5: más **1.73** · menos **2.00**
+    - 4,5: más **2.62** · menos **1.44**
+    - 5,5: más **4.50** · menos **1.18**
+    - 6,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
-- **1X2 descanso:** 1 **17.00**  ·  X **3.75**  ·  2 **1.30**
+- **1X2 descanso:** 1 **17.00**  ·  X **3.75**  ·  2 **1.33**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.08** · menos **8.00**
+    - 0,5: más **1.10** · menos **7.00**
     - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.50** · menos **1.50**
-    - 3,5: más **5.00** · menos **1.17**
-    - 4,5: más **11.00** · menos **1.05**
-- **To Win Either Half:** 1 **9.00**  ·  2 **1.04**
-- **To Score In Both Halves By Teams:** 1 **15.00**  ·  2 **1.40**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **To Win Either Half:** 1 **8.00**  ·  2 **1.05**
+- **To Score In Both Halves By Teams:** 1 **15.00**  ·  2 **1.44**
 - **Win Both Halves:** 1 **101.00**  ·  2 **1.73**
-- **Results/Both Teams Score:** Home/Yes **34.00**  ·  Draw/Yes **13.00**  ·  Away/Yes **2.75**  ·  Home/No **34.00**  ·  Draw/No **29.00**  ·  Away/No **1.62**
+- **Results/Both Teams Score:** Home/Yes **34.00**  ·  Draw/Yes **12.00**  ·  Away/Yes **2.75**  ·  Home/No **34.00**  ·  Draw/No **26.00**  ·  Away/No **1.62**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 
 ## Estadísticas de equipo

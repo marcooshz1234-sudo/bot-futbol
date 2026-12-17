@@ -1,10 +1,10 @@
 # Union Brescia – Lumezzane
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Mario Rigamonti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 06:57_
+_Actualizadas: 17/12 13:19_
 
 - **1X2:** 1 **1.30**  ·  X **4.33**  ·  2 **8.00**
 - **Doble oportunidad:** 1X **1.05**  ·  12 **1.14**  ·  X2 **3.00**

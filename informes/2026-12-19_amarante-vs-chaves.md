@@ -1,18 +1,18 @@
 # Amarante – Chaves
 **Segunda Liga** · Regular Season - 15 · 19/12/2026 15:00 (hora España) · Municipal de Amarante
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:02_
+_Actualizadas: 17/12 13:18_
 
 - **1X2:** 1 **2.15**  ·  X **3.20**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.36**  ·  X2 **1.67**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.08** · menos **8.00**
-    - 1,5: más **1.36** · menos **3.00**
-    - 2,5: más **2.20** · menos **1.65**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.25** · menos **1.62**
     - 3,5: más **4.00** · menos **1.22**
     - 4,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
@@ -47,7 +47,7 @@ _Actualizadas: 17/12 01:02_
     - 4,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 
 ## Estadísticas de equipo
 | | Amarante (total) | Amarante en casa | Chaves (total) | Chaves fuera |

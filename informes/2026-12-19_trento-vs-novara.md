@@ -1,10 +1,10 @@
 # Trento – Novara
 **Serie C** · Girone A - 19 · 19/12/2026 14:30 (hora España) · Stadio Briamasco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:02_
+_Actualizadas: 17/12 13:18_
 
 - **1X2:** 1 **1.62**  ·  X **3.40**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.25**  ·  X2 **2.10**

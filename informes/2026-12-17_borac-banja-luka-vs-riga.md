@@ -1,57 +1,58 @@
 # Borac Banja Luka – Riga
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Gradski stadion Banja Luka
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:01_
+_Actualizadas: 17/12 13:18_
 
-- **1X2:** 1 **1.85**  ·  X **3.80**  ·  2 **3.80**
-- **Doble oportunidad:** 1X **1.28**  ·  12 **1.25**  ·  X2 **1.83**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **1X2:** 1 **1.91**  ·  X **3.80**  ·  2 **3.60**
+- **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.91**
+- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.60** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.33** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
 - **Goles del local:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.73** · menos **2.00**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9: más **1.80** · menos **2.00**
     - 9,5: más **2.00** · menos **1.73**
-- **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.50**
-- **1X2 descanso:** 1 **2.40**  ·  X **2.40**  ·  2 **4.00**
+- **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.88**
+- **1X2 descanso:** 1 **2.40**  ·  X **2.50**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.20**
-- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **4.00**
-- **Win Both Halves:** 1 **5.50**  ·  2 **15.00**
-- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.75**  ·  Draw/No **15.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.00**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **To Win Either Half:** 1 **1.44**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **3.75**
+- **Win Both Halves:** 1 **5.50**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.33**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **17.00**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.20**
 - **Home Corners Over/Under:**
     - 4,5: más **1.67** · menos **2.10**
+    - 5,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.62** · menos **2.20**
+    - 3,5: más **1.73** · menos **2.00**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
-- **Anytime Goal Scorer:** Luka Juricic **1.91**  ·  Antonijs Cernomordijs **11.00**  ·  Raivis Jurkovskis **11.00**  ·  Maksims Tonisevs **11.00**  ·  Orlando Galo **4.33**  ·  Omar Sijaric **4.00**  ·  Brainimir Cipetic **5.50**  ·  Abdulrahman Taiwo **4.00**  ·  Ahmed Ankrah **11.00**  ·  Iago Siqueira **4.00**  ·  Meissa Diop **6.00**  ·  Karl Gameni Wassom **10.00**  ·  Baba Musah **13.00**  ·  Andres Salazar **8.00**  ·  Nikola Terzic **3.10**  ·  Coli Saco **11.00**  ·  Stefan Savic **3.10**  ·  Anderson Esiti **7.00**  ·  Sinisa Sanicanin **13.00**  ·  Pavle Djajic **2.62**  ·  David Vukovic **3.60**  ·  Sandi Ogrinec **3.60**  ·  Stojan Vranjes **4.00**  ·  Srdjan Grahovac **7.00**  ·  Jurich Carolina **9.00**  ·  Sebastian Herrera **6.50**  ·  Bart Meijers **9.00**  ·  Matej Deket **2.20**  ·  Nemanja Jaksic **9.00**  ·  Amar Milak **3.00**  ·  Karlo Peric **1.91**  ·  Abel Pascual **9.00**  ·  Amer Hiros **3.25**  ·  Junior Reginaldo **3.00**  ·  Moreira Pedrinho **5.50**  ·  Godinho Paulo **9.00**  ·  Raki Aouani **5.50**  ·  Martins Caio **3.60**  ·  Andujar Dani Romera **1.91**  ·  Petar Kunic **3.10**  ·  Ivan Kukavica **6.00**  ·  Erik Radan **8.00**  ·  Samuel Pedro **3.50**  ·  Ante Roguljic **4.50**  ·  Muhammed Badamosi **2.88**  ·  Salah Oulad M'Hand **4.50**  ·  Milos Jojic **4.00**  ·  Viktor Rogan **9.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Anytime Goal Scorer:** Luka Juricic **1.83**  ·  Antonijs Cernomordijs **11.00**  ·  Raivis Jurkovskis **11.00**  ·  Maksims Tonisevs **11.00**  ·  Orlando Galo **4.00**  ·  Omar Sijaric **3.75**  ·  Brainimir Cipetic **5.00**  ·  Abdulrahman Taiwo **3.75**  ·  Ahmed Ankrah **11.00**  ·  Iago Siqueira **3.75**  ·  Meissa Diop **5.50**  ·  Karl Gameni Wassom **9.50**  ·  Baba Musah **13.00**  ·  Andres Salazar **7.50**  ·  Nikola Terzic **3.10**  ·  Coli Saco **11.00**  ·  Stefan Savic **3.10**  ·  Anderson Esiti **7.00**  ·  Sinisa Sanicanin **13.00**  ·  Pavle Djajic **2.60**  ·  David Vukovic **3.50**  ·  Sandi Ogrinec **3.50**  ·  Stojan Vranjes **3.75**  ·  Srdjan Grahovac **7.00**  ·  Jurich Carolina **8.50**  ·  Sebastian Herrera **6.50**  ·  Bart Meijers **8.50**  ·  Matej Deket **2.20**  ·  Nemanja Jaksic **8.50**  ·  Amar Milak **2.88**  ·  Karlo Peric **1.83**  ·  Abel Pascual **8.50**  ·  Amer Hiros **3.20**  ·  Junior Reginaldo **2.88**  ·  Moreira Pedrinho **5.00**  ·  Godinho Paulo **8.50**  ·  Raki Aouani **5.00**  ·  Martins Caio **3.50**  ·  Andujar Dani Romera **1.83**  ·  Petar Kunic **3.10**  ·  Ivan Kukavica **5.50**  ·  Erik Radan **7.50**  ·  Samuel Pedro **3.40**  ·  Ante Roguljic **4.00**  ·  Muhammed Badamosi **2.75**  ·  Salah Oulad M'Hand **4.50**  ·  Milos Jojic **3.75**  ·  Viktor Rogan **8.50**
 
 ## Estadísticas de equipo
 | | Borac Banja Luka (total) | Borac Banja Luka en casa | Riga (total) | Riga fuera |

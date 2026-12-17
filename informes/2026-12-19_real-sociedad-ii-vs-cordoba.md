@@ -1,14 +1,14 @@
 # Real Sociedad II – Cordoba
 **Segunda División** · Regular Season - 19 · 19/12/2026 18:30 (hora España) · Estadio Ciudad Deportiva Zubieta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:02_
+_Actualizadas: 17/12 13:19_
 
-- **1X2:** 1 **2.88**  ·  X **3.60**  ·  2 **2.25**
+- **1X2:** 1 **2.90**  ·  X **3.60**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.28**  ·  X2 **1.40**
-- **Ambos marcan:** Sí **1.40**  ·  No **2.75**
+- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.50** · menos **2.50**
@@ -34,7 +34,7 @@ _Actualizadas: 17/12 01:02_
     - 10: más **1.82** · menos **1.98**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **2.40**  ·  X **8.50**  ·  2 **1.73**
-- **1X2 descanso:** 1 **3.20**  ·  X **2.50**  ·  2 **2.75**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.50**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.67** · menos **2.10**
@@ -42,11 +42,11 @@ _Actualizadas: 17/12 01:02_
     - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.40**  ·  No **1.30**
 - **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
-- **To Win Either Half:** 1 **1.80**  ·  2 **1.62**
-- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **2.62**
-- **Win Both Halves:** 1 **9.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.50**  ·  Home/No **7.00**  ·  Draw/No **19.00**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.60**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.62**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **2.62**
+- **Win Both Halves:** 1 **10.00**  ·  2 **7.00**
+- **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.60**  ·  Home/No **7.00**  ·  Draw/No **19.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.40**
 - **Home Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**

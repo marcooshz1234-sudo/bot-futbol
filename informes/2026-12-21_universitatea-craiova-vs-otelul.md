@@ -1,7 +1,7 @@
 # Universitatea Craiova – Oţelul
 **Liga I** · Regular Season - 20 · 21/12/2026 19:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:04_

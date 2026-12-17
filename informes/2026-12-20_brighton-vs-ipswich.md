@@ -1,7 +1,7 @@
 # Brighton – Ipswich
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Amex Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:03_

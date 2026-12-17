@@ -1,13 +1,13 @@
 # Granada CF – Athletic Club
 **Copa del Rey** · Round of 32 · 17/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:01_
+_Actualizadas: 17/12 13:18_
 
-- **1X2:** 1 **5.00**  ·  X **3.60**  ·  2 **1.70**
-- **Doble oportunidad:** 1X **2.00**  ·  12 **1.28**  ·  X2 **1.18**
+- **1X2:** 1 **5.50**  ·  X **3.60**  ·  2 **1.65**
+- **Doble oportunidad:** 1X **2.05**  ·  12 **1.28**  ·  X2 **1.17**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
@@ -31,26 +31,26 @@ _Actualizadas: 17/12 01:01_
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 9,5: más **1.90** · menos **1.90**
-- **Córners 1X2:** 1 **2.75**  ·  X **8.00**  ·  2 **1.62**
-- **1X2 descanso:** 1 **5.00**  ·  X **2.30**  ·  2 **2.25**
+- **Córners 1X2:** 1 **3.00**  ·  X **8.50**  ·  2 **1.50**
+- **1X2 descanso:** 1 **5.00**  ·  X **2.30**  ·  2 **2.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
+    - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **2.62**  ·  2 **1.40**
+- **To Win Either Half:** 1 **2.75**  ·  2 **1.36**
 - **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.62**
-- **Win Both Halves:** 1 **19.00**  ·  2 **4.50**
-- **Results/Both Teams Score:** Home/Yes **9.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.60**  ·  Home/No **9.00**  ·  Draw/No **11.00**  ·  Away/No **3.00**
+- **Win Both Halves:** 1 **21.00**  ·  2 **4.50**
+- **Results/Both Teams Score:** Home/Yes **9.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.50**  ·  Home/No **10.00**  ·  Draw/No **11.00**  ·  Away/No **3.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
 - **Home Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 5,5: más **1.91** · menos **1.80**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
-- **Anytime Goal Scorer:** Alejandro Rego **5.00**  ·  Ruben Alcaraz **7.00**  ·  Jorge Pascual **3.40**  ·  Manuel Lama **17.00**  ·  Sergio Rodelas **5.00**  ·  Diego Pampin **11.00**  ·  Hugo Rincon **9.00**  ·  Nico Williams **2.88**  ·  Aymeric Laporte **9.00**  ·  Pau Casadesus **17.00**  ·  Baila Diallo **17.00**  ·  Benat Gerenabarrena **6.00**  ·  Mario Gambin **5.00**  ·  Flores Castro Juan Jose **9.50**  ·  Sergio Lopez **11.00**  ·  Benat Prados **6.00**  ·  Inigo Ruiz de Galarreta **8.00**  ·  Alvarez Yeray **11.00**  ·  Jose Arnaiz **4.50**  ·  Jesus Areso **13.00**  ·  Alejandro Marques **3.60**  ·  Bourama Dembele **9.50**  ·  Kader Bamba **4.50**  ·  Owen Emeka **3.25**  ·  Dylan Rodriguez **6.00**  ·  Angelo Garcia **9.50**  ·  Johaneko Louisjean **7.00**  ·  Chinaza Onouha **3.60**  ·  Manuel Maza **9.50**  ·  Christian Imga **3.60**  ·  Robert Navarro **3.00**  ·  Txus Vizcay **2.50**  ·  Benat Larrea **9.00**  ·  Pablo Jimenez **11.00**  ·  Benedikt Gimber **9.50**  ·  Aitor Paredes **7.00**  ·  Alex Berenguer **3.20**  ·  Dani Vivian **9.50**  ·  Gorka Guruzeta **2.38**  ·  Mikel Jauregizar **5.00**  ·  Nico Serrano **2.62**  ·  Oihan Sancet **2.62**  ·  Peio Canales **3.60**  ·  Alvaro Djalo **3.60**  ·  Inaki Williams **2.50**  ·  Gerard Gumbau **6.50**  ·  Berchiche Yuri **6.50**  ·  Diego Hormigo **9.50**  ·  Pedro Aleman **6.50**  ·  Maroan Sannadi **2.50**
+- **Anytime Goal Scorer:** Alejandro Rego **5.00**  ·  Ruben Alcaraz **8.00**  ·  Jorge Pascual **3.25**  ·  Manuel Lama **17.00**  ·  Sergio Rodelas **5.00**  ·  Diego Pampin **11.00**  ·  Hugo Rincon **9.00**  ·  Nico Williams **2.62**  ·  Aymeric Laporte **9.00**  ·  Pau Casadesus **17.00**  ·  Baila Diallo **17.00**  ·  Benat Gerenabarrena **6.00**  ·  Mario Gambin **5.00**  ·  Flores Castro Juan Jose **11.00**  ·  Sergio Lopez **11.00**  ·  Benat Prados **6.00**  ·  Inigo Ruiz de Galarreta **7.00**  ·  Alvarez Yeray **11.00**  ·  Jose Arnaiz **4.33**  ·  Jesus Areso **13.00**  ·  Alejandro Marques **4.00**  ·  Bourama Dembele **11.00**  ·  Kader Bamba **4.50**  ·  Owen Emeka **3.40**  ·  Dylan Rodriguez **6.00**  ·  Angelo Garcia **11.00**  ·  Johaneko Louisjean **7.00**  ·  Chinaza Onouha **4.00**  ·  Manuel Maza **11.00**  ·  Christian Imga **3.60**  ·  Robert Navarro **3.00**  ·  Txus Vizcay **2.38**  ·  Benat Larrea **9.00**  ·  Pablo Jimenez **11.00**  ·  Benedikt Gimber **10.00**  ·  Aitor Paredes **7.00**  ·  Alex Berenguer **3.00**  ·  Dani Vivian **10.00**  ·  Gorka Guruzeta **2.38**  ·  Mikel Jauregizar **5.00**  ·  Nico Serrano **2.62**  ·  Oihan Sancet **2.50**  ·  Peio Canales **3.60**  ·  Alvaro Djalo **3.60**  ·  Inaki Williams **2.38**  ·  Gerard Gumbau **7.00**  ·  Berchiche Yuri **6.00**  ·  Diego Hormigo **11.00**  ·  Pedro Aleman **7.00**  ·  Maroan Sannadi **2.38**
 
 ## Estadísticas de equipo
 | | Granada CF (total) | Granada CF en casa | Athletic Club (total) | Athletic Club fuera |

@@ -1,19 +1,19 @@
 # Bayonne – Angers
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Didier-Deschamps
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:01_
+_Actualizadas: 17/12 13:18_
 
 - **1X2:** 1 **5.25**  ·  X **3.75**  ·  2 **1.53**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.22**  ·  X2 **1.14**
 - **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
-    - 3,5: más **3.25** · menos **1.33**
+    - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **6.50** · menos **1.11**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**

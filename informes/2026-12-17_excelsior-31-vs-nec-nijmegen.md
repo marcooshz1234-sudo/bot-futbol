@@ -1,38 +1,37 @@
 # Excelsior '31 – NEC Nijmegen
 **KNVB Beker** · Round of 32 · 17/12/2026 18:45 (hora España) · Sportpark De Koerbelt
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:00_
+_Actualizadas: 17/12 13:17_
 
-- **1X2:** 1 **19.00**  ·  X **10.00**  ·  2 **1.10**
-- **Doble oportunidad:** 1X **7.00**  ·  12 **1.06**  ·  X2 **1.02**
+- **1X2:** 1 **19.00**  ·  X **10.00**  ·  2 **1.09**
+- **Doble oportunidad:** 1X **8.00**  ·  12 **1.06**  ·  X2 **1.02**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 1,5: más **1.04** · menos **13.00**
-    - 2,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.14** · menos **5.50**
     - 3,5: más **1.40** · menos **2.75**
-    - 4,5: más **1.91** · menos **1.80**
-    - 5,5: más **3.00** · menos **1.36**
-    - 6,5: más **5.00** · menos **1.17**
+    - 4,5: más **1.83** · menos **1.83**
+    - 5,5: más **2.75** · menos **1.40**
+    - 6,5: más **4.50** · menos **1.18**
     - 7,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.57** · menos **2.25**
-    - 2,5: más **2.75** · menos **1.40**
-    - 3,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.53** · menos **2.38**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
 - **Goles del local:**
-    - 0,5: más **1.73** · menos **2.00**
-    - 1,5: más **4.50** · menos **1.18**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
 - **Goles del visitante:**
-    - 1,5: más **1.10** · menos **7.00**
-    - 2,5: más **1.33** · menos **3.25**
-    - 3,5: más **1.83** · menos **1.83**
+    - 1,5: más **1.08** · menos **8.00**
+    - 2,5: más **1.30** · menos **3.40**
+    - 3,5: más **1.80** · menos **1.91**
     - 4,5: más **2.75** · menos **1.40**
-    - 5,5: más **5.00** · menos **1.17**
-    - 6,5: más **10.00** · menos **1.06**
+    - 5,5: más **4.50** · menos **1.18**
+    - 6,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 11: más **1.88** · menos **1.92**
     - 11,5: más **2.00** · menos **1.73**
@@ -42,15 +41,15 @@ _Actualizadas: 17/12 01:00_
     - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.00** · menos **1.73**
-    - 3,5: más **3.75** · menos **1.25**
-    - 4,5: más **8.00** · menos **1.08**
+    - 3,5: más **3.50** · menos **1.28**
+    - 4,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
 - **To Win Either Half:** 1 **6.50**  ·  2 **1.05**
 - **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.33**
 - **Win Both Halves:** 1 **67.00**  ·  2 **1.73**
-- **Results/Both Teams Score:** Home/Yes **26.00**  ·  Draw/Yes **10.00**  ·  Away/Yes **2.10**  ·  Home/No **41.00**  ·  Draw/No **34.00**  ·  Away/No **2.10**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **2.75**  ·  u/yes 2.5 **21.00**  ·  u/no 2.5 **6.00**
+- **Results/Both Teams Score:** Home/Yes **26.00**  ·  Draw/Yes **10.00**  ·  Away/Yes **2.00**  ·  Home/No **51.00**  ·  Draw/No **34.00**  ·  Away/No **2.10**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **2.75**  ·  u/yes 2.5 **23.00**  ·  u/no 2.5 **6.50**
 - **Home Corners Over/Under:**
     - 2,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**

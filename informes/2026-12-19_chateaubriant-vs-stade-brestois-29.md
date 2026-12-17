@@ -1,13 +1,13 @@
 # Châteaubriant – Stade Brestois 29
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España) · Stade de la Ville en Bois
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:02_
+_Actualizadas: 17/12 13:19_
 
 - **1X2:** 1 **9.00**  ·  X **6.00**  ·  2 **1.25**
-- **Doble oportunidad:** 1X **4.00**  ·  12 **1.12**  ·  X2 **1.07**
+- **Doble oportunidad:** 1X **3.75**  ·  12 **1.12**  ·  X2 **1.07**
 - **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
@@ -16,11 +16,12 @@ _Actualizadas: 17/12 01:02_
     - 4,5: más **3.75** · menos **1.25**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.92** · menos **1.88**
 - **1X2 descanso:** 1 **9.50**  ·  X **2.75**  ·  2 **1.62**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**

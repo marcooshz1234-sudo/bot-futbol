@@ -1,16 +1,16 @@
 # Sepsi OSK Sfantu Gheorghe – Csikszereda
 **Liga I** · Regular Season - 20 · 19/12/2026 12:30 (hora España) · Stadionul Sepsi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 01:01_
+_Actualizadas: 17/12 13:18_
 
 - **1X2:** 1 **1.75**  ·  X **3.30**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.40** · menos **1.30**
