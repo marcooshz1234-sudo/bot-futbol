@@ -5331,44 +5331,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102387",
-   "fecha": "2026-12-14T18:08",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T18:13",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102387.jpg"
-  },
-  {
-   "id": "-1001550157115/102389",
-   "fecha": "2026-12-14T21:11",
-   "texto": "🔥⚡️ Estamos a un gol del verde señores! Venga vamos queda muchísimo partido!!!",
-   "foto": false,
-   "visto": "2026-12-14T21:15"
-  },
-  {
-   "id": "-1001550157115/102388",
-   "fecha": "2026-12-14T21:11",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T21:15",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102388.jpg"
-  },
-  {
-   "id": "-1001550157115/102391",
-   "fecha": "2026-12-14T21:13",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T21:15",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102391.jpg"
-  },
-  {
-   "id": "-1001550157115/102390",
-   "fecha": "2026-12-14T21:13",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-14T21:15"
-  },
-  {
    "id": "-1001550157115/102392",
    "fecha": "2026-12-14T21:14",
    "texto": "",
@@ -6823,6 +6785,44 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-17T17:06"
+  },
+  {
+   "id": "-1001550157115/102589",
+   "fecha": "2026-12-17T18:08",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-17T18:12"
+  },
+  {
+   "id": "-1001550157115/102590",
+   "fecha": "2026-12-17T18:09",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T18:12",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102590.jpg"
+  },
+  {
+   "id": "-1001550157115/102591",
+   "fecha": "2026-12-17T18:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T18:12",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102591.jpg"
+  },
+  {
+   "id": "-1001550157115/102592",
+   "fecha": "2026-12-17T18:11",
+   "texto": "🎮 PRONOSTICO GRATUITO. \n🗣 Más de 2.5 goles en el partido.\nℹ️ STAKE 3 👉 CUOTA @1.50\n⚽️ Conference League ⏰ 21:00h\n🎁 Realiza tu apuesta aqui y consigue TU BONO GRATIS!\n🔞 ¡Solo para mayores de 18 años! www.juegoseguro.es",
+   "foto": false,
+   "visto": "2026-12-17T18:12"
+  },
+  {
+   "id": "-1001550157115/102593",
+   "fecha": "2026-12-17T18:12",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T18:12",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102593.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -22715,13 +22715,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197392",
-   "fecha": "2026-12-14T00:10",
-   "texto": "☝️Me parece la mejor apuesta de la semana.",
-   "foto": false,
-   "visto": "2026-12-14T00:13"
-  },
-  {
    "id": "-1001233274610/197393",
    "fecha": "2026-12-14T01:23",
    "texto": "De momento Garland nada de nada. A ver si juega mas para el equipo... 🤷‍♂️",
@@ -24194,6 +24187,13 @@
    "texto": "Se viene. Es la mejor. Lo aviso",
    "foto": false,
    "visto": "2026-12-17T17:51"
+  },
+  {
+   "id": "-1001233274610/197595",
+   "fecha": "2026-12-17T18:02",
+   "texto": "Atentos. Abro Plazas LOW COST y es Cuota 2.00. Se va a liar",
+   "foto": false,
+   "visto": "2026-12-17T18:12"
   }
  ],
  "Pick Maestro": [
@@ -28204,13 +28204,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11476",
-   "fecha": "2026-12-08T16:45",
-   "texto": "⬆️AGRADECERÍA QUE VOTARAN TODOS⬆️",
-   "foto": false,
-   "visto": "2026-12-08T16:47"
-  },
-  {
    "id": "-1002685171001/11477",
    "fecha": "2026-12-08T17:47",
    "texto": "👀",
@@ -29700,6 +29693,13 @@
    "foto": true,
    "visto": "2026-12-17T13:08",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11685.jpg"
+  },
+  {
+   "id": "-1002685171001/11686",
+   "fecha": "2026-12-17T18:11",
+   "texto": "VAMOS AL LÍO SEÑORES💪🏽⬇️",
+   "foto": false,
+   "visto": "2026-12-17T18:12"
   }
  ],
  "LOLITA BETS": [
@@ -30081,6 +30081,29 @@
    "foto": true,
    "visto": "2026-12-17T15:24",
    "foto_ruta": "datos/tipsters_fotos/LOLITA_BETS_4267.jpg"
+  },
+  {
+   "id": "-1002851798450/4270",
+   "fecha": "2026-12-17T18:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T18:12",
+   "foto_ruta": "datos/tipsters_fotos/LOLITA_BETS_4270.jpg"
+  },
+  {
+   "id": "-1002851798450/4269",
+   "fecha": "2026-12-17T18:10",
+   "texto": "Competicion cargada por el diablo\n\nSi petais esto a reacciones echamos una quiniela😋",
+   "foto": true,
+   "visto": "2026-12-17T18:12",
+   "foto_ruta": "datos/tipsters_fotos/LOLITA_BETS_4269.jpg"
+  },
+  {
+   "id": "-1002851798450/4268",
+   "fecha": "2026-12-17T18:10",
+   "texto": "Como que hoy tenemos 18 partidos?👹",
+   "foto": false,
+   "visto": "2026-12-17T18:12"
   }
  ]
 }
