@@ -95,18 +95,7 @@
    "justa": 2.06,
    "ev": 0.022,
    "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Real Ávila",
-   "visitante": "Real Madrid",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Real Madrid marca 4 o más",
-   "cuota": 1.57,
-   "justa": 1.58,
-   "ev": -0.009,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 1.1
   },
   {
    "local": "FC Nordsjaelland",
@@ -128,22 +117,11 @@
    "justa": 2.03,
    "ev": -0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.7
-  },
-  {
-   "local": "Monaco",
-   "visitante": "Lincoln Red Imps FC",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Monaco marca 4 o más",
-   "cuota": 1.67,
-   "justa": 1.7,
-   "ev": -0.017,
-   "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T14:00",
+  "hora": "2026-12-17T14:21",
   "revisadas": 0,
   "mejor": null
  },
