@@ -10722,5 +10722,27 @@
       "telegram"
     ],
     "caducada": "cancelado"
+  },
+  {
+    "id": "2026-12-17-escalera",
+    "fecha": "2026-12-17T11:00",
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🏆 Panathinaikos – Brighton · 21:00 (UEFA Europa Conference League)\n🍀 Panathinaikos o empate\n\n🔎 Por qué: el Panathinaikos ha ganado sus 10 últimos partidos en casa (26 goles a favor y 6 en contra) y se juega meterse entre los 8 primeros. El Brighton no ha ganado en 6 de sus 10 últimos fuera y se quedó sin marcar en 5.\n\n📈 Cuota @1,95\n💶 20,00€ → 39,00€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1636463|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.95
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "proponer_escalera.py 17/12 09:39",
+    "prob_estimada": 0.69
   }
 ]
