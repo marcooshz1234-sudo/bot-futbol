@@ -1491,14 +1491,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48034",
-   "fecha": "2026-12-12T00:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-12T00:05",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48034.jpg"
-  },
-  {
    "id": "-1001468963672/48038",
    "fecha": "2026-12-12T00:50",
    "texto": "",
@@ -2984,6 +2976,14 @@
    "texto": "80% DE LAS PLAZAS OCUPADAS\n\n🛒 Accede aquí: https://tipsterperez.tipsterpage.com/sGv0YlLc\n\n~ A mí nadie me regala nada, esto es trabajo diario y constante, nuestros resultados a medio-largo plazo son para confiar en mi trabajo como Tipster.",
    "foto": false,
    "visto": "2026-12-17T18:01"
+  },
+  {
+   "id": "-1001468963672/48251",
+   "fecha": "2026-12-17T18:32",
+   "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
+   "foto": true,
+   "visto": "2026-12-17T18:35",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48251.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -28204,13 +28204,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11480",
-   "fecha": "2026-12-08T18:22",
-   "texto": "QUIEN FALTA POR VOTAR?\nACTIVEN NOTIFICACIONES!!🔔",
-   "foto": false,
-   "visto": "2026-12-08T18:30"
-  },
-  {
    "id": "-1002685171001/11481",
    "fecha": "2026-12-08T19:20",
    "texto": "PROBAMOS MONEDAS CON ESTA COMBINADA CUOTA 13.70\n\nhttps://www.threads.com/share/BAJpaZbvp2",
@@ -29701,6 +29694,14 @@
    "foto": true,
    "visto": "2026-12-17T18:23",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11688.jpg"
+  },
+  {
+   "id": "-1002685171001/11689",
+   "fecha": "2026-12-17T18:23",
+   "texto": "➡️TENERIFE SE CLASIFICA\n\n📊CUOTA 3.00\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-17T18:35",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11689.jpg"
   }
  ],
  "LOLITA BETS": [
