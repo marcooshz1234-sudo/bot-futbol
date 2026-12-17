@@ -1491,21 +1491,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48013",
-   "fecha": "2026-12-11T19:19",
-   "texto": "80% DE LAS PLAZAS OCUPADAS\n\n🛒 Accede aquí: https://tipsterperez.tipsterpage.com/6IuJShso\n\n~ A mí nadie me regala nada, esto es trabajo diario y constante, nuestros resultados a medio-largo plazo son para confiar en mi trabajo como Tipster.",
-   "foto": false,
-   "visto": "2026-12-11T19:30"
-  },
-  {
-   "id": "-1001468963672/48012",
-   "fecha": "2026-12-11T19:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T19:30",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48012.jpg"
-  },
-  {
    "id": "-1001468963672/48014",
    "fecha": "2026-12-11T19:59",
    "texto": "💤… ¡Últimas 5 Plazas",
@@ -2987,6 +2972,20 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-17T13:58"
+  },
+  {
+   "id": "-1001468963672/48230",
+   "fecha": "2026-12-17T14:01",
+   "texto": "📚 ANÁLISIS PREVIO \n\n🔘 Real Madrid gana ambas mitades\n(Cuota @1.36) \n\n➡️ Es cierto que el Madrid tiene previsto hacer bastantes rotaciones y dar minutos a jugadores del Castilla, pero hay que tener en cuenta el nivel del rival. El Real Ávila es actualmente el penúltimo clasificado de Segunda Federación, la cuarta categoría del fútbol español, con 4 victorias, 2 empates y 9 derrotas.\n\n➡️ Considero que, incluso contando con jugadores de la cantera, el Madrid tiene una superioridad técnica considerable. Además, los canteranos tendrán una oportunidad para demostrar su nivel y ganarse más minutos con el primer equipo.\n\n🔘 Ajax gana cualquiera de las dos mitades\n(Cuota @1.22) \n\n➡️ El Ajax juega en casa, en Ámsterdam, ante un Getafe que viene dejando malas sensaciones y que incluso ha sido eliminado de la Copa del Rey por el propio Real Ávila.\n\n➡️ Lo que me gusta de este mercado es que no necesitamos que el Ajax gane el partido, simplemente que sea superior en el marcador durante una de las dos mitades. Incluso podría acabar empatando el encuentro y nos serviría.",
+   "foto": false,
+   "visto": "2026-12-17T14:09"
+  },
+  {
+   "id": "-1001468963672/48231",
+   "fecha": "2026-12-17T14:07",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-17T14:09"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -9067,34 +9066,6 @@
  ],
  "TipsPro🤙": [
   {
-   "id": "-1001262785423/10213",
-   "fecha": "2026-11-26T10:40",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-26T10:51"
-  },
-  {
-   "id": "-1001262785423/10217",
-   "fecha": "2026-11-26T10:41",
-   "texto": "🇪🇺 Europa League 🇪🇺\n\n🍀 Celta marca y no encaja 4.\n\nLos nuestros se juegan mucho en este partido, necesitan puntuar y jugando en casa saldrán con todo para intentarlo.\n\nEl rival es muy superior en teoría, llegan lanzados en liga y prácticamente clasificados en Europa con 12 de 12. La clave son las rotaciones y descartes que va a realizar Marco Rose anunciadas ayer en la rueda de prensa.\n\nCreo que un gol de los nuestros en casa ante un equipo con rotaciones y motivación más bien baja puede ser clave además que rotando metan 4 de visitantes también me parece complicado.",
-   "foto": false,
-   "visto": "2026-11-26T10:51"
-  },
-  {
-   "id": "-1001262785423/10218",
-   "fecha": "2026-11-26T19:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-26T19:08"
-  },
-  {
-   "id": "-1001262785423/10219",
-   "fecha": "2026-11-26T20:45",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-26T20:47"
-  },
-  {
    "id": "-1001262785423/10221",
    "fecha": "2026-11-26T21:48",
    "texto": "✅ Otro análisis PERFECTO en Europa 😎 \n\n🎯 10 de 11 ✅SEGUIDAS por aquí ✊ \nvamos JUNTOS a por más??!💣 \n\n✅ Celta \n\n😞 Mañana a las 13:00 abriré nuevas plazas para quien quiera sumarse a la locura!! 👌",
@@ -10556,16 +10527,39 @@
    "foto": true,
    "visto": "2026-12-16T15:12",
    "foto_ruta": "datos/tipsters_fotos/TipsPro__10415.jpg"
+  },
+  {
+   "id": "-1001262785423/10418",
+   "fecha": "2026-12-17T14:04",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T14:09",
+   "foto_ruta": "datos/tipsters_fotos/TipsPro__10418.jpg"
+  },
+  {
+   "id": "-1001262785423/10421",
+   "fecha": "2026-12-17T14:05",
+   "texto": "🇪🇸 Copa del Rey 🇪🇸\n\n🍀 Athletic gana \n\n📹 Explico todo en video ⬆️",
+   "foto": false,
+   "visto": "2026-12-17T14:09"
+  },
+  {
+   "id": "-1001262785423/10420",
+   "fecha": "2026-12-17T14:05",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-17T14:09"
+  },
+  {
+   "id": "-1001262785423/10419",
+   "fecha": "2026-12-17T14:05",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T14:09",
+   "foto_ruta": "datos/tipsters_fotos/TipsPro__10419.jpg"
   }
  ],
  "INSIDER": [
-  {
-   "id": "-1001299202120/45201",
-   "fecha": "2026-12-02T10:20",
-   "texto": "¡ Buenos Días ! 😍 Hoy combi cuota 5\nPARTIDOS DIFÍCILES , LLEVAR CUIDADO 😱\nLA LIGA + COPA \n☕️ ¡ Acabo de hacerla tomando un café !\n\n🍀 Real Madrid marca +1.5 Goles\n🍀 Depor se clasificará \n🍀 Más 1.5 Gol Cultural Leonesa - Castellón\n🍀 Almería se clasificará\n🍀 Villarreal gana\n🍀 Ambos marcan y +2.5 Barça - Atlético \n\n😆💵 20€ 👉 110,51€ ¡ A VIVIRLA JUNTOS !",
-   "foto": false,
-   "visto": "2026-12-02T10:28"
-  },
   {
    "id": "-1001299202120/45200",
    "fecha": "2026-12-02T10:20",
@@ -12045,6 +12039,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-17T01:05"
+  },
+  {
+   "id": "-1001299202120/45418",
+   "fecha": "2026-12-17T14:07",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-17T14:09"
   }
  ],
  "PABLO ANALISTA": [

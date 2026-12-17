@@ -38849,5 +38849,40 @@
     "solo_redes": true,
     "cuota_total": 7.16,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-17-loca-th-1840-escudos",
+    "fecha": "2026-12-17T18:40",
+    "texto": "💥 COMBI FC MIDTJYLLAND – HNK HAJDUK SPLIT 💥\n\n⭐ FC Midtjylland vs HNK Hajduk Split · 21:00\n\n✅ 🏹 Khalil Fayad: 1+ tiros\n✅ 🏹 Michele Sego: 2+ tiros\n✅ 📈 +1,5 goles en la 2ª parte del FC Midtjylland–HNK Hajduk Split\n✅ 📈 FC Midtjylland marca en las dos partes\n\n🎯 CUOTA 8,53 aprox. 💎 10€ → 85,30€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1636450|Away Player Shots|Khalil Fayad - 1",
+      "1636450|Away Player Shots|Michele Sego - 2",
+      "1636450|Goals Over/Under - Second Half|Over 1.5",
+      "1636450|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      1.5,
+      1.67,
+      1.83,
+      2.25
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "FC Midtjylland",
+      "visitante": "HNK Hajduk Split",
+      "id_l": 397,
+      "id_v": 608,
+      "logo_l": "https://media.api-sports.io/football/teams/397.png",
+      "logo_v": "https://media.api-sports.io/football/teams/608.png",
+      "fecha": "2026-12-17T21:00",
+      "liga": "UEFA Europa Conference League"
+    },
+    "cuota_total": 8.53,
+    "cuota_calculada": true,
+    "cuota_bet365": 8.53,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]

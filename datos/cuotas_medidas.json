@@ -11503,5 +11503,47 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-17-loca-th-1840-escudos",
+  "fecha": "2026-12-17T18:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636450|Away Player Shots|Khalil Fayad - 1",
+   "1636450|Away Player Shots|Michele Sego - 2",
+   "1636450|Goals Over/Under - Second Half|Over 1.5",
+   "1636450|To Score In Both Halves By Teams|Home"
+  ],
+  "cuotas": [
+   1.5,
+   1.67,
+   1.83,
+   2.25
+  ],
+  "real": 8.53,
+  "multiplicando": 10.314,
+  "aj": 0.7036899064882304,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
