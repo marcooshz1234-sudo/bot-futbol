@@ -1,4 +1,3 @@
-2026-10-28 14:11:27 botón gifcat|verde → ok
 2026-10-28 14:15:56 arranca el bot del móvil
 2026-10-28 14:17:35 texto /gifs → ok
 2026-10-28 14:18:00 botón gifcat|verde → ok
@@ -299,3 +298,4 @@
 2026-12-16 21:44:21 arranca el bot del móvil
 2026-12-17 02:13:40 getUpdates falló: RuntimeError('Telegram 502: Bad Gateway')
 2026-12-17 05:29:22 arranca el bot del móvil
+2026-12-17 13:17:14 arranca el bot del móvil
