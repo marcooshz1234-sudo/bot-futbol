@@ -36744,7 +36744,7 @@
   {
     "id": "2026-12-17-pick-seguro-3",
     "fecha": "2026-12-17T12:30",
-    "texto": "Os dejo el pick, familia 👇\n\n⚽ Gent – Brann · 21:00\n\n🍀 Gent marca menos de 2,5 @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Os dejo el pick, familia 👇\n\n⚽ Gent – Brann · 21:00\n\n🍀 Gent marca menos de 2,5 @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -36752,8 +36752,9 @@
       "1636413|Total - Home|Under 2.5"
     ],
     "cuotas": [
-      1.44
-    ]
+      1.4
+    ],
+    "cuotas_revisadas": "2026-12-17T11:03"
   },
   {
     "id": "2026-12-17-loca-th-1240-lista-corners",
@@ -38519,7 +38520,7 @@
       1.62,
       1.5,
       1.62,
-      1.4,
+      1.44,
       1.62
     ],
     "solo_en": [
@@ -38532,7 +38533,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T10:52"
+    "cuotas_revisadas": "2026-12-17T11:03"
   },
   {
     "id": "2026-12-17-loca-th-1500-x50",

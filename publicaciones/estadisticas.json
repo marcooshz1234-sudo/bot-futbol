@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 10:53",
+ "actualizado": "2026-12-17 11:04",
  "redes": {
   "instagram": {
    "seguidores": 63,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 575,
-   "hoy": -2,
+   "seguidores": 574,
+   "hoy": -3,
    "serie": [
     566,
     570,
@@ -50,17 +50,17 @@
     572,
     573,
     577,
-    575
+    574
    ]
   }
  },
- "total": 5173,
- "total_hoy": 1,
+ "total": 5172,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "11:20",
   "dia": "2026-12-17",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "La centenaria x64,61"
  },
  "ayer": {
   "aciertos": 2,
@@ -404,7 +404,7 @@
    "instagram": 63,
    "threads": 4534,
    "facebook": 1,
-   "telegram": 575
+   "telegram": 574
   }
  },
  "tipos_instagram": {
