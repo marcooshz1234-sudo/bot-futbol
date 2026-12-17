@@ -95,7 +95,7 @@
    "justa": 2.01,
    "ev": 0.044,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Monaco",
@@ -106,7 +106,7 @@
    "justa": 1.64,
    "ev": 0.02,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Inter Club d'Escaldes",
@@ -116,28 +116,6 @@
    "cuota": 1.5,
    "justa": 1.48,
    "ev": 0.016,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Pafos",
-   "visitante": "Heart Of Midlothian",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Heart Of Midlothian o empate",
-   "cuota": 1.53,
-   "justa": 1.51,
-   "ev": 0.014,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "FC Midtjylland",
-   "visitante": "HNK Hajduk Split",
-   "inicio": "2026-12-17T21:00",
-   "texto": "FC Midtjylland marca 2 o más",
-   "cuota": 1.57,
-   "justa": 1.57,
-   "ev": -0.003,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -150,7 +128,7 @@
    "justa": 1.45,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Real Ávila",
@@ -161,22 +139,44 @@
    "justa": 1.58,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
-   "local": "Pafos",
-   "visitante": "Heart Of Midlothian",
+   "local": "Atalanta",
+   "visitante": "Mjallby AIF",
    "inicio": "2026-12-17T21:00",
-   "texto": "Heart Of Midlothian marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.02,
-   "ev": -0.008,
+   "texto": "Atalanta marca 3 o más",
+   "cuota": 1.62,
+   "justa": 1.64,
+   "ev": -0.012,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Oberlauterbach",
+   "visitante": "Strasbourg",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Más de 2,5 goles en la 2ª parte del Oberlauterbach–Strasbourg",
+   "cuota": 1.73,
+   "justa": 1.75,
+   "ev": -0.013,
+   "fuente": "las otras casas",
+   "edad_h": 4.3
+  },
+  {
+   "local": "FK Crvena Zvezda",
+   "visitante": "Trabzonspor",
+   "inicio": "2026-12-17T21:00",
+   "texto": "FK Crvena Zvezda marca 2 o más",
+   "cuota": 1.83,
+   "justa": 1.86,
+   "ev": -0.016,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T17:14",
+  "hora": "2026-12-17T17:34",
   "revisadas": 0,
   "mejor": null
  },
