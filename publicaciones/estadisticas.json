@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 23:24",
+ "actualizado": "2026-12-17 23:32",
  "redes": {
   "instagram": {
    "seguidores": 64,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 575,
-   "hoy": -2,
+   "seguidores": 576,
+   "hoy": -1,
    "serie": [
     566,
     570,
@@ -50,17 +50,17 @@
     572,
     573,
     577,
-    575
+    576
    ]
   }
  },
- "total": 5179,
- "total_hoy": 7,
+ "total": 5180,
+ "total_hoy": 8,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-17",
-  "titulo": "Combi frosinone – lazio"
+  "hora": "10:30",
+  "dia": "2026-12-18",
+  "titulo": "Vamos con el pick de hoy familia"
  },
  "ayer": {
   "aciertos": 2,
@@ -404,12 +404,12 @@
    "instagram": 64,
    "threads": 4539,
    "facebook": 1,
-   "telegram": 575
+   "telegram": 576
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 43,
+   "posts": 44,
    "likes_media": 0.2,
    "comentarios_media": 0.0
   },
@@ -444,11 +444,6 @@
    "comentarios_media": 0.0
   },
   "Picks (reel)": {
-   "posts": 1,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi loca (reel)": {
    "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0

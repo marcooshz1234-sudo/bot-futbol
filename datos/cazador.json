@@ -95,7 +95,7 @@
    "justa": 2.13,
    "ev": 0.034,
    "fuente": "las otras casas",
-   "edad_h": 3.1
+   "edad_h": 3.4
   },
   {
    "local": "Academica",
@@ -106,7 +106,7 @@
    "justa": 1.55,
    "ev": 0.015,
    "fuente": "las otras casas",
-   "edad_h": 3.1
+   "edad_h": 3.4
   },
   {
    "local": "Oberlauterbach",
@@ -117,11 +117,11 @@
    "justa": 1.75,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 3.1
+   "edad_h": 3.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T23:13",
+  "hora": "2026-12-17T23:33",
   "revisadas": 0,
   "mejor": null
  },
