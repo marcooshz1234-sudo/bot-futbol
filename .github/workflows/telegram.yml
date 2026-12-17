@@ -79,7 +79,9 @@ jobs:
             # se guarda al momento si cambia algo de los posts; lo demás (app, directo) cada 5 min
             if ! git diff --cached --quiet && { ! git diff --cached --quiet -- publicaciones || [ $(( $(date +%s) - ult_commit )) -ge 300 ] || [ "$(date +%s)" -ge $(( fin - 90 )) ]; }; then
               git commit -q -m "Telegram: cola actualizada $(date -u +'%Y-%m-%d %H:%M')"
-              for i in 1 2 3; do timeout 90 git pull --rebase --autostash -X theirs -q && timeout 90 git push -q && break; git rebase --abort 2>/dev/null; sanear; sleep 5; done
+              # 17/12: desde el 16/12 18:00 el bucle no conseguía guardar (pull/push fallaban sin decir por qué): sin -q, con
+              # más tiempo, y si falla se ve en el log de la tanda qué ha pasado (conflicto, rechazo, tiempo)
+              for i in 1 2 3; do timeout 150 git pull --rebase --autostash -X theirs && timeout 240 git push && break; r=$?; echo "GUARDAR_FALLO intento $i (código $r)"; git status | head -15; git diff --name-only --diff-filter=U | head; git rebase --abort 2>/dev/null; sanear; sleep 5; done
               # 03/11: si no se puede guardar 3 veces seguidas, aviso al móvil (una vez por tanda): sin estado guardado se repiten posts
               if git status -sb | head -1 | grep -q ahead; then
                 n=$(( $(cat /tmp/fallos_push 2>/dev/null || echo 0) + 1 )); echo $n > /tmp/fallos_push
