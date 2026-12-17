@@ -120,17 +120,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Pafos",
-   "visitante": "Heart Of Midlothian",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Heart Of Midlothian o empate",
-   "cuota": 1.53,
-   "justa": 1.51,
-   "ev": 0.014,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
    "local": "Inter Club d'Escaldes",
    "visitante": "Aarhus",
    "inicio": "2026-12-17T21:00",
@@ -140,17 +129,6 @@
    "ev": -0.005,
    "fuente": "Pinnacle",
    "edad_h": 0.0
-  },
-  {
-   "local": "Pafos",
-   "visitante": "Heart Of Midlothian",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Heart Of Midlothian marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.02,
-   "ev": -0.008,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
   },
   {
    "local": "Real Ávila",
@@ -173,10 +151,32 @@
    "ev": -0.012,
    "fuente": "Pinnacle",
    "edad_h": 0.0
+  },
+  {
+   "local": "Oberlauterbach",
+   "visitante": "Strasbourg",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Más de 2,5 goles en la 2ª parte del Oberlauterbach–Strasbourg",
+   "cuota": 1.73,
+   "justa": 1.75,
+   "ev": -0.013,
+   "fuente": "las otras casas",
+   "edad_h": 2.8
+  },
+  {
+   "local": "FK Crvena Zvezda",
+   "visitante": "Trabzonspor",
+   "inicio": "2026-12-17T21:00",
+   "texto": "FK Crvena Zvezda marca 2 o más",
+   "cuota": 1.83,
+   "justa": 1.86,
+   "ev": -0.016,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T15:43",
+  "hora": "2026-12-17T16:04",
   "revisadas": 0,
   "mejor": null
  },
