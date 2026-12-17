@@ -37689,11 +37689,11 @@
       1.67,
       1.4,
       1.4,
-      1.5,
+      1.73,
       1.62,
-      1.5,
+      1.57,
       1.62,
-      1.44,
+      1.67,
       1.62
     ],
     "solo_en": [
@@ -37706,7 +37706,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T20:13"
+    "cuotas_revisadas": "2026-12-17T20:22"
   },
   {
     "id": "2026-12-18-pick-seguro",

@@ -11116,5 +11116,21 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-18-pick-seguro-2",
+    "fecha": "2026-12-18T18:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Bayern München – Werder Bremen · 20:30\n\n🍀 Dayot Upamecano: 1+ falta @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575257|Player Fouls Committed|Dayot Upamecano - 1"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "rehecho_bajas": true,
+    "forzar": false
   }
 ]
