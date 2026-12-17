@@ -306,7 +306,7 @@ def gemelos_threads(cola, ahora):
                  f"Los próximos salen aquí 👇\n{ENLACE_TG}")
         g = {"id": gid, "fecha": ahora.strftime("%Y-%m-%dT%H:%M"), "texto": texto, "foto": v["foto"], "origen": "bot",
              "directo": True, "resultado": "verde", "solo_en": ["threads"], "de_telegram": v.get("verde_de"),
-             "ok_marcos": True}
+             "ok_marcos": True, "foto_en_threads": True}
         cola.append(g)
         ids.add(gid)
         nuevos.append(g)

@@ -29,6 +29,15 @@ class Gemelos(unittest.TestCase):
         i = src.index("    if not nuevos:\n        # 17/12")
         self.assertIn("gemelos_threads(cola, ahora)", src[i:i + 300])
 
+    def test_redes_lo_deja_salir_en_threads_con_foto(self):
+        import redes as R
+        g = {"id": "2026-12-17-verde-auto-x-th", "resultado": "verde", "de_telegram": "x", "texto": "✅ a @1,44",
+             "solo_en": ["threads"], "foto_en_threads": True}
+        self.assertFalse(R.resultado_sin_cuoton(g))
+        self.assertFalse(R.pick_suelto(g))
+        sin = dict(g); sin.pop("de_telegram")
+        self.assertTrue(R.resultado_sin_cuoton(sin))   # los demás verdes siguen sin ir a Threads
+
 
 if __name__ == "__main__":
     unittest.main()

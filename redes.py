@@ -149,6 +149,8 @@ def resultado_sin_cuoton(p):
     cuotón bueno, mínimo 10: "señores, acertamos tal"»): verdes, rojos, balances y resúmenes NO salen en Threads ni en
     Instagram (ni como comentario), salvo un verde de cuota CUOTON o más (17/11: x5). Threads e Instagram son las combis locas."""
     pid = p.get("id", "")
+    if p.get("de_telegram"):   # 17/12 (Marcos): el verde de Telegram SÍ va a Threads, con su foto y el enlace
+        return False
     es_resultado = bool(p.get("resultado") or p.get("verde_de")) or bool(
         re.search(r"-(verde|rojo|balance|resumen|resultado)(-|$)", pid))
     if not es_resultado:
