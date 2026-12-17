@@ -1,7 +1,7 @@
 # Feyenoord – Twente
 **Eredivisie** · Regular Season - 17 · 20/12/2026 14:30 (hora España) · De Kuip
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:09_
@@ -61,39 +61,39 @@ _Actualizadas: 17/12 20:09_
 ## Estadísticas de equipo
 | | Feyenoord (total) | Feyenoord en casa | Twente (total) | Twente fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 10 | 27 | 15 |
-| Forma (últimos 5) | VDDDE | EDDDE | DDDVD | DDDVD |
-| Balance | 9V 5E 9D | 3V 4E 3D | 14V 5E 8D | 6V 4E 5D |
-| Goles a favor / partido | 2,30 | 1,80 | 2,22 | 2,33 |
-| Goles en contra / partido | 1,87 | 1,50 | 1,15 | 1,27 |
-| Goles a favor 1ª parte | 1,13 | 0,90 | 0,74 | 0,93 |
-| Goles a favor 2ª parte | 1,17 | 0,90 | 1,48 | 1,40 |
-| Goles en contra 1ª parte | 0,87 | 0,80 | 0,48 | 0,47 |
-| Goles en contra 2ª parte | 1,00 | 0,70 | 0,67 | 0,80 |
-| Más de 1,5 goles | 83% | 90% | 74% | 73% |
-| Más de 2,5 goles | 65% | 60% | 63% | 60% |
-| Más de 3,5 goles | 57% | 50% | 48% | 53% |
-| Ambos marcan | 61% | 60% | 59% | 60% |
-| Portería a cero | 22% | 20% | 26% | 20% |
-| Se queda sin marcar | 17% | 20% | 15% | 20% |
-| xG a favor | 2,00 | 1,93 | 2,44 | 2,33 |
-| xG en contra | 1,32 | 1,00 | 0,89 | 1,07 |
-| Tiros / partido | 17,6 | 19,0 | 20,9 | 18,8 |
+| Partidos analizados | 23 | 10 | 28 | 15 |
+| Forma (últimos 5) | VDDDE | EDDDE | VDDDV | DDDVD |
+| Balance | 9V 5E 9D | 3V 4E 3D | 15V 5E 8D | 6V 4E 5D |
+| Goles a favor / partido | 2,30 | 1,80 | 2,18 | 2,33 |
+| Goles en contra / partido | 1,87 | 1,50 | 1,11 | 1,27 |
+| Goles a favor 1ª parte | 1,13 | 0,90 | 0,75 | 0,93 |
+| Goles a favor 2ª parte | 1,17 | 0,90 | 1,43 | 1,40 |
+| Goles en contra 1ª parte | 0,87 | 0,80 | 0,46 | 0,47 |
+| Goles en contra 2ª parte | 1,00 | 0,70 | 0,64 | 0,80 |
+| Más de 1,5 goles | 83% | 90% | 71% | 73% |
+| Más de 2,5 goles | 65% | 60% | 61% | 60% |
+| Más de 3,5 goles | 57% | 50% | 46% | 53% |
+| Ambos marcan | 61% | 60% | 57% | 60% |
+| Portería a cero | 22% | 20% | 29% | 20% |
+| Se queda sin marcar | 17% | 20% | 14% | 20% |
+| xG a favor | 2,00 | 1,93 | 2,41 | 2,33 |
+| xG en contra | 1,32 | 1,00 | 0,87 | 1,07 |
+| Tiros / partido | 17,6 | 19,0 | 20,8 | 18,8 |
 | Tiros a puerta / partido | 6,5 | 6,1 | 7,2 | 6,7 |
-| Tiros recibidos | 13,3 | 10,1 | 9,5 | 10,7 |
-| Tiros a puerta recibidos | 5,1 | 4,0 | 3,3 | 3,5 |
+| Tiros recibidos | 13,3 | 10,1 | 9,4 | 10,7 |
+| Tiros a puerta recibidos | 5,1 | 4,0 | 3,2 | 3,5 |
 | Posesión media % | 55 | 58 | 62 | 60 |
-| Córners a favor | 5,9 | 7,0 | 6,9 | 6,5 |
+| Córners a favor | 5,9 | 7,0 | 6,8 | 6,5 |
 | Córners en contra | 3,6 | 3,4 | 2,9 | 3,1 |
-| Córners a favor 1ª parte | 3,0 | 3,3 | 3,3 | 3,5 |
-| Córners a favor 2ª parte | 3,0 | 3,7 | 3,6 | 3,1 |
-| Córners totales del partido | 9,5 | 10,4 | 9,8 | 9,7 |
-| Córners totales 1ª parte | 4,4 | 4,4 | 4,9 | 5,0 |
+| Córners a favor 1ª parte | 3,0 | 3,3 | 3,2 | 3,5 |
+| Córners a favor 2ª parte | 3,0 | 3,7 | 3,5 | 3,1 |
+| Córners totales del partido | 9,5 | 10,4 | 9,7 | 9,7 |
+| Córners totales 1ª parte | 4,4 | 4,4 | 4,8 | 5,0 |
 | Córners totales 2ª parte | 5,1 | 6,0 | 4,9 | 4,7 |
-| Más de 8,5 córners | 65% | 80% | 67% | 67% |
-| Más de 9,5 córners | 48% | 60% | 52% | 53% |
-| Más de 10,5 córners | 39% | 50% | 44% | 40% |
-| Faltas cometidas | 9,6 | 8,5 | 11,7 | 12,9 |
+| Más de 8,5 córners | 65% | 80% | 64% | 67% |
+| Más de 9,5 córners | 48% | 60% | 50% | 53% |
+| Más de 10,5 córners | 39% | 50% | 43% | 40% |
+| Faltas cometidas | 9,6 | 8,5 | 11,9 | 12,9 |
 | Faltas recibidas | 12,5 | 14,6 | 10,3 | 10,2 |
 | Amarillas propias | 1,3 | 0,8 | 1,6 | 1,9 |
 | Amarillas del rival | 1,6 | 2,1 | 2,1 | 2,2 |
@@ -102,12 +102,12 @@ _Actualizadas: 17/12 20:09_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Feyenoord | Recibe Feyenoord | Tarjetas Feyenoord | Goles Twente | Recibe Twente | Tarjetas Twente |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 8 | 1 | 6 | 4 | 3 |
+| 1-15' | 6 | 8 | 1 | 7 | 4 | 3 |
 | 16-30' | 8 | 6 | 4 | 5 | 6 | 6 |
-| 31-45' | 12 | 6 | 5 | 9 | 3 | 11 |
+| 31-45' | 12 | 6 | 5 | 9 | 3 | 12 |
 | 46-60' | 10 | 8 | 5 | 8 | 7 | 5 |
 | 61-75' | 10 | 4 | 8 | 13 | 6 | 4 |
-| 76-90' | 7 | 11 | 6 | 19 | 5 | 18 |
+| 76-90' | 7 | 11 | 6 | 19 | 5 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -160,33 +160,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Twente
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Conference League | Twente 1-0 Kairat Almaty | casa | 4-3 | 17 (6) - 8 (2) | 3-4 |
 | 2026-12-10 | Conference League | Aarhus 1-0 Twente | fuera | 5-3 | 19 (6) - 8 (2) | 2-3 |
 | 2026-12-06 | Eredivisie | GO Ahead Eagles 3-2 Twente | fuera | 4-7 | 18 (5) - 13 (5) | 2-3 |
 | 2026-12-02 | KNVB Beker | Fortuna Sittard 1-0 Twente | fuera | 8-3 | 12 (3) - 7 (2) | 5-4 |
 | 2026-11-29 | Eredivisie | NEC Nijmegen 0-1 Twente | fuera | 4-4 | 12 (4) - 14 (3) | 2-3 |
 | 2026-11-26 | Conference League | SC Freiburg 2-1 Twente | fuera | 2-2 | 10 (5) - 15 (4) | 3-4 |
-| 2026-11-22 | Eredivisie | Twente 2-1 Willem II | casa | 6-0 | 29 (9) - 2 (1) | 1-0 |
 
 ## Jugadores de Twente
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R. Zerrouki | M | 26 | 2268 | 5 | 1 | 30 | 1,2 | 9 | 0,3 | 38 | 26 | 1,0 | 5 | 0 |
+| R. Zerrouki | M | 27 | 2358 | 5 | 1 | 30 | 1,1 | 9 | 0,3 | 41 | 26 | 1,0 | 5 | 0 |
 | B. van Rooij | D | 25 | 2123 | 0 | 2 | 7 | 0,3 | 3 | 0,1 | 24 | 12 | 0,5 | 2 | 0 |
-| R. Pröpper | D | 25 | 2017 | 3 | 0 | 25 | 1,0 | 9 | 0,4 | 30 | 20 | 0,8 | 7 | 0 |
+| R. Pröpper | D | 26 | 2107 | 3 | 0 | 25 | 1,0 | 9 | 0,3 | 34 | 24 | 0,9 | 8 | 0 |
 | W. Weghorst | F | 24 | 1996 | 11 | 6 | 58 | 2,4 | 30 | 1,2 | 33 | 29 | 1,2 | 5 | 0 |
 | Ruud Nijstad | D | 22 | 1933 | 2 | 0 | 11 | 0,5 | 4 | 0,2 | 12 | 6 | 0,3 | 5 | 1 |
 | D. Rots | M | 25 | 1852 | 4 | 2 | 42 | 1,7 | 12 | 0,5 | 24 | 29 | 1,2 | 3 | 0 |
-| S. Ørjasæter | M | 24 | 1738 | 4 | 11 | 43 | 1,8 | 19 | 0,8 | 5 | 15 | 0,6 | 1 | 0 |
+| S. Ørjasæter | M | 25 | 1813 | 4 | 11 | 45 | 1,8 | 20 | 0,8 | 5 | 15 | 0,6 | 1 | 0 |
+| Y. Taha | M | 24 | 1772 | 4 | 6 | 50 | 2,1 | 19 | 0,8 | 26 | 17 | 0,7 | 5 | 0 |
+| D. Weidmann | M | 23 | 1751 | 6 | 7 | 63 | 2,7 | 31 | 1,3 | 30 | 42 | 1,8 | 2 | 1 |
 | A. Adelgaard | D | 21 | 1705 | 1 | 1 | 14 | 0,7 | 7 | 0,3 | 31 | 14 | 0,7 | 2 | 0 |
-| Y. Taha | M | 23 | 1682 | 4 | 5 | 49 | 2,1 | 19 | 0,8 | 25 | 15 | 0,7 | 4 | 0 |
-| D. Weidmann | M | 22 | 1670 | 6 | 7 | 60 | 2,7 | 30 | 1,4 | 27 | 40 | 1,8 | 2 | 1 |
-| J. Drommel | G | 16 | 1446 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| M. Pjaca | F | 25 | 1044 | 8 | 1 | 21 | 0,8 | 15 | 0,6 | 6 | 7 | 0,3 | 0 | 0 |
+| J. Drommel | G | 17 | 1536 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| M. Pjaca | M | 26 | 1119 | 8 | 1 | 22 | 0,8 | 15 | 0,6 | 6 | 7 | 0,3 | 0 | 0 |
 | Lars Unnerstall | G | 10 | 930 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | Max Bruns | D | 10 | 758 | 3 | 1 | 8 | 0,8 | 5 | 0,5 | 4 | 6 | 0,6 | 1 | 0 |
-| K. Hlynsson | M | 16 | 654 | 0 | 1 | 13 | 0,8 | 5 | 0,3 | 10 | 12 | 0,8 | 0 | 0 |
+| K. Hlynsson | M | 17 | 669 | 0 | 1 | 13 | 0,8 | 5 | 0,3 | 10 | 12 | 0,7 | 0 | 0 |
+| Lucas Vennegoor of Hesselink | F | 20 | 592 | 1 | 0 | 15 | 0,8 | 6 | 0,3 | 8 | 7 | 0,3 | 1 | 0 |
 | T. van den Belt | M | 19 | 579 | 3 | 3 | 23 | 1,2 | 10 | 0,5 | 6 | 2 | 0,1 | 0 | 0 |
-| Lucas Vennegoor of Hesselink | F | 19 | 502 | 1 | 0 | 12 | 0,6 | 4 | 0,2 | 7 | 7 | 0,4 | 1 | 0 |
-| S. Lemkin | D | 6 | 280 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,5 | 1 | 0 |
-| Filip Thorvaldsen | F | 9 | 212 | 0 | 0 | 11 | 1,2 | 7 | 0,8 | 2 | 0 | 0,0 | 0 | 0 |
-| M. Rosiak | D | 5 | 208 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 3 | 2 | 0,4 | 1 | 0 |
+| S. Lemkin | D | 7 | 355 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 1 | 4 | 0,6 | 1 | 0 |
+| M. Rosiak | D | 6 | 298 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 4 | 3 | 0,5 | 1 | 0 |
+| F. Thorvaldsen | F | 10 | 227 | 0 | 0 | 12 | 1,2 | 7 | 0,7 | 2 | 0 | 0,0 | 0 | 0 |

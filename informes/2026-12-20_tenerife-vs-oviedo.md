@@ -1,7 +1,7 @@
 # Tenerife – Oviedo
 **Segunda División** · Regular Season - 19 · 20/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:10_
@@ -55,53 +55,53 @@ _Actualizadas: 17/12 20:10_
 ## Estadísticas de equipo
 | | Tenerife (total) | Tenerife en casa | Oviedo (total) | Oviedo fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 9 | 19 | 10 |
-| Forma (últimos 5) | DVEVD | EEVEE | VDEDD | DDVEE |
-| Balance | 7V 8E 5D | 3V 5E 1D | 7V 5E 7D | 4V 2E 4D |
-| Goles a favor / partido | 1,40 | 1,11 | 1,42 | 1,50 |
-| Goles en contra / partido | 1,35 | 0,67 | 1,47 | 1,80 |
-| Goles a favor 1ª parte | 0,80 | 0,89 | 0,58 | 0,60 |
-| Goles a favor 2ª parte | 0,60 | 0,22 | 0,84 | 0,90 |
-| Goles en contra 1ª parte | 0,60 | 0,22 | 0,53 | 0,70 |
-| Goles en contra 2ª parte | 0,75 | 0,44 | 0,95 | 1,10 |
-| Más de 1,5 goles | 85% | 67% | 74% | 80% |
-| Más de 2,5 goles | 40% | 11% | 68% | 80% |
-| Más de 3,5 goles | 30% | 11% | 37% | 40% |
-| Ambos marcan | 60% | 44% | 58% | 60% |
-| Portería a cero | 25% | 44% | 26% | 20% |
-| Se queda sin marcar | 20% | 22% | 26% | 20% |
+| Partidos analizados | 21 | 9 | 19 | 10 |
+| Forma (últimos 5) | EDVEV | EEVEE | VDEDD | DDVEE |
+| Balance | 7V 9E 5D | 3V 5E 1D | 7V 5E 7D | 4V 2E 4D |
+| Goles a favor / partido | 1,38 | 1,11 | 1,42 | 1,50 |
+| Goles en contra / partido | 1,33 | 0,67 | 1,47 | 1,80 |
+| Goles a favor 1ª parte | 0,76 | 0,89 | 0,58 | 0,60 |
+| Goles a favor 2ª parte | 0,62 | 0,22 | 0,84 | 0,90 |
+| Goles en contra 1ª parte | 0,62 | 0,22 | 0,53 | 0,70 |
+| Goles en contra 2ª parte | 0,71 | 0,44 | 0,95 | 1,10 |
+| Más de 1,5 goles | 86% | 67% | 74% | 80% |
+| Más de 2,5 goles | 38% | 11% | 68% | 80% |
+| Más de 3,5 goles | 29% | 11% | 37% | 40% |
+| Ambos marcan | 62% | 44% | 58% | 60% |
+| Portería a cero | 24% | 44% | 26% | 20% |
+| Se queda sin marcar | 19% | 22% | 26% | 20% |
 | xG a favor | 1,04 | 1,22 | 1,58 | 1,33 |
 | xG en contra | 1,17 | 1,12 | 1,65 | 1,77 |
 | Tiros / partido | 10,3 | 11,0 | 14,6 | 12,1 |
-| Tiros a puerta / partido | 3,2 | 3,2 | 5,1 | 4,7 |
-| Tiros recibidos | 12,1 | 10,7 | 14,3 | 15,6 |
-| Tiros a puerta recibidos | 3,4 | 2,3 | 5,0 | 5,4 |
-| Posesión media % | 42 | 41 | 51 | 51 |
-| Córners a favor | 4,2 | 4,1 | 5,2 | 4,2 |
-| Córners en contra | 3,5 | 4,1 | 5,4 | 6,0 |
-| Córners a favor 1ª parte | 1,9 | 1,7 | 2,5 | 1,8 |
-| Córners a favor 2ª parte | 2,2 | 2,4 | 2,7 | 2,4 |
-| Córners totales del partido | 7,7 | 8,2 | 10,6 | 10,2 |
+| Tiros a puerta / partido | 3,1 | 3,2 | 5,1 | 4,7 |
+| Tiros recibidos | 12,8 | 10,7 | 14,3 | 15,6 |
+| Tiros a puerta recibidos | 3,7 | 2,3 | 5,0 | 5,4 |
+| Posesión media % | 41 | 41 | 51 | 51 |
+| Córners a favor | 4,1 | 4,1 | 5,2 | 4,2 |
+| Córners en contra | 3,8 | 4,1 | 5,4 | 6,0 |
+| Córners a favor 1ª parte | 2,0 | 1,7 | 2,5 | 1,8 |
+| Córners a favor 2ª parte | 2,1 | 2,4 | 2,7 | 2,4 |
+| Córners totales del partido | 8,0 | 8,2 | 10,6 | 10,2 |
 | Córners totales 1ª parte | 4,0 | 3,4 | 5,2 | 4,5 |
-| Córners totales 2ª parte | 3,7 | 4,8 | 5,4 | 5,7 |
-| Más de 8,5 córners | 50% | 56% | 79% | 70% |
-| Más de 9,5 córners | 40% | 44% | 74% | 70% |
-| Más de 10,5 córners | 30% | 33% | 74% | 70% |
-| Faltas cometidas | 13,4 | 14,4 | 14,1 | 15,4 |
-| Faltas recibidas | 13,7 | 12,2 | 13,4 | 14,0 |
-| Amarillas propias | 2,4 | 2,2 | 3,2 | 3,5 |
-| Amarillas del rival | 2,6 | 3,1 | 2,7 | 2,8 |
-| Rojas / partido | 0,20 | 0,22 | 0,11 | 0,00 |
+| Córners totales 2ª parte | 3,8 | 4,8 | 5,4 | 5,7 |
+| Más de 8,5 córners | 52% | 56% | 79% | 70% |
+| Más de 9,5 córners | 43% | 44% | 74% | 70% |
+| Más de 10,5 córners | 33% | 33% | 74% | 70% |
+| Faltas cometidas | 13,6 | 14,4 | 14,1 | 15,4 |
+| Faltas recibidas | 13,8 | 12,2 | 13,4 | 14,0 |
+| Amarillas propias | 2,5 | 2,2 | 3,2 | 3,5 |
+| Amarillas del rival | 2,7 | 3,1 | 2,7 | 2,8 |
+| Rojas / partido | 0,19 | 0,22 | 0,11 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Tenerife | Recibe Tenerife | Tarjetas Tenerife | Goles Oviedo | Recibe Oviedo | Tarjetas Oviedo |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 4 | 7 | 3 | 1 | 2 |
-| 16-30' | 4 | 6 | 7 | 4 | 7 | 10 |
+| 1-15' | 6 | 5 | 7 | 3 | 1 | 2 |
+| 16-30' | 4 | 6 | 8 | 4 | 7 | 10 |
 | 31-45' | 6 | 2 | 8 | 4 | 2 | 10 |
-| 46-60' | 5 | 3 | 7 | 3 | 5 | 8 |
-| 61-75' | 4 | 6 | 6 | 5 | 4 | 12 |
-| 76-90' | 3 | 6 | 19 | 8 | 9 | 21 |
+| 46-60' | 6 | 3 | 8 | 3 | 5 | 8 |
+| 61-75' | 4 | 6 | 7 | 5 | 4 | 12 |
+| 76-90' | 3 | 6 | 21 | 8 | 9 | 21 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,36 +119,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Tenerife
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Copa del Rey | FC Andorra 1-1 Tenerife | fuera | 4-10 | 9 (2) - 26 (8) | 5-4 |
 | 2026-12-13 | Segunda División | Valladolid 2-1 Tenerife | fuera | 2-3 | 8 (1) - 12 (3) | 1-4 |
 | 2026-12-09 | Segunda División | Granada CF 0-2 Tenerife | fuera | 6-5 | 13 (6) - 20 (5) | 4-1 |
 | 2026-12-05 | Segunda División | Tenerife 1-1 Eldense | casa | 5-5 | 13 (4) - 12 (2) | 5-3 |
 | 2026-12-02 | Copa del Rey | Eldense 1-2 Tenerife | fuera | –-– | – (–) - – (–) | 1-1 |
 | 2026-11-28 | Segunda División | Albacete 4-0 Tenerife | fuera | 10-4 | 11 (4) - 13 (8) | 3-1 |
-| 2026-11-21 | Segunda División | Tenerife 0-0 Mallorca | casa | 8-5 | 10 (2) - 10 (2) | 2-3 |
 
 ## Jugadores de Tenerife
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| David Rodríguez Ramos | D | 18 | 1636 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 15 | 18 | 1,0 | 6 | 0 |
 | A. Landázuri | D | 17 | 1530 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 9 | 16 | 0,9 | 2 | 0 |
 | Dani Martín | G | 17 | 1525 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 1 |
-| David Rodríguez | D | 17 | 1516 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 14 | 18 | 1,1 | 5 | 0 |
 | Nacho Gil | M | 16 | 1279 | 2 | 5 | 16 | 1,0 | 6 | 0,4 | 24 | 52 | 3,2 | 3 | 0 |
-| Enric Gallego | F | 15 | 1182 | 9 | 1 | 44 | 2,9 | 15 | 1,0 | 46 | 17 | 1,1 | 5 | 1 |
-| César Álvarez | M | 13 | 1038 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 7 | 15 | 1,2 | 3 | 0 |
-| Juanjo | M | 16 | 1029 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 16 | 10 | 0,6 | 4 | 1 |
-| Fabricio | M | 16 | 882 | 2 | 2 | 9 | 0,6 | 6 | 0,4 | 17 | 2 | 0,1 | 3 | 0 |
-| C. Gomis | F | 14 | 792 | 3 | 0 | 11 | 0,8 | 9 | 0,6 | 21 | 15 | 1,1 | 1 | 0 |
-| Jorge Moreno | D | 11 | 730 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 11 | 2 | 0,2 | 4 | 0 |
+| Enric Gallego | F | 16 | 1257 | 9 | 1 | 45 | 2,8 | 15 | 0,9 | 53 | 18 | 1,1 | 6 | 1 |
+| César Álvarez | M | 14 | 1158 | 0 | 0 | 8 | 0,6 | 0 | 0,0 | 8 | 17 | 1,2 | 3 | 0 |
+| Juanjo Sánchez | M | 17 | 1104 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 17 | 11 | 0,6 | 4 | 1 |
+| Fabricio Assis | M | 17 | 991 | 2 | 2 | 9 | 0,5 | 6 | 0,4 | 18 | 3 | 0,2 | 4 | 0 |
+| Christian Gomis | F | 15 | 867 | 4 | 0 | 13 | 0,9 | 10 | 0,7 | 23 | 17 | 1,1 | 2 | 0 |
+| Jorge Moreno | D | 12 | 775 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 12 | 2 | 0,2 | 5 | 0 |
+| Jesús Álvarez | M | 13 | 768 | 1 | 0 | 9 | 0,7 | 3 | 0,2 | 11 | 11 | 0,8 | 4 | 0 |
 | José León | D | 8 | 720 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 2 | 0,2 | 0 | 0 |
-| Jesús Álvarez | M | 12 | 705 | 1 | 0 | 9 | 0,8 | 3 | 0,2 | 11 | 9 | 0,8 | 4 | 0 |
 | N. Viereck | D | 8 | 650 | 1 | 0 | 2 | 0,2 | 2 | 0,2 | 9 | 0 | 0,0 | 2 | 0 |
 | VÃ­ctor Moreno | M | 10 | 641 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 6 | 5 | 0,5 | 1 | 0 |
-| Noel López | F | 14 | 559 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 4 | 11 | 0,8 | 0 | 0 |
+| Noel Lopez | F | 15 | 604 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 4 | 11 | 0,7 | 0 | 0 |
+| Anes Krdžalić | F | 15 | 587 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 7 | 9 | 0,6 | 2 | 0 |
+| Roko Jureškin | D | 6 | 503 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 4 | 5 | 0,8 | 0 | 0 |
 | Gerard Valentín | F | 10 | 491 | 0 | 1 | 6 | 0,6 | 2 | 0,2 | 10 | 10 | 1,0 | 2 | 0 |
-| A. Krdžalić | M | 14 | 467 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 7 | 9 | 0,6 | 2 | 0 |
-| R. Jureškin | D | 5 | 383 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 4 | 5 | 1,0 | 0 | 0 |
 | Daniel Fernández | M | 9 | 369 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 7 | 12 | 1,3 | 2 | 0 |
-| Iván Chapela | F | 8 | 292 | 1 | 1 | 5 | 0,6 | 1 | 0,1 | 4 | 7 | 0,9 | 2 | 0 |
+| Iván Chapela | F | 9 | 349 | 1 | 1 | 5 | 0,6 | 1 | 0,1 | 5 | 9 | 1,0 | 2 | 0 |
 
 ## Últimos partidos de Oviedo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,7 +1,7 @@
 # Brighton – Ipswich
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Amex Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:09_
@@ -81,42 +81,42 @@ _Actualizadas: 17/12 20:09_
 ## Estadísticas de equipo
 | | Brighton (total) | Brighton en casa | Ipswich (total) | Ipswich fuera |
 |---|---|---|---|---|
-| Partidos analizados | 24 | 11 | 17 | 8 |
-| Forma (últimos 5) | VEEED | VEDVV | DDDED | DDDED |
-| Balance | 13V 7E 4D | 8V 2E 1D | 4V 3E 10D | 1V 1E 6D |
-| Goles a favor / partido | 2,00 | 2,82 | 1,35 | 1,25 |
-| Goles en contra / partido | 0,71 | 0,45 | 2,12 | 2,38 |
+| Partidos analizados | 25 | 11 | 17 | 8 |
+| Forma (últimos 5) | EVEEE | VEDVV | DDDED | DDDED |
+| Balance | 13V 8E 4D | 8V 2E 1D | 4V 3E 10D | 1V 1E 6D |
+| Goles a favor / partido | 1,96 | 2,82 | 1,35 | 1,25 |
+| Goles en contra / partido | 0,72 | 0,45 | 2,12 | 2,38 |
 | Goles a favor 1ª parte | 1,04 | 1,82 | 0,47 | 0,62 |
-| Goles a favor 2ª parte | 0,96 | 1,00 | 0,88 | 0,62 |
-| Goles en contra 1ª parte | 0,42 | 0,18 | 1,18 | 1,00 |
-| Goles en contra 2ª parte | 0,29 | 0,27 | 0,94 | 1,38 |
-| Más de 1,5 goles | 71% | 91% | 94% | 88% |
-| Más de 2,5 goles | 50% | 73% | 71% | 62% |
-| Más de 3,5 goles | 42% | 55% | 41% | 50% |
-| Ambos marcan | 25% | 27% | 71% | 62% |
-| Portería a cero | 62% | 64% | 0% | 0% |
-| Se queda sin marcar | 29% | 9% | 29% | 38% |
+| Goles a favor 2ª parte | 0,92 | 1,00 | 0,88 | 0,62 |
+| Goles en contra 1ª parte | 0,40 | 0,18 | 1,18 | 1,00 |
+| Goles en contra 2ª parte | 0,32 | 0,27 | 0,94 | 1,38 |
+| Más de 1,5 goles | 72% | 91% | 94% | 88% |
+| Más de 2,5 goles | 48% | 73% | 71% | 62% |
+| Más de 3,5 goles | 40% | 55% | 41% | 50% |
+| Ambos marcan | 28% | 27% | 71% | 62% |
+| Portería a cero | 60% | 64% | 0% | 0% |
+| Se queda sin marcar | 28% | 9% | 29% | 38% |
 | xG a favor | 1,98 | 2,39 | 1,16 | 1,25 |
-| xG en contra | 1,12 | 0,89 | 1,93 | 2,23 |
+| xG en contra | 1,13 | 0,89 | 1,93 | 2,23 |
 | Tiros / partido | 19,0 | 21,8 | 11,1 | 10,9 |
 | Tiros a puerta / partido | 5,6 | 7,2 | 3,8 | 3,4 |
-| Tiros recibidos | 9,8 | 6,8 | 16,2 | 17,8 |
-| Tiros a puerta recibidos | 2,9 | 1,6 | 5,7 | 5,8 |
+| Tiros recibidos | 10,2 | 6,8 | 16,2 | 17,8 |
+| Tiros a puerta recibidos | 3,0 | 1,6 | 5,7 | 5,8 |
 | Posesión media % | 62 | 65 | 45 | 46 |
 | Córners a favor | 5,7 | 6,4 | 3,5 | 4,0 |
-| Córners en contra | 3,8 | 3,2 | 4,8 | 5,1 |
+| Córners en contra | 3,9 | 3,2 | 4,8 | 5,1 |
 | Córners a favor 1ª parte | 2,5 | 2,7 | 1,5 | 1,4 |
 | Córners a favor 2ª parte | 3,2 | 3,6 | 2,1 | 2,6 |
-| Córners totales del partido | 9,5 | 9,5 | 8,4 | 9,1 |
+| Córners totales del partido | 9,6 | 9,5 | 8,4 | 9,1 |
 | Córners totales 1ª parte | 4,0 | 3,6 | 4,1 | 4,4 |
 | Córners totales 2ª parte | 5,5 | 5,9 | 4,2 | 4,8 |
-| Más de 8,5 córners | 54% | 55% | 47% | 62% |
-| Más de 9,5 córners | 46% | 45% | 24% | 38% |
-| Más de 10,5 córners | 29% | 36% | 24% | 38% |
-| Faltas cometidas | 13,5 | 12,7 | 11,8 | 13,8 |
-| Faltas recibidas | 8,7 | 9,4 | 11,5 | 9,9 |
+| Más de 8,5 córners | 56% | 55% | 47% | 62% |
+| Más de 9,5 córners | 48% | 45% | 24% | 38% |
+| Más de 10,5 córners | 32% | 36% | 24% | 38% |
+| Faltas cometidas | 13,8 | 12,7 | 11,8 | 13,8 |
+| Faltas recibidas | 8,8 | 9,4 | 11,5 | 9,9 |
 | Amarillas propias | 2,2 | 2,1 | 2,2 | 2,5 |
-| Amarillas del rival | 1,3 | 1,9 | 2,2 | 1,8 |
+| Amarillas del rival | 1,4 | 1,9 | 2,2 | 1,8 |
 | Rojas / partido | 0,08 | 0,00 | 0,06 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -124,10 +124,10 @@ _Actualizadas: 17/12 20:09_
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 6 | 3 | 0 | 12 | 1 |
 | 16-30' | 5 | 2 | 4 | 6 | 4 | 2 |
-| 31-45' | 12 | 2 | 11 | 2 | 4 | 10 |
+| 31-45' | 13 | 2 | 11 | 2 | 4 | 10 |
 | 46-60' | 7 | 0 | 13 | 1 | 7 | 8 |
-| 61-75' | 10 | 5 | 8 | 6 | 6 | 7 |
-| 76-90' | 6 | 2 | 17 | 8 | 3 | 11 |
+| 61-75' | 10 | 6 | 9 | 6 | 6 | 7 |
+| 76-90' | 6 | 2 | 18 | 8 | 3 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -146,36 +146,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Brighton
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Conference League | Panathinaikos 1-1 Brighton | fuera | 6-6 | 19 (4) - 19 (4) | 2-2 |
 | 2026-12-13 | Premier League | Brighton 2-1 Everton | casa | 1-6 | 18 (6) - 13 (3) | 2-2 |
 | 2026-12-10 | Conference League | Brighton 2-2 Monaco | casa | 5-2 | 18 (7) - 6 (2) | 1-1 |
 | 2026-12-05 | Premier League | Nottingham Forest 0-0 Brighton | fuera | 4-5 | 16 (1) - 14 (2) | 2-1 |
 | 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | fuera | 7-1 | 15 (3) - 13 (4) | 2-1 |
 | 2026-11-29 | Premier League | Brighton 0-1 Newcastle | casa | 3-5 | 26 (8) - 6 (2) | 3-4 |
-| 2026-11-26 | Conference League | Brighton 4-0 Universitatea Craiova | casa | 9-0 | 27 (10) - 4 (2) | 2-2 |
 
 ## Jugadores de Brighton
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| P. Groß | M | 24 | 2021 | 6 | 5 | 38 | 1,6 | 15 | 0,6 | 27 | 6 | 0,2 | 4 | 0 |
-| B. Verbruggen | G | 21 | 1886 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,0 | 0 | 0 |
-| L. Vušković | D | 23 | 1761 | 1 | 1 | 26 | 1,1 | 4 | 0,2 | 30 | 25 | 1,1 | 3 | 0 |
-| O. Boscagli | D | 21 | 1593 | 1 | 1 | 10 | 0,5 | 3 | 0,1 | 17 | 14 | 0,7 | 6 | 0 |
-| Y. Ayari | M | 23 | 1582 | 4 | 0 | 44 | 1,9 | 16 | 0,7 | 14 | 18 | 0,8 | 3 | 0 |
-| D. Gómez | M | 21 | 1540 | 2 | 4 | 45 | 2,1 | 14 | 0,7 | 28 | 6 | 0,3 | 0 | 0 |
-| M. De Cuyper | M | 23 | 1471 | 5 | 4 | 29 | 1,3 | 9 | 0,4 | 22 | 17 | 0,7 | 5 | 0 |
-| C. Kostoulas | F | 20 | 1223 | 7 | 3 | 46 | 2,3 | 17 | 0,8 | 21 | 18 | 0,9 | 2 | 0 |
-| Costinha | D | 20 | 1176 | 0 | 1 | 11 | 0,6 | 3 | 0,1 | 17 | 12 | 0,6 | 5 | 1 |
+| P. Groß | M | 25 | 2111 | 6 | 6 | 38 | 1,5 | 15 | 0,6 | 27 | 7 | 0,3 | 4 | 0 |
+| B. Verbruggen | G | 22 | 1976 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,0 | 0 | 0 |
+| L. Vušković | D | 24 | 1851 | 1 | 1 | 28 | 1,2 | 6 | 0,2 | 32 | 28 | 1,2 | 4 | 0 |
+| Y. Ayari | M | 24 | 1672 | 4 | 0 | 46 | 1,9 | 17 | 0,7 | 14 | 20 | 0,8 | 3 | 0 |
+| O. Boscagli | D | 22 | 1661 | 1 | 1 | 12 | 0,5 | 3 | 0,1 | 19 | 14 | 0,6 | 6 | 0 |
+| D. Gómez | M | 22 | 1562 | 2 | 4 | 45 | 2,0 | 14 | 0,6 | 28 | 7 | 0,3 | 0 | 0 |
+| M. De Cuyper | D | 24 | 1504 | 5 | 4 | 31 | 1,3 | 9 | 0,4 | 23 | 17 | 0,7 | 5 | 0 |
+| C. Kostoulas | M | 21 | 1280 | 8 | 3 | 48 | 2,3 | 18 | 0,9 | 22 | 19 | 0,9 | 2 | 0 |
+| Costinha | D | 21 | 1266 | 0 | 1 | 11 | 0,5 | 3 | 0,1 | 19 | 13 | 0,6 | 5 | 1 |
+| José María Andrés Baixauli | M | 16 | 1145 | 1 | 1 | 8 | 0,5 | 1 | 0,1 | 34 | 6 | 0,4 | 7 | 0 |
 | F. Kadıoğlu | D | 16 | 1118 | 0 | 1 | 10 | 0,6 | 2 | 0,1 | 5 | 13 | 0,8 | 2 | 0 |
-| José María Andrés Baixauli | M | 15 | 1055 | 1 | 1 | 8 | 0,5 | 1 | 0,1 | 30 | 6 | 0,4 | 6 | 0 |
+| G. Rutter | F | 20 | 1017 | 3 | 5 | 36 | 1,8 | 17 | 0,8 | 20 | 7 | 0,3 | 1 | 0 |
 | L. Dunk | D | 14 | 979 | 1 | 0 | 3 | 0,2 | 2 | 0,1 | 9 | 6 | 0,4 | 3 | 0 |
-| G. Rutter | F | 19 | 949 | 3 | 5 | 35 | 1,8 | 17 | 0,9 | 16 | 7 | 0,4 | 1 | 0 |
-| J. Hinshelwood | M | 16 | 828 | 4 | 1 | 28 | 1,8 | 11 | 0,7 | 12 | 7 | 0,4 | 0 | 0 |
+| J. Hinshelwood | M | 17 | 861 | 4 | 1 | 29 | 1,7 | 11 | 0,6 | 13 | 7 | 0,4 | 0 | 0 |
 | M. Yalcouyé | M | 17 | 826 | 4 | 0 | 13 | 0,8 | 7 | 0,4 | 13 | 15 | 0,9 | 0 | 0 |
 | P. Struijk | D | 12 | 696 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 10 | 5 | 0,4 | 3 | 1 |
-| M. Svoboda | D | 10 | 634 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 11 | 2 | 0,2 | 2 | 0 |
+| M. Svoboda | D | 11 | 656 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 11 | 2 | 0,2 | 2 | 0 |
+| I. Osman | M | 13 | 541 | 3 | 3 | 17 | 1,3 | 6 | 0,5 | 11 | 6 | 0,5 | 0 | 0 |
+| J. Hadjam | D | 12 | 534 | 1 | 2 | 4 | 0,3 | 2 | 0,2 | 13 | 4 | 0,3 | 3 | 0 |
 | M. Wieffer | M | 9 | 496 | 1 | 0 | 9 | 1,0 | 1 | 0,1 | 9 | 5 | 0,6 | 3 | 0 |
-| I. Osman | M | 12 | 484 | 3 | 3 | 17 | 1,4 | 6 | 0,5 | 11 | 5 | 0,4 | 0 | 0 |
-| J. Hadjam | D | 11 | 444 | 1 | 2 | 4 | 0,4 | 2 | 0,2 | 9 | 4 | 0,4 | 3 | 0 |
 
 ## Últimos partidos de Ipswich
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

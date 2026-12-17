@@ -1,7 +1,7 @@
 # SC Freiburg – VfB Stuttgart
 **Bundesliga** · Regular Season - 14 · 20/12/2026 15:30 (hora España) · Europa-Park Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:09_
@@ -71,41 +71,41 @@ _Actualizadas: 17/12 20:09_
 ## Estadísticas de equipo
 | | SC Freiburg (total) | SC Freiburg en casa | VfB Stuttgart (total) | VfB Stuttgart fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 12 | 22 | 12 |
-| Forma (últimos 5) | VVEVE | VEEVV | VDDVE | DDEDV |
-| Balance | 17V 3E 3D | 9V 2E 1D | 10V 3E 9D | 5V 1E 6D |
-| Goles a favor / partido | 2,30 | 2,58 | 1,59 | 1,50 |
-| Goles en contra / partido | 1,17 | 1,25 | 1,41 | 1,58 |
-| Goles a favor 1ª parte | 0,91 | 1,00 | 0,73 | 0,50 |
-| Goles a favor 2ª parte | 1,39 | 1,58 | 0,86 | 1,00 |
-| Goles en contra 1ª parte | 0,70 | 0,75 | 0,59 | 0,67 |
-| Goles en contra 2ª parte | 0,48 | 0,50 | 0,82 | 0,92 |
-| Más de 1,5 goles | 87% | 100% | 73% | 75% |
-| Más de 2,5 goles | 78% | 83% | 55% | 50% |
-| Más de 3,5 goles | 48% | 58% | 36% | 33% |
-| Ambos marcan | 74% | 83% | 50% | 33% |
-| Portería a cero | 22% | 17% | 27% | 42% |
+| Partidos analizados | 24 | 12 | 22 | 12 |
+| Forma (últimos 5) | VVVEV | VEEVV | VDDVE | DDEDV |
+| Balance | 18V 3E 3D | 9V 2E 1D | 10V 3E 9D | 5V 1E 6D |
+| Goles a favor / partido | 2,33 | 2,58 | 1,59 | 1,50 |
+| Goles en contra / partido | 1,12 | 1,25 | 1,41 | 1,58 |
+| Goles a favor 1ª parte | 0,96 | 1,00 | 0,73 | 0,50 |
+| Goles a favor 2ª parte | 1,38 | 1,58 | 0,86 | 1,00 |
+| Goles en contra 1ª parte | 0,67 | 0,75 | 0,59 | 0,67 |
+| Goles en contra 2ª parte | 0,46 | 0,50 | 0,82 | 0,92 |
+| Más de 1,5 goles | 88% | 100% | 73% | 75% |
+| Más de 2,5 goles | 79% | 83% | 55% | 50% |
+| Más de 3,5 goles | 46% | 58% | 36% | 33% |
+| Ambos marcan | 71% | 83% | 50% | 33% |
+| Portería a cero | 25% | 17% | 27% | 42% |
 | Se queda sin marcar | 4% | 0% | 27% | 33% |
-| xG a favor | 1,75 | 1,96 | 2,03 | 2,26 |
-| xG en contra | 1,21 | 1,14 | 1,82 | 2,15 |
-| Tiros / partido | 16,1 | 17,2 | 17,4 | 16,8 |
-| Tiros a puerta / partido | 5,7 | 6,0 | 5,4 | 5,4 |
-| Tiros recibidos | 9,8 | 9,2 | 16,6 | 18,5 |
-| Tiros a puerta recibidos | 3,1 | 2,8 | 5,1 | 6,0 |
+| xG a favor | 1,72 | 1,96 | 2,03 | 2,26 |
+| xG en contra | 1,17 | 1,14 | 1,82 | 2,15 |
+| Tiros / partido | 15,9 | 17,2 | 17,4 | 16,8 |
+| Tiros a puerta / partido | 5,5 | 6,0 | 5,4 | 5,4 |
+| Tiros recibidos | 9,6 | 9,2 | 16,6 | 18,5 |
+| Tiros a puerta recibidos | 3,0 | 2,8 | 5,1 | 6,0 |
 | Posesión media % | 53 | 55 | 57 | 56 |
 | Córners a favor | 5,0 | 4,8 | 6,5 | 5,9 |
-| Córners en contra | 3,6 | 2,9 | 5,6 | 6,2 |
+| Córners en contra | 3,5 | 2,9 | 5,6 | 6,2 |
 | Córners a favor 1ª parte | 2,6 | 2,4 | 2,5 | 2,6 |
 | Córners a favor 2ª parte | 2,4 | 2,4 | 3,9 | 3,3 |
 | Córners totales del partido | 8,5 | 7,8 | 12,0 | 12,1 |
 | Córners totales 1ª parte | 4,3 | 3,8 | 5,4 | 5,6 |
 | Córners totales 2ª parte | 4,2 | 4,0 | 6,6 | 6,5 |
-| Más de 8,5 córners | 48% | 33% | 86% | 100% |
-| Más de 9,5 córners | 30% | 17% | 77% | 83% |
+| Más de 8,5 córners | 50% | 33% | 86% | 100% |
+| Más de 9,5 córners | 29% | 17% | 77% | 83% |
 | Más de 10,5 córners | 17% | 17% | 68% | 67% |
-| Faltas cometidas | 10,0 | 10,4 | 11,0 | 11,5 |
-| Faltas recibidas | 13,3 | 13,7 | 10,5 | 10,4 |
-| Amarillas propias | 1,9 | 1,8 | 1,6 | 1,8 |
+| Faltas cometidas | 10,1 | 10,4 | 11,0 | 11,5 |
+| Faltas recibidas | 13,1 | 13,7 | 10,5 | 10,4 |
+| Amarillas propias | 1,8 | 1,8 | 1,6 | 1,8 |
 | Amarillas del rival | 2,0 | 2,1 | 2,2 | 1,8 |
 | Rojas / partido | 0,04 | 0,08 | 0,00 | 0,00 |
 
@@ -114,10 +114,10 @@ _Actualizadas: 17/12 20:09_
 |---|---|---|---|---|---|---|
 | 1-15' | 9 | 4 | 1 | 3 | 5 | 3 |
 | 16-30' | 7 | 6 | 3 | 7 | 4 | 3 |
-| 31-45' | 5 | 6 | 9 | 6 | 4 | 12 |
-| 46-60' | 8 | 2 | 9 | 6 | 5 | 4 |
+| 31-45' | 7 | 6 | 9 | 6 | 4 | 12 |
+| 46-60' | 8 | 2 | 10 | 6 | 5 | 4 |
 | 61-75' | 10 | 1 | 8 | 6 | 7 | 6 |
-| 76-90' | 14 | 8 | 14 | 7 | 6 | 7 |
+| 76-90' | 15 | 8 | 14 | 7 | 6 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -136,35 +136,35 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de SC Freiburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Conference League | Kauno Žalgiris 0-3 SC Freiburg | fuera | 7-2 | 10 (3) - 6 (1) | 1-1 |
 | 2026-12-13 | Bundesliga | FSV Mainz 05 1-4 SC Freiburg | fuera | 3-6 | 13 (9) - 11 (6) | 1-4 |
 | 2026-12-10 | Conference League | SC Freiburg 2-1 Panathinaikos | casa | 1-4 | 10 (3) - 13 (2) | 2-2 |
 | 2026-12-05 | Bundesliga | SC Freiburg 1-1 1899 Hoffenheim | casa | 3-5 | 14 (7) - 12 (2) | 3-1 |
 | 2026-12-02 | DFB-Pokal | 1. FC Kaiserslautern 1-2 SC Freiburg | fuera | 4-6 | 17 (6) - 8 (3) | 2-4 |
 | 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | casa | 4-4 | 13 (3) - 16 (6) | 0-3 |
-| 2026-11-26 | Conference League | SC Freiburg 2-1 Twente | casa | 2-2 | 15 (4) - 10 (5) | 4-3 |
 
 ## Jugadores de SC Freiburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Eggestein | M | 23 | 2070 | 5 | 1 | 23 | 1,0 | 10 | 0,4 | 10 | 17 | 0,7 | 4 | 0 |
-| M. Ginter | D | 23 | 2058 | 3 | 3 | 31 | 1,3 | 11 | 0,5 | 7 | 28 | 1,2 | 2 | 0 |
-| M. Backhaus | G | 21 | 1890 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,0 | 1 | 0 |
-| Y. Engelhardt | M | 20 | 1605 | 2 | 2 | 15 | 0,8 | 4 | 0,2 | 28 | 21 | 1,1 | 5 | 0 |
+| M. Eggestein | M | 24 | 2160 | 5 | 1 | 24 | 1,0 | 10 | 0,4 | 10 | 18 | 0,8 | 4 | 0 |
+| M. Ginter | D | 24 | 2148 | 4 | 4 | 32 | 1,3 | 12 | 0,5 | 7 | 30 | 1,2 | 2 | 0 |
+| M. Backhaus | G | 22 | 1980 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,0 | 1 | 0 |
+| Y. Engelhardt | M | 21 | 1695 | 2 | 2 | 15 | 0,7 | 4 | 0,2 | 29 | 21 | 1,0 | 5 | 0 |
+| Y. Suzuki | M | 23 | 1615 | 7 | 1 | 28 | 1,2 | 15 | 0,7 | 16 | 19 | 0,8 | 6 | 1 |
 | I. Matanović | F | 23 | 1603 | 14 | 3 | 66 | 2,9 | 34 | 1,5 | 27 | 44 | 1,9 | 4 | 0 |
-| Y. Suzuki | M | 22 | 1558 | 7 | 1 | 28 | 1,3 | 15 | 0,7 | 15 | 19 | 0,9 | 5 | 1 |
+| J. Makengo | D | 20 | 1559 | 1 | 2 | 7 | 0,3 | 3 | 0,1 | 19 | 23 | 1,1 | 1 | 0 |
 | P. Lienhart | D | 22 | 1523 | 0 | 1 | 5 | 0,2 | 0 | 0,0 | 10 | 14 | 0,6 | 4 | 0 |
-| J. Makengo | D | 19 | 1502 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 18 | 23 | 1,2 | 1 | 0 |
-| P. Treu | D | 20 | 1344 | 0 | 1 | 5 | 0,2 | 2 | 0,1 | 10 | 32 | 1,6 | 1 | 0 |
-| J. Beste | M | 20 | 1245 | 2 | 3 | 17 | 0,8 | 4 | 0,2 | 7 | 19 | 0,9 | 5 | 0 |
+| P. Treu | D | 21 | 1401 | 0 | 1 | 5 | 0,2 | 2 | 0,1 | 11 | 32 | 1,5 | 1 | 0 |
+| J. Beste | M | 21 | 1258 | 2 | 3 | 17 | 0,8 | 4 | 0,2 | 7 | 20 | 1,0 | 5 | 0 |
 | D. Scherhant | M | 17 | 1101 | 3 | 7 | 26 | 1,5 | 11 | 0,6 | 22 | 17 | 1,0 | 0 | 0 |
-| L. Kübler | D | 19 | 993 | 2 | 2 | 11 | 0,6 | 4 | 0,2 | 16 | 10 | 0,5 | 0 | 0 |
-| V. Grifo | M | 21 | 905 | 2 | 7 | 21 | 1,0 | 11 | 0,5 | 3 | 4 | 0,2 | 1 | 0 |
-| Cyriaque Kalou Irié | F | 20 | 768 | 3 | 2 | 26 | 1,3 | 8 | 0,4 | 17 | 8 | 0,4 | 2 | 0 |
-| L. Höler | M | 19 | 698 | 1 | 0 | 19 | 1,0 | 6 | 0,3 | 9 | 9 | 0,5 | 3 | 0 |
-| M. Rosenfelder | D | 12 | 581 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 8 | 0,7 | 0 | 0 |
-| K. Goto | F | 20 | 372 | 5 | 0 | 8 | 0,4 | 6 | 0,3 | 12 | 9 | 0,5 | 1 | 0 |
+| L. Kübler | D | 20 | 1026 | 2 | 2 | 11 | 0,6 | 4 | 0,2 | 16 | 11 | 0,6 | 0 | 0 |
+| V. Grifo | M | 22 | 982 | 3 | 8 | 22 | 1,0 | 12 | 0,5 | 3 | 4 | 0,2 | 1 | 0 |
+| Cyriaque Kalou Irié | M | 21 | 858 | 3 | 2 | 28 | 1,3 | 8 | 0,4 | 21 | 9 | 0,4 | 2 | 0 |
+| L. Höler | F | 20 | 765 | 1 | 0 | 21 | 1,1 | 6 | 0,3 | 11 | 9 | 0,5 | 3 | 0 |
+| M. Rosenfelder | D | 13 | 671 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 10 | 0,8 | 0 | 0 |
+| K. Goto | F | 21 | 405 | 5 | 0 | 8 | 0,4 | 6 | 0,3 | 12 | 9 | 0,4 | 1 | 0 |
+| C. Günter | D | 6 | 348 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 3 | 0 | 0,0 | 1 | 0 |
 | P. Osterhage | M | 6 | 341 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 7 | 5 | 0,8 | 2 | 0 |
-| C. Günter | D | 5 | 315 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
 | F. Müller | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de VfB Stuttgart

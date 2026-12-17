@@ -1,14 +1,14 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 843 · aciertos: 524 (62%) · beneficio a 1 € por pick: -72.35 €
+Picks ya jugados: 845 · aciertos: 525 (62%) · beneficio a 1 € por pick: -72.68 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
+| corners | 43 | 67 | 64% | +3.83 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| corners | 42 | 66 | 64% | +3.16 € |
-| goles | 171 | 269 | 64% | -23.64 € |
+| goles | 171 | 270 | 63% | -24.64 € |
 | resultado | 101 | 168 | 60% | -11.27 € |
 | tarjetas | 33 | 56 | 59% | -3.60 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
@@ -43,7 +43,8 @@ Picks ya jugados: 843 · aciertos: 524 (62%) · beneficio a 1 € por pick: -72.
 | Shots.1x2 · Away | 7 | 11 | 64% |
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Total - Home · Over 0.5 | 16 | 27 | 59% |
+| Corners Over Under · Over 8.5 | 3 | 5 | 60% |
+| Total - Home · Over 0.5 | 16 | 28 | 57% |
 | Corners Over Under · Over 9.5 | 4 | 7 | 57% |
 | Match Winner · Home | 21 | 37 | 57% |
 | Total - Away · Over 0.5 | 30 | 54 | 56% |
@@ -51,7 +52,6 @@ Picks ya jugados: 843 · aciertos: 524 (62%) · beneficio a 1 € por pick: -72.
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
-| Corners Over Under · Over 8.5 | 2 | 4 | 50% |
 | Both Teams Score · Yes | 15 | 31 | 48% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
@@ -64,6 +64,10 @@ Picks ya jugados: 843 · aciertos: 524 (62%) · beneficio a 1 € por pick: -72.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-17 · 1/2
+- ❌ Inter Club d'Escaldes marca · 1.62 (0-0)
+- ✅ Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë · 1.67 (4-2)
 
 ### 2026-12-16 · 2/3
 - ✅ Gana el Granad. Tenerife W · 1.80 (1-0)
@@ -137,10 +141,4 @@ Picks ya jugados: 843 · aciertos: 524 (62%) · beneficio a 1 € por pick: -72.
 - ✅ Benfica hace más córners · 1.25 (6-1)
 - ✅ Real Sociedad ve más de 1,5 tarjetas · 1.73 (3-2)
 - ✅ Torreense marca · 1.80 (3-2)
-
-### 2026-12-09 · 3/4
-- ❌ Gana el Stoke City · 2.25 (2-0)
-- ✅ Tenerife hace más de 3,5 córners · 1.67 (0-2)
-- ✅ Más de 2,5 fueras de juego en Arsenal–Real Madrid · 1.57 (2-4)
-- ✅ Real Madrid hace más de 1,5 fueras de juego · 1.67 (2-4)
 

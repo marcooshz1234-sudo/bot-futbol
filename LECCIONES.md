@@ -1,5 +1,21 @@
 # Lecciones del bot
 
+## 2026-12-17
+
+```
+🧠 LECCIONES DEL 17/12
+Picks del bot: 1 ✅ · 1 ❌
+
+❌ Fallos de los picks del bot y por qué:
+• Inter Club d'Escaldes marca — Inter Club d'Escaldes no marcó lo esperado (0-0)
+
+📐 Modelo: 525/845 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo mercado Total - Home|Over 0.5: 16/28 (-7 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-16
 
 ```

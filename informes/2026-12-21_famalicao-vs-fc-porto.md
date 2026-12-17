@@ -1,7 +1,7 @@
 # Famalicao – FC Porto
 **Primeira Liga** · Regular Season - 15 · 21/12/2026 21:45 (hora España) · Estadio Municipal de Famalicao
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:04_
@@ -59,21 +59,21 @@ _Actualizadas: 17/12 01:04_
 ## Estadísticas de equipo
 | | Famalicao (total) | Famalicao en casa | FC Porto (total) | FC Porto fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 6 | 21 | 10 |
-| Forma (últimos 5) | EVDVD | VVDEE | VVEVV | VEVVV |
-| Balance | 4V 5E 6D | 2V 2E 2D | 16V 2E 3D | 8V 1E 1D |
-| Goles a favor / partido | 1,33 | 1,17 | 2,10 | 2,10 |
-| Goles en contra / partido | 1,47 | 1,33 | 0,86 | 0,90 |
-| Goles a favor 1ª parte | 0,60 | 0,50 | 0,86 | 0,80 |
-| Goles a favor 2ª parte | 0,73 | 0,67 | 1,24 | 1,30 |
-| Goles en contra 1ª parte | 0,47 | 0,33 | 0,24 | 0,20 |
-| Goles en contra 2ª parte | 1,00 | 1,00 | 0,62 | 0,70 |
-| Más de 1,5 goles | 73% | 67% | 86% | 80% |
-| Más de 2,5 goles | 60% | 50% | 57% | 70% |
-| Más de 3,5 goles | 47% | 33% | 33% | 30% |
-| Ambos marcan | 47% | 67% | 52% | 60% |
-| Portería a cero | 27% | 33% | 38% | 40% |
-| Se queda sin marcar | 33% | 17% | 10% | 0% |
+| Partidos analizados | 15 | 6 | 22 | 11 |
+| Forma (últimos 5) | EVDVD | VVDEE | VVVEV | VVEVV |
+| Balance | 4V 5E 6D | 2V 2E 2D | 17V 2E 3D | 9V 1E 1D |
+| Goles a favor / partido | 1,33 | 1,17 | 2,09 | 2,09 |
+| Goles en contra / partido | 1,47 | 1,33 | 0,82 | 0,82 |
+| Goles a favor 1ª parte | 0,60 | 0,50 | 0,82 | 0,73 |
+| Goles a favor 2ª parte | 0,73 | 0,67 | 1,27 | 1,36 |
+| Goles en contra 1ª parte | 0,47 | 0,33 | 0,23 | 0,18 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,59 | 0,64 |
+| Más de 1,5 goles | 73% | 67% | 86% | 82% |
+| Más de 2,5 goles | 60% | 50% | 55% | 64% |
+| Más de 3,5 goles | 47% | 33% | 32% | 27% |
+| Ambos marcan | 47% | 67% | 50% | 55% |
+| Portería a cero | 27% | 33% | 41% | 45% |
+| Se queda sin marcar | 33% | 17% | 9% | 0% |
 | xG a favor | 1,07 | 0,83 | 1,85 | 1,54 |
 | xG en contra | 1,44 | 1,46 | 1,11 | 1,02 |
 | Tiros / partido | 9,9 | 11,2 | 15,1 | 12,9 |
@@ -81,31 +81,31 @@ _Actualizadas: 17/12 01:04_
 | Tiros recibidos | 12,1 | 11,0 | 12,6 | 14,2 |
 | Tiros a puerta recibidos | 3,5 | 3,5 | 4,0 | 4,3 |
 | Posesión media % | 51 | 54 | 51 | 51 |
-| Córners a favor | 5,1 | 6,0 | 5,7 | 5,6 |
-| Córners en contra | 4,3 | 2,5 | 4,0 | 4,7 |
-| Córners a favor 1ª parte | 2,6 | 3,5 | 2,9 | 2,9 |
-| Córners a favor 2ª parte | 2,5 | 2,5 | 2,8 | 2,7 |
-| Córners totales del partido | 9,4 | 8,5 | 9,7 | 10,3 |
-| Córners totales 1ª parte | 4,9 | 4,5 | 4,5 | 4,8 |
-| Córners totales 2ª parte | 4,5 | 4,0 | 5,2 | 5,5 |
-| Más de 8,5 córners | 64% | 50% | 60% | 70% |
-| Más de 9,5 córners | 57% | 33% | 50% | 60% |
-| Más de 10,5 córners | 36% | 33% | 40% | 60% |
+| Córners a favor | 5,1 | 6,0 | 5,4 | 5,1 |
+| Córners en contra | 4,3 | 2,5 | 3,9 | 4,3 |
+| Córners a favor 1ª parte | 2,6 | 3,5 | 2,8 | 2,6 |
+| Córners a favor 2ª parte | 2,5 | 2,5 | 2,6 | 2,5 |
+| Córners totales del partido | 9,4 | 8,5 | 9,2 | 9,4 |
+| Córners totales 1ª parte | 4,9 | 4,5 | 4,3 | 4,4 |
+| Córners totales 2ª parte | 4,5 | 4,0 | 4,9 | 5,0 |
+| Más de 8,5 córners | 64% | 50% | 57% | 64% |
+| Más de 9,5 córners | 57% | 33% | 48% | 55% |
+| Más de 10,5 córners | 36% | 33% | 38% | 55% |
 | Faltas cometidas | 11,5 | 11,0 | 13,1 | 13,6 |
 | Faltas recibidas | 15,8 | 17,0 | 11,9 | 12,7 |
 | Amarillas propias | 2,0 | 1,8 | 1,8 | 2,2 |
-| Amarillas del rival | 2,8 | 3,0 | 2,2 | 2,0 |
+| Amarillas del rival | 2,8 | 3,0 | 2,1 | 1,9 |
 | Rojas / partido | 0,14 | 0,17 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Famalicao | Recibe Famalicao | Tarjetas Famalicao | Goles FC Porto | Recibe FC Porto | Tarjetas FC Porto |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 3 | 2 | 7 | 0 | 2 |
-| 16-30' | 0 | 2 | 2 | 2 | 3 | 2 |
+| 16-30' | 0 | 2 | 2 | 2 | 3 | 3 |
 | 31-45' | 4 | 2 | 4 | 9 | 2 | 10 |
 | 46-60' | 2 | 3 | 6 | 7 | 6 | 5 |
-| 61-75' | 2 | 5 | 8 | 8 | 2 | 7 |
-| 76-90' | 7 | 7 | 13 | 11 | 5 | 15 |
+| 61-75' | 2 | 5 | 8 | 9 | 2 | 7 |
+| 76-90' | 7 | 7 | 13 | 12 | 5 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -157,12 +157,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Porto
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Taça de Portugal | União de Leiria 0-2 FC Porto | fuera | –-– | – (–) - – (–) | 2-1 |
 | 2026-12-13 | Primeira Liga | FC Porto 3-2 Estrela | casa | 7-2 | 20 (7) - 9 (3) | 4-3 |
 | 2026-12-09 | Champions League | Liverpool 1-2 FC Porto | fuera | 3-8 | 14 (3) - 21 (7) | 4-3 |
 | 2026-12-05 | Primeira Liga | Santa Clara 2-2 FC Porto | fuera | 12-5 | 16 (4) - 13 (3) | 3-4 |
 | 2026-11-29 | Primeira Liga | FC Porto 2-0 Sporting CP | casa | 2-4 | 16 (7) - 8 (3) | 2-1 |
 | 2026-11-24 | Champions League | Feyenoord 0-1 FC Porto | fuera | 4-8 | 9 (3) - 21 (7) | 4-2 |
-| 2026-11-20 | Taça de Portugal | FC Porto 1-1 Paredes | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de FC Porto
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

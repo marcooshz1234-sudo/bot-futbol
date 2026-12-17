@@ -19313,7 +19313,7 @@
   "valor_mercado": 0.018,
   "movimiento": -0.039,
   "ventaja": 0.172,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.638,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19447,7 +19447,7 @@
   "valor_mercado": 0.187,
   "movimiento": null,
   "ventaja": 0.238,
-  "prob_aprendida": 0.608,
+  "prob_aprendida": 0.615,
   "acierto": null
  },
  "1575258|Home Corners Over/Under|Over 4.5": {
@@ -19469,7 +19469,7 @@
   "valor_mercado": 0.03,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.65,
+  "prob_aprendida": 0.652,
   "acierto": null
  },
  "1570499|Corners Over Under|Over 9.5": {
@@ -19510,10 +19510,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.088,
+  "valor_mercado": 0.068,
   "movimiento": -0.028,
   "ventaja": 0.222,
-  "prob_aprendida": 0.6,
+  "prob_aprendida": 0.607,
   "acierto": null
  },
  "1636427|Total - Home|Over 0.5": {
@@ -19536,7 +19536,8 @@
   "movimiento": 0.032,
   "ventaja": 0.133,
   "prob_aprendida": 0.658,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-0"
  },
  "1575259|Total Corners (1st Half)|Over 4.5": {
   "partido_id": 1575259,
@@ -19557,7 +19558,7 @@
   "valor_mercado": 0.122,
   "movimiento": null,
   "ventaja": 0.179,
-  "prob_aprendida": 0.585,
+  "prob_aprendida": 0.593,
   "acierto": null
  },
  "1636390|Corners Over Under|Over 8.5": {
@@ -19580,7 +19581,8 @@
   "movimiento": -0.035,
   "ventaja": 0.166,
   "prob_aprendida": 0.617,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-2"
  },
  "1563344|Home Player Shots|Edo Kayembe - 1": {
   "partido_id": 1563344,
@@ -19689,7 +19691,7 @@
   "valor_mercado": 0.009,
   "movimiento": null,
   "ventaja": 0.206,
-  "prob_aprendida": 0.51,
+  "prob_aprendida": 0.512,
   "acierto": null
  },
  "1575577|Home Player Shots|Miguel Baeza - 1": {
@@ -19733,7 +19735,7 @@
   "valor_mercado": 0.029,
   "movimiento": 0.078,
   "ventaja": 0.244,
-  "prob_aprendida": 0.571,
+  "prob_aprendida": 0.572,
   "acierto": null
  },
  "1573635|Match Winner|Home": {
@@ -19823,7 +19825,7 @@
   "valor_mercado": 0.078,
   "movimiento": -0.109,
   "ventaja": 0.244,
-  "prob_aprendida": 0.607,
+  "prob_aprendida": 0.615,
   "acierto": null
  },
  "1576567|Home Corners Over/Under|Over 4.5": {
@@ -19889,7 +19891,7 @@
   "valor_mercado": 0.054,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.646,
+  "prob_aprendida": 0.641,
   "acierto": null
  },
  "1570079|Away Player Shots|Mikel Goti - 1": {
@@ -19933,7 +19935,7 @@
   "valor_mercado": 0.123,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.594,
+  "prob_aprendida": 0.602,
   "acierto": null
  },
  "1563337|Away Player Shots|Ethan Galbraith - 1": {
@@ -19955,7 +19957,51 @@
   "valor_mercado": null,
   "movimiento": -0.132,
   "ventaja": 0.2,
-  "prob_aprendida": 0.678,
+  "prob_aprendida": 0.677,
+  "acierto": null
+ },
+ "1570079|To Win Either Half|Home": {
+  "partido_id": 1570079,
+  "fecha": "2026-12-20T16:15",
+  "competicion": "Segunda",
+  "local": "Tenerife",
+  "visitante": "Oviedo",
+  "mercado": "To Win Either Half",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Tenerife gana alguna de las dos partes",
+  "cuota": 1.67,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.031,
+  "movimiento": 0.031,
+  "ventaja": 0.151,
+  "prob_aprendida": 0.622,
+  "acierto": null
+ },
+ "1570497|Total - Home|Over 0.5": {
+  "partido_id": 1570497,
+  "fecha": "2026-12-20T21:00",
+  "competicion": "LaLiga",
+  "local": "Deportivo La Coruna",
+  "visitante": "Real Madrid",
+  "mercado": "Total - Home",
+  "opcion": "Over 0.5",
+  "tipo": "goles",
+  "texto": "Deportivo La Coruna marca",
+  "cuota": 1.62,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.012,
+  "movimiento": 0.059,
+  "ventaja": 0.133,
+  "prob_aprendida": 0.626,
   "acierto": null
  }
 }

@@ -1,7 +1,7 @@
 # Getafe – Levante
 **LaLiga** · Regular Season - 17 · 20/12/2026 18:30 (hora España) · Coliseum
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:10_
@@ -67,53 +67,53 @@ _Actualizadas: 17/12 20:10_
 ## Estadísticas de equipo
 | | Getafe (total) | Getafe en casa | Levante (total) | Levante fuera |
 |---|---|---|---|---|
-| Partidos analizados | 25 | 12 | 18 | 10 |
-| Forma (últimos 5) | DVDDE | VDDDV | EDDDE | DDVED |
-| Balance | 6V 5E 14D | 5V 3E 4D | 3V 7E 8D | 1V 4E 5D |
-| Goles a favor / partido | 0,88 | 1,42 | 1,33 | 0,60 |
-| Goles en contra / partido | 1,64 | 1,50 | 1,83 | 1,40 |
-| Goles a favor 1ª parte | 0,20 | 0,25 | 0,50 | 0,20 |
-| Goles a favor 2ª parte | 0,68 | 1,17 | 0,83 | 0,40 |
-| Goles en contra 1ª parte | 0,76 | 0,75 | 0,67 | 0,60 |
-| Goles en contra 2ª parte | 0,88 | 0,75 | 1,17 | 0,80 |
-| Más de 1,5 goles | 68% | 75% | 83% | 70% |
-| Más de 2,5 goles | 44% | 50% | 61% | 50% |
-| Más de 3,5 goles | 24% | 33% | 39% | 10% |
-| Ambos marcan | 40% | 58% | 67% | 50% |
+| Partidos analizados | 26 | 12 | 18 | 10 |
+| Forma (últimos 5) | VDVDD | VDDDV | EDDDE | DDVED |
+| Balance | 7V 5E 14D | 5V 3E 4D | 3V 7E 8D | 1V 4E 5D |
+| Goles a favor / partido | 0,92 | 1,42 | 1,33 | 0,60 |
+| Goles en contra / partido | 1,62 | 1,50 | 1,83 | 1,40 |
+| Goles a favor 1ª parte | 0,19 | 0,25 | 0,50 | 0,20 |
+| Goles a favor 2ª parte | 0,73 | 1,17 | 0,83 | 0,40 |
+| Goles en contra 1ª parte | 0,77 | 0,75 | 0,67 | 0,60 |
+| Goles en contra 2ª parte | 0,85 | 0,75 | 1,17 | 0,80 |
+| Más de 1,5 goles | 69% | 75% | 83% | 70% |
+| Más de 2,5 goles | 46% | 50% | 61% | 50% |
+| Más de 3,5 goles | 23% | 33% | 39% | 10% |
+| Ambos marcan | 42% | 58% | 67% | 50% |
 | Portería a cero | 12% | 17% | 17% | 30% |
-| Se queda sin marcar | 52% | 25% | 33% | 50% |
-| xG a favor | 1,07 | 1,39 | 1,28 | 0,69 |
-| xG en contra | 1,59 | 1,56 | 1,96 | 2,21 |
-| Tiros / partido | 13,0 | 16,0 | 12,8 | 8,6 |
-| Tiros a puerta / partido | 3,8 | 5,1 | 3,8 | 2,1 |
-| Tiros recibidos | 13,5 | 11,8 | 15,0 | 16,1 |
+| Se queda sin marcar | 50% | 25% | 33% | 50% |
+| xG a favor | 1,15 | 1,39 | 1,28 | 0,69 |
+| xG en contra | 1,57 | 1,56 | 1,96 | 2,21 |
+| Tiros / partido | 13,7 | 16,0 | 12,8 | 8,6 |
+| Tiros a puerta / partido | 4,0 | 5,1 | 3,8 | 2,1 |
+| Tiros recibidos | 13,4 | 11,8 | 15,0 | 16,1 |
 | Tiros a puerta recibidos | 4,7 | 4,0 | 5,2 | 5,3 |
-| Posesión media % | 43 | 45 | 45 | 46 |
+| Posesión media % | 44 | 45 | 45 | 46 |
 | Córners a favor | 4,8 | 5,2 | 3,8 | 3,0 |
-| Córners en contra | 4,8 | 4,8 | 4,8 | 5,2 |
+| Córners en contra | 4,7 | 4,8 | 4,8 | 5,2 |
 | Córners a favor 1ª parte | 2,2 | 2,8 | 1,9 | 1,2 |
-| Córners a favor 2ª parte | 2,6 | 2,5 | 1,9 | 1,8 |
+| Córners a favor 2ª parte | 2,7 | 2,5 | 1,9 | 1,8 |
 | Córners totales del partido | 9,6 | 10,1 | 8,6 | 8,2 |
-| Córners totales 1ª parte | 4,3 | 4,7 | 4,3 | 3,8 |
-| Córners totales 2ª parte | 5,3 | 5,4 | 4,3 | 4,4 |
-| Más de 8,5 córners | 54% | 67% | 35% | 33% |
-| Más de 9,5 córners | 50% | 58% | 35% | 33% |
-| Más de 10,5 córners | 42% | 42% | 29% | 22% |
+| Córners totales 1ª parte | 4,2 | 4,7 | 4,3 | 3,8 |
+| Córners totales 2ª parte | 5,4 | 5,4 | 4,3 | 4,4 |
+| Más de 8,5 córners | 52% | 67% | 35% | 33% |
+| Más de 9,5 córners | 48% | 58% | 35% | 33% |
+| Más de 10,5 córners | 40% | 42% | 29% | 22% |
 | Faltas cometidas | 14,5 | 12,7 | 11,3 | 11,2 |
-| Faltas recibidas | 13,1 | 13,8 | 13,1 | 13,9 |
-| Amarillas propias | 2,9 | 2,6 | 1,8 | 1,3 |
-| Amarillas del rival | 2,6 | 2,4 | 1,9 | 2,1 |
-| Rojas / partido | 0,42 | 0,42 | 0,00 | 0,00 |
+| Faltas recibidas | 12,9 | 13,8 | 13,1 | 13,9 |
+| Amarillas propias | 3,0 | 2,6 | 1,8 | 1,3 |
+| Amarillas del rival | 2,5 | 2,4 | 1,9 | 2,1 |
+| Rojas / partido | 0,40 | 0,42 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Getafe | Recibe Getafe | Tarjetas Getafe | Goles Levante | Recibe Levante | Tarjetas Levante |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 6 | 4 | 1 | 4 | 3 |
-| 16-30' | 1 | 8 | 9 | 5 | 3 | 2 |
+| 1-15' | 2 | 6 | 5 | 1 | 4 | 3 |
+| 16-30' | 1 | 9 | 11 | 5 | 3 | 2 |
 | 31-45' | 2 | 5 | 16 | 3 | 5 | 7 |
 | 46-60' | 3 | 5 | 17 | 3 | 7 | 2 |
 | 61-75' | 8 | 7 | 16 | 1 | 7 | 5 |
-| 76-90' | 6 | 10 | 22 | 10 | 7 | 15 |
+| 76-90' | 8 | 10 | 24 | 10 | 7 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -131,36 +131,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Getafe
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Conference League | Ajax 1-2 Getafe | fuera | 6-2 | 30 (9) - 13 (6) | 5-1 |
 | 2026-12-13 | LaLiga | Real Sociedad 2-0 Getafe | fuera | 3-10 | 12 (3) - 13 (5) | 3-5 |
 | 2026-12-10 | Conference League | Getafe 4-1 Inter Club d'Escaldes | casa | 8-3 | 40 (17) - 9 (4) | 1-1 |
 | 2026-12-06 | LaLiga | Getafe 0-3 Valencia | casa | 6-1 | 19 (4) - 5 (3) | 2-1 |
 | 2026-12-03 | Copa del Rey | Real Ávila 1-0 Getafe | fuera | 11-3 | 12 (4) - 9 (5) | 2-4 |
 | 2026-11-30 | LaLiga | Espanyol 0-0 Getafe | fuera | 3-4 | 11 (3) - 12 (3) | 3-2 |
-| 2026-11-26 | Conference League | FC Iberia 1999 1-0 Getafe | fuera | 5-3 | 18 (5) - 12 (6) | 3-2 |
 
 ## Jugadores de Getafe
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| David Soria | G | 23 | 2062 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 0 | 0 |
-| M. Satriano | M | 24 | 1793 | 3 | 4 | 50 | 2,1 | 17 | 0,7 | 27 | 44 | 1,8 | 3 | 0 |
+| David Soria | G | 24 | 2152 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| M. Satriano | F | 25 | 1838 | 3 | 4 | 50 | 2,0 | 17 | 0,7 | 27 | 44 | 1,8 | 3 | 0 |
+| Andrés García | D | 23 | 1632 | 1 | 3 | 19 | 0,8 | 5 | 0,2 | 20 | 9 | 0,4 | 2 | 0 |
 | Ramón Terrats | M | 22 | 1571 | 3 | 1 | 41 | 1,9 | 11 | 0,5 | 21 | 50 | 2,3 | 6 | 0 |
-| Andrés García | D | 22 | 1542 | 1 | 2 | 17 | 0,8 | 5 | 0,2 | 18 | 9 | 0,4 | 2 | 0 |
+| E. Ünal | F | 22 | 1564 | 5 | 1 | 27 | 1,2 | 11 | 0,5 | 24 | 31 | 1,4 | 5 | 0 |
+| J. Mojica | D | 21 | 1562 | 1 | 1 | 10 | 0,5 | 2 | 0,1 | 14 | 21 | 1,0 | 7 | 0 |
 | D. Dakonam | D | 18 | 1516 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 17 | 11 | 0,6 | 4 | 2 |
-| J. Mojica | D | 20 | 1507 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 13 | 21 | 1,1 | 7 | 0 |
-| E. Ünal | F | 21 | 1474 | 5 | 1 | 26 | 1,2 | 11 | 0,5 | 23 | 30 | 1,4 | 4 | 0 |
-| N. Gudelj | D | 18 | 1416 | 1 | 0 | 16 | 0,9 | 4 | 0,2 | 29 | 9 | 0,5 | 6 | 0 |
-| Francho Serrano | M | 22 | 1298 | 0 | 1 | 8 | 0,4 | 2 | 0,1 | 13 | 8 | 0,4 | 3 | 0 |
+| N. Gudelj | D | 19 | 1506 | 1 | 0 | 19 | 1,0 | 5 | 0,3 | 31 | 9 | 0,5 | 6 | 0 |
+| Francho Serrano | M | 23 | 1367 | 0 | 1 | 9 | 0,4 | 3 | 0,1 | 13 | 8 | 0,3 | 3 | 0 |
+| Z. Romero | D | 16 | 1319 | 2 | 0 | 8 | 0,5 | 5 | 0,3 | 13 | 19 | 1,2 | 5 | 1 |
 | O. Mangala | M | 17 | 1230 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 30 | 13 | 0,8 | 3 | 1 |
-| Z. Romero | D | 15 | 1229 | 1 | 0 | 6 | 0,4 | 3 | 0,2 | 13 | 16 | 1,1 | 4 | 1 |
-| Mario Martín | M | 18 | 1107 | 0 | 0 | 15 | 0,8 | 5 | 0,3 | 30 | 16 | 0,9 | 6 | 2 |
-| Iván Azón | M | 16 | 911 | 2 | 2 | 32 | 2,0 | 17 | 1,1 | 12 | 18 | 1,1 | 1 | 0 |
+| Mario Martín | M | 19 | 1197 | 0 | 0 | 18 | 0,9 | 6 | 0,3 | 34 | 18 | 0,9 | 7 | 2 |
+| Iván Azón | F | 17 | 992 | 2 | 2 | 37 | 2,2 | 20 | 1,2 | 13 | 18 | 1,1 | 1 | 0 |
 | Kiko Femenía | D | 16 | 873 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 9 | 4 | 0,2 | 3 | 1 |
-| S. Boselli | D | 15 | 733 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 23 | 6 | 0,4 | 2 | 1 |
-| Davinchi | D | 16 | 605 | 0 | 0 | 8 | 0,5 | 2 | 0,1 | 18 | 6 | 0,4 | 4 | 1 |
+| S. Boselli | M | 16 | 823 | 0 | 0 | 11 | 0,7 | 1 | 0,1 | 24 | 6 | 0,4 | 3 | 1 |
+| Davinchi | D | 17 | 650 | 0 | 0 | 8 | 0,5 | 2 | 0,1 | 18 | 6 | 0,4 | 4 | 1 |
 | Jean Ives Valou | D | 8 | 525 | 0 | 0 | 4 | 0,5 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
-| Borja Mayoral | F | 14 | 429 | 1 | 0 | 8 | 0,6 | 6 | 0,4 | 4 | 7 | 0,5 | 3 | 0 |
+| Borja Mayoral | F | 15 | 438 | 1 | 1 | 8 | 0,5 | 6 | 0,4 | 4 | 7 | 0,5 | 3 | 0 |
 | S. Sazonov | D | 11 | 418 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 8 | 0,7 | 2 | 0 |
-| A. Abqar | D | 7 | 332 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 6 | 0,9 | 2 | 1 |
+| A. Abqar | D | 8 | 367 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 8 | 7 | 0,9 | 3 | 1 |
 
 ## Últimos partidos de Levante
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

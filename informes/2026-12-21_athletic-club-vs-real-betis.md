@@ -1,7 +1,7 @@
 # Athletic Club – Real Betis
 **LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 13:20_
@@ -70,53 +70,53 @@ _Actualizadas: 17/12 13:20_
 ## Estadísticas de equipo
 | | Athletic Club (total) | Athletic Club en casa | Real Betis (total) | Real Betis fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 25 | 14 |
-| Forma (últimos 5) | EVEVV | EDVVE | VEEVV | VVVVE |
-| Balance | 8V 6E 4D | 3V 3E 2D | 16V 5E 4D | 9V 3E 2D |
-| Goles a favor / partido | 1,89 | 1,50 | 1,88 | 2,14 |
-| Goles en contra / partido | 1,00 | 0,88 | 1,28 | 1,43 |
-| Goles a favor 1ª parte | 0,89 | 0,50 | 0,68 | 0,79 |
-| Goles a favor 2ª parte | 1,00 | 1,00 | 1,20 | 1,36 |
-| Goles en contra 1ª parte | 0,44 | 0,25 | 0,44 | 0,57 |
-| Goles en contra 2ª parte | 0,56 | 0,62 | 0,84 | 0,86 |
-| Más de 1,5 goles | 83% | 75% | 68% | 86% |
-| Más de 2,5 goles | 44% | 50% | 48% | 57% |
-| Más de 3,5 goles | 33% | 25% | 32% | 36% |
-| Ambos marcan | 50% | 50% | 56% | 64% |
-| Portería a cero | 39% | 38% | 40% | 36% |
-| Se queda sin marcar | 22% | 25% | 12% | 7% |
+| Partidos analizados | 19 | 8 | 25 | 14 |
+| Forma (últimos 5) | VEVEV | EDVVE | VEEVV | VVVVE |
+| Balance | 9V 6E 4D | 3V 3E 2D | 16V 5E 4D | 9V 3E 2D |
+| Goles a favor / partido | 2,11 | 1,50 | 1,88 | 2,14 |
+| Goles en contra / partido | 0,95 | 0,88 | 1,28 | 1,43 |
+| Goles a favor 1ª parte | 1,00 | 0,50 | 0,68 | 0,79 |
+| Goles a favor 2ª parte | 1,11 | 1,00 | 1,20 | 1,36 |
+| Goles en contra 1ª parte | 0,42 | 0,25 | 0,44 | 0,57 |
+| Goles en contra 2ª parte | 0,53 | 0,62 | 0,84 | 0,86 |
+| Más de 1,5 goles | 84% | 75% | 68% | 86% |
+| Más de 2,5 goles | 47% | 50% | 48% | 57% |
+| Más de 3,5 goles | 37% | 25% | 32% | 36% |
+| Ambos marcan | 47% | 50% | 56% | 64% |
+| Portería a cero | 42% | 38% | 40% | 36% |
+| Se queda sin marcar | 21% | 25% | 12% | 7% |
 | xG a favor | 1,75 | 1,63 | 1,57 | 1,53 |
 | xG en contra | 1,13 | 0,68 | 1,63 | 1,77 |
-| Tiros / partido | 16,3 | 16,4 | 17,0 | 17,1 |
-| Tiros a puerta / partido | 5,1 | 4,9 | 6,1 | 6,1 |
-| Tiros recibidos | 10,4 | 7,9 | 13,8 | 15,0 |
-| Tiros a puerta recibidos | 3,5 | 2,8 | 4,6 | 4,7 |
+| Tiros / partido | 16,6 | 16,4 | 17,0 | 17,1 |
+| Tiros a puerta / partido | 5,4 | 4,9 | 6,1 | 6,1 |
+| Tiros recibidos | 10,1 | 7,9 | 13,8 | 15,0 |
+| Tiros a puerta recibidos | 3,4 | 2,8 | 4,6 | 4,7 |
 | Posesión media % | 57 | 57 | 53 | 55 |
 | Córners a favor | 6,2 | 6,1 | 5,5 | 5,1 |
 | Córners en contra | 4,2 | 3,9 | 5,0 | 5,7 |
-| Córners a favor 1ª parte | 3,1 | 2,6 | 2,8 | 2,6 |
-| Córners a favor 2ª parte | 3,1 | 3,5 | 2,4 | 2,1 |
+| Córners a favor 1ª parte | 3,0 | 2,6 | 2,8 | 2,6 |
+| Córners a favor 2ª parte | 3,2 | 3,5 | 2,4 | 2,1 |
 | Córners totales del partido | 10,4 | 10,0 | 10,4 | 10,9 |
 | Córners totales 1ª parte | 4,9 | 4,4 | 4,6 | 4,8 |
-| Córners totales 2ª parte | 5,4 | 5,6 | 5,5 | 5,5 |
-| Más de 8,5 córners | 67% | 62% | 68% | 71% |
-| Más de 9,5 córners | 67% | 62% | 56% | 64% |
-| Más de 10,5 córners | 50% | 62% | 48% | 50% |
+| Córners totales 2ª parte | 5,5 | 5,6 | 5,5 | 5,5 |
+| Más de 8,5 córners | 68% | 62% | 68% | 71% |
+| Más de 9,5 córners | 68% | 62% | 56% | 64% |
+| Más de 10,5 córners | 47% | 62% | 48% | 50% |
 | Faltas cometidas | 12,8 | 13,6 | 10,4 | 10,4 |
-| Faltas recibidas | 12,1 | 12,0 | 13,0 | 12,4 |
-| Amarillas propias | 2,1 | 2,4 | 2,1 | 1,8 |
-| Amarillas del rival | 1,9 | 2,2 | 2,5 | 2,2 |
+| Faltas recibidas | 12,2 | 12,0 | 13,0 | 12,4 |
+| Amarillas propias | 2,0 | 2,4 | 2,1 | 1,8 |
+| Amarillas del rival | 1,8 | 2,2 | 2,5 | 2,2 |
 | Rojas / partido | 0,11 | 0,12 | 0,08 | 0,07 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Athletic Club | Recibe Athletic Club | Tarjetas Athletic Club | Goles Real Betis | Recibe Real Betis | Tarjetas Real Betis |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 1 | 1 | 3 | 3 | 3 |
-| 16-30' | 5 | 4 | 3 | 1 | 4 | 4 |
-| 31-45' | 10 | 3 | 6 | 13 | 4 | 6 |
-| 46-60' | 3 | 5 | 7 | 11 | 7 | 7 |
+| 16-30' | 6 | 4 | 3 | 1 | 4 | 4 |
+| 31-45' | 12 | 3 | 6 | 13 | 4 | 6 |
+| 46-60' | 5 | 5 | 7 | 11 | 7 | 7 |
 | 61-75' | 5 | 1 | 8 | 6 | 8 | 8 |
-| 76-90' | 10 | 3 | 15 | 13 | 6 | 26 |
+| 76-90' | 11 | 3 | 15 | 13 | 6 | 26 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -134,36 +134,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Athletic Club
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Copa del Rey | Granada CF 0-6 Athletic Club | fuera | 6-4 | 21 (11) - 4 (2) | –-– |
 | 2026-12-13 | LaLiga | Deportivo La Coruna 1-1 Athletic Club | fuera | 8-2 | 25 (4) - 4 (1) | 1-2 |
 | 2026-12-09 | LaLiga | Rayo Vallecano 0-5 Athletic Club | fuera | 7-3 | 9 (6) - 15 (6) | 2-1 |
 | 2026-12-06 | LaLiga | Athletic Club 1-1 Real Madrid | casa | 8-4 | 18 (5) - 9 (3) | 6-2 |
 | 2026-12-01 | Copa del Rey | Numancia 0-2 Athletic Club | fuera | 5-2 | 21 (6) - 7 (0) | 2-3 |
 | 2026-11-28 | LaLiga | Malaga 3-4 Athletic Club | fuera | 5-9 | 15 (8) - 18 (5) | 3-1 |
-| 2026-11-20 | LaLiga | Athletic Club 0-1 Espanyol | casa | 9-2 | 17 (6) - 6 (3) | 3-1 |
 
 ## Jugadores de Athletic Club
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Unai Simón | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Aymeric Laporte | D | 15 | 1245 | 2 | 0 | 10 | 0,7 | 2 | 0,1 | 9 | 7 | 0,5 | 1 | 1 |
-| I. Williams | F | 16 | 1193 | 3 | 4 | 32 | 2,0 | 14 | 0,9 | 15 | 20 | 1,2 | 2 | 0 |
+| Aymeric Laporte | D | 16 | 1261 | 2 | 0 | 11 | 0,7 | 2 | 0,1 | 9 | 7 | 0,4 | 1 | 1 |
+| Iñaki Williams | F | 17 | 1256 | 3 | 5 | 33 | 1,9 | 14 | 0,8 | 15 | 20 | 1,2 | 2 | 0 |
 | Álex Berenguer | M | 17 | 1168 | 6 | 6 | 28 | 1,6 | 11 | 0,6 | 22 | 17 | 1,0 | 1 | 0 |
-| Yuri | D | 14 | 1108 | 1 | 0 | 23 | 1,6 | 3 | 0,2 | 8 | 5 | 0,4 | 3 | 1 |
-| Nico Williams | M | 15 | 1006 | 3 | 2 | 34 | 2,3 | 9 | 0,6 | 15 | 15 | 1,0 | 2 | 0 |
-| Robert Navarro | M | 16 | 968 | 3 | 1 | 17 | 1,1 | 10 | 0,6 | 8 | 12 | 0,8 | 2 | 0 |
+| Yuri Berchiche | D | 15 | 1153 | 1 | 0 | 23 | 1,5 | 3 | 0,2 | 8 | 6 | 0,4 | 3 | 1 |
+| Nico Williams | M | 16 | 1069 | 4 | 3 | 37 | 2,3 | 11 | 0,7 | 16 | 17 | 1,1 | 2 | 0 |
+| Robert Navarro | M | 17 | 1047 | 5 | 1 | 20 | 1,2 | 13 | 0,8 | 10 | 12 | 0,7 | 2 | 0 |
+| Peio Canales | F | 16 | 986 | 0 | 0 | 11 | 0,7 | 4 | 0,2 | 10 | 15 | 0,9 | 0 | 0 |
+| Beñat Gerenabarrena | M | 15 | 933 | 2 | 0 | 5 | 0,3 | 4 | 0,3 | 22 | 19 | 1,3 | 6 | 0 |
 | Aitor Paredes | D | 13 | 933 | 2 | 0 | 3 | 0,2 | 2 | 0,2 | 10 | 3 | 0,2 | 2 | 0 |
-| Peio Canales | M | 15 | 907 | 0 | 0 | 10 | 0,7 | 3 | 0,2 | 10 | 13 | 0,9 | 0 | 0 |
 | Oihan Sancet | M | 14 | 894 | 3 | 1 | 27 | 1,9 | 11 | 0,8 | 9 | 15 | 1,1 | 2 | 0 |
-| Beñat Gerenabarrena | M | 14 | 854 | 1 | 0 | 4 | 0,3 | 3 | 0,2 | 21 | 16 | 1,1 | 6 | 0 |
-| Hugo Rincón | D | 10 | 782 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 13 | 21 | 2,1 | 2 | 0 |
+| Hugo Rincón | D | 11 | 861 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 15 | 24 | 2,2 | 2 | 0 |
 | Ruíz de Galarreta | M | 14 | 753 | 1 | 1 | 8 | 0,6 | 3 | 0,2 | 19 | 13 | 0,9 | 6 | 0 |
-| Jesús Areso | D | 11 | 718 | 0 | 1 | 4 | 0,4 | 3 | 0,3 | 8 | 11 | 1,0 | 2 | 0 |
+| Jesús Areso | D | 12 | 752 | 1 | 1 | 5 | 0,4 | 4 | 0,3 | 9 | 11 | 0,9 | 2 | 0 |
 | Yeray | D | 11 | 669 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
+| Mikel Jauregizar | M | 11 | 576 | 1 | 3 | 10 | 0,9 | 5 | 0,5 | 16 | 6 | 0,5 | 0 | 0 |
 | J. Louis-Jean | D | 13 | 499 | 0 | 0 | 9 | 0,7 | 3 | 0,2 | 10 | 4 | 0,3 | 1 | 0 |
-| Mikel Jauregizar | M | 10 | 497 | 1 | 2 | 9 | 0,9 | 4 | 0,4 | 12 | 5 | 0,5 | 0 | 0 |
+| Alejandro Rego | D | 10 | 397 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 5 | 4 | 0,4 | 0 | 0 |
 | Beñat Prados | M | 10 | 393 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 3 | 0,3 | 3 | 0 |
-| Maroan Sannadi | F | 9 | 328 | 1 | 0 | 9 | 1,0 | 3 | 0,3 | 5 | 11 | 1,2 | 0 | 0 |
-| Alejandro Rego | M | 9 | 318 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 3 | 4 | 0,4 | 0 | 0 |
+| Maroan Sannadi | F | 10 | 344 | 1 | 0 | 9 | 0,9 | 3 | 0,3 | 5 | 11 | 1,1 | 0 | 0 |
 
 ## Últimos partidos de Real Betis
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

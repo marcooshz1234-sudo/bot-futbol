@@ -1,7 +1,7 @@
 # FC Andorra – Cadiz
 **Segunda División** · Regular Season - 19 · 20/12/2026 18:30 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:10_
@@ -59,53 +59,53 @@ _Actualizadas: 17/12 20:10_
 ## Estadísticas de equipo
 | | FC Andorra (total) | FC Andorra en casa | Cadiz (total) | Cadiz fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 9 | 20 | 10 |
-| Forma (últimos 5) | VVVVD | VVDDV | EDVDV | DVVED |
-| Balance | 8V 2E 10D | 4V 0E 5D | 5V 6E 9D | 3V 3E 4D |
-| Goles a favor / partido | 1,45 | 1,44 | 1,55 | 1,80 |
-| Goles en contra / partido | 1,65 | 1,56 | 1,50 | 1,70 |
-| Goles a favor 1ª parte | 0,60 | 0,78 | 0,50 | 0,50 |
-| Goles a favor 2ª parte | 0,85 | 0,67 | 1,05 | 1,30 |
-| Goles en contra 1ª parte | 0,85 | 1,00 | 0,70 | 0,70 |
-| Goles en contra 2ª parte | 0,80 | 0,56 | 0,80 | 1,00 |
-| Más de 1,5 goles | 70% | 56% | 85% | 100% |
-| Más de 2,5 goles | 65% | 56% | 65% | 70% |
-| Más de 3,5 goles | 45% | 56% | 40% | 40% |
-| Ambos marcan | 60% | 56% | 70% | 80% |
-| Portería a cero | 25% | 33% | 15% | 10% |
-| Se queda sin marcar | 20% | 11% | 20% | 10% |
+| Partidos analizados | 21 | 10 | 21 | 10 |
+| Forma (últimos 5) | EVVVV | EVVDD | DEDVD | DVVED |
+| Balance | 8V 3E 10D | 4V 1E 5D | 5V 6E 10D | 3V 3E 4D |
+| Goles a favor / partido | 1,43 | 1,40 | 1,57 | 1,80 |
+| Goles en contra / partido | 1,62 | 1,50 | 1,62 | 1,70 |
+| Goles a favor 1ª parte | 0,62 | 0,80 | 0,52 | 0,50 |
+| Goles a favor 2ª parte | 0,81 | 0,60 | 1,05 | 1,30 |
+| Goles en contra 1ª parte | 0,81 | 0,90 | 0,67 | 0,70 |
+| Goles en contra 2ª parte | 0,81 | 0,60 | 0,95 | 1,00 |
+| Más de 1,5 goles | 71% | 60% | 86% | 100% |
+| Más de 2,5 goles | 62% | 50% | 67% | 70% |
+| Más de 3,5 goles | 43% | 50% | 43% | 40% |
+| Ambos marcan | 62% | 60% | 71% | 80% |
+| Portería a cero | 24% | 30% | 14% | 10% |
+| Se queda sin marcar | 19% | 10% | 19% | 10% |
 | xG a favor | 1,75 | 2,09 | 1,27 | 0,93 |
 | xG en contra | 1,35 | 1,08 | 1,35 | 1,43 |
-| Tiros / partido | 15,3 | 20,7 | 11,6 | 9,2 |
-| Tiros a puerta / partido | 5,6 | 7,7 | 3,7 | 3,6 |
-| Tiros recibidos | 11,2 | 8,9 | 14,7 | 14,6 |
-| Tiros a puerta recibidos | 4,0 | 3,3 | 4,8 | 5,1 |
+| Tiros / partido | 15,8 | 21,2 | 11,8 | 9,2 |
+| Tiros a puerta / partido | 5,7 | 7,7 | 3,8 | 3,6 |
+| Tiros recibidos | 11,1 | 8,9 | 15,3 | 14,6 |
+| Tiros a puerta recibidos | 3,9 | 3,2 | 5,1 | 5,1 |
 | Posesión media % | 58 | 60 | 47 | 47 |
-| Córners a favor | 4,7 | 6,1 | 3,8 | 2,6 |
-| Córners en contra | 4,4 | 3,7 | 5,3 | 4,8 |
-| Córners a favor 1ª parte | 1,9 | 2,6 | 1,0 | 0,8 |
-| Córners a favor 2ª parte | 2,7 | 3,6 | 2,8 | 1,8 |
-| Córners totales del partido | 9,1 | 9,8 | 9,1 | 7,3 |
-| Córners totales 1ª parte | 3,9 | 4,4 | 4,0 | 3,7 |
-| Córners totales 2ª parte | 5,1 | 5,3 | 5,1 | 3,7 |
-| Más de 8,5 córners | 53% | 78% | 63% | 44% |
-| Más de 9,5 córners | 37% | 44% | 53% | 44% |
-| Más de 10,5 córners | 32% | 33% | 32% | 11% |
-| Faltas cometidas | 16,3 | 15,3 | 12,4 | 12,6 |
-| Faltas recibidas | 11,3 | 11,0 | 14,2 | 14,5 |
-| Amarillas propias | 2,9 | 2,0 | 3,1 | 2,8 |
-| Amarillas del rival | 2,2 | 2,4 | 2,5 | 2,2 |
-| Rojas / partido | 0,21 | 0,11 | 0,00 | 0,00 |
+| Córners a favor | 5,0 | 6,5 | 4,0 | 2,6 |
+| Córners en contra | 4,3 | 3,7 | 5,4 | 4,8 |
+| Córners a favor 1ª parte | 2,0 | 2,6 | 1,1 | 0,8 |
+| Córners a favor 2ª parte | 2,9 | 3,7 | 2,9 | 1,8 |
+| Córners totales del partido | 9,3 | 10,2 | 9,4 | 7,3 |
+| Córners totales 1ª parte | 4,0 | 4,5 | 3,9 | 3,7 |
+| Córners totales 2ª parte | 5,2 | 5,4 | 5,3 | 3,7 |
+| Más de 8,5 córners | 55% | 80% | 65% | 44% |
+| Más de 9,5 córners | 40% | 50% | 55% | 44% |
+| Más de 10,5 córners | 35% | 40% | 35% | 11% |
+| Faltas cometidas | 16,3 | 15,4 | 12,8 | 12,6 |
+| Faltas recibidas | 11,7 | 11,7 | 14,5 | 14,5 |
+| Amarillas propias | 3,0 | 2,2 | 3,0 | 2,8 |
+| Amarillas del rival | 2,4 | 2,7 | 2,7 | 2,2 |
+| Rojas / partido | 0,20 | 0,10 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Andorra | Recibe FC Andorra | Tarjetas FC Andorra | Goles Cadiz | Recibe Cadiz | Tarjetas Cadiz |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 7 | 4 | 3 | 2 | 5 |
+| 1-15' | 5 | 7 | 4 | 4 | 2 | 5 |
 | 16-30' | 3 | 3 | 10 | 5 | 4 | 7 |
-| 31-45' | 5 | 7 | 12 | 2 | 8 | 8 |
-| 46-60' | 6 | 4 | 10 | 6 | 7 | 5 |
-| 61-75' | 5 | 3 | 10 | 5 | 6 | 9 |
-| 76-90' | 6 | 9 | 17 | 10 | 3 | 28 |
+| 31-45' | 5 | 7 | 13 | 2 | 8 | 9 |
+| 46-60' | 6 | 5 | 10 | 6 | 7 | 6 |
+| 61-75' | 5 | 3 | 11 | 5 | 6 | 9 |
+| 76-90' | 6 | 9 | 19 | 11 | 7 | 29 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,67 +119,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Andorra
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Copa del Rey | FC Andorra 1-1 Tenerife | casa | 10-4 | 26 (8) - 9 (2) | 4-5 |
 | 2026-12-14 | Segunda División | Eldense 1-2 FC Andorra | fuera | 2-14 | 6 (2) - 26 (7) | 4-1 |
 | 2026-12-09 | Segunda División | FC Andorra 1-0 Mallorca | casa | 5-4 | 20 (7) - 5 (0) | 2-3 |
 | 2026-12-05 | Segunda División | FC Andorra 1-0 Oviedo | casa | 7-8 | 18 (8) - 9 (2) | 1-4 |
 | 2026-12-01 | Copa del Rey | Ponferradina 1-2 FC Andorra | fuera | –-– | – (–) - – (–) | 4-2 |
 | 2026-11-28 | Segunda División | Las Palmas 4-1 FC Andorra | fuera | 5-3 | 10 (3) - 13 (7) | 1-2 |
-| 2026-11-20 | Segunda División | FC Andorra 1-3 Leganes | casa | 7-1 | 23 (8) - 10 (7) | 4-3 |
 
 ## Jugadores de FC Andorra
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T. Carrique | M | 18 | 1594 | 2 | 1 | 19 | 1,1 | 10 | 0,6 | 18 | 16 | 0,9 | 2 | 0 |
+| Thomas Carrique | D | 19 | 1631 | 2 | 1 | 21 | 1,1 | 11 | 0,6 | 18 | 16 | 0,8 | 2 | 0 |
+| Marc Domenech | M | 18 | 1330 | 1 | 0 | 12 | 0,7 | 1 | 0,1 | 29 | 20 | 1,1 | 9 | 0 |
 | Marc Bombardó | D | 15 | 1316 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 16 | 7 | 0,5 | 1 | 0 |
-| Marc Domènech | M | 17 | 1288 | 1 | 0 | 9 | 0,5 | 1 | 0,1 | 29 | 20 | 1,2 | 9 | 0 |
+| Efe Akman | D | 18 | 1255 | 0 | 1 | 11 | 0,6 | 5 | 0,3 | 33 | 24 | 1,3 | 7 | 0 |
 | Moró Sidibe | M | 16 | 1231 | 3 | 4 | 22 | 1,4 | 10 | 0,6 | 27 | 6 | 0,4 | 3 | 0 |
-| E. Akman | M | 17 | 1135 | 0 | 1 | 11 | 0,6 | 5 | 0,3 | 29 | 19 | 1,1 | 7 | 0 |
+| Diego Alende | D | 15 | 1098 | 0 | 0 | 8 | 0,5 | 2 | 0,1 | 23 | 8 | 0,5 | 7 | 1 |
 | Pau López | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
-| Diego Alende | D | 14 | 978 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 23 | 7 | 0,5 | 7 | 1 |
 | Hugo López | M | 15 | 892 | 6 | 1 | 24 | 1,6 | 12 | 0,8 | 15 | 8 | 0,5 | 0 | 0 |
+| Sergio Molina | M | 15 | 860 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 11 | 10 | 0,7 | 3 | 0 |
 | L. de León | F | 14 | 842 | 3 | 2 | 18 | 1,3 | 6 | 0,4 | 18 | 22 | 1,6 | 1 | 1 |
-| Sergio Molina | M | 14 | 760 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 9 | 9 | 0,6 | 2 | 0 |
+| Lautaro Spatz | D | 11 | 797 | 0 | 1 | 5 | 0,5 | 5 | 0,5 | 18 | 8 | 0,7 | 4 | 0 |
 | Hugo Solozábal | M | 12 | 730 | 0 | 1 | 14 | 1,2 | 5 | 0,4 | 14 | 18 | 1,5 | 3 | 1 |
-| L. Spatz | D | 10 | 677 | 0 | 1 | 5 | 0,5 | 5 | 0,5 | 15 | 5 | 0,5 | 3 | 0 |
+| Jordi Cano | F | 12 | 726 | 5 | 3 | 18 | 1,5 | 8 | 0,7 | 6 | 5 | 0,4 | 1 | 0 |
 | Martí Vilà | D | 9 | 673 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 15 | 3 | 0,3 | 2 | 0 |
-| Jordi Cano | M | 11 | 657 | 5 | 2 | 17 | 1,5 | 7 | 0,6 | 6 | 5 | 0,5 | 1 | 0 |
+| Randy Schneider | M | 13 | 592 | 0 | 0 | 16 | 1,2 | 7 | 0,5 | 9 | 9 | 0,7 | 2 | 0 |
 | Jesús Owono | G | 6 | 547 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,5 | 0 | 1 |
-| R. Schneider | M | 12 | 514 | 0 | 0 | 14 | 1,2 | 7 | 0,6 | 7 | 8 | 0,7 | 1 | 0 |
-| D. Diaz | M | 11 | 480 | 0 | 0 | 9 | 0,8 | 4 | 0,4 | 4 | 3 | 0,3 | 1 | 0 |
+| Diego Díaz | M | 12 | 521 | 0 | 0 | 10 | 0,8 | 4 | 0,3 | 4 | 4 | 0,3 | 1 | 0 |
+| Nacho Quintana | F | 15 | 518 | 2 | 1 | 13 | 0,9 | 5 | 0,3 | 8 | 16 | 1,1 | 1 | 0 |
 | Juan Serrano | D | 8 | 428 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 8 | 5 | 0,6 | 1 | 0 |
-| Nacho Quintana | M | 14 | 398 | 2 | 1 | 11 | 0,8 | 5 | 0,4 | 7 | 12 | 0,9 | 1 | 0 |
-| Gael Alonso | D | 4 | 354 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 4 | 4 | 1,0 | 1 | 0 |
+| Andoni López | D | 8 | 397 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 5 | 0 | 0,0 | 1 | 0 |
 
 ## Últimos partidos de Cadiz
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Copa del Rey | Cadiz 2-4 Sporting Gijon | casa | 8-7 | 15 (5) - 26 (10) | 2-6 |
 | 2026-12-12 | Segunda División | Cadiz 2-2 Sabadell | casa | 5-6 | 13 (5) - 15 (2) | 1-1 |
 | 2026-12-07 | Segunda División | Burgos 4-3 Cadiz | fuera | 3-7 | 13 (5) - 19 (7) | 3-2 |
 | 2026-12-02 | Copa del Rey | AD Ceuta FC 1-2 Cadiz | fuera | –-– | – (–) - – (–) | 5-6 |
 | 2026-11-29 | Segunda División | Cadiz 1-3 Cordoba | casa | 2-7 | 16 (2) - 19 (9) | 3-4 |
 | 2026-11-21 | Segunda División | Real Sociedad II 0-3 Cadiz | fuera | 1-7 | 10 (5) - 10 (1) | 2-3 |
-| 2026-11-15 | Segunda División | Eibar 1-1 Cadiz | fuera | 2-4 | 8 (5) - 18 (9) | 2-1 |
 
 ## Jugadores de Cadiz
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Antonio Cordero | M | 18 | 1382 | 7 | 5 | 35 | 1,9 | 15 | 0,8 | 16 | 20 | 1,1 | 2 | 0 |
+| Antonio Cordero | F | 19 | 1438 | 8 | 5 | 39 | 2,1 | 19 | 1,0 | 16 | 22 | 1,2 | 2 | 0 |
+| Ibon Sánchez | M | 18 | 1223 | 3 | 3 | 11 | 0,6 | 4 | 0,2 | 11 | 7 | 0,4 | 2 | 0 |
 | Javi Castro | D | 14 | 1215 | 1 | 0 | 5 | 0,4 | 3 | 0,2 | 11 | 21 | 1,5 | 4 | 0 |
-| Ibon Sánchez | M | 17 | 1103 | 3 | 2 | 11 | 0,6 | 4 | 0,2 | 11 | 6 | 0,4 | 2 | 0 |
+| Dilan Zárate | M | 15 | 1038 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 10 | 9 | 0,6 | 4 | 0 |
 | Sergio Arribas | D | 13 | 1007 | 0 | 0 | 8 | 0,6 | 3 | 0,2 | 17 | 5 | 0,4 | 5 | 0 |
 | Urko Izeta | F | 17 | 999 | 4 | 1 | 20 | 1,2 | 9 | 0,5 | 8 | 11 | 0,6 | 1 | 0 |
-| D. A. Zarate Hidalgo | M | 14 | 994 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 10 | 9 | 0,6 | 4 | 0 |
-| Borja Vazquez | D | 18 | 951 | 4 | 2 | 26 | 1,4 | 7 | 0,4 | 34 | 30 | 1,7 | 4 | 0 |
-| Damián Rodríguez | M | 14 | 873 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 14 | 14 | 1,0 | 5 | 0 |
-| Álvaro García | F | 12 | 820 | 2 | 1 | 21 | 1,8 | 9 | 0,8 | 13 | 22 | 1,8 | 5 | 0 |
+| Borja Vázquez | F | 19 | 970 | 4 | 2 | 26 | 1,4 | 7 | 0,4 | 35 | 31 | 1,6 | 4 | 1 |
+| Damián Rodríguez | M | 15 | 937 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 16 | 15 | 1,0 | 6 | 0 |
+| Jokin Ezkieta | G | 10 | 930 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Alvaro Garcia-Pascual | F | 13 | 896 | 3 | 1 | 24 | 1,8 | 10 | 0,8 | 16 | 24 | 1,8 | 6 | 0 |
 | David Gil | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,3 | 0 | 0 |
-| Jokin Ezkieta | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Jandro Orellana | M | 11 | 735 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 3 | 0,3 | 2 | 0 |
 | N. Ukwuije | D | 9 | 716 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 8 | 2 | 0,2 | 1 | 0 |
-| J. Diaz Peregrina | D | 10 | 684 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 6 | 9 | 0,9 | 2 | 0 |
-| Jandro Orellana | M | 10 | 659 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 1 | 0,1 | 2 | 0 |
-| Manu Fernández | D | 7 | 612 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
-| V. Kopotun | F | 14 | 599 | 2 | 1 | 14 | 1,0 | 9 | 0,6 | 15 | 12 | 0,9 | 1 | 0 |
-| M. Doué | M | 9 | 587 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 16 | 1,8 | 3 | 0 |
-| B. Kovačević | D | 10 | 544 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 1 | 0,1 | 2 | 0 |
-| M. Rivera | D | 6 | 491 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 5 | 5 | 0,8 | 3 | 0 |
-| G. Gocholeishvili | D | 9 | 481 | 0 | 0 | 5 | 0,6 | 2 | 0,2 | 4 | 11 | 1,2 | 1 | 0 |
+| Juan Díaz | D | 11 | 714 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 7 | 9 | 0,8 | 2 | 0 |
+| Manu Fernández | D | 8 | 702 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
+| Bojan Kovačević | D | 11 | 664 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 7 | 1 | 0,1 | 2 | 0 |
+| Marc-Olivier Doué | M | 10 | 654 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 8 | 16 | 1,6 | 3 | 0 |
+| Vladyslav Kopotun | F | 15 | 643 | 2 | 1 | 14 | 0,9 | 9 | 0,6 | 17 | 13 | 0,9 | 1 | 0 |
+| Manuel Rivera | D | 7 | 611 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 7 | 7 | 1,0 | 3 | 0 |
+| Giorgi Gocholeishvili | D | 10 | 601 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 4 | 12 | 1,2 | 1 | 0 |

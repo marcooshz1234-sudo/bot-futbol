@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17 20:13",
+ "generado": "2026-12-17 23:04",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,239 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-12-17": {
-   "picks": [
-    {
-     "partido_id": 1636390,
-     "fecha": "2026-12-17T21:00",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "SC Braga",
-     "visitante": "Egnatia Rrogozhinë",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 8.5",
-     "tipo": "corners",
-     "texto": "Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë",
-     "cuota": 1.67,
-     "frecuencia": 0.765,
-     "ventaja": 0.166,
-     "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-     "valor_mercado": 0.057,
-     "movimiento": -0.035,
-     "cuota_inicial": 1.73,
-     "arbitro": "Martin Matosa",
-     "arbitro_tarjetas": 6.5,
-     "prob_aprendida": 0.617
-    },
-    {
-     "partido_id": 1636427,
-     "fecha": "2026-12-17T21:00",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "Inter Club d'Escaldes",
-     "visitante": "Aarhus",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.62,
-     "frecuencia": 0.75,
-     "ventaja": 0.133,
-     "detalle": "Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10",
-     "valor_mercado": -0.041,
-     "movimiento": 0.032,
-     "cuota_inicial": 1.57,
-     "arbitro": "Dominik Stary",
-     "arbitro_tarjetas": 2.0,
-     "prob_xg": 0.707,
-     "xg_esperado": 3.08,
-     "prob_aprendida": 0.658
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1636390,
-     "fecha": "2026-12-17T21:00",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "SC Braga",
-     "visitante": "Egnatia Rrogozhinë",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 8.5",
-     "tipo": "corners",
-     "texto": "Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë",
-     "cuota": 1.67,
-     "frecuencia": 0.765,
-     "ventaja": 0.166,
-     "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-     "valor_mercado": 0.057,
-     "movimiento": -0.035,
-     "cuota_inicial": 1.73,
-     "arbitro": "Martin Matosa",
-     "arbitro_tarjetas": 6.5,
-     "prob_aprendida": 0.617
-    },
-    {
-     "partido_id": 1636427,
-     "fecha": "2026-12-17T21:00",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "Inter Club d'Escaldes",
-     "visitante": "Aarhus",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.62,
-     "frecuencia": 0.75,
-     "ventaja": 0.133,
-     "detalle": "Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10",
-     "valor_mercado": -0.041,
-     "movimiento": 0.032,
-     "cuota_inicial": 1.57,
-     "arbitro": "Dominik Stary",
-     "arbitro_tarjetas": 2.0,
-     "prob_xg": 0.707,
-     "xg_esperado": 3.08,
-     "prob_aprendida": 0.658
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "tema": {
-     "picks": [
-      {
-       "partido_id": 1636436,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "Kauno Žalgiris",
-       "visitante": "SC Freiburg",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Kauno Žalgiris marca",
-       "cuota": 2.5,
-       "frecuencia": 0.65,
-       "ventaja": 0.25,
-       "detalle": "Kauno Žalgiris 6/10 · SC Freiburg (en contra) 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.309,
-       "cuota_inicial": 1.91,
-       "arbitro": "Urs Schnyder",
-       "arbitro_tarjetas": 3.8,
-       "prob_xg": 0.661,
-       "xg_esperado": 3.11,
-       "prob_aprendida": 0.633
-      },
-      {
-       "partido_id": 1636427,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "Inter Club d'Escaldes",
-       "visitante": "Aarhus",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Inter Club d'Escaldes marca",
-       "cuota": 1.62,
-       "frecuencia": 0.75,
-       "ventaja": 0.133,
-       "detalle": "Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10",
-       "valor_mercado": -0.041,
-       "movimiento": 0.032,
-       "cuota_inicial": 1.57,
-       "arbitro": "Dominik Stary",
-       "arbitro_tarjetas": 2.0,
-       "prob_xg": 0.707,
-       "xg_esperado": 3.08,
-       "prob_aprendida": 0.658
-      }
-     ],
-     "cuota": 4.05,
-     "titulo": "🏠 JUEVES DE LOS DE CASA",
-     "tema": "casa"
-    },
-    "liga": {
-     "picks": [
-      {
-       "partido_id": 1636384,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "Atalanta",
-       "visitante": "Mjallby AIF",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
-       "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Atalanta–Mjallby AIF",
-       "cuota": 1.91,
-       "frecuencia": 0.706,
-       "ventaja": 0.182,
-       "detalle": "Atalanta 7/10 · Mjallby AIF 5/7",
-       "valor_mercado": 0.248,
-       "arbitro": "Manfredas Lukjancukas",
-       "arbitro_tarjetas": 3.9,
-       "prob_aprendida": 0.613
-      },
-      {
-       "partido_id": 1636390,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "SC Braga",
-       "visitante": "Egnatia Rrogozhinë",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 8.5",
-       "tipo": "corners",
-       "texto": "Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë",
-       "cuota": 1.67,
-       "frecuencia": 0.765,
-       "ventaja": 0.166,
-       "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-       "valor_mercado": 0.057,
-       "movimiento": -0.035,
-       "cuota_inicial": 1.73,
-       "arbitro": "Martin Matosa",
-       "arbitro_tarjetas": 6.5,
-       "prob_aprendida": 0.617
-      },
-      {
-       "partido_id": 1636461,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "Pafos",
-       "visitante": "Heart Of Midlothian",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Pafos gana alguna de las dos partes",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Pafos 6/10 · Heart Of Midlothian 8/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.179,
-       "cuota_inicial": 1.62,
-       "arbitro": "Juan Martinez Munuera",
-       "arbitro_tarjetas": 4.0,
-       "prob_aprendida": 0.633
-      }
-     ],
-     "cuota": 6.09,
-     "titulo": "🟢 COMBI CONFERENCE",
-     "liga": "Conference"
-    }
-   },
-   "combis_partido": []
-  },
   "2026-12-18": {
    "picks": [
     {
@@ -268,7 +35,7 @@
       20
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.607
+     "prob_aprendida": 0.615
     },
     {
      "partido_id": 1550241,
@@ -294,7 +61,7 @@
       20
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.608
+     "prob_aprendida": 0.615
     }
    ],
    "mejores_por_partido": [
@@ -324,7 +91,7 @@
       20
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.607
+     "prob_aprendida": 0.615
     }
    ],
    "combis": {
@@ -362,7 +129,7 @@
         20
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.607
+       "prob_aprendida": 0.615
       },
       {
        "partido_id": 1550243,
@@ -388,7 +155,7 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.592
+       "prob_aprendida": 0.599
       },
       {
        "partido_id": 1576566,
@@ -458,7 +225,33 @@
       18
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.65
+     "prob_aprendida": 0.652
+    },
+    {
+     "partido_id": 1575259,
+     "fecha": "2026-12-19T15:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Bayer Leverkusen",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Total Corners (1st Half)",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+     "cuota": 1.75,
+     "frecuencia": 0.75,
+     "ventaja": 0.179,
+     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
+     "valor_mercado": 0.122,
+     "arbitro": "Daniel Siebert",
+     "arbitro_tarjetas": 3.9,
+     "posiciones": [
+      2,
+      6,
+      18
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.593
     },
     {
      "partido_id": 1563337,
@@ -489,33 +282,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.678
-    },
-    {
-     "partido_id": 1575259,
-     "fecha": "2026-12-19T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "Bayer Leverkusen",
-     "visitante": "Eintracht Frankfurt",
-     "mercado": "Total Corners (1st Half)",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
-     "cuota": 1.75,
-     "frecuencia": 0.75,
-     "ventaja": 0.179,
-     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
-     "valor_mercado": 0.122,
-     "arbitro": "Daniel Siebert",
-     "arbitro_tarjetas": 3.9,
-     "posiciones": [
-      2,
-      6,
-      18
-     ],
-     "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.585
+     "prob_aprendida": 0.677
     },
     {
      "partido_id": 1570077,
@@ -539,7 +306,7 @@
       22
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.51
+     "prob_aprendida": 0.512
     }
    ],
    "mejores_por_partido": [
@@ -583,7 +350,33 @@
       18
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.65
+     "prob_aprendida": 0.652
+    },
+    {
+     "partido_id": 1575259,
+     "fecha": "2026-12-19T15:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Bayer Leverkusen",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Total Corners (1st Half)",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+     "cuota": 1.75,
+     "frecuencia": 0.75,
+     "ventaja": 0.179,
+     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
+     "valor_mercado": 0.122,
+     "arbitro": "Daniel Siebert",
+     "arbitro_tarjetas": 3.9,
+     "posiciones": [
+      2,
+      6,
+      18
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.593
     },
     {
      "partido_id": 1563337,
@@ -614,33 +407,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.678
-    },
-    {
-     "partido_id": 1575259,
-     "fecha": "2026-12-19T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "Bayer Leverkusen",
-     "visitante": "Eintracht Frankfurt",
-     "mercado": "Total Corners (1st Half)",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
-     "cuota": 1.75,
-     "frecuencia": 0.75,
-     "ventaja": 0.179,
-     "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
-     "valor_mercado": 0.122,
-     "arbitro": "Daniel Siebert",
-     "arbitro_tarjetas": 3.9,
-     "posiciones": [
-      2,
-      6,
-      18
-     ],
-     "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.585
+     "prob_aprendida": 0.677
     },
     {
      "partido_id": 1570077,
@@ -664,7 +431,7 @@
       22
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.51
+     "prob_aprendida": 0.512
     }
    ],
    "combis": {
@@ -712,7 +479,33 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.65
+       "prob_aprendida": 0.652
+      },
+      {
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.75,
+       "frecuencia": 0.75,
+       "ventaja": 0.179,
+       "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
+       "valor_mercado": 0.122,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
+       "posiciones": [
+        2,
+        6,
+        18
+       ],
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.593
       },
       {
        "partido_id": 1563337,
@@ -743,33 +536,7 @@
         24
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.678
-      },
-      {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.75,
-       "frecuencia": 0.75,
-       "ventaja": 0.179,
-       "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
-       "valor_mercado": 0.122,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        2,
-        6,
-        18
-       ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.585
+       "prob_aprendida": 0.677
       },
       {
        "partido_id": 1570077,
@@ -793,7 +560,7 @@
         22
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.51
+       "prob_aprendida": 0.512
       }
      ],
      "cuota": 14.22
@@ -825,7 +592,7 @@
         24
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.543
+       "prob_aprendida": 0.547
       },
       {
        "partido_id": 1563336,
@@ -851,7 +618,7 @@
         24
        ],
        "contexto": "mejor_igualado_abajo",
-       "prob_aprendida": 0.505
+       "prob_aprendida": 0.502
       }
      ],
      "cuota": 4.58,
@@ -882,7 +649,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.611
+       "prob_aprendida": 0.618
       },
       {
        "partido_id": 1563343,
@@ -906,7 +673,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.632
+       "prob_aprendida": 0.638
       },
       {
        "partido_id": 1563335,
@@ -932,7 +699,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.64
+       "prob_aprendida": 0.639
       }
      ],
      "cuota": 6.0,
@@ -967,7 +734,7 @@
         18
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.588
+       "prob_aprendida": 0.596
       },
       {
        "partido_id": 1563337,
@@ -993,7 +760,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.601
+       "prob_aprendida": 0.608
       },
       {
        "partido_id": 1563335,
@@ -1017,7 +784,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.634
+       "prob_aprendida": 0.633
       }
      ],
      "cuota": 7.07
@@ -1046,7 +813,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.611
+       "prob_aprendida": 0.618
       },
       {
        "partido_id": 1575259,
@@ -1074,7 +841,7 @@
         18
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.588
+       "prob_aprendida": 0.596
       },
       {
        "partido_id": 1563343,
@@ -1098,7 +865,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.632
+       "prob_aprendida": 0.638
       },
       {
        "partido_id": 1575258,
@@ -1122,7 +889,33 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.65
+       "prob_aprendida": 0.652
+      },
+      {
+       "partido_id": 1563336,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Bristol City",
+       "visitante": "Cardiff",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bristol City–Cardiff",
+       "cuota": 1.83,
+       "frecuencia": 0.75,
+       "ventaja": 0.204,
+       "detalle": "Bristol City 8/10 · Cardiff 7/10",
+       "valor_mercado": -0.005,
+       "movimiento": -0.037,
+       "cuota_inicial": 1.9,
+       "posiciones": [
+        20,
+        16,
+        24
+       ],
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.637
       },
       {
        "partido_id": 1575261,
@@ -1153,32 +946,6 @@
        "prob_aprendida": 0.649
       },
       {
-       "partido_id": 1563336,
-       "fecha": "2026-12-19T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Bristol City",
-       "visitante": "Cardiff",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Bristol City–Cardiff",
-       "cuota": 1.83,
-       "frecuencia": 0.75,
-       "ventaja": 0.204,
-       "detalle": "Bristol City 8/10 · Cardiff 7/10",
-       "valor_mercado": -0.005,
-       "movimiento": -0.037,
-       "cuota_inicial": 1.9,
-       "posiciones": [
-        20,
-        16,
-        24
-       ],
-       "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.631
-      },
-      {
        "partido_id": 1563335,
        "fecha": "2026-12-19T13:30",
        "competicion": "Championship",
@@ -1202,7 +969,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.64
+       "prob_aprendida": 0.639
       },
       {
        "partido_id": 1557518,
@@ -1254,7 +1021,7 @@
         22
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.51
+       "prob_aprendida": 0.512
       },
       {
        "partido_id": 1575264,
@@ -1279,7 +1046,7 @@
         18
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.576
+       "prob_aprendida": 0.573
       },
       {
        "partido_id": 1557523,
@@ -1304,7 +1071,7 @@
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.506
+       "prob_aprendida": 0.508
       }
      ],
      "cuota": 558.75
@@ -1315,30 +1082,6 @@
   "2026-12-20": {
    "picks": [
     {
-     "partido_id": 1570079,
-     "fecha": "2026-12-20T16:15",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Tenerife",
-     "visitante": "Oviedo",
-     "mercado": "Home Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Tenerife hace más de 4,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.765,
-     "ventaja": 0.166,
-     "detalle": "Tenerife 6/8 · Oviedo (en contra) 7/9",
-     "valor_mercado": 0.037,
-     "posiciones": [
-      13,
-      11,
-      22
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.662
-    },
-    {
      "partido_id": 1552261,
      "fecha": "2026-12-20T14:30",
      "competicion": "Eredivisie",
@@ -1362,51 +1105,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.639
-    },
-    {
-     "partido_id": 1550239,
-     "fecha": "2026-12-20T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Atalanta",
-     "visitante": "Napoli",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Atalanta 7/10 · Napoli 9/10",
-     "valor_mercado": 0.088,
-     "movimiento": -0.028,
-     "cuota_inicial": 1.78,
-     "posiciones": [
-      9,
-      10,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.6
-    },
-    {
-     "partido_id": 1608416,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Giana Erminio",
-     "visitante": "Arzignano Valchiampo",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Giana Erminio marca",
-     "cuota": 1.57,
-     "frecuencia": 0.75,
-     "ventaja": 0.113,
-     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
-     "valor_mercado": 0.054,
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.638
     },
     {
      "partido_id": 1570497,
@@ -1430,7 +1129,7 @@
       20
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.594
+     "prob_aprendida": 0.602
     },
     {
      "partido_id": 1550239,
@@ -1439,24 +1138,68 @@
      "liga_id": 135,
      "local": "Atalanta",
      "visitante": "Napoli",
-     "mercado": "Double Chance",
-     "opcion": "Home/Draw",
-     "tipo": "resultado",
-     "texto": "Atalanta o empate",
-     "cuota": 1.57,
-     "frecuencia": 0.85,
-     "ventaja": 0.213,
-     "detalle": "Atalanta 9/10 · Napoli 8/10",
-     "valor_mercado": -0.013,
-     "movimiento": -0.06,
-     "cuota_inicial": 1.67,
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Atalanta 7/10 · Napoli 9/10",
+     "valor_mercado": 0.068,
+     "movimiento": -0.028,
+     "cuota_inicial": 1.78,
      "posiciones": [
       9,
       10,
       20
      ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.651
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.607
+    },
+    {
+     "partido_id": 1608416,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Serie C",
+     "liga_id": 138,
+     "local": "Giana Erminio",
+     "visitante": "Arzignano Valchiampo",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Giana Erminio marca",
+     "cuota": 1.57,
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
+     "valor_mercado": 0.054,
+     "prob_aprendida": 0.641
+    },
+    {
+     "partido_id": 1570079,
+     "fecha": "2026-12-20T16:15",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Tenerife",
+     "visitante": "Oviedo",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Tenerife gana alguna de las dos partes",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Tenerife 7/10 · Oviedo 8/10",
+     "valor_mercado": 0.031,
+     "movimiento": 0.031,
+     "cuota_inicial": 1.62,
+     "posiciones": [
+      13,
+      11,
+      22
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.622
     },
     {
      "partido_id": 1557517,
@@ -1493,27 +1236,26 @@
      "liga_id": 140,
      "local": "Deportivo La Coruna",
      "visitante": "Real Madrid",
-     "mercado": "Away Player Shots",
-     "opcion": "Jude Bellingham - 2",
-     "cuota": 1.3,
-     "frecuencia": 0.9,
-     "ventaja": 0.131,
-     "tipo": "jugador",
-     "jugador": "Jude Bellingham",
-     "equipo": "Real Madrid",
-     "jugador_id": 129718,
-     "campo": "tiros",
-     "n": 2,
-     "texto": "Jude Bellingham: 2+ tiros",
-     "detalle": "Jude Bellingham 9/10",
-     "temporada": "15/20",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Deportivo La Coruna marca",
+     "cuota": 1.62,
+     "frecuencia": 0.75,
+     "ventaja": 0.133,
+     "detalle": "Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10",
+     "valor_mercado": 0.012,
+     "movimiento": 0.059,
+     "cuota_inicial": 1.53,
+     "prob_xg": 0.672,
+     "xg_esperado": 3.22,
      "posiciones": [
       11,
       2,
       20
      ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.65
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.626
     },
     {
      "partido_id": 1570071,
@@ -1541,35 +1283,11 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.571
+     "prob_aprendida": 0.572
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1570079,
-     "fecha": "2026-12-20T16:15",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Tenerife",
-     "visitante": "Oviedo",
-     "mercado": "Home Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Tenerife hace más de 4,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.765,
-     "ventaja": 0.166,
-     "detalle": "Tenerife 6/8 · Oviedo (en contra) 7/9",
-     "valor_mercado": 0.037,
-     "posiciones": [
-      13,
-      11,
-      22
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.662
-    },
-    {
      "partido_id": 1552261,
      "fecha": "2026-12-20T14:30",
      "competicion": "Eredivisie",
@@ -1593,51 +1311,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.639
-    },
-    {
-     "partido_id": 1550239,
-     "fecha": "2026-12-20T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Atalanta",
-     "visitante": "Napoli",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Atalanta 7/10 · Napoli 9/10",
-     "valor_mercado": 0.088,
-     "movimiento": -0.028,
-     "cuota_inicial": 1.78,
-     "posiciones": [
-      9,
-      10,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.6
-    },
-    {
-     "partido_id": 1608416,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Giana Erminio",
-     "visitante": "Arzignano Valchiampo",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Giana Erminio marca",
-     "cuota": 1.57,
-     "frecuencia": 0.75,
-     "ventaja": 0.113,
-     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
-     "valor_mercado": 0.054,
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.638
     },
     {
      "partido_id": 1570497,
@@ -1661,7 +1335,77 @@
       20
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.594
+     "prob_aprendida": 0.602
+    },
+    {
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Atalanta 7/10 · Napoli 9/10",
+     "valor_mercado": 0.068,
+     "movimiento": -0.028,
+     "cuota_inicial": 1.78,
+     "posiciones": [
+      9,
+      10,
+      20
+     ],
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.607
+    },
+    {
+     "partido_id": 1608416,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Serie C",
+     "liga_id": 138,
+     "local": "Giana Erminio",
+     "visitante": "Arzignano Valchiampo",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Giana Erminio marca",
+     "cuota": 1.57,
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
+     "valor_mercado": 0.054,
+     "prob_aprendida": 0.641
+    },
+    {
+     "partido_id": 1570079,
+     "fecha": "2026-12-20T16:15",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Tenerife",
+     "visitante": "Oviedo",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Tenerife gana alguna de las dos partes",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Tenerife 7/10 · Oviedo 8/10",
+     "valor_mercado": 0.031,
+     "movimiento": 0.031,
+     "cuota_inicial": 1.62,
+     "posiciones": [
+      13,
+      11,
+      22
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.622
     },
     {
      "partido_id": 1557517,
@@ -1717,7 +1461,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.571
+     "prob_aprendida": 0.572
     }
    ],
    "combis": {
@@ -1725,30 +1469,6 @@
     "cuota_3": null,
     "loca": {
      "picks": [
-      {
-       "partido_id": 1570079,
-       "fecha": "2026-12-20T16:15",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Tenerife",
-       "visitante": "Oviedo",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Tenerife hace más de 4,5 córners",
-       "cuota": 1.67,
-       "frecuencia": 0.765,
-       "ventaja": 0.166,
-       "detalle": "Tenerife 6/8 · Oviedo (en contra) 7/9",
-       "valor_mercado": 0.037,
-       "posiciones": [
-        13,
-        11,
-        22
-       ],
-       "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.662
-      },
       {
        "partido_id": 1552261,
        "fecha": "2026-12-20T14:30",
@@ -1773,7 +1493,31 @@
         18
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.638
+      },
+      {
+       "partido_id": 1570497,
+       "fecha": "2026-12-20T21:00",
+       "competicion": "LaLiga",
+       "liga_id": 140,
+       "local": "Deportivo La Coruna",
+       "visitante": "Real Madrid",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
+       "cuota": 1.73,
+       "frecuencia": 0.789,
+       "ventaja": 0.211,
+       "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
+       "valor_mercado": 0.123,
+       "posiciones": [
+        11,
+        2,
+        20
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.602
       },
       {
        "partido_id": 1550239,
@@ -1790,7 +1534,7 @@
        "frecuencia": 0.8,
        "ventaja": 0.222,
        "detalle": "Atalanta 7/10 · Napoli 9/10",
-       "valor_mercado": 0.088,
+       "valor_mercado": 0.068,
        "movimiento": -0.028,
        "cuota_inicial": 1.78,
        "posiciones": [
@@ -1799,7 +1543,7 @@
         20
        ],
        "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.6
+       "prob_aprendida": 0.607
       },
       {
        "partido_id": 1608416,
@@ -1817,7 +1561,172 @@
        "ventaja": 0.113,
        "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
        "valor_mercado": 0.054,
-       "prob_aprendida": 0.646
+       "prob_aprendida": 0.641
+      },
+      {
+       "partido_id": 1570079,
+       "fecha": "2026-12-20T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Tenerife",
+       "visitante": "Oviedo",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Tenerife gana alguna de las dos partes",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Tenerife 7/10 · Oviedo 8/10",
+       "valor_mercado": 0.031,
+       "movimiento": 0.031,
+       "cuota_inicial": 1.62,
+       "posiciones": [
+        13,
+        11,
+        22
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.622
+      }
+     ],
+     "cuota": 13.58
+    },
+    "doble": null
+   },
+   "estilos": {
+    "liga": {
+     "picks": [
+      {
+       "partido_id": 1570079,
+       "fecha": "2026-12-20T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Tenerife",
+       "visitante": "Oviedo",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4",
+       "tipo": "corners",
+       "texto": "Más de 4 córners en la 1ª parte en Tenerife–Oviedo",
+       "cuota": 2.05,
+       "frecuencia": 0.706,
+       "ventaja": 0.218,
+       "detalle": "Tenerife 5/8 · Oviedo 7/9",
+       "valor_mercado": 0.206,
+       "posiciones": [
+        13,
+        11,
+        22
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.623
+      },
+      {
+       "partido_id": 1570069,
+       "fecha": "2026-12-20T14:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Albacete",
+       "visitante": "Mallorca",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en Albacete–Mallorca",
+       "cuota": 1.78,
+       "frecuencia": 0.688,
+       "ventaja": 0.126,
+       "detalle": "Albacete 6/8 · Mallorca 5/8",
+       "valor_mercado": 0.072,
+       "posiciones": [
+        18,
+        5,
+        22
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.611
+      },
+      {
+       "partido_id": 1570071,
+       "fecha": "2026-12-20T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "FC Andorra",
+       "visitante": "Cadiz",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en FC Andorra–Cadiz",
+       "cuota": 1.8,
+       "frecuencia": 0.8,
+       "ventaja": 0.244,
+       "detalle": "FC Andorra 7/10 · Cadiz 9/10",
+       "valor_mercado": 0.029,
+       "movimiento": 0.078,
+       "cuota_inicial": 1.67,
+       "prob_xg": 0.556,
+       "xg_esperado": 2.74,
+       "posiciones": [
+        16,
+        21,
+        22
+       ],
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.572
+      }
+     ],
+     "cuota": 6.57,
+     "titulo": "🇪🇸 COMBI SEGUNDA",
+     "liga": "Segunda"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1570079,
+       "fecha": "2026-12-20T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Tenerife",
+       "visitante": "Oviedo",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en Tenerife–Oviedo",
+       "cuota": 2.08,
+       "frecuencia": 0.706,
+       "ventaja": 0.225,
+       "detalle": "Tenerife 5/8 · Oviedo 7/9",
+       "valor_mercado": 0.101,
+       "posiciones": [
+        13,
+        11,
+        22
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.609
+      },
+      {
+       "partido_id": 1550239,
+       "fecha": "2026-12-20T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Atalanta",
+       "visitante": "Napoli",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4",
+       "tipo": "corners",
+       "texto": "Más de 4 córners en la 1ª parte en Atalanta–Napoli",
+       "cuota": 1.91,
+       "frecuencia": 0.7,
+       "ventaja": 0.176,
+       "detalle": "Atalanta 7/10 · Napoli 7/10",
+       "valor_mercado": 0.144,
+       "posiciones": [
+        9,
+        10,
+        20
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.614
       },
       {
        "partido_id": 1557517,
@@ -1848,176 +1757,7 @@
        "prob_aprendida": 0.613
       }
      ],
-     "cuota": 13.34
-    },
-    "doble": null
-   },
-   "estilos": {
-    "liga": {
-     "picks": [
-      {
-       "partido_id": 1570069,
-       "fecha": "2026-12-20T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Albacete",
-       "visitante": "Mallorca",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Albacete–Mallorca",
-       "cuota": 1.78,
-       "frecuencia": 0.688,
-       "ventaja": 0.126,
-       "detalle": "Albacete 6/8 · Mallorca 5/8",
-       "valor_mercado": 0.072,
-       "posiciones": [
-        18,
-        5,
-        22
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.605
-      },
-      {
-       "partido_id": 1570079,
-       "fecha": "2026-12-20T16:15",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Tenerife",
-       "visitante": "Oviedo",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Tenerife gana alguna de las dos partes",
-       "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "Tenerife 6/10 · Oviedo 8/10",
-       "valor_mercado": 0.031,
-       "movimiento": 0.031,
-       "cuota_inicial": 1.62,
-       "posiciones": [
-        13,
-        11,
-        22
-       ],
-       "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.616
-      },
-      {
-       "partido_id": 1570071,
-       "fecha": "2026-12-20T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "FC Andorra",
-       "visitante": "Cadiz",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en FC Andorra–Cadiz",
-       "cuota": 1.8,
-       "frecuencia": 0.8,
-       "ventaja": 0.244,
-       "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-       "valor_mercado": 0.029,
-       "movimiento": 0.078,
-       "cuota_inicial": 1.67,
-       "prob_xg": 0.556,
-       "xg_esperado": 2.74,
-       "posiciones": [
-        16,
-        21,
-        22
-       ],
-       "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.571
-      }
-     ],
-     "cuota": 5.35,
-     "titulo": "🇪🇸 COMBI SEGUNDA",
-     "liga": "Segunda"
-    },
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1550239,
-       "fecha": "2026-12-20T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Atalanta",
-       "visitante": "Napoli",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
-       "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Atalanta–Napoli",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Atalanta 7/10 · Napoli 7/10",
-       "valor_mercado": 0.117,
-       "posiciones": [
-        9,
-        10,
-        20
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.606
-      },
-      {
-       "partido_id": 1570497,
-       "fecha": "2026-12-20T21:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Deportivo La Coruna",
-       "visitante": "Real Madrid",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
-       "cuota": 1.73,
-       "frecuencia": 0.789,
-       "ventaja": 0.211,
-       "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
-       "valor_mercado": 0.123,
-       "posiciones": [
-        11,
-        2,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.594
-      },
-      {
-       "partido_id": 1570079,
-       "fecha": "2026-12-20T16:15",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Tenerife",
-       "visitante": "Oviedo",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Tenerife–Oviedo",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Tenerife 6/10 · Oviedo 8/10",
-       "valor_mercado": -0.01,
-       "movimiento": -0.045,
-       "cuota_inicial": 2.0,
-       "prob_xg": 0.529,
-       "xg_esperado": 2.62,
-       "posiciones": [
-        13,
-        11,
-        22
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.584
-      }
-     ],
-     "cuota": 6.31
+     "cuota": 6.75
     }
    },
    "combis_partido": []

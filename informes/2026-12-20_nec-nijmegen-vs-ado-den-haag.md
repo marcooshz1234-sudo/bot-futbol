@@ -1,7 +1,7 @@
 # NEC Nijmegen – ADO Den Haag
 **Eredivisie** · Regular Season - 17 · 20/12/2026 12:15 (hora España) · Goffertstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 20:09_
@@ -62,26 +62,26 @@ _Actualizadas: 17/12 20:09_
 ## Estadísticas de equipo
 | | NEC Nijmegen (total) | NEC Nijmegen en casa | ADO Den Haag (total) | ADO Den Haag fuera |
 |---|---|---|---|---|
-| Partidos analizados | 26 | 13 | 16 | 9 |
-| Forma (últimos 5) | VVVDV | DVDVE | EDDVD | EDDEE |
-| Balance | 10V 7E 9D | 3V 5E 5D | 2V 5E 9D | 0V 4E 5D |
-| Goles a favor / partido | 1,62 | 1,54 | 1,25 | 0,67 |
-| Goles en contra / partido | 1,73 | 1,85 | 2,06 | 1,78 |
-| Goles a favor 1ª parte | 0,65 | 0,31 | 0,31 | 0,33 |
-| Goles a favor 2ª parte | 0,96 | 1,23 | 0,94 | 0,33 |
-| Goles en contra 1ª parte | 1,08 | 1,23 | 1,12 | 0,89 |
-| Goles en contra 2ª parte | 0,65 | 0,62 | 0,94 | 0,89 |
+| Partidos analizados | 27 | 13 | 16 | 9 |
+| Forma (últimos 5) | VVVVD | DVDVE | EDDVD | EDDEE |
+| Balance | 11V 7E 9D | 3V 5E 5D | 2V 5E 9D | 0V 4E 5D |
+| Goles a favor / partido | 1,70 | 1,54 | 1,25 | 0,67 |
+| Goles en contra / partido | 1,78 | 1,85 | 2,06 | 1,78 |
+| Goles a favor 1ª parte | 0,67 | 0,31 | 0,31 | 0,33 |
+| Goles a favor 2ª parte | 1,04 | 1,23 | 0,94 | 0,33 |
+| Goles en contra 1ª parte | 1,11 | 1,23 | 1,12 | 0,89 |
+| Goles en contra 2ª parte | 0,67 | 0,62 | 0,94 | 0,89 |
 | Más de 1,5 goles | 85% | 92% | 88% | 78% |
-| Más de 2,5 goles | 73% | 77% | 62% | 44% |
-| Más de 3,5 goles | 54% | 62% | 50% | 33% |
-| Ambos marcan | 69% | 92% | 69% | 44% |
-| Portería a cero | 12% | 0% | 6% | 11% |
-| Se queda sin marcar | 23% | 8% | 31% | 56% |
+| Más de 2,5 goles | 74% | 77% | 62% | 44% |
+| Más de 3,5 goles | 56% | 62% | 50% | 33% |
+| Ambos marcan | 70% | 92% | 69% | 44% |
+| Portería a cero | 11% | 0% | 6% | 11% |
+| Se queda sin marcar | 22% | 8% | 31% | 56% |
 | xG a favor | 1,73 | 1,84 | 1,16 | 0,78 |
 | xG en contra | 1,64 | 1,59 | 1,85 | 1,85 |
-| Tiros / partido | 15,5 | 17,8 | 12,6 | 9,9 |
-| Tiros a puerta / partido | 5,2 | 5,8 | 3,9 | 2,4 |
-| Tiros recibidos | 11,5 | 10,9 | 16,6 | 20,1 |
+| Tiros / partido | 15,7 | 17,8 | 12,6 | 9,9 |
+| Tiros a puerta / partido | 5,3 | 5,8 | 3,9 | 2,4 |
+| Tiros recibidos | 11,6 | 10,9 | 16,6 | 20,1 |
 | Tiros a puerta recibidos | 4,6 | 4,0 | 6,3 | 6,5 |
 | Posesión media % | 56 | 60 | 48 | 42 |
 | Córners a favor | 5,1 | 5,8 | 3,9 | 3,1 |
@@ -91,24 +91,24 @@ _Actualizadas: 17/12 20:09_
 | Córners totales del partido | 8,4 | 8,8 | 9,4 | 10,8 |
 | Córners totales 1ª parte | 3,7 | 3,8 | 5,0 | 5,1 |
 | Córners totales 2ª parte | 4,7 | 4,9 | 4,4 | 5,6 |
-| Más de 8,5 córners | 38% | 38% | 53% | 62% |
-| Más de 9,5 córners | 31% | 31% | 47% | 62% |
-| Más de 10,5 córners | 31% | 31% | 33% | 50% |
-| Faltas cometidas | 12,2 | 11,1 | 13,1 | 10,9 |
-| Faltas recibidas | 12,6 | 12,8 | 10,4 | 9,0 |
-| Amarillas propias | 1,8 | 1,4 | 1,7 | 1,9 |
+| Más de 8,5 córners | 41% | 38% | 53% | 62% |
+| Más de 9,5 córners | 30% | 31% | 47% | 62% |
+| Más de 10,5 córners | 30% | 31% | 33% | 50% |
+| Faltas cometidas | 12,0 | 11,1 | 13,1 | 10,9 |
+| Faltas recibidas | 12,7 | 12,8 | 10,4 | 9,0 |
+| Amarillas propias | 1,7 | 1,4 | 1,7 | 1,9 |
 | Amarillas del rival | 1,8 | 2,1 | 1,5 | 1,2 |
-| Rojas / partido | 0,08 | 0,08 | 0,13 | 0,25 |
+| Rojas / partido | 0,07 | 0,08 | 0,13 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles NEC Nijmegen | Recibe NEC Nijmegen | Tarjetas NEC Nijmegen | Goles ADO Den Haag | Recibe ADO Den Haag | Tarjetas ADO Den Haag |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 7 | 4 | 2 | 5 | 1 |
-| 16-30' | 6 | 7 | 5 | 3 | 4 | 1 |
+| 1-15' | 5 | 8 | 4 | 2 | 5 | 1 |
+| 16-30' | 6 | 8 | 5 | 3 | 4 | 1 |
 | 31-45' | 7 | 14 | 9 | 0 | 9 | 5 |
-| 46-60' | 6 | 6 | 3 | 8 | 4 | 6 |
-| 61-75' | 8 | 8 | 8 | 3 | 9 | 6 |
-| 76-90' | 11 | 3 | 20 | 4 | 2 | 10 |
+| 46-60' | 7 | 6 | 3 | 8 | 4 | 6 |
+| 61-75' | 9 | 9 | 8 | 3 | 9 | 6 |
+| 76-90' | 12 | 3 | 20 | 4 | 2 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -127,36 +127,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de NEC Nijmegen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | KNVB Beker | Excelsior '31 3-4 NEC Nijmegen | fuera | 5-4 | 20 (10) - 14 (6) | –-– |
 | 2026-12-13 | Eredivisie | AZ Alkmaar 0-1 NEC Nijmegen | fuera | 9-4 | 15 (4) - 8 (4) | 4-2 |
 | 2026-12-10 | Europa League | Ararat-Armenia 2-3 NEC Nijmegen | fuera | 3-3 | 17 (7) - 8 (6) | 2-2 |
 | 2026-12-05 | Eredivisie | Sparta Rotterdam 0-3 NEC Nijmegen | fuera | 5-3 | 15 (7) - 5 (3) | 1-2 |
 | 2026-11-29 | Eredivisie | NEC Nijmegen 0-1 Twente | casa | 4-4 | 14 (3) - 12 (4) | 3-2 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | casa | 1-5 | 16 (4) - 21 (8) | 3-3 |
-| 2026-11-21 | Eredivisie | NEC Nijmegen 1-4 PSV Eindhoven | casa | 5-3 | 13 (8) - 16 (4) | 2-3 |
 
 ## Jugadores de NEC Nijmegen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Lebreton | M | 26 | 2125 | 3 | 1 | 42 | 1,6 | 10 | 0,4 | 38 | 56 | 2,2 | 8 | 0 |
+| Noé Lebreton | M | 27 | 2215 | 3 | 1 | 42 | 1,6 | 10 | 0,4 | 40 | 57 | 2,1 | 8 | 0 |
 | G. Crettaz | G | 23 | 1968 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,3 | 0 | 1 |
 | D. Nejašmić | D | 23 | 1952 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 12 | 21 | 0,9 | 0 | 0 |
 | B. Linssen | F | 24 | 1903 | 10 | 0 | 48 | 2,0 | 21 | 0,9 | 45 | 7 | 0,3 | 3 | 1 |
+| Clement Bischoff | M | 25 | 1843 | 8 | 3 | 38 | 1,5 | 17 | 0,7 | 13 | 41 | 1,6 | 6 | 0 |
 | T. Chery | M | 22 | 1838 | 7 | 4 | 54 | 2,5 | 25 | 1,1 | 8 | 11 | 0,5 | 0 | 0 |
-| Clement Bischoff | M | 24 | 1753 | 7 | 2 | 35 | 1,5 | 14 | 0,6 | 13 | 39 | 1,6 | 6 | 0 |
 | D. Tadić | F | 21 | 1698 | 2 | 5 | 19 | 0,9 | 9 | 0,4 | 12 | 14 | 0,7 | 1 | 0 |
+| Tobias Storm | D | 20 | 1490 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 22 | 11 | 0,6 | 3 | 0 |
 | Deveron Fonville | D | 19 | 1474 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 16 | 0,8 | 1 | 0 |
-| T. Storm | D | 19 | 1472 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 21 | 11 | 0,6 | 3 | 0 |
-| Jamiro Monteiro | M | 22 | 1150 | 1 | 1 | 17 | 0,8 | 9 | 0,4 | 25 | 15 | 0,7 | 3 | 0 |
-| A. Kaplan | D | 14 | 1056 | 0 | 1 | 13 | 0,9 | 3 | 0,2 | 15 | 26 | 1,9 | 3 | 0 |
-| Gabriel Brás | D | 12 | 760 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 9 | 7 | 0,6 | 1 | 0 |
-| Kevin Kers | F | 19 | 743 | 2 | 1 | 19 | 1,0 | 5 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
-| Adam Tahaui | M | 13 | 605 | 2 | 0 | 14 | 1,1 | 4 | 0,3 | 5 | 14 | 1,1 | 0 | 0 |
+| Jamiro Monteiro | M | 23 | 1240 | 1 | 1 | 18 | 0,8 | 9 | 0,4 | 25 | 16 | 0,7 | 3 | 0 |
+| Ahmetcan Kaplan | D | 15 | 1068 | 0 | 1 | 13 | 0,9 | 3 | 0,2 | 15 | 26 | 1,7 | 3 | 0 |
+| Gabriel Brás | D | 13 | 838 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 10 | 9 | 0,7 | 1 | 0 |
+| Kevin Kers | F | 20 | 815 | 3 | 1 | 20 | 1,0 | 6 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
+| Adam Tahaui | M | 14 | 695 | 2 | 1 | 18 | 1,3 | 5 | 0,4 | 5 | 15 | 1,1 | 0 | 0 |
+| Willum Thor Willumsson | F | 19 | 642 | 2 | 2 | 10 | 0,5 | 3 | 0,2 | 7 | 10 | 0,5 | 3 | 0 |
+| Mitchel Bakker | D | 9 | 599 | 0 | 1 | 4 | 0,4 | 2 | 0,2 | 6 | 1 | 0,1 | 2 | 0 |
+| Kaj Sierhuis | F | 17 | 591 | 3 | 1 | 28 | 1,6 | 11 | 0,6 | 4 | 11 | 0,6 | 1 | 0 |
 | D. Geiger | M | 14 | 553 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 12 | 8 | 0,6 | 1 | 0 |
-| W. Willumsson | M | 18 | 552 | 1 | 1 | 8 | 0,4 | 2 | 0,1 | 7 | 8 | 0,4 | 3 | 0 |
-| M. Bakker | D | 8 | 528 | 0 | 1 | 4 | 0,5 | 2 | 0,2 | 6 | 0 | 0,0 | 2 | 0 |
-| K. Sierhuis | F | 16 | 501 | 3 | 1 | 24 | 1,5 | 9 | 0,6 | 4 | 10 | 0,6 | 1 | 0 |
 | P. Schuurs | D | 12 | 500 | 2 | 2 | 7 | 0,6 | 4 | 0,3 | 6 | 0 | 0,0 | 0 | 0 |
-| Brayann Pereira | D | 7 | 454 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 8 | 1,1 | 3 | 0 |
+| Nikolas Polster | G | 6 | 490 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de ADO Den Haag
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

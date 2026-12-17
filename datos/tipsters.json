@@ -11402,7 +11402,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.65,
    "prob_cuota": 0.625
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   6
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -11426,7 +11431,12 @@
    "liga": "UEFA Europa Conference League",
    "cuota_bet365": 1.53,
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -11446,7 +11456,12 @@
    "liga": "UEFA Europa Conference League",
    "cuota_bet365": 1.12,
    "prob_cuota": 0.885
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -11466,7 +11481,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.33,
    "prob_cuota": 0.752
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   3
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -11486,7 +11506,12 @@
    "liga": "UEFA Europa Conference League",
    "cuota_bet365": 1.45,
    "prob_cuota": 0.69
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -11508,6 +11533,11 @@
    "prob_cuota": 0.833,
    "prob_pinnacle": 0.772,
    "valor_pinnacle": -0.074
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   4,
+   2
+  ]
  }
 ]

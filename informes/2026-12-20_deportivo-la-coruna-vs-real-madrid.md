@@ -1,10 +1,10 @@
 # Deportivo La Coruna – Real Madrid
 **LaLiga** · Regular Season - 17 · 20/12/2026 21:00 (hora España) · Estadio Municipal de Riazor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:20_
+_Actualizadas: 17/12 23:01_
 
 - **1X2:** 1 **9.50**  ·  X **7.00**  ·  2 **1.25**
 - **Doble oportunidad:** 1X **3.75**  ·  12 **1.10**  ·  X2 **1.07**
@@ -76,58 +76,59 @@ _Actualizadas: 17/12 13:20_
 ## Estadísticas de equipo
 | | Deportivo La Coruna (total) | Deportivo La Coruna en casa | Real Madrid (total) | Real Madrid fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 8 | 23 | 12 |
-| Forma (últimos 5) | VEVVD | EDVEE | VVEVD | VEVVV |
-| Balance | 7V 7E 5D | 2V 4E 2D | 19V 1E 3D | 9V 1E 2D |
-| Goles a favor / partido | 1,47 | 1,25 | 2,87 | 2,50 |
-| Goles en contra / partido | 1,42 | 1,50 | 1,04 | 1,25 |
-| Goles a favor 1ª parte | 0,68 | 0,62 | 1,22 | 1,25 |
-| Goles a favor 2ª parte | 0,79 | 0,62 | 1,65 | 1,25 |
-| Goles en contra 1ª parte | 0,68 | 0,62 | 0,39 | 0,42 |
-| Goles en contra 2ª parte | 0,74 | 0,88 | 0,65 | 0,83 |
-| Más de 1,5 goles | 84% | 88% | 91% | 92% |
-| Más de 2,5 goles | 53% | 38% | 87% | 83% |
-| Más de 3,5 goles | 32% | 25% | 52% | 42% |
-| Ambos marcan | 79% | 88% | 70% | 67% |
-| Portería a cero | 11% | 0% | 26% | 25% |
+| Partidos analizados | 19 | 8 | 24 | 13 |
+| Forma (últimos 5) | VEVVD | EDVEE | VVVEV | VVEVV |
+| Balance | 7V 7E 5D | 2V 4E 2D | 20V 1E 3D | 10V 1E 2D |
+| Goles a favor / partido | 1,47 | 1,25 | 2,88 | 2,54 |
+| Goles en contra / partido | 1,42 | 1,50 | 1,04 | 1,23 |
+| Goles a favor 1ª parte | 0,68 | 0,62 | 1,21 | 1,23 |
+| Goles a favor 2ª parte | 0,79 | 0,62 | 1,67 | 1,31 |
+| Goles en contra 1ª parte | 0,68 | 0,62 | 0,38 | 0,38 |
+| Goles en contra 2ª parte | 0,74 | 0,88 | 0,67 | 0,85 |
+| Más de 1,5 goles | 84% | 88% | 92% | 92% |
+| Más de 2,5 goles | 53% | 38% | 88% | 85% |
+| Más de 3,5 goles | 32% | 25% | 54% | 46% |
+| Ambos marcan | 79% | 88% | 71% | 69% |
+| Portería a cero | 11% | 0% | 25% | 23% |
 | Se queda sin marcar | 16% | 12% | 4% | 8% |
 | xG a favor | 1,13 | 1,20 | 2,54 | 2,29 |
 | xG en contra | 1,46 | 1,33 | 1,13 | 1,10 |
-| Tiros / partido | 11,3 | 11,1 | 18,1 | 16,3 |
-| Tiros a puerta / partido | 4,3 | 4,4 | 7,5 | 6,7 |
-| Tiros recibidos | 15,1 | 14,4 | 12,1 | 12,1 |
-| Tiros a puerta recibidos | 5,0 | 5,2 | 4,0 | 4,3 |
-| Posesión media % | 46 | 43 | 55 | 52 |
-| Córners a favor | 5,1 | 4,9 | 6,8 | 6,4 |
+| Tiros / partido | 11,3 | 11,1 | 18,4 | 17,1 |
+| Tiros a puerta / partido | 4,3 | 4,4 | 7,5 | 6,8 |
+| Tiros recibidos | 15,1 | 14,4 | 12,0 | 12,0 |
+| Tiros a puerta recibidos | 5,0 | 5,2 | 4,0 | 4,2 |
+| Posesión media % | 46 | 43 | 55 | 53 |
+| Córners a favor | 5,1 | 4,9 | 7,0 | 6,8 |
 | Córners en contra | 6,0 | 5,4 | 3,9 | 4,1 |
-| Córners a favor 1ª parte | 2,0 | 1,8 | 3,6 | 3,8 |
-| Córners a favor 2ª parte | 3,1 | 3,1 | 3,3 | 2,7 |
-| Córners totales del partido | 11,1 | 10,2 | 10,7 | 10,5 |
-| Córners totales 1ª parte | 4,9 | 5,0 | 5,0 | 5,2 |
+| Córners a favor 1ª parte | 2,0 | 1,8 | 3,8 | 4,1 |
+| Córners a favor 2ª parte | 3,1 | 3,1 | 3,2 | 2,7 |
+| Córners totales del partido | 11,1 | 10,2 | 10,9 | 10,8 |
+| Córners totales 1ª parte | 4,9 | 5,0 | 5,2 | 5,7 |
 | Córners totales 2ª parte | 6,1 | 5,2 | 5,7 | 5,2 |
-| Más de 8,5 córners | 72% | 62% | 65% | 58% |
-| Más de 9,5 córners | 72% | 62% | 65% | 58% |
-| Más de 10,5 córners | 39% | 25% | 57% | 50% |
-| Faltas cometidas | 11,8 | 11,9 | 8,9 | 8,7 |
-| Faltas recibidas | 12,3 | 11,1 | 14,2 | 16,3 |
-| Amarillas propias | 2,1 | 1,5 | 1,8 | 1,8 |
-| Amarillas del rival | 2,2 | 2,1 | 2,7 | 3,2 |
-| Rojas / partido | 0,17 | 0,25 | 0,17 | 0,17 |
+| Más de 8,5 córners | 72% | 62% | 67% | 62% |
+| Más de 9,5 córners | 72% | 62% | 67% | 62% |
+| Más de 10,5 córners | 39% | 25% | 58% | 54% |
+| Faltas cometidas | 11,8 | 11,9 | 8,7 | 8,4 |
+| Faltas recibidas | 12,3 | 11,1 | 14,0 | 15,8 |
+| Amarillas propias | 2,1 | 1,5 | 1,7 | 1,7 |
+| Amarillas del rival | 2,2 | 2,1 | 2,6 | 3,2 |
+| Rojas / partido | 0,17 | 0,25 | 0,17 | 0,15 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Deportivo La Coruna | Recibe Deportivo La Coruna | Tarjetas Deportivo La Coruna | Goles Real Madrid | Recibe Real Madrid | Tarjetas Real Madrid |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 4 | 4 | 6 | 3 | 2 |
+| 1-15' | 3 | 4 | 4 | 7 | 3 | 2 |
 | 16-30' | 4 | 5 | 5 | 12 | 3 | 4 |
 | 31-45' | 6 | 4 | 7 | 10 | 3 | 8 |
 | 46-60' | 3 | 4 | 5 | 7 | 6 | 4 |
-| 61-75' | 5 | 3 | 2 | 10 | 4 | 10 |
-| 76-90' | 7 | 7 | 19 | 21 | 5 | 20 |
+| 61-75' | 5 | 3 | 2 | 12 | 4 | 10 |
+| 76-90' | 7 | 7 | 19 | 21 | 6 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Deportivo La Coruna:** N. Carrillo (baja, Thigh Injury); B. Ede (baja, Hamstring Injury); J. Gimenez (baja, Yellow Cards); Z. Eddahchouri (duda, Hamstring Injury); Y. Hernandez (duda, Knock)
+**Real Madrid:** R. Asencio (baja, Broken Leg); D. Huijsen (baja, Knee Injury); Rodrygo (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2026-08-12 · Friendlies Clubs: Deportivo La Coruna 0-1 Real Madrid
@@ -174,12 +175,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Madrid
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Copa del Rey | Real Ávila 1-3 Real Madrid | fuera | 11-4 | 26 (9) - 11 (3) | 0-2 |
 | 2026-12-13 | LaLiga | Real Madrid 5-0 Osasuna | casa | 10-0 | 29 (10) - 7 (0) | 1-2 |
 | 2026-12-09 | Champions League | Arsenal 2-4 Real Madrid | fuera | 4-9 | 11 (6) - 17 (3) | 2-3 |
 | 2026-12-06 | LaLiga | Athletic Club 1-1 Real Madrid | fuera | 4-8 | 9 (3) - 18 (5) | 2-6 |
 | 2026-12-02 | LaLiga | Real Sociedad 0-4 Real Madrid | fuera | 12-4 | 16 (9) - 8 (3) | 1-3 |
 | 2026-11-28 | LaLiga | Real Madrid 1-2 Alaves | casa | 13-1 | 24 (7) - 8 (2) | 2-3 |
-| 2026-11-24 | Champions League | Real Madrid 5-1 PSV Eindhoven | casa | 4-1 | 20 (7) - 10 (1) | 3-1 |
 
 ## Jugadores de Real Madrid
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -191,16 +192,16 @@ _Sin bajas comunicadas por ahora._
 | D. Huijsen | D | 19 | 1611 | 1 | 1 | 9 | 0,5 | 5 | 0,3 | 19 | 16 | 0,8 | 2 | 1 |
 | Marc Cucurella | D | 22 | 1571 | 0 | 1 | 4 | 0,2 | 1 | 0,0 | 22 | 10 | 0,5 | 1 | 0 |
 | I. Konaté | D | 17 | 1477 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 16 | 8 | 0,5 | 5 | 0 |
+| Vinícius Júnior | M | 19 | 1415 | 4 | 3 | 43 | 2,3 | 17 | 0,9 | 18 | 44 | 2,3 | 2 | 1 |
 | A. Güler | M | 21 | 1396 | 6 | 11 | 38 | 1,8 | 20 | 1,0 | 7 | 34 | 1,6 | 1 | 0 |
 | Y. Diomande | M | 22 | 1348 | 5 | 6 | 25 | 1,1 | 8 | 0,4 | 16 | 29 | 1,3 | 2 | 0 |
-| Vinícius Júnior | M | 18 | 1338 | 3 | 3 | 40 | 2,2 | 15 | 0,8 | 17 | 44 | 2,4 | 2 | 1 |
-| A. Tchouaméni | M | 15 | 1012 | 0 | 1 | 10 | 0,7 | 3 | 0,2 | 9 | 8 | 0,5 | 5 | 1 |
-| Bernardo Silva | M | 18 | 995 | 2 | 1 | 7 | 0,4 | 3 | 0,2 | 13 | 11 | 0,6 | 1 | 0 |
+| Aurélien Tchouaméni | D | 16 | 1057 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 10 | 8 | 0,5 | 5 | 1 |
+| Bernardo Silva | M | 19 | 1016 | 2 | 1 | 7 | 0,4 | 3 | 0,2 | 13 | 11 | 0,6 | 1 | 0 |
+| Antonio Rüdiger | D | 12 | 931 | 3 | 0 | 7 | 0,6 | 5 | 0,4 | 5 | 5 | 0,4 | 2 | 0 |
 | E. Camavinga | M | 19 | 925 | 1 | 2 | 5 | 0,3 | 2 | 0,1 | 21 | 25 | 1,3 | 4 | 0 |
-| A. Rüdiger | D | 11 | 891 | 3 | 0 | 6 | 0,5 | 5 | 0,5 | 5 | 5 | 0,5 | 2 | 0 |
-| D. Dumfries | D | 14 | 727 | 0 | 1 | 5 | 0,4 | 3 | 0,2 | 6 | 5 | 0,4 | 3 | 0 |
-| Álvaro Fernández | D | 12 | 496 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 4 | 0,3 | 4 | 0 |
-| T. Alexander-Arnold | D | 10 | 493 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 0 | 1 | 0,1 | 0 | 0 |
-| Brahim Díaz | M | 12 | 308 | 0 | 3 | 4 | 0,3 | 0 | 0,0 | 2 | 6 | 0,5 | 0 | 0 |
-| Endrick | F | 9 | 176 | 1 | 0 | 10 | 1,1 | 5 | 0,6 | 2 | 2 | 0,2 | 0 | 0 |
-| Éder Militão | D | 4 | 153 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 2 | 2 | 0,5 | 0 | 0 |
+| Denzel Dumfries | D | 15 | 812 | 1 | 1 | 7 | 0,5 | 5 | 0,3 | 6 | 6 | 0,4 | 3 | 0 |
+| Trent Alexander-Arnold | M | 11 | 578 | 0 | 1 | 5 | 0,5 | 1 | 0,1 | 0 | 3 | 0,3 | 0 | 0 |
+| Álvaro Carreras | D | 13 | 573 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 7 | 5 | 0,4 | 4 | 0 |
+| Brahim Díaz | M | 13 | 393 | 0 | 4 | 5 | 0,4 | 0 | 0,0 | 2 | 7 | 0,5 | 0 | 0 |
+| Endrick | M | 10 | 261 | 1 | 1 | 13 | 1,3 | 7 | 0,7 | 3 | 4 | 0,4 | 0 | 0 |
+| Éder Militão | D | 5 | 238 | 0 | 0 | 5 | 1,0 | 3 | 0,6 | 2 | 2 | 0,4 | 0 | 0 |
