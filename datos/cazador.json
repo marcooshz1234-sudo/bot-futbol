@@ -98,17 +98,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Pafos",
-   "visitante": "Heart Of Midlothian",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Heart Of Midlothian o empate",
-   "cuota": 1.53,
-   "justa": 1.51,
-   "ev": 0.014,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
    "local": "FC Nordsjaelland",
    "visitante": "KuPS",
    "inicio": "2026-12-17T21:00",
@@ -116,6 +105,17 @@
    "cuota": 2.2,
    "justa": 2.19,
    "ev": 0.005,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Gent",
+   "visitante": "Brann",
+   "inicio": "2026-12-17T21:00",
+   "texto": "Brann o empate",
+   "cuota": 1.91,
+   "justa": 1.91,
+   "ev": 0.003,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -129,17 +129,6 @@
    "ev": 0.0,
    "fuente": "Pinnacle",
    "edad_h": 0.0
-  },
-  {
-   "local": "FC Midtjylland",
-   "visitante": "HNK Hajduk Split",
-   "inicio": "2026-12-17T21:00",
-   "texto": "FC Midtjylland marca 2 o más",
-   "cuota": 1.57,
-   "justa": 1.57,
-   "ev": -0.003,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
   },
   {
    "local": "Atalanta",
@@ -164,19 +153,30 @@
    "edad_h": 0.0
   },
   {
-   "local": "Pafos",
-   "visitante": "Heart Of Midlothian",
+   "local": "CSKA Sofia",
+   "visitante": "FC Thun",
    "inicio": "2026-12-17T21:00",
-   "texto": "Heart Of Midlothian marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.02,
-   "ev": -0.008,
+   "texto": "Más de 1,5 goles en la 2ª parte del CSKA Sofia–FC Thun",
+   "cuota": 1.73,
+   "justa": 1.74,
+   "ev": -0.006,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Panathinaikos",
+   "visitante": "Brighton",
+   "inicio": "2026-12-17T21:00",
+   "texto": "Brighton marca 2 o más",
+   "cuota": 1.8,
+   "justa": 1.82,
+   "ev": -0.009,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T18:18",
+  "hora": "2026-12-17T18:46",
   "revisadas": 0,
   "mejor": null
  },
