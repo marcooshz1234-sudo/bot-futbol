@@ -11281,5 +11281,62 @@
     ],
     "enviado": "2026-12-17T23:11",
     "mensaje_id": 912
+  },
+  {
+    "id": "2026-12-17-verde-auto-2026-12-17-escalera",
+    "fecha": "2026-12-17T23:20",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Panathinaikos o empate\n\n📈 Cuota @1,95\n💶 20,00€ → 39,00€\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-12-17-verde-auto-2026-12-17-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-17-escalera",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-17-verde-auto-2026-12-17-combi-claude-madrid-ajax",
+    "fecha": "2026-12-17T23:16",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Real Madrid gana las dos partes\n✅ Ajax gana alguna de las dos partes\n\n📈 Cuota @1,80",
+    "foto": "publicaciones/media/2026-12-17-verde-auto-2026-12-17-combi-claude-madrid-ajax.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-17-combi-claude-madrid-ajax",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-17-verde-auto-2026-12-17-pick-claude-athletic-corners-th",
+    "fecha": "2026-12-17T23:16",
+    "texto": "✅ ACERTADO EN NUESTRO TELEGRAM 🤑\n\n✅ El Athletic saca 5 o más córners @1,50 ✔️\n\nLo dimos antes del partido, gratis y con datos 📊\nLos próximos salen aquí 👇\nt.me/tipscombilocas",
+    "foto": "publicaciones/media/2026-12-17-verde-auto-2026-12-17-pick-claude-athletic-corners.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "resultado": "verde",
+    "solo_en": [
+      "threads"
+    ],
+    "de_telegram": "2026-12-17-pick-claude-athletic-corners",
+    "ok_marcos": true,
+    "foto_en_threads": true
+  },
+  {
+    "id": "2026-12-17-balance-auto",
+    "fecha": "2026-12-17T23:17",
+    "texto": "📊 RESUMEN DEL JUEVES 🍀\n\n🔥 PLENO: 5 de 5 en verde\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-17-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram",
+      "threads"
+    ]
   }
 ]
