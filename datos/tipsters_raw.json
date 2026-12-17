@@ -25107,14 +25107,6 @@
  ],
  "ICARDI | PICKS": [
   {
-   "id": "-1002192352571/5412",
-   "fecha": "2026-11-22T19:05",
-   "texto": "¿Confiamos?",
-   "foto": true,
-   "visto": "2026-11-23T15:21",
-   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5412.jpg"
-  },
-  {
    "id": "-1002192352571/5413",
    "fecha": "2026-11-22T19:08",
    "texto": "Hazlo Zirkzee!",
@@ -26614,6 +26606,13 @@
    "texto": "Últimas 20 plazas ‼️",
    "foto": false,
    "visto": "2026-12-17T17:06"
+  },
+  {
+   "id": "-1002192352571/5619",
+   "fecha": "2026-12-17T17:15",
+   "texto": "Últimas 10 plazas‼️\n\n*todo a misma cuota",
+   "foto": false,
+   "visto": "2026-12-17T17:17"
   }
  ],
  "Messi apuestas": [
