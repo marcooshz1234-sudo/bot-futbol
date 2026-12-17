@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-17",
- "generado": "2026-12-17T04:49+01:00",
+ "generado": "2026-12-17T05:20+01:00",
  "rango": [
   "2026-12-17",
   "2026-12-20"
@@ -1735,20 +1735,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
-     "sel": "1636461|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Pafos–Heart Of Midlothian)",
-     "cuota": 1.5,
-     "p": 0.618,
-     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
-     "nota": 0.618,
-     "partido": "Pafos–Heart Of Midlothian",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png",
-     "solo_todo": true
-    },
-    {
      "sel": "1636446|Both Teams Score|Yes",
      "texto": "Ambos marcan (FC Lugano–St. Truiden)",
      "cuota": 1.44,
@@ -1842,10 +1828,23 @@
      "logo_l": "https://media.api-sports.io/football/teams/631.png",
      "logo_v": "https://media.api-sports.io/football/teams/319.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1636481|Double Chance|Home/Draw",
+     "texto": "Universitatea Craiova o empate",
+     "cuota": 1.4,
+     "p": 0.783,
+     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
+     "nota": 0.8109284398415026,
+     "partido": "Universitatea Craiova–FC Copenhagen",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/632.png",
+     "logo_v": "https://media.api-sports.io/football/teams/400.png"
     }
    ],
-   "cuota": 35.01,
-   "prob": 0.021,
+   "cuota": 32.67,
+   "prob": 0.027,
    "clave": "dia-2026-12-17-b",
    "titulo": "📅 La del jueves · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2059,6 +2058,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
     },
     {
+     "sel": "1636461|Home Corners Over/Under|Over 4.5",
+     "texto": "Pafos: más de 4,5 córners",
+     "cuota": 1.8,
+     "p": 0.687,
+     "dato": "Pafos saca 5,0 córners y el rival concede 6,6",
+     "nota": 0.7458351352723056,
+     "partido": "Pafos–Heart Of Midlothian",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
+     "logo_v": "https://media.api-sports.io/football/teams/254.png"
+    },
+    {
      "sel": "1636400|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.53,
@@ -2070,20 +2082,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/853.png",
      "logo_v": "https://media.api-sports.io/football/teams/1012.png"
-    },
-    {
-     "sel": "1636461|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Pafos–Heart Of Midlothian)",
-     "cuota": 1.5,
-     "p": 0.618,
-     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
-     "nota": 0.618,
-     "partido": "Pafos–Heart Of Midlothian",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png",
-     "solo_todo": true
     },
     {
      "sel": "1636413|Both Teams Score|Yes",
@@ -2114,8 +2112,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 317.55,
-   "prob": 0.012
+   "cuota": 381.06,
+   "prob": 0.014
   },
   {
    "clave": "todo-2026-12-17-3",
@@ -2137,12 +2135,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1636384|Away Corners Over/Under|Over 2.5",
-     "texto": "Mjallby AIF: más de 2,5 córners",
-     "cuota": 1.73,
-     "p": 0.809,
-     "dato": "Mjallby AIF saca 4,8 córners y el rival concede 3,9",
-     "nota": 0.9624753580921404,
+     "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
+     "texto": "Thomas Kristensen: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
+     "nota": 0.84,
+     "equipo": "Atalanta",
+     "lado": "L",
      "partido": "Atalanta–Mjallby AIF",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -2296,7 +2296,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 251.08,
+   "cuota": 203.19,
    "prob": 0.012
   },
   {
