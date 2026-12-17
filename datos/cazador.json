@@ -85,9 +85,43 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Monaco",
+   "visitante": "Lincoln Red Imps FC",
+   "inicio": "2026-12-17T21:00",
+   "texto": "Más de 2,5 goles en la 2ª parte del Monaco–Lincoln Red Imps FC",
+   "cuota": 2.1,
+   "justa": 2.06,
+   "ev": 0.022,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
+   "local": "FC Nordsjaelland",
+   "visitante": "KuPS",
+   "inicio": "2026-12-17T21:00",
+   "texto": "FC Nordsjaelland marca 3 o más",
+   "cuota": 1.57,
+   "justa": 1.59,
+   "ev": -0.01,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Monaco",
+   "visitante": "Lincoln Red Imps FC",
+   "inicio": "2026-12-17T21:00",
+   "texto": "Monaco marca 4 o más",
+   "cuota": 1.67,
+   "justa": 1.7,
+   "ev": -0.017,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-17T08:43",
+  "hora": "2026-12-17T09:12",
   "revisadas": 0,
   "mejor": null
  },
