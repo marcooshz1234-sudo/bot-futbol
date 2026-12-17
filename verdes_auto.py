@@ -211,6 +211,9 @@ def main():
         if not nuevos:
             COLA.write_text(json.dumps(cola, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if not nuevos:
+        # 17/12: aunque no haya verdes nuevos, el verde de Telegram ya publicado va también a Threads
+        if gemelos_threads(cola, ahora):
+            COLA.write_text(json.dumps(cola, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         ESTADO.write_text(json.dumps(sorted(hechos)), encoding="utf-8")
         return
     # 09/11 (Marcos): imagen del verde = ticket de Combilocas (opción 2); si mandó la captura real de su apuesta

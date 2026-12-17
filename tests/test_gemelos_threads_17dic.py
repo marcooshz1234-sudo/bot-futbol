@@ -1,5 +1,6 @@
 """17/12 (Marcos): cada verde de Telegram va también a Threads con la misma foto (tarjeta «PICK ACERTADO») y el enlace."""
 import unittest
+from pathlib import Path
 from datetime import datetime
 
 import verdes_auto as V
@@ -22,6 +23,11 @@ class Gemelos(unittest.TestCase):
         self.assertLessEqual(len(g["texto"]), 500)
         self.assertEqual(V.gemelos_threads(cola, datetime(2026, 12, 17, 21, 20)), [])   # una vez
         self.assertNotIn("verde_de", g)   # no cuenta como verde de Telegram (un pick, un verde)
+
+    def test_tambien_sin_verdes_nuevos(self):
+        src = (Path(V.__file__)).read_text(encoding="utf-8")
+        i = src.index("    if not nuevos:\n        # 17/12")
+        self.assertIn("gemelos_threads(cola, ahora)", src[i:i + 300])
 
 
 if __name__ == "__main__":
