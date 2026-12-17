@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-17",
- "generado": "2026-12-17T13:04+01:00",
+ "generado": "2026-12-17T13:34+01:00",
  "rango": [
   "2026-12-17",
   "2026-12-20"
@@ -9,18 +9,6 @@
   {
    "liga": "Conference League",
    "patas": [
-    {
-     "sel": "1636463|Total - Home|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.872,
-     "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
-     "partido": "Panathinaikos–Brighton",
-     "hora": "2026-12-17T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/617.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
     {
      "sel": "1636481|Home Player Shots|Tudor Baluta - 1",
      "texto": "Tudor Baluta: 1+ remate",
@@ -48,12 +36,24 @@
      "logo_v": "https://media.api-sports.io/football/teams/1012.png"
     },
     {
+     "sel": "1636463|Total - Home|Over 0.5",
+     "texto": "Panathinaikos marca",
+     "cuota": 1.4,
+     "p": 0.872,
+     "dato": "marca 1,8 por partido y el rival encaja 0,9",
+     "nota": 0.9618383395894775,
+     "partido": "Panathinaikos–Brighton",
+     "hora": "2026-12-17T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/617.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
      "sel": "1636398|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
-     "cuota": 1.6,
+     "cuota": 1.62,
      "p": 0.771,
      "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
-     "nota": 0.8672968606993672,
+     "nota": 0.8710040654810303,
      "partido": "FK Crvena Zvezda–Trabzonspor",
      "hora": "2026-12-17T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/598.png",
@@ -62,10 +62,10 @@
     {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8403205827632242,
+     "nota": 0.8475763400749887,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/397.png",
@@ -86,22 +86,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.84,
-     "equipo": "Atalanta",
-     "lado": "L",
-     "partido": "Atalanta–Mjallby AIF",
+     "sel": "1636413|Corners 1x2|Home",
+     "texto": "Gent saca más córners",
+     "cuota": 1.57,
+     "p": 0.708,
+     "dato": "6,2 córners de Gent contra 4,0 del rival",
+     "nota": 0.7492070470667433,
+     "partido": "Gent–Brann",
      "hora": "2026-12-17T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/499.png",
-     "logo_v": "https://media.api-sports.io/football/teams/2240.png"
+     "logo_l": "https://media.api-sports.io/football/teams/631.png",
+     "logo_v": "https://media.api-sports.io/football/teams/319.png"
     }
    ],
-   "cuota": 14.51,
-   "media": 0.9036503487717622,
+   "cuota": 16.44,
+   "media": 0.8886127226188633,
    "dia": "2026-12-17"
   },
   {
@@ -161,12 +159,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/175.png"
     },
     {
-     "sel": "1575258|Home Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
-     "cuota": 1.5,
+     "sel": "1575258|Player Fouls Committed|Willi Orban - 1",
+     "texto": "Willi Orban: comete 1+ falta",
+     "cuota": 1.8,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
-     "nota": 0.9000000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
+     "nota": 0.96,
      "equipo": "RB Leipzig",
      "lado": "L",
      "partido": "RB Leipzig–Borussia Dortmund",
@@ -175,22 +173,22 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     }
    ],
-   "cuota": 9.0,
-   "media": 0.9405039032757377,
+   "cuota": 10.81,
+   "media": 0.9525039032757376,
    "dia": "2026-12-19"
   },
   {
    "liga": "Serie A",
    "patas": [
     {
-     "sel": "1550240|Away Player Shots|Tommaso Pobega - 1",
-     "texto": "Tommaso Pobega: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1550240|Player Fouls Committed|Radu Dragusin - 1",
+     "texto": "Radu Dragusin: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,88 por 90' (1-1-1-3)",
-     "nota": 0.976,
-     "equipo": "Bologna",
-     "lado": "V",
+     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Fiorentina",
+     "lado": "L",
      "partido": "Fiorentina–Bologna",
      "hora": "2026-12-20T12:30",
      "logo_l": "https://media.api-sports.io/football/teams/502.png",
@@ -237,12 +235,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1550239|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
-     "cuota": 1.73,
+     "sel": "1550239|Player Fouls Committed|Eljif Elmas - 1",
+     "texto": "Eljif Elmas: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.9460000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
+     "nota": 0.864,
      "equipo": "Atalanta",
      "lado": "L",
      "partido": "Atalanta–Napoli",
@@ -251,8 +249,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     }
    ],
-   "cuota": 8.21,
-   "media": 0.9827769725840072,
+   "cuota": 7.03,
+   "media": 0.9714969725840072,
    "dia": "2026-12-20"
   }
  ],
@@ -422,10 +420,10 @@
     {
      "sel": "1570495|Total - Away|Over 0.5",
      "texto": "Real Sociedad marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.862,
      "dato": "marca 2,2 por partido y el rival encaja 1,1",
-     "nota": 1.0146254466322988,
+     "nota": 1.023856329880257,
      "partido": "Barcelona–Real Sociedad",
      "hora": "2026-12-19T21:00"
     },
@@ -453,7 +451,7 @@
      "hora": "2026-12-19T21:00"
     }
    ],
-   "cuota": 11.13
+   "cuota": 11.42
   },
   {
    "equipo": "Celta Vigo",
@@ -596,6 +594,38 @@
     }
    ],
    "cuota": 1.96
+  },
+  {
+   "equipo": "Deportivo La Coruna",
+   "liga": "LaLiga",
+   "partido": "Deportivo La Coruna–Real Madrid",
+   "hora": "2026-12-20T21:00",
+   "logo": "https://media.api-sports.io/football/teams/544.png",
+   "patas": [
+    {
+     "sel": "1570497|Home Player Shots|Luismi Cruz - 1",
+     "texto": "Luismi Cruz: 1+ remate",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (0-1-2-1-1-1)",
+     "nota": 0.934,
+     "equipo": "Deportivo La Coruna",
+     "lado": "L",
+     "partido": "Deportivo La Coruna–Real Madrid",
+     "hora": "2026-12-20T21:00"
+    },
+    {
+     "sel": "1570497|Total - Home|Over 0.5",
+     "texto": "Deportivo La Coruna marca",
+     "cuota": 1.62,
+     "p": 0.797,
+     "dato": "marca 1,2 por partido y el rival encaja 1,2",
+     "nota": 0.9181131588415279,
+     "partido": "Deportivo La Coruna–Real Madrid",
+     "hora": "2026-12-20T21:00"
+    }
+   ],
+   "cuota": 2.71
   },
   {
    "equipo": "Brentford",
@@ -1067,6 +1097,40 @@
    "cuota": 3.4
   },
   {
+   "equipo": "AC Milan",
+   "liga": "Serie A",
+   "partido": "AC Milan–Como",
+   "hora": "2026-12-19T18:00",
+   "logo": "https://media.api-sports.io/football/teams/489.png",
+   "patas": [
+    {
+     "sel": "1550237|Home Player Shots|Diego Moreira - 2",
+     "texto": "Diego Moreira: 2+ remates",
+     "cuota": 1.73,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 3,35 por 90' (5-3-4-3-2-3)",
+     "nota": 1.0952,
+     "equipo": "AC Milan",
+     "lado": "L",
+     "partido": "AC Milan–Como",
+     "hora": "2026-12-19T18:00"
+    },
+    {
+     "sel": "1550237|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.934,
+     "equipo": "AC Milan",
+     "lado": "L",
+     "partido": "AC Milan–Como",
+     "hora": "2026-12-19T18:00"
+    }
+   ],
+   "cuota": 2.89
+  },
+  {
    "equipo": "Como",
    "liga": "Serie A",
    "partido": "AC Milan–Como",
@@ -1098,6 +1162,69 @@
     }
    ],
    "cuota": 2.59
+  },
+  {
+   "equipo": "Juventus",
+   "liga": "Serie A",
+   "partido": "AS Roma–Juventus",
+   "hora": "2026-12-19T20:45",
+   "logo": "https://media.api-sports.io/football/teams/496.png",
+   "patas": [
+    {
+     "sel": "1550238|Away Player Shots Total|Over 11.5",
+     "texto": "Juventus: más de 11,5 remates",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (18-12-23-6-12-16-24-13)",
+     "nota": 0.96,
+     "lado": "V",
+     "partido": "AS Roma–Juventus",
+     "hora": "2026-12-19T20:45"
+    },
+    {
+     "sel": "1550238|Total - Away|Over 0.5",
+     "texto": "Juventus marca",
+     "cuota": 1.4,
+     "p": 0.764,
+     "dato": "marca 1,7 por partido y el rival encaja 0,9",
+     "nota": 0.7783479759210893,
+     "partido": "AS Roma–Juventus",
+     "hora": "2026-12-19T20:45"
+    }
+   ],
+   "cuota": 2.52
+  },
+  {
+   "equipo": "Fiorentina",
+   "liga": "Serie A",
+   "partido": "Fiorentina–Bologna",
+   "hora": "2026-12-20T12:30",
+   "logo": "https://media.api-sports.io/football/teams/502.png",
+   "patas": [
+    {
+     "sel": "1550240|Player Fouls Committed|Radu Dragusin - 1",
+     "texto": "Radu Dragusin: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Fiorentina",
+     "lado": "L",
+     "partido": "Fiorentina–Bologna",
+     "hora": "2026-12-20T12:30"
+    },
+    {
+     "sel": "1550240|Shots.1x2|Home",
+     "texto": "Fiorentina remata más que el rival",
+     "cuota": 1.44,
+     "p": 0.695,
+     "dato": "15,6 remates de Fiorentina contra 12,4 del rival",
+     "nota": 0.6828958167679012,
+     "partido": "Fiorentina–Bologna",
+     "hora": "2026-12-20T12:30"
+    }
+   ],
+   "cuota": 2.07
   },
   {
    "equipo": "Cagliari",
@@ -1139,24 +1266,24 @@
    "logo": "https://media.api-sports.io/football/teams/499.png",
    "patas": [
     {
-     "sel": "1550239|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
-     "cuota": 1.73,
+     "sel": "1550239|Player Fouls Committed|Eljif Elmas - 1",
+     "texto": "Eljif Elmas: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.9460000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
+     "nota": 0.864,
      "equipo": "Atalanta",
      "lado": "L",
      "partido": "Atalanta–Napoli",
      "hora": "2026-12-20T20:45"
     },
     {
-     "sel": "1550239|Home Player Shots|Nikola Krstovic - 3",
-     "texto": "Nikola Krstovic: 3+ remates",
-     "cuota": 1.57,
+     "sel": "1550239|Player Fouls Committed|Gianluca Gaetano - 1",
+     "texto": "Gianluca Gaetano: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 4,35 por 90' (6-4-3-2-6-4)",
-     "nota": 0.9140000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,36 por 90' (1-1-2-2-2-0)",
+     "nota": 0.864,
      "equipo": "Atalanta",
      "lado": "L",
      "partido": "Atalanta–Napoli",
@@ -1165,15 +1292,49 @@
     {
      "sel": "1550239|Double Chance|Home/Draw",
      "texto": "Atalanta o empate",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.702,
      "dato": "Atalanta: VEEDE en sus últimos 5",
-     "nota": 0.7334210075672383,
+     "nota": 0.7394654382478868,
      "partido": "Atalanta–Napoli",
      "hora": "2026-12-20T20:45"
     }
    ],
-   "cuota": 4.16
+   "cuota": 3.26
+  },
+  {
+   "equipo": "Napoli",
+   "liga": "Serie A",
+   "partido": "Atalanta–Napoli",
+   "hora": "2026-12-20T20:45",
+   "logo": "https://media.api-sports.io/football/teams/492.png",
+   "patas": [
+    {
+     "sel": "1550239|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.84,
+     "equipo": "Napoli",
+     "lado": "V",
+     "partido": "Atalanta–Napoli",
+     "hora": "2026-12-20T20:45"
+    },
+    {
+     "sel": "1550239|Player Fouls Committed|Andre-Franck Anguissa - 1",
+     "texto": "Andre-Franck Anguissa: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-2-3-1-0-1)",
+     "nota": 0.84,
+     "equipo": "Napoli",
+     "lado": "V",
+     "partido": "Atalanta–Napoli",
+     "hora": "2026-12-20T20:45"
+    }
+   ],
+   "cuota": 1.96
   },
   {
    "equipo": "Bayern München",
@@ -1284,12 +1445,24 @@
    "logo": "https://media.api-sports.io/football/teams/173.png",
    "patas": [
     {
-     "sel": "1575258|Home Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
-     "cuota": 1.5,
+     "sel": "1575258|Player Fouls Committed|Willi Orban - 1",
+     "texto": "Willi Orban: comete 1+ falta",
+     "cuota": 1.8,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
-     "nota": 0.9000000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
+     "nota": 0.96,
+     "equipo": "RB Leipzig",
+     "lado": "L",
+     "partido": "RB Leipzig–Borussia Dortmund",
+     "hora": "2026-12-19T18:30"
+    },
+    {
+     "sel": "1575258|Player Fouls Committed|Christopher Nkunku - 1",
+     "texto": "Christopher Nkunku: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,65 por 90' (1-2-0-1-3)",
+     "nota": 0.8375000000000001,
      "equipo": "RB Leipzig",
      "lado": "L",
      "partido": "RB Leipzig–Borussia Dortmund",
@@ -1298,15 +1471,15 @@
     {
      "sel": "1575258|Double Chance|Home/Draw",
      "texto": "RB Leipzig o empate",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.778,
      "dato": "RB Leipzig: DVVDV en sus últimos 5",
-     "nota": 0.8253538776679749,
+     "nota": 0.8018032511834635,
      "partido": "RB Leipzig–Borussia Dortmund",
      "hora": "2026-12-19T18:30"
     }
    ],
-   "cuota": 2.16
+   "cuota": 3.78
   },
   {
    "equipo": "Universitatea Craiova",
@@ -1407,40 +1580,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/1012.png"
     },
     {
-     "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
+     "sel": "1636380|Away Player Shots|Ivan Azon - 2",
+     "texto": "Ivan Azon: 2+ remates",
      "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
+     "dato": "cumple 5/6 siendo titular · 3,48 por 90' (1-2-4-2-6-3)",
      "nota": 0.84,
-     "equipo": "Atalanta",
-     "lado": "L",
-     "partido": "Atalanta–Mjallby AIF",
+     "equipo": "Getafe",
+     "lado": "V",
+     "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/499.png",
-     "logo_v": "https://media.api-sports.io/football/teams/2240.png"
-    },
-    {
-     "sel": "1636398|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.6,
-     "p": 0.771,
-     "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
-     "nota": 0.8672968606993672,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
+     "logo_l": "https://media.api-sports.io/football/teams/194.png",
+     "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8403205827632242,
+     "nota": 0.8475763400749887,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1474,6 +1634,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
+     "sel": "1636398|Corners 1x2|Home",
+     "texto": "FK Crvena Zvezda saca más córners",
+     "cuota": 1.73,
+     "p": 0.705,
+     "dato": "5,5 córners de FK Crvena Zvezda contra 3,4 del rival",
+     "nota": 0.7689390128896745,
+     "partido": "FK Crvena Zvezda–Trabzonspor",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/598.png",
+     "logo_v": "https://media.api-sports.io/football/teams/998.png"
+    },
+    {
      "sel": "1636387|Home Corners Over/Under|Over 4.5",
      "texto": "Borac Banja Luka: más de 4,5 córners",
      "cuota": 1.67,
@@ -1485,20 +1658,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/3364.png",
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
-    },
-    {
-     "sel": "1636380|Home Team Total Cards|Over 1.5",
-     "texto": "Ajax ve 2 o más tarjetas",
-     "cuota": 1.57,
-     "p": 0.603,
-     "dato": "2,0 tarjetas de media para Ajax en este cruce",
-     "nota": 0.603,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png",
-     "solo_todo": true
     },
     {
      "sel": "1636463|Away Team Total Cards|Over 1.5",
@@ -1529,8 +1688,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 95.99,
-   "prob": 0.025
+   "cuota": 67.84,
+   "prob": 0.038
   },
   {
    "patas": [
@@ -1552,10 +1711,10 @@
     {
      "sel": "1636463|Total - Home|Over 0.5",
      "texto": "Panathinaikos marca",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.872,
      "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
+     "nota": 0.9618383395894775,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1591,40 +1750,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.84,
-     "equipo": "Atalanta",
-     "lado": "L",
-     "partido": "Atalanta–Mjallby AIF",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/499.png",
-     "logo_v": "https://media.api-sports.io/football/teams/2240.png"
-    },
-    {
-     "sel": "1636398|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.6,
-     "p": 0.771,
-     "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
-     "nota": 0.8672968606993672,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
-    },
-    {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8403205827632242,
+     "nota": 0.8475763400749887,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1656,17 +1787,21 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/631.png",
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
-    }
-   ],
-   "cuota": 34.17,
-   "prob": 0.129,
-   "clave": "dia-2026-12-17-a",
-   "titulo": "📅 La del jueves · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
+    },
+    {
+     "sel": "1636398|Both Teams Score|Yes",
+     "texto": "Ambos marcan (FK Crvena Zvezda–Trabzonspor)",
+     "cuota": 1.53,
+     "p": 0.617,
+     "dato": "marcan los dos en el 40% y el 67% de sus partidos",
+     "nota": 0.617,
+     "partido": "FK Crvena Zvezda–Trabzonspor",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/598.png",
+     "logo_v": "https://media.api-sports.io/football/teams/998.png",
+     "solo_todo": true
+    },
     {
      "sel": "1636446|Both Teams Score|Yes",
      "texto": "Ambos marcan (FC Lugano–St. Truiden)",
@@ -1680,130 +1815,34 @@
      "logo_l": "https://media.api-sports.io/football/teams/606.png",
      "logo_v": "https://media.api-sports.io/football/teams/735.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1636481|Goals Over/Under First Half|Over 0.5",
-     "texto": "Gol en la 1ª parte",
-     "cuota": 1.4,
-     "p": 0.791,
-     "dato": "1,6 goles de media en las primeras partes de los dos",
-     "nota": 0.8245503776054189,
-     "partido": "Universitatea Craiova–FC Copenhagen",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/632.png",
-     "logo_v": "https://media.api-sports.io/football/teams/400.png"
-    },
-    {
-     "sel": "1636380|Corners 1x2|Home",
-     "texto": "Ajax saca más córners",
-     "cuota": 1.4,
-     "p": 0.728,
-     "dato": "6,1 córners de Ajax contra 3,7 del rival",
-     "nota": 0.7182081484705027,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
-    },
-    {
-     "sel": "1636400|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.53,
-     "p": 0.685,
-     "dato": "más de 2,5 goles en el 67% y el 80% de sus partidos",
-     "nota": 0.7029369023186499,
-     "partido": "CSKA Sofia–FC Thun",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/853.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1012.png"
-    },
-    {
-     "sel": "1636398|Both Teams Score|Yes",
-     "texto": "Ambos marcan (FK Crvena Zvezda–Trabzonspor)",
-     "cuota": 1.5,
-     "p": 0.623,
-     "dato": "marcan los dos en el 40% y el 67% de sus partidos",
-     "nota": 0.623,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1636413|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Gent–Brann)",
-     "cuota": 1.53,
-     "p": 0.601,
-     "dato": "marcan los dos en el 40% y el 100% de sus partidos",
-     "nota": 0.601,
-     "partido": "Gent–Brann",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/631.png",
-     "logo_v": "https://media.api-sports.io/football/teams/319.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1636463|Away Team Total Cards|Over 1.5",
-     "texto": "Brighton ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.582,
-     "dato": "1,8 tarjetas de media para Brighton en este cruce",
-     "nota": 0.582,
-     "partido": "Panathinaikos–Brighton",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/617.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1636481|Double Chance|Home/Draw",
-     "texto": "Universitatea Craiova o empate",
-     "cuota": 1.4,
-     "p": 0.783,
-     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
-     "nota": 0.8109284398415026,
-     "partido": "Universitatea Craiova–FC Copenhagen",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/632.png",
-     "logo_v": "https://media.api-sports.io/football/teams/400.png"
-    },
-    {
-     "sel": "1636380|Home Team Total Cards|Over 1.5",
-     "texto": "Ajax ve 2 o más tarjetas",
-     "cuota": 1.57,
-     "p": 0.603,
-     "dato": "2,0 tarjetas de media para Ajax en este cruce",
-     "nota": 0.603,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png",
-     "solo_todo": true
     }
    ],
-   "cuota": 32.67,
-   "prob": 0.023,
-   "clave": "dia-2026-12-17-b",
-   "titulo": "📅 La del jueves · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
+   "cuota": 33.53,
+   "prob": 0.072,
+   "clave": "dia-2026-12-17-a",
+   "titulo": "📅 La del jueves · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
    "liga": "Varias"
   },
   {
    "patas": [
     {
+     "sel": "1636461|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Pafos–Heart Of Midlothian)",
+     "cuota": 1.44,
+     "p": 0.631,
+     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
+     "partido": "Pafos–Heart Of Midlothian",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
+     "logo_v": "https://media.api-sports.io/football/teams/254.png"
+    },
+    {
      "sel": "1636398|Both Teams Score|Yes",
      "texto": "Ambos marcan (FK Crvena Zvezda–Trabzonspor)",
-     "cuota": 1.5,
-     "p": 0.623,
+     "cuota": 1.53,
+     "p": 0.617,
      "dato": "marcan los dos en el 40% y el 67% de sus partidos",
      "partido": "FK Crvena Zvezda–Trabzonspor",
      "hora": "2026-12-17T21:00",
@@ -1812,16 +1851,16 @@
      "logo_v": "https://media.api-sports.io/football/teams/998.png"
     },
     {
-     "sel": "1636461|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Pafos–Heart Of Midlothian)",
-     "cuota": 1.5,
-     "p": 0.618,
-     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
-     "partido": "Pafos–Heart Of Midlothian",
+     "sel": "1636400|Both Teams Score|Yes",
+     "texto": "Ambos marcan (CSKA Sofia–FC Thun)",
+     "cuota": 1.53,
+     "p": 0.605,
+     "dato": "marcan los dos en el 67% y el 40% de sus partidos",
+     "partido": "CSKA Sofia–FC Thun",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png"
+     "logo_l": "https://media.api-sports.io/football/teams/853.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1012.png"
     },
     {
      "sel": "1636413|Both Teams Score|Yes",
@@ -1836,22 +1875,10 @@
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
-     "sel": "1636400|Both Teams Score|Yes",
-     "texto": "Ambos marcan (CSKA Sofia–FC Thun)",
-     "cuota": 1.57,
-     "p": 0.598,
-     "dato": "marcan los dos en el 67% y el 40% de sus partidos",
-     "partido": "CSKA Sofia–FC Thun",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/853.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1012.png"
-    },
-    {
      "sel": "1636463|Both Teams Score|Yes",
      "texto": "Ambos marcan (Panathinaikos–Brighton)",
-     "cuota": 1.73,
-     "p": 0.563,
+     "cuota": 1.67,
+     "p": 0.573,
      "dato": "marcan los dos en el 100% y el 23% de sus partidos",
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
@@ -1872,8 +1899,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/735.png"
     }
    ],
-   "cuota": 13.46,
-   "prob": 0.043,
+   "cuota": 12.4,
+   "prob": 0.045,
    "clave": "tema-2026-12-17-btts",
    "titulo": "⚽⚽ Ambos marcan · jueves",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -1888,10 +1915,10 @@
     {
      "sel": "1636463|Total - Home|Over 0.5",
      "texto": "Panathinaikos marca",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.872,
      "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
+     "nota": 0.9618383395894775,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1899,42 +1926,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
+     "sel": "1636481|Double Chance|Home/Draw",
+     "texto": "Universitatea Craiova o empate",
      "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.84,
-     "equipo": "Atalanta",
-     "lado": "L",
-     "partido": "Atalanta–Mjallby AIF",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/499.png",
-     "logo_v": "https://media.api-sports.io/football/teams/2240.png"
-    },
-    {
-     "sel": "1636380|Away Player Shots|Ivan Azon - 2",
-     "texto": "Ivan Azon: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,48 por 90' (1-2-4-2-6-3)",
-     "nota": 0.84,
-     "equipo": "Getafe",
-     "lado": "V",
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
-    },
-    {
-     "sel": "1636481|Goals Over/Under First Half|Over 0.5",
-     "texto": "Gol en la 1ª parte",
-     "cuota": 1.4,
-     "p": 0.791,
-     "dato": "1,6 goles de media en las primeras partes de los dos",
-     "nota": 0.8245503776054189,
+     "p": 0.783,
+     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
+     "nota": 0.8109284398415026,
      "partido": "Universitatea Craiova–FC Copenhagen",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1942,12 +1939,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/400.png"
     },
     {
+     "sel": "1636398|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.62,
+     "p": 0.771,
+     "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
+     "nota": 0.8710040654810303,
+     "partido": "FK Crvena Zvezda–Trabzonspor",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/598.png",
+     "logo_v": "https://media.api-sports.io/football/teams/998.png"
+    },
+    {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8403205827632242,
+     "nota": 0.8475763400749887,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1955,17 +1965,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/608.png"
     },
     {
-     "sel": "1636398|Corners 1x2|Home",
-     "texto": "FK Crvena Zvezda saca más córners",
-     "cuota": 1.73,
-     "p": 0.705,
-     "dato": "5,5 córners de FK Crvena Zvezda contra 3,4 del rival",
-     "nota": 0.7689390128896745,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
+     "sel": "1636380|Corners 1x2|Home",
+     "texto": "Ajax saca más córners",
+     "cuota": 1.4,
+     "p": 0.728,
+     "dato": "6,1 córners de Ajax contra 3,7 del rival",
+     "nota": 0.7182081484705027,
+     "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
+     "logo_l": "https://media.api-sports.io/football/teams/194.png",
+     "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
      "sel": "1654375|Home Corners Over/Under|Over 3.5",
@@ -1979,19 +1989,6 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/715.png",
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
-    {
-     "sel": "1636387|Home Corners Over/Under|Over 4.5",
-     "texto": "Borac Banja Luka: más de 4,5 córners",
-     "cuota": 1.67,
-     "p": 0.687,
-     "dato": "Borac Banja Luka saca 5,4 córners y el rival concede 6,2",
-     "nota": 0.7271618280129901,
-     "partido": "Borac Banja Luka–Riga",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
-     "logo_v": "https://media.api-sports.io/football/teams/10124.png"
     },
     {
      "sel": "1636400|Goals Over/Under|Over 2.5",
@@ -2033,9 +2030,23 @@
      "logo_l": "https://media.api-sports.io/football/teams/606.png",
      "logo_v": "https://media.api-sports.io/football/teams/735.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1636387|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Borac Banja Luka–Riga)",
+     "cuota": 1.5,
+     "p": 0.553,
+     "dato": "marcan los dos en el 50% y el 50% de sus partidos",
+     "nota": 0.553,
+     "partido": "Borac Banja Luka–Riga",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
+     "logo_v": "https://media.api-sports.io/football/teams/10124.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 101.86,
+   "cuota": 61.05,
    "prob": 0.026
   },
   {
@@ -2045,58 +2056,17 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1636384|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.84,
-     "equipo": "Atalanta",
-     "lado": "L",
-     "partido": "Atalanta–Mjallby AIF",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/499.png",
-     "logo_v": "https://media.api-sports.io/football/teams/2240.png"
-    },
-    {
-     "sel": "1636481|Double Chance|Home/Draw",
-     "texto": "Universitatea Craiova o empate",
-     "cuota": 1.4,
-     "p": 0.783,
-     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
-     "nota": 0.8109284398415026,
-     "partido": "Universitatea Craiova–FC Copenhagen",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/632.png",
-     "logo_v": "https://media.api-sports.io/football/teams/400.png"
-    },
-    {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8403205827632242,
+     "nota": 0.8475763400749887,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/397.png",
      "logo_v": "https://media.api-sports.io/football/teams/608.png"
-    },
-    {
-     "sel": "1636380|Corners 1x2|Home",
-     "texto": "Ajax saca más córners",
-     "cuota": 1.4,
-     "p": 0.728,
-     "dato": "6,1 córners de Ajax contra 3,7 del rival",
-     "nota": 0.7182081484705027,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
      "sel": "1636413|Corners 1x2|Home",
@@ -2138,12 +2108,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
     },
     {
+     "sel": "1636481|To Win Either Half|Home",
+     "texto": "Universitatea Craiova gana alguna de las dos partes",
+     "cuota": 1.73,
+     "p": 0.68,
+     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
+     "nota": 0.722698397572699,
+     "partido": "Universitatea Craiova–FC Copenhagen",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/632.png",
+     "logo_v": "https://media.api-sports.io/football/teams/400.png"
+    },
+    {
      "sel": "1636398|Both Teams Score|Yes",
      "texto": "Ambos marcan (FK Crvena Zvezda–Trabzonspor)",
-     "cuota": 1.5,
-     "p": 0.623,
+     "cuota": 1.53,
+     "p": 0.617,
      "dato": "marcan los dos en el 40% y el 67% de sus partidos",
-     "nota": 0.623,
+     "nota": 0.617,
      "partido": "FK Crvena Zvezda–Trabzonspor",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -2154,10 +2137,10 @@
     {
      "sel": "1636400|Both Teams Score|Yes",
      "texto": "Ambos marcan (CSKA Sofia–FC Thun)",
-     "cuota": 1.57,
-     "p": 0.598,
+     "cuota": 1.53,
+     "p": 0.605,
      "dato": "marcan los dos en el 67% y el 40% de sus partidos",
-     "nota": 0.598,
+     "nota": 0.605,
      "partido": "CSKA Sofia–FC Thun",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -2166,12 +2149,26 @@
      "solo_todo": true
     },
     {
+     "sel": "1636380|Home Team Total Cards|Over 1.5",
+     "texto": "Ajax ve 2 o más tarjetas",
+     "cuota": 1.57,
+     "p": 0.603,
+     "dato": "2,0 tarjetas de media para Ajax en este cruce",
+     "nota": 0.603,
+     "partido": "Ajax–Getafe",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/194.png",
+     "logo_v": "https://media.api-sports.io/football/teams/546.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1636463|Both Teams Score|Yes",
      "texto": "Ambos marcan (Panathinaikos–Brighton)",
-     "cuota": 1.73,
-     "p": 0.563,
+     "cuota": 1.67,
+     "p": 0.573,
      "dato": "marcan los dos en el 100% y el 23% de sus partidos",
-     "nota": 0.563,
+     "nota": 0.573,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -2194,8 +2191,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 111.72,
-   "prob": 0.014
+   "cuota": 108.89,
+   "prob": 0.013
   },
   {
    "clave": "todo-2026-12-19",
@@ -2306,6 +2303,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/540.png"
     },
     {
+     "sel": "1550237|Home Player Shots|Diego Moreira - 2",
+     "texto": "Diego Moreira: 2+ remates",
+     "cuota": 1.73,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 3,35 por 90' (5-3-4-3-2-3)",
+     "nota": 1.0952,
+     "equipo": "AC Milan",
+     "lado": "L",
+     "partido": "AC Milan–Como",
+     "hora": "2026-12-19T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/489.png",
+     "logo_v": "https://media.api-sports.io/football/teams/895.png"
+    },
+    {
      "sel": "1653667|Total - Home|Over 0.5",
      "texto": "Racing Colombes 92 marca",
      "cuota": 1.4,
@@ -2317,21 +2329,6 @@
      "liga": "Coupe de France",
      "logo_l": "https://media.api-sports.io/football/teams/3218.png",
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
-    },
-    {
-     "sel": "1550237|Player Fouls Committed|Jacobo Ramon - 1",
-     "texto": "Jacobo Ramon: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Como",
-     "lado": "V",
-     "partido": "AC Milan–Como",
-     "hora": "2026-12-19T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/489.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
     },
     {
      "sel": "1557523|Away Player Shots|Omar Marmoush - 2",
@@ -2366,10 +2363,10 @@
     {
      "sel": "1575258|Double Chance|Home/Draw",
      "texto": "RB Leipzig o empate",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.778,
      "dato": "RB Leipzig: DVVDV en sus últimos 5",
-     "nota": 0.8253538776679749,
+     "nota": 0.8018032511834635,
      "partido": "RB Leipzig–Borussia Dortmund",
      "hora": "2026-12-19T18:30",
      "liga": "Bundesliga",
@@ -2405,8 +2402,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 274.51,
-   "prob": 0.068
+   "cuota": 320.63,
+   "prob": 0.074
   },
   {
    "patas": [
@@ -2653,14 +2650,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1575258|Home Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
+     "sel": "1575258|Player Fouls Committed|Waldemar Anton - 1",
+     "texto": "Waldemar Anton: comete 1+ falta",
      "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
+     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
      "nota": 0.9000000000000001,
-     "equipo": "RB Leipzig",
-     "lado": "L",
+     "equipo": "Borussia Dortmund",
+     "lado": "V",
      "partido": "RB Leipzig–Borussia Dortmund",
      "hora": "2026-12-19T18:30",
      "liga": "Bundesliga",
@@ -2683,10 +2680,10 @@
     {
      "sel": "1570495|Total - Away|Over 0.5",
      "texto": "Real Sociedad marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.862,
      "dato": "marca 2,2 por partido y el rival encaja 1,1",
-     "nota": 1.0146254466322988,
+     "nota": 1.023856329880257,
      "partido": "Barcelona–Real Sociedad",
      "hora": "2026-12-19T21:00",
      "liga": "LaLiga",
@@ -2694,7 +2691,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 37.46,
+   "cuota": 38.44,
    "prob": 0.137,
    "clave": "dia-2026-12-19-b",
    "titulo": "📅 La del sábado · B",
@@ -2703,6 +2700,18 @@
   },
   {
    "patas": [
+    {
+     "sel": "1570501|Results/Both Teams Score|Home/Yes",
+     "texto": "Gana Sevilla y ambos marcan",
+     "cuota": 2.62,
+     "p": 0.335,
+     "dato": "Sevilla: VEEVD en sus últimos 5 · se esperan 2,1-1,2 goles",
+     "partido": "Sevilla–Racing Santander",
+     "hora": "2026-12-19T14:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/536.png",
+     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
+    },
     {
      "sel": "1575259|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Bayer Leverkusen y ambos marcan",
@@ -2714,18 +2723,6 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/169.png"
-    },
-    {
-     "sel": "1575264|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana SV Elversberg y ambos marcan",
-     "cuota": 3.1,
-     "p": 0.333,
-     "dato": "SV Elversberg: VDVDV en sus últimos 5 · se esperan 2,3-1,5 goles",
-     "partido": "SV Elversberg–Hamburger SV",
-     "hora": "2026-12-19T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/175.png"
     },
     {
      "sel": "1570495|Results/Both Teams Score|Home/Yes",
@@ -2740,8 +2737,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 13.03,
-   "prob": 0.06,
+   "cuota": 11.01,
+   "prob": 0.061,
    "clave": "tema-2026-12-19-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · sábado",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -2752,8 +2749,8 @@
     {
      "sel": "1570501|Both Teams Score|Yes",
      "texto": "Ambos marcan (Sevilla–Racing Santander)",
-     "cuota": 1.57,
-     "p": 0.605,
+     "cuota": 1.53,
+     "p": 0.613,
      "dato": "marcan los dos en el 62% y el 60% de sus partidos",
      "partido": "Sevilla–Racing Santander",
      "hora": "2026-12-19T14:00",
@@ -2822,8 +2819,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 10.33,
-   "prob": 0.075,
+   "cuota": 10.06,
+   "prob": 0.076,
    "clave": "tema-2026-12-19-btts",
    "titulo": "⚽⚽ Ambos marcan · sábado",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2851,12 +2848,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     },
     {
-     "sel": "1550244|Corners 1x2|Home",
-     "texto": "Sassuolo saca más córners",
-     "cuota": 1.5,
-     "p": 0.709,
-     "dato": "6,2 córners de Sassuolo contra 4,0 del rival",
-     "nota": 0.7400673737034621,
+     "sel": "1550244|Home Player Shots|Darryl Bakola - 1",
+     "texto": "Darryl Bakola: 1+ remate",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
+     "nota": 0.9240000000000002,
+     "equipo": "Sassuolo",
+     "lado": "L",
      "partido": "Sassuolo–Parma",
      "hora": "2026-12-19T15:00",
      "liga": "Serie A",
@@ -2948,14 +2947,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
     },
     {
-     "sel": "1550237|Player Fouls Committed|Strahinja Pavlovic - 1",
-     "texto": "Strahinja Pavlovic: comete 1+ falta",
-     "cuota": 1.67,
+     "sel": "1550237|Player Fouls Committed|Jacobo Ramon - 1",
+     "texto": "Jacobo Ramon: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
-     "nota": 0.934,
-     "equipo": "AC Milan",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
+     "nota": 0.864,
+     "equipo": "Como",
+     "lado": "V",
      "partido": "AC Milan–Como",
      "hora": "2026-12-19T18:00",
      "liga": "Serie A",
@@ -2993,14 +2992,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1575258|Home Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
+     "sel": "1575258|Player Fouls Committed|Waldemar Anton - 1",
+     "texto": "Waldemar Anton: comete 1+ falta",
      "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
+     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
      "nota": 0.9000000000000001,
-     "equipo": "RB Leipzig",
-     "lado": "L",
+     "equipo": "Borussia Dortmund",
+     "lado": "V",
      "partido": "RB Leipzig–Borussia Dortmund",
      "hora": "2026-12-19T18:30",
      "liga": "Bundesliga",
@@ -3008,12 +3007,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
-     "sel": "1550238|Shots.1x2|Home",
-     "texto": "AS Roma remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.687,
-     "dato": "17,0 remates de AS Roma contra 13,8 del rival",
-     "nota": 0.702841665053117,
+     "sel": "1550238|Away Player Shots Total|Over 11.5",
+     "texto": "Juventus: más de 11,5 remates",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (18-12-23-6-12-16-24-13)",
+     "nota": 0.96,
+     "lado": "V",
      "partido": "AS Roma–Juventus",
      "hora": "2026-12-19T20:45",
      "liga": "Serie A",
@@ -3036,8 +3036,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 356.85,
-   "prob": 0.056
+   "cuota": 398.79,
+   "prob": 0.073
   },
   {
    "clave": "todo-2026-12-19-3",
@@ -3046,12 +3046,29 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550244|Shots.1x2|Home",
-     "texto": "Sassuolo remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.846,
-     "dato": "17,2 remates de Sassuolo contra 11,2 del rival",
-     "nota": 0.9188058355378388,
+     "sel": "1557519|Away Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.9240000000000002,
+     "equipo": "Newcastle",
+     "lado": "V",
+     "partido": "Brentford–Newcastle",
+     "hora": "2026-12-19T13:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/55.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
+    },
+    {
+     "sel": "1550244|Away Player Shots|Enrico Del Prato - 1",
+     "texto": "Enrico Del Prato: 1+ remate",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-1-4-0-1-1)",
+     "nota": 0.934,
+     "equipo": "Parma",
+     "lado": "V",
      "partido": "Sassuolo–Parma",
      "hora": "2026-12-19T15:00",
      "liga": "Serie A",
@@ -3087,19 +3104,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/192.png"
     },
     {
-     "sel": "1575264|ShotOnTarget 1x2|Home",
-     "texto": "SV Elversberg remata más a puerta",
-     "cuota": 1.53,
-     "p": 0.686,
-     "dato": "5,8 remates a puerta de SV Elversberg contra 3,8 del rival",
-     "nota": 0.7055471930786881,
-     "partido": "SV Elversberg–Hamburger SV",
-     "hora": "2026-12-19T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/175.png"
-    },
-    {
      "sel": "1557518|Player Fouls Committed|Adam Smith - 1",
      "texto": "Adam Smith: comete 1+ falta",
      "cuota": 1.44,
@@ -3115,14 +3119,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/1346.png"
     },
     {
-     "sel": "1557524|Away Player Shots|Mohamed Belloumi - 2",
-     "texto": "Mohamed Belloumi: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
-     "nota": 0.934,
-     "equipo": "Hull City",
-     "lado": "V",
+     "sel": "1557524|Goalkeeper Saves|Gianluigi Donnarumma - 2",
+     "texto": "Gianluigi Donnarumma: 2+ paradas",
+     "cuota": 1.73,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
+     "nota": 0.8793928571428572,
+     "equipo": "Manchester City",
+     "lado": "L",
      "partido": "Manchester City–Hull City",
      "hora": "2026-12-19T16:00",
      "liga": "Premier League",
@@ -3158,13 +3162,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
     },
     {
-     "sel": "1550237|Away Player Shots Total|Over 12.5",
-     "texto": "Como: más de 12,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (5-10-15-18-21-14-14-15)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
+     "sel": "1550237|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.934,
+     "equipo": "AC Milan",
+     "lado": "L",
      "partido": "AC Milan–Como",
      "hora": "2026-12-19T18:00",
      "liga": "Serie A",
@@ -3202,12 +3207,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1575258|To Win Either Half|Home",
-     "texto": "RB Leipzig gana alguna de las dos partes",
-     "cuota": 1.57,
-     "p": 0.696,
-     "dato": "RB Leipzig: DVVDV en sus últimos 5",
-     "nota": 0.7284160209523245,
+     "sel": "1575258|Player Fouls Committed|Willi Orban - 1",
+     "texto": "Willi Orban: comete 1+ falta",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
+     "nota": 0.96,
+     "equipo": "RB Leipzig",
+     "lado": "L",
      "partido": "RB Leipzig–Borussia Dortmund",
      "hora": "2026-12-19T18:30",
      "liga": "Bundesliga",
@@ -3215,12 +3222,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
-     "sel": "1550238|Total - Away|Over 0.5",
-     "texto": "Juventus marca",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "marca 1,7 por partido y el rival encaja 0,9",
-     "nota": 0.7783479759210893,
+     "sel": "1550238|Total Shots|Over 27.5",
+     "texto": "Más de 27,5 remates en el partido",
+     "cuota": 1.8,
+     "p": 0.714,
+     "dato": "30,8 remates de media entre los dos",
+     "nota": 0.7972719184341984,
      "partido": "AS Roma–Juventus",
      "hora": "2026-12-19T20:45",
      "liga": "Serie A",
@@ -3228,14 +3235,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     },
     {
-     "sel": "1570495|Away Player Shots|Benat Turrientes - 1",
-     "texto": "Benat Turrientes: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,82 por 90' (1-2-2-3-1-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Real Sociedad",
-     "lado": "V",
+     "sel": "1570495|Total - Away|Over 0.5",
+     "texto": "Real Sociedad marca",
+     "cuota": 1.57,
+     "p": 0.862,
+     "dato": "marca 2,2 por partido y el rival encaja 1,1",
+     "nota": 1.023856329880257,
      "partido": "Barcelona–Real Sociedad",
      "hora": "2026-12-19T21:00",
      "liga": "LaLiga",
@@ -3243,8 +3248,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     }
    ],
-   "cuota": 346.93,
-   "prob": 0.026
+   "cuota": 637.02,
+   "prob": 0.037
   },
   {
    "clave": "todo-2026-12-20",
@@ -3253,14 +3258,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550240|Away Player Shots|Tommaso Pobega - 1",
-     "texto": "Tommaso Pobega: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,88 por 90' (1-1-1-3)",
-     "nota": 0.976,
-     "equipo": "Bologna",
-     "lado": "V",
+     "sel": "1550240|Shots.1x2|Home",
+     "texto": "Fiorentina remata más que el rival",
+     "cuota": 1.44,
+     "p": 0.695,
+     "dato": "15,6 remates de Fiorentina contra 12,4 del rival",
+     "nota": 0.6828958167679012,
      "partido": "Fiorentina–Bologna",
      "hora": "2026-12-20T12:30",
      "liga": "Serie A",
@@ -3423,14 +3426,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/163.png"
     },
     {
-     "sel": "1550239|Home Player Shots|Nikola Krstovic - 3",
-     "texto": "Nikola Krstovic: 3+ remates",
-     "cuota": 1.57,
+     "sel": "1550239|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 4,35 por 90' (6-4-3-2-6-4)",
-     "nota": 0.9140000000000001,
-     "equipo": "Atalanta",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.84,
+     "equipo": "Napoli",
+     "lado": "V",
      "partido": "Atalanta–Napoli",
      "hora": "2026-12-20T20:45",
      "liga": "Serie A",
@@ -3438,12 +3441,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
-     "sel": "1570497|Total - Home|Over 0.5",
-     "texto": "Deportivo La Coruna marca",
-     "cuota": 1.57,
-     "p": 0.797,
-     "dato": "marca 1,2 por partido y el rival encaja 1,2",
-     "nota": 0.9081944688022802,
+     "sel": "1570497|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.934,
+     "equipo": "Real Madrid",
+     "lado": "V",
      "partido": "Deportivo La Coruna–Real Madrid",
      "hora": "2026-12-20T21:00",
      "liga": "LaLiga",
@@ -3451,20 +3456,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     }
    ],
-   "cuota": 504.44,
-   "prob": 0.054
+   "cuota": 492.14,
+   "prob": 0.043
   },
   {
    "patas": [
     {
-     "sel": "1550240|Away Player Shots|Tommaso Pobega - 1",
-     "texto": "Tommaso Pobega: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1550240|Player Fouls Committed|Radu Dragusin - 1",
+     "texto": "Radu Dragusin: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,88 por 90' (1-1-1-3)",
-     "nota": 0.976,
-     "equipo": "Bologna",
-     "lado": "V",
+     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Fiorentina",
+     "lado": "L",
      "partido": "Fiorentina–Bologna",
      "hora": "2026-12-20T12:30",
      "liga": "Serie A",
@@ -3590,7 +3595,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     }
    ],
-   "cuota": 30.29,
+   "cuota": 31.16,
    "prob": 0.201,
    "clave": "dia-2026-12-20-a",
    "titulo": "📅 La del domingo · A",
@@ -3599,6 +3604,21 @@
   },
   {
    "patas": [
+    {
+     "sel": "1550240|Away Player Shots|Tommaso Pobega - 1",
+     "texto": "Tommaso Pobega: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,88 por 90' (1-1-1-3)",
+     "nota": 0.976,
+     "equipo": "Bologna",
+     "lado": "V",
+     "partido": "Fiorentina–Bologna",
+     "hora": "2026-12-20T12:30",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/502.png",
+     "logo_v": "https://media.api-sports.io/football/teams/500.png"
+    },
     {
      "sel": "1557525|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
@@ -3613,6 +3633,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/65.png",
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
+    },
+    {
+     "sel": "1557526|Home Player Shots|Jules Ahoka - 1",
+     "texto": "Jules Ahoka: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,63 por 90' (1-1-1-2-4-0)",
+     "nota": 0.84,
+     "equipo": "Sunderland",
+     "lado": "L",
+     "partido": "Sunderland–Crystal Palace",
+     "hora": "2026-12-20T15:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1575260|Both Teams Score|Yes",
@@ -3698,36 +3733,23 @@
      "solo_todo": true
     },
     {
-     "sel": "1550239|Home Player Shots|Nikola Krstovic - 3",
-     "texto": "Nikola Krstovic: 3+ remates",
-     "cuota": 1.57,
+     "sel": "1550239|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 4,35 por 90' (6-4-3-2-6-4)",
-     "nota": 0.9140000000000001,
-     "equipo": "Atalanta",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.84,
+     "equipo": "Napoli",
+     "lado": "V",
      "partido": "Atalanta–Napoli",
      "hora": "2026-12-20T20:45",
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/499.png",
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
-    },
-    {
-     "sel": "1570497|Total - Home|Over 0.5",
-     "texto": "Deportivo La Coruna marca",
-     "cuota": 1.57,
-     "p": 0.797,
-     "dato": "marca 1,2 por partido y el rival encaja 1,2",
-     "nota": 0.9081944688022802,
-     "partido": "Deportivo La Coruna–Real Madrid",
-     "hora": "2026-12-20T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
     }
    ],
-   "cuota": 32.46,
-   "prob": 0.066,
+   "cuota": 36.13,
+   "prob": 0.059,
    "clave": "dia-2026-12-20-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -3798,8 +3820,8 @@
     {
      "sel": "1570497|Both Teams Score|Yes",
      "texto": "Ambos marcan (Deportivo La Coruna–Real Madrid)",
-     "cuota": 1.67,
-     "p": 0.629,
+     "cuota": 1.7,
+     "p": 0.624,
      "dato": "marcan los dos en el 88% y el 67% de sus partidos",
      "partido": "Deportivo La Coruna–Real Madrid",
      "hora": "2026-12-20T21:00",
@@ -3808,7 +3830,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     }
    ],
-   "cuota": 14.57,
+   "cuota": 14.84,
    "prob": 0.057,
    "clave": "tema-2026-12-20-btts",
    "titulo": "⚽⚽ Ambos marcan · domingo",
@@ -3821,6 +3843,21 @@
    "expl": "Una pata de cada partido del domingo 20 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1550240|Player Fouls Committed|Radu Dragusin - 1",
+     "texto": "Radu Dragusin: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Fiorentina",
+     "lado": "L",
+     "partido": "Fiorentina–Bologna",
+     "hora": "2026-12-20T12:30",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/502.png",
+     "logo_v": "https://media.api-sports.io/football/teams/500.png"
+    },
     {
      "sel": "1557525|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
@@ -3874,20 +3911,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/51.png",
      "logo_v": "https://media.api-sports.io/football/teams/57.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1550246|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Venezia–Monza)",
-     "cuota": 1.67,
-     "p": 0.588,
-     "dato": "marcan los dos en el 44% y el 78% de sus partidos",
-     "nota": 0.588,
-     "partido": "Venezia–Monza",
-     "hora": "2026-12-20T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/517.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1579.png",
      "solo_todo": true
     },
     {
@@ -3990,14 +4013,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/797.png"
     },
     {
-     "sel": "1550239|Home Player Shots|Thomas Kristensen - 1",
-     "texto": "Thomas Kristensen: 1+ remate",
-     "cuota": 1.73,
+     "sel": "1550239|Player Fouls Committed|Andre-Franck Anguissa - 1",
+     "texto": "Andre-Franck Anguissa: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-2-2-1-0-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Atalanta",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-2-3-1-0-1)",
+     "nota": 0.84,
+     "equipo": "Napoli",
+     "lado": "V",
      "partido": "Atalanta–Napoli",
      "hora": "2026-12-20T20:45",
      "liga": "Serie A",
@@ -4005,22 +4028,23 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
-     "sel": "1570497|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Deportivo La Coruna–Real Madrid)",
+     "sel": "1570497|Home Player Shots|Luismi Cruz - 1",
+     "texto": "Luismi Cruz: 1+ remate",
      "cuota": 1.67,
-     "p": 0.629,
-     "dato": "marcan los dos en el 88% y el 67% de sus partidos",
-     "nota": 0.629,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (0-1-2-1-1-1)",
+     "nota": 0.934,
+     "equipo": "Deportivo La Coruna",
+     "lado": "L",
      "partido": "Deportivo La Coruna–Real Madrid",
      "hora": "2026-12-20T21:00",
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
     }
    ],
-   "cuota": 355.18,
-   "prob": 0.012
+   "cuota": 247.84,
+   "prob": 0.022
   },
   {
    "clave": "todo-2026-12-20-3",
@@ -4028,6 +4052,21 @@
    "expl": "Una pata de cada partido del domingo 20 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1550240|Away Player Shots|Tommaso Pobega - 1",
+     "texto": "Tommaso Pobega: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,88 por 90' (1-1-1-3)",
+     "nota": 0.976,
+     "equipo": "Bologna",
+     "lado": "V",
+     "partido": "Fiorentina–Bologna",
+     "hora": "2026-12-20T12:30",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/502.png",
+     "logo_v": "https://media.api-sports.io/football/teams/500.png"
+    },
     {
      "sel": "1557525|Away Player Shots|Thierno Barry - 2",
      "texto": "Thierno Barry: 2+ remates",
@@ -4042,21 +4081,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/65.png",
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
-    },
-    {
-     "sel": "1550246|Away Player Shots|Samuele Birindelli - 1",
-     "texto": "Samuele Birindelli: 1+ remate",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
-     "nota": 1.0568000000000002,
-     "equipo": "Monza",
-     "lado": "V",
-     "partido": "Venezia–Monza",
-     "hora": "2026-12-20T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/517.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1579.png"
     },
     {
      "sel": "1557520|Player Fouls Committed|Maxim De Cuyper - 1",
@@ -4100,6 +4124,20 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/503.png",
      "logo_v": "https://media.api-sports.io/football/teams/490.png"
+    },
+    {
+     "sel": "1550246|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Venezia–Monza)",
+     "cuota": 1.67,
+     "p": 0.588,
+     "dato": "marcan los dos en el 44% y el 78% de sus partidos",
+     "nota": 0.588,
+     "partido": "Venezia–Monza",
+     "hora": "2026-12-20T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/517.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1579.png",
+     "solo_todo": true
     },
     {
      "sel": "1575260|Both Teams Score|Yes",
@@ -4187,26 +4225,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/539.png"
     },
     {
-     "sel": "1570493|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Alaves–Elche)",
-     "cuota": 1.8,
-     "p": 0.581,
-     "dato": "marcan los dos en el 62% y el 70% de sus partidos",
-     "nota": 0.581,
-     "partido": "Alaves–Elche",
-     "hora": "2026-12-20T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/542.png",
-     "logo_v": "https://media.api-sports.io/football/teams/797.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1550239|Double Chance|Home/Draw",
-     "texto": "Atalanta o empate",
-     "cuota": 1.53,
-     "p": 0.702,
-     "dato": "Atalanta: VEEDE en sus últimos 5",
-     "nota": 0.7334210075672383,
+     "sel": "1550239|Player Fouls Committed|Eljif Elmas - 1",
+     "texto": "Eljif Elmas: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
+     "nota": 0.864,
+     "equipo": "Atalanta",
+     "lado": "L",
      "partido": "Atalanta–Napoli",
      "hora": "2026-12-20T20:45",
      "liga": "Serie A",
@@ -4216,10 +4242,10 @@
     {
      "sel": "1570497|Total - Home|Over 0.5",
      "texto": "Deportivo La Coruna marca",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "p": 0.797,
      "dato": "marca 1,2 por partido y el rival encaja 1,2",
-     "nota": 0.9081944688022802,
+     "nota": 0.9181131588415279,
      "partido": "Deportivo La Coruna–Real Madrid",
      "hora": "2026-12-20T21:00",
      "liga": "LaLiga",
@@ -4227,8 +4253,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     }
    ],
-   "cuota": 299.29,
-   "prob": 0.019
+   "cuota": 240.47,
+   "prob": 0.022
   }
  ],
  "otras_ligas": false,
