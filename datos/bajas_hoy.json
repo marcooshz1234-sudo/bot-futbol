@@ -28878,9 +28878,71 @@
     "motivo": "Knee Injury"
    }
   ],
-  "1565335": []
+  "1565335": [],
+  "1552268": [
+   {
+    "equipo": 427,
+    "jugador": "G. Caschili",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 427,
+    "jugador": "E. Demircan",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 427,
+    "jugador": "T. Owusu",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 427,
+    "jugador": "J. Seedorf",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "M. Delanghe",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "J. Hoogma",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "A. Lachkar",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "T. Didillon Hodl",
+    "tipo": "Questionable",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "F. Stam",
+    "tipo": "Questionable",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "U. van Aalst",
+    "tipo": "Questionable",
+    "motivo": "Shoulder Injury"
+   }
+  ]
  },
- "ultima": "2026-12-17T13:49:32.835195+01:00",
+ "ultima": "2026-12-17T14:22:46.146456+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

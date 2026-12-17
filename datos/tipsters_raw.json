@@ -1491,13 +1491,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48014",
-   "fecha": "2026-12-11T19:59",
-   "texto": "💤… ¡Últimas 5 Plazas",
-   "foto": false,
-   "visto": "2026-12-11T20:08"
-  },
-  {
    "id": "-1001468963672/48015",
    "fecha": "2026-12-11T20:31",
    "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
@@ -2986,6 +2979,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-17T14:09"
+  },
+  {
+   "id": "-1001468963672/48232",
+   "fecha": "2026-12-17T14:16",
+   "texto": "📍TENEMOS ESTA APUESTA PENDIENTE \n👉 ¡Hazla ahora antes de que la cuota baje!",
+   "foto": false,
+   "visto": "2026-12-17T14:23"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5333,14 +5333,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102366",
-   "fecha": "2026-12-14T14:35",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T14:38",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102366.jpg"
-  },
-  {
    "id": "-1001550157115/102368",
    "fecha": "2026-12-14T14:37",
    "texto": "⏳🔈 Grupo diseñado exclusivamente para quienes entienden que apostar con método, análisis y gestión es la única forma real de generar resultados. Análisis seleccionado tras un estudio detallado de contexto táctico, forma y líneas de mercado. También nuestra combinada, usando una estrategia construida con lógica y equilibrio entre riesgo y valor.\n\n⏳ No esperes a ver cómo otros aumentan aún banca. Sumate, apuesta con criterio y marcá la diferencia.",
@@ -6823,6 +6815,14 @@
    "foto": true,
    "visto": "2026-12-17T13:34",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102566.jpg"
+  },
+  {
+   "id": "-1001550157115/102571",
+   "fecha": "2026-12-17T14:22",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T14:23",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102571.jpg"
   }
  ],
  "MisterBasquet 🏀": [
