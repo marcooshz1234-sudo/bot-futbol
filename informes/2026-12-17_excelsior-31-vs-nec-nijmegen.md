@@ -1,7 +1,7 @@
 # Excelsior '31 – NEC Nijmegen
 **KNVB Beker** · Round of 32 · 17/12/2026 18:45 (hora España) · Sportpark De Koerbelt
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:00_

@@ -1,7 +1,7 @@
 # Birmingham – West Ham
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · St. Andrew's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:01_

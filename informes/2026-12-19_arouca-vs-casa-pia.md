@@ -1,7 +1,7 @@
 # Arouca – Casa Pia
-**Primeira Liga** · Regular Season - 15 · 19/12/2026 21:30 (hora España)
+**Primeira Liga** · Regular Season - 15 · 19/12/2026 21:30 (hora España) · Estádio Municipal de Arouca
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:03_

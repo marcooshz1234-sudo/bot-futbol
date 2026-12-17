@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17 01:07",
+ "generado": "2026-12-17 06:49",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -247,6 +247,8 @@
        "valor_mercado": 0.0,
        "movimiento": 0.058,
        "cuota_inicial": 1.73,
+       "arbitro": "D. Arcediano",
+       "arbitro_tarjetas": null,
        "prob_aprendida": 0.628
       }
      ],
@@ -273,6 +275,8 @@
      "ventaja": 0.238,
      "detalle": "Frosinone 8/10 · Lazio 8/10",
      "valor_mercado": 0.134,
+     "arbitro": "Simone Sozza",
+     "arbitro_tarjetas": 2.9,
      "posiciones": [
       6,
       1,
@@ -299,6 +303,8 @@
      "valor_mercado": 0.023,
      "movimiento": -0.109,
      "cuota_inicial": 2.02,
+     "arbitro": "Simone Sozza",
+     "arbitro_tarjetas": 2.9,
      "posiciones": [
       6,
       1,
@@ -325,6 +331,8 @@
      "ventaja": 0.238,
      "detalle": "Frosinone 8/10 · Lazio 8/10",
      "valor_mercado": 0.134,
+     "arbitro": "Simone Sozza",
+     "arbitro_tarjetas": 2.9,
      "posiciones": [
       6,
       1,
@@ -359,6 +367,8 @@
        "ventaja": 0.238,
        "detalle": "Frosinone 8/10 · Lazio 8/10",
        "valor_mercado": 0.134,
+       "arbitro": "Simone Sozza",
+       "arbitro_tarjetas": 2.9,
        "posiciones": [
         6,
         1,
@@ -383,6 +393,8 @@
        "ventaja": 0.187,
        "detalle": "Lecce 6/10 · Inter 8/10",
        "valor_mercado": 0.071,
+       "arbitro": "Juan Luca Sacchi",
+       "arbitro_tarjetas": 3.3,
        "posiciones": [
         15,
         2,
@@ -483,6 +495,8 @@
      "ventaja": 0.179,
      "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
      "valor_mercado": 0.122,
+     "arbitro": "Daniel Siebert",
+     "arbitro_tarjetas": 3.9,
      "posiciones": [
       2,
       6,
@@ -604,6 +618,8 @@
      "ventaja": 0.179,
      "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
      "valor_mercado": 0.122,
+     "arbitro": "Daniel Siebert",
+     "arbitro_tarjetas": 3.9,
      "posiciones": [
       2,
       6,
@@ -729,6 +745,8 @@
        "ventaja": 0.179,
        "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
        "valor_mercado": 0.122,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
         2,
         6,
@@ -978,6 +996,8 @@
        "valor_mercado": 0.102,
        "movimiento": -0.025,
        "cuota_inicial": 2.0,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
         2,
         6,
@@ -1057,6 +1077,8 @@
        "valor_mercado": 0.102,
        "movimiento": -0.025,
        "cuota_inicial": 2.0,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
         2,
         6,
@@ -1105,6 +1127,8 @@
        "ventaja": 0.072,
        "detalle": "FC Augsburg 6/10 · SC Paderborn 07 7/10",
        "valor_mercado": 0.042,
+       "arbitro": "Harm Osmers",
+       "arbitro_tarjetas": 4.4,
        "posiciones": [
         9,
         15,

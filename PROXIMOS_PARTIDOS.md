@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 17/12/2026 01:04 (hora España). Partidos guardados en la base de datos: 3397._
+_Actualizado el 17/12/2026 06:46 (hora España). Partidos guardados en la base de datos: 3397._
 
 
 ## Jueves 17/12
@@ -128,7 +128,7 @@ _Actualizado el 17/12/2026 01:04 (hora España). Partidos guardados en la base d
 - 16:15 · Segunda División · [Tenerife – Oviedo](informes/2026-12-20_tenerife-vs-oviedo.md) · 1X2: 2.10 / 3.20 / 3.40
 - 16:30 · Primeira Liga · [Nacional – Moreirense](informes/2026-12-20_nacional-vs-moreirense.md) · 1X2: 2.60 / 3.20 / 2.80
 - 16:45 · Eredivisie · [GO Ahead Eagles – Ajax](informes/2026-12-20_go-ahead-eagles-vs-ajax.md) · 1X2: 4.50 / 4.33 / 1.60
-- 17:00 · Segunda Liga · [Portimonense – Lusitânia Lourosa](informes/2026-12-20_portimonense-vs-lusitania-lourosa.md)
+- 17:00 · Segunda Liga · [Portimonense – Lusitânia Lourosa](informes/2026-12-20_portimonense-vs-lusitania-lourosa.md) · 1X2: 2.38 / 3.10 / 2.70
 - 17:00 · Segunda Liga · [Tondela – Benfica B](informes/2026-12-20_tondela-vs-benfica-b.md)
 - 17:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-20_fc-porto-b-vs-sporting-cp-b.md)
 - 17:00 · Segunda Liga · [União de Leiria – Felgueiras 1932](informes/2026-12-20_uniao-de-leiria-vs-felgueiras-1932.md) · 1X2: 2.00 / 3.20 / 3.30

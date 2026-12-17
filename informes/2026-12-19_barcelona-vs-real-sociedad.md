@@ -1,7 +1,7 @@
 # Barcelona – Real Sociedad
-**LaLiga** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Camp Nou
+**LaLiga** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Spotify Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 06:46._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 01:03_
