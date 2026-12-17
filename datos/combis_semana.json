@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-17",
- "generado": "2026-12-17T18:43+01:00",
+ "generado": "2026-12-17T19:16+01:00",
  "rango": [
   "2026-12-17",
   "2026-12-20"
@@ -1501,17 +1501,17 @@
      "hora": "2026-12-17T21:00"
     },
     {
-     "sel": "1636481|Double Chance|Home/Draw",
-     "texto": "Universitatea Craiova o empate",
-     "cuota": 1.4,
-     "p": 0.783,
+     "sel": "1636481|To Win Either Half|Home",
+     "texto": "Universitatea Craiova gana alguna de las dos partes",
+     "cuota": 1.73,
+     "p": 0.68,
      "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
-     "nota": 0.8109284398415026,
+     "nota": 0.722698397572699,
      "partido": "Universitatea Craiova–FC Copenhagen",
      "hora": "2026-12-17T21:00"
     }
    ],
-   "cuota": 1.96
+   "cuota": 2.42
   },
   {
    "equipo": "Granada CF",
@@ -1926,19 +1926,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1636481|Double Chance|Home/Draw",
-     "texto": "Universitatea Craiova o empate",
-     "cuota": 1.4,
-     "p": 0.783,
-     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
-     "nota": 0.8109284398415026,
-     "partido": "Universitatea Craiova–FC Copenhagen",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/632.png",
-     "logo_v": "https://media.api-sports.io/football/teams/400.png"
-    },
-    {
      "sel": "1636398|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.62,
@@ -2004,6 +1991,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/1012.png"
     },
     {
+     "sel": "1636481|To Win Either Half|Home",
+     "texto": "Universitatea Craiova gana alguna de las dos partes",
+     "cuota": 1.73,
+     "p": 0.68,
+     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
+     "nota": 0.722698397572699,
+     "partido": "Universitatea Craiova–FC Copenhagen",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/632.png",
+     "logo_v": "https://media.api-sports.io/football/teams/400.png"
+    },
+    {
      "sel": "1636413|Both Teams Score|Yes",
      "texto": "Ambos marcan (Gent–Brann)",
      "cuota": 1.53,
@@ -2046,8 +2046,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 61.05,
-   "prob": 0.026
+   "cuota": 75.44,
+   "prob": 0.022
   },
   {
    "clave": "todo-2026-12-17-3",
@@ -2055,6 +2055,21 @@
    "expl": "Una pata de cada partido del jueves 17 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1636481|Home Player Shots|Tudor Baluta - 1",
+     "texto": "Tudor Baluta: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,68 por 90' (3-2-1-2-1-1)",
+     "nota": 0.976,
+     "equipo": "Universitatea Craiova",
+     "lado": "L",
+     "partido": "Universitatea Craiova–FC Copenhagen",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/632.png",
+     "logo_v": "https://media.api-sports.io/football/teams/400.png"
+    },
     {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
@@ -2106,19 +2121,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/3364.png",
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
-    },
-    {
-     "sel": "1636481|To Win Either Half|Home",
-     "texto": "Universitatea Craiova gana alguna de las dos partes",
-     "cuota": 1.73,
-     "p": 0.68,
-     "dato": "Universitatea Craiova: VVVVE en sus últimos 5",
-     "nota": 0.722698397572699,
-     "partido": "Universitatea Craiova–FC Copenhagen",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/632.png",
-     "logo_v": "https://media.api-sports.io/football/teams/400.png"
     },
     {
      "sel": "1636398|Both Teams Score|Yes",
@@ -2191,8 +2193,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 108.89,
-   "prob": 0.013
+   "cuota": 88.12,
+   "prob": 0.016
   },
   {
    "clave": "todo-2026-12-19",
