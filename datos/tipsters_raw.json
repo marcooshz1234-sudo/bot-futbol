@@ -1,13 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37069",
-   "fecha": "2026-11-12T17:10",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-12T18:26"
-  },
-  {
    "id": "Tipsanalistas/37070",
    "fecha": "2026-11-12T17:30",
    "texto": "",
@@ -1487,6 +1480,13 @@
    "foto": true,
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37279.jpg",
    "visto": "2026-12-17T01:05"
+  },
+  {
+   "id": "Tipsanalistas/37280",
+   "fecha": "2026-12-17T08:37",
+   "texto": "Qué locura! 🤪 nadie quiere quedarse fuera! Tengo telegram saturado 💨\n\nVamos dando acceso por orden \n\n✅ Oportunidad única para navidades \n\nSigue los pasos y te daremos acceso! Empezamos este finde! Darle caña🔥",
+   "foto": false,
+   "visto": "2026-12-17T09:40"
   }
  ],
  "Tipster Pérez": [
