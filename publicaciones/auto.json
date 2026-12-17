@@ -37435,8 +37435,8 @@
       "1636463|Match Winner|Draw"
     ],
     "cuotas": [
-      4.2,
-      3.5,
+      3.9,
+      3.6,
       3.75
     ],
     "solo_en": [
@@ -37448,7 +37448,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T16:34"
   },
   {
     "id": "2026-12-17-loca-th-1820-reto",
