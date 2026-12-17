@@ -38818,5 +38818,81 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-17-loca-th-1600-x100",
+    "fecha": "2026-12-17T16:00",
+    "texto": "🤑 COMBI POR 93,42 🤑\n\n🇳🇱 AJAX – GETAFE · 21:00\n✅ Toluwalase Arokodare marca\n\n🇧🇦 BORAC BANJA LUKA – RIGA · 21:00\n✅ Riga +3,5 córners\n✅ Riga o empate\n\n🇵🇹 SC BRAGA – EGNATIA · 21:00\n✅ Egnatia marca\n\n🇷🇸 FK CRVENA ZVEZDA – TRABZONSPOR · 21:00\n✅ FK Crvena Zvezda gana una parte\n✅ +1,5 goles en la 2ª parte\n\n🇨🇿 FK JABLONEC – FC IBERIA 1999 · 21:00\n✅ FC Iberia 1999 +2,5 córners\n\n🇨🇾 PAFOS – HEART · 21:00\n✅ Pafos gana una parte\n\n💰 CUOTA 93,42 aprox. · 10€ → 934€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1636380|Anytime Goal Scorer|Toluwalase Arokodare",
+      "1636387|Away Corners Over/Under|Over 3.5",
+      "1636387|Double Chance|Draw/Away",
+      "1636390|Total - Away|Over 0.5",
+      "1636398|To Win Either Half|Home",
+      "1636398|Goals Over/Under - Second Half|Over 1.5",
+      "1636432|Away Corners Over/Under|Over 2.5",
+      "1636461|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.95,
+      1.62,
+      1.83,
+      1.91,
+      1.62,
+      1.8,
+      1.62,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 93.42,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-17-loca-th-2040-picks",
+    "fecha": "2026-12-17T20:40",
+    "texto": "🔥 PICKS DE COMBILOCAS | JUEVES ⚽\n\n➡️ 🇦🇩 Inter — MARCA\n➡️ 🇷🇸 Nakayama — 1+ tiros\n➡️ 🇩🇰 KuPS — +1.5 córners\n➡️ 🇨🇿 FC Iberia 1999 — +2.5 córners\n➡️ 🇧🇪 Ingason — 2+ tiros\n➡️ 🇷🇴 FC Copenhagen — +3.5 córners\n➡️ 🇧🇦 Riga — +3.5 córners\n➡️ 🇩🇰 Fayad — 1+ tiros\n➡️ 🇳🇱 Ajax — GANA\n➡️ 🇵🇹 SC Braga–Egnatia — +8.5 córners\n➡️ 🇨🇾 Pafos — GANA O EMPATA",
+    "sel": [
+      "1636380|Match Winner|Home",
+      "1636387|Away Corners Over/Under|Over 3.5",
+      "1636390|Corners Over Under|Over 8.5",
+      "1636398|Home Player Shots|Yuta Nakayama - 1",
+      "1636413|Away Player Shots|Kristall Ingason - 2",
+      "1636427|Total - Home|Over 0.5",
+      "1636432|Away Corners Over/Under|Over 2.5",
+      "1636450|Away Player Shots|Khalil Fayad - 1",
+      "1636458|Away Corners Over/Under|Over 1.5",
+      "1636461|Double Chance|Home/Draw",
+      "1636481|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.44,
+      1.62,
+      1.67,
+      1.5,
+      1.4,
+      1.5,
+      1.62,
+      1.5,
+      1.62,
+      1.4,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
