@@ -28975,6 +28975,12 @@
     "motivo": "Ankle Injury"
    },
    {
+    "equipo": 867,
+    "jugador": "K. Gaspar",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
     "equipo": 505,
     "jugador": "C. Augusto",
     "tipo": "Missing Fixture",
@@ -29132,7 +29138,7 @@
   ],
   "1576566": []
  },
- "ultima": "2026-12-17T22:35:18.547369+01:00",
+ "ultima": "2026-12-17T23:09:32.117524+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
