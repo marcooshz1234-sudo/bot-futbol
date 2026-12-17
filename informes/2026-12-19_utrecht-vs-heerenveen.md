@@ -1,10 +1,10 @@
 # Utrecht – Heerenveen
 **Eredivisie** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Stadion Galgenwaard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:03_
 
 - **1X2:** 1 **3.10**  ·  X **3.90**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.70**  ·  12 **1.25**  ·  X2 **1.36**

@@ -1,10 +1,10 @@
 # FSV Mainz 05 – 1. FC Köln
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Mewa Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.85**  ·  X **4.00**  ·  2 **3.80**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.22**  ·  X2 **1.91**
@@ -120,7 +120,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**FSV Mainz 05:** K. Potulski (baja, Hamstring Injury); Silas (baja, Broken Shinbone); K. Sano (duda, Eye Injury)
+**1. FC Köln:** A. Castro-Montes (baja, Calf Injury); T. Dallinga (baja, Knee Injury); T. Hubers (baja, Knee Injury); I. Rondic (baja, Muscle Injury); J. Schmied (baja, Muscle Injury); M. Schwabe (baja, Back Injury); E. Skhiri (baja, Ankle Injury); R. van den Berg (baja, Muscle Injury); B. Sosa (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-17 · Bundesliga: 1. FC Köln 2-1 FSV Mainz 05

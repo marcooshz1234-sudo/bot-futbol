@@ -1,10 +1,10 @@
 # Bayer Leverkusen – Eintracht Frankfurt
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.44**  ·  X **5.50**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.17**  ·  X2 **2.62**
@@ -126,7 +126,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Bayer Leverkusen:** R. Andrich (baja, Calf Injury); K. Eichhorn (baja, Illness); M. Terrier (baja, Muscle Injury)
+**Eintracht Frankfurt:** R. Koch (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-31 · Bundesliga: Eintracht Frankfurt 1-3 Bayer Leverkusen

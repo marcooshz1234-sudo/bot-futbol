@@ -1,10 +1,10 @@
 # Manchester City – Hull City
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.22**  ·  X **7.00**  ·  2 **10.00**
 - **Doble oportunidad:** 1X **1.06**  ·  12 **1.14**  ·  X2 **3.75**
@@ -130,7 +130,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Hull City:** C. Hughes (baja, Groin Injury)
+**Manchester City:** M. Kovacic (baja, Inactive)
+**Hull City:** T. Iroegbunam (baja, Hamstring Injury); E. Matazo (baja, Knee Injury); H. Morita (baja, Muscle Injury); E. Stroud (baja, Calf Injury); M. Targett (baja, Ankle Injury); R. Vaz (baja, Inactive); O. McBurnie (duda, Leg Injury)
 
 ## Enfrentamientos directos recientes
 - 2017-04-08 · Premier League: Manchester City 3-1 Hull City

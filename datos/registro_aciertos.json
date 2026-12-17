@@ -19304,16 +19304,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Cambuur gana alguna de las dos partes",
-  "cuota": 1.8,
+  "cuota": 1.73,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.029,
-  "movimiento": null,
-  "ventaja": 0.194,
-  "prob_aprendida": 0.622,
+  "valor_mercado": -0.011,
+  "movimiento": -0.039,
+  "ventaja": 0.172,
+  "prob_aprendida": 0.639,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19326,16 +19326,16 @@
   "opcion": "Home/Draw",
   "tipo": "resultado",
   "texto": "Cambuur o empate",
-  "cuota": 1.57,
+  "cuota": 1.53,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
-  "movimiento": null,
-  "ventaja": 0.113,
-  "prob_aprendida": 0.643,
+  "valor_mercado": -0.025,
+  "movimiento": -0.025,
+  "ventaja": 0.096,
+  "prob_aprendida": 0.655,
   "acierto": null
  },
  "1570066|Total - Away|Over 0.5": {
@@ -19371,16 +19371,16 @@
   "opcion": "Home/Draw",
   "tipo": "resultado",
   "texto": "Atalanta o empate",
-  "cuota": 1.67,
-  "frecuencia": 0.8,
+  "cuota": 1.53,
+  "frecuencia": 0.85,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.031,
-  "movimiento": null,
-  "ventaja": 0.201,
-  "prob_aprendida": 0.626,
+  "valor_mercado": -0.056,
+  "movimiento": -0.084,
+  "ventaja": 0.196,
+  "prob_aprendida": 0.662,
   "acierto": null
  },
  "1557517|Both Teams Score|Yes": {
@@ -19393,16 +19393,16 @@
   "opcion": "Yes",
   "tipo": "goles",
   "texto": "Ambos marcan en Arsenal–Manchester United",
-  "cuota": 1.75,
+  "cuota": 1.7,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.029,
-  "movimiento": 0.029,
-  "ventaja": 0.179,
-  "prob_aprendida": 0.598,
+  "valor_mercado": 0.0,
+  "movimiento": 0.0,
+  "ventaja": 0.162,
+  "prob_aprendida": 0.613,
   "acierto": null
  },
  "1638336|Total - Home|Over 0.5": {
@@ -19425,7 +19425,8 @@
   "movimiento": -0.116,
   "ventaja": 0.204,
   "prob_aprendida": 0.66,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1550241|Corners Over Under|Over 10": {
   "partido_id": 1550241,
@@ -19443,10 +19444,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.022,
+  "valor_mercado": 0.134,
   "movimiento": null,
   "ventaja": 0.238,
-  "prob_aprendida": 0.63,
+  "prob_aprendida": 0.608,
   "acierto": null
  },
  "1575258|Home Corners Over/Under|Over 4.5": {
@@ -19468,7 +19469,7 @@
   "valor_mercado": 0.03,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.652,
+  "prob_aprendida": 0.65,
   "acierto": null
  },
  "1570499|Corners Over Under|Over 9.5": {
@@ -19504,15 +19505,15 @@
   "tipo": "corners",
   "texto": "Más de 9,5 córners en Atalanta–Napoli",
   "cuota": 1.78,
-  "frecuencia": 0.75,
+  "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": 0.079,
   "movimiento": 0.0,
-  "ventaja": 0.188,
-  "prob_aprendida": 0.596,
+  "ventaja": 0.238,
+  "prob_aprendida": 0.599,
   "acierto": null
  },
  "1636427|Total - Home|Over 0.5": {
@@ -19556,7 +19557,7 @@
   "valor_mercado": 0.122,
   "movimiento": null,
   "ventaja": 0.179,
-  "prob_aprendida": 0.584,
+  "prob_aprendida": 0.585,
   "acierto": null
  },
  "1636390|Corners Over Under|Over 8.5": {
@@ -19575,10 +19576,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.012,
+  "valor_mercado": 0.037,
   "movimiento": -0.035,
   "ventaja": 0.166,
-  "prob_aprendida": 0.63,
+  "prob_aprendida": 0.617,
   "acierto": null
  },
  "1563344|Home Player Shots|Edo Kayembe - 1": {
@@ -19600,7 +19601,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.1,
-  "prob_aprendida": 0.655,
+  "prob_aprendida": 0.657,
   "acierto": null
  },
  "1570079|Home Corners Over/Under|Over 4.5": {
@@ -19622,7 +19623,7 @@
   "valor_mercado": 0.044,
   "movimiento": null,
   "ventaja": 0.166,
-  "prob_aprendida": 0.664,
+  "prob_aprendida": 0.662,
   "acierto": null
  },
  "1570497|Away Player Shots|Jude Bellingham - 2": {
@@ -19644,7 +19645,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.131,
-  "prob_aprendida": 0.648,
+  "prob_aprendida": 0.65,
   "acierto": null
  },
  "1550240|Away Player Shots|Tommaso Pobega - 1": {
@@ -19666,7 +19667,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.186,
-  "prob_aprendida": 0.582,
+  "prob_aprendida": 0.583,
   "acierto": null
  },
  "1570077|Match Winner|Away": {
@@ -19688,7 +19689,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.206,
-  "prob_aprendida": 0.507,
+  "prob_aprendida": 0.51,
   "acierto": null
  },
  "1575577|Home Player Shots|Miguel Baeza - 1": {
@@ -19710,7 +19711,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.2,
-  "prob_aprendida": 0.664,
+  "prob_aprendida": 0.666,
   "acierto": null
  },
  "1570071|Both Teams Score|Yes": {
@@ -19732,7 +19733,7 @@
   "valor_mercado": 0.029,
   "movimiento": 0.078,
   "ventaja": 0.244,
-  "prob_aprendida": 0.573,
+  "prob_aprendida": 0.571,
   "acierto": null
  },
  "1573635|Match Winner|Home": {
@@ -19755,7 +19756,8 @@
   "movimiento": null,
   "ventaja": 0.044,
   "prob_aprendida": 0.598,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-0"
  },
  "1557526|Home Player Shots|Jules Ahoka - 1": {
   "partido_id": 1557526,
@@ -19799,7 +19801,8 @@
   "movimiento": -0.205,
   "ventaja": 0.201,
   "prob_aprendida": 0.625,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-0"
  },
  "1550241|Corners Over Under|Over 10.5": {
   "partido_id": 1550241,
@@ -19817,10 +19820,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.011,
+  "valor_mercado": 0.023,
   "movimiento": -0.109,
   "ventaja": 0.244,
-  "prob_aprendida": 0.621,
+  "prob_aprendida": 0.607,
   "acierto": null
  },
  "1576567|Home Corners Over/Under|Over 4.5": {
@@ -19886,7 +19889,7 @@
   "valor_mercado": 0.026,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.652,
+  "prob_aprendida": 0.646,
   "acierto": null
  },
  "1570079|Away Player Shots|Mikel Goti - 1": {
@@ -19908,7 +19911,29 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.131,
-  "prob_aprendida": 0.652,
+  "prob_aprendida": 0.654,
+  "acierto": null
+ },
+ "1570497|Corners Over Under|Over 9.5": {
+  "partido_id": 1570497,
+  "fecha": "2026-12-20T21:00",
+  "competicion": "LaLiga",
+  "local": "Deportivo La Coruna",
+  "visitante": "Real Madrid",
+  "mercado": "Corners Over Under",
+  "opcion": "Over 9.5",
+  "tipo": "corners",
+  "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
+  "cuota": 1.73,
+  "frecuencia": 0.789,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.068,
+  "movimiento": null,
+  "ventaja": 0.211,
+  "prob_aprendida": 0.594,
   "acierto": null
  }
 }

@@ -1,13 +1,13 @@
 # FK Jablonec – FC Iberia 1999
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadion Střelnice
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:08_
+_Actualizadas: 17/12 01:01_
 
-- **1X2:** 1 **1.40**  ·  X **5.00**  ·  2 **7.00**
-- **Doble oportunidad:** 1X **1.10**  ·  12 **1.17**  ·  X2 **2.75**
+- **1X2:** 1 **1.40**  ·  X **4.75**  ·  2 **7.00**
+- **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.33**
@@ -20,8 +20,8 @@ _Actualizadas: 16/12 13:08_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.08** · menos **8.00**
-    - 1,5: más **1.44** · menos **2.62**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.50** · menos **1.50**
     - 3,5: más **5.00** · menos **1.17**
     - 4,5: más **11.00** · menos **1.05**
@@ -43,8 +43,8 @@ _Actualizadas: 16/12 13:08_
 - **To Win Either Half:** 1 **1.22**  ·  2 **3.50**
 - **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **8.00**
 - **Win Both Halves:** 1 **3.40**  ·  2 **29.00**
-- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **6.00**  ·  Away/Yes **12.00**  ·  Home/No **2.25**  ·  Draw/No **15.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.62**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **6.00**  ·  Away/Yes **12.00**  ·  Home/No **2.38**  ·  Draw/No **15.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 5,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**

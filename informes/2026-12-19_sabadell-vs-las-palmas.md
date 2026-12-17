@@ -1,10 +1,10 @@
 # Sabadell – Las Palmas
 **Segunda División** · Regular Season - 19 · 19/12/2026 14:00 (hora España) · Estadi de la Nova Creu Alta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.85**  ·  X **3.30**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.33**  ·  X2 **1.91**

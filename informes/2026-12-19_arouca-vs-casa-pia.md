@@ -1,10 +1,10 @@
 # Arouca – Casa Pia
 **Primeira Liga** · Regular Season - 15 · 19/12/2026 21:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:03_
 
 - **1X2:** 1 **1.80**  ·  X **3.50**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **1.95**

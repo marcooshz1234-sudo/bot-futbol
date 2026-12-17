@@ -1,10 +1,10 @@
 # Swansea – Preston
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · Swansea.com Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:01_
 
 - **1X2:** 1 **1.53**  ·  X **4.33**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.20**  ·  X2 **2.38**

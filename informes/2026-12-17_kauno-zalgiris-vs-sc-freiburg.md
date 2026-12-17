@@ -1,18 +1,18 @@
 # Kauno Žalgiris – SC Freiburg
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Darius and Girėnas Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:01_
 
 - **1X2:** 1 **11.00**  ·  X **6.50**  ·  2 **1.22**
 - **Doble oportunidad:** 1X **4.00**  ·  12 **1.11**  ·  X2 **1.05**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.35**
-    - 3,5: más **2.38** · menos **1.53**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.25** · menos **1.57**
     - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
@@ -20,10 +20,10 @@ _Actualizadas: 16/12 13:09_
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.00** · menos **1.17**
 - **Goles del local:**
-    - 0,5: más **1.91** · menos **1.80**
+    - 0,5: más **2.00** · menos **1.73**
     - 1,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
-    - 0,5: más **1.06** · menos **10.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.00** · menos **1.73**
     - 3,5: más **3.50** · menos **1.28**
@@ -43,7 +43,7 @@ _Actualizadas: 16/12 13:09_
 - **To Win Either Half:** 1 **5.00**  ·  2 **1.14**
 - **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.83**
 - **Win Both Halves:** 1 **51.00**  ·  2 **2.50**
-- **Results/Both Teams Score:** Home/Yes **19.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **3.00**  ·  Home/No **17.00**  ·  Draw/No **17.00**  ·  Away/No **1.83**
+- **Results/Both Teams Score:** Home/Yes **21.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **3.00**  ·  Home/No **19.00**  ·  Draw/No **17.00**  ·  Away/No **1.83**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **3.50**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 2,5: más **1.83** · menos **1.83**

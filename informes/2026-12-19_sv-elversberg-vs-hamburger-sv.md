@@ -1,10 +1,10 @@
 # SV Elversberg – Hamburger SV
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Waldstadion Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.80**  ·  X **4.00**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.22**  ·  X2 **1.91**
@@ -120,7 +120,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**SV Elversberg:** C. Campbell (baja, Ankle Injury)
+**Hamburger SV:** M. Muheim (baja, Calf Injury); W. Omari (baja, Ankle Injury); I. Pherai (baja, Illness); Y. Poulsen (baja, Thigh Injury); N. Remberg (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2025-03-28 · 2. Bundesliga: Hamburger SV 0-0 SV Elversberg

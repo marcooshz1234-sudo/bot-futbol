@@ -1,10 +1,10 @@
 # Sassuolo – Parma
 **Serie A** · Regular Season - 16 · 19/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.83**  ·  X **3.70**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **1.91**
@@ -121,7 +121,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Sassuolo:** E. Pieragnolo (baja, Jumpers Knee); Fali Candé (baja, Jumpers Knee); D. Boloca (baja, Muscle Bruise); Y. Paz (baja, Jumpers Knee)
+**Sassuolo:** V. Adzic (baja, Knee Injury); D. Boloca (baja, Muscle Injury); I. Kone (baja, Broken Leg); F. Leysen (baja, Knee Injury - ACL); S. Turati (baja, Head Injury)
+**Parma:** Diego Carlos (baja, Muscle Injury); L. Valenti (baja, Coach's Decision)
 
 ## Enfrentamientos directos recientes
 - 2026-07-25 · Friendlies Clubs: Sassuolo 0-0 Parma

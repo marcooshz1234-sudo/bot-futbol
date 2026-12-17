@@ -1,10 +1,10 @@
 # Leeds – Fulham
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Elland Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.75**  ·  X **3.75**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.95**
@@ -125,7 +125,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Leeds:** B. Aaronson (baja, Foot Injury); M. Joseph (baja, Knee Injury - ACL); N. Okafor (baja, Groin Injury); A. Stach (duda, Hip Injury)
+**Fulham:** O. Bobb (baja, Groin Injury); J. King (baja, Ankle Injury); H. Larsson (baja, Muscle Injury); B. Lecomte (baja, Achilles Tendon Injury); R. Sessegnon (baja, Hamstring Injury); E. Smith Rowe (baja, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-17 · Premier League: Leeds 1-0 Fulham

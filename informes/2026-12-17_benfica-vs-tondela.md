@@ -1,49 +1,52 @@
 # Benfica – Tondela
 **Taça de Portugal** · Round of 16 · 17/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:01_
 
-- **1X2:** 1 **1.12**  ·  X **7.50**  ·  2 **19.00**
-- **Doble oportunidad:** 1X **1.02**  ·  12 **1.10**  ·  X2 **6.00**
-- **Ambos marcan:** Sí **2.38**  ·  No **1.53**
+- **1X2:** 1 **1.09**  ·  X **8.50**  ·  2 **23.00**
+- **Doble oportunidad:** 1X **1.01**  ·  12 **1.08**  ·  X2 **8.00**
+- **Ambos marcan:** Sí **2.62**  ·  No **1.44**
 - **Goles más/menos:**
-    - 1,5: más **1.12** · menos **6.00**
-    - 2,5: más **1.44** · menos **2.70**
-    - 3,5: más **2.10** · menos **1.67**
-    - 4,5: más **3.50** · menos **1.28**
-    - 5,5: más **6.50** · menos **1.11**
-    - 6,5: más **13.00** · menos **1.04**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **2.88**
+    - 3,5: más **1.91** · menos **1.80**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.33** · menos **1.20**
-    - 3,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
 - **Goles del local:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.73** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 1,5: más **1.18** · menos **4.50**
+    - 2,5: más **1.57** · menos **2.25**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
-    - 0,5: más **2.62** · menos **1.44**
-    - 1,5: más **11.00** · menos **1.05**
-- **1X2 descanso:** 1 **1.44**  ·  X **3.10**  ·  2 **17.00**
+    - 0,5: más **2.50** · menos **1.50**
+    - 1,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 10,5: más **2.00** · menos **1.80**
+    - 11,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **1.36**  ·  X **3.40**  ·  2 **17.00**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **7.00**  ·  No **1.10**
-- **Both Teams To Score - Second Half:** Sí **5.00**  ·  No **1.17**
-- **To Win Either Half:** 1 **1.08**  ·  2 **7.00**
-- **To Score In Both Halves By Teams:** 1 **1.62**  ·  2 **15.00**
-- **Win Both Halves:** 1 **2.00**  ·  2 **101.00**
-- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **10.00**  ·  Away/Yes **29.00**  ·  Home/No **1.67**  ·  Draw/No **19.00**  ·  Away/No **26.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.10**  ·  o/no 2.5 **2.60**  ·  u/yes 2.5 **17.00**  ·  u/no 2.5 **2.75**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **6.50**  ·  No **1.11**
+- **Both Teams To Score - Second Half:** Sí **4.50**  ·  No **1.18**
+- **To Win Either Half:** 1 **1.06**  ·  2 **9.00**
+- **To Score In Both Halves By Teams:** 1 **1.53**  ·  2 **19.00**
+- **Win Both Halves:** 1 **1.83**  ·  2 **101.00**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **11.00**  ·  Away/Yes **41.00**  ·  Home/No **1.57**  ·  Draw/No **19.00**  ·  Away/No **34.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.88**  ·  o/no 2.5 **2.38**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **3.40**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **1.85**
 
 ## Estadísticas de equipo
 | | Benfica (total) | Benfica en casa | Tondela (total) | Tondela fuera |

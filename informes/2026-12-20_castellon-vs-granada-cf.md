@@ -1,7 +1,7 @@
 # Castellón – Granada CF
 **Segunda División** · Regular Season - 19 · 20/12/2026 21:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
 _Actualizadas: 16/12 06:57_
@@ -57,53 +57,53 @@ _Actualizadas: 16/12 06:57_
 ## Estadísticas de equipo
 | | Castellón (total) | Castellón en casa | Granada CF (total) | Granada CF fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 8 | 20 | 11 |
-| Forma (últimos 5) | VVVVE | VVVVE | EDEVV | EVEVV |
-| Balance | 15V 4E 1D | 6V 2E 0D | 11V 5E 4D | 6V 3E 2D |
-| Goles a favor / partido | 2,05 | 2,25 | 1,50 | 1,55 |
-| Goles en contra / partido | 0,30 | 0,12 | 0,90 | 0,91 |
-| Goles a favor 1ª parte | 0,95 | 1,12 | 0,45 | 0,55 |
-| Goles a favor 2ª parte | 1,10 | 1,12 | 1,05 | 1,00 |
-| Goles en contra 1ª parte | 0,20 | 0,00 | 0,50 | 0,64 |
-| Goles en contra 2ª parte | 0,10 | 0,12 | 0,40 | 0,27 |
-| Más de 1,5 goles | 75% | 88% | 75% | 73% |
-| Más de 2,5 goles | 40% | 25% | 40% | 45% |
-| Más de 3,5 goles | 20% | 25% | 25% | 27% |
-| Ambos marcan | 25% | 12% | 40% | 36% |
-| Portería a cero | 70% | 88% | 50% | 55% |
-| Se queda sin marcar | 15% | 12% | 25% | 27% |
+| Partidos analizados | 21 | 9 | 20 | 11 |
+| Forma (últimos 5) | VVVVV | VVVVV | EDEVV | EVEVV |
+| Balance | 16V 4E 1D | 7V 2E 0D | 11V 5E 4D | 6V 3E 2D |
+| Goles a favor / partido | 2,10 | 2,33 | 1,50 | 1,55 |
+| Goles en contra / partido | 0,33 | 0,22 | 0,90 | 0,91 |
+| Goles a favor 1ª parte | 0,95 | 1,11 | 0,45 | 0,55 |
+| Goles a favor 2ª parte | 1,14 | 1,22 | 1,05 | 1,00 |
+| Goles en contra 1ª parte | 0,24 | 0,11 | 0,50 | 0,64 |
+| Goles en contra 2ª parte | 0,10 | 0,11 | 0,40 | 0,27 |
+| Más de 1,5 goles | 76% | 89% | 75% | 73% |
+| Más de 2,5 goles | 43% | 33% | 40% | 45% |
+| Más de 3,5 goles | 24% | 33% | 25% | 27% |
+| Ambos marcan | 29% | 22% | 40% | 36% |
+| Portería a cero | 67% | 78% | 50% | 55% |
+| Se queda sin marcar | 14% | 11% | 25% | 27% |
 | xG a favor | 1,83 | 1,73 | 1,58 | 1,51 |
 | xG en contra | 1,03 | 0,98 | 1,10 | 1,24 |
-| Tiros / partido | 13,7 | 12,9 | 14,1 | 13,0 |
-| Tiros a puerta / partido | 4,6 | 4,4 | 3,9 | 3,6 |
-| Tiros recibidos | 9,0 | 8,0 | 12,9 | 15,7 |
-| Tiros a puerta recibidos | 3,0 | 2,4 | 5,2 | 6,1 |
-| Posesión media % | 59 | 60 | 49 | 47 |
-| Córners a favor | 4,5 | 4,4 | 3,8 | 2,7 |
-| Córners en contra | 3,2 | 3,5 | 4,4 | 4,4 |
-| Córners a favor 1ª parte | 2,0 | 1,9 | 1,5 | 0,6 |
-| Córners a favor 2ª parte | 2,4 | 2,5 | 2,3 | 2,1 |
-| Córners totales del partido | 7,7 | 7,9 | 8,2 | 7,1 |
-| Córners totales 1ª parte | 3,5 | 3,6 | 3,3 | 2,8 |
-| Córners totales 2ª parte | 4,2 | 4,2 | 4,9 | 4,3 |
-| Más de 8,5 córners | 50% | 50% | 53% | 40% |
-| Más de 9,5 córners | 35% | 38% | 32% | 30% |
-| Más de 10,5 córners | 20% | 0% | 21% | 20% |
-| Faltas cometidas | 12,3 | 12,4 | 13,9 | 13,3 |
-| Faltas recibidas | 14,3 | 13,6 | 15,4 | 15,6 |
-| Amarillas propias | 2,1 | 2,0 | 2,5 | 2,8 |
-| Amarillas del rival | 3,0 | 2,5 | 2,7 | 2,4 |
-| Rojas / partido | 0,15 | 0,00 | 0,00 | 0,00 |
+| Tiros / partido | 13,5 | 12,6 | 14,1 | 13,0 |
+| Tiros a puerta / partido | 4,7 | 4,6 | 3,9 | 3,6 |
+| Tiros recibidos | 9,3 | 8,7 | 12,9 | 15,7 |
+| Tiros a puerta recibidos | 2,9 | 2,3 | 5,2 | 6,1 |
+| Posesión media % | 58 | 58 | 49 | 47 |
+| Córners a favor | 4,5 | 4,6 | 3,8 | 2,7 |
+| Córners en contra | 3,4 | 4,0 | 4,4 | 4,4 |
+| Córners a favor 1ª parte | 2,1 | 2,1 | 1,5 | 0,6 |
+| Córners a favor 2ª parte | 2,4 | 2,4 | 2,3 | 2,1 |
+| Córners totales del partido | 8,0 | 8,6 | 8,2 | 7,1 |
+| Córners totales 1ª parte | 3,8 | 4,2 | 3,3 | 2,8 |
+| Córners totales 2ª parte | 4,2 | 4,3 | 4,9 | 4,3 |
+| Más de 8,5 córners | 52% | 56% | 53% | 40% |
+| Más de 9,5 córners | 38% | 44% | 32% | 30% |
+| Más de 10,5 córners | 24% | 11% | 21% | 20% |
+| Faltas cometidas | 12,5 | 12,7 | 13,9 | 13,3 |
+| Faltas recibidas | 14,7 | 14,6 | 15,4 | 15,6 |
+| Amarillas propias | 2,0 | 1,9 | 2,5 | 2,8 |
+| Amarillas del rival | 3,0 | 2,7 | 2,7 | 2,4 |
+| Rojas / partido | 0,19 | 0,11 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Castellón | Recibe Castellón | Tarjetas Castellón | Goles Granada CF | Recibe Granada CF | Tarjetas Granada CF |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 1 | 3 | 6 | 3 |
-| 16-30' | 7 | 0 | 1 | 5 | 2 | 5 |
-| 31-45' | 5 | 2 | 6 | 1 | 2 | 12 |
-| 46-60' | 8 | 1 | 16 | 7 | 3 | 6 |
+| 1-15' | 8 | 2 | 1 | 3 | 6 | 3 |
+| 16-30' | 7 | 0 | 2 | 5 | 2 | 5 |
+| 31-45' | 5 | 3 | 6 | 1 | 2 | 12 |
+| 46-60' | 10 | 1 | 16 | 7 | 3 | 6 |
 | 61-75' | 8 | 0 | 3 | 6 | 1 | 10 |
-| 76-90' | 6 | 1 | 18 | 8 | 4 | 16 |
+| 76-90' | 6 | 1 | 19 | 8 | 4 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,36 +119,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Castellón
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Copa del Rey | Castellón 3-1 Albacete | casa | 6-8 | 10 (6) - 14 (2) | 1-4 |
 | 2026-12-13 | Segunda División | Cordoba 1-4 Castellón | fuera | 2-7 | 16 (5) - 16 (7) | 1-5 |
 | 2026-12-09 | Segunda División | Castellón 2-0 Eibar | casa | 4-2 | 11 (4) - 7 (2) | 2-1 |
 | 2026-12-06 | Segunda División | Castellón 2-0 Almeria | casa | 5-4 | 14 (6) - 3 (2) | 5-2 |
 | 2026-12-02 | Copa del Rey | Cultural Leonesa 0-4 Castellón | fuera | –-– | – (–) - – (–) | 1-1 |
 | 2026-11-29 | Segunda División | Mallorca 0-0 Castellón | fuera | 3-2 | 15 (3) - 6 (0) | 2-3 |
-| 2026-11-21 | Segunda División | Castellón 2-0 Eldense | casa | 9-1 | 11 (4) - 4 (1) | 4-4 |
 
 ## Jugadores de Castellón
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | R. Matthys | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 1 | 0 |
 | A. Sienra | D | 17 | 1487 | 3 | 1 | 11 | 0,6 | 3 | 0,2 | 9 | 9 | 0,5 | 2 | 0 |
-| Barri | M | 18 | 1464 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 21 | 16 | 0,9 | 2 | 0 |
+| Diego Barri | M | 19 | 1475 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 21 | 16 | 0,8 | 2 | 0 |
 | J. Mellot | D | 17 | 1432 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 10 | 23 | 1,4 | 3 | 0 |
 | Alberto Jiménez | D | 16 | 1379 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 10 | 27 | 1,7 | 5 | 0 |
 | Álvaro Martín | M | 17 | 1206 | 1 | 1 | 9 | 0,5 | 3 | 0,2 | 31 | 24 | 1,4 | 3 | 0 |
-| Iñigo Córdoba | M | 17 | 1177 | 0 | 3 | 9 | 0,5 | 3 | 0,2 | 16 | 18 | 1,1 | 4 | 0 |
+| Íñigo Cordoba | M | 18 | 1201 | 0 | 3 | 10 | 0,6 | 3 | 0,2 | 16 | 18 | 1,0 | 4 | 0 |
 | Ousmane Camara | F | 13 | 1121 | 6 | 1 | 31 | 2,4 | 19 | 1,5 | 23 | 9 | 0,7 | 2 | 0 |
+| Pablo Santiago | F | 17 | 1022 | 3 | 2 | 18 | 1,1 | 5 | 0,3 | 14 | 19 | 1,1 | 0 | 0 |
 | A. Jakobsen | F | 14 | 1007 | 5 | 1 | 23 | 1,6 | 11 | 0,8 | 9 | 15 | 1,1 | 3 | 0 |
-| Pablo Santiago | F | 16 | 998 | 3 | 2 | 18 | 1,1 | 5 | 0,3 | 14 | 19 | 1,2 | 0 | 0 |
 | Israel Suero | M | 14 | 921 | 8 | 3 | 20 | 1,4 | 12 | 0,9 | 5 | 16 | 1,1 | 1 | 0 |
 | Juanjo Nieto | D | 14 | 912 | 1 | 1 | 6 | 0,4 | 2 | 0,1 | 11 | 18 | 1,3 | 3 | 0 |
 | M. Orozco | M | 12 | 727 | 1 | 4 | 17 | 1,4 | 7 | 0,6 | 17 | 13 | 1,1 | 4 | 1 |
-| A. Gala | M | 13 | 379 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 7 | 11 | 0,8 | 1 | 0 |
-| Lucas Alcázar | D | 12 | 344 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 0,2 | 0 | 0 |
-| Francisco Castillo | M | 6 | 309 | 1 | 1 | 9 | 1,5 | 4 | 0,7 | 4 | 6 | 1,0 | 1 | 0 |
-| Raúl Sánchez | F | 11 | 307 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 7 | 5 | 0,5 | 1 | 0 |
-| I. Kostis | D | 6 | 280 | 0 | 0 | 2 | 0,3 | 1 | 0,2 | 2 | 2 | 0,3 | 0 | 0 |
-| Varo García | F | 12 | 218 | 2 | 1 | 7 | 0,6 | 2 | 0,2 | 9 | 8 | 0,7 | 1 | 0 |
-| J. Vlak | M | 9 | 157 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 5 | 0 | 0,0 | 1 | 0 |
+| Antonio Gala | F | 14 | 445 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 9 | 15 | 1,1 | 1 | 0 |
+| Lucas Alcazar | D | 13 | 399 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 4 | 0,3 | 0 | 0 |
+| Raúl Sánchez | M | 12 | 386 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 11 | 5 | 0,4 | 1 | 0 |
+| Ilias Kostis | D | 7 | 370 | 1 | 0 | 5 | 0,7 | 3 | 0,4 | 4 | 4 | 0,6 | 0 | 0 |
+| Francisco Castillo | F | 7 | 344 | 1 | 1 | 9 | 1,3 | 4 | 0,6 | 4 | 6 | 0,9 | 1 | 0 |
+| Alvaro Garcia | F | 13 | 297 | 4 | 1 | 10 | 0,8 | 5 | 0,4 | 10 | 11 | 0,8 | 1 | 0 |
+| Jari Vlak | M | 10 | 247 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 6 | 0 | 0,0 | 1 | 0 |
 
 ## Últimos partidos de Granada CF
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

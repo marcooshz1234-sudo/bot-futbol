@@ -1,10 +1,10 @@
 # Osasuna – Villarreal
 **LaLiga** · Regular Season - 17 · 19/12/2026 18:30 (hora España) · Estadio El Sadar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **3.10**  ·  X **3.50**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.28**  ·  X2 **1.36**
@@ -69,42 +69,42 @@ _Actualizadas: 16/12 13:09_
 ## Estadísticas de equipo
 | | Osasuna (total) | Osasuna en casa | Villarreal (total) | Villarreal fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 25 | 14 |
-| Forma (últimos 5) | DVVEV | VVEVE | EVVVV | EVVVD |
-| Balance | 7V 4E 7D | 4V 3E 1D | 12V 4E 9D | 6V 3E 5D |
-| Goles a favor / partido | 1,39 | 1,00 | 1,88 | 1,93 |
-| Goles en contra / partido | 1,61 | 0,50 | 1,52 | 1,50 |
-| Goles a favor 1ª parte | 0,56 | 0,62 | 0,88 | 1,00 |
-| Goles a favor 2ª parte | 0,83 | 0,38 | 1,00 | 0,93 |
-| Goles en contra 1ª parte | 0,56 | 0,25 | 0,72 | 0,57 |
-| Goles en contra 2ª parte | 1,06 | 0,25 | 0,80 | 0,93 |
-| Más de 1,5 goles | 83% | 62% | 80% | 79% |
-| Más de 2,5 goles | 44% | 0% | 68% | 71% |
-| Más de 3,5 goles | 28% | 0% | 52% | 50% |
-| Ambos marcan | 39% | 25% | 64% | 71% |
-| Portería a cero | 39% | 62% | 20% | 14% |
-| Se queda sin marcar | 28% | 25% | 20% | 14% |
+| Partidos analizados | 19 | 8 | 25 | 14 |
+| Forma (últimos 5) | DDVVE | VVEVE | EVVVV | EVVVD |
+| Balance | 7V 4E 8D | 4V 3E 1D | 12V 4E 9D | 6V 3E 5D |
+| Goles a favor / partido | 1,37 | 1,00 | 1,88 | 1,93 |
+| Goles en contra / partido | 1,63 | 0,50 | 1,52 | 1,50 |
+| Goles a favor 1ª parte | 0,53 | 0,62 | 0,88 | 1,00 |
+| Goles a favor 2ª parte | 0,84 | 0,38 | 1,00 | 0,93 |
+| Goles en contra 1ª parte | 0,53 | 0,25 | 0,72 | 0,57 |
+| Goles en contra 2ª parte | 1,11 | 0,25 | 0,80 | 0,93 |
+| Más de 1,5 goles | 84% | 62% | 80% | 79% |
+| Más de 2,5 goles | 47% | 0% | 68% | 71% |
+| Más de 3,5 goles | 26% | 0% | 52% | 50% |
+| Ambos marcan | 42% | 25% | 64% | 71% |
+| Portería a cero | 37% | 62% | 20% | 14% |
+| Se queda sin marcar | 26% | 25% | 20% | 14% |
 | xG a favor | 1,36 | 1,43 | 1,84 | 1,50 |
 | xG en contra | 1,59 | 1,11 | 1,43 | 1,58 |
-| Tiros / partido | 11,6 | 12,8 | 15,6 | 13,0 |
+| Tiros / partido | 12,2 | 12,8 | 15,6 | 13,0 |
 | Tiros a puerta / partido | 3,8 | 4,2 | 5,5 | 4,9 |
-| Tiros recibidos | 14,0 | 11,5 | 13,2 | 14,2 |
-| Tiros a puerta recibidos | 4,2 | 2,0 | 4,0 | 3,9 |
-| Posesión media % | 45 | 44 | 56 | 54 |
-| Córners a favor | 3,5 | 4,4 | 6,0 | 5,0 |
-| Córners en contra | 5,4 | 4,4 | 5,4 | 6,5 |
-| Córners a favor 1ª parte | 1,5 | 2,1 | 3,3 | 2,7 |
-| Córners a favor 2ª parte | 2,0 | 2,2 | 2,6 | 2,2 |
+| Tiros recibidos | 13,6 | 11,5 | 13,2 | 14,2 |
+| Tiros a puerta recibidos | 4,1 | 2,0 | 4,0 | 3,9 |
+| Posesión media % | 46 | 44 | 56 | 54 |
+| Córners a favor | 3,6 | 4,4 | 6,0 | 5,0 |
+| Córners en contra | 5,3 | 4,4 | 5,4 | 6,5 |
+| Córners a favor 1ª parte | 1,6 | 2,1 | 3,3 | 2,7 |
+| Córners a favor 2ª parte | 2,1 | 2,2 | 2,6 | 2,2 |
 | Córners totales del partido | 8,9 | 8,8 | 11,4 | 11,5 |
 | Córners totales 1ª parte | 4,2 | 4,4 | 6,0 | 5,6 |
 | Córners totales 2ª parte | 4,7 | 4,4 | 5,3 | 5,8 |
-| Más de 8,5 córners | 53% | 50% | 79% | 85% |
-| Más de 9,5 córners | 53% | 50% | 71% | 69% |
-| Más de 10,5 córners | 35% | 38% | 58% | 62% |
-| Faltas cometidas | 14,9 | 15,9 | 12,2 | 13,3 |
+| Más de 8,5 córners | 56% | 50% | 79% | 85% |
+| Más de 9,5 córners | 50% | 50% | 71% | 69% |
+| Más de 10,5 córners | 33% | 38% | 58% | 62% |
+| Faltas cometidas | 14,6 | 15,9 | 12,2 | 13,3 |
 | Faltas recibidas | 11,4 | 13,1 | 12,3 | 13,6 |
-| Amarillas propias | 2,5 | 2,5 | 2,7 | 3,1 |
-| Amarillas del rival | 1,5 | 1,9 | 2,2 | 2,6 |
+| Amarillas propias | 2,4 | 2,5 | 2,7 | 3,1 |
+| Amarillas del rival | 1,7 | 1,9 | 2,2 | 2,6 |
 | Rojas / partido | 0,06 | 0,12 | 0,12 | 0,15 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -113,9 +113,9 @@ _Actualizadas: 16/12 13:09_
 | 1-15' | 3 | 3 | 2 | 7 | 5 | 5 |
 | 16-30' | 3 | 5 | 9 | 9 | 4 | 2 |
 | 31-45' | 4 | 2 | 8 | 6 | 9 | 11 |
-| 46-60' | 9 | 5 | 5 | 6 | 4 | 11 |
-| 61-75' | 3 | 6 | 6 | 7 | 7 | 11 |
-| 76-90' | 3 | 8 | 16 | 12 | 9 | 29 |
+| 46-60' | 9 | 7 | 6 | 6 | 4 | 11 |
+| 61-75' | 4 | 6 | 6 | 7 | 7 | 11 |
+| 76-90' | 3 | 8 | 17 | 12 | 9 | 29 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -133,36 +133,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Osasuna
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Copa del Rey | Rayo Majadahonda 2-1 Osasuna | fuera | 6-3 | 21 (4) - 6 (2) | 2-4 |
 | 2026-12-13 | LaLiga | Real Madrid 5-0 Osasuna | fuera | 0-10 | 7 (0) - 29 (10) | 2-1 |
 | 2026-12-06 | LaLiga | Osasuna 2-0 Elche | casa | 1-11 | 11 (4) - 15 (4) | 1-1 |
 | 2026-12-03 | Copa del Rey | Amorebieta 0-3 Osasuna | fuera | 5-1 | 21 (6) - 6 (1) | 2-1 |
 | 2026-11-29 | LaLiga | Valencia 1-1 Osasuna | fuera | 5-6 | 13 (5) - 13 (3) | 2-3 |
 | 2026-11-22 | LaLiga | Osasuna 1-0 Malaga | casa | 4-1 | 11 (2) - 5 (0) | 2-0 |
-| 2026-11-07 | LaLiga | Osasuna 1-1 Athletic Club | casa | 6-4 | 17 (5) - 16 (4) | 3-1 |
 
 ## Jugadores de Osasuna
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Catena | D | 15 | 1350 | 1 | 1 | 6 | 0,4 | 3 | 0,2 | 20 | 7 | 0,5 | 3 | 1 |
-| A. Budimir | F | 16 | 1248 | 10 | 0 | 39 | 2,4 | 19 | 1,2 | 23 | 22 | 1,4 | 2 | 0 |
-| Moncayola | M | 16 | 1206 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 17 | 5 | 0,3 | 4 | 0 |
+| Ante Budimir | F | 17 | 1275 | 10 | 0 | 41 | 2,4 | 19 | 1,1 | 23 | 22 | 1,3 | 2 | 0 |
+| Jon Moncayola | M | 17 | 1233 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 17 | 5 | 0,3 | 4 | 0 |
+| Sergio Herrera | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,3 | 2 | 0 |
 | Abel Bretones | D | 12 | 979 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 7 | 0,6 | 3 | 0 |
+| Rubén García | M | 17 | 965 | 1 | 1 | 18 | 1,1 | 7 | 0,4 | 17 | 9 | 0,5 | 1 | 0 |
 | F. Boyomo | D | 11 | 904 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 8 | 2 | 0,2 | 0 | 0 |
-| Rubén García | M | 16 | 902 | 1 | 1 | 16 | 1,0 | 6 | 0,4 | 16 | 7 | 0,4 | 1 | 0 |
-| Sergio Herrera | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 2 | 0 |
-| Iker Muñoz | M | 14 | 813 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 18 | 17 | 1,2 | 3 | 0 |
+| Iñigo Arguibide | D | 14 | 883 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 14 | 13 | 0,9 | 0 | 0 |
+| Iker Muñoz | M | 15 | 876 | 0 | 0 | 10 | 0,7 | 3 | 0,2 | 18 | 19 | 1,3 | 3 | 0 |
 | Moi Gómez | M | 11 | 802 | 0 | 2 | 5 | 0,5 | 1 | 0,1 | 13 | 20 | 1,8 | 2 | 0 |
-| Íñigo Arguibide | D | 13 | 801 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 12 | 11 | 0,8 | 0 | 0 |
 | Lucas Torró | M | 14 | 769 | 1 | 0 | 12 | 0,9 | 1 | 0,1 | 13 | 11 | 0,8 | 2 | 0 |
-| V. Rosier | D | 9 | 676 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 15 | 4 | 0,4 | 4 | 0 |
-| Raul Moro | F | 13 | 626 | 0 | 2 | 9 | 0,7 | 4 | 0,3 | 2 | 1 | 0,1 | 1 | 0 |
-| Raúl García | F | 17 | 618 | 2 | 1 | 20 | 1,2 | 8 | 0,5 | 5 | 11 | 0,6 | 2 | 0 |
-| Jonathan Dubasin | F | 15 | 590 | 0 | 0 | 9 | 0,6 | 5 | 0,3 | 8 | 4 | 0,3 | 1 | 0 |
+| Raúl García de Haro | F | 18 | 708 | 3 | 1 | 23 | 1,3 | 9 | 0,5 | 5 | 11 | 0,6 | 2 | 0 |
+| Valentin Rosier | D | 10 | 684 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 15 | 5 | 0,5 | 4 | 0 |
+| Jonathan Dubasin | M | 16 | 653 | 0 | 0 | 11 | 0,7 | 6 | 0,4 | 9 | 4 | 0,2 | 1 | 0 |
+| Raúl Moro | F | 14 | 653 | 0 | 2 | 10 | 0,7 | 4 | 0,3 | 2 | 1 | 0,1 | 1 | 0 |
+| Asier Osambela | M | 15 | 580 | 1 | 1 | 4 | 0,3 | 1 | 0,1 | 21 | 2 | 0,1 | 3 | 0 |
+| Jorge Herrando | D | 7 | 547 | 0 | 0 | 4 | 0,6 | 4 | 0,6 | 9 | 4 | 0,6 | 1 | 0 |
 | Aitor Fernández | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Asier Osambela | M | 14 | 517 | 1 | 1 | 4 | 0,3 | 1 | 0,1 | 19 | 2 | 0,1 | 2 | 0 |
-| Aimar Oroz | M | 7 | 463 | 1 | 0 | 8 | 1,1 | 2 | 0,3 | 10 | 15 | 2,1 | 1 | 0 |
-| Diego Rico | D | 6 | 461 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 10 | 12 | 2,0 | 0 | 0 |
-| Jorge Herrando | D | 6 | 457 | 0 | 0 | 3 | 0,5 | 3 | 0,5 | 8 | 4 | 0,7 | 1 | 0 |
+| Aimar Oroz | M | 8 | 490 | 1 | 0 | 10 | 1,2 | 2 | 0,2 | 10 | 16 | 2,0 | 1 | 0 |
+| Kike Barja | M | 13 | 489 | 1 | 2 | 9 | 0,7 | 3 | 0,2 | 6 | 6 | 0,5 | 5 | 0 |
 
 ## Últimos partidos de Villarreal
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,10 +1,10 @@
 # Petrolul Ploiesti – FC Voluntari
 **Liga I** · Regular Season - 20 · 19/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.75**  ·  X **3.40**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **1.91**

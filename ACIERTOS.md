@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 840 · aciertos: 522 (62%) · beneficio a 1 € por pick: -72.82 €
+Picks ya jugados: 843 · aciertos: 524 (62%) · beneficio a 1 € por pick: -72.35 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | jugador | 163 | 255 | 64% | -29.92 € |
-| goles | 171 | 268 | 64% | -22.64 € |
 | corners | 42 | 66 | 64% | +3.16 € |
-| resultado | 100 | 167 | 60% | -12.07 € |
+| goles | 171 | 269 | 64% | -23.64 € |
+| resultado | 101 | 168 | 60% | -11.27 € |
+| tarjetas | 33 | 56 | 59% | -3.60 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
-| tarjetas | 32 | 55 | 58% | -4.27 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
 | tiros a puerta | 1 | 3 | 33% | -1.70 € |
 
@@ -33,7 +33,7 @@ Picks ya jugados: 840 · aciertos: 522 (62%) · beneficio a 1 € por pick: -72.
 | Away Corners Over/Under · Over 3.5 | 12 | 17 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Home Team Total Cards · Over 1.5 | 24 | 36 | 67% |
+| Home Team Total Cards · Over 1.5 | 25 | 37 | 68% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Dominic Calvert-Lewin - 1 | 2 | 3 | 67% |
@@ -42,11 +42,11 @@ Picks ya jugados: 840 · aciertos: 522 (62%) · beneficio a 1 € por pick: -72.
 | Corners 1x2 · Away | 2 | 3 | 67% |
 | Shots.1x2 · Away | 7 | 11 | 64% |
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
-| Total - Home · Over 0.5 | 16 | 26 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
+| Total - Home · Over 0.5 | 16 | 27 | 59% |
 | Corners Over Under · Over 9.5 | 4 | 7 | 57% |
+| Match Winner · Home | 21 | 37 | 57% |
 | Total - Away · Over 0.5 | 30 | 54 | 56% |
-| Match Winner · Home | 20 | 36 | 56% |
 | Match Winner · Away | 13 | 24 | 54% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
@@ -64,6 +64,11 @@ Picks ya jugados: 840 · aciertos: 522 (62%) · beneficio a 1 € por pick: -72.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-16 · 2/3
+- ✅ Gana el Granad. Tenerife W · 1.80 (1-0)
+- ✅ Crystal Palace ve más de 1,5 tarjetas · 1.67 (1-0)
+- ❌ Servette Chênois W marca · 1.53 (0-1)
 
 ### 2026-12-14 · 3/3
 - ✅ Felgueiras 1932 o empate · 1.50 (1-1)
@@ -138,13 +143,4 @@ Picks ya jugados: 840 · aciertos: 522 (62%) · beneficio a 1 € por pick: -72.
 - ✅ Tenerife hace más de 3,5 córners · 1.67 (0-2)
 - ✅ Más de 2,5 fueras de juego en Arsenal–Real Madrid · 1.57 (2-4)
 - ✅ Real Madrid hace más de 1,5 fueras de juego · 1.67 (2-4)
-
-### 2026-12-08 · 6/7
-- ✅ Amarante hace más córners · 1.40 (1-1)
-- ✅ Villarreal ve más de 1,5 tarjetas · 1.73 (4-2)
-- ✅ Más de 4,5 córners en la 1ª parte en Villarreal–Sabah FA · 1.78 (4-2)
-- ✅ Más de 9,5 córners en Villarreal–Sabah FA · 1.73 (4-2)
-- ✅ Sabah FA hace más de 2,5 córners · 1.67 (4-2)
-- ✅ Millwall ve más de 1,5 tarjetas · 1.73 (2-2)
-- ❌ QPR ve más de 1,5 tarjetas · 1.50 (0-1)
 

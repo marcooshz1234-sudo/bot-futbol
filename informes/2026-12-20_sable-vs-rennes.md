@@ -1,7 +1,7 @@
 # Sablé – Rennes
 **Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stade Remy Lambert
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

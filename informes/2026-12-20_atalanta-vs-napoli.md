@@ -1,7 +1,7 @@
 # Atalanta – Napoli
 **Serie A** · Regular Season - 16 · 20/12/2026 20:45 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
 _Actualizadas: 16/12 13:10_
@@ -62,53 +62,53 @@ _Actualizadas: 16/12 13:10_
 ## Estadísticas de equipo
 | | Atalanta (total) | Atalanta en casa | Napoli (total) | Napoli fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 11 | 21 | 10 |
-| Forma (últimos 5) | VVEVV | VEEDE | EVDEE | EEDDV |
-| Balance | 10V 6E 6D | 5V 4E 2D | 7V 6E 8D | 2V 3E 5D |
-| Goles a favor / partido | 1,91 | 2,00 | 1,43 | 1,30 |
-| Goles en contra / partido | 1,55 | 1,55 | 1,43 | 1,70 |
-| Goles a favor 1ª parte | 0,91 | 1,18 | 0,52 | 0,40 |
-| Goles a favor 2ª parte | 1,00 | 0,82 | 0,90 | 0,90 |
-| Goles en contra 1ª parte | 0,64 | 0,64 | 0,48 | 0,40 |
-| Goles en contra 2ª parte | 0,91 | 0,91 | 0,95 | 1,30 |
-| Más de 1,5 goles | 82% | 82% | 71% | 80% |
-| Más de 2,5 goles | 68% | 73% | 48% | 50% |
-| Más de 3,5 goles | 41% | 36% | 33% | 50% |
-| Ambos marcan | 64% | 64% | 57% | 60% |
-| Portería a cero | 23% | 27% | 24% | 20% |
-| Se queda sin marcar | 18% | 18% | 24% | 30% |
-| xG a favor | 2,01 | 2,30 | 1,67 | 1,44 |
+| Partidos analizados | 22 | 11 | 22 | 10 |
+| Forma (últimos 5) | VVEVV | VEEDE | EEVDE | EEDDV |
+| Balance | 10V 6E 6D | 5V 4E 2D | 7V 7E 8D | 2V 3E 5D |
+| Goles a favor / partido | 1,91 | 2,00 | 1,41 | 1,30 |
+| Goles en contra / partido | 1,55 | 1,55 | 1,41 | 1,70 |
+| Goles a favor 1ª parte | 0,91 | 1,18 | 0,50 | 0,40 |
+| Goles a favor 2ª parte | 1,00 | 0,82 | 0,91 | 0,90 |
+| Goles en contra 1ª parte | 0,64 | 0,64 | 0,50 | 0,40 |
+| Goles en contra 2ª parte | 0,91 | 0,91 | 0,91 | 1,30 |
+| Más de 1,5 goles | 82% | 82% | 73% | 80% |
+| Más de 2,5 goles | 68% | 73% | 45% | 50% |
+| Más de 3,5 goles | 41% | 36% | 32% | 50% |
+| Ambos marcan | 64% | 64% | 59% | 60% |
+| Portería a cero | 23% | 27% | 23% | 20% |
+| Se queda sin marcar | 18% | 18% | 23% | 30% |
+| xG a favor | 2,01 | 2,30 | 1,68 | 1,44 |
 | xG en contra | 1,74 | 1,58 | 1,45 | 1,44 |
-| Tiros / partido | 15,0 | 16,9 | 15,3 | 14,6 |
-| Tiros a puerta / partido | 5,9 | 6,9 | 5,8 | 5,4 |
-| Tiros recibidos | 16,0 | 12,9 | 15,6 | 15,6 |
-| Tiros a puerta recibidos | 5,3 | 4,9 | 4,6 | 4,5 |
+| Tiros / partido | 15,0 | 16,9 | 15,6 | 14,6 |
+| Tiros a puerta / partido | 5,9 | 6,9 | 5,9 | 5,4 |
+| Tiros recibidos | 16,0 | 12,9 | 15,7 | 15,6 |
+| Tiros a puerta recibidos | 5,3 | 4,9 | 4,7 | 4,5 |
 | Posesión media % | 50 | 54 | 51 | 53 |
-| Córners a favor | 4,7 | 5,5 | 5,2 | 5,4 |
+| Córners a favor | 4,7 | 5,5 | 5,4 | 5,4 |
 | Córners en contra | 5,4 | 3,9 | 5,2 | 5,2 |
-| Córners a favor 1ª parte | 2,0 | 2,5 | 2,2 | 2,7 |
+| Córners a favor 1ª parte | 2,0 | 2,5 | 2,4 | 2,7 |
 | Córners a favor 2ª parte | 2,7 | 2,9 | 3,0 | 2,7 |
-| Córners totales del partido | 10,0 | 9,4 | 10,4 | 10,6 |
-| Córners totales 1ª parte | 5,0 | 4,8 | 5,0 | 5,4 |
+| Córners totales del partido | 10,0 | 9,4 | 10,6 | 10,6 |
+| Córners totales 1ª parte | 5,0 | 4,8 | 5,1 | 5,4 |
 | Córners totales 2ª parte | 5,1 | 4,5 | 5,5 | 5,2 |
-| Más de 8,5 córners | 64% | 45% | 76% | 80% |
-| Más de 9,5 córners | 55% | 45% | 67% | 70% |
-| Más de 10,5 córners | 45% | 45% | 38% | 40% |
-| Faltas cometidas | 10,3 | 10,4 | 9,5 | 9,0 |
-| Faltas recibidas | 10,6 | 10,6 | 8,8 | 9,0 |
+| Más de 8,5 córners | 64% | 45% | 77% | 80% |
+| Más de 9,5 córners | 55% | 45% | 68% | 70% |
+| Más de 10,5 córners | 45% | 45% | 41% | 40% |
+| Faltas cometidas | 10,3 | 10,4 | 9,3 | 9,0 |
+| Faltas recibidas | 10,6 | 10,6 | 8,5 | 9,0 |
 | Amarillas propias | 1,3 | 0,9 | 1,4 | 1,2 |
 | Amarillas del rival | 1,7 | 1,3 | 1,6 | 2,0 |
-| Rojas / partido | 0,09 | 0,09 | 0,10 | 0,20 |
+| Rojas / partido | 0,09 | 0,09 | 0,14 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Atalanta | Recibe Atalanta | Tarjetas Atalanta | Goles Napoli | Recibe Napoli | Tarjetas Napoli |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 2 | 2 | 4 | 2 | 2 |
-| 16-30' | 5 | 7 | 2 | 4 | 5 | 1 |
+| 16-30' | 5 | 7 | 2 | 4 | 6 | 1 |
 | 31-45' | 7 | 5 | 5 | 3 | 3 | 7 |
 | 46-60' | 5 | 9 | 4 | 7 | 4 | 5 |
-| 61-75' | 7 | 2 | 6 | 5 | 7 | 7 |
-| 76-90' | 10 | 9 | 12 | 7 | 9 | 12 |
+| 61-75' | 7 | 2 | 6 | 6 | 7 | 7 |
+| 76-90' | 10 | 9 | 12 | 7 | 9 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -160,33 +160,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Napoli
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Coppa Italia | Napoli 1-1 Fiorentina | casa | 10-4 | 22 (7) - 18 (6) | 0-1 |
 | 2026-12-13 | Serie A | Napoli 1-1 AC Milan | casa | 3-5 | 13 (8) - 13 (7) | 1-2 |
 | 2026-12-08 | Champions League | Napoli 2-1 Club Brugge KV | casa | 4-6 | 18 (7) - 19 (7) | 3-3 |
 | 2026-12-05 | Serie A | Napoli 0-1 Lecce | casa | 12-3 | 24 (4) - 5 (3) | 0-1 |
 | 2026-11-29 | Serie A | Sassuolo 0-0 Napoli | fuera | 10-1 | 21 (8) - 11 (1) | 1-2 |
 | 2026-11-24 | Champions League | Manchester City 2-2 Napoli | fuera | 2-8 | 8 (3) - 14 (5) | 0-1 |
-| 2026-11-21 | Serie A | Napoli 1-0 Torino | casa | 8-5 | 22 (10) - 12 (2) | 2-1 |
 
 ## Jugadores de Napoli
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Amir Rrahmani | D | 20 | 1615 | 1 | 1 | 14 | 0,7 | 6 | 0,3 | 19 | 10 | 0,5 | 2 | 0 |
-| R. Højlund | F | 20 | 1559 | 5 | 0 | 47 | 2,4 | 20 | 1,0 | 11 | 16 | 0,8 | 1 | 0 |
-| S. McTominay | M | 17 | 1398 | 7 | 0 | 56 | 3,3 | 21 | 1,2 | 14 | 17 | 1,0 | 2 | 0 |
-| G. Di Lorenzo | M | 16 | 1385 | 0 | 2 | 7 | 0,4 | 3 | 0,2 | 9 | 15 | 0,9 | 3 | 0 |
-| Rafa Marín | D | 15 | 1289 | 1 | 0 | 7 | 0,5 | 1 | 0,1 | 23 | 8 | 0,5 | 3 | 1 |
+| R. Højlund | F | 21 | 1604 | 5 | 0 | 50 | 2,4 | 21 | 1,0 | 11 | 16 | 0,8 | 1 | 0 |
+| G. Di Lorenzo | M | 17 | 1475 | 0 | 2 | 8 | 0,5 | 3 | 0,2 | 9 | 16 | 0,9 | 3 | 0 |
+| S. McTominay | M | 18 | 1443 | 7 | 0 | 57 | 3,2 | 21 | 1,2 | 15 | 18 | 1,0 | 2 | 1 |
+| Rafa Marín | D | 16 | 1379 | 1 | 0 | 8 | 0,5 | 1 | 0,1 | 23 | 8 | 0,5 | 3 | 1 |
+| M. Politano | F | 22 | 1294 | 3 | 4 | 23 | 1,0 | 14 | 0,6 | 8 | 13 | 0,6 | 1 | 0 |
 | K. De Bruyne | M | 19 | 1285 | 5 | 3 | 17 | 0,9 | 8 | 0,4 | 17 | 16 | 0,8 | 1 | 0 |
-| M. Politano | F | 21 | 1248 | 3 | 4 | 21 | 1,0 | 13 | 0,6 | 7 | 13 | 0,6 | 1 | 0 |
-| B. Gilmour | M | 17 | 1206 | 1 | 1 | 11 | 0,6 | 6 | 0,4 | 9 | 10 | 0,6 | 3 | 0 |
+| B. Gilmour | M | 18 | 1215 | 1 | 1 | 11 | 0,6 | 6 | 0,3 | 9 | 10 | 0,6 | 3 | 0 |
 | N. Lang | M | 18 | 1136 | 2 | 3 | 29 | 1,6 | 15 | 0,8 | 8 | 9 | 0,5 | 2 | 0 |
-| V. Milinković-Savić | G | 12 | 1028 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| V. Milinković-Savić | G | 13 | 1118 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Zambo Anguissa | M | 17 | 991 | 1 | 0 | 9 | 0,5 | 2 | 0,1 | 11 | 8 | 0,5 | 3 | 0 |
+| L. Spinazzola | M | 14 | 965 | 0 | 2 | 6 | 0,4 | 2 | 0,1 | 7 | 2 | 0,1 | 0 | 0 |
 | M. Olivera | D | 17 | 961 | 0 | 1 | 10 | 0,6 | 2 | 0,1 | 14 | 6 | 0,4 | 1 | 0 |
-| A. Zambo Anguissa | M | 16 | 910 | 1 | 0 | 9 | 0,6 | 2 | 0,1 | 10 | 7 | 0,4 | 3 | 0 |
-| L. Spinazzola | D | 13 | 907 | 0 | 2 | 5 | 0,4 | 2 | 0,2 | 7 | 2 | 0,2 | 0 | 0 |
+| S. Lobotka | M | 14 | 861 | 1 | 0 | 4 | 0,3 | 3 | 0,2 | 6 | 17 | 1,2 | 0 | 0 |
 | A. Meret | G | 10 | 855 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| S. Lobotka | M | 13 | 771 | 1 | 0 | 4 | 0,3 | 3 | 0,2 | 4 | 16 | 1,2 | 0 | 0 |
 | S. Beukema | D | 12 | 767 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 7 | 1 | 0,1 | 0 | 0 |
-| B. Badiashile | D | 7 | 489 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,3 | 1 | 0 |
+| B. Badiashile | D | 8 | 579 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,2 | 1 | 0 |
+| L. Lucca | F | 17 | 408 | 0 | 0 | 15 | 0,9 | 5 | 0,3 | 11 | 6 | 0,4 | 1 | 0 |
 | A. Vergara | M | 10 | 394 | 1 | 1 | 2 | 0,2 | 2 | 0,2 | 5 | 4 | 0,4 | 3 | 0 |
-| L. Lucca | F | 16 | 363 | 0 | 0 | 15 | 0,9 | 5 | 0,3 | 11 | 6 | 0,4 | 1 | 0 |
-| Alisson Santos | F | 6 | 292 | 0 | 0 | 7 | 1,2 | 4 | 0,7 | 0 | 2 | 0,3 | 0 | 0 |
+| Alisson Santos | M | 7 | 382 | 0 | 0 | 13 | 1,9 | 7 | 1,0 | 0 | 2 | 0,3 | 0 | 0 |

@@ -1,17 +1,17 @@
 # CSKA Sofia – FC Thun
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Balgarska Armiya Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:08_
+_Actualizadas: 17/12 01:01_
 
 - **1X2:** 1 **1.67**  ·  X **4.10**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.15**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.35**
+    - 2,5: más **1.53** · menos **2.40**
     - 3,5: más **2.25** · menos **1.57**
     - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**

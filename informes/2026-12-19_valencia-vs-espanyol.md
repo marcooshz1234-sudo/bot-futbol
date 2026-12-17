@@ -1,10 +1,10 @@
 # Valencia – Espanyol
 **LaLiga** · Regular Season - 17 · 19/12/2026 16:15 (hora España) · Estadio de Mestalla
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **2.15**  ·  X **3.30**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.30**  ·  X2 **1.67**
@@ -66,58 +66,59 @@ _Actualizadas: 16/12 18:09_
 ## Estadísticas de equipo
 | | Valencia (total) | Valencia en casa | Espanyol (total) | Espanyol fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 17 | 9 |
-| Forma (últimos 5) | EVVEV | EDDED | EEEVE | EVVDD |
-| Balance | 6V 5E 7D | 0V 3E 5D | 4V 6E 7D | 3V 2E 4D |
-| Goles a favor / partido | 1,28 | 0,50 | 1,18 | 1,44 |
-| Goles en contra / partido | 1,28 | 1,88 | 1,24 | 1,44 |
-| Goles a favor 1ª parte | 0,56 | 0,12 | 0,59 | 0,67 |
-| Goles a favor 2ª parte | 0,72 | 0,38 | 0,59 | 0,78 |
-| Goles en contra 1ª parte | 0,56 | 0,62 | 0,53 | 0,67 |
-| Goles en contra 2ª parte | 0,72 | 1,25 | 0,71 | 0,78 |
-| Más de 1,5 goles | 61% | 62% | 71% | 78% |
-| Más de 2,5 goles | 50% | 50% | 47% | 56% |
-| Más de 3,5 goles | 33% | 25% | 18% | 22% |
-| Ambos marcan | 33% | 38% | 59% | 67% |
-| Portería a cero | 44% | 25% | 35% | 33% |
-| Se queda sin marcar | 33% | 62% | 18% | 0% |
+| Partidos analizados | 19 | 8 | 17 | 9 |
+| Forma (últimos 5) | VEVVE | EDDED | EEEVE | EVVDD |
+| Balance | 7V 5E 7D | 0V 3E 5D | 4V 6E 7D | 3V 2E 4D |
+| Goles a favor / partido | 1,32 | 0,50 | 1,18 | 1,44 |
+| Goles en contra / partido | 1,26 | 1,88 | 1,24 | 1,44 |
+| Goles a favor 1ª parte | 0,53 | 0,12 | 0,59 | 0,67 |
+| Goles a favor 2ª parte | 0,79 | 0,38 | 0,59 | 0,78 |
+| Goles en contra 1ª parte | 0,58 | 0,62 | 0,53 | 0,67 |
+| Goles en contra 2ª parte | 0,68 | 1,25 | 0,71 | 0,78 |
+| Más de 1,5 goles | 63% | 62% | 71% | 78% |
+| Más de 2,5 goles | 53% | 50% | 47% | 56% |
+| Más de 3,5 goles | 32% | 25% | 18% | 22% |
+| Ambos marcan | 37% | 38% | 59% | 67% |
+| Portería a cero | 42% | 25% | 35% | 33% |
+| Se queda sin marcar | 32% | 62% | 18% | 0% |
 | xG a favor | 1,03 | 0,93 | 1,11 | 0,95 |
 | xG en contra | 1,39 | 1,69 | 1,33 | 1,58 |
-| Tiros / partido | 9,2 | 11,4 | 12,4 | 10,9 |
-| Tiros a puerta / partido | 2,7 | 3,1 | 3,7 | 3,6 |
-| Tiros recibidos | 15,9 | 16,0 | 13,9 | 16,6 |
-| Tiros a puerta recibidos | 4,9 | 5,4 | 5,1 | 6,2 |
-| Posesión media % | 44 | 41 | 50 | 46 |
-| Córners a favor | 3,7 | 4,1 | 4,3 | 4,7 |
+| Tiros / partido | 9,6 | 11,4 | 12,4 | 10,9 |
+| Tiros a puerta / partido | 2,9 | 3,1 | 3,7 | 3,6 |
+| Tiros recibidos | 16,1 | 16,0 | 13,9 | 16,6 |
+| Tiros a puerta recibidos | 5,0 | 5,4 | 5,1 | 6,2 |
+| Posesión media % | 45 | 41 | 50 | 46 |
+| Córners a favor | 3,9 | 4,1 | 4,3 | 4,7 |
 | Córners en contra | 5,2 | 4,8 | 6,2 | 6,9 |
-| Córners a favor 1ª parte | 1,6 | 1,2 | 1,8 | 2,3 |
+| Córners a favor 1ª parte | 1,8 | 1,2 | 1,8 | 2,3 |
 | Córners a favor 2ª parte | 2,1 | 2,9 | 2,4 | 2,1 |
-| Córners totales del partido | 8,9 | 8,9 | 10,5 | 11,6 |
-| Córners totales 1ª parte | 4,2 | 4,0 | 4,8 | 5,6 |
-| Córners totales 2ª parte | 4,6 | 4,9 | 5,4 | 5,4 |
-| Más de 8,5 córners | 53% | 50% | 59% | 78% |
-| Más de 9,5 córners | 47% | 50% | 59% | 78% |
-| Más de 10,5 córners | 29% | 38% | 41% | 44% |
-| Faltas cometidas | 13,5 | 14,0 | 15,9 | 16,3 |
+| Córners totales del partido | 9,1 | 8,9 | 10,5 | 11,6 |
+| Córners totales 1ª parte | 4,3 | 4,0 | 4,8 | 5,6 |
+| Córners totales 2ª parte | 4,8 | 4,9 | 5,4 | 5,4 |
+| Más de 8,5 córners | 56% | 50% | 59% | 78% |
+| Más de 9,5 córners | 50% | 50% | 59% | 78% |
+| Más de 10,5 córners | 33% | 38% | 41% | 44% |
+| Faltas cometidas | 13,6 | 14,0 | 15,9 | 16,3 |
 | Faltas recibidas | 11,2 | 11,2 | 12,5 | 13,8 |
-| Amarillas propias | 2,1 | 2,5 | 2,8 | 3,0 |
-| Amarillas del rival | 2,3 | 2,6 | 2,8 | 3,1 |
-| Rojas / partido | 0,18 | 0,25 | 0,12 | 0,22 |
+| Amarillas propias | 2,0 | 2,5 | 2,8 | 3,0 |
+| Amarillas del rival | 2,2 | 2,6 | 2,8 | 3,1 |
+| Rojas / partido | 0,17 | 0,25 | 0,12 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Valencia | Recibe Valencia | Tarjetas Valencia | Goles Espanyol | Recibe Espanyol | Tarjetas Espanyol |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 4 | 4 | 4 | 3 |
 | 16-30' | 4 | 5 | 5 | 3 | 4 | 6 |
-| 31-45' | 3 | 3 | 8 | 3 | 1 | 8 |
-| 46-60' | 3 | 3 | 6 | 2 | 0 | 4 |
+| 31-45' | 3 | 4 | 8 | 3 | 1 | 8 |
+| 46-60' | 4 | 3 | 6 | 2 | 0 | 4 |
 | 61-75' | 7 | 3 | 7 | 3 | 2 | 7 |
-| 76-90' | 3 | 7 | 14 | 5 | 10 | 23 |
+| 76-90' | 4 | 7 | 14 | 5 | 10 | 23 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Valencia:** S. Canos (baja, Knee Injury - ACL); A. Dieng (baja, Hamstring Injury); H. Duro (baja, Red Card); D. Lopez (baja, Knee Injury)
+**Espanyol:** A. Calatrava (baja, Knee Injury - ACL); K. Garcia (baja, Hamstring Injury); G. Moscardo (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2026-01-24 · La Liga: Valencia 3-2 Espanyol
@@ -130,36 +131,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Valencia
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Copa del Rey | Sant Andreu 1-2 Valencia | fuera | 7-5 | 16 (6) - 19 (6) | –-– |
 | 2026-12-13 | LaLiga | Atletico Madrid 2-2 Valencia | fuera | 2-3 | 4 (3) - 12 (2) | 1-3 |
 | 2026-12-06 | LaLiga | Getafe 0-3 Valencia | fuera | 1-6 | 5 (3) - 19 (4) | 1-2 |
 | 2026-12-03 | Copa del Rey | Real Jaén 0-2 Valencia | fuera | 3-6 | 6 (1) - 16 (5) | 1-1 |
 | 2026-11-29 | LaLiga | Valencia 1-1 Osasuna | casa | 6-5 | 13 (3) - 13 (5) | 3-2 |
 | 2026-11-21 | LaLiga | Rayo Vallecano 0-1 Valencia | fuera | 5-8 | 11 (2) - 21 (5) | 1-2 |
-| 2026-11-10 | Copa del Rey | Tavernes 0-6 Valencia | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Valencia
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | S. Dimitrievski | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 2 | 0 |
+| Pepelu | M | 17 | 1365 | 2 | 0 | 8 | 0,5 | 2 | 0,1 | 17 | 7 | 0,4 | 4 | 0 |
 | Javi Guerra | F | 17 | 1329 | 0 | 5 | 15 | 0,9 | 3 | 0,2 | 19 | 22 | 1,3 | 3 | 0 |
-| Pepelu | M | 16 | 1305 | 2 | 0 | 7 | 0,4 | 2 | 0,1 | 16 | 7 | 0,4 | 4 | 0 |
 | A. Danjuma | M | 16 | 1161 | 3 | 1 | 24 | 1,5 | 12 | 0,8 | 10 | 11 | 0,7 | 0 | 0 |
 | José Gayà | D | 13 | 1064 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 12 | 12 | 0,9 | 1 | 1 |
 | César Tárrega | D | 13 | 1050 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 19 | 6 | 0,5 | 2 | 0 |
 | G. Rodríguez | M | 12 | 977 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 20 | 23 | 1,9 | 6 | 0 |
-| Pablo Maffeo | D | 14 | 896 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 19 | 12 | 0,9 | 4 | 0 |
-| F. Ugrinic | M | 16 | 889 | 0 | 0 | 5 | 0,3 | 3 | 0,2 | 12 | 14 | 0,9 | 0 | 0 |
+| Pablo Maffeo | D | 15 | 956 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 21 | 13 | 0,9 | 4 | 0 |
+| Filip Ugrinić | M | 17 | 919 | 0 | 0 | 6 | 0,4 | 4 | 0,2 | 13 | 14 | 0,8 | 0 | 0 |
 | Arnau Martínez | D | 12 | 748 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 7 | 8 | 0,7 | 1 | 0 |
-| Luis Rioja | M | 13 | 661 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 2 | 5 | 0,4 | 2 | 0 |
-| Justin De Haas | D | 8 | 593 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 7 | 3 | 0,4 | 2 | 0 |
-| U. Sadiq | F | 9 | 570 | 3 | 0 | 10 | 1,1 | 8 | 0,9 | 18 | 7 | 0,8 | 0 | 0 |
-| Hugo Duro | F | 15 | 544 | 1 | 1 | 9 | 0,6 | 1 | 0,1 | 6 | 13 | 0,9 | 0 | 1 |
-| Mouctar Diakhaby | D | 8 | 441 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 1 | 0,1 | 2 | 0 |
-| Aaron Mayol | M | 8 | 396 | 1 | 0 | 3 | 0,4 | 2 | 0,2 | 11 | 3 | 0,4 | 2 | 0 |
-| David Otorbi | F | 10 | 374 | 1 | 1 | 7 | 0,7 | 2 | 0,2 | 3 | 5 | 0,5 | 0 | 0 |
-| Jesús Vázquez | D | 10 | 374 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 10 | 1,0 | 0 | 0 |
-| Ryunosuke Sato | M | 6 | 366 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 2 | 0,3 | 2 | 0 |
-| Dani Raba | F | 9 | 352 | 1 | 0 | 7 | 0,8 | 1 | 0,1 | 12 | 11 | 1,2 | 3 | 0 |
+| Justin De Haas | D | 9 | 683 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 3 | 0,3 | 2 | 0 |
+| Luis Rioja | F | 14 | 671 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 2 | 5 | 0,4 | 2 | 0 |
+| Hugo Duro | F | 16 | 634 | 3 | 1 | 11 | 0,7 | 3 | 0,2 | 7 | 16 | 1,0 | 0 | 1 |
+| Umar Sadiq | F | 10 | 600 | 3 | 0 | 10 | 1,0 | 8 | 0,8 | 21 | 7 | 0,7 | 0 | 0 |
+| Mouctar Diakhaby | D | 9 | 531 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 1 | 0,1 | 2 | 0 |
+| Aaron Mayol | M | 9 | 486 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 13 | 3 | 0,3 | 2 | 0 |
+| David Otorbi | F | 11 | 419 | 1 | 1 | 7 | 0,6 | 2 | 0,2 | 3 | 5 | 0,5 | 0 | 0 |
+| Dani Raba | M | 10 | 412 | 1 | 0 | 9 | 0,9 | 2 | 0,2 | 12 | 14 | 1,4 | 3 | 0 |
+| Ryunosuke Sato | M | 7 | 411 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 2 | 0,3 | 2 | 0 |
+| Jesús Vázquez | D | 11 | 404 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 11 | 1,0 | 0 | 0 |
 
 ## Últimos partidos de Espanyol
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

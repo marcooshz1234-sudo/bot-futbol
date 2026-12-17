@@ -1,10 +1,10 @@
 # Bournemouth – Coventry
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Vitality Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.36**  ·  X **5.00**  ·  2 **8.00**
 - **Doble oportunidad:** 1X **1.08**  ·  12 **1.17**  ·  X2 **3.00**
@@ -75,58 +75,59 @@ _Actualizadas: 16/12 18:09_
 ## Estadísticas de equipo
 | | Bournemouth (total) | Bournemouth en casa | Coventry (total) | Coventry fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 13 | 17 | 8 |
-| Forma (últimos 5) | DDDEV | DDEVV | DDVDV | DDDDV |
-| Balance | 13V 4E 6D | 7V 3E 3D | 6V 0E 11D | 2V 0E 6D |
-| Goles a favor / partido | 1,87 | 1,85 | 1,24 | 1,00 |
-| Goles en contra / partido | 1,17 | 0,69 | 2,24 | 2,25 |
-| Goles a favor 1ª parte | 1,00 | 1,00 | 0,53 | 0,25 |
-| Goles a favor 2ª parte | 0,87 | 0,85 | 0,71 | 0,75 |
-| Goles en contra 1ª parte | 0,43 | 0,23 | 1,00 | 1,25 |
-| Goles en contra 2ª parte | 0,74 | 0,46 | 1,24 | 1,00 |
-| Más de 1,5 goles | 91% | 85% | 76% | 75% |
-| Más de 2,5 goles | 70% | 46% | 71% | 75% |
-| Más de 3,5 goles | 30% | 23% | 59% | 50% |
-| Ambos marcan | 52% | 23% | 47% | 50% |
-| Portería a cero | 39% | 62% | 12% | 12% |
-| Se queda sin marcar | 13% | 23% | 41% | 38% |
-| xG a favor | 1,98 | 2,28 | 1,14 | 0,89 |
-| xG en contra | 1,39 | 1,09 | 1,84 | 1,93 |
-| Tiros / partido | 16,8 | 20,0 | 11,9 | 10,4 |
+| Partidos analizados | 24 | 13 | 17 | 8 |
+| Forma (últimos 5) | DDDDE | DDEVV | DDVDV | DDDDV |
+| Balance | 13V 4E 7D | 7V 3E 3D | 6V 0E 11D | 2V 0E 6D |
+| Goles a favor / partido | 1,88 | 1,85 | 1,24 | 1,00 |
+| Goles en contra / partido | 1,29 | 0,69 | 2,24 | 2,25 |
+| Goles a favor 1ª parte | 0,96 | 1,00 | 0,53 | 0,25 |
+| Goles a favor 2ª parte | 0,92 | 0,85 | 0,71 | 0,75 |
+| Goles en contra 1ª parte | 0,50 | 0,23 | 1,00 | 1,25 |
+| Goles en contra 2ª parte | 0,79 | 0,46 | 1,24 | 1,00 |
+| Más de 1,5 goles | 92% | 85% | 76% | 75% |
+| Más de 2,5 goles | 71% | 46% | 71% | 75% |
+| Más de 3,5 goles | 33% | 23% | 59% | 50% |
+| Ambos marcan | 54% | 23% | 47% | 50% |
+| Portería a cero | 38% | 62% | 12% | 12% |
+| Se queda sin marcar | 12% | 23% | 41% | 38% |
+| xG a favor | 2,03 | 2,28 | 1,14 | 0,89 |
+| xG en contra | 1,41 | 1,09 | 1,84 | 1,93 |
+| Tiros / partido | 17,0 | 20,0 | 11,9 | 10,4 |
 | Tiros a puerta / partido | 5,7 | 6,3 | 3,9 | 3,2 |
-| Tiros recibidos | 10,8 | 9,4 | 16,8 | 18,5 |
-| Tiros a puerta recibidos | 3,3 | 2,5 | 5,3 | 5,8 |
-| Posesión media % | 51 | 57 | 43 | 42 |
+| Tiros recibidos | 11,1 | 9,4 | 16,8 | 18,5 |
+| Tiros a puerta recibidos | 3,4 | 2,5 | 5,3 | 5,8 |
+| Posesión media % | 52 | 57 | 43 | 42 |
 | Córners a favor | 5,8 | 6,4 | 3,6 | 3,2 |
-| Córners en contra | 3,9 | 3,2 | 5,2 | 5,0 |
-| Córners a favor 1ª parte | 2,9 | 2,8 | 1,6 | 1,4 |
-| Córners a favor 2ª parte | 2,9 | 3,5 | 1,9 | 1,9 |
-| Córners totales del partido | 9,7 | 9,6 | 8,8 | 8,2 |
+| Córners en contra | 3,8 | 3,2 | 5,2 | 5,0 |
+| Córners a favor 1ª parte | 2,8 | 2,8 | 1,6 | 1,4 |
+| Córners a favor 2ª parte | 3,0 | 3,5 | 1,9 | 1,9 |
+| Córners totales del partido | 9,6 | 9,6 | 8,8 | 8,2 |
 | Córners totales 1ª parte | 4,2 | 4,2 | 4,2 | 4,1 |
 | Córners totales 2ª parte | 5,4 | 5,5 | 4,6 | 4,1 |
-| Más de 8,5 córners | 61% | 54% | 53% | 50% |
-| Más de 9,5 córners | 52% | 54% | 41% | 25% |
-| Más de 10,5 córners | 35% | 23% | 18% | 12% |
-| Faltas cometidas | 13,3 | 12,8 | 11,2 | 11,8 |
-| Faltas recibidas | 12,7 | 13,5 | 11,9 | 12,6 |
-| Amarillas propias | 2,3 | 2,2 | 1,3 | 1,5 |
+| Más de 8,5 córners | 62% | 54% | 53% | 50% |
+| Más de 9,5 córners | 50% | 54% | 41% | 25% |
+| Más de 10,5 córners | 33% | 23% | 18% | 12% |
+| Faltas cometidas | 13,0 | 12,8 | 11,2 | 11,8 |
+| Faltas recibidas | 12,8 | 13,5 | 11,9 | 12,6 |
+| Amarillas propias | 2,2 | 2,2 | 1,3 | 1,5 |
 | Amarillas del rival | 2,2 | 2,3 | 1,5 | 1,1 |
-| Rojas / partido | 0,09 | 0,00 | 0,06 | 0,00 |
+| Rojas / partido | 0,08 | 0,00 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bournemouth | Recibe Bournemouth | Tarjetas Bournemouth | Goles Coventry | Recibe Coventry | Tarjetas Coventry |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 3 | 2 | 4 | 7 | 2 |
-| 16-30' | 4 | 4 | 11 | 3 | 5 | 4 |
-| 31-45' | 11 | 3 | 11 | 2 | 5 | 3 |
-| 46-60' | 7 | 7 | 6 | 6 | 7 | 4 |
-| 61-75' | 4 | 6 | 10 | 1 | 5 | 5 |
+| 16-30' | 4 | 4 | 12 | 3 | 5 | 4 |
+| 31-45' | 11 | 5 | 12 | 2 | 5 | 3 |
+| 46-60' | 7 | 9 | 6 | 6 | 7 | 4 |
+| 61-75' | 6 | 6 | 10 | 1 | 5 | 5 |
 | 76-90' | 9 | 4 | 16 | 5 | 9 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Bournemouth:** J. Araujo (baja, Thigh Problems)
+**Bournemouth:** J. Araujo (baja, Thigh Injury); J. Sanchez (baja, Ankle Injury); A. Scott (baja, Injury); A. Toth (baja, Muscle Injury)
+**Coventry:** T. Awoniyi (baja, Ankle Injury); J. Eccles (baja, Ankle Injury); H. Wright (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2022-04-18 · Championship: Coventry 0-3 Bournemouth
@@ -139,36 +140,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Bournemouth
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Carabao Cup | Liverpool 4-2 Bournemouth | fuera | 6-3 | 22 (7) - 17 (5) | 2-3 |
 | 2026-12-13 | Premier League | Arsenal 4-1 Bournemouth | fuera | 6-5 | 18 (3) - 13 (8) | 1-0 |
 | 2026-12-10 | Europa League | Bournemouth 2-3 Plzen | casa | 10-2 | 20 (6) - 9 (4) | 1-2 |
 | 2026-12-05 | Premier League | Bournemouth 0-2 Hull City | casa | 13-2 | 24 (8) - 6 (4) | 1-2 |
 | 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | casa | 1-7 | 13 (4) - 15 (3) | 1-2 |
 | 2026-11-29 | Premier League | Fulham 1-2 Bournemouth | fuera | 2-3 | 11 (6) - 8 (3) | 3-2 |
-| 2026-11-26 | Europa League | Celta Vigo 1-2 Bournemouth | fuera | 5-6 | 10 (6) - 20 (5) | 2-3 |
 
 ## Jugadores de Bournemouth
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| António Silva | D | 22 | 1972 | 0 | 0 | 16 | 0,7 | 4 | 0,2 | 21 | 7 | 0,3 | 5 | 0 |
-| J. Hill | D | 22 | 1855 | 1 | 1 | 22 | 1,0 | 5 | 0,2 | 20 | 15 | 0,7 | 1 | 0 |
+| António Silva | D | 23 | 2017 | 0 | 0 | 16 | 0,7 | 4 | 0,2 | 21 | 7 | 0,3 | 5 | 0 |
+| J. Hill | D | 23 | 1945 | 1 | 1 | 23 | 1,0 | 5 | 0,2 | 20 | 16 | 0,7 | 1 | 0 |
 | A. Truffert | D | 20 | 1621 | 0 | 2 | 13 | 0,7 | 3 | 0,1 | 30 | 12 | 0,6 | 5 | 0 |
-| M. Tavernier | M | 22 | 1532 | 7 | 2 | 37 | 1,7 | 20 | 0,9 | 12 | 19 | 0,9 | 4 | 0 |
+| M. Tavernier | M | 23 | 1577 | 7 | 2 | 37 | 1,6 | 20 | 0,9 | 12 | 21 | 0,9 | 4 | 0 |
+| Rayan | M | 23 | 1576 | 6 | 0 | 54 | 2,3 | 22 | 1,0 | 14 | 18 | 0,8 | 0 | 0 |
+| Evanilson | F | 21 | 1556 | 8 | 6 | 43 | 2,0 | 17 | 0,8 | 24 | 39 | 1,9 | 2 | 0 |
+| T. Adams | M | 22 | 1533 | 1 | 1 | 6 | 0,3 | 3 | 0,1 | 26 | 12 | 0,5 | 5 | 0 |
 | Đ. Petrović | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Evanilson | F | 20 | 1511 | 8 | 6 | 41 | 2,0 | 17 | 0,8 | 24 | 37 | 1,9 | 2 | 0 |
-| Rayan | M | 22 | 1486 | 6 | 0 | 51 | 2,3 | 21 | 1,0 | 14 | 17 | 0,8 | 0 | 0 |
-| A. Smith | D | 19 | 1455 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 21 | 24 | 1,3 | 4 | 0 |
-| T. Adams | M | 21 | 1443 | 1 | 1 | 5 | 0,2 | 2 | 0,1 | 26 | 12 | 0,6 | 5 | 0 |
-| J. Kluivert | M | 19 | 1128 | 5 | 3 | 35 | 1,8 | 16 | 0,8 | 33 | 17 | 0,9 | 3 | 1 |
-| R. Christie | M | 22 | 1121 | 3 | 1 | 27 | 1,2 | 7 | 0,3 | 19 | 22 | 1,0 | 5 | 0 |
-| L. Cook | M | 19 | 981 | 1 | 1 | 8 | 0,4 | 1 | 0,1 | 15 | 4 | 0,2 | 3 | 0 |
+| A. Smith | D | 20 | 1500 | 0 | 1 | 3 | 0,1 | 0 | 0,0 | 21 | 24 | 1,2 | 4 | 0 |
+| R. Christie | M | 23 | 1183 | 3 | 1 | 28 | 1,2 | 8 | 0,3 | 21 | 24 | 1,0 | 6 | 0 |
+| J. Kluivert | F | 20 | 1173 | 5 | 3 | 37 | 1,9 | 16 | 0,8 | 34 | 18 | 0,9 | 3 | 1 |
+| L. Cook | M | 20 | 1009 | 1 | 1 | 8 | 0,4 | 1 | 0,1 | 15 | 4 | 0,2 | 3 | 0 |
 | A. Scott | M | 13 | 889 | 1 | 2 | 13 | 1,0 | 3 | 0,2 | 15 | 39 | 3,0 | 4 | 0 |
+| M. Di Gregorio | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| B. Diakité | D | 14 | 623 | 1 | 1 | 6 | 0,4 | 3 | 0,2 | 9 | 1 | 0,1 | 3 | 1 |
 | Á. Rodríguez | F | 16 | 619 | 3 | 0 | 24 | 1,5 | 9 | 0,6 | 11 | 8 | 0,5 | 1 | 0 |
-| M. Di Gregorio | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| B. Diakité | D | 13 | 533 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 9 | 1 | 0,1 | 3 | 1 |
+| J. Soler | D | 8 | 590 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 7 | 11 | 1,4 | 2 | 0 |
+| B. Doak | F | 17 | 526 | 0 | 2 | 15 | 0,9 | 4 | 0,2 | 8 | 9 | 0,5 | 1 | 0 |
 | D. Brooks | M | 15 | 510 | 0 | 2 | 9 | 0,6 | 4 | 0,3 | 7 | 10 | 0,7 | 1 | 0 |
-| B. Doak | F | 16 | 506 | 0 | 2 | 14 | 0,9 | 3 | 0,2 | 8 | 8 | 0,5 | 1 | 0 |
-| J. Soler | D | 7 | 500 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 5 | 10 | 1,4 | 1 | 0 |
-| A. Adli | F | 13 | 403 | 4 | 1 | 17 | 1,3 | 6 | 0,5 | 9 | 9 | 0,7 | 2 | 0 |
+| A. Adli | F | 14 | 448 | 5 | 1 | 18 | 1,3 | 7 | 0,5 | 10 | 12 | 0,9 | 2 | 0 |
 
 ## Últimos partidos de Coventry
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

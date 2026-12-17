@@ -1,10 +1,10 @@
 # Brentford – Newcastle
 **Premier League** · Regular Season - 16 · 19/12/2026 13:30 (hora España) · Brentford Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 18:09_
+_Actualizadas: 17/12 01:01_
 
 - **1X2:** 1 **1.91**  ·  X **3.80**  ·  2 **3.75**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.83**
@@ -132,7 +132,8 @@ _Actualizadas: 16/12 18:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Brentford:** N. Collins (baja, Knee Injury); R. Henry (baja, Hip Injury); A. Hickey (baja, Hamstring Injury); J. Schuster (baja, Knock); C. Wilson (baja, Foot Injury); K. Ajer (duda, Illness); K. Furo (duda, Surgery); Y. Yarmolyuk (duda, Concussion)
+**Newcastle:** E. Jaouen (baja, Muscle Injury); V. Livramento (baja, Hamstring Injury); A. Elanga (duda, Illness); J. Willock (duda, Illness)
 
 ## Enfrentamientos directos recientes
 - 2026-02-07 · Premier League: Newcastle 2-3 Brentford

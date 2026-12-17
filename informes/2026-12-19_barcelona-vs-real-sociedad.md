@@ -1,10 +1,10 @@
 # Barcelona – Real Sociedad
 **LaLiga** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:03_
 
 - **1X2:** 1 **1.10**  ·  X **12.00**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.03**  ·  12 **1.08**  ·  X2 **6.00**
@@ -75,53 +75,53 @@ _Actualizadas: 16/12 13:09_
 ## Estadísticas de equipo
 | | Barcelona (total) | Barcelona en casa | Real Sociedad (total) | Real Sociedad fuera |
 |---|---|---|---|---|
-| Partidos analizados | 24 | 12 | 23 | 11 |
-| Forma (últimos 5) | VVVVV | VVVVV | VVDDD | DDDDV |
-| Balance | 22V 0E 2D | 11V 0E 1D | 10V 3E 10D | 4V 1E 6D |
-| Goles a favor / partido | 3,79 | 3,58 | 1,78 | 2,18 |
-| Goles en contra / partido | 1,08 | 1,08 | 1,83 | 2,00 |
-| Goles a favor 1ª parte | 1,62 | 1,58 | 0,78 | 1,00 |
-| Goles a favor 2ª parte | 2,17 | 2,00 | 1,00 | 1,18 |
-| Goles en contra 1ª parte | 0,46 | 0,42 | 0,52 | 0,45 |
-| Goles en contra 2ª parte | 0,62 | 0,67 | 1,30 | 1,55 |
-| Más de 1,5 goles | 100% | 100% | 87% | 91% |
-| Más de 2,5 goles | 96% | 92% | 74% | 82% |
-| Más de 3,5 goles | 67% | 50% | 48% | 64% |
-| Ambos marcan | 71% | 75% | 70% | 82% |
-| Portería a cero | 29% | 25% | 17% | 9% |
-| Se queda sin marcar | 0% | 0% | 17% | 9% |
-| xG a favor | 3,09 | 2,94 | 1,60 | 1,68 |
-| xG en contra | 1,09 | 0,85 | 1,82 | 2,40 |
-| Tiros / partido | 20,0 | 21,0 | 15,4 | 15,6 |
-| Tiros a puerta / partido | 8,2 | 7,8 | 5,1 | 5,2 |
-| Tiros recibidos | 8,0 | 7,1 | 14,1 | 17,0 |
-| Tiros a puerta recibidos | 3,8 | 3,2 | 5,2 | 6,2 |
+| Partidos analizados | 24 | 12 | 24 | 12 |
+| Forma (últimos 5) | VVVVV | VVVVV | VVVDD | VDDDD |
+| Balance | 22V 0E 2D | 11V 0E 1D | 11V 3E 10D | 5V 1E 6D |
+| Goles a favor / partido | 3,79 | 3,58 | 1,79 | 2,17 |
+| Goles en contra / partido | 1,08 | 1,08 | 1,79 | 1,92 |
+| Goles a favor 1ª parte | 1,62 | 1,58 | 0,75 | 0,92 |
+| Goles a favor 2ª parte | 2,17 | 2,00 | 1,04 | 1,25 |
+| Goles en contra 1ª parte | 0,46 | 0,42 | 0,54 | 0,50 |
+| Goles en contra 2ª parte | 0,62 | 0,67 | 1,25 | 1,42 |
+| Más de 1,5 goles | 100% | 100% | 88% | 92% |
+| Más de 2,5 goles | 96% | 92% | 75% | 83% |
+| Más de 3,5 goles | 67% | 50% | 46% | 58% |
+| Ambos marcan | 71% | 75% | 71% | 83% |
+| Portería a cero | 29% | 25% | 17% | 8% |
+| Se queda sin marcar | 0% | 0% | 17% | 8% |
+| xG a favor | 3,09 | 2,94 | 1,61 | 1,71 |
+| xG en contra | 1,09 | 0,85 | 1,78 | 2,28 |
+| Tiros / partido | 20,0 | 21,0 | 15,6 | 16,1 |
+| Tiros a puerta / partido | 8,2 | 7,8 | 5,2 | 5,2 |
+| Tiros recibidos | 8,0 | 7,1 | 13,8 | 16,2 |
+| Tiros a puerta recibidos | 3,8 | 3,2 | 5,1 | 5,8 |
 | Posesión media % | 68 | 68 | 54 | 53 |
-| Córners a favor | 5,9 | 7,3 | 6,7 | 6,3 |
-| Córners en contra | 3,2 | 3,7 | 4,8 | 4,9 |
-| Córners a favor 1ª parte | 3,3 | 4,3 | 3,3 | 3,0 |
-| Córners a favor 2ª parte | 2,6 | 3,0 | 3,4 | 3,3 |
-| Córners totales del partido | 9,1 | 11,0 | 11,5 | 11,2 |
-| Córners totales 1ª parte | 5,0 | 6,3 | 5,5 | 5,4 |
+| Córners a favor | 5,9 | 7,3 | 6,6 | 6,2 |
+| Córners en contra | 3,2 | 3,7 | 4,8 | 4,8 |
+| Córners a favor 1ª parte | 3,3 | 4,3 | 3,2 | 2,8 |
+| Córners a favor 2ª parte | 2,6 | 3,0 | 3,5 | 3,4 |
+| Córners totales del partido | 9,1 | 11,0 | 11,4 | 10,9 |
+| Córners totales 1ª parte | 5,0 | 6,3 | 5,4 | 5,1 |
 | Córners totales 2ª parte | 4,1 | 4,7 | 6,0 | 5,8 |
-| Más de 8,5 córners | 50% | 75% | 83% | 82% |
-| Más de 9,5 córners | 46% | 67% | 70% | 55% |
-| Más de 10,5 córners | 38% | 58% | 65% | 55% |
-| Faltas cometidas | 10,8 | 11,5 | 11,9 | 10,0 |
-| Faltas recibidas | 11,9 | 12,2 | 10,7 | 9,2 |
+| Más de 8,5 córners | 50% | 75% | 79% | 75% |
+| Más de 9,5 córners | 46% | 67% | 67% | 50% |
+| Más de 10,5 córners | 38% | 58% | 62% | 50% |
+| Faltas cometidas | 10,8 | 11,5 | 11,9 | 10,2 |
+| Faltas recibidas | 11,9 | 12,2 | 10,8 | 9,5 |
 | Amarillas propias | 1,2 | 1,6 | 2,2 | 2,2 |
-| Amarillas del rival | 2,2 | 2,6 | 2,4 | 2,1 |
-| Rojas / partido | 0,08 | 0,08 | 0,17 | 0,27 |
+| Amarillas del rival | 2,2 | 2,6 | 2,4 | 2,0 |
+| Rojas / partido | 0,08 | 0,08 | 0,17 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Barcelona | Recibe Barcelona | Tarjetas Barcelona | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad |
 |---|---|---|---|---|---|---|
 | 1-15' | 13 | 5 | 1 | 4 | 5 | 2 |
-| 16-30' | 11 | 4 | 3 | 8 | 2 | 6 |
-| 31-45' | 15 | 2 | 6 | 6 | 5 | 8 |
-| 46-60' | 17 | 2 | 7 | 6 | 6 | 10 |
-| 61-75' | 15 | 4 | 7 | 10 | 13 | 20 |
-| 76-90' | 20 | 9 | 10 | 7 | 11 | 13 |
+| 16-30' | 11 | 4 | 3 | 8 | 2 | 7 |
+| 31-45' | 15 | 2 | 6 | 6 | 6 | 8 |
+| 46-60' | 17 | 2 | 7 | 7 | 6 | 10 |
+| 61-75' | 15 | 4 | 7 | 11 | 13 | 20 |
+| 76-90' | 20 | 9 | 10 | 7 | 11 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -173,33 +173,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Sociedad
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Copa del Rey | Reddis 1-2 Real Sociedad | fuera | 5-3 | 21 (6) - 7 (2) | 2-1 |
 | 2026-12-13 | LaLiga | Real Sociedad 2-0 Getafe | casa | 10-3 | 13 (5) - 12 (3) | 5-3 |
 | 2026-12-10 | Europa League | Real Sociedad 3-2 Torreense | casa | 11-2 | 27 (7) - 9 (4) | 2-3 |
 | 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | fuera | 6-8 | 12 (2) - 19 (7) | 1-1 |
 | 2026-12-02 | LaLiga | Real Sociedad 0-4 Real Madrid | casa | 4-12 | 8 (3) - 16 (9) | 3-1 |
 | 2026-11-29 | LaLiga | Real Sociedad 2-4 Sevilla | casa | 2-3 | 20 (9) - 9 (7) | 1-4 |
-| 2026-11-26 | Europa League | Crystal Palace 2-1 Real Sociedad | fuera | 7-2 | 19 (7) - 16 (4) | 3-2 |
 
 ## Jugadores de Real Sociedad
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mikel Oyarzabal | M | 22 | 1666 | 4 | 9 | 47 | 2,1 | 21 | 1,0 | 13 | 30 | 1,4 | 3 | 0 |
-| Sergio Gómez | D | 22 | 1647 | 3 | 1 | 12 | 0,5 | 7 | 0,3 | 10 | 9 | 0,4 | 1 | 0 |
+| Sergio Gómez |  | 23 | 1737 | 3 | 1 | 13 | 0,6 | 8 | 0,3 | 10 | 10 | 0,4 | 1 | 0 |
+| Mikel Oyarzabal |  | 23 | 1675 | 4 | 9 | 47 | 2,0 | 21 | 0,9 | 13 | 31 | 1,3 | 3 | 0 |
 | Jon Martín | D | 20 | 1624 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 22 | 16 | 0,8 | 3 | 2 |
-| L. Sučić | M | 22 | 1446 | 8 | 0 | 34 | 1,5 | 16 | 0,7 | 8 | 6 | 0,3 | 4 | 0 |
+| L. Sučić |  | 23 | 1536 | 8 | 0 | 35 | 1,5 | 17 | 0,7 | 8 | 6 | 0,3 | 4 | 0 |
 | Álex Remiro | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
-| M. Sarr | D | 17 | 1301 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 15 | 12 | 0,7 | 6 | 0 |
+| M. Sarr |  | 18 | 1319 | 1 | 0 | 6 | 0,3 | 1 | 0,1 | 17 | 12 | 0,7 | 7 | 0 |
 | Gonçalo Guedes | M | 21 | 1267 | 3 | 2 | 41 | 2,0 | 16 | 0,8 | 13 | 29 | 1,4 | 1 | 0 |
 | Carlos Soler | M | 17 | 1242 | 2 | 3 | 17 | 1,0 | 8 | 0,5 | 7 | 9 | 0,5 | 2 | 0 |
+| Zubeldia |  | 17 | 1208 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 17 | 4 | 0,2 | 5 | 0 |
+| J. Aramburu |  | 17 | 1191 | 1 | 0 | 8 | 0,5 | 3 | 0,2 | 39 | 29 | 1,7 | 5 | 0 |
+| O. Óskarsson |  | 21 | 1188 | 8 | 1 | 40 | 1,9 | 17 | 0,8 | 19 | 7 | 0,3 | 3 | 1 |
 | Jon Gorrotxategi | M | 19 | 1184 | 0 | 1 | 6 | 0,3 | 1 | 0,1 | 14 | 11 | 0,6 | 2 | 0 |
-| Zubeldia | D | 16 | 1118 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 17 | 2 | 0,1 | 5 | 0 |
-| J. Aramburu | D | 16 | 1101 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 37 | 25 | 1,6 | 5 | 0 |
-| O. Óskarsson | F | 20 | 1098 | 7 | 1 | 38 | 1,9 | 16 | 0,8 | 18 | 7 | 0,3 | 3 | 1 |
-| Beñat Turrientes | M | 17 | 823 | 2 | 1 | 17 | 1,0 | 8 | 0,5 | 5 | 4 | 0,2 | 4 | 0 |
+| Beñat Turrientes |  | 18 | 904 | 2 | 1 | 17 | 0,9 | 8 | 0,4 | 5 | 4 | 0,2 | 4 | 0 |
+| Y. Herrera |  | 14 | 847 | 1 | 0 | 9 | 0,6 | 2 | 0,1 | 24 | 17 | 1,2 | 5 | 0 |
 | Barrenetxea | M | 14 | 799 | 2 | 3 | 12 | 0,9 | 4 | 0,3 | 23 | 8 | 0,6 | 2 | 0 |
-| Y. Herrera | M | 13 | 757 | 1 | 0 | 7 | 0,5 | 2 | 0,2 | 22 | 16 | 1,2 | 5 | 0 |
-| T. Kubo | M | 15 | 732 | 2 | 2 | 10 | 0,7 | 2 | 0,1 | 5 | 13 | 0,9 | 0 | 0 |
-| J. Ochieng | M | 14 | 657 | 1 | 4 | 8 | 0,6 | 3 | 0,2 | 18 | 12 | 0,9 | 0 | 0 |
-| Unai Marrero | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,4 | 1 | 0 |
+| T. Kubo |  | 16 | 750 | 2 | 2 | 10 | 0,6 | 2 | 0,1 | 6 | 13 | 0,8 | 0 | 0 |
+| Unai Marrero |  | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,4 | 1 | 0 |
+| J. Ochieng |  | 15 | 666 | 1 | 4 | 8 | 0,5 | 3 | 0,2 | 19 | 12 | 0,8 | 0 | 0 |
 | Héctor Fort | D | 13 | 549 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 8 | 3 | 0,2 | 1 | 0 |
 | Aihen Muñoz | D | 8 | 437 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 5 | 0,6 | 1 | 0 |

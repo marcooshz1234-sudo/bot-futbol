@@ -1,7 +1,7 @@
 # Portimonense – Lusitânia Lourosa
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 17:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Portimonense (total) | Portimonense en casa | Lusitânia Lourosa (total) | Lusitânia Lourosa fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 6 | 17 | 9 |
-| Forma (últimos 5) | DEVDE | EEEDD | VEVVV | EVVDE |
-| Balance | 7V 4E 6D | 1V 3E 2D | 11V 5E 1D | 6V 2E 1D |
-| Goles a favor / partido | 0,71 | 0,33 | 1,82 | 1,67 |
-| Goles en contra / partido | 0,82 | 0,67 | 0,88 | 0,89 |
-| Goles a favor 1ª parte | 0,29 | 0,17 | 0,88 | 0,89 |
-| Goles a favor 2ª parte | 0,41 | 0,17 | 0,94 | 0,78 |
-| Goles en contra 1ª parte | 0,35 | 0,33 | 0,53 | 0,56 |
-| Goles en contra 2ª parte | 0,47 | 0,33 | 0,35 | 0,33 |
-| Más de 1,5 goles | 47% | 50% | 82% | 67% |
-| Más de 2,5 goles | 24% | 0% | 59% | 56% |
-| Más de 3,5 goles | 0% | 0% | 29% | 33% |
-| Ambos marcan | 24% | 0% | 65% | 56% |
-| Portería a cero | 41% | 67% | 29% | 33% |
-| Se queda sin marcar | 53% | 83% | 6% | 11% |
+| Partidos analizados | 17 | 6 | 18 | 10 |
+| Forma (últimos 5) | DEVDE | EEEDD | DVEVV | DEVVD |
+| Balance | 7V 4E 6D | 1V 3E 2D | 11V 5E 2D | 6V 2E 2D |
+| Goles a favor / partido | 0,71 | 0,33 | 1,78 | 1,60 |
+| Goles en contra / partido | 0,82 | 0,67 | 1,06 | 1,20 |
+| Goles a favor 1ª parte | 0,29 | 0,17 | 0,89 | 0,90 |
+| Goles a favor 2ª parte | 0,41 | 0,17 | 0,89 | 0,70 |
+| Goles en contra 1ª parte | 0,35 | 0,33 | 0,61 | 0,70 |
+| Goles en contra 2ª parte | 0,47 | 0,33 | 0,44 | 0,50 |
+| Más de 1,5 goles | 47% | 50% | 83% | 70% |
+| Más de 2,5 goles | 24% | 0% | 61% | 60% |
+| Más de 3,5 goles | 0% | 0% | 33% | 40% |
+| Ambos marcan | 24% | 0% | 67% | 60% |
+| Portería a cero | 41% | 67% | 28% | 30% |
+| Se queda sin marcar | 53% | 83% | 6% | 10% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | 14,2 | 13,0 | 14,3 | 12,5 |
@@ -31,30 +31,30 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tiros recibidos | 9,8 | 10,0 | 11,7 | 13,5 |
 | Tiros a puerta recibidos | 3,1 | 3,0 | 4,6 | 5,8 |
 | Posesión media % | 56 | 54 | 52 | 52 |
-| Córners a favor | 3,5 | 4,0 | 4,5 | 4,3 |
-| Córners en contra | 2,9 | 3,8 | 3,0 | 2,8 |
-| Córners a favor 1ª parte | 1,9 | 2,0 | 1,7 | 1,2 |
-| Córners a favor 2ª parte | 1,5 | 2,0 | 2,8 | 3,2 |
-| Córners totales del partido | 6,4 | 7,8 | 7,5 | 7,2 |
-| Córners totales 1ª parte | 3,2 | 3,4 | 3,4 | 3,2 |
-| Córners totales 2ª parte | 3,2 | 4,4 | 4,1 | 4,0 |
-| Más de 8,5 córners | 38% | 40% | 50% | 33% |
-| Más de 9,5 córners | 31% | 40% | 42% | 33% |
-| Más de 10,5 córners | 23% | 20% | 25% | 33% |
+| Córners a favor | 3,5 | 4,0 | 4,2 | 3,7 |
+| Córners en contra | 2,9 | 3,8 | 2,8 | 2,4 |
+| Córners a favor 1ª parte | 1,9 | 2,0 | 1,5 | 1,0 |
+| Córners a favor 2ª parte | 1,5 | 2,0 | 2,6 | 2,7 |
+| Córners totales del partido | 6,4 | 7,8 | 6,9 | 6,1 |
+| Córners totales 1ª parte | 3,2 | 3,4 | 3,2 | 2,7 |
+| Córners totales 2ª parte | 3,2 | 4,4 | 3,8 | 3,4 |
+| Más de 8,5 córners | 38% | 40% | 46% | 29% |
+| Más de 9,5 córners | 31% | 40% | 38% | 29% |
+| Más de 10,5 córners | 23% | 20% | 23% | 29% |
 | Faltas cometidas | 15,0 | – | 11,0 | – |
 | Faltas recibidas | 16,0 | – | 15,0 | – |
-| Amarillas propias | 1,8 | 2,6 | 2,8 | 3,0 |
-| Amarillas del rival | 2,0 | 2,8 | 3,3 | 3,0 |
-| Rojas / partido | 0,00 | 0,00 | 0,17 | 0,17 |
+| Amarillas propias | 1,8 | 2,6 | 2,6 | 2,6 |
+| Amarillas del rival | 2,0 | 2,8 | 3,1 | 2,6 |
+| Rojas / partido | 0,00 | 0,00 | 0,15 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Portimonense | Recibe Portimonense | Tarjetas Portimonense | Goles Lusitânia Lourosa | Recibe Lusitânia Lourosa | Tarjetas Lusitânia Lourosa |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 1 | 1 | 1 | 1 | 5 |
-| 16-30' | 0 | 2 | 3 | 5 | 5 | 8 |
-| 31-45' | 4 | 3 | 7 | 9 | 3 | 6 |
-| 46-60' | 1 | 3 | 7 | 4 | 1 | 9 |
-| 61-75' | 3 | 1 | 3 | 2 | 1 | 5 |
+| 1-15' | 1 | 1 | 1 | 2 | 1 | 5 |
+| 16-30' | 0 | 2 | 3 | 5 | 5 | 9 |
+| 31-45' | 4 | 3 | 7 | 9 | 5 | 6 |
+| 46-60' | 1 | 3 | 7 | 4 | 2 | 9 |
+| 61-75' | 3 | 1 | 3 | 2 | 2 | 5 |
 | 76-90' | 3 | 4 | 12 | 10 | 4 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -99,12 +99,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Lusitânia Lourosa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Taça de Portugal | Maritimo 4-1 Lusitânia Lourosa | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-12-12 | Segunda Liga | Lusitânia Lourosa 4-0 Tondela | casa | 2-7 | 10 (6) - 14 (4) | 4-3 |
 | 2026-12-06 | Segunda Liga | Benfica B 2-2 Lusitânia Lourosa | fuera | 5-7 | 9 (6) - 13 (5) | 2-4 |
 | 2026-11-28 | Segunda Liga | Lusitânia Lourosa 2-1 Vizela | casa | 7-3 | 15 (9) - 7 (1) | 1-5 |
 | 2026-11-22 | Taça de Portugal | Vitória de Sernache 0-1 Lusitânia Lourosa | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Segunda Liga | Penafiel 1-2 Lusitânia Lourosa | fuera | 5-2 | 11 (8) - 18 (9) | 2-3 |
-| 2026-11-08 | Segunda Liga | Feirense 1-0 Lusitânia Lourosa | fuera | 12-5 | 17 (2) - 8 (2) | 5-3 |
 
 ## Jugadores de Lusitânia Lourosa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

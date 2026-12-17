@@ -1,47 +1,50 @@
 # União de Leiria – FC Porto
 **Taça de Portugal** · Round of 16 · 17/12/2026 20:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:08_
+_Actualizadas: 17/12 01:00_
 
-- **1X2:** 1 **12.00**  ·  X **5.25**  ·  2 **1.22**
-- **Doble oportunidad:** 1X **4.50**  ·  12 **1.14**  ·  X2 **1.03**
-- **Ambos marcan:** Sí **2.75**  ·  No **1.40**
+- **1X2:** 1 **8.00**  ·  X **4.50**  ·  2 **1.33**
+- **Doble oportunidad:** 1X **3.00**  ·  12 **1.17**  ·  X2 **1.07**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.65** · menos **2.20**
-    - 3,5: más **2.62** · menos **1.44**
-    - 4,5: más **4.50** · menos **1.18**
-    - 5,5: más **10.00** · menos **1.06**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
 - **Goles del local:**
-    - 0,5: más **2.50** · menos **1.50**
-    - 1,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
 - **Goles del visitante:**
-    - 0,5: más **1.06** · menos **10.00**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.28**
-    - 4,5: más **7.00** · menos **1.10**
-- **1X2 descanso:** 1 **12.00**  ·  X **2.88**  ·  2 **1.57**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 10: más **1.82** · menos **1.98**
+    - 10,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **7.50**  ·  X **2.62**  ·  2 **1.80**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
-- **Both Teams To Score - Second Half:** Sí **4.33**  ·  No **1.20**
-- **To Win Either Half:** 1 **6.00**  ·  2 **1.11**
-- **To Score In Both Halves By Teams:** 1 **13.00**  ·  2 **1.80**
-- **Win Both Halves:** 1 **67.00**  ·  2 **2.25**
-- **Results/Both Teams Score:** Home/Yes **34.00**  ·  Draw/Yes **9.50**  ·  Away/Yes **3.60**  ·  Home/No **23.00**  ·  Draw/No **13.00**  ·  Away/No **1.62**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.25**  ·  o/no 2.5 **2.88**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.50**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **3.75**  ·  2 **1.20**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.91**
+- **Win Both Halves:** 1 **29.00**  ·  2 **3.00**
+- **Results/Both Teams Score:** Home/Yes **13.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **2.88**  ·  Home/No **15.00**  ·  Draw/No **15.00**  ·  Away/No **2.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.88**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.05**  ·  Más de 4.5 **1.75**  ·  Menos de 4.5 **2.05**
 
 ## Estadísticas de equipo
 | | União de Leiria (total) | União de Leiria en casa | FC Porto (total) | FC Porto fuera |

@@ -11205,7 +11205,12 @@
    "liga": "Coppa Italia",
    "cuota_bet365": 1.7,
    "prob_cuota": 0.606
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "Tipster Pérez",
@@ -11269,7 +11274,12 @@
   "analisis": {
    "liga": "Coppa Italia",
    "prob_cuota": 0.641
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -11306,7 +11316,17 @@
    "Liverpool en Anfield suele encerrar al rival y sus atacantes acumulan muchos disparos",
    "Bournemouth concede bastante fuera y deja huecos para chutar desde la frontal"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1647902,
+  "analisis": {
+   "liga": "League Cup",
+   "prob_cuota": 0.095
+  },
+  "estado": null,
+  "marcador": [
+   4,
+   2
+  ]
  },
  {
   "tipster": "LOLITA BETS",
@@ -11325,6 +11345,16 @@
    "Versión más arriesgada: exige que los dos atacantes del Liverpool prueben al portero muchas veces",
    "Solo tiene sentido si el Liverpool domina de principio a fin ante un Bournemouth replegado"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1647902,
+  "analisis": {
+   "liga": "League Cup",
+   "prob_cuota": 0.013
+  },
+  "estado": null,
+  "marcador": [
+   4,
+   2
+  ]
  }
 ]

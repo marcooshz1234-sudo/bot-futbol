@@ -1,5 +1,24 @@
 # Lecciones del bot
 
+## 2026-12-16
+
+```
+🧠 LECCIONES DEL 16/12
+Picks del bot: 2 ✅ · 1 ❌
+
+❌ Fallos de los picks del bot y por qué:
+• Servette Chênois W marca — Servette Chênois W no marcó lo esperado (0-1)
+
+📐 Modelo: 524/843 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo mercado Total - Home|Over 0.5: 16/27 (-5 pts)
+⬇️ castigo liga Champions Femenina: 0/1 (-4 pts)
+⬇️ castigo tipo tarjetas: 33/56 (-4 pts)
+⬆️ premio liga Liga F: 3/4 (+4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-14
 
 ```

@@ -1,10 +1,10 @@
 # AC Milan – Como
 **Serie A** · Regular Season - 16 · 19/12/2026 18:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **2.60**  ·  X **3.50**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.50**
@@ -123,7 +123,7 @@ _Actualizadas: 16/12 13:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**AC Milan:** S. Chukwueze (baja, Hip Injury); P. Estupinan (baja, Knee Injury); M. Gabbia (baja, Thigh Injury); R. Loftus-Cheek (baja, Thigh Injury); A. Rabiot (baja, Thigh Injury); A. Saelemaekers (baja, Ankle Injury); P. Terracciano (duda, Shoulder Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-18 · Serie A: AC Milan 1-1 Como

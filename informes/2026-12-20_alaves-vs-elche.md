@@ -1,12 +1,12 @@
 # Alaves – Elche
 **LaLiga** · Regular Season - 17 · 20/12/2026 18:30 (hora España) · Estadio Mendizorrotza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 00:19_
+_Actualizadas: 17/12 01:03_
 
-- **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.50**
+- **1X2:** 1 **1.75**  ·  X **3.75**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
@@ -50,9 +50,9 @@ _Actualizadas: 16/12 00:19_
     - 5,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
 - **Away Player Shots On Target Total:** Marc Aguado **51.00**  ·  Victor Chust **23.00**  ·  Lucas Boye **3.75**  ·  Gonzalo Villar **41.00**  ·  Ruben Sanchez **29.00**  ·  Ali Houary **26.00**  ·  Bambo Diaby **26.00**  ·  Fernandez Josan **26.00**  ·  Matia Barzic **23.00**  ·  Pedro Bigas **23.00**  ·  Fernando Nino **11.00**  ·  Abiel Osorio **23.00**  ·  Lucas Cepeda **29.00**  ·  Ville Koski **23.00**  ·  Mariano Diaz **17.00**  ·  Youseff Enriquez **81.00**  ·  Selu Diallo **13.00**  ·  Grady Diangana **26.00**  ·  Nicolas Valentini **21.00**  ·  Kevin Lomonaco **23.00**  ·  Miguel Rodriguez **11.00**  ·  Antonio Martinez **7.50**  ·  Castro Jonny Otto **67.00**  ·  German Valera **67.00**  ·  Pablo Ibanez **34.00**  ·  Carles Alena **29.00**  ·  Denis Suarez **19.00**  ·  Ezequiel Ponce **13.00**  ·  Federico Redondo **34.00**  ·  Xanet Olaiz **19.00**  ·  Roy Revivo **41.00**  ·  Javier Morcillo **41.00**  ·  Carvalho Martim Neto **29.00**  ·  Alvaro Padilla **41.00**  ·  Facundo Buonanotte **29.00**  ·  Thomas Lemar **151.00**  ·  Antonio Blanco **41.00**  ·  Hugo Novoa **51.00**  ·  Nahuel Tenaglia **19.00**  ·  Buba Sangare **126.00**  ·  Abde Rebbach **34.00**  ·  Ander Guevara **67.00**  ·  Carlos Protesoni **29.00**  ·  Mikel Rodriguez **21.00**  ·  Tete Morente **41.00**  ·  Aitor Manas **10.00**  ·  Angel Hidalgo Perez **34.00**
-- **Home Player Shots:** Antonio Martinez - 2 **1.17**  ·  Antonio Martinez - 3 **1.50**  ·  Antonio Martinez - 4 **2.20**  ·  Antonio Martinez - 5 **3.50**  ·  Antonio Martinez - 7 **13.00**  ·  Antonio Martinez - 1 **1.02**  ·  Aitor Manas - 1 **1.02**  ·  Mariano Diaz - 1 **1.03**  ·  Abde Rebbach - 1 **1.04**  ·  Miguel Rodriguez - 1 **1.02**  ·  Carles Alena - 1 **1.12**  ·  Mikel Rodriguez - 1 **1.03**  ·  Angel Hidalgo Perez - 1 **1.06**  ·  Pablo Ibanez - 1 **1.05**  ·  Denis Suarez - 1 **1.18**  ·  Hugo Novoa - 1 **1.40**  ·  Antonio Blanco - 1 **1.11**  ·  Nahuel Tenaglia - 1 **1.25**  ·  Selu Diallo - 1 **1.18**  ·  Nicolas Valentini - 1 **1.33**  ·  Carlos Protesoni - 1 **1.57**  ·  Xanet Olaiz - 1 **1.57**  ·  Ander Guevara - 1 **1.67**  ·  Youseff Enriquez - 1 **1.73**  ·  Castro Jonny Otto - 1 **1.83**  ·  Ville Koski - 1 **2.25**  ·  Lucas Boye - 2 **1.04**  ·  Aitor Manas - 2 **1.17**  ·  Mariano Diaz - 2 **1.20**  ·  Abde Rebbach - 2 **1.22**  ·  Miguel Rodriguez - 2 **1.17**  ·  Carles Alena - 2 **1.62**  ·  Mikel Rodriguez - 2 **1.18**  ·  Angel Hidalgo Perez - 2 **1.33**  ·  Pablo Ibanez - 2 **1.25**  ·  Denis Suarez - 2 **1.80**  ·  Hugo Novoa - 2 **2.62**  ·  Antonio Blanco - 2 **1.53**  ·  Nahuel Tenaglia - 2 **2.10**  ·  Selu Diallo - 2 **1.80**  ·  Nicolas Valentini - 2 **2.50**  ·  Carlos Protesoni - 2 **3.50**  ·  Xanet Olaiz - 2 **3.50**  ·  Ander Guevara - 2 **4.00**  ·  Youseff Enriquez - 2 **4.33**  ·  Castro Jonny Otto - 2 **5.00**  ·  Ville Koski - 2 **8.00**  ·  Lucas Boye - 3 **1.17**  ·  Aitor Manas - 3 **1.50**  ·  Mariano Diaz - 3 **1.62**  ·  Abde Rebbach - 3 **1.67**  ·  Miguel Rodriguez - 3 **1.53**  ·  Carles Alena - 3 **2.75**  ·  Mikel Rodriguez - 3 **1.53**  ·  Angel Hidalgo Perez - 3 **1.91**  ·  Pablo Ibanez - 3 **1.73**  ·  Denis Suarez - 3 **3.40**  ·  Hugo Novoa - 3 **6.50**  ·  Antonio Blanco - 3 **2.62**  ·  Nahuel Tenaglia - 3 **4.33**  ·  Selu Diallo - 3 **3.40**  ·  Nicolas Valentini - 3 **5.50**  ·  Carlos Protesoni - 3 **10.00**  ·  Xanet Olaiz - 3 **10.00**  ·  Ander Guevara - 3 **11.00**  ·  Youseff Enriquez - 3 **13.00**  ·  Castro Jonny Otto - 3 **15.00**  ·  Ville Koski - 3 **21.00**  ·  Lucas Boye - 4 **1.40**  ·  Aitor Manas - 4 **2.20**  ·  Mariano Diaz - 4 **2.50**  ·  Abde Rebbach - 4 **2.62**  ·  Miguel Rodriguez - 4 **2.20**  ·  Carles Alena - 4 **5.50**  ·  Mikel Rodriguez - 4 **2.25**  ·  Angel Hidalgo Perez - 4 **3.40**  ·  Pablo Ibanez - 4 **2.75**  ·  Denis Suarez - 4 **7.00**  ·  Hugo Novoa - 4 **15.00**  ·  Antonio Blanco - 4 **5.00**  ·  Nahuel Tenaglia - 4 **10.00**  ·  Selu Diallo - 4 **7.00**  ·  Nicolas Valentini - 4 **13.00**  ·  Lucas Boye - 5 **1.83**  ·  Aitor Manas - 5 **3.50**  ·  Mariano Diaz - 5 **4.00**  ·  Abde Rebbach - 5 **4.50**  ·  Miguel Rodriguez - 5 **3.75**  ·  Carles Alena - 5 **11.00**  ·  Mikel Rodriguez - 5 **3.75**  ·  Angel Hidalgo Perez - 5 **6.50**  ·  Pablo Ibanez - 5 **5.00**  ·  Denis Suarez - 5 **15.00**  ·  Antonio Blanco - 5 **11.00**  ·  Lucas Boye - 6 **2.75**  ·  Antonio Martinez - 6 **6.50**  ·  Aitor Manas - 6 **6.00**  ·  Mariano Diaz - 6 **8.00**  ·  Abde Rebbach - 6 **9.00**  ·  Miguel Rodriguez - 6 **6.50**  ·  Carles Alena - 6 **21.00**  ·  Mikel Rodriguez - 6 **7.00**  ·  Angel Hidalgo Perez - 6 **13.00**  ·  Pablo Ibanez - 6 **10.00**  ·  Lucas Boye - 7 **4.33**  ·  Aitor Manas - 7 **11.00**  ·  Mariano Diaz - 7 **15.00**  ·  Abde Rebbach - 7 **17.00**  ·  Miguel Rodriguez - 7 **13.00**  ·  Lucas Boye - 8 **8.00**  ·  Antonio Martinez - 8 **21.00**  ·  Lucas Boye - 9 **13.00**  ·  Carlos Protesoni - 4 **21.00**  ·  Xanet Olaiz - 4 **21.00**  ·  Selu Diallo - 5 **15.00**  ·  Antonio Blanco - 6 **21.00**  ·  Mikel Rodriguez - 7 **13.00**  ·  Pablo Ibanez - 7 **19.00**  ·  Nahuel Tenaglia - 5 **21.00**  ·  Miguel Rodriguez - 8 **21.00**  ·  Aitor Manas - 8 **21.00**  ·  Angel Hidalgo Perez - 7 **21.00**  ·  Lucas Boye - 10 **21.00**  ·  Mariano Diaz - 8 **21.00**  ·  Mikel Rodriguez - 8 **21.00**
+- **Home Player Shots:** Antonio Martinez - 2 **1.17**  ·  Antonio Martinez - 3 **1.50**  ·  Antonio Martinez - 4 **2.20**  ·  Antonio Martinez - 5 **3.50**  ·  Antonio Martinez - 7 **13.00**  ·  Antonio Martinez - 1 **1.02**  ·  Aitor Manas - 1 **1.02**  ·  Mariano Diaz - 1 **1.03**  ·  Abde Rebbach - 1 **1.04**  ·  Miguel Rodriguez - 1 **1.02**  ·  Carles Alena - 1 **1.12**  ·  Mikel Rodriguez - 1 **1.03**  ·  Angel Hidalgo Perez - 1 **1.06**  ·  Pablo Ibanez - 1 **1.05**  ·  Denis Suarez - 1 **1.18**  ·  Hugo Novoa - 1 **1.40**  ·  Antonio Blanco - 1 **1.11**  ·  Nahuel Tenaglia - 1 **1.25**  ·  Selu Diallo - 1 **1.18**  ·  Nicolas Valentini - 1 **1.33**  ·  Carlos Protesoni - 1 **1.57**  ·  Xanet Olaiz - 1 **1.57**  ·  Ander Guevara - 1 **1.67**  ·  Youseff Enriquez - 1 **1.73**  ·  Castro Jonny Otto - 1 **1.83**  ·  Ville Koski - 1 **2.25**  ·  Lucas Boye - 2 **1.04**  ·  Aitor Manas - 2 **1.17**  ·  Mariano Diaz - 2 **1.20**  ·  Abde Rebbach - 2 **1.22**  ·  Miguel Rodriguez - 2 **1.17**  ·  Carles Alena - 2 **1.62**  ·  Mikel Rodriguez - 2 **1.18**  ·  Angel Hidalgo Perez - 2 **1.33**  ·  Pablo Ibanez - 2 **1.25**  ·  Denis Suarez - 2 **1.80**  ·  Hugo Novoa - 2 **2.62**  ·  Antonio Blanco - 2 **1.53**  ·  Nahuel Tenaglia - 2 **2.10**  ·  Selu Diallo - 2 **1.80**  ·  Nicolas Valentini - 2 **2.50**  ·  Carlos Protesoni - 2 **3.50**  ·  Xanet Olaiz - 2 **3.50**  ·  Ander Guevara - 2 **4.00**  ·  Youseff Enriquez - 2 **4.33**  ·  Castro Jonny Otto - 2 **5.00**  ·  Ville Koski - 2 **8.00**  ·  Lucas Boye - 3 **1.17**  ·  Aitor Manas - 3 **1.50**  ·  Mariano Diaz - 3 **1.62**  ·  Abde Rebbach - 3 **1.67**  ·  Miguel Rodriguez - 3 **1.53**  ·  Carles Alena - 3 **2.75**  ·  Mikel Rodriguez - 3 **1.53**  ·  Angel Hidalgo Perez - 3 **1.91**  ·  Pablo Ibanez - 3 **1.73**  ·  Denis Suarez - 3 **3.40**  ·  Hugo Novoa - 3 **6.50**  ·  Antonio Blanco - 3 **2.62**  ·  Nahuel Tenaglia - 3 **4.33**  ·  Selu Diallo - 3 **3.40**  ·  Nicolas Valentini - 3 **5.50**  ·  Carlos Protesoni - 3 **10.00**  ·  Xanet Olaiz - 3 **10.00**  ·  Ander Guevara - 3 **11.00**  ·  Youseff Enriquez - 3 **13.00**  ·  Castro Jonny Otto - 3 **15.00**  ·  Ville Koski - 3 **21.00**  ·  Lucas Boye - 4 **1.40**  ·  Aitor Manas - 4 **2.20**  ·  Mariano Diaz - 4 **2.50**  ·  Abde Rebbach - 4 **2.62**  ·  Miguel Rodriguez - 4 **2.20**  ·  Carles Alena - 4 **5.50**  ·  Mikel Rodriguez - 4 **2.25**  ·  Angel Hidalgo Perez - 4 **3.40**  ·  Pablo Ibanez - 4 **2.75**  ·  Denis Suarez - 4 **7.00**  ·  Hugo Novoa - 4 **15.00**  ·  Antonio Blanco - 4 **5.00**  ·  Nahuel Tenaglia - 4 **10.00**  ·  Selu Diallo - 4 **7.00**  ·  Nicolas Valentini - 4 **13.00**  ·  Lucas Boye - 5 **1.83**  ·  Aitor Manas - 5 **3.50**  ·  Mariano Diaz - 5 **4.00**  ·  Abde Rebbach - 5 **4.50**  ·  Miguel Rodriguez - 5 **3.75**  ·  Carles Alena - 5 **11.00**  ·  Mikel Rodriguez - 5 **3.75**  ·  Angel Hidalgo Perez - 5 **6.50**  ·  Pablo Ibanez - 5 **5.00**  ·  Denis Suarez - 5 **15.00**  ·  Antonio Blanco - 5 **11.00**  ·  Lucas Boye - 6 **2.75**  ·  Antonio Martinez - 6 **6.50**  ·  Aitor Manas - 6 **6.00**  ·  Mariano Diaz - 6 **8.00**  ·  Abde Rebbach - 6 **9.00**  ·  Miguel Rodriguez - 6 **6.50**  ·  Carles Alena - 6 **21.00**  ·  Mikel Rodriguez - 6 **7.00**  ·  Angel Hidalgo Perez - 6 **13.00**  ·  Pablo Ibanez - 6 **10.00**  ·  Lucas Boye - 7 **4.33**  ·  Aitor Manas - 7 **11.00**  ·  Mariano Diaz - 7 **15.00**  ·  Abde Rebbach - 7 **17.00**  ·  Miguel Rodriguez - 7 **13.00**  ·  Lucas Boye - 8 **8.00**  ·  Antonio Martinez - 8 **21.00**  ·  Lucas Boye - 9 **13.00**  ·  Carlos Protesoni - 4 **21.00**  ·  Xanet Olaiz - 4 **21.00**  ·  Selu Diallo - 5 **15.00**  ·  Antonio Blanco - 6 **21.00**  ·  Mikel Rodriguez - 7 **13.00**  ·  Pablo Ibanez - 7 **19.00**  ·  Nahuel Tenaglia - 5 **21.00**  ·  Miguel Rodriguez - 8 **21.00**  ·  Aitor Manas - 8 **21.00**  ·  Angel Hidalgo Perez - 7 **21.00**  ·  Lucas Boye - 10 **21.00**  ·  Mariano Diaz - 8 **21.00**  ·  Abde Rebbach - 8 **21.00**  ·  Mikel Rodriguez - 8 **21.00**
 - **Away Player Shots:** Kevin Lomonaco - 1 **2.00**  ·  Kevin Lomonaco - 2 **5.50**  ·  Kevin Lomonaco - 3 **17.00**  ·  Thomas Lemar - 1 **1.40**  ·  Thomas Lemar - 2 **2.62**  ·  Thomas Lemar - 3 **6.50**  ·  Thomas Lemar - 4 **17.00**  ·  Ruben Sanchez - 1 **1.73**  ·  Ruben Sanchez - 2 **4.33**  ·  Ruben Sanchez - 3 **13.00**  ·  Bambo Diaby - 1 **2.25**  ·  Buba Sangare - 1 **2.38**  ·  Federico Redondo - 1 **1.62**  ·  Gonzalo Villar - 1 **1.53**  ·  Javier Morcillo - 1 **1.73**  ·  Matia Barzic - 1 **2.25**  ·  Pedro Bigas - 1 **2.00**  ·  Victor Chust - 1 **2.25**  ·  Ali Houary - 2 **2.38**  ·  Alvaro Padilla - 2 **2.62**  ·  Carvalho Martim Neto - 2 **3.50**  ·  Facundo Buonanotte - 2 **1.62**  ·  Fernandez Josan - 2 **2.10**  ·  Grady Diangana - 2 **2.38**  ·  Marc Aguado - 2 **3.50**  ·  Tete Morente - 2 **1.80**  ·  Ezequiel Ponce - 3 **2.50**  ·  German Valera - 3 **4.50**  ·  Abiel Osorio - 4 **3.25**  ·  Fernando Nino - 4 **2.50**  ·  Lucas Cepeda - 4 **2.75**  ·  Abiel Osorio - 1 **1.05**  ·  Ali Houary - 1 **1.33**  ·  Alvaro Padilla - 1 **1.36**  ·  Carvalho Martim Neto - 1 **1.57**  ·  Ezequiel Ponce - 1 **1.11**  ·  Facundo Buonanotte - 1 **1.14**  ·  Fernandez Josan - 1 **1.25**  ·  German Valera - 1 **1.28**  ·  Grady Diangana - 1 **1.33**  ·  Lucas Cepeda - 1 **1.05**  ·  Marc Aguado - 1 **1.57**  ·  Tete Morente - 1 **1.18**  ·  Fernando Nino - 2 **1.20**  ·  Fernando Nino - 1 **1.04**  ·  Lucas Cepeda - 2 **1.25**  ·  Abiel Osorio - 2 **1.30**  ·  German Valera - 2 **2.20**  ·  Ezequiel Ponce - 2 **1.53**  ·  Gonzalo Villar - 2 **3.40**  ·  Federico Redondo - 2 **3.75**  ·  Javier Morcillo - 2 **4.33**  ·  Matia Barzic - 2 **8.00**  ·  Bambo Diaby - 2 **8.00**  ·  Pedro Bigas - 2 **6.00**  ·  Buba Sangare - 2 **8.00**  ·  Victor Chust - 2 **8.00**  ·  Fernando Nino - 3 **1.62**  ·  Lucas Cepeda - 3 **1.73**  ·  Abiel Osorio - 3 **1.83**  ·  Facundo Buonanotte - 3 **2.75**  ·  Tete Morente - 3 **3.40**  ·  Ali Houary - 3 **5.50**  ·  Fernandez Josan - 3 **4.33**  ·  Grady Diangana - 3 **5.50**  ·  Alvaro Padilla - 3 **6.00**  ·  Carvalho Martim Neto - 3 **10.00**  ·  Marc Aguado - 3 **10.00**  ·  Gonzalo Villar - 3 **9.00**  ·  Federico Redondo - 3 **11.00**  ·  Javier Morcillo - 3 **13.00**  ·  Matia Barzic - 3 **21.00**  ·  Bambo Diaby - 3 **21.00**  ·  Pedro Bigas - 3 **19.00**  ·  Buba Sangare - 3 **21.00**  ·  Victor Chust - 3 **21.00**  ·  German Valera - 4 **11.00**  ·  Ezequiel Ponce - 4 **4.50**  ·  Facundo Buonanotte - 4 **5.50**  ·  Tete Morente - 4 **7.00**  ·  Ali Houary - 4 **13.00**  ·  Fernandez Josan - 4 **11.00**  ·  Grady Diangana - 4 **13.00**  ·  Alvaro Padilla - 4 **15.00**  ·  Carvalho Martim Neto - 4 **21.00**  ·  Marc Aguado - 4 **21.00**  ·  Gonzalo Villar - 4 **21.00**  ·  Federico Redondo - 4 **21.00**  ·  Fernando Nino - 5 **4.33**  ·  Lucas Cepeda - 5 **5.00**  ·  Abiel Osorio - 5 **5.50**  ·  German Valera - 5 **21.00**  ·  Ezequiel Ponce - 5 **10.00**  ·  Facundo Buonanotte - 5 **13.00**  ·  Tete Morente - 5 **15.00**  ·  Fernandez Josan - 5 **21.00**  ·  Fernando Nino - 6 **8.00**  ·  Lucas Cepeda - 6 **10.00**  ·  Abiel Osorio - 6 **11.00**  ·  Ezequiel Ponce - 6 **21.00**  ·  Facundo Buonanotte - 6 **21.00**  ·  Fernando Nino - 7 **15.00**  ·  Lucas Cepeda - 7 **19.00**  ·  Abiel Osorio - 7 **21.00**  ·  Fernando Nino - 8 **21.00**  ·  Roy Revivo - 1 **1.57**  ·  Roy Revivo - 2 **3.50**  ·  Roy Revivo - 3 **10.00**  ·  Roy Revivo - 4 **21.00**
 - **Anytime Goal Scorer:** Marc Aguado **8.00**  ·  Victor Chust **19.00**  ·  Lucas Boye **2.10**  ·  Gonzalo Villar **8.50**  ·  Ruben Sanchez **10.00**  ·  Ali Houary **6.00**  ·  Bambo Diaby **19.00**  ·  Fernandez Josan **6.00**  ·  Matia Barzic **13.00**  ·  Pedro Bigas **15.00**  ·  Fernando Nino **3.50**  ·  Abiel Osorio **4.00**  ·  Lucas Cepeda **4.75**  ·  Ville Koski **13.00**  ·  Mariano Diaz **2.60**  ·  Youseff Enriquez **10.00**  ·  Selu Diallo **4.75**  ·  Grady Diangana **6.00**  ·  Nicolas Valentini **8.50**  ·  Kevin Lomonaco **13.00**  ·  Miguel Rodriguez **3.25**  ·  Antonio Martinez **2.40**  ·  Castro Jonny Otto **11.00**  ·  German Valera **7.50**  ·  Pablo Ibanez **3.60**  ·  Carles Alena **5.00**  ·  Denis Suarez **4.75**  ·  Ezequiel Ponce **4.00**  ·  Federico Redondo **8.50**  ·  Xanet Olaiz **8.00**  ·  Roy Revivo **10.00**  ·  Javier Morcillo **10.00**  ·  Carvalho Martim Neto **8.00**  ·  Alvaro Padilla **6.50**  ·  Facundo Buonanotte **4.75**  ·  Thomas Lemar **8.00**  ·  Antonio Blanco **5.00**  ·  Hugo Novoa **6.50**  ·  Nahuel Tenaglia **6.50**  ·  Buba Sangare **15.00**  ·  Abde Rebbach **4.33**  ·  Ander Guevara **10.00**  ·  Carlos Protesoni **8.00**  ·  Mikel Rodriguez **3.75**  ·  Tete Morente **4.75**  ·  Aitor Manas **2.40**  ·  Angel Hidalgo Perez **4.33**
 - **Player to Score or Assist:** Marc Aguado **5.50**  ·  Victor Chust **9.00**  ·  Lucas Boye **1.73**  ·  Gonzalo Villar **5.00**  ·  Ruben Sanchez **5.00**  ·  Ali Houary **3.40**  ·  Bambo Diaby **13.00**  ·  Fernandez Josan **3.10**  ·  Matia Barzic **8.50**  ·  Pedro Bigas **10.00**  ·  Fernando Nino **2.62**  ·  Abiel Osorio **3.00**  ·  Lucas Cepeda **3.00**  ·  Ville Koski **7.50**  ·  Mariano Diaz **2.00**  ·  Youseff Enriquez **4.33**  ·  Selu Diallo **2.88**  ·  Grady Diangana **3.10**  ·  Nicolas Valentini **6.50**  ·  Kevin Lomonaco **9.00**  ·  Miguel Rodriguez **2.20**  ·  Antonio Martinez **2.05**  ·  Castro Jonny Otto **4.75**  ·  German Valera **3.60**  ·  Pablo Ibanez **2.40**  ·  Carles Alena **2.40**  ·  Denis Suarez **2.60**  ·  Ezequiel Ponce **3.10**  ·  Federico Redondo **6.00**  ·  Xanet Olaiz **5.00**  ·  Roy Revivo **5.00**  ·  Javier Morcillo **6.00**  ·  Carvalho Martim Neto **4.00**  ·  Alvaro Padilla **3.60**  ·  Facundo Buonanotte **3.25**  ·  Thomas Lemar **5.00**  ·  Antonio Blanco **3.25**  ·  Hugo Novoa **3.75**  ·  Nahuel Tenaglia **3.75**  ·  Buba Sangare **9.50**  ·  Abde Rebbach **2.50**  ·  Ander Guevara **5.00**  ·  Carlos Protesoni **4.00**  ·  Mikel Rodriguez **2.60**  ·  Tete Morente **3.60**  ·  Aitor Manas **1.91**  ·  Angel Hidalgo Perez **2.60**
@@ -60,53 +60,53 @@ _Actualizadas: 16/12 00:19_
 ## Estadísticas de equipo
 | | Alaves (total) | Alaves en casa | Elche (total) | Elche fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 18 | 10 |
-| Forma (últimos 5) | EEVVV | EVEDD | EDDDE | DDEVV |
-| Balance | 7V 6E 5D | 4V 2E 2D | 3V 6E 9D | 3V 4E 3D |
-| Goles a favor / partido | 1,83 | 2,00 | 1,28 | 1,70 |
-| Goles en contra / partido | 1,39 | 1,12 | 1,72 | 1,40 |
-| Goles a favor 1ª parte | 0,61 | 0,75 | 0,50 | 0,80 |
-| Goles a favor 2ª parte | 1,22 | 1,25 | 0,78 | 0,90 |
-| Goles en contra 1ª parte | 0,67 | 0,50 | 0,89 | 0,70 |
-| Goles en contra 2ª parte | 0,72 | 0,62 | 0,83 | 0,70 |
-| Más de 1,5 goles | 78% | 75% | 78% | 90% |
-| Más de 2,5 goles | 61% | 62% | 50% | 50% |
-| Más de 3,5 goles | 33% | 38% | 44% | 40% |
-| Ambos marcan | 67% | 62% | 56% | 70% |
-| Portería a cero | 28% | 25% | 22% | 20% |
-| Se queda sin marcar | 17% | 12% | 39% | 20% |
+| Partidos analizados | 19 | 8 | 18 | 10 |
+| Forma (últimos 5) | VEEVV | EVEDD | EDDDE | DDEVV |
+| Balance | 8V 6E 5D | 4V 2E 2D | 3V 6E 9D | 3V 4E 3D |
+| Goles a favor / partido | 1,89 | 2,00 | 1,28 | 1,70 |
+| Goles en contra / partido | 1,32 | 1,12 | 1,72 | 1,40 |
+| Goles a favor 1ª parte | 0,68 | 0,75 | 0,50 | 0,80 |
+| Goles a favor 2ª parte | 1,21 | 1,25 | 0,78 | 0,90 |
+| Goles en contra 1ª parte | 0,63 | 0,50 | 0,89 | 0,70 |
+| Goles en contra 2ª parte | 0,68 | 0,62 | 0,83 | 0,70 |
+| Más de 1,5 goles | 79% | 75% | 78% | 90% |
+| Más de 2,5 goles | 63% | 62% | 50% | 50% |
+| Más de 3,5 goles | 32% | 38% | 44% | 40% |
+| Ambos marcan | 63% | 62% | 56% | 70% |
+| Portería a cero | 32% | 25% | 22% | 20% |
+| Se queda sin marcar | 16% | 12% | 39% | 20% |
 | xG a favor | 1,49 | 1,75 | 1,16 | 1,16 |
 | xG en contra | 1,41 | 1,05 | 1,69 | 1,52 |
-| Tiros / partido | 13,5 | 15,0 | 12,7 | 12,4 |
+| Tiros / partido | 13,4 | 15,0 | 12,7 | 12,4 |
 | Tiros a puerta / partido | 4,8 | 5,0 | 4,6 | 5,6 |
-| Tiros recibidos | 12,6 | 11,6 | 14,4 | 16,4 |
-| Tiros a puerta recibidos | 4,3 | 4,0 | 4,4 | 4,3 |
+| Tiros recibidos | 12,2 | 11,6 | 14,4 | 16,4 |
+| Tiros a puerta recibidos | 4,2 | 4,0 | 4,4 | 4,3 |
 | Posesión media % | 44 | 44 | 54 | 51 |
-| Córners a favor | 4,3 | 5,0 | 5,3 | 5,3 |
-| Córners en contra | 4,9 | 4,9 | 4,0 | 4,6 |
-| Córners a favor 1ª parte | 1,8 | 2,1 | 2,0 | 1,8 |
-| Córners a favor 2ª parte | 2,5 | 2,9 | 3,2 | 3,4 |
-| Córners totales del partido | 9,2 | 9,9 | 9,3 | 9,9 |
-| Córners totales 1ª parte | 4,1 | 4,5 | 3,9 | 3,8 |
-| Córners totales 2ª parte | 5,1 | 5,4 | 5,2 | 5,7 |
-| Más de 8,5 córners | 53% | 62% | 35% | 44% |
-| Más de 9,5 córners | 41% | 50% | 35% | 44% |
-| Más de 10,5 córners | 24% | 25% | 35% | 44% |
-| Faltas cometidas | 14,2 | 14,0 | 13,1 | 12,0 |
+| Córners a favor | 4,1 | 5,0 | 5,3 | 5,3 |
+| Córners en contra | 4,8 | 4,9 | 4,0 | 4,6 |
+| Córners a favor 1ª parte | 1,7 | 2,1 | 2,0 | 1,8 |
+| Córners a favor 2ª parte | 2,4 | 2,9 | 3,2 | 3,4 |
+| Córners totales del partido | 8,8 | 9,9 | 9,3 | 9,9 |
+| Córners totales 1ª parte | 3,8 | 4,5 | 3,9 | 3,8 |
+| Córners totales 2ª parte | 5,0 | 5,4 | 5,2 | 5,7 |
+| Más de 8,5 córners | 50% | 62% | 35% | 44% |
+| Más de 9,5 córners | 39% | 50% | 35% | 44% |
+| Más de 10,5 córners | 22% | 25% | 35% | 44% |
+| Faltas cometidas | 14,8 | 14,0 | 13,1 | 12,0 |
 | Faltas recibidas | 13,1 | 12,6 | 13,6 | 15,0 |
 | Amarillas propias | 2,2 | 2,5 | 2,6 | 2,4 |
 | Amarillas del rival | 2,2 | 2,5 | 2,1 | 2,6 |
-| Rojas / partido | 0,12 | 0,12 | 0,12 | 0,22 |
+| Rojas / partido | 0,11 | 0,12 | 0,12 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Alaves | Recibe Alaves | Tarjetas Alaves | Goles Elche | Recibe Elche | Tarjetas Elche |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 2 | 3 | 1 | 6 | 3 |
+| 1-15' | 3 | 2 | 3 | 1 | 6 | 3 |
 | 16-30' | 4 | 2 | 3 | 4 | 4 | 4 |
-| 31-45' | 5 | 8 | 6 | 4 | 6 | 7 |
-| 46-60' | 4 | 5 | 4 | 3 | 1 | 7 |
+| 31-45' | 6 | 8 | 6 | 4 | 6 | 7 |
+| 46-60' | 5 | 5 | 5 | 3 | 1 | 7 |
 | 61-75' | 6 | 4 | 11 | 5 | 4 | 11 |
-| 76-90' | 12 | 4 | 12 | 6 | 10 | 18 |
+| 76-90' | 12 | 4 | 13 | 6 | 10 | 18 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -124,36 +124,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Alaves
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Copa del Rey | Girona 0-3 Alaves | fuera | 0-3 | 13 (5) - 5 (3) | 2-2 |
 | 2026-12-12 | LaLiga | Levante 3-3 Alaves | fuera | 2-2 | 9 (4) - 15 (5) | 2-6 |
 | 2026-12-04 | LaLiga | Alaves 2-2 Espanyol | casa | 9-7 | 19 (5) - 15 (4) | 4-2 |
 | 2026-12-01 | Copa del Rey | Gimnástica Torrelavega 0-2 Alaves | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | LaLiga | Real Madrid 1-2 Alaves | fuera | 1-13 | 8 (2) - 24 (7) | 3-2 |
 | 2026-11-21 | LaLiga | Alaves 3-1 Deportivo La Coruna | casa | 8-2 | 21 (8) - 7 (2) | 4-4 |
-| 2026-11-10 | Copa del Rey | Anaitasuna 1-6 Alaves | fuera | 5-2 | 23 (11) - 8 (3) | 0-1 |
 
 ## Jugadores de Alaves
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sivera | G | 16 | 1440 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 2 | 1 |
+| Antonio Sivera | G | 17 | 1530 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 2 | 1 |
+| Ville Koski | D | 17 | 1449 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 14 | 6 | 0,4 | 1 | 0 |
 | N. Tenaglia | D | 17 | 1414 | 1 | 0 | 9 | 0,5 | 3 | 0,2 | 16 | 18 | 1,1 | 3 | 0 |
-| V. Koski | D | 16 | 1359 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 12 | 6 | 0,4 | 1 | 0 |
+| Pablo Ibáñez | M | 16 | 1254 | 1 | 0 | 18 | 1,1 | 2 | 0,1 | 25 | 30 | 1,9 | 3 | 0 |
+| Jonny Otto | D | 16 | 1252 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 9 | 9 | 0,6 | 1 | 0 |
+| Ángel Pérez | D | 17 | 1226 | 2 | 6 | 21 | 1,2 | 11 | 0,6 | 17 | 17 | 1,0 | 3 | 1 |
 | Antonio Blanco | M | 15 | 1194 | 0 | 1 | 12 | 0,8 | 0 | 0,0 | 21 | 6 | 0,4 | 3 | 0 |
-| Pablo Ibáñez | M | 15 | 1182 | 1 | 0 | 18 | 1,2 | 2 | 0,1 | 21 | 30 | 2,0 | 3 | 0 |
-| Angel Pérez | M | 16 | 1167 | 2 | 6 | 21 | 1,3 | 11 | 0,7 | 15 | 16 | 1,0 | 3 | 1 |
-| Jonny | D | 15 | 1162 | 1 | 1 | 4 | 0,3 | 2 | 0,1 | 8 | 8 | 0,5 | 1 | 0 |
-| A. Rebbach | F | 16 | 1122 | 0 | 0 | 11 | 0,7 | 4 | 0,2 | 21 | 13 | 0,8 | 4 | 0 |
+| Abde Rebbach | D | 17 | 1187 | 0 | 0 | 13 | 0,8 | 5 | 0,3 | 22 | 14 | 0,8 | 5 | 0 |
+| Toni Martínez | F | 17 | 1044 | 5 | 1 | 34 | 2,0 | 9 | 0,5 | 16 | 19 | 1,1 | 2 | 0 |
 | L. Boyé | F | 13 | 997 | 7 | 1 | 28 | 2,2 | 16 | 1,2 | 31 | 20 | 1,5 | 2 | 0 |
-| Toni Martínez | F | 16 | 979 | 5 | 1 | 33 | 2,1 | 9 | 0,6 | 16 | 19 | 1,2 | 2 | 0 |
-| Denis Suárez | M | 15 | 881 | 1 | 0 | 8 | 0,5 | 4 | 0,3 | 10 | 16 | 1,1 | 1 | 0 |
+| Denis Suárez | M | 16 | 899 | 1 | 0 | 8 | 0,5 | 4 | 0,2 | 11 | 16 | 1,0 | 1 | 0 |
 | M. Díaz | F | 17 | 756 | 6 | 6 | 16 | 0,9 | 12 | 0,7 | 14 | 5 | 0,3 | 3 | 0 |
 | N. Valentini | D | 11 | 695 | 0 | 0 | 7 | 0,6 | 3 | 0,3 | 6 | 5 | 0,5 | 2 | 0 |
-| Yusi | D | 13 | 462 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 6 | 0,5 | 0 | 0 |
+| Youssef Enriquez | D | 14 | 487 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 12 | 6 | 0,4 | 0 | 0 |
+| Carles Aleñá | M | 11 | 459 | 3 | 2 | 6 | 0,5 | 5 | 0,5 | 7 | 13 | 1,2 | 0 | 0 |
 | Guevara | M | 12 | 414 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 11 | 4 | 0,3 | 2 | 0 |
-| Carles Aleñá | M | 10 | 369 | 1 | 2 | 4 | 0,4 | 3 | 0,3 | 5 | 9 | 0,9 | 0 | 0 |
-| Carlos Benavídez | M | 7 | 305 | 0 | 0 | 5 | 0,7 | 1 | 0,1 | 8 | 4 | 0,6 | 1 | 0 |
-| Aitor Mañas | F | 12 | 212 | 2 | 0 | 3 | 0,2 | 3 | 0,2 | 5 | 4 | 0,3 | 0 | 0 |
-| Hugo Novoa | F | 5 | 191 | 1 | 0 | 5 | 1,0 | 3 | 0,6 | 2 | 3 | 0,6 | 0 | 0 |
-| Miguel Rodríguez | F | 6 | 151 | 1 | 0 | 4 | 0,7 | 2 | 0,3 | 3 | 5 | 0,8 | 1 | 0 |
+| Carlos Benavídez | M | 8 | 395 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 11 | 5 | 0,6 | 2 | 0 |
+| Aitor Mañas | F | 13 | 237 | 2 | 0 | 4 | 0,3 | 3 | 0,2 | 5 | 6 | 0,5 | 0 | 0 |
+| Miguel Rodríguez | F | 7 | 223 | 2 | 1 | 7 | 1,0 | 3 | 0,4 | 7 | 9 | 1,3 | 1 | 0 |
+| Hugo Novoa | M | 6 | 222 | 1 | 0 | 5 | 0,8 | 3 | 0,5 | 2 | 3 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de Elche
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

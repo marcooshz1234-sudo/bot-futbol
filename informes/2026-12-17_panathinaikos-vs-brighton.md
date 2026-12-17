@@ -1,12 +1,12 @@
 # Panathinaikos – Brighton
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Apostolos Nikolaidis Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:08_
+_Actualizadas: 17/12 01:01_
 
-- **1X2:** 1 **4.10**  ·  X **3.80**  ·  2 **1.83**
+- **1X2:** 1 **4.10**  ·  X **3.75**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.25**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
@@ -30,7 +30,7 @@ _Actualizadas: 16/12 13:08_
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.92** · menos **1.88**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
 - **Tarjetas más/menos:**
     - 3,5: más **1.62** · menos **2.20**
@@ -49,9 +49,10 @@ _Actualizadas: 16/12 13:08_
 - **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.60**  ·  Home/No **8.00**  ·  Draw/No **12.00**  ·  Away/No **3.25**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
 - **Home Corners Over/Under:**
+    - 3,5: más **1.73** · menos **2.00**
     - 4,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
-    - 5,5: más **2.20** · menos **1.62**
+    - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Home Team Total Cards:**
     - 1,5: más **1.50** · menos **2.50**

@@ -1,10 +1,10 @@
 # Liverpool – Tottenham
 **Premier League** · Regular Season - 16 · 19/12/2026 18:30 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 18:10._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 01:04._
 
 ## Cuotas Bet365
-_Actualizadas: 16/12 13:09_
+_Actualizadas: 17/12 01:02_
 
 - **1X2:** 1 **1.85**  ·  X **3.80**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.91**
@@ -80,53 +80,53 @@ _Actualizadas: 16/12 13:09_
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Tottenham (total) | Tottenham fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 13 | 17 | 8 |
-| Forma (últimos 5) | EDDVE | EDVVD | DEEVV | DVDVE |
-| Balance | 12V 6E 5D | 6V 4E 3D | 6V 5E 6D | 2V 2E 4D |
-| Goles a favor / partido | 1,87 | 1,62 | 1,29 | 0,75 |
-| Goles en contra / partido | 1,26 | 1,15 | 1,12 | 1,25 |
-| Goles a favor 1ª parte | 0,83 | 0,77 | 0,41 | 0,12 |
-| Goles a favor 2ª parte | 1,04 | 0,85 | 0,88 | 0,62 |
-| Goles en contra 1ª parte | 0,52 | 0,54 | 0,41 | 0,62 |
-| Goles en contra 2ª parte | 0,74 | 0,62 | 0,71 | 0,62 |
-| Más de 1,5 goles | 83% | 77% | 82% | 75% |
-| Más de 2,5 goles | 65% | 62% | 29% | 25% |
-| Más de 3,5 goles | 35% | 31% | 24% | 12% |
-| Ambos marcan | 57% | 54% | 41% | 25% |
-| Portería a cero | 30% | 31% | 35% | 38% |
-| Se queda sin marcar | 22% | 31% | 35% | 50% |
-| xG a favor | 1,96 | 2,01 | 1,46 | 1,15 |
-| xG en contra | 1,38 | 1,26 | 1,08 | 1,47 |
+| Partidos analizados | 24 | 14 | 17 | 8 |
+| Forma (últimos 5) | VEDDV | VEDVV | DEEVV | DVDVE |
+| Balance | 13V 6E 5D | 7V 4E 3D | 6V 5E 6D | 2V 2E 4D |
+| Goles a favor / partido | 1,96 | 1,79 | 1,29 | 0,75 |
+| Goles en contra / partido | 1,29 | 1,21 | 1,12 | 1,25 |
+| Goles a favor 1ª parte | 0,88 | 0,86 | 0,41 | 0,12 |
+| Goles a favor 2ª parte | 1,08 | 0,93 | 0,88 | 0,62 |
+| Goles en contra 1ª parte | 0,50 | 0,50 | 0,41 | 0,62 |
+| Goles en contra 2ª parte | 0,79 | 0,71 | 0,71 | 0,62 |
+| Más de 1,5 goles | 83% | 79% | 82% | 75% |
+| Más de 2,5 goles | 67% | 64% | 29% | 25% |
+| Más de 3,5 goles | 38% | 36% | 24% | 12% |
+| Ambos marcan | 58% | 57% | 41% | 25% |
+| Portería a cero | 29% | 29% | 35% | 38% |
+| Se queda sin marcar | 21% | 29% | 35% | 50% |
+| xG a favor | 1,95 | 2,00 | 1,46 | 1,15 |
+| xG en contra | 1,45 | 1,39 | 1,08 | 1,47 |
 | Tiros / partido | 17,5 | 17,1 | 15,6 | 12,8 |
 | Tiros a puerta / partido | 5,4 | 5,4 | 5,0 | 3,9 |
-| Tiros recibidos | 13,4 | 12,4 | 11,2 | 12,9 |
-| Tiros a puerta recibidos | 4,0 | 3,3 | 3,6 | 4,1 |
-| Posesión media % | 55 | 54 | 62 | 62 |
-| Córners a favor | 6,9 | 7,1 | 7,6 | 6,8 |
-| Córners en contra | 4,4 | 4,5 | 4,0 | 4,2 |
-| Córners a favor 1ª parte | 3,7 | 3,7 | 3,1 | 1,9 |
-| Córners a favor 2ª parte | 3,2 | 3,4 | 4,5 | 4,9 |
-| Córners totales del partido | 11,3 | 11,6 | 11,6 | 11,0 |
-| Córners totales 1ª parte | 5,9 | 5,4 | 4,9 | 3,5 |
-| Córners totales 2ª parte | 5,5 | 6,2 | 6,6 | 7,5 |
-| Más de 8,5 córners | 78% | 85% | 71% | 75% |
-| Más de 9,5 córners | 74% | 77% | 71% | 75% |
-| Más de 10,5 córners | 70% | 77% | 53% | 38% |
-| Faltas cometidas | 13,0 | 13,7 | 12,9 | 13,2 |
-| Faltas recibidas | 9,9 | 9,5 | 12,8 | 14,5 |
-| Amarillas propias | 2,0 | 1,9 | 1,8 | 2,4 |
-| Amarillas del rival | 2,0 | 1,8 | 2,1 | 2,5 |
-| Rojas / partido | 0,09 | 0,08 | 0,06 | 0,12 |
+| Tiros recibidos | 13,8 | 13,1 | 11,2 | 12,9 |
+| Tiros a puerta recibidos | 4,1 | 3,6 | 3,6 | 4,1 |
+| Posesión media % | 54 | 53 | 62 | 62 |
+| Córners a favor | 6,8 | 6,8 | 7,6 | 6,8 |
+| Córners en contra | 4,5 | 4,6 | 4,0 | 4,2 |
+| Córners a favor 1ª parte | 3,7 | 3,6 | 3,1 | 1,9 |
+| Córners a favor 2ª parte | 3,0 | 3,1 | 4,5 | 4,9 |
+| Córners totales del partido | 11,2 | 11,4 | 11,6 | 11,0 |
+| Córners totales 1ª parte | 5,8 | 5,3 | 4,9 | 3,5 |
+| Córners totales 2ª parte | 5,5 | 6,1 | 6,6 | 7,5 |
+| Más de 8,5 córners | 79% | 86% | 71% | 75% |
+| Más de 9,5 córners | 71% | 71% | 71% | 75% |
+| Más de 10,5 córners | 67% | 71% | 53% | 38% |
+| Faltas cometidas | 13,1 | 13,7 | 12,9 | 13,2 |
+| Faltas recibidas | 9,8 | 9,2 | 12,8 | 14,5 |
+| Amarillas propias | 2,0 | 2,0 | 1,8 | 2,4 |
+| Amarillas del rival | 2,0 | 1,9 | 2,1 | 2,5 |
+| Rojas / partido | 0,08 | 0,07 | 0,06 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Liverpool | Recibe Liverpool | Tarjetas Liverpool | Goles Tottenham | Recibe Tottenham | Tarjetas Tottenham |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 4 | 2 | 2 | 5 |
+| 1-15' | 7 | 2 | 5 | 2 | 2 | 5 |
 | 16-30' | 6 | 7 | 7 | 1 | 3 | 4 |
-| 31-45' | 7 | 3 | 5 | 4 | 2 | 7 |
-| 46-60' | 8 | 1 | 12 | 3 | 3 | 4 |
-| 61-75' | 8 | 7 | 8 | 4 | 5 | 5 |
-| 76-90' | 8 | 9 | 14 | 8 | 4 | 9 |
+| 31-45' | 9 | 3 | 5 | 4 | 2 | 7 |
+| 46-60' | 10 | 1 | 13 | 3 | 3 | 4 |
+| 61-75' | 8 | 9 | 8 | 4 | 5 | 5 |
+| 76-90' | 8 | 9 | 15 | 8 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -144,36 +144,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Liverpool
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Carabao Cup | Liverpool 4-2 Bournemouth | casa | 3-6 | 17 (5) - 22 (7) | 3-2 |
 | 2026-12-12 | Premier League | Liverpool 0-0 Leeds | casa | 9-3 | 18 (7) - 12 (1) | 2-1 |
 | 2026-12-09 | Champions League | Liverpool 1-2 FC Porto | casa | 8-3 | 21 (7) - 14 (3) | 3-4 |
 | 2026-12-05 | Premier League | Chelsea 3-0 Liverpool | fuera | 3-7 | 9 (2) - 23 (10) | 3-4 |
 | 2026-12-02 | Premier League | Liverpool 2-1 Sunderland | casa | 10-2 | 27 (7) - 10 (2) | 1-1 |
 | 2026-11-29 | Premier League | Everton 1-1 Liverpool | fuera | 9-5 | 21 (3) - 14 (4) | 1-2 |
-| 2026-11-25 | Champions League | Club Brugge KV 0-3 Liverpool | fuera | 4-8 | 13 (4) - 17 (5) | 0-0 |
 
 ## Jugadores de Liverpool
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Alisson Becker | G | 21 | 1890 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
 | J. Jacquet | D | 23 | 1874 | 0 | 0 | 12 | 0,5 | 2 | 0,1 | 23 | 17 | 0,7 | 3 | 0 |
-| F. Wirtz | M | 22 | 1697 | 6 | 6 | 43 | 2,0 | 21 | 1,0 | 31 | 21 | 1,0 | 1 | 0 |
+| F. Wirtz | M | 23 | 1711 | 6 | 6 | 44 | 1,9 | 22 | 1,0 | 31 | 21 | 0,9 | 1 | 0 |
+| R. Araújo | D | 23 | 1671 | 2 | 1 | 21 | 0,9 | 6 | 0,3 | 15 | 3 | 0,1 | 6 | 0 |
 | V. van Dijk | D | 20 | 1647 | 0 | 0 | 16 | 0,8 | 5 | 0,2 | 13 | 8 | 0,4 | 3 | 0 |
-| R. Araújo | D | 22 | 1581 | 2 | 1 | 21 | 1,0 | 6 | 0,3 | 13 | 3 | 0,1 | 5 | 0 |
+| A. Mac Allister | M | 23 | 1555 | 5 | 2 | 35 | 1,5 | 12 | 0,5 | 31 | 22 | 1,0 | 8 | 0 |
 | M. Kerkez | D | 20 | 1499 | 0 | 0 | 5 | 0,2 | 1 | 0,1 | 31 | 29 | 1,4 | 4 | 0 |
-| A. Mac Allister | M | 22 | 1465 | 5 | 1 | 34 | 1,5 | 12 | 0,5 | 24 | 21 | 1,0 | 7 | 0 |
 | A. Isak | F | 21 | 1418 | 10 | 1 | 49 | 2,3 | 18 | 0,9 | 5 | 11 | 0,5 | 1 | 0 |
-| D. Szoboszlai | M | 18 | 1326 | 5 | 2 | 36 | 2,0 | 16 | 0,9 | 22 | 9 | 0,5 | 1 | 0 |
-| B. Barcola | M | 20 | 1264 | 4 | 5 | 38 | 1,9 | 12 | 0,6 | 17 | 7 | 0,3 | 4 | 1 |
-| T. Nyoni | M | 20 | 1016 | 1 | 0 | 13 | 0,7 | 1 | 0,1 | 15 | 3 | 0,1 | 2 | 0 |
-| C. Gakpo | M | 14 | 1005 | 3 | 6 | 18 | 1,3 | 7 | 0,5 | 17 | 19 | 1,4 | 0 | 0 |
-| R. Ngumoha | F | 21 | 989 | 1 | 4 | 17 | 0,8 | 3 | 0,1 | 9 | 23 | 1,1 | 1 | 0 |
-| Víctor Muñoz | M | 19 | 903 | 3 | 1 | 22 | 1,2 | 8 | 0,4 | 19 | 15 | 0,8 | 3 | 0 |
+| D. Szoboszlai | M | 19 | 1350 | 5 | 2 | 36 | 1,9 | 16 | 0,8 | 22 | 9 | 0,5 | 1 | 0 |
+| B. Barcola | F | 21 | 1330 | 4 | 5 | 40 | 1,9 | 12 | 0,6 | 18 | 8 | 0,4 | 4 | 1 |
+| T. Nyoni | M | 21 | 1082 | 2 | 0 | 14 | 0,7 | 2 | 0,1 | 15 | 3 | 0,1 | 2 | 0 |
+| R. Ngumoha | F | 22 | 1065 | 1 | 4 | 18 | 0,8 | 3 | 0,1 | 9 | 24 | 1,1 | 1 | 0 |
+| C. Gakpo | F | 15 | 1019 | 3 | 6 | 18 | 1,2 | 7 | 0,5 | 18 | 19 | 1,3 | 0 | 0 |
+| Víctor Muñoz | F | 20 | 992 | 5 | 2 | 26 | 1,3 | 10 | 0,5 | 20 | 15 | 0,8 | 3 | 0 |
+| J. Frimpong | D | 14 | 675 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 12 | 6 | 0,4 | 3 | 0 |
+| K. Tsimikas | D | 12 | 667 | 0 | 3 | 3 | 0,2 | 1 | 0,1 | 11 | 7 | 0,6 | 0 | 0 |
 | R. Gravenberch | M | 12 | 663 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 13 | 11 | 0,9 | 2 | 1 |
-| J. Frimpong | D | 13 | 585 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 11 | 4 | 0,3 | 3 | 0 |
-| K. Tsimikas | D | 11 | 577 | 0 | 3 | 3 | 0,3 | 1 | 0,1 | 11 | 7 | 0,6 | 0 | 0 |
-| L. Koumas | F | 21 | 568 | 1 | 1 | 13 | 0,6 | 7 | 0,3 | 14 | 4 | 0,2 | 1 | 0 |
-| J. Gomez | D | 12 | 441 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 5 | 5 | 0,4 | 1 | 0 |
-| G. Mamardashvili | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |
+| L. Koumas | F | 22 | 592 | 1 | 1 | 13 | 0,6 | 7 | 0,3 | 14 | 4 | 0,2 | 1 | 0 |
+| J. Gomez | D | 13 | 531 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 5 | 5 | 0,4 | 1 | 0 |
+| G. Mamardashvili | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de Tottenham
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

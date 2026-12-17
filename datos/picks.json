@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16 18:13",
+ "generado": "2026-12-17 01:07",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,136 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-12-16": {
-   "picks": [
-    {
-     "partido_id": 1638336,
-     "fecha": "2026-12-16T21:00",
-     "competicion": "Champions Femenina",
-     "liga_id": 525,
-     "local": "Servette Chênois W",
-     "visitante": "Paris FC W",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Servette Chênois W marca",
-     "cuota": 1.53,
-     "frecuencia": 0.857,
-     "ventaja": 0.204,
-     "detalle": "Servette Chênois W 7/9 · Paris FC W (en contra) 5/5",
-     "valor_mercado": 0.055,
-     "movimiento": -0.116,
-     "cuota_inicial": 1.73,
-     "arbitro": "M. Caputi",
-     "arbitro_tarjetas": 1.8,
-     "prob_aprendida": 0.66
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1638336,
-     "fecha": "2026-12-16T21:00",
-     "competicion": "Champions Femenina",
-     "liga_id": 525,
-     "local": "Servette Chênois W",
-     "visitante": "Paris FC W",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Servette Chênois W marca",
-     "cuota": 1.53,
-     "frecuencia": 0.857,
-     "ventaja": 0.204,
-     "detalle": "Servette Chênois W 7/9 · Paris FC W (en contra) 5/5",
-     "valor_mercado": 0.055,
-     "movimiento": -0.116,
-     "cuota_inicial": 1.73,
-     "arbitro": "M. Caputi",
-     "arbitro_tarjetas": 1.8,
-     "prob_aprendida": 0.66
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1647901,
-       "fecha": "2026-12-16T20:30",
-       "competicion": "Carabao Cup",
-       "liga_id": 48,
-       "local": "Crystal Palace",
-       "visitante": "Sunderland",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Crystal Palace ve más de 1,5 tarjetas",
-       "cuota": 1.83,
-       "frecuencia": 0.8,
-       "ventaja": 0.254,
-       "detalle": "Crystal Palace 8/10 · Sunderland (en contra) 8/10",
-       "valor_mercado": -0.062,
-       "movimiento": -0.129,
-       "cuota_inicial": 2.1,
-       "arbitro": "Thomas Bramall",
-       "arbitro_tarjetas": 3.7,
-       "prob_aprendida": 0.623
-      },
-      {
-       "partido_id": 1639883,
-       "fecha": "2026-12-16T21:00",
-       "competicion": "Coppa Italia",
-       "liga_id": 137,
-       "local": "Napoli",
-       "visitante": "Fiorentina",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Fiorentina hace más de 3,5 córners",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Napoli (en contra) 7/10 · Fiorentina 7/10",
-       "valor_mercado": 0.016,
-       "movimiento": -0.132,
-       "cuota_inicial": 2.2,
-       "arbitro": "Gianluca Manganiello",
-       "arbitro_tarjetas": 3.0,
-       "prob_aprendida": 0.557
-      },
-      {
-       "partido_id": 1638314,
-       "fecha": "2026-12-16T21:00",
-       "competicion": "Champions Femenina",
-       "liga_id": 525,
-       "local": "Køge W",
-       "visitante": "SL Benfica W",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Køge W–SL Benfica W",
-       "cuota": 1.85,
-       "frecuencia": 0.727,
-       "ventaja": 0.187,
-       "detalle": "Køge W 5/6 · SL Benfica W 3/5",
-       "valor_mercado": -0.005,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.85,
-       "arbitro": "I. Martincic",
-       "arbitro_tarjetas": 3.7,
-       "prob_aprendida": 0.617
-      }
-     ],
-     "cuota": 6.47
-    }
-   },
-   "combis_partido": []
-  },
   "2026-12-17": {
    "picks": [
     {
@@ -154,12 +24,12 @@
      "frecuencia": 0.765,
      "ventaja": 0.166,
      "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-     "valor_mercado": 0.012,
+     "valor_mercado": 0.037,
      "movimiento": -0.035,
      "cuota_inicial": 1.73,
      "arbitro": "Martin Matosa",
      "arbitro_tarjetas": 6.5,
-     "prob_aprendida": 0.63
+     "prob_aprendida": 0.617
     }
    ],
    "mejores_por_partido": [
@@ -178,12 +48,12 @@
      "frecuencia": 0.765,
      "ventaja": 0.166,
      "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-     "valor_mercado": 0.012,
+     "valor_mercado": 0.037,
      "movimiento": -0.035,
      "cuota_inicial": 1.73,
      "arbitro": "Martin Matosa",
      "arbitro_tarjetas": 6.5,
-     "prob_aprendida": 0.63
+     "prob_aprendida": 0.617
     }
    ],
    "combis": {
@@ -206,12 +76,14 @@
        "opcion": "Over 0.5",
        "tipo": "goles",
        "texto": "União de Leiria marca",
-       "cuota": 2.5,
+       "cuota": 1.67,
        "frecuencia": 0.65,
-       "ventaja": 0.25,
+       "ventaja": 0.051,
        "detalle": "União de Leiria 7/10 · FC Porto (en contra) 6/10",
-       "valor_mercado": 0.25,
-       "prob_aprendida": 0.635
+       "valor_mercado": -0.067,
+       "movimiento": -0.332,
+       "cuota_inicial": 2.5,
+       "prob_aprendida": 0.665
       },
       {
        "partido_id": 1636436,
@@ -224,19 +96,21 @@
        "opcion": "Over 0.5",
        "tipo": "goles",
        "texto": "Kauno Žalgiris marca",
-       "cuota": 1.91,
+       "cuota": 2.0,
        "frecuencia": 0.65,
-       "ventaja": 0.126,
+       "ventaja": 0.15,
        "detalle": "Kauno Žalgiris 6/10 · SC Freiburg (en contra) 7/10",
-       "valor_mercado": -0.045,
+       "valor_mercado": -0.024,
+       "movimiento": 0.047,
+       "cuota_inicial": 1.91,
        "arbitro": "Urs Schnyder",
        "arbitro_tarjetas": 3.8,
        "prob_xg": 0.661,
        "xg_esperado": 3.11,
-       "prob_aprendida": 0.649
+       "prob_aprendida": 0.647
       }
      ],
-     "cuota": 4.77,
+     "cuota": 3.34,
      "titulo": "🏠 JUEVES DE LOS DE CASA",
      "tema": "casa"
     },
@@ -257,10 +131,10 @@
        "frecuencia": 0.706,
        "ventaja": 0.182,
        "detalle": "Atalanta 7/10 · Mjallby AIF 5/7",
-       "valor_mercado": 0.032,
+       "valor_mercado": 0.248,
        "arbitro": "Manfredas Lukjancukas",
        "arbitro_tarjetas": 3.9,
-       "prob_aprendida": 0.612
+       "prob_aprendida": 0.613
       },
       {
        "partido_id": 1636390,
@@ -277,12 +151,12 @@
        "frecuencia": 0.765,
        "ventaja": 0.166,
        "detalle": "SC Braga 7/9 · Egnatia Rrogozhinë 6/8",
-       "valor_mercado": 0.012,
+       "valor_mercado": 0.037,
        "movimiento": -0.035,
        "cuota_inicial": 1.73,
        "arbitro": "Martin Matosa",
        "arbitro_tarjetas": 6.5,
-       "prob_aprendida": 0.63
+       "prob_aprendida": 0.617
       },
       {
        "partido_id": 1636461,
@@ -314,6 +188,26 @@
     "atreve": {
      "picks": [
       {
+       "partido_id": 1651282,
+       "fecha": "2026-12-17T20:00",
+       "competicion": "Taça de Portugal",
+       "liga_id": 96,
+       "local": "União de Leiria",
+       "visitante": "FC Porto",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en União de Leiria–FC Porto",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "União de Leiria 7/10 · FC Porto 6/10",
+       "valor_mercado": -0.037,
+       "movimiento": -0.335,
+       "cuota_inicial": 2.75,
+       "prob_aprendida": 0.602
+      },
+      {
        "partido_id": 1636384,
        "fecha": "2026-12-17T21:00",
        "competicion": "Conference",
@@ -324,14 +218,16 @@
        "opcion": "Over 4.5",
        "tipo": "corners",
        "texto": "Más de 4,5 córners en la 1ª parte en Atalanta–Mjallby AIF",
-       "cuota": 1.9,
+       "cuota": 1.92,
        "frecuencia": 0.706,
-       "ventaja": 0.18,
+       "ventaja": 0.185,
        "detalle": "Atalanta 7/10 · Mjallby AIF 5/7",
-       "valor_mercado": 0.027,
+       "valor_mercado": 0.043,
+       "movimiento": 0.011,
+       "cuota_inicial": 1.9,
        "arbitro": "Manfredas Lukjancukas",
        "arbitro_tarjetas": 3.9,
-       "prob_aprendida": 0.598
+       "prob_aprendida": 0.6
       },
       {
        "partido_id": 1654374,
@@ -344,69 +240,23 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Cadiz gana alguna de las dos partes",
-       "cuota": 1.73,
+       "cuota": 1.83,
        "frecuencia": 0.65,
-       "ventaja": 0.072,
+       "ventaja": 0.104,
        "detalle": "Cadiz 7/10 · Sporting Gijon 6/10",
-       "valor_mercado": -0.065,
-       "prob_aprendida": 0.636
-      },
-      {
-       "partido_id": 1636413,
-       "fecha": "2026-12-17T21:00",
-       "competicion": "Conference",
-       "liga_id": 848,
-       "local": "Gent",
-       "visitante": "Brann",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Brann o empate",
-       "cuota": 2.2,
-       "frecuencia": 0.7,
-       "ventaja": 0.245,
-       "detalle": "Gent 6/10 · Brann 8/10",
        "valor_mercado": 0.0,
-       "movimiento": -0.022,
-       "cuota_inicial": 2.25,
-       "arbitro": "Nikola Dabanovic",
-       "arbitro_tarjetas": 3.5,
-       "prob_aprendida": 0.512
+       "movimiento": 0.058,
+       "cuota_inicial": 1.73,
+       "prob_aprendida": 0.628
       }
      ],
-     "cuota": 7.23
+     "cuota": 6.43
     }
    },
    "combis_partido": []
   },
   "2026-12-18": {
    "picks": [
-    {
-     "partido_id": 1550241,
-     "fecha": "2026-12-18T18:30",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Frosinone",
-     "visitante": "Lazio",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 10.5",
-     "tipo": "corners",
-     "texto": "Más de 10,5 córners en Frosinone–Lazio",
-     "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Frosinone 8/10 · Lazio 8/10",
-     "valor_mercado": 0.011,
-     "movimiento": -0.109,
-     "cuota_inicial": 2.02,
-     "posiciones": [
-      6,
-      1,
-      20
-     ],
-     "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.621
-    },
     {
      "partido_id": 1550241,
      "fecha": "2026-12-18T18:30",
@@ -422,17 +272,15 @@
      "frecuencia": 0.8,
      "ventaja": 0.238,
      "detalle": "Frosinone 8/10 · Lazio 8/10",
-     "valor_mercado": -0.022,
+     "valor_mercado": 0.134,
      "posiciones": [
       6,
       1,
       20
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.63
-    }
-   ],
-   "mejores_por_partido": [
+     "prob_aprendida": 0.608
+    },
     {
      "partido_id": 1550241,
      "fecha": "2026-12-18T18:30",
@@ -448,7 +296,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.244,
      "detalle": "Frosinone 8/10 · Lazio 8/10",
-     "valor_mercado": 0.011,
+     "valor_mercado": 0.023,
      "movimiento": -0.109,
      "cuota_inicial": 2.02,
      "posiciones": [
@@ -457,7 +305,33 @@
       20
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.621
+     "prob_aprendida": 0.607
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1550241,
+     "fecha": "2026-12-18T18:30",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Frosinone",
+     "visitante": "Lazio",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 10",
+     "tipo": "corners",
+     "texto": "Más de 10 córners en Frosinone–Lazio",
+     "cuota": 1.78,
+     "frecuencia": 0.8,
+     "ventaja": 0.238,
+     "detalle": "Frosinone 8/10 · Lazio 8/10",
+     "valor_mercado": 0.134,
+     "posiciones": [
+      6,
+      1,
+      20
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.608
     }
    ],
    "combis": {
@@ -477,23 +351,21 @@
        "local": "Frosinone",
        "visitante": "Lazio",
        "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
+       "opcion": "Over 10",
        "tipo": "corners",
-       "texto": "Más de 10,5 córners en Frosinone–Lazio",
-       "cuota": 1.8,
+       "texto": "Más de 10 córners en Frosinone–Lazio",
+       "cuota": 1.78,
        "frecuencia": 0.8,
-       "ventaja": 0.244,
+       "ventaja": 0.238,
        "detalle": "Frosinone 8/10 · Lazio 8/10",
-       "valor_mercado": 0.011,
-       "movimiento": -0.109,
-       "cuota_inicial": 2.02,
+       "valor_mercado": 0.134,
        "posiciones": [
         6,
         1,
         20
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.621
+       "prob_aprendida": 0.608
       },
       {
        "partido_id": 1550243,
@@ -503,23 +375,21 @@
        "local": "Lecce",
        "visitante": "Inter",
        "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
+       "opcion": "Over 4.5",
        "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Lecce–Inter",
+       "texto": "Más de 4,5 córners en la 1ª parte en Lecce–Inter",
        "cuota": 1.95,
        "frecuencia": 0.7,
        "ventaja": 0.187,
        "detalle": "Lecce 6/10 · Inter 8/10",
-       "valor_mercado": 0.134,
-       "movimiento": 0.134,
-       "cuota_inicial": 1.72,
+       "valor_mercado": 0.071,
        "posiciones": [
         15,
         2,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.604
+       "prob_aprendida": 0.592
       },
       {
        "partido_id": 1563345,
@@ -548,7 +418,7 @@
        "prob_aprendida": 0.589
       }
      ],
-     "cuota": 6.42
+     "cuota": 6.35
     }
    },
    "combis_partido": []
@@ -595,7 +465,7 @@
       18
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.65
     },
     {
      "partido_id": 1575259,
@@ -619,31 +489,7 @@
       18
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.584
-    },
-    {
-     "partido_id": 1570072,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Burgos",
-     "visitante": "Girona",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 8.5",
-     "tipo": "corners",
-     "texto": "Más de 8,5 córners en Burgos–Girona",
-     "cuota": 1.73,
-     "frecuencia": 0.812,
-     "ventaja": 0.234,
-     "detalle": "Burgos 7/8 · Girona 6/8",
-     "valor_mercado": -0.011,
-     "posiciones": [
-      6,
-      4,
-      22
-     ],
-     "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.585
     },
     {
      "partido_id": 1563344,
@@ -672,7 +518,7 @@
       24
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.655
+     "prob_aprendida": 0.657
     },
     {
      "partido_id": 1570077,
@@ -696,7 +542,7 @@
       22
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.507
+     "prob_aprendida": 0.51
     }
    ],
    "mejores_por_partido": [
@@ -740,7 +586,7 @@
       18
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.65
     },
     {
      "partido_id": 1575259,
@@ -764,31 +610,7 @@
       18
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.584
-    },
-    {
-     "partido_id": 1570072,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Burgos",
-     "visitante": "Girona",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 8.5",
-     "tipo": "corners",
-     "texto": "Más de 8,5 córners en Burgos–Girona",
-     "cuota": 1.73,
-     "frecuencia": 0.812,
-     "ventaja": 0.234,
-     "detalle": "Burgos 7/8 · Girona 6/8",
-     "valor_mercado": -0.011,
-     "posiciones": [
-      6,
-      4,
-      22
-     ],
-     "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.585
     },
     {
      "partido_id": 1563344,
@@ -817,7 +639,7 @@
       24
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.655
+     "prob_aprendida": 0.657
     },
     {
      "partido_id": 1570077,
@@ -841,7 +663,7 @@
       22
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.507
+     "prob_aprendida": 0.51
     }
    ],
    "combis": {
@@ -889,7 +711,7 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.652
+       "prob_aprendida": 0.65
       },
       {
        "partido_id": 1575259,
@@ -913,7 +735,7 @@
         18
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.584
+       "prob_aprendida": 0.585
       },
       {
        "partido_id": 1563344,
@@ -942,7 +764,7 @@
         24
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.655
+       "prob_aprendida": 0.657
       },
       {
        "partido_id": 1570077,
@@ -966,7 +788,7 @@
         22
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.507
+       "prob_aprendida": 0.51
       }
      ],
      "cuota": 14.22
@@ -998,7 +820,7 @@
         24
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.559
+       "prob_aprendida": 0.561
       },
       {
        "partido_id": 1563336,
@@ -1024,7 +846,7 @@
         24
        ],
        "contexto": "mejor_igualado_abajo",
-       "prob_aprendida": 0.49
+       "prob_aprendida": 0.493
       }
      ],
      "cuota": 4.68,
@@ -1055,7 +877,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.609
+       "prob_aprendida": 0.611
       },
       {
        "partido_id": 1563335,
@@ -1081,7 +903,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.64
       },
       {
        "partido_id": 1563336,
@@ -1105,7 +927,7 @@
         24
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.636
+       "prob_aprendida": 0.641
       }
      ],
      "cuota": 5.7,
@@ -1162,7 +984,7 @@
         18
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.586
+       "prob_aprendida": 0.588
       },
       {
        "partido_id": 1563335,
@@ -1186,7 +1008,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.632
+       "prob_aprendida": 0.634
       }
      ],
      "cuota": 6.42
@@ -1215,7 +1037,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.609
+       "prob_aprendida": 0.611
       },
       {
        "partido_id": 1575259,
@@ -1241,7 +1063,7 @@
         18
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.586
+       "prob_aprendida": 0.588
       },
       {
        "partido_id": 1575258,
@@ -1265,7 +1087,7 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.652
+       "prob_aprendida": 0.65
       },
       {
        "partido_id": 1575261,
@@ -1289,7 +1111,7 @@
         18
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.633
+       "prob_aprendida": 0.632
       },
       {
        "partido_id": 1563335,
@@ -1315,7 +1137,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.64
       },
       {
        "partido_id": 1575573,
@@ -1339,7 +1161,7 @@
         18
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.619
+       "prob_aprendida": 0.623
       },
       {
        "partido_id": 1563336,
@@ -1363,7 +1185,7 @@
         24
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.636
+       "prob_aprendida": 0.641
       },
       {
        "partido_id": 1563343,
@@ -1389,7 +1211,35 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.59
+       "prob_aprendida": 0.588
+      },
+      {
+       "partido_id": 1557518,
+       "fecha": "2026-12-19T16:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Bournemouth",
+       "visitante": "Coventry",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Bournemouth–Coventry",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Bournemouth 7/10 · Coventry 6/10",
+       "valor_mercado": 0.029,
+       "movimiento": 0.059,
+       "cuota_inicial": 1.7,
+       "prob_xg": 0.685,
+       "xg_esperado": 3.56,
+       "posiciones": [
+        11,
+        15,
+        20
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.589
       },
       {
        "partido_id": 1563344,
@@ -1418,33 +1268,7 @@
         24
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.655
-      },
-      {
-       "partido_id": 1570072,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Burgos",
-       "visitante": "Girona",
-       "mercado": "Total - Away",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Girona marca 2 o más",
-       "cuota": 2.5,
-       "frecuencia": 0.65,
-       "ventaja": 0.25,
-       "detalle": "Burgos (en contra) 6/10 · Girona 7/10",
-       "valor_mercado": 0.033,
-       "prob_xg": 0.409,
-       "xg_esperado": 2.92,
-       "posiciones": [
-        6,
-        4,
-        22
-       ],
-       "contexto": "mejor_igualado_arriba",
-       "prob_aprendida": 0.485
+       "prob_aprendida": 0.657
       },
       {
        "partido_id": 1570077,
@@ -1468,10 +1292,10 @@
         22
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.507
+       "prob_aprendida": 0.51
       }
      ],
-     "cuota": 768.5
+     "cuota": 553.32
     }
    },
    "combis_partido": []
@@ -1500,7 +1324,59 @@
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.664
+     "prob_aprendida": 0.662
+    },
+    {
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.78,
+     "frecuencia": 0.8,
+     "ventaja": 0.238,
+     "detalle": "Atalanta 7/10 · Napoli 9/10",
+     "valor_mercado": 0.079,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.78,
+     "posiciones": [
+      9,
+      10,
+      20
+     ],
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.599
+    },
+    {
+     "partido_id": 1552261,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Cambuur",
+     "visitante": "Groningen",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Cambuur gana alguna de las dos partes",
+     "cuota": 1.73,
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Cambuur 7/10 · Groningen 8/10",
+     "valor_mercado": -0.011,
+     "movimiento": -0.039,
+     "cuota_inicial": 1.8,
+     "posiciones": [
+      12,
+      8,
+      18
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.639
     },
     {
      "partido_id": 1608416,
@@ -1518,31 +1394,7 @@
      "ventaja": 0.113,
      "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
      "valor_mercado": 0.026,
-     "prob_aprendida": 0.652
-    },
-    {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.029,
-     "posiciones": [
-      12,
-      8,
-      18
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.622
+     "prob_aprendida": 0.646
     },
     {
      "partido_id": 1550239,
@@ -1551,24 +1403,48 @@
      "liga_id": 135,
      "local": "Atalanta",
      "visitante": "Napoli",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.78,
-     "frecuencia": 0.75,
-     "ventaja": 0.188,
-     "detalle": "Atalanta 7/10 · Napoli 8/10",
-     "valor_mercado": 0.079,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.78,
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Atalanta o empate",
+     "cuota": 1.53,
+     "frecuencia": 0.85,
+     "ventaja": 0.196,
+     "detalle": "Atalanta 9/10 · Napoli 8/10",
+     "valor_mercado": -0.056,
+     "movimiento": -0.084,
+     "cuota_inicial": 1.67,
      "posiciones": [
       9,
       10,
       20
      ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.596
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.662
+    },
+    {
+     "partido_id": 1570497,
+     "fecha": "2026-12-20T21:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Deportivo La Coruna",
+     "visitante": "Real Madrid",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
+     "cuota": 1.73,
+     "frecuencia": 0.789,
+     "ventaja": 0.211,
+     "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
+     "valor_mercado": 0.068,
+     "posiciones": [
+      11,
+      2,
+      20
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.594
     },
     {
      "partido_id": 1552261,
@@ -1581,18 +1457,20 @@
      "opcion": "Home/Draw",
      "tipo": "resultado",
      "texto": "Cambuur o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "frecuencia": 0.75,
-     "ventaja": 0.113,
+     "ventaja": 0.096,
      "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.0,
+     "valor_mercado": -0.025,
+     "movimiento": -0.025,
+     "cuota_inicial": 1.57,
      "posiciones": [
       12,
       8,
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.643
+     "prob_aprendida": 0.655
     },
     {
      "partido_id": 1557517,
@@ -1605,12 +1483,12 @@
      "opcion": "Yes",
      "tipo": "goles",
      "texto": "Ambos marcan en Arsenal–Manchester United",
-     "cuota": 1.75,
+     "cuota": 1.7,
      "frecuencia": 0.75,
-     "ventaja": 0.179,
+     "ventaja": 0.162,
      "detalle": "Arsenal 8/10 · Manchester United 7/10",
-     "valor_mercado": 0.029,
-     "movimiento": 0.029,
+     "valor_mercado": 0.0,
+     "movimiento": 0.0,
      "cuota_inicial": 1.7,
      "prob_xg": 0.728,
      "xg_esperado": 3.92,
@@ -1620,38 +1498,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.598
-    },
-    {
-     "partido_id": 1557526,
-     "fecha": "2026-12-20T15:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Sunderland",
-     "visitante": "Crystal Palace",
-     "mercado": "Home Player Shots",
-     "opcion": "Jules Ahoka - 1",
-     "cuota": 1.4,
-     "frecuencia": 0.9,
-     "ventaja": 0.186,
-     "tipo": "jugador",
-     "jugador": "Jules Ahoka",
-     "equipo": "Sunderland",
-     "jugador_id": 662488,
-     "campo": "tiros",
-     "n": 1,
-     "texto": "Jules Ahoka: 1+ tiros",
-     "detalle": "Jules Ahoka 9/10",
-     "temporada": "10/11",
-     "movimiento": -0.162,
-     "cuota_inicial": 1.67,
-     "posiciones": [
-      17,
-      20,
-      20
-     ],
-     "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.59
+     "prob_aprendida": 0.613
     },
     {
      "partido_id": 1575577,
@@ -1680,7 +1527,7 @@
       18
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.664
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1570079,
@@ -1709,7 +1556,7 @@
       22
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.654
     },
     {
      "partido_id": 1570497,
@@ -1738,7 +1585,7 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.648
+     "prob_aprendida": 0.65
     },
     {
      "partido_id": 1570071,
@@ -1766,7 +1613,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.573
+     "prob_aprendida": 0.571
     },
     {
      "partido_id": 1550240,
@@ -1795,7 +1642,7 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.582
+     "prob_aprendida": 0.583
     }
    ],
    "mejores_por_partido": [
@@ -1821,7 +1668,59 @@
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.664
+     "prob_aprendida": 0.662
+    },
+    {
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.78,
+     "frecuencia": 0.8,
+     "ventaja": 0.238,
+     "detalle": "Atalanta 7/10 · Napoli 9/10",
+     "valor_mercado": 0.079,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.78,
+     "posiciones": [
+      9,
+      10,
+      20
+     ],
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.599
+    },
+    {
+     "partido_id": 1552261,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Cambuur",
+     "visitante": "Groningen",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Cambuur gana alguna de las dos partes",
+     "cuota": 1.73,
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Cambuur 7/10 · Groningen 8/10",
+     "valor_mercado": -0.011,
+     "movimiento": -0.039,
+     "cuota_inicial": 1.8,
+     "posiciones": [
+      12,
+      8,
+      18
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.639
     },
     {
      "partido_id": 1608416,
@@ -1839,57 +1738,31 @@
      "ventaja": 0.113,
      "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
      "valor_mercado": 0.026,
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.646
     },
     {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.029,
-     "posiciones": [
-      12,
-      8,
-      18
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.622
-    },
-    {
-     "partido_id": 1550239,
-     "fecha": "2026-12-20T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Atalanta",
-     "visitante": "Napoli",
+     "partido_id": 1570497,
+     "fecha": "2026-12-20T21:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Deportivo La Coruna",
+     "visitante": "Real Madrid",
      "mercado": "Corners Over Under",
      "opcion": "Over 9.5",
      "tipo": "corners",
-     "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.78,
-     "frecuencia": 0.75,
-     "ventaja": 0.188,
-     "detalle": "Atalanta 7/10 · Napoli 8/10",
-     "valor_mercado": 0.079,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.78,
+     "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
+     "cuota": 1.73,
+     "frecuencia": 0.789,
+     "ventaja": 0.211,
+     "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
+     "valor_mercado": 0.068,
      "posiciones": [
-      9,
-      10,
+      11,
+      2,
       20
      ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.596
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.594
     },
     {
      "partido_id": 1557517,
@@ -1902,12 +1775,12 @@
      "opcion": "Yes",
      "tipo": "goles",
      "texto": "Ambos marcan en Arsenal–Manchester United",
-     "cuota": 1.75,
+     "cuota": 1.7,
      "frecuencia": 0.75,
-     "ventaja": 0.179,
+     "ventaja": 0.162,
      "detalle": "Arsenal 8/10 · Manchester United 7/10",
-     "valor_mercado": 0.029,
-     "movimiento": 0.029,
+     "valor_mercado": 0.0,
+     "movimiento": 0.0,
      "cuota_inicial": 1.7,
      "prob_xg": 0.728,
      "xg_esperado": 3.92,
@@ -1917,38 +1790,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.598
-    },
-    {
-     "partido_id": 1557526,
-     "fecha": "2026-12-20T15:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Sunderland",
-     "visitante": "Crystal Palace",
-     "mercado": "Home Player Shots",
-     "opcion": "Jules Ahoka - 1",
-     "cuota": 1.4,
-     "frecuencia": 0.9,
-     "ventaja": 0.186,
-     "tipo": "jugador",
-     "jugador": "Jules Ahoka",
-     "equipo": "Sunderland",
-     "jugador_id": 662488,
-     "campo": "tiros",
-     "n": 1,
-     "texto": "Jules Ahoka: 1+ tiros",
-     "detalle": "Jules Ahoka 9/10",
-     "temporada": "10/11",
-     "movimiento": -0.162,
-     "cuota_inicial": 1.67,
-     "posiciones": [
-      17,
-      20,
-      20
-     ],
-     "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.59
+     "prob_aprendida": 0.613
     },
     {
      "partido_id": 1575577,
@@ -1977,36 +1819,7 @@
       18
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.664
-    },
-    {
-     "partido_id": 1570497,
-     "fecha": "2026-12-20T21:00",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Deportivo La Coruna",
-     "visitante": "Real Madrid",
-     "mercado": "Away Player Shots",
-     "opcion": "Jude Bellingham - 2",
-     "cuota": 1.3,
-     "frecuencia": 0.9,
-     "ventaja": 0.131,
-     "tipo": "jugador",
-     "jugador": "Jude Bellingham",
-     "equipo": "Real Madrid",
-     "jugador_id": 129718,
-     "campo": "tiros",
-     "n": 2,
-     "texto": "Jude Bellingham: 2+ tiros",
-     "detalle": "Jude Bellingham 9/10",
-     "temporada": "15/20",
-     "posiciones": [
-      11,
-      2,
-      20
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.648
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1570071,
@@ -2034,7 +1847,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.573
+     "prob_aprendida": 0.571
     },
     {
      "partido_id": 1550240,
@@ -2063,12 +1876,13 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.582
+     "prob_aprendida": 0.583
     }
    ],
    "combis": {
     "segura": null,
-    "cuota_3": {
+    "cuota_3": null,
+    "loca": {
      "picks": [
       {
        "partido_id": 1570079,
@@ -2092,7 +1906,59 @@
         22
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.664
+       "prob_aprendida": 0.662
+      },
+      {
+       "partido_id": 1550239,
+       "fecha": "2026-12-20T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Atalanta",
+       "visitante": "Napoli",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Atalanta–Napoli",
+       "cuota": 1.78,
+       "frecuencia": 0.8,
+       "ventaja": 0.238,
+       "detalle": "Atalanta 7/10 · Napoli 9/10",
+       "valor_mercado": 0.079,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.78,
+       "posiciones": [
+        9,
+        10,
+        20
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.599
+      },
+      {
+       "partido_id": 1552261,
+       "fecha": "2026-12-20T14:30",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Cambuur",
+       "visitante": "Groningen",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Cambuur gana alguna de las dos partes",
+       "cuota": 1.73,
+       "frecuencia": 0.75,
+       "ventaja": 0.172,
+       "detalle": "Cambuur 7/10 · Groningen 8/10",
+       "valor_mercado": -0.011,
+       "movimiento": -0.039,
+       "cuota_inicial": 1.8,
+       "posiciones": [
+        12,
+        8,
+        18
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.639
       },
       {
        "partido_id": 1608416,
@@ -2110,91 +1976,7 @@
        "ventaja": 0.113,
        "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
        "valor_mercado": 0.026,
-       "prob_aprendida": 0.652
-      },
-      {
-       "partido_id": 1575577,
-       "fecha": "2026-12-20T16:30",
-       "competicion": "Primeira Liga",
-       "liga_id": 94,
-       "local": "Nacional",
-       "visitante": "Moreirense",
-       "mercado": "Home Player Shots",
-       "opcion": "Miguel Baeza - 1",
-       "cuota": 1.25,
-       "frecuencia": 1.0,
-       "ventaja": 0.2,
-       "tipo": "jugador",
-       "jugador": "Miguel Baeza",
-       "equipo": "Nacional",
-       "jugador_id": 162212,
-       "campo": "tiros",
-       "n": 1,
-       "texto": "Miguel Baeza: 1+ tiros",
-       "detalle": "Miguel Baeza 10/10",
-       "temporada": "11/12",
-       "posiciones": [
-        11,
-        12,
-        18
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.664
-      }
-     ],
-     "cuota": 3.28
-    },
-    "loca": {
-     "picks": [
-      {
-       "partido_id": 1552261,
-       "fecha": "2026-12-20T14:30",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "Cambuur",
-       "visitante": "Groningen",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Cambuur gana alguna de las dos partes",
-       "cuota": 1.8,
-       "frecuencia": 0.75,
-       "ventaja": 0.194,
-       "detalle": "Cambuur 7/10 · Groningen 8/10",
-       "valor_mercado": 0.029,
-       "posiciones": [
-        12,
-        8,
-        18
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.622
-      },
-      {
-       "partido_id": 1550239,
-       "fecha": "2026-12-20T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Atalanta",
-       "visitante": "Napoli",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Atalanta–Napoli",
-       "cuota": 1.78,
-       "frecuencia": 0.75,
-       "ventaja": 0.188,
-       "detalle": "Atalanta 7/10 · Napoli 8/10",
-       "valor_mercado": 0.079,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.78,
-       "posiciones": [
-        9,
-        10,
-        20
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.596
+       "prob_aprendida": 0.646
       },
       {
        "partido_id": 1557517,
@@ -2207,12 +1989,12 @@
        "opcion": "Yes",
        "tipo": "goles",
        "texto": "Ambos marcan en Arsenal–Manchester United",
-       "cuota": 1.75,
+       "cuota": 1.7,
        "frecuencia": 0.75,
-       "ventaja": 0.179,
+       "ventaja": 0.162,
        "detalle": "Arsenal 8/10 · Manchester United 7/10",
-       "valor_mercado": 0.029,
-       "movimiento": 0.029,
+       "valor_mercado": 0.0,
+       "movimiento": 0.0,
        "cuota_inicial": 1.7,
        "prob_xg": 0.728,
        "xg_esperado": 3.92,
@@ -2222,70 +2004,10 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.598
-      },
-      {
-       "partido_id": 1557526,
-       "fecha": "2026-12-20T15:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Sunderland",
-       "visitante": "Crystal Palace",
-       "mercado": "Home Player Shots",
-       "opcion": "Jules Ahoka - 1",
-       "cuota": 1.4,
-       "frecuencia": 0.9,
-       "ventaja": 0.186,
-       "tipo": "jugador",
-       "jugador": "Jules Ahoka",
-       "equipo": "Sunderland",
-       "jugador_id": 662488,
-       "campo": "tiros",
-       "n": 1,
-       "texto": "Jules Ahoka: 1+ tiros",
-       "detalle": "Jules Ahoka 9/10",
-       "temporada": "10/11",
-       "movimiento": -0.162,
-       "cuota_inicial": 1.67,
-       "posiciones": [
-        17,
-        20,
-        20
-       ],
-       "contexto": "mejor_igualado_abajo",
-       "prob_aprendida": 0.59
-      },
-      {
-       "partido_id": 1570497,
-       "fecha": "2026-12-20T21:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Deportivo La Coruna",
-       "visitante": "Real Madrid",
-       "mercado": "Away Player Shots",
-       "opcion": "Jude Bellingham - 2",
-       "cuota": 1.3,
-       "frecuencia": 0.9,
-       "ventaja": 0.131,
-       "tipo": "jugador",
-       "jugador": "Jude Bellingham",
-       "equipo": "Real Madrid",
-       "jugador_id": 129718,
-       "campo": "tiros",
-       "n": 2,
-       "texto": "Jude Bellingham: 2+ tiros",
-       "detalle": "Jude Bellingham 9/10",
-       "temporada": "15/20",
-       "posiciones": [
-        11,
-        2,
-        20
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.648
+       "prob_aprendida": 0.613
       }
      ],
-     "cuota": 10.2
+     "cuota": 13.73
     },
     "doble": null
    },
@@ -2314,7 +2036,7 @@
         22
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.603
+       "prob_aprendida": 0.605
       },
       {
        "partido_id": 1570079,
@@ -2368,7 +2090,7 @@
         22
        ],
        "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.573
+       "prob_aprendida": 0.571
       }
      ],
      "cuota": 5.35,
@@ -2399,7 +2121,7 @@
         20
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.632
+       "prob_aprendida": 0.631
       },
       {
        "partido_id": 1565342,
@@ -2417,7 +2139,7 @@
        "ventaja": 0.201,
        "detalle": "Uta Arad 8/10 · Universitatea Cluj 7/10",
        "valor_mercado": 0.058,
-       "prob_aprendida": 0.601
+       "prob_aprendida": 0.602
       },
       {
        "partido_id": 1552261,
@@ -2434,7 +2156,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.204,
        "detalle": "Cambuur 8/10 · Groningen (en contra) 7/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": -0.011,
        "prob_xg": 0.54,
        "xg_esperado": 3.68,
        "posiciones": [
@@ -2443,7 +2165,7 @@
         18
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.623
+       "prob_aprendida": 0.621
       }
      ],
      "cuota": 6.09
