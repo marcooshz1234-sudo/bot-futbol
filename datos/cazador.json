@@ -95,7 +95,7 @@
    "justa": 2.06,
    "ev": 0.022,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Excelsior '31",
@@ -106,7 +106,7 @@
    "justa": 1.99,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "FC Nordsjaelland",
@@ -117,7 +117,18 @@
    "justa": 1.59,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
+  },
+  {
+   "local": "Twente",
+   "visitante": "Kairat Almaty",
+   "inicio": "2026-12-17T21:00",
+   "texto": "Ambos marcan en Twente–Kairat Almaty",
+   "cuota": 2.0,
+   "justa": 2.03,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
   },
   {
    "local": "Monaco",
@@ -128,7 +139,7 @@
    "justa": 1.7,
    "ev": -0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Real Ávila",
@@ -139,11 +150,11 @@
    "justa": 1.6,
    "ev": -0.019,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T13:18",
+  "hora": "2026-12-17T13:38",
   "revisadas": 0,
   "mejor": null
  },
