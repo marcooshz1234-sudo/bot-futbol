@@ -36941,10 +36941,10 @@
     ],
     "cuotas": [
       1.82,
-      1.53,
+      1.57,
       1.62,
       1.8,
-      1.5,
+      1.44,
       1.83,
       1.91
     ],
@@ -36957,7 +36957,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-17T13:11"
   },
   {
     "id": "2026-12-17-pick-seguro-5",
