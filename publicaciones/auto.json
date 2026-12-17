@@ -38889,8 +38889,8 @@
     ],
     "cuotas": [
       1.44,
+      1.5,
       1.53,
-      1.57,
       1.73
     ],
     "origen": "threads_locas",
@@ -38910,6 +38910,7 @@
       "liga": "Serie A"
     },
     "cuota_total": 5.53,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-17T22:00"
   }
 ]

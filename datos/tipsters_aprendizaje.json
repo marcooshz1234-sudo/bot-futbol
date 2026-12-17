@@ -37,7 +37,7 @@
    "prob_cuota": 13.526
   },
   "OC TIPSTER": {
-   "n": 27,
+   "n": 29,
    "verdes": 3,
    "rojos": 4,
    "nulos": 0,
@@ -258,7 +258,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 69,
+   "n": 71,
    "verdes": 46,
    "rojos": 18,
    "nulos": 0,
@@ -1902,6 +1902,13 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Ajax": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Celta Vigo": {
    "n": 1,
    "verdes": 1,
@@ -2348,7 +2355,7 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.546
   },
-  "Ajax": {
+  "SC Braga": {
    "n": 1,
    "verdes": 0,
    "rojos": 0,
@@ -2358,7 +2365,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 256,
+   "n": 258,
    "verdes": 111,
    "rojos": 51,
    "nulos": 0,
@@ -2468,7 +2475,7 @@
    "prob_cuota": 24.618
   },
   "?": {
-   "n": 41,
+   "n": 43,
    "verdes": 23,
    "rojos": 8,
    "nulos": 0,
@@ -2593,6 +2600,13 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 0.835
   },
+  "UEFA Europa Conference League": {
+   "n": 4,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "League Cup": {
    "n": 3,
    "verdes": 1,
@@ -2619,13 +2633,6 @@
    "unidades": -2.0,
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.456
-  },
-  "UEFA Europa Conference League": {
-   "n": 2,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   },
   "Serie C - Girone A": {
    "n": 1,
@@ -2673,7 +2680,7 @@
    "prob_cuota": 40.622
   },
   "local": {
-   "n": 113,
+   "n": 115,
    "verdes": 73,
    "rojos": 30,
    "nulos": 0,
@@ -2693,7 +2700,7 @@
  },
  "por_que": {
   "—": {
-   "n": 352,
+   "n": 354,
    "verdes": 110,
    "rojos": 64,
    "nulos": 0,
@@ -2767,7 +2774,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 411,
+   "n": 412,
    "verdes": 144,
    "rojos": 71,
    "nulos": 0,
@@ -2776,7 +2783,7 @@
    "prob_cuota": 113.13
   },
   "sin valor": {
-   "n": 12,
+   "n": 13,
    "verdes": 9,
    "rojos": 3,
    "nulos": 0,

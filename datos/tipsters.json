@@ -11467,5 +11467,47 @@
    "cuota_bet365": 1.33,
    "prob_cuota": 0.752
   }
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5479",
+  "dia": "2026-12-17",
+  "local": "Ajax",
+  "visitante": "Getafe",
+  "partido_id": 1636380,
+  "texto": "Gana el Ajax",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Europa Conference League",
+   "cuota_bet365": 1.45,
+   "prob_cuota": 0.69
+  }
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5478",
+  "dia": "2026-12-17",
+  "local": "SC Braga",
+  "visitante": "Egnatia Rrogozhinë",
+  "partido_id": 1636390,
+  "texto": "Gana el SC Braga",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Europa Conference League",
+   "cuota_bet365": 1.2,
+   "prob_cuota": 0.833,
+   "prob_pinnacle": 0.772,
+   "valor_pinnacle": -0.074
+  }
  }
 ]
