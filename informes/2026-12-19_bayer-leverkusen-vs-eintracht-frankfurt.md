@@ -1,10 +1,10 @@
 # Bayer Leverkusen – Eintracht Frankfurt
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:18_
+_Actualizadas: 17/12 20:08_
 
 - **1X2:** 1 **1.48**  ·  X **5.50**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.14**  ·  X2 **2.62**
@@ -36,7 +36,7 @@ _Actualizadas: 17/12 13:18_
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 10: más **1.80** · menos **2.00**
-    - 10,5: más **1.83** · menos **1.83**
+    - 10,5: más **1.95** · menos **1.85**
 - **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.50**
 - **1X2 descanso:** 1 **1.83**  ·  X **3.00**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
@@ -56,7 +56,7 @@ _Actualizadas: 17/12 13:18_
     - 6,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 3,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.02**  ·  Menos de 5 **1.78**  ·  Más de 4.5 **1.75**  ·  Menos de 4.5 **2.05**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**  ·  Más de 4.5 **1.75**  ·  Menos de 4.5 **2.05**
 - **Total ShotOnGoal:**
     - 11,5: más **1.83** · menos **1.83**
 - **ShotOnTarget 1x2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.75**

@@ -1,13 +1,13 @@
 # Southampton – Blackburn
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · St. Mary's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:08_
 
 - **1X2:** 1 **1.65**  ·  X **4.20**  ·  2 **4.75**
-- **Doble oportunidad:** 1X **1.18**  ·  12 **1.20**  ·  X2 **2.25**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.20**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
@@ -53,11 +53,11 @@ _Actualizadas: 17/12 13:19_
     - 6,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.10**  ·  Menos de 5 **2.30**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.82**  ·  Menos de 5 **1.98**
 - **Home Team Total Cards:**
-    - 1,5: más **1.80** · menos **1.91**
+    - 1,5: más **1.57** · menos **2.25**
 - **Away Team Total Cards:**
-    - 2,5: más **2.20** · menos **1.62**
+    - 2,5: más **1.91** · menos **1.80**
 - **Total ShotOnGoal:**
     - 9,5: más **1.91** · menos **1.80**
 - **ShotOnTarget 1x2:** 1 **1.25**  ·  X **9.00**  ·  2 **4.75**

@@ -1,10 +1,10 @@
 # Sevilla – Racing Santander
 **LaLiga** · Regular Season - 17 · 19/12/2026 14:00 (hora España) · Estadio Ramón Sánchez-Pizjuán
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:18_
+_Actualizadas: 17/12 20:08_
 
 - **1X2:** 1 **1.53**  ·  X **4.50**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.18**  ·  X2 **2.38**
@@ -33,7 +33,7 @@ _Actualizadas: 17/12 13:18_
     - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 9: más **1.80** · menos **2.00**
-    - 9,5: más **1.85** · menos **1.95**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.40**  ·  X **9.00**  ·  2 **3.40**
 - **1X2 descanso:** 1 **1.95**  ·  X **2.62**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
@@ -123,7 +123,7 @@ _Actualizadas: 17/12 13:18_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Sevilla:** J. Carmona (baja, Broken Leg); P. Fernandez (baja, Knee Injury - ACL); A. Gonzalez (baja, Knee Injury - ACL); A. Sangante (baja, Leg Injury); M. Sierra (baja, Shoulder Injury); I. Romero (duda, Muscle Injury)
+**Sevilla:** J. Carmona (baja, Broken Leg); P. Fernandez (baja, Knee Injury - ACL); A. Gonzalez (baja, Knee Injury - ACL); A. Sangante (baja, Leg Injury); M. Sierra (baja, Shoulder Injury)
 **Racing Santander:** P. Garcia (baja, Muscle Injury); M. Gueye (baja, Muscle Injury); A. Mantilla (baja, Knee Injury - ACL); A. Martin (baja, Muscle Injury); P. Ramon (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes

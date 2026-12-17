@@ -1,12 +1,12 @@
 # Barcelona – Real Sociedad
 **LaLiga** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Spotify Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:09_
 
-- **1X2:** 1 **1.10**  ·  X **12.00**  ·  2 **17.00**
+- **1X2:** 1 **1.12**  ·  X **11.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.05**  ·  X2 **7.00**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
@@ -55,7 +55,7 @@ _Actualizadas: 17/12 13:19_
     - 7,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 3,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.80**  ·  Menos de 5 **2.00**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.10**  ·  Menos de 5 **2.30**
 - **Total ShotOnGoal:**
     - 12,5: más **1.83** · menos **1.83**
 - **ShotOnTarget 1x2:** 1 **1.06**  ·  X **19.00**  ·  2 **13.00**

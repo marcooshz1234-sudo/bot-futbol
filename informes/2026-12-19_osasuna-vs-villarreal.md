@@ -1,10 +1,10 @@
 # Osasuna – Villarreal
 **LaLiga** · Regular Season - 17 · 19/12/2026 18:30 (hora España) · Estadio El Sadar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:09_
 
 - **1X2:** 1 **3.10**  ·  X **3.50**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.28**  ·  X2 **1.36**
@@ -30,7 +30,7 @@ _Actualizadas: 17/12 13:19_
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.82** · menos **1.98**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **2.20**  ·  X **8.00**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.50**  ·  X **2.30**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**

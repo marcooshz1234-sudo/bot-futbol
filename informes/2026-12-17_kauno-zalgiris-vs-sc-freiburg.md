@@ -1,58 +1,58 @@
 # Kauno Žalgiris – SC Freiburg
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Darius and Girėnas Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:18_
+_Actualizadas: 17/12 20:07_
 
-- **1X2:** 1 **13.00**  ·  X **6.50**  ·  2 **1.22**
-- **Doble oportunidad:** 1X **4.33**  ·  12 **1.10**  ·  X2 **1.05**
-- **Ambos marcan:** Sí **2.20**  ·  No **1.62**
+- **1X2:** 1 **15.00**  ·  X **7.00**  ·  2 **1.18**
+- **Doble oportunidad:** 1X **4.33**  ·  12 **1.11**  ·  X2 **1.03**
+- **Ambos marcan:** Sí **2.75**  ·  No **1.40**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.40**
-    - 3,5: más **2.25** · menos **1.57**
-    - 4,5: más **4.00** · menos **1.22**
-    - 5,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.70** · menos **2.10**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **2.00** · menos **1.73**
-    - 1,5: más **6.50** · menos **1.11**
+    - 0,5: más **2.50** · menos **1.50**
+    - 1,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.28**
-    - 4,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.67**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
     - 9: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **5.00**  ·  X **10.00**  ·  2 **1.22**
-- **1X2 descanso:** 1 **11.00**  ·  X **2.75**  ·  2 **1.57**
+- **Córners 1X2:** 1 **5.50**  ·  X **10.00**  ·  2 **1.22**
+- **1X2 descanso:** 1 **15.00**  ·  X **2.62**  ·  2 **1.57**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
-- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
-- **To Win Either Half:** 1 **5.00**  ·  2 **1.12**
-- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.80**
-- **Win Both Halves:** 1 **51.00**  ·  2 **2.38**
-- **Results/Both Teams Score:** Home/Yes **21.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **3.00**  ·  Home/No **19.00**  ·  Draw/No **17.00**  ·  Away/No **1.83**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **3.40**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.88**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **8.00**  ·  No **1.08**
+- **Both Teams To Score - Second Half:** Sí **5.50**  ·  No **1.14**
+- **To Win Either Half:** 1 **6.50**  ·  2 **1.12**
+- **To Score In Both Halves By Teams:** 1 **19.00**  ·  2 **1.83**
+- **Win Both Halves:** 1 **101.00**  ·  2 **2.38**
+- **Results/Both Teams Score:** Home/Yes **29.00**  ·  Draw/Yes **10.00**  ·  Away/Yes **3.75**  ·  Home/No **19.00**  ·  Draw/No **13.00**  ·  Away/No **1.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.40**  ·  o/no 2.5 **3.10**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **2.30**
 - **Home Corners Over/Under:**
     - 2,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 5,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
-- **Away Player Shots On Target Total:** Yuito Suzuki **21.00**  ·  Rihito Yamamoto **41.00**  ·  Lucas Holer **7.50**  ·  Derry Scherhant **12.00**  ·  Lukas Kubler **29.00**  ·  Christian Gunter **67.00**  ·  Yannick Engelhardt **51.00**  ·  Berkay Yilmaz **67.00**  ·  Jan-Niklas Beste **23.00**  ·  Igor Matanovic **7.00**  ·  Philipp Treu **67.00**  ·  Anthony Jung **23.00**  ·  Bruno Ogbus **17.00**  ·  Jordy Makengo **81.00**  ·  Matthias Ginter **9.50**  ·  Max Rosenfelder **10.00**  ·  Maximilian Eggestein **29.00**  ·  Patrick Osterhage **41.00**  ·  Philipp Lienhart **12.00**  ·  Vincenzo Grifo **23.00**  ·  Cyriaque Irie **9.50**  ·  Keisuke Goto **12.00**
-- **Anytime Goal Scorer:** Fedor Cernych **7.50**  ·  Rokas Lekiatas **21.00**  ·  Vykintas Slivka **13.00**  ·  Gratas Sirgedas **11.00**  ·  Yuito Suzuki **2.30**  ·  Fabien Ourega **7.50**  ·  Amine Benchaib **7.50**  ·  Aldayr Hernandez **21.00**  ·  Tautvydas Burdzilauskas **17.00**  ·  Nosa Iyobosa Edokpolor **17.00**  ·  Anton Tolordava **21.00**  ·  Anthony Kalik **11.00**  ·  Luca Racic **21.00**  ·  Franco Baldassarra **11.00**  ·  Rihito Yamamoto **4.50**  ·  Lucas Holer **2.30**  ·  Derry Scherhant **2.60**  ·  Lukas Kubler **4.50**  ·  Christian Gunter **7.00**  ·  Yannick Engelhardt **6.50**  ·  Berkay Yilmaz **7.00**  ·  Ivan Fiolic **9.50**  ·  Lirim Kastrati **21.00**  ·  Jan-Niklas Beste **2.60**  ·  Motiejus Burba **7.50**  ·  Marko Konatar **21.00**  ·  Joris Moutachy **21.00**  ·  Leon Krekovic **7.50**  ·  Leonardo Ribeiro **7.00**  ·  Vejas Pocius **9.50**  ·  Adomas Uzkurnys **13.00**  ·  Igor Matanovic **1.83**  ·  Philipp Treu **7.00**  ·  Anthony Jung **9.50**  ·  Bruno Ogbus **7.00**  ·  Jordy Makengo **9.50**  ·  Matthias Ginter **6.00**  ·  Max Rosenfelder **8.50**  ·  Maximilian Eggestein **3.40**  ·  Patrick Osterhage **4.50**  ·  Philipp Lienhart **7.00**  ·  Vincenzo Grifo **2.50**  ·  Gabriel Debeljuh **6.00**  ·  Cyriaque Irie **3.10**  ·  Yukiyoshi Karashima **11.00**  ·  Keisuke Goto **2.60**  ·  Abner Renan Oliveira **6.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Away Player Shots On Target Total:** Yuito Suzuki **21.00**  ·  Rihito Yamamoto **41.00**  ·  Lucas Holer **8.00**  ·  Derry Scherhant **13.00**  ·  Lukas Kubler **29.00**  ·  Christian Gunter **67.00**  ·  Yannick Engelhardt **51.00**  ·  Berkay Yilmaz **67.00**  ·  Jan-Niklas Beste **26.00**  ·  Igor Matanovic **7.00**  ·  Philipp Treu **67.00**  ·  Anthony Jung **23.00**  ·  Bruno Ogbus **19.00**  ·  Jordy Makengo **101.00**  ·  Matthias Ginter **10.00**  ·  Max Rosenfelder **11.00**  ·  Maximilian Eggestein **34.00**  ·  Patrick Osterhage **41.00**  ·  Philipp Lienhart **13.00**  ·  Vincenzo Grifo **23.00**  ·  Cyriaque Irie **10.00**  ·  Keisuke Goto **13.00**
+- **Anytime Goal Scorer:** Fedor Cernych **11.00**  ·  Rokas Lekiatas **26.00**  ·  Vykintas Slivka **19.00**  ·  Gratas Sirgedas **15.00**  ·  Yuito Suzuki **2.30**  ·  Fabien Ourega **11.00**  ·  Amine Benchaib **11.00**  ·  Aldayr Hernandez **34.00**  ·  Tautvydas Burdzilauskas **23.00**  ·  Nosa Iyobosa Edokpolor **23.00**  ·  Anton Tolordava **34.00**  ·  Anthony Kalik **15.00**  ·  Luca Racic **34.00**  ·  Franco Baldassarra **15.00**  ·  Rihito Yamamoto **5.00**  ·  Lucas Holer **2.30**  ·  Derry Scherhant **2.88**  ·  Lukas Kubler **5.00**  ·  Christian Gunter **7.50**  ·  Yannick Engelhardt **7.00**  ·  Berkay Yilmaz **7.50**  ·  Ivan Fiolic **12.00**  ·  Lirim Kastrati **34.00**  ·  Jan-Niklas Beste **2.88**  ·  Motiejus Burba **11.00**  ·  Marko Konatar **34.00**  ·  Joris Moutachy **34.00**  ·  Leon Krekovic **11.00**  ·  Leonardo Ribeiro **9.50**  ·  Vejas Pocius **12.00**  ·  Adomas Uzkurnys **19.00**  ·  Igor Matanovic **1.95**  ·  Philipp Treu **7.50**  ·  Anthony Jung **11.00**  ·  Bruno Ogbus **7.50**  ·  Jordy Makengo **11.00**  ·  Matthias Ginter **6.50**  ·  Max Rosenfelder **8.50**  ·  Maximilian Eggestein **3.75**  ·  Patrick Osterhage **5.00**  ·  Philipp Lienhart **7.50**  ·  Vincenzo Grifo **2.50**  ·  Gabriel Debeljuh **7.50**  ·  Cyriaque Irie **3.20**  ·  Yukiyoshi Karashima **15.00**  ·  Keisuke Goto **2.88**  ·  Abner Renan Oliveira **8.50**
 
 ## Estadísticas de equipo
 | | Kauno Žalgiris (total) | Kauno Žalgiris en casa | SC Freiburg (total) | SC Freiburg fuera |

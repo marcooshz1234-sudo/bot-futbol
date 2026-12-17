@@ -1,17 +1,17 @@
 # Pafos – Heart Of Midlothian
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Alphamega Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:18_
+_Actualizadas: 17/12 20:07_
 
-- **1X2:** 1 **2.45**  ·  X **3.60**  ·  2 **2.62**
-- **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.53**
-- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
+- **1X2:** 1 **3.00**  ·  X **3.70**  ·  2 **2.15**
+- **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.36**
+- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.35**
+    - 2,5: más **1.53** · menos **2.40**
     - 3,5: más **2.25** · menos **1.57**
     - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
@@ -20,19 +20,19 @@ _Actualizadas: 17/12 13:18_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **10.00** · menos **1.06**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
-    - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.33** · menos **1.20**
-    - 3,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.92** · menos **1.88**
 - **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.10**
-- **1X2 descanso:** 1 **2.88**  ·  X **2.40**  ·  2 **3.10**
+- **1X2 descanso:** 1 **3.40**  ·  X **2.40**  ·  2 **2.62**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.73** · menos **2.00**
@@ -40,18 +40,18 @@ _Actualizadas: 17/12 13:18_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
 - **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
-- **To Win Either Half:** 1 **1.67**  ·  2 **1.80**
-- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.25**
-- **Win Both Halves:** 1 **8.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **4.50**  ·  Home/No **5.50**  ·  Draw/No **17.00**  ·  Away/No **6.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.20**
+- **To Win Either Half:** 1 **1.91**  ·  2 **1.57**
+- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **2.75**
+- **Win Both Halves:** 1 **10.00**  ·  2 **6.50**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.60**  ·  Home/No **7.00**  ·  Draw/No **17.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.25**
 - **Home Corners Over/Under:**
     - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
-- **Away Player Shots On Target Total:** Afonso Patrao **11.00**  ·  Ken Sema **51.00**  ·  Jamie McCart **23.00**  ·  James Wilson **15.00**  ·  Calvin Miller **13.00**  ·  Harry Milne **67.00**  ·  Eduardo Ageu **26.00**  ·  Sabah Kerjota **34.00**  ·  Tomas Magnusson **34.00**  ·  Jaja Brito **21.00**  ·  Laurent Mendy **19.00**  ·  Pierre Kabore **11.00**  ·  David Luiz **15.00**  ·  Georgios Michael **29.00**  ·  Finlay Pollock **41.00**  ·  Yoram Zague **51.00**  ·  Elton Kabangu **23.00**  ·  Jordi Altena **34.00**  ·  Oisin McEntee **19.00**  ·  Blair Spittal **34.00**  ·  Aron Benjaminsen **21.00**  ·  Yan Dhanda **41.00**  ·  Craig Halkett **9.00**  ·  Joshua McPake **26.00**  ·  Stuart Findlay **11.00**  ·  Claudio Braga **7.00**  ·  Christian Borchgrevink **101.00**  ·  Jonatas Noro **29.00**  ·  Pedro Rodrigues Pepe **51.00**  ·  Vlad Dragomir **41.00**  ·  Domingos Quina **51.00**  ·  David Goldar **13.00**  ·  Ivan Sunjic **67.00**  ·  Joao Correia **26.00**  ·  Leart Kabashi **29.00**  ·  Tom Renaud **23.00**  ·  Amadou Ba-Sy **5.50**  ·  Gus Stevenson **41.00**  ·  Matthew Gillies **67.00**  ·  JJ Williams **8.00**  ·  Anderson Silva **17.00**  ·  Rogers Mato **11.00**  ·  Alexandre Brito **29.00**  ·  Sabri Guendouz **15.00**  ·  Lele **13.00**  ·  Bruno Felipe **41.00**
-- **Anytime Goal Scorer:** Afonso Patrao **2.75**  ·  Ken Sema **6.50**  ·  Jamie McCart **13.00**  ·  James Wilson **2.88**  ·  Calvin Miller **3.75**  ·  Harry Milne **7.00**  ·  Nicholas Ioannou **7.50**  ·  Eduardo Ageu **5.50**  ·  Moumi Ngamaleu **3.20**  ·  Sabah Kerjota **3.50**  ·  Tomas Magnusson **5.50**  ·  Jaja Brito **3.10**  ·  Laurent Mendy **5.50**  ·  Pierre Kabore **2.88**  ·  David Luiz **7.00**  ·  Georgios Michael **5.50**  ·  Finlay Pollock **5.00**  ·  Yoram Zague **7.50**  ·  Elton Kabangu **2.40**  ·  Jordi Altena **7.00**  ·  Oisin McEntee **9.50**  ·  Blair Spittal **3.50**  ·  Aron Benjaminsen **3.50**  ·  Yan Dhanda **5.00**  ·  Craig Halkett **7.00**  ·  Joshua McPake **2.88**  ·  Stuart Findlay **7.50**  ·  Goncalo Guga **5.50**  ·  Claudio Braga **2.10**  ·  Christian Borchgrevink **9.50**  ·  Samy Mmaee **9.50**  ·  Jonatas Noro **9.50**  ·  Pedro Rodrigues Pepe **6.50**  ·  Vlad Dragomir **5.00**  ·  Domingos Quina **5.00**  ·  Christos Efzona **7.00**  ·  David Goldar **6.50**  ·  Ivan Sunjic **5.50**  ·  Joao Correia **4.00**  ·  Leart Kabashi **5.00**  ·  Tom Renaud **7.00**  ·  Amadou Ba-Sy **2.88**  ·  Gus Stevenson **7.00**  ·  Matthew Gillies **9.50**  ·  Murad Mammadov **5.00**  ·  Melinos Kais **3.50**  ·  JJ Williams **2.88**  ·  Anderson Silva **2.75**  ·  Rogers Mato **3.50**  ·  Alexandre Brito **7.50**  ·  Sabri Guendouz **3.20**  ·  Kosmas Ioannou **11.00**  ·  Biel **4.00**  ·  Lele **2.75**  ·  Bruno Felipe **5.50**
+- **Away Player Shots On Target Total:** Afonso Patrao **12.00**  ·  Ken Sema **67.00**  ·  Jamie McCart **19.00**  ·  James Wilson **12.00**  ·  Calvin Miller **11.00**  ·  Harry Milne **51.00**  ·  Eduardo Ageu **23.00**  ·  Sabah Kerjota **29.00**  ·  Tomas Magnusson **29.00**  ·  Jaja Brito **23.00**  ·  Laurent Mendy **17.00**  ·  Pierre Kabore **10.00**  ·  David Luiz **17.00**  ·  Georgios Michael **34.00**  ·  Finlay Pollock **41.00**  ·  Yoram Zague **51.00**  ·  Elton Kabangu **21.00**  ·  Jordi Altena **29.00**  ·  Oisin McEntee **15.00**  ·  Blair Spittal **29.00**  ·  Aron Benjaminsen **21.00**  ·  Yan Dhanda **41.00**  ·  Craig Halkett **8.00**  ·  Joshua McPake **23.00**  ·  Stuart Findlay **10.00**  ·  Claudio Braga **6.00**  ·  Christian Borchgrevink **81.00**  ·  Jonatas Noro **34.00**  ·  Pedro Rodrigues Pepe **67.00**  ·  Vlad Dragomir **41.00**  ·  Domingos Quina **67.00**  ·  David Goldar **13.00**  ·  Ivan Sunjic **67.00**  ·  Joao Correia **26.00**  ·  Leart Kabashi **26.00**  ·  Tom Renaud **21.00**  ·  Amadou Ba-Sy **5.00**  ·  Gus Stevenson **41.00**  ·  Matthew Gillies **51.00**  ·  JJ Williams **7.00**  ·  Anderson Silva **19.00**  ·  Rogers Mato **10.00**  ·  Alexandre Brito **29.00**  ·  Sabri Guendouz **13.00**  ·  Lele **15.00**  ·  Bruno Felipe **51.00**
+- **Anytime Goal Scorer:** Afonso Patrao **2.75**  ·  Ken Sema **7.00**  ·  Jamie McCart **13.00**  ·  James Wilson **2.88**  ·  Calvin Miller **3.75**  ·  Harry Milne **7.00**  ·  Nicholas Ioannou **7.50**  ·  Eduardo Ageu **5.50**  ·  Moumi Ngamaleu **3.20**  ·  Sabah Kerjota **3.50**  ·  Tomas Magnusson **5.50**  ·  Jaja Brito **3.10**  ·  Laurent Mendy **5.50**  ·  Pierre Kabore **2.88**  ·  David Luiz **7.00**  ·  Georgios Michael **5.50**  ·  Finlay Pollock **5.00**  ·  Yoram Zague **7.50**  ·  Elton Kabangu **2.40**  ·  Jordi Altena **7.00**  ·  Oisin McEntee **9.50**  ·  Blair Spittal **3.50**  ·  Aron Benjaminsen **3.50**  ·  Yan Dhanda **5.00**  ·  Craig Halkett **7.00**  ·  Joshua McPake **2.88**  ·  Stuart Findlay **7.50**  ·  Goncalo Guga **5.50**  ·  Claudio Braga **2.10**  ·  Christian Borchgrevink **9.50**  ·  Samy Mmaee **9.50**  ·  Jonatas Noro **9.50**  ·  Pedro Rodrigues Pepe **7.00**  ·  Vlad Dragomir **5.00**  ·  Domingos Quina **5.00**  ·  Christos Efzona **7.00**  ·  David Goldar **7.00**  ·  Ivan Sunjic **6.50**  ·  Joao Correia **4.00**  ·  Leart Kabashi **5.00**  ·  Tom Renaud **7.00**  ·  Amadou Ba-Sy **2.88**  ·  Gus Stevenson **7.00**  ·  Matthew Gillies **9.50**  ·  Murad Mammadov **5.00**  ·  Melinos Kais **3.75**  ·  JJ Williams **2.88**  ·  Anderson Silva **2.75**  ·  Rogers Mato **3.50**  ·  Alexandre Brito **7.50**  ·  Sabri Guendouz **3.20**  ·  Kosmas Ioannou **11.00**  ·  Biel **4.00**  ·  Lele **2.75**  ·  Bruno Felipe **5.50**
 
 ## Estadísticas de equipo
 | | Pafos (total) | Pafos en casa | Heart Of Midlothian (total) | Heart Of Midlothian fuera |

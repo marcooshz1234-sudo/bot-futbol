@@ -1,13 +1,13 @@
 # Borac Banja Luka – Riga
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Gradski stadion Banja Luka
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:18_
+_Actualizadas: 17/12 20:07_
 
 - **1X2:** 1 **1.91**  ·  X **3.80**  ·  2 **3.60**
-- **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.91**
+- **Doble oportunidad:** 1X **1.28**  ·  12 **1.25**  ·  X2 **1.83**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
@@ -51,8 +51,8 @@ _Actualizadas: 17/12 13:18_
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
-- **Anytime Goal Scorer:** Luka Juricic **1.83**  ·  Antonijs Cernomordijs **11.00**  ·  Raivis Jurkovskis **11.00**  ·  Maksims Tonisevs **11.00**  ·  Orlando Galo **4.00**  ·  Omar Sijaric **3.75**  ·  Brainimir Cipetic **5.00**  ·  Abdulrahman Taiwo **3.75**  ·  Ahmed Ankrah **11.00**  ·  Iago Siqueira **3.75**  ·  Meissa Diop **5.50**  ·  Karl Gameni Wassom **9.50**  ·  Baba Musah **13.00**  ·  Andres Salazar **7.50**  ·  Nikola Terzic **3.10**  ·  Coli Saco **11.00**  ·  Stefan Savic **3.10**  ·  Anderson Esiti **7.00**  ·  Sinisa Sanicanin **13.00**  ·  Pavle Djajic **2.60**  ·  David Vukovic **3.50**  ·  Sandi Ogrinec **3.50**  ·  Stojan Vranjes **3.75**  ·  Srdjan Grahovac **7.00**  ·  Jurich Carolina **8.50**  ·  Sebastian Herrera **6.50**  ·  Bart Meijers **8.50**  ·  Matej Deket **2.20**  ·  Nemanja Jaksic **8.50**  ·  Amar Milak **2.88**  ·  Karlo Peric **1.83**  ·  Abel Pascual **8.50**  ·  Amer Hiros **3.20**  ·  Junior Reginaldo **2.88**  ·  Moreira Pedrinho **5.00**  ·  Godinho Paulo **8.50**  ·  Raki Aouani **5.00**  ·  Martins Caio **3.50**  ·  Andujar Dani Romera **1.83**  ·  Petar Kunic **3.10**  ·  Ivan Kukavica **5.50**  ·  Erik Radan **7.50**  ·  Samuel Pedro **3.40**  ·  Ante Roguljic **4.00**  ·  Muhammed Badamosi **2.75**  ·  Salah Oulad M'Hand **4.50**  ·  Milos Jojic **3.75**  ·  Viktor Rogan **8.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Anytime Goal Scorer:** Luka Juricic **1.91**  ·  Antonijs Cernomordijs **11.00**  ·  Raivis Jurkovskis **11.00**  ·  Maksims Tonisevs **11.00**  ·  Orlando Galo **3.75**  ·  Omar Sijaric **3.75**  ·  Brainimir Cipetic **5.50**  ·  Abdulrahman Taiwo **3.50**  ·  Ahmed Ankrah **11.00**  ·  Iago Siqueira **3.50**  ·  Meissa Diop **5.50**  ·  Karl Gameni Wassom **9.50**  ·  Baba Musah **13.00**  ·  Andres Salazar **7.50**  ·  Nikola Terzic **3.10**  ·  Coli Saco **11.00**  ·  Stefan Savic **3.10**  ·  Anderson Esiti **7.00**  ·  Sinisa Sanicanin **13.00**  ·  Pavle Djajic **2.60**  ·  David Vukovic **3.50**  ·  Sandi Ogrinec **3.50**  ·  Stojan Vranjes **3.75**  ·  Srdjan Grahovac **7.00**  ·  Jurich Carolina **8.50**  ·  Sebastian Herrera **6.50**  ·  Bart Meijers **8.50**  ·  Matej Deket **2.10**  ·  Nemanja Jaksic **8.50**  ·  Amar Milak **2.88**  ·  Karlo Peric **1.91**  ·  Abel Pascual **8.50**  ·  Amer Hiros **3.40**  ·  Junior Reginaldo **2.88**  ·  Moreira Pedrinho **5.00**  ·  Godinho Paulo **8.50**  ·  Raki Aouani **5.00**  ·  Martins Caio **3.40**  ·  Andujar Dani Romera **1.91**  ·  Petar Kunic **3.10**  ·  Ivan Kukavica **5.50**  ·  Erik Radan **7.50**  ·  Samuel Pedro **3.20**  ·  Ante Roguljic **4.50**  ·  Muhammed Badamosi **2.75**  ·  Salah Oulad M'Hand **4.50**  ·  Milos Jojic **3.75**  ·  Viktor Rogan **8.50**
 
 ## Estadísticas de equipo
 | | Borac Banja Luka (total) | Borac Banja Luka en casa | Riga (total) | Riga fuera |

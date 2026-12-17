@@ -1,10 +1,10 @@
 # Middlesbrough – Portsmouth
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Riverside Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:08_
 
 - **1X2:** 1 **1.44**  ·  X **4.50**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.62**
@@ -30,7 +30,7 @@ _Actualizadas: 17/12 13:19_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **4.50** · menos **1.18**
 - **Córners más/menos:**
-    - 10,5: más **1.83** · menos **1.83**
+    - 10,5: más **1.95** · menos **1.85**
 - **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.50**
 - **Tarjetas más/menos:**
     - 3,5: más **1.67** · menos **2.10**

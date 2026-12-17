@@ -1,10 +1,10 @@
 # NEC Nijmegen – ADO Den Haag
 **Eredivisie** · Regular Season - 17 · 20/12/2026 12:15 (hora España) · Goffertstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:09_
 
 - **1X2:** 1 **1.44**  ·  X **4.75**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.18**  ·  X2 **2.62**
@@ -113,7 +113,8 @@ _Actualizadas: 17/12 13:19_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**NEC Nijmegen:** D. Fonville (baja, Groin Injury); B. Nuytinck (baja, Ankle Injury); P. Sandler (baja, Injury); P. Schuurs (baja, Hamstring Injury); A. Thomas (baja, Disciplinary Reasons); T. Chery (duda, Leg Injury); T. Storm (duda, Injury)
+**ADO Den Haag:** D. Barany (baja, Broken Arm); L. Reischl (baja, Groin Injury)
 
 ## Enfrentamientos directos recientes
 - 2024-02-06 · KNVB Beker: NEC Nijmegen 3-0 ADO Den Haag

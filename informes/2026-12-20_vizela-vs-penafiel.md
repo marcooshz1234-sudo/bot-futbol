@@ -1,10 +1,10 @@
 # Vizela – Penafiel
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 12:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:09_
 
 - **1X2:** 1 **2.45**  ·  X **3.30**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.50**

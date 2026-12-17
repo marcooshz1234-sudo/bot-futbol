@@ -1,10 +1,10 @@
 # Giana Erminio – Arzignano Valchiampo
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Citta di Gorgonzola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:09_
 
 - **1X2:** 1 **4.50**  ·  X **3.30**  ·  2 **1.70**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.25**  ·  X2 **1.12**

@@ -1,10 +1,10 @@
 # Fiorentina – Bologna
 **Serie A** · Regular Season - 16 · 20/12/2026 12:30 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:09_
 
 - **1X2:** 1 **2.25**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.62**
@@ -121,7 +121,8 @@ _Actualizadas: 17/12 13:19_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Fiorentina:** R. Sottil (baja, Back Injury)
+**Fiorentina:** F. Parisi (baja, Knee Injury - ACL); M. Pongracic (baja, Muscle Injury); R. Sottil (baja, Back Injury); V. Valdepenas (baja, Muscle Injury)
+**Bologna:** J. Enem (baja, Achilles Tendon Injury); L. Ferguson (baja, Muscle Injury); E. Holm (baja, Thigh Injury); J. Miranda (baja, Inactive); R. Orsolini (baja, Chest Injury); T. Pobega (baja, Yellow Cards); F. Bernardeschi (duda, Ankle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-18 · Serie A: Bologna 1-2 Fiorentina

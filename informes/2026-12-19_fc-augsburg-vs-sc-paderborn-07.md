@@ -1,10 +1,10 @@
 # FC Augsburg – SC Paderborn 07
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · WWK Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:08_
 
 - **1X2:** 1 **1.62**  ·  X **4.50**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.18**  ·  X2 **2.25**
@@ -32,7 +32,7 @@ _Actualizadas: 17/12 13:19_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 9,5: más **1.78** · menos **2.02**
+    - 9,5: más **1.73** · menos **2.00**
     - 10: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **1.67**  ·  X **8.50**  ·  2 **2.60**
 - **1X2 descanso:** 1 **2.05**  ·  X **2.75**  ·  2 **4.50**
@@ -124,8 +124,8 @@ _Actualizadas: 17/12 13:19_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**FC Augsburg:** M. Komur (baja, Illness); S. Mounie (baja, Injury); Seol Young-Woo (duda, Illness)
-**SC Paderborn 07:** L. Curda (baja, Hip Injury); T. Gayret (baja, Knee Injury)
+**FC Augsburg:** C. Matsima (baja, Tooth Injury); S. Mounie (baja, Injury)
+**SC Paderborn 07:** L. Curda (baja, Hip Injury); M. Hansen (baja, Concussion); T. Gayret (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2020-05-27 · Bundesliga: FC Augsburg 0-0 SC Paderborn 07

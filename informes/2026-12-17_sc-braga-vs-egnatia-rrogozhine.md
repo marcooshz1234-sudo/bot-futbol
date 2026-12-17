@@ -1,10 +1,10 @@
 # SC Braga – Egnatia Rrogozhinë
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Estádio Municipal de Braga
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:17_
+_Actualizadas: 17/12 20:07_
 
 - **1X2:** 1 **1.20**  ·  X **6.50**  ·  2 **12.00**
 - **Doble oportunidad:** 1X **1.05**  ·  12 **1.11**  ·  X2 **4.33**
@@ -31,8 +31,9 @@ _Actualizadas: 17/12 13:17_
     - 1,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
     - 8,5: más **1.67** · menos **2.10**
-    - 9: más **1.90** · menos **1.90**
-- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.25**
+    - 9: más **1.85** · menos **1.95**
+    - 9,5: más **2.10** · menos **1.67**
+- **Córners 1X2:** 1 **1.33**  ·  X **9.00**  ·  2 **3.75**
 - **1X2 descanso:** 1 **1.57**  ·  X **2.88**  ·  2 **11.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -47,10 +48,11 @@ _Actualizadas: 17/12 13:17_
 - **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **8.00**  ·  Away/Yes **23.00**  ·  Home/No **1.83**  ·  Draw/No **17.00**  ·  Away/No **21.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **3.40**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.91** · menos **1.80**
+    - 5,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 3,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
+    - 2,5: más **1.62** · menos **2.20**
+    - 3,5: más **2.20** · menos **1.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
 - **Away Player Shots On Target Total:** Ruben Furtado **23.00**  ·  Denis Huseinbasic **23.00**  ·  Adrian Barisic **15.00**  ·  Mario Dorgeles **26.00**  ·  Joao Aragao **26.00**  ·  Diego Rodrigues **26.00**  ·  Gustaf Lagerbielke **11.00**  ·  Pau Victor **8.00**  ·  Gabriel Martinez **41.00**  ·  Tomas Marques **29.00**  ·  Adrian Bajrami **17.00**  ·  Luz Ricardo Horta **21.00**  ·  Fran Navarro **4.33**  ·  Felipe Joao Moutinho **34.00**  ·  Jean-Baptiste Gorby **41.00**  ·  Vitor Carvalho **17.00**  ·  Bright Arrey-Mbi **26.00**  ·  Victor Gomez **51.00**  ·  Teixeira Luisinho **12.00**  ·  Diogo Travassos **41.00**  ·  Demir Tiknaz **15.00**  ·  Jovan Milosevic **4.75**  ·  Flinto Costa **19.00**  ·  Diogo Lobo **41.00**  ·  Jonas Wind **7.00**  ·  Gabriel Silva Vieira **19.00**
 - **Anytime Goal Scorer:** Ruben Furtado **2.60**  ·  Deivid Hoxha **6.50**  ·  Denis Huseinbasic **2.60**  ·  Adrian Barisic **8.50**  ·  Mario Dorgeles **3.00**  ·  Numan Ajetovikj **21.00**  ·  Joao Aragao **3.00**  ·  Zamiq Aliyev **29.00**  ·  Diego Rodrigues **4.33**  ·  Gustaf Lagerbielke **7.00**  ·  Pau Victor **1.67**  ·  Ibrahim Diabate **13.00**  ·  Gabriel Martinez **2.40**  ·  Eneo Bitri **17.00**  ·  Tomas Marques **7.00**  ·  Adrian Bajrami **8.50**  ·  Luz Ricardo Horta **1.91**  ·  Fran Navarro **1.83**  ·  Felipe Joao Moutinho **3.75**  ·  Jean-Baptiste Gorby **4.33**  ·  Vitor Carvalho **5.50**  ·  Bright Arrey-Mbi **7.00**  ·  Victor Gomez **7.00**  ·  Teixeira Luisinho **2.60**  ·  Diogo Travassos **5.00**  ·  Demir Tiknaz **4.33**  ·  Alessandro Albanese **7.00**  ·  Sergio Barcia **5.50**  ·  Jovan Milosevic **1.95**  ·  Eljon Sota **21.00**  ·  Ildi Gruda **7.00**  ·  Altin Kryeziu **21.00**  ·  Karim Loukili **7.50**  ·  Geralb Smajli **23.00**  ·  Edison Ndreca **17.00**  ·  Albano Aleksi **21.00**  ·  Jurguens Montenegro **6.50**  ·  Daniel Adjessa **5.50**  ·  Alessandro Kacbufi **23.00**  ·  Andrey Yago **21.00**  ·  Guillem Jaime **21.00**  ·  Joao Trovisco **2.10**  ·  Reis Bakalli **11.00**  ·  Flinto Costa **1.95**  ·  Diogo Lobo **5.00**  ·  da Silva Fernando Medeiros **9.50**  ·  Jonas Wind **1.91**  ·  Ledio Beqja **21.00**  ·  Gabriel Silva Vieira **1.95**
 

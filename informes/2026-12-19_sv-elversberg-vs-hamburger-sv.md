@@ -1,10 +1,10 @@
 # SV Elversberg – Hamburger SV
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Ursapharm-Arena an der Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 20:10._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 13:19_
+_Actualizadas: 17/12 20:08_
 
 - **1X2:** 1 **1.75**  ·  X **4.00**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.00**
@@ -49,7 +49,7 @@ _Actualizadas: 17/12 13:19_
     - 5,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.40**  ·  Menos de 5 **2.05**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.05**  ·  Menos de 5 **1.75**
 - **Total ShotOnGoal:**
     - 9,5: más **1.73** · menos **2.00**
 - **ShotOnTarget 1x2:** 1 **1.53**  ·  X **8.00**  ·  2 **2.88**
@@ -120,8 +120,7 @@ _Actualizadas: 17/12 13:19_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**SV Elversberg:** C. Campbell (baja, Ankle Injury)
-**Hamburger SV:** M. Muheim (baja, Calf Injury); W. Omari (baja, Ankle Injury); I. Pherai (baja, Illness); Y. Poulsen (baja, Thigh Injury); N. Remberg (baja, Knee Injury - ACL)
+**Hamburger SV:** M. Muheim (baja, Calf Injury); B. Nadir (baja, Muscle Injury); W. Omari (baja, Ankle Injury); N. Remberg (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2025-03-28 · 2. Bundesliga: Hamburger SV 0-0 SV Elversberg
