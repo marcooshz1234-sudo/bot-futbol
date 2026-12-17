@@ -36554,7 +36554,7 @@
   {
     "id": "2026-12-17-pick-seguro",
     "fecha": "2026-12-17T10:30",
-    "texto": "Este lo tenemos claro 🔥\n\n⚽ Panathinaikos – Brighton · 21:00\n\n🍀 Diego Gomez: 2+ tiros @1,36\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n⚽ Panathinaikos – Brighton · 21:00\n\n🍀 Diego Gomez: 2+ tiros @1,33\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -36562,8 +36562,9 @@
       "1636463|Away Player Shots|Diego Gomez - 2"
     ],
     "cuotas": [
-      1.36
-    ]
+      1.33
+    ],
+    "cuotas_revisadas": "2026-12-17T09:00"
   },
   {
     "id": "2026-12-17-ganadores-resto",
@@ -36582,10 +36583,10 @@
       "1636461|Match Winner|Home"
     ],
     "cuotas": [
+      1.91,
       1.85,
-      1.8,
       2.1,
-      2.25,
+      2.15,
       2.35
     ],
     "ganadores_img": {
@@ -36634,7 +36635,8 @@
         }
       ],
       "lema": "¿NOS LA JUGAMOS?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-17T09:00"
   },
   {
     "id": "2026-12-17-loca-th-1100-picks",

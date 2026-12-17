@@ -5777,14 +5777,14 @@
   },
   "2026-12-17": {
     "dia": "2026-12-17",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5816,13 +5816,19 @@
         "titulo": "🎰 LA LOCURA DE x147 🎰",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-17-ganadores-conference",
+        "titulo": "🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 31
+      "total": 40
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · pendiente\n⏳ 🤑💸 COMBI x53,01 🤑💸 · 53,01 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,46 · pendiente\n⏳ 🎰 LA LOCURA DE x147 🎰 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · pendiente\n⏳ 🤑💸 COMBI x53,01 🤑💸 · 53,01 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,46 · pendiente\n⏳ 🎰 LA LOCURA DE x147 🎰 · pendiente\n⏳ 🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
