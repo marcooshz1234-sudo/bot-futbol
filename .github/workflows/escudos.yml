@@ -19,4 +19,4 @@ jobs:
           git config user.name "bot-futbol"
           git config user.email "bot-futbol@users.noreply.github.com"
           git add publicaciones/media/escudos
-          git diff --cached --quiet || { git commit -q -m "Escudos de los equipos"; for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done; }
+          git diff --cached --quiet || { git commit -q -m "Escudos de los equipos"; for i in 1 2 3; do git pull --rebase -X theirs -q origin main && git push -q && break; sleep 5; done; }
