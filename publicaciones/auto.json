@@ -37289,7 +37289,7 @@
       "1636463|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.57,
+      1.53,
       1.91,
       2.62,
       1.91,
@@ -37307,7 +37307,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T15:33"
+    "cuotas_revisadas": "2026-12-17T15:51"
   },
   {
     "id": "2026-12-17-pick-seguro-7",
@@ -37333,9 +37333,9 @@
       "1636450|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      2.38,
+      2.62,
       2.75,
-      2.38
+      2.62
     ],
     "solo_en": [
       "threads"
@@ -37376,7 +37376,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-17T15:51"
   },
   {
     "id": "2026-12-17-loca-th-1740-lista-corners",
