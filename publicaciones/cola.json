@@ -11036,7 +11036,14 @@
     "fuera_ok": true,
     "foto_tg": "publicaciones/media/2026-12-17-pick-claude-sporting-corners.tg.jpg",
     "enviado": "2026-12-17T17:30",
-    "mensaje_id": 907
+    "mensaje_id": 907,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-17-pick-claude-athletic-corners",
