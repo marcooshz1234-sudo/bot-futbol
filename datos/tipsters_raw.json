@@ -1491,21 +1491,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48002",
-   "fecha": "2026-12-11T16:54",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T16:59",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48002.jpg"
-  },
-  {
-   "id": "-1001468963672/48001",
-   "fecha": "2026-12-11T16:54",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-11T16:59"
-  },
-  {
    "id": "-1001468963672/48005",
    "fecha": "2026-12-11T17:56",
    "texto": "",
@@ -2988,6 +2973,21 @@
    "texto": "No quiero marcar en exceso los aciertos. Solo trabajar duro detectando valor. Orgulloso del buen trabajo de cada selección 🫱🏼‍🫲🏾\n\n🔥 Estamos en una RACHA de 8 ediciones ÉLITE PÉREZ, contento con mi trabajo.",
    "foto": false,
    "visto": "2026-12-17T01:05"
+  },
+  {
+   "id": "-1001468963672/48220",
+   "fecha": "2026-12-17T09:02",
+   "texto": "Mis informaciones son únicas, nadie las tiene, me copian. Pero aquí las veréis primero.\n\n✅ ÉLITE PÉREZ +6.415,97€ \n✅ FREE +1.098,40€ \n\n¡En este canal no se trabaja con otra cosa que no sea calidad! Mirar cada apuesta con análisis y resultados fiables.",
+   "foto": false,
+   "visto": "2026-12-17T09:05"
+  },
+  {
+   "id": "-1001468963672/48221",
+   "fecha": "2026-12-17T09:03",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T09:05",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48221.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5335,14 +5335,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102341",
-   "fecha": "2026-12-14T10:02",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T10:02",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102341.jpg"
-  },
-  {
    "id": "-1001550157115/102346",
    "fecha": "2026-12-14T10:02",
    "texto": "",
@@ -6823,6 +6815,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-17T08:55"
+  },
+  {
+   "id": "-1001550157115/102545",
+   "fecha": "2026-12-17T09:05",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T09:05",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102545.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -22705,13 +22705,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197374",
-   "fecha": "2026-12-13T20:00",
-   "texto": "LO QUE SE VIENE...",
-   "foto": false,
-   "visto": "2026-12-13T20:01"
-  },
-  {
    "id": "-1001233274610/197373",
    "fecha": "2026-12-13T20:00",
    "texto": "",
@@ -24184,6 +24177,13 @@
    "foto": true,
    "visto": "2026-12-17T08:55",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197574.jpg"
+  },
+  {
+   "id": "-1001233274610/197575",
+   "fecha": "2026-12-17T08:55",
+   "texto": "🎯 Es la Jornada mas barata de la historia y os incluye:\n\n▪️STAKAZO 10 TOP ☑️\n▪️STAKAZO 10 TOP ☑️\n▪️STAKAZO 10 TOP ☑️\n▪️CUOTÓN 5.00 PREMIUM 📊\n\nOs sale cada Stakazo por solo 2€💰\n\nhttps://store.kunfupay.com/cobrich/e5ligdXc",
+   "foto": false,
+   "visto": "2026-12-17T09:05"
   }
  ],
  "Pick Maestro": [
