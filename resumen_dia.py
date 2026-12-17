@@ -489,6 +489,31 @@ def sin_resolver(posts, dia, solo=None):
     return n
 
 
+def verdes_sin_salir(posts, dia, cola, solo=None, cancelados=(), ahora_hm='23:15'):
+    """17/12 (Marcos: «que no vuelva a salir el resumen antes que un verde»): ids de los posts de Telegram del día que
+    han ganado y cuyo verde aún no ha salido en Telegram (sin crear o en cola sin mensaje). Un verde cancelado no
+    cuenta. Desde las 00:30 solo se esperan los verdes ya creados (por si alguno no se crea nunca)."""
+    verdes = {}
+    for v in cola:
+        if v.get('verde_de') and v['id'] not in cancelados:
+            verdes.setdefault(v['verde_de'], []).append(v)
+    faltan = []
+    for p in posts:
+        if solo is not None and p['id'] not in solo:
+            continue
+        if p.get('fecha', '')[:10] != dia or 'verde' in p['id'] or 'balance' in p['id'] or 'ganadores' in p['id']:
+            continue
+        xs = [x for x in p.get('picks', []) if x.get('partido_id') and not x.get('exacto')]
+        if not xs or any(x.get('estado') != 'verde' for x in xs):
+            continue
+        vs = verdes.get(p['id'], [])
+        if any(v.get('mensaje_id') for v in vs):
+            continue
+        if vs or '03:00' <= ahora_hm or ahora_hm < '00:30':
+            faltan.append(p['id'])
+    return faltan
+
+
 def dia_del_resumen(ahora):
     """El resumen de un día se hace desde las 23:15 y, si hay partidos tardíos, hasta las 03:00 del día siguiente."""
     hh = ahora.strftime('%H:%M')
@@ -524,6 +549,14 @@ def main():
         return
     if (en_juego or pend) and not ('02:30' <= ahora.strftime('%H:%M') < '03:00'):
         print(f'Resumen: espero, quedan {en_juego + pend} picks sin resolver')
+        return
+    try:
+        cancel = set((leer(RAIZ / 'publicaciones' / 'control.json', {}) or {}).get('cancelados', []))
+    except Exception:
+        cancel = set()
+    faltan = verdes_sin_salir(datos.get('publicados_hoy', []), hoy, cola, solo, cancel, ahora.strftime('%H:%M'))
+    if faltan and not ('02:30' <= ahora.strftime('%H:%M') < '03:00'):
+        print(f'Resumen: espero a que salgan antes los verdes de {faltan}')
         return
     texto, _ = textos_picks(picks, hoy, datos.get('publicados_hoy', []), cola, solo)
     if not texto:   # 13/11: si no hay nada en verde, no sale

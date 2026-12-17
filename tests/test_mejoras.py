@@ -74,11 +74,13 @@ class BalanceTest(unittest.TestCase):
                  'picks': [{'partido_id': i, 'texto': f'Gana el {i}', 'estado': 'verde', 'estado_partido': 'FT'}
                            for i in range(1, 4)]}]}))
             (root/'publicaciones/enviados.json').write_text(json.dumps({'uno': {'mensaje_id': 1}}))   # 16/11: salió en Telegram
+            # 17/12: el resumen sale después del verde (aquí el verde ya salió)
+            cola.write_text(json.dumps([{'id': 'v-uno', 'fecha': '2026-10-24T23:00', 'verde_de': 'uno', 'mensaje_id': 2}]))
             with patch.multiple(resumen_dia, RAIZ=root, COLA=cola), patch.object(resumen_dia, 'datetime') as dt:
                 dt.now.return_value = ahora
                 dt.fromisoformat.side_effect = datetime.fromisoformat
                 resumen_dia.main(); resumen_dia.main()
-            self.assertEqual(len(json.loads(cola.read_text())), 1)
+            self.assertEqual(len(json.loads(cola.read_text())), 2)
 
     def test_resumen_solo_picks_sin_pendientes(self):
         pk = lambda i, t, e, ep='FT': {'partido_id': i, 'texto': t, 'estado': e, 'estado_partido': ep}
