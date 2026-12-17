@@ -11002,5 +11002,47 @@
     "texto": "Combi para la noche del jueves 🔥\n\n🇪🇸 Real Ávila – Real Madrid · 21:00 (Copa del Rey)\n✅ El Real Madrid gana las dos partes\n\n🇳🇱 Ajax – Getafe · 21:00 (Conference League)\n✅ El Ajax gana alguna de las dos partes\n\n🔎 Por qué:\n• El Madrid juega en el campo de un equipo de categoría inferior y ha marcado en sus 10 últimos partidos fuera.\n• El Ajax ha ganado sus 7 últimos en casa y el Getafe ha perdido 7 de sus 10 últimos fuera.\n\n📈 Cuota @1,80\n🧠 Stake 3/10",
     "nota": "17/12 15:26 Marcos: «mete el madrid gana ambas mitades y que el ajax gana cualquier mitad como combinada». Cuotas bet365 del feed (12:18): 1,44 y 1,25.",
     "caducada": "fuera de las 5 grandes"
+  },
+  {
+    "id": "2026-12-17-pick-claude-sporting-corners",
+    "fecha": "2026-12-17T17:30",
+    "origen": "claude",
+    "ok_marcos": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "directo": true,
+    "sel": [
+      "1654374|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "prob_estimada": 0.79,
+    "cuota_comprobada": "2026-12-17T15:30",
+    "texto": "Pick de Copa del Rey 🏆\n\n🇪🇸 Cádiz – Sporting de Gijón · 19:00 (Copa del Rey)\n\n🍀 El Sporting saca 4 o más córners @1,44\n\n🔎 Por qué:\n• El Sporting ha sacado 4 o más córners en 6 de sus 8 últimos fuera.\n• Al Cádiz le han sacado 4 o más en casa en 9 de sus 10 últimos.\n\n🧠 Stake 4/10",
+    "nota": "17/12 11:33 Marcos: «Dale»; cuota vista por Claude en bet365 (Crear apuesta → Córners → equipo) a las 15:30."
+  },
+  {
+    "id": "2026-12-17-pick-claude-athletic-corners",
+    "fecha": "2026-12-17T19:00",
+    "origen": "claude",
+    "ok_marcos": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "directo": true,
+    "sel": [
+      "1654375|Away Corners Over/Under|Over 4.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "prob_estimada": 0.8,
+    "cuota_comprobada": "2026-12-17T15:30",
+    "texto": "Otro de Copa del Rey 🏆\n\n🇪🇸 Granada – Athletic Club · 21:00 (Copa del Rey)\n\n🍀 El Athletic saca 5 o más córners @1,50\n\n🔎 Por qué:\n• El Athletic ha sacado 5 o más córners en 9 de sus 10 últimos fuera (6,4 de media).\n• También en sus dos partidos de Copa fuera de casa: 6 y 7.\n\n🧠 Stake 4/10",
+    "nota": "17/12 11:33 Marcos: «Dale»; cuota vista por Claude en bet365 (Crear apuesta → Córners → equipo) a las 15:30."
   }
 ]
