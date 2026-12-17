@@ -37289,13 +37289,13 @@
       "1636463|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.53,
-      1.83,
-      2.38,
+      1.57,
       1.91,
-      2.0,
-      1.5,
-      2.0
+      2.62,
+      1.91,
+      1.83,
+      1.44,
+      1.91
     ],
     "solo_en": [
       "threads"
@@ -37306,7 +37306,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T15:33"
   },
   {
     "id": "2026-12-17-pick-seguro-7",
