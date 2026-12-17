@@ -12048,13 +12048,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17020",
-   "fecha": "2026-12-09T21:54",
-   "texto": "https://www.instagram.com/reel/DgvexzloKJ1/?knvt=MWs4Z3o0MXhsNXY0aw==\n\nHA VUELTO EL MADRID 2014 ???",
-   "foto": false,
-   "visto": "2026-12-09T21:59"
-  },
-  {
    "id": "-1001393609245/17023",
    "fecha": "2026-12-09T21:56",
    "texto": "✅🏆✅🏆✅🏆✅🏆✅🏆✅",
@@ -13528,6 +13521,14 @@
    "texto": "EDICIONES DICIEMBRE 21/22 ✅\nEDICIONES NOVIEMBRE 23/24 ✅",
    "foto": false,
    "visto": "2026-12-17T01:05"
+  },
+  {
+   "id": "-1001393609245/17227",
+   "fecha": "2026-12-17T03:04",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-17T03:13",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17227.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -22703,21 +22704,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197361",
-   "fecha": "2026-12-13T15:19",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-13T15:27"
-  },
-  {
-   "id": "-1001233274610/197360",
-   "fecha": "2026-12-13T15:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-13T15:27",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197360.jpg"
-  },
-  {
    "id": "-1001233274610/197363",
    "fecha": "2026-12-13T15:20",
    "texto": "",
@@ -24184,6 +24170,20 @@
    "texto": "En general los rebotes de Davis me parece que tienen un valor extraordionario. Aprovechadlo",
    "foto": false,
    "visto": "2026-12-17T01:05"
+  },
+  {
+   "id": "-1001233274610/197565",
+   "fecha": "2026-12-17T03:08",
+   "texto": "Os avisé con los rebotes de Davis...",
+   "foto": false,
+   "visto": "2026-12-17T03:13"
+  },
+  {
+   "id": "-1001233274610/197564",
+   "fecha": "2026-12-17T03:08",
+   "texto": "Muy fácil Davis. Uno mas de Tatum y ✅",
+   "foto": false,
+   "visto": "2026-12-17T03:13"
   }
  ],
  "Pick Maestro": [
