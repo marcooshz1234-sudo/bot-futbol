@@ -37763,7 +37763,7 @@
     "cuotas": [
       2.0,
       1.53,
-      1.62,
+      1.67,
       1.5,
       1.62,
       1.83,
@@ -37779,7 +37779,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T03:59"
   },
   {
     "id": "2026-12-17-loca-th-0700-tapados",
