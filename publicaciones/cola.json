@@ -11132,5 +11132,46 @@
     ],
     "rehecho_bajas": true,
     "forzar": false
+  },
+  {
+    "id": "2026-12-17-combi-partido-1636380",
+    "fecha": "2026-12-17T20:32",
+    "texto": "Os dejo la combi del Ajax – Getafe 🟢🔥\n🤪 Para soñar un poco: con poquito dinero\n\n🍀 Nemanja Gudelj: 1+ tiros\n🍀 Ajax marca 2 o más\n🍀 Gana el Ajax\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,77 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636380|Away Player Shots|Nemanja Gudelj - 1",
+      "1636380|Total - Home|Over 1.5",
+      "1636380|Match Winner|Home",
+      "1636380|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.57,
+      1.44,
+      1.45,
+      1.73
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Ajax",
+      "visitante": "Getafe",
+      "id_l": 194,
+      "id_v": 546,
+      "logo_l": "https://media.api-sports.io/football/teams/194.png",
+      "logo_v": "https://media.api-sports.io/football/teams/546.png",
+      "fecha": "2026-12-17T21:00",
+      "liga": "Conference"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.77,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "18100493795316440"
+    }
   }
 ]
