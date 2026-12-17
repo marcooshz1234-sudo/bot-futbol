@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 13:49",
+ "actualizado": "2026-12-17 14:00",
  "redes": {
   "instagram": {
    "seguidores": 63,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": -3,
+   "seguidores": 573,
+   "hoy": -4,
    "serie": [
     566,
     570,
@@ -50,17 +50,17 @@
     572,
     573,
     577,
-    574
+    573
    ]
   }
  },
- "total": 5172,
- "total_hoy": 0,
+ "total": 5171,
+ "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:00",
+  "hora": "14:20",
   "dia": "2026-12-17",
-  "titulo": "Combi x278"
+  "titulo": "La centenaria x139"
  },
  "ayer": {
   "aciertos": 2,
@@ -404,7 +404,7 @@
    "instagram": 63,
    "threads": 4534,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 573
   }
  },
  "tipos_instagram": {
