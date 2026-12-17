@@ -10699,7 +10699,14 @@
       "telegram"
     ],
     "enviado": "2026-12-17T02:31",
-    "mensaje_id": 902
+    "mensaje_id": 902,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-16-balance-auto",
