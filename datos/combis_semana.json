@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-17",
- "generado": "2026-12-17T10:56+01:00",
+ "generado": "2026-12-17T11:28+01:00",
  "rango": [
   "2026-12-17",
   "2026-12-20"
@@ -1517,19 +1517,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
     },
     {
-     "sel": "1636461|Home Corners Over/Under|Over 4.5",
-     "texto": "Pafos: más de 4,5 córners",
-     "cuota": 1.8,
-     "p": 0.687,
-     "dato": "Pafos saca 5,0 córners y el rival concede 6,6",
-     "nota": 0.7458351352723056,
-     "partido": "Pafos–Heart Of Midlothian",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png"
-    },
-    {
      "sel": "1636380|Home Team Total Cards|Over 1.5",
      "texto": "Ajax ve 2 o más tarjetas",
      "cuota": 1.57,
@@ -1572,8 +1559,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 172.78,
-   "prob": 0.017
+   "cuota": 95.99,
+   "prob": 0.025
   },
   {
    "patas": [
@@ -2037,19 +2024,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
     },
     {
-     "sel": "1636461|Home Corners Over/Under|Over 4.5",
-     "texto": "Pafos: más de 4,5 córners",
-     "cuota": 1.8,
-     "p": 0.687,
-     "dato": "Pafos saca 5,0 córners y el rival concede 6,6",
-     "nota": 0.7458351352723056,
-     "partido": "Pafos–Heart Of Midlothian",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png"
-    },
-    {
      "sel": "1636400|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.53,
@@ -2091,8 +2065,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 220.27,
-   "prob": 0.018
+   "cuota": 122.37,
+   "prob": 0.027
   },
   {
    "clave": "todo-2026-12-17-3",
@@ -2155,19 +2129,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/608.png"
     },
     {
-     "sel": "1654375|Total - Home|Over 0.5",
-     "texto": "Granada CF marca",
-     "cuota": 1.5,
-     "p": 0.75,
-     "dato": "marca 1,4 por partido y el rival encaja 1,1",
-     "nota": 0.8117723309439178,
-     "partido": "Granada CF–Athletic Club",
-     "hora": "2026-12-17T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/715.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
-    {
      "sel": "1636380|Corners 1x2|Home",
      "texto": "Ajax saca más córners",
      "cuota": 1.4,
@@ -2194,6 +2155,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
+     "sel": "1654375|Home Corners Over/Under|Over 3.5",
+     "texto": "Granada CF: más de 3,5 córners",
+     "cuota": 1.73,
+     "p": 0.69,
+     "dato": "Granada CF saca 5,0 córners y el rival concede 4,4",
+     "nota": 0.7414401341988288,
+     "partido": "Granada CF–Athletic Club",
+     "hora": "2026-12-17T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/715.png",
+     "logo_v": "https://media.api-sports.io/football/teams/531.png"
+    },
+    {
      "sel": "1636387|Home Corners Over/Under|Over 4.5",
      "texto": "Borac Banja Luka: más de 4,5 córners",
      "cuota": 1.67,
@@ -2205,19 +2179,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/3364.png",
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
-    },
-    {
-     "sel": "1636461|Home Corners Over/Under|Over 4.5",
-     "texto": "Pafos: más de 4,5 córners",
-     "cuota": 1.8,
-     "p": 0.687,
-     "dato": "Pafos saca 5,0 córners y el rival concede 6,6",
-     "nota": 0.7458351352723056,
-     "partido": "Pafos–Heart Of Midlothian",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png"
     },
     {
      "sel": "1636398|Both Teams Score|Yes",
@@ -2262,8 +2223,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 145.13,
-   "prob": 0.016
+   "cuota": 92.99,
+   "prob": 0.021
   },
   {
    "clave": "todo-2026-12-19",
