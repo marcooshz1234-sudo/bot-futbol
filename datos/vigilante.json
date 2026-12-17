@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-17",
  "vistos": {
-  "cuotamov-2026-12-15-loca-th-0030-x100-1647903|Anytime Goal Scorer|Enzo Fernandez": "2026-12-15T00:11",
   "bucle-avisos-2026121501": "2026-12-15T01:03",
   "bucle-avisos-2026121502": "2026-12-15T02:04",
   "bucle-avisos-2026121503": "2026-12-15T03:05",
@@ -251,20 +250,21 @@
   "prensa-1550243-ADiouf": "2026-12-18T00:05",
   "prensa-1550243-ddba1cf7": "2026-12-18T00:05",
   "bucle-avisos-2026121800": "2026-12-18T00:05",
-  "bucle-combis_semana-2026121800": "2026-12-18T00:05"
+  "bucle-combis_semana-2026121800": "2026-12-18T00:05",
+  "claves-2026-12-15": "2026-12-18T00:15"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
@@ -277,14 +277,6 @@
   {
    "clave": "repe-2026-12-18-1550243|Home Corners Over/Under|Over 2.5",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-0030-x100, loca-th-1300-x100)"
-  },
-  {
-   "clave": "prensa-1550243-ADiouf",
-   "t": "📰 Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero) · tenemos 5 post(s) de este partido: pick-claude-lecce-corners, combi-tres, loca-th-0030-x100, loca-th-0400-x50, loca-th-1300-x100"
-  },
-  {
-   "clave": "prensa-1550243-ddba1cf7",
-   "t": "📰 Lecce–Inter: «Inter fue sancionado por un jugador que vuelve a Cerro - Fútbol Internacional» (ABC Color) · tenemos 5 post(s) de este partido: pick-claude-lecce-corners, combi-tres, loca-th-0030-x100, loca-th-0400-x50, loca-th-1300-x100"
   },
   {
    "clave": "prensa-1550241-MZaccagni",
@@ -303,8 +295,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T00:05",
+ "revisado": "2026-12-18T00:15",
  "historial": [
+  {
+   "hora": "2026-12-18T00:15",
+   "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)",
+   "k": "claves-2026-12-15"
+  },
   {
    "hora": "2026-12-18T00:05",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)",
@@ -599,11 +596,6 @@
    "hora": "2026-12-17T08:00",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026121708"
-  },
-  {
-   "hora": "2026-12-17T07:01",
-   "t": "📰 Ajax–Getafe: «RKC Waalwijk vs Ajax II: hora, canal de TV, forma, cara a cara y lesiones | Eerste Divisie de Países Bajos | A» (懂球帝) · tenemos 12 post(s) de este partido: loca-th-0800-x500, ganadores-conference, loca-th-0920-lista-corners, loca-th-1100-picks, loca-th-1120-x100, loca-th-1200-x50, loca-th-1240-lista-corners, loca-th-1300-x500, loca-th-1420-x100, loca-th-1440-x50, loca-th-2000-lista-corners, combi-partido-1636380",
-   "k": "prensa-1636380-cc2a9611"
   }
  ]
 }
