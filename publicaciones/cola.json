@@ -11280,7 +11280,14 @@
       "telegram"
     ],
     "enviado": "2026-12-17T23:11",
-    "mensaje_id": 912
+    "mensaje_id": 912,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-17-verde-auto-2026-12-17-escalera",
@@ -11308,7 +11315,16 @@
     "verde_de": "2026-12-17-combi-claude-madrid-ajax",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-12-17T23:18",
+    "mensaje_id": 914,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-17-verde-auto-2026-12-17-pick-claude-athletic-corners-th",
@@ -11323,7 +11339,14 @@
     ],
     "de_telegram": "2026-12-17-pick-claude-athletic-corners",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18001667061059851"
+    }
   },
   {
     "id": "2026-12-17-balance-auto",
@@ -11337,6 +11360,15 @@
     "solo_en": [
       "telegram",
       "threads"
-    ]
+    ],
+    "enviado": "2026-12-17T23:18",
+    "mensaje_id": 915,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18133686704489965"
+    }
   }
 ]
