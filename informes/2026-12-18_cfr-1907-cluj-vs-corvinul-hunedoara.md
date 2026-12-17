@@ -1,7 +1,7 @@
 # CFR 1907 Cluj – Corvinul Hunedoara
 **Liga I** · Regular Season - 20 · 18/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 13:57._
 
 ## Cuotas Bet365
 _Actualizadas: 17/12 13:18_
