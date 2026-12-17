@@ -5777,14 +5777,14 @@
   },
   "2026-12-17": {
     "dia": "2026-12-17",
-    "total": 6,
+    "total": 7,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 6,
+      "pendiente": 7,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 6
+      "sin_resolver": 7
     },
     "combis": [
       {
@@ -5822,13 +5822,19 @@
         "titulo": "🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-17-loca-th-0920-lista-corners",
+        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 40
+      "total": 42
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · pendiente\n⏳ 🤑💸 COMBI x53,01 🤑💸 · 53,01 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,46 · pendiente\n⏳ 🎰 LA LOCURA DE x147 🎰 · pendiente\n⏳ 🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · pendiente\n⏳ 🤑💸 COMBI x53,01 🤑💸 · 53,01 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,46 · pendiente\n⏳ 🎰 LA LOCURA DE x147 🎰 · pendiente\n⏳ 🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
   }
 }
