@@ -28867,6 +28867,12 @@
    },
    {
     "equipo": 487,
+    "jugador": "A. Pedraza",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 487,
     "jugador": "J. Sutalo",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -28976,19 +28982,13 @@
    },
    {
     "equipo": 505,
-    "jugador": "A. Bastoni",
+    "jugador": "H. Calhanoglu",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    },
    {
     "equipo": 505,
-    "jugador": "Y. Bisseck",
-    "tipo": "Missing Fixture",
-    "motivo": "Disciplinary Reasons"
-   },
-   {
-    "equipo": 505,
-    "jugador": "H. Calhanoglu",
+    "jugador": "A. Diouf",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    },
@@ -29049,16 +29049,16 @@
     "motivo": "Head Injury"
    },
    {
-    "equipo": 162,
-    "jugador": "F. Agu",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
+    "equipo": 157,
+    "jugador": "L. Karl",
+    "tipo": "Questionable",
+    "motivo": "Injury"
    },
    {
     "equipo": 162,
     "jugador": "S. Alvero",
     "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
+    "motivo": "Illness"
    },
    {
     "equipo": 162,
@@ -29083,6 +29083,12 @@
     "jugador": "M. N'Diaye",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "K. Quetant",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
    },
    {
     "equipo": 162,
@@ -29126,7 +29132,7 @@
   ],
   "1576566": []
  },
- "ultima": "2026-12-17T18:49:32.160988+01:00",
+ "ultima": "2026-12-17T19:21:29.450951+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
