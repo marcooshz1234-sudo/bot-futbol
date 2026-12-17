@@ -87,37 +87,15 @@
  },
  "top": [
   {
-   "local": "Monaco",
-   "visitante": "Lincoln Red Imps FC",
+   "local": "FC Nordsjaelland",
+   "visitante": "KuPS",
    "inicio": "2026-12-17T21:00",
-   "texto": "Más de 2,5 goles en la 2ª parte del Monaco–Lincoln Red Imps FC",
-   "cuota": 2.1,
-   "justa": 2.01,
-   "ev": 0.044,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Monaco",
-   "visitante": "Lincoln Red Imps FC",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Monaco marca 4 o más",
-   "cuota": 1.67,
-   "justa": 1.64,
-   "ev": 0.02,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Inter Club d'Escaldes",
-   "visitante": "Aarhus",
-   "inicio": "2026-12-17T21:00",
-   "texto": "Aarhus marca 2 o más",
+   "texto": "FC Nordsjaelland marca 3 o más",
    "cuota": 1.5,
-   "justa": 1.48,
-   "ev": 0.016,
+   "justa": 1.47,
+   "ev": 0.019,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Pafos",
@@ -127,6 +105,28 @@
    "cuota": 1.53,
    "justa": 1.51,
    "ev": 0.014,
+   "fuente": "Pinnacle",
+   "edad_h": 0.4
+  },
+  {
+   "local": "FC Nordsjaelland",
+   "visitante": "KuPS",
+   "inicio": "2026-12-17T21:00",
+   "texto": "FC Nordsjaelland marca 4 o más",
+   "cuota": 2.2,
+   "justa": 2.19,
+   "ev": 0.005,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "FK Jablonec",
+   "visitante": "FC Iberia 1999",
+   "inicio": "2026-12-17T21:00",
+   "texto": "FK Jablonec marca 2 o más",
+   "cuota": 1.5,
+   "justa": 1.5,
+   "ev": 0.0,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -139,18 +139,18 @@
    "justa": 1.57,
    "ev": -0.003,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
-   "local": "Inter Club d'Escaldes",
-   "visitante": "Aarhus",
+   "local": "Atalanta",
+   "visitante": "Mjallby AIF",
    "inicio": "2026-12-17T21:00",
-   "texto": "Gana el Aarhus",
-   "cuota": 1.44,
-   "justa": 1.45,
-   "ev": -0.005,
+   "texto": "Ambos marcan en Atalanta–Mjallby AIF",
+   "cuota": 2.0,
+   "justa": 2.01,
+   "ev": -0.004,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Real Ávila",
@@ -161,7 +161,7 @@
    "justa": 1.58,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Pafos",
@@ -172,11 +172,11 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T17:56",
+  "hora": "2026-12-17T18:18",
   "revisadas": 0,
   "mejor": null
  },
