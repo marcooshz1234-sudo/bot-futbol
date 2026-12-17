@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-17",
- "generado": "2026-12-17T02:44+01:00",
+ "generado": "2026-12-17T03:17+01:00",
  "rango": [
   "2026-12-17",
   "2026-12-20"
@@ -72,12 +72,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/2240.png"
     },
     {
-     "sel": "1636461|To Win Either Half|Home",
-     "texto": "Pafos gana alguna de las dos partes",
-     "cuota": 1.67,
-     "p": 0.815,
+     "sel": "1636461|Double Chance|Home/Draw",
+     "texto": "Pafos o empate",
+     "cuota": 1.4,
+     "p": 0.861,
      "dato": "Pafos: DEVEV en sus últimos 5",
-     "nota": 0.9619361285372547,
+     "nota": 0.9428635103653901,
      "partido": "Pafos–Heart Of Midlothian",
      "hora": "2026-12-17T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/3403.png",
@@ -96,8 +96,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/406.png"
     }
    ],
-   "cuota": 22.67,
-   "media": 0.9799443146804487,
+   "cuota": 19.01,
+   "media": 0.977219654941611,
    "dia": "2026-12-17"
   },
   {
@@ -1335,36 +1335,6 @@
    "cuota": 2.02
   },
   {
-   "equipo": "FK Crvena Zvezda",
-   "liga": "Conference League",
-   "partido": "FK Crvena Zvezda–Trabzonspor",
-   "hora": "2026-12-17T21:00",
-   "logo": "https://media.api-sports.io/football/teams/598.png",
-   "patas": [
-    {
-     "sel": "1636398|Corners 1x2|Home",
-     "texto": "FK Crvena Zvezda saca más córners",
-     "cuota": 1.73,
-     "p": 0.705,
-     "dato": "5,5 córners de FK Crvena Zvezda contra 3,4 del rival",
-     "nota": 0.7689390128896745,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00"
-    },
-    {
-     "sel": "1636398|To Win Either Half|Home",
-     "texto": "FK Crvena Zvezda gana alguna de las dos partes",
-     "cuota": 1.62,
-     "p": 0.688,
-     "dato": "FK Crvena Zvezda: VEVDV en sus últimos 5",
-     "nota": 0.7217588183645771,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00"
-    }
-   ],
-   "cuota": 2.8
-  },
-  {
    "equipo": "Panathinaikos",
    "liga": "Conference League",
    "partido": "Panathinaikos–Brighton",
@@ -1434,12 +1404,12 @@
    "logo": "https://media.api-sports.io/football/teams/3403.png",
    "patas": [
     {
-     "sel": "1636461|To Win Either Half|Home",
-     "texto": "Pafos gana alguna de las dos partes",
-     "cuota": 1.67,
-     "p": 0.815,
+     "sel": "1636461|Double Chance|Home/Draw",
+     "texto": "Pafos o empate",
+     "cuota": 1.4,
+     "p": 0.861,
      "dato": "Pafos: DEVEV en sus últimos 5",
-     "nota": 0.9619361285372547,
+     "nota": 0.9428635103653901,
      "partido": "Pafos–Heart Of Midlothian",
      "hora": "2026-12-17T21:00"
     },
@@ -1454,7 +1424,7 @@
      "hora": "2026-12-17T21:00"
     }
    ],
-   "cuota": 3.01
+   "cuota": 2.52
   },
   {
    "equipo": "Granada CF",
@@ -1603,19 +1573,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
     },
     {
-     "sel": "1636387|Away Corners Over/Under|Over 3.5",
-     "texto": "Riga: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.749,
-     "dato": "Riga saca 5,8 córners y el rival concede 4,4",
-     "nota": 0.8312044411140395,
-     "partido": "Borac Banja Luka–Riga",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
-     "logo_v": "https://media.api-sports.io/football/teams/10124.png"
-    },
-    {
      "sel": "1636432|Match Winner|Home",
      "texto": "Gana FK Jablonec",
      "cuota": 1.4,
@@ -1655,6 +1612,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
+     "sel": "1636387|Home Corners Over/Under|Over 4.5",
+     "texto": "Borac Banja Luka: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.687,
+     "dato": "Borac Banja Luka saca 5,4 córners y el rival concede 6,2",
+     "nota": 0.7271618280129901,
+     "partido": "Borac Banja Luka–Riga",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
+     "logo_v": "https://media.api-sports.io/football/teams/10124.png"
+    },
+    {
      "sel": "1636380|Home Team Total Cards|Over 1.5",
      "texto": "Ajax ve 2 o más tarjetas",
      "cuota": 1.57,
@@ -1683,8 +1653,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 307.98,
-   "prob": 0.017
+   "cuota": 317.48,
+   "prob": 0.016
   },
   {
    "patas": [
@@ -2051,19 +2021,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1636461|To Win Either Half|Home",
-     "texto": "Pafos gana alguna de las dos partes",
-     "cuota": 1.67,
-     "p": 0.815,
-     "dato": "Pafos: DEVEV en sus últimos 5",
-     "nota": 0.9619361285372547,
-     "partido": "Pafos–Heart Of Midlothian",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png"
-    },
-    {
      "sel": "1636384|Away Corners Over/Under|Over 2.5",
      "texto": "Mjallby AIF: más de 2,5 córners",
      "cuota": 1.73,
@@ -2144,19 +2101,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/3502.png"
     },
     {
-     "sel": "1636398|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.8,
-     "p": 0.733,
-     "dato": "2,6 goles de media en las segundas partes de los dos",
-     "nota": 0.8319687250139561,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
-    },
-    {
      "sel": "1636458|Away Corners Over/Under|Over 1.5",
      "texto": "KuPS: más de 1,5 córners",
      "cuota": 1.62,
@@ -2168,6 +2112,19 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/398.png",
      "logo_v": "https://media.api-sports.io/football/teams/1165.png"
+    },
+    {
+     "sel": "1636398|Corners 1x2|Home",
+     "texto": "FK Crvena Zvezda saca más córners",
+     "cuota": 1.73,
+     "p": 0.705,
+     "dato": "5,5 córners de FK Crvena Zvezda contra 3,4 del rival",
+     "nota": 0.7689390128896745,
+     "partido": "FK Crvena Zvezda–Trabzonspor",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/598.png",
+     "logo_v": "https://media.api-sports.io/football/teams/998.png"
     },
     {
      "sel": "1654375|Home Corners Over/Under|Over 3.5",
@@ -2194,6 +2151,19 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/3364.png",
      "logo_v": "https://media.api-sports.io/football/teams/10124.png"
+    },
+    {
+     "sel": "1636461|Home Corners Over/Under|Over 4.5",
+     "texto": "Pafos: más de 4,5 córners",
+     "cuota": 1.8,
+     "p": 0.687,
+     "dato": "Pafos saca 5,0 córners y el rival concede 6,6",
+     "nota": 0.7458351352723056,
+     "partido": "Pafos–Heart Of Midlothian",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
+     "logo_v": "https://media.api-sports.io/football/teams/254.png"
     },
     {
      "sel": "1636400|Goals Over/Under|Over 2.5",
@@ -2223,8 +2193,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 620.74,
-   "prob": 0.017
+   "cuota": 643.04,
+   "prob": 0.014
   },
   {
    "clave": "todo-2026-12-17-3",
@@ -2326,19 +2296,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
     },
     {
-     "sel": "1636387|Away Corners Over/Under|Over 3.5",
-     "texto": "Riga: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.749,
-     "dato": "Riga saca 5,8 córners y el rival concede 4,4",
-     "nota": 0.8312044411140395,
-     "partido": "Borac Banja Luka–Riga",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
-     "logo_v": "https://media.api-sports.io/football/teams/10124.png"
-    },
-    {
      "sel": "1636432|Match Winner|Home",
      "texto": "Gana FK Jablonec",
      "cuota": 1.4,
@@ -2378,30 +2335,45 @@
      "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
-     "sel": "1636398|Corners 1x2|Home",
-     "texto": "FK Crvena Zvezda saca más córners",
-     "cuota": 1.73,
-     "p": 0.705,
-     "dato": "5,5 córners de FK Crvena Zvezda contra 3,4 del rival",
-     "nota": 0.7689390128896745,
+     "sel": "1636387|Home Corners Over/Under|Over 4.5",
+     "texto": "Borac Banja Luka: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.687,
+     "dato": "Borac Banja Luka saca 5,4 córners y el rival concede 6,2",
+     "nota": 0.7271618280129901,
+     "partido": "Borac Banja Luka–Riga",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
+     "logo_v": "https://media.api-sports.io/football/teams/10124.png"
+    },
+    {
+     "sel": "1636398|Both Teams Score|Yes",
+     "texto": "Ambos marcan (FK Crvena Zvezda–Trabzonspor)",
+     "cuota": 1.5,
+     "p": 0.623,
+     "dato": "marcan los dos en el 40% y el 67% de sus partidos",
+     "nota": 0.623,
      "partido": "FK Crvena Zvezda–Trabzonspor",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
+     "logo_v": "https://media.api-sports.io/football/teams/998.png",
+     "solo_todo": true
     },
     {
-     "sel": "1636461|Home Corners Over/Under|Over 4.5",
-     "texto": "Pafos: más de 4,5 córners",
-     "cuota": 1.8,
-     "p": 0.687,
-     "dato": "Pafos saca 5,0 córners y el rival concede 6,6",
-     "nota": 0.7458351352723056,
+     "sel": "1636461|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Pafos–Heart Of Midlothian)",
+     "cuota": 1.5,
+     "p": 0.618,
+     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
+     "nota": 0.618,
      "partido": "Pafos–Heart Of Midlothian",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png"
+     "logo_v": "https://media.api-sports.io/football/teams/254.png",
+     "solo_todo": true
     },
     {
      "sel": "1636400|Both Teams Score|Yes",
@@ -2418,8 +2390,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 394.58,
-   "prob": 0.017
+   "cuota": 293.9,
+   "prob": 0.013
   },
   {
    "clave": "todo-2026-12-19",
