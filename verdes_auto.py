@@ -265,6 +265,7 @@ def main():
         post.pop("_combi", None)
         post.pop("_ticket", None)
     cola.extend(nuevos)
+    nuevos += gemelos_threads(cola, ahora)
     try:
         escalonar(cola, ahora)
     except Exception as e:
@@ -273,6 +274,40 @@ def main():
     ESTADO.write_text(json.dumps(sorted(hechos)), encoding="utf-8")
     for post in nuevos:
         print("Verde automático:", post["id"])
+
+
+DESDE_GEMELOS = "2026-12-17T16:00"
+ENLACE_TG = "t.me/tipscombilocas"
+
+
+def gemelos_threads(cola, ahora):
+    """17/12 (Marcos: «cada pick que acierte en Telegram lo subes también a Threads, con la misma foto del pick con el
+    tic de acertado y con el enlace del Telegram»): por cada verde de Telegram ya publicado (mensaje_id) se añade a la
+    cola un post solo de Threads con su misma tarjeta de «PICK ACERTADO» y un texto corto con el enlace al canal.
+    Uno por acierto; solo los verdes publicados desde que se pidió."""
+    ids = {p["id"] for p in cola}
+    nuevos = []
+    for v in list(cola):
+        if v.get("resultado") != "verde" or v.get("solo_en") != ["telegram"] or not v.get("mensaje_id"):
+            continue
+        if str(v.get("enviado") or "") < DESDE_GEMELOS or not v.get("foto"):
+            continue
+        gid = f"{v['id']}-th"
+        if gid in ids:
+            continue
+        lineas = [l.strip() for l in v.get("texto", "").splitlines()]
+        pick = [l for l in lineas if l.startswith("✅ ") and "SEÑORES" not in l][:3]
+        cuota = next((l.replace("📈 Cuota ", "") for l in lineas if l.startswith("📈 Cuota")), "")
+        cuerpo = "\n".join(f"{l}{(' ' + cuota) if cuota and len(pick) == 1 else ''} ✔️" for l in pick) or "✅ Pick acertado ✔️"
+        texto = (f"✅ ACERTADO EN NUESTRO TELEGRAM 🤑\n\n{cuerpo}\n\nLo dimos antes del partido, gratis y con datos 📊\n"
+                 f"Los próximos salen aquí 👇\n{ENLACE_TG}")
+        g = {"id": gid, "fecha": ahora.strftime("%Y-%m-%dT%H:%M"), "texto": texto, "foto": v["foto"], "origen": "bot",
+             "directo": True, "resultado": "verde", "solo_en": ["threads"], "de_telegram": v.get("verde_de"),
+             "ok_marcos": True}
+        cola.append(g)
+        ids.add(gid)
+        nuevos.append(g)
+    return nuevos
 
 
 NOMBRES = [("pick-seguro-2", "Segundo pick"), ("pick-seguro-3", "Otro pick"), ("pick-seguro-4", "Otro pick"), ("pick-seguro", "Pick del día"), ("escalera", "Reto escalera"),
