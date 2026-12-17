@@ -21207,21 +21207,6 @@
  ],
  "OC TIPSTER": [
   {
-   "id": "-1002538677212/5231",
-   "fecha": "2026-11-26T19:32",
-   "texto": "Le veo bastante valor",
-   "foto": false,
-   "visto": "2026-11-26T19:42"
-  },
-  {
-   "id": "-1002538677212/5230",
-   "fecha": "2026-11-26T19:32",
-   "texto": "IN LIVE ⚠️",
-   "foto": true,
-   "visto": "2026-11-26T19:42",
-   "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5230.jpg"
-  },
-  {
    "id": "-1002538677212/5233",
    "fecha": "2026-11-26T20:38",
    "texto": "Se nos va porque lo quitaron por un central 😂",
@@ -22696,17 +22681,24 @@
    "texto": "Pues nos jode solo la roja al Ajax en el minuto 5, se le va la cabeza al delantero del ajax que le pega un codazo al jugador del getafe sin sentido… todo lo demás fue ✅",
    "foto": false,
    "visto": "2026-12-17T23:02"
+  },
+  {
+   "id": "-1002538677212/5482",
+   "fecha": "2026-12-17T23:52",
+   "texto": "ÚLTIMO DÍA‼️",
+   "foto": false,
+   "visto": "2026-12-18T00:01"
+  },
+  {
+   "id": "-1002538677212/5481",
+   "fecha": "2026-12-17T23:52",
+   "texto": "🚨¡AUMENTO YOSPORTS! \n📈Alcaraz gana Open de Australia a Cuota 10‼️\n\n• PASO 1➡️Registrate desde el enlace de abajo\n\n• PASO 2➡️ Depositas 30€, vas a Tenis, especiales, y te sale la supercuota\n\n• PASO 3➡️Apuestas 5€ a Alcaraz gana (El resto guárdalo para algun stakazo gratis del canal)\n\n🫡Se paga en DINERO REAL, nada de créditos \n\nREGISTRATE DESDE ESTE ENLACE ⤵️⤵️⤵️⤵️⤵️⤵️⤵️⤵️⤵️⤵️⤵️\nCUOTA 10➡️ https://aff.tipsterpage.com/v/16988\n\nCualquier duda➡️@octipster10",
+   "foto": true,
+   "visto": "2026-12-18T00:01",
+   "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5481.jpg"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [
-  {
-   "id": "-1001233274610/197420",
-   "fecha": "2026-12-14T17:43",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T17:50",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197420.jpg"
-  },
   {
    "id": "-1001233274610/197421",
    "fecha": "2026-12-14T17:48",
@@ -24176,6 +24168,13 @@
    "texto": "Os entra una Cuota 22 😌",
    "foto": false,
    "visto": "2026-12-17T23:17"
+  },
+  {
+   "id": "-1001233274610/197623",
+   "fecha": "2026-12-17T23:56",
+   "texto": "¡TENÉIS 10 MINUTOS PARA ENTRAR! 🚨\n\nLA GRAN INVERSIÓN + Cuota 20 por solo 5 euros 🔥\n\nhttps://store.kunfupay.com/cobrich/vBCU0Mux",
+   "foto": false,
+   "visto": "2026-12-18T00:01"
   }
  ],
  "Pick Maestro": [
