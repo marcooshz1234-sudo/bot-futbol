@@ -37009,7 +37009,7 @@
       1.5,
       1.62,
       1.44,
-      1.67
+      1.73
     ],
     "solo_en": [
       "threads"
@@ -37021,7 +37021,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T14:05"
+    "cuotas_revisadas": "2026-12-17T14:15"
   },
   {
     "id": "2026-12-17-loca-th-1520-tapados",
@@ -37105,12 +37105,12 @@
     ],
     "cuotas": [
       2.0,
-      2.2,
+      2.1,
       1.9,
-      1.91,
-      1.83,
-      2.25,
       2.0,
+      1.91,
+      2.25,
+      1.91,
       2.1
     ],
     "solo_en": [
@@ -37122,7 +37122,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T14:15"
   },
   {
     "id": "2026-12-17-loca-th-1600-x100",
