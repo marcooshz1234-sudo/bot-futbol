@@ -5791,12 +5791,12 @@
     "dia": "2026-12-16",
     "total": 31,
     "cuentas": {
-      "verde": 0,
-      "rojo": 0,
+      "verde": 1,
+      "rojo": 24,
       "pendiente": 6,
-      "sin_datos": 25,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 31
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5808,37 +5808,37 @@
       {
         "id": "2026-12-16-loca-th-0040-picks",
         "titulo": "🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-0100-x50",
         "titulo": "🤑 COMBI x63,03 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 63.03
       },
       {
         "id": "2026-12-16-loca-th-0300-tapados",
         "titulo": "🃏 LA DE LOS TAPADOS 🃏",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 22.57
       },
       {
         "id": "2026-12-16-loca-th-0400-x500",
         "titulo": "💰🚀 LA LOCURA DE x197 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-0500-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-0600-reto",
         "titulo": "💶 RETO: DE 1€ A 667€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5850,25 +5850,25 @@
       {
         "id": "2026-12-16-ganadores-champions-fem",
         "titulo": "🏆 MIÉRCOLES | CHAMPIONS FEMENINA - GANADORES ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-0920-x50",
         "titulo": "🤑💸 COMBI x63,40 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 63.4
       },
       {
         "id": "2026-12-16-loca-th-0940-tapados",
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 16.11
       },
       {
         "id": "2026-12-16-ganadores-resto",
         "titulo": "🏆 MIÉRCOLES | PARTIDOS DE HOY - GANADORES ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5880,43 +5880,43 @@
       {
         "id": "2026-12-16-loca-th-1100-x1000",
         "titulo": "🎰 LA MILLONARIA x691 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-1120-x100",
         "titulo": "🤑💸 COMBI POR 114 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-1220-x50",
         "titulo": "🎰 LA DE x23,05 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 23.05
       },
       {
         "id": "2026-12-16-pick-seguro-3",
         "titulo": "Juventus (fem.) marca",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.53
       },
       {
         "id": "2026-12-16-loca-th-1240-x100",
         "titulo": "🎰 COMBI POR 102 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-1300-x100",
         "titulo": "🤑 LA CENTENARIA x65,76 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 65.76
       },
       {
         "id": "2026-12-16-pick-claude-fiorentina-corners",
         "titulo": "La Fiorentina saca más de 2 córners",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.4
       },
       {
@@ -5928,7 +5928,7 @@
       {
         "id": "2026-12-16-loca-th-1420-x500",
         "titulo": "🤑💸 COMBI x739 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5940,37 +5940,37 @@
       {
         "id": "2026-12-16-loca-th-1500-reto",
         "titulo": "💶 RETO: DE 1€ A 1.193€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.193
       },
       {
         "id": "2026-12-16-loca-th-1540-x100",
         "titulo": "🎰 COMBI POR 89,17 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 89.17
       },
       {
         "id": "2026-12-16-loca-th-1620-x50",
         "titulo": "💰🚀 COMBI x38,97 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 38.97
       },
       {
         "id": "2026-12-16-loca-th-1700-x500",
         "titulo": "🤑 COMBI x474 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-1720-x1000",
         "titulo": "🧨 COMBI x990 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-16-loca-th-1740-x100",
         "titulo": "💰🚀 LA CENTENARIA x84,89 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 84.89
       },
       {
@@ -5982,15 +5982,15 @@
       {
         "id": "2026-12-16-loca-th-1800-x50",
         "titulo": "🎰 LA DE x85,75 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 85.75
       }
     ],
     "picks": {
-      "verde": 0,
-      "rojo": 0,
+      "verde": 37,
+      "rojo": 31,
       "total": 70
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n❔ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · faltan datos\n❔ 🤑 COMBI x63,03 🤑 · 63,03 · faltan datos\n❔ 🃏 LA DE LOS TAPADOS 🃏 · 22,57 · faltan datos\n❔ 💰🚀 LA LOCURA DE x197 💰🚀 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 💶 RETO: DE 1€ A 667€ 💶 · faltan datos\n⏳ 💰🚀 COMBI POR 93,38 💰🚀 · 93,38 · pendiente\n❔ 🏆 MIÉRCOLES | CHAMPIONS FEMENINA - GANADORES ⚽ · faltan datos\n❔ 🤑💸 COMBI x63,40 🤑💸 · 63,40 · faltan datos\n❔ 🫣 LA DE LOS TAPADOS 🫣 · 16,11 · faltan datos\n❔ 🏆 MIÉRCOLES | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n❔ 🎰 LA MILLONARIA x691 🎰 · faltan datos\n❔ 🤑💸 COMBI POR 114 🤑💸 · faltan datos\n❔ 🎰 LA DE x23,05 🎰 · 23,05 · faltan datos\n❔ Juventus (fem.) marca · 1,53 · faltan datos\n❔ 🎰 COMBI POR 102 🎰 · faltan datos\n❔ 🤑 LA CENTENARIA x65,76 🤑 · 65,76 · faltan datos\n❔ La Fiorentina saca más de 2 córners · 1,40 · faltan datos\n⏳ OH Leuven (fem.) hace más de 1,5 córners · 1,62 · pendiente\n❔ 🤑💸 COMBI x739 🤑💸 · faltan datos\n⏳ Osasuna gana alguna de las dos partes · 1,40 · pendiente\n❔ 💶 RETO: DE 1€ A 1.193€ 💶 · 1,19 · faltan datos\n❔ 🎰 COMBI POR 89,17 🎰 · 89,17 · faltan datos\n❔ 💰🚀 COMBI x38,97 💰🚀 · 38,97 · faltan datos\n❔ 🤑 COMBI x474 🤑 · faltan datos\n❔ 🧨 COMBI x990 🧨 · faltan datos\n❔ 💰🚀 LA CENTENARIA x84,89 💰🚀 · 84,89 · faltan datos\n⏳ Lusitânia Lourosa o empate · 1,80 · pendiente\n❔ 🎰 LA DE x85,75 🎰 · 85,75 · faltan datos\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 31 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 1 DE 25 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n❌ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽\n❌ 🤑 COMBI x63,03 🤑 · 63,03\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 22,57\n❌ 💰🚀 LA LOCURA DE x197 💰🚀\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💶 RETO: DE 1€ A 667€ 💶\n⏳ 💰🚀 COMBI POR 93,38 💰🚀 · 93,38 · pendiente\n❌ 🏆 MIÉRCOLES | CHAMPIONS FEMENINA - GANADORES ⚽\n❌ 🤑💸 COMBI x63,40 🤑💸 · 63,40\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 16,11\n❌ 🏆 MIÉRCOLES | PARTIDOS DE HOY - GANADORES ⚽\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n❌ 🎰 LA MILLONARIA x691 🎰\n❌ 🤑💸 COMBI POR 114 🤑💸\n❌ 🎰 LA DE x23,05 🎰 · 23,05\n❌ Juventus (fem.) marca · 1,53\n❌ 🎰 COMBI POR 102 🎰\n❌ 🤑 LA CENTENARIA x65,76 🤑 · 65,76\n✅ La Fiorentina saca más de 2 córners · 1,40\n⏳ OH Leuven (fem.) hace más de 1,5 córners · 1,62 · pendiente\n❌ 🤑💸 COMBI x739 🤑💸\n⏳ Osasuna gana alguna de las dos partes · 1,40 · pendiente\n❌ 💶 RETO: DE 1€ A 1.193€ 💶 · 1,19\n❌ 🎰 COMBI POR 89,17 🎰 · 89,17\n❌ 💰🚀 COMBI x38,97 💰🚀 · 38,97\n❌ 🤑 COMBI x474 🤑\n❌ 🧨 COMBI x990 🧨\n❌ 💰🚀 LA CENTENARIA x84,89 💰🚀 · 84,89\n⏳ Lusitânia Lourosa o empate · 1,80 · pendiente\n❌ 🎰 LA DE x85,75 🎰 · 85,75\n\n✅ 1 acertadas · ❌ 24 falladas · ⏳ 6 sin resolver"
   }
 }

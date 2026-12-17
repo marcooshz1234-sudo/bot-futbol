@@ -37723,7 +37723,7 @@
     ],
     "cuotas": [
       1.44,
-      1.62,
+      1.73,
       1.67,
       1.5,
       1.4,
@@ -37743,7 +37743,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T02:30"
   },
   {
     "id": "2026-12-17-loca-th-0500-x50",

@@ -10672,5 +10672,44 @@
     "nota": "Marcos 23:46: «ahora sí» (resumen comprobado con StatsHub)",
     "caducada": "publicado a mano por Claude (Telegram Web) 17/12 01:51: el bot no podía guardar",
     "enviado": "2026-12-17T01:51"
+  },
+  {
+    "id": "2026-12-17-rojo-auto-2026-12-16-pick-seguro-3",
+    "fecha": "2026-12-17T02:30",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Juventus (fem.) marca (Paris Saint Germain (fem.) – Juventus (fem.) 1–0)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-16-pick-seguro-3",
+    "requiere_ok": true,
+    "sin_instagram": true
+  },
+  {
+    "id": "2026-12-17-verde-auto-026-12-16-pick-claude-fiorentina-corners",
+    "fecha": "2026-12-17T02:30",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ La Fiorentina saca más de 2 córners\n\n📈 Cuota @1,40\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-17-verde-auto-026-12-16-pick-claude-fiorentina-corners.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-16-pick-claude-fiorentina-corners",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-16-balance-auto",
+    "fecha": "2026-12-17T02:31",
+    "texto": "📊 RESUMEN DEL MIÉRCOLES 🍀\n\n✅ 1 de 3 picks en verde\n\n😤 Se nos escaparon:\n🔸 Más de 2,5 goles en Crystal Palace–Sunderland @1,85\nAcabó Crystal Palace 1-0 Sunderland.\n🔸 Juventus (fem.) marca @1,53\nAcabó Paris Saint Germain W 1-0 Juventus W.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-16-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
