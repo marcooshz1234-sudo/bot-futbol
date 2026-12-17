@@ -138,16 +138,6 @@
     "2026-11-18-balance-auto": "📊 RESUMEN DEL MIÉRCOLES 🍀\n\n✅ 4 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Combi de 2 (se cayó por: Häcken (fem.) marca) · Häcken (fem.) 0–2 Manchester City (fem.)\n🔸 Gol en la 1ª mitad + más de 2 goles · Juventus (fem.) 2–0 OH Leuven (fem.)\n\n🔔 Mañana más. Activad las notificaciones 👀"
   },
   "avisados": [
-    "2026-12-12-pick-tip-2",
-    "2026-12-12-pick-tip-3",
-    "2026-12-12-pick-tip-4",
-    "2026-11-26-pick-tip-4",
-    "2026-12-05-rojo-auto-2026-12-05-pick-seguro-6",
-    "2026-11-26-rojo-auto-2026-11-26-pick-seguro-5",
-    "2026-12-12-combi-partido-1575256",
-    "2026-12-12-combi-partido-1575250",
-    "2026-12-12-loca-th-1520-lista-corners",
-    "2026-12-12-pick-claude-frankfurt",
     "2026-11-26-rojo-auto-2026-11-26-pick-seguro-3",
     "2026-12-12-loca-th-1540-ganaambos",
     "2026-12-12-loca-th-1600-escudos",
@@ -337,7 +327,17 @@
     "2026-12-05-rojo-auto-2026-12-05-pick-seguro-3",
     "2026-12-05-rojo-auto-2026-12-05-pick-seguro",
     "2026-12-17-loca-th-1620-tapados",
-    "2026-12-05-pick-tip-3"
+    "2026-12-05-pick-tip-3",
+    "2026-12-12-pick-tip-1",
+    "2026-12-18-pick-claude-lecce-corners",
+    "2026-12-19-escalera-r1",
+    "2026-12-19-pick-claude-mainz-btts",
+    "2026-12-19-pick-claude-espanyol-marca",
+    "2026-12-19-pick-claude-rsociedad-marca",
+    "2026-12-20-escalera-r1",
+    "2026-12-20-pick-claude-cagliari-marca",
+    "2026-12-20-pick-claude-elche-marca",
+    "2026-12-20-pick-claude-depor-marca"
   ],
   "partidos_fuera": [
     1575537
@@ -499,7 +499,16 @@
     "77d873384a": "2026-12-16-pick-tip-2",
     "1a1cdfe2f2": "2026-12-16-pick-tip-3",
     "2def29e96b": "2026-12-17-rojo-auto-2026-12-16-pick-seguro-3",
-    "d28872b7db": "2026-12-17-escalera"
+    "d28872b7db": "2026-12-17-escalera",
+    "4785e61367": "2026-12-18-pick-claude-lecce-corners",
+    "ca3cafa090": "2026-12-19-escalera-r1",
+    "0685003276": "2026-12-19-pick-claude-mainz-btts",
+    "fccacca1ba": "2026-12-19-pick-claude-espanyol-marca",
+    "3d0a92a414": "2026-12-19-pick-claude-rsociedad-marca",
+    "4afd810203": "2026-12-20-escalera-r1",
+    "30014a2783": "2026-12-20-pick-claude-cagliari-marca",
+    "14c7e56441": "2026-12-20-pick-claude-elche-marca",
+    "d7d053dd4b": "2026-12-20-pick-claude-depor-marca"
   },
   "aprobados": {
     "2026-11-10-verde-auto-2026-11-10-escalera": "2026-11-10T22:17",
