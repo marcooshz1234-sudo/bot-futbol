@@ -5779,96 +5779,96 @@
     "dia": "2026-12-17",
     "total": 40,
     "cuentas": {
-      "verde": 2,
+      "verde": 1,
       "rojo": 0,
-      "pendiente": 38,
-      "sin_datos": 0,
+      "pendiente": 5,
+      "sin_datos": 34,
       "no_jugo": 0,
-      "sin_resolver": 38
+      "sin_resolver": 39
     },
     "combis": [
       {
         "id": "2026-12-17-loca-th-0300-x100",
         "titulo": "🧨 COMBI POR 56,48 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 56.48
       },
       {
         "id": "2026-12-17-loca-th-0400-picks",
         "titulo": "🔥 PICKS DE COMBILOCAS | JUEVES ⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-0500-x50",
         "titulo": "🤑💸 COMBI x53,01 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 53.01
       },
       {
         "id": "2026-12-17-loca-th-0700-tapados",
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 12.46
       },
       {
         "id": "2026-12-17-loca-th-0800-x500",
         "titulo": "🎰 LA LOCURA DE x147 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-ganadores-conference",
         "titulo": "🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-0920-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-0940-empates",
         "titulo": "😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 55.12
       },
       {
         "id": "2026-12-17-loca-th-1000-reto",
         "titulo": "💶 RETO: DE 1€ A 120€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1120-x100",
         "titulo": "🎰 LA CENTENARIA x64,61 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 64.61
       },
       {
         "id": "2026-12-17-escalera",
         "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1140-x100",
         "titulo": "🎰 LA CENTENARIA x63,30 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 63.3
       },
       {
         "id": "2026-12-17-loca-th-1200-x50",
         "titulo": "🤑 COMBI x29,27 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 29.27
       },
       {
         "id": "2026-12-17-loca-th-1300-x500",
         "titulo": "🤑 LA LOCURA DE x115 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5880,7 +5880,7 @@
       {
         "id": "2026-12-17-combi-tres",
         "titulo": "Vamos con la combi del jueves familia 🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5892,13 +5892,13 @@
       {
         "id": "2026-12-17-loca-th-1420-x100",
         "titulo": "🤑 LA CENTENARIA x139 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1440-x50",
         "titulo": "🤑💸 LA DE x41,13 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 41.13
       },
       {
@@ -5910,49 +5910,49 @@
       {
         "id": "2026-12-17-loca-th-1500-x50",
         "titulo": "💰🚀 COMBI x44,07 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 44.07
       },
       {
         "id": "2026-12-17-loca-th-1520-tapados",
         "titulo": "🃏 LA DE LOS TAPADOS 🃏",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 34.27
       },
       {
         "id": "2026-12-17-combi-claude-madrid-ajax",
         "titulo": "Combi para la noche del jueves 🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1540-x500",
         "titulo": "🤑 LA LOCURA DE x196 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1600-x100",
         "titulo": "🤑 COMBI POR 93,42 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 93.42
       },
       {
         "id": "2026-12-17-loca-th-1640-x500",
         "titulo": "🤑💸 COMBI x84,01 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 84.01
       },
       {
         "id": "2026-12-17-loca-th-1700-x50",
         "titulo": "🤑 LA DE x76,37 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 76.37
       },
       {
         "id": "2026-12-17-loca-th-1720-tapados",
         "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 15.58
       },
       {
@@ -5964,55 +5964,55 @@
       {
         "id": "2026-12-17-loca-th-1800-empates",
         "titulo": "🤝 LA COMBI DE LOS EMPATES 🤝",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 55.12
       },
       {
         "id": "2026-12-17-loca-th-1820-reto",
         "titulo": "💶 RETO: DE 1€ A 192€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1840-escudos",
         "titulo": "💥 COMBI FC MIDTJYLLAND – HNK HAJDUK SPLIT 💥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 8.53
       },
       {
         "id": "2026-12-17-pick-claude-athletic-corners",
         "titulo": "Otro de Copa del Rey 🏆",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.5
       },
       {
         "id": "2026-12-17-combi-partido-1636481",
         "titulo": "Combi de 3 picks",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-17-loca-th-1920-x100",
         "titulo": "🎰 COMBI POR 87,09 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 87.09
       },
       {
         "id": "2026-12-17-pick-claude-craiova-gol1t",
         "titulo": "Pick para la noche de Conference ⚽",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": 1.4
       },
       {
         "id": "2026-12-17-loca-th-1940-x100",
         "titulo": "🧨 COMBI POR 60,34 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 60.34
       },
       {
         "id": "2026-12-17-combi-partido-1636380",
         "titulo": "Combi de 4 picks",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -6029,10 +6029,10 @@
       }
     ],
     "picks": {
-      "verde": 24,
+      "verde": 2,
       "rojo": 0,
       "total": 89
     },
-    "texto": "📊 BALANCE DEL JUEVES: 2 DE 2 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · pendiente\n⏳ 🤑💸 COMBI x53,01 🤑💸 · 53,01 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,46 · pendiente\n⏳ 🎰 LA LOCURA DE x147 🎰 · pendiente\n⏳ 🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 55,12 · pendiente\n⏳ 💶 RETO: DE 1€ A 120€ 💶 · pendiente\n⏳ 🎰 LA CENTENARIA x64,61 🎰 · 64,61 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🎰 LA CENTENARIA x63,30 🎰 · 63,30 · pendiente\n⏳ 🤑 COMBI x29,27 🤑 · 29,27 · pendiente\n⏳ 🤑 LA LOCURA DE x115 🤑 · pendiente\n⏳ Más de 2,5 goles en CSKA Sofia–FC Thun · 1,53 · pendiente\n⏳ Vamos con la combi del jueves familia 🔥 · pendiente\n⏳ 💰🚀 COMBI x278 💰🚀 · pendiente\n⏳ 🤑 LA CENTENARIA x139 🤑 · pendiente\n⏳ 🤑💸 LA DE x41,13 🤑💸 · 41,13 · pendiente\n⏳ Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë · 1,67 · pendiente\n⏳ 💰🚀 COMBI x44,07 💰🚀 · 44,07 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 34,27 · pendiente\n⏳ Combi para la noche del jueves 🔥 · pendiente\n⏳ 🤑 LA LOCURA DE x196 🤑 · pendiente\n⏳ 🤑 COMBI POR 93,42 🤑 · 93,42 · pendiente\n⏳ 🤑💸 COMBI x84,01 🤑💸 · 84,01 · pendiente\n⏳ 🤑 LA DE x76,37 🤑 · 76,37 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 15,58 · pendiente\n✅ Pick de Copa del Rey 🏆 · 1,44\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 55,12 · pendiente\n⏳ 💶 RETO: DE 1€ A 192€ 💶 · pendiente\n⏳ 💥 COMBI FC MIDTJYLLAND – HNK HAJDUK SPLIT 💥 · 8,53 · pendiente\n⏳ Otro de Copa del Rey 🏆 · 1,50 · pendiente\n⏳ Combi de 3 picks · pendiente\n⏳ 🎰 COMBI POR 87,09 🎰 · 87,09 · pendiente\n✅ Pick para la noche de Conference ⚽ · 1,40\n⏳ 🧨 COMBI POR 60,34 🧨 · 60,34 · pendiente\n⏳ Combi de 4 picks · pendiente\n⏳ 💰🚀 LA CENTENARIA x64,35 💰🚀 · 64,35 · pendiente\n⏳ 💰🚀 COMBI x42,30 💰🚀 · 42,30 · pendiente\n\n✅ 2 acertadas · ❌ 0 falladas · ⏳ 38 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 1 DE 1 EN VERDE 📊\n\n❔ 🧨 COMBI POR 56,48 🧨 · 56,48 · faltan datos\n❔ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · faltan datos\n❔ 🤑💸 COMBI x53,01 🤑💸 · 53,01 · faltan datos\n❔ 🫣 LA DE LOS TAPADOS 🫣 · 12,46 · faltan datos\n❔ 🎰 LA LOCURA DE x147 🎰 · faltan datos\n❔ 🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽ · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 55,12 · faltan datos\n❔ 💶 RETO: DE 1€ A 120€ 💶 · faltan datos\n❔ 🎰 LA CENTENARIA x64,61 🎰 · 64,61 · faltan datos\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❔ 🎰 LA CENTENARIA x63,30 🎰 · 63,30 · faltan datos\n❔ 🤑 COMBI x29,27 🤑 · 29,27 · faltan datos\n❔ 🤑 LA LOCURA DE x115 🤑 · faltan datos\n⏳ Más de 2,5 goles en CSKA Sofia–FC Thun · 1,53 · pendiente\n❔ Vamos con la combi del jueves familia 🔥 · faltan datos\n⏳ 💰🚀 COMBI x278 💰🚀 · pendiente\n❔ 🤑 LA CENTENARIA x139 🤑 · faltan datos\n❔ 🤑💸 LA DE x41,13 🤑💸 · 41,13 · faltan datos\n⏳ Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë · 1,67 · pendiente\n❔ 💰🚀 COMBI x44,07 💰🚀 · 44,07 · faltan datos\n❔ 🃏 LA DE LOS TAPADOS 🃏 · 34,27 · faltan datos\n❔ Combi para la noche del jueves 🔥 · faltan datos\n❔ 🤑 LA LOCURA DE x196 🤑 · faltan datos\n❔ 🤑 COMBI POR 93,42 🤑 · 93,42 · faltan datos\n❔ 🤑💸 COMBI x84,01 🤑💸 · 84,01 · faltan datos\n❔ 🤑 LA DE x76,37 🤑 · 76,37 · faltan datos\n❔ 🕵️ LA DE LOS TAPADOS 🕵️ · 15,58 · faltan datos\n✅ Pick de Copa del Rey 🏆 · 1,44\n❔ 🤝 LA COMBI DE LOS EMPATES 🤝 · 55,12 · faltan datos\n❔ 💶 RETO: DE 1€ A 192€ 💶 · faltan datos\n❔ 💥 COMBI FC MIDTJYLLAND – HNK HAJDUK SPLIT 💥 · 8,53 · faltan datos\n❔ Otro de Copa del Rey 🏆 · 1,50 · faltan datos\n❔ Combi de 3 picks · faltan datos\n❔ 🎰 COMBI POR 87,09 🎰 · 87,09 · faltan datos\n❔ Pick para la noche de Conference ⚽ · 1,40 · faltan datos\n❔ 🧨 COMBI POR 60,34 🧨 · 60,34 · faltan datos\n❔ Combi de 4 picks · faltan datos\n⏳ 💰🚀 LA CENTENARIA x64,35 💰🚀 · 64,35 · pendiente\n⏳ 💰🚀 COMBI x42,30 💰🚀 · 42,30 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 39 sin resolver"
   }
 }
