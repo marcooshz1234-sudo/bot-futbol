@@ -5777,14 +5777,14 @@
   },
   "2026-12-17": {
     "dia": "2026-12-17",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5792,13 +5792,19 @@
         "titulo": "🧨 COMBI POR 56,48 🧨",
         "estado": "pendiente",
         "cuota": 56.48
+      },
+      {
+        "id": "2026-12-17-loca-th-0400-picks",
+        "titulo": "🔥 PICKS DE COMBILOCAS | JUEVES ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 7
+      "total": 17
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 COMBI POR 56,48 🧨 · 56,48 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | JUEVES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
