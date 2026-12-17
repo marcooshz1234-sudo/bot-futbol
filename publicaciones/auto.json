@@ -36504,9 +36504,9 @@
       "1636463|Match Winner|Draw"
     ],
     "cuotas": [
-      4.2,
-      3.5,
-      3.75
+      4.0,
+      3.6,
+      3.7
     ],
     "solo_en": [
       "threads"
@@ -36517,7 +36517,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T08:15"
   },
   {
     "id": "2026-12-17-loca-th-1000-reto",
