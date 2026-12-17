@@ -38903,10 +38903,10 @@
       "1550243|Home Corners Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.57,
+      1.53,
       2.5,
       2.75,
-      3.4,
+      3.0,
       1.67,
       1.62
     ],
@@ -38919,7 +38919,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T00:08"
   },
   {
     "id": "2026-12-18-loca-th-0400-x50",
