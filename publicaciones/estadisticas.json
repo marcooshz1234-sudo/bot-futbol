@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-17 23:53",
+ "actualizado": "2026-12-18 00:04",
  "redes": {
   "instagram": {
    "seguidores": 64,
-   "hoy": 1,
+   "hoy": 0,
    "serie": [
-    60,
     60,
     61,
     61,
     62,
     63,
+    64,
     64
    ]
   },
   "threads": {
    "seguidores": 4539,
-   "hoy": 8,
+   "hoy": 0,
    "serie": [
-    4478,
     4481,
     4487,
     4500,
     4532,
     4531,
+    4539,
     4539
    ]
   },
@@ -42,29 +42,29 @@
   },
   "telegram": {
    "seguidores": 576,
-   "hoy": -1,
+   "hoy": 0,
    "serie": [
-    566,
     570,
     570,
     572,
     573,
     577,
+    576,
     576
    ]
   }
  },
  "total": 5180,
- "total_hoy": 8,
- "likes_hoy": 1,
+ "total_hoy": 0,
+ "likes_hoy": 0,
  "proximo": {
   "hora": "10:30",
   "dia": "2026-12-18",
   "titulo": "Vamos con el pick de hoy familia"
  },
  "ayer": {
-  "aciertos": 2,
-  "total": 3
+  "aciertos": 1,
+  "total": 2
  },
  "escalera": {
   "dia": 2,
@@ -401,6 +401,12 @@
    "telegram": 577
   },
   "2026-12-17": {
+   "instagram": 64,
+   "threads": 4539,
+   "facebook": 1,
+   "telegram": 576
+  },
+  "2026-12-18": {
    "instagram": 64,
    "threads": 4539,
    "facebook": 1,

@@ -38889,5 +38889,94 @@
     "solo_redes": true,
     "cuota_total": 10.24,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-18-loca-th-0030-x100",
+    "fecha": "2026-12-18T00:30",
+    "texto": "🤑 COMBI POR 57,22 🤑\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio marca 2+\n✅ Gustav Isaksen marca\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Werder Bremen marca 2+\n✅ Werder Bremen gana una parte\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lautaro Martinez: 4+ tiros\n✅ Lecce +2,5 córners\n\n💰 CUOTA 57,22 aprox. · 10€ → 572€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550241|Total - Away|Over 1.5",
+      "1550241|Anytime Goal Scorer|Gustav Isaksen",
+      "1575257|Total - Away|Over 1.5",
+      "1575257|To Win Either Half|Away",
+      "1550243|Away Player Shots|Lautaro Martinez - 4",
+      "1550243|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.57,
+      2.5,
+      2.75,
+      3.4,
+      1.67,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 57.22,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-0400-x50",
+    "fecha": "2026-12-18T04:00",
+    "texto": "💰🚀 COMBI x31,26 💰🚀\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ Lazio gana una parte\n➡️ Lazio marca en las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ludovit Reis: 2+ tiros\n➡️ Werder Bremen o empate\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ Lautaro Martinez: 4+ tiros\n\n💰 CUOTA 31,26 aprox. · 10€ → 313€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550241|To Win Either Half|Away",
+      "1550241|To Score In Both Halves By Teams|Away",
+      "1575257|Away Player Shots|Ludovit Reis - 2",
+      "1575257|Double Chance|Draw/Away",
+      "1550243|Away Player Shots|Lautaro Martinez - 4"
+    ],
+    "cuotas": [
+      1.53,
+      2.25,
+      2.0,
+      3.25,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 31.26,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1300-x100",
+    "fecha": "2026-12-18T13:00",
+    "texto": "🤑💸 LA CENTENARIA x51,39 🤑💸\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio marca en las dos partes\n✅ Gustav Isaksen marca\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Niclas Fullkrug: 4+ tiros\n✅ Niclas Fullkrug marca\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lecce +2,5 córners\n\n💰 CUOTA 51,39 aprox. · 10€ → 514€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550241|To Score In Both Halves By Teams|Away",
+      "1550241|Anytime Goal Scorer|Gustav Isaksen",
+      "1575257|Away Player Shots|Niclas Fullkrug - 4",
+      "1575257|Anytime Goal Scorer|Niclas Fullkrug",
+      "1550243|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      2.25,
+      2.5,
+      2.5,
+      2.88,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 51.39,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
