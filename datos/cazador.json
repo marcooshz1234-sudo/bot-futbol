@@ -95,7 +95,7 @@
    "justa": 2.06,
    "ev": 0.022,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "FC Nordsjaelland",
@@ -106,6 +106,17 @@
    "justa": 1.59,
    "ev": -0.01,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Twente",
+   "visitante": "Kairat Almaty",
+   "inicio": "2026-12-17T21:00",
+   "texto": "Ambos marcan en Twente–Kairat Almaty",
+   "cuota": 2.0,
+   "justa": 2.03,
+   "ev": -0.016,
+   "fuente": "las otras casas",
    "edad_h": 0.0
   },
   {
@@ -117,11 +128,11 @@
    "justa": 1.7,
    "ev": -0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-17T10:02",
+  "hora": "2026-12-17T10:22",
   "revisadas": 0,
   "mejor": null
  },
