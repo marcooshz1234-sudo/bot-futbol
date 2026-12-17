@@ -37740,7 +37740,7 @@
     ],
     "cuotas": [
       1.44,
-      1.73,
+      1.67,
       1.67,
       1.4,
       1.4,
@@ -37761,7 +37761,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T19:12"
+    "cuotas_revisadas": "2026-12-17T20:13"
   },
   {
     "id": "2026-12-18-pick-seguro",
@@ -38914,7 +38914,7 @@
       "1550243|Anytime Goal Scorer|Petar Sucic"
     ],
     "cuotas": [
-      1.57,
+      1.53,
       1.57,
       1.67,
       2.88,
@@ -38930,7 +38930,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-17T20:13"
   },
   {
     "id": "2026-12-18-loca-th-noche-2130-x50",
