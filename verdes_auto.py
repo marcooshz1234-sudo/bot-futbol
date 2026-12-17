@@ -50,6 +50,10 @@ def main():
     hechos = set(leer(ESTADO, []) or [])
     cola = leer(COLA, []) or []
     ids_cola = {p["id"] for p in cola}
+    # 17/12 (Marcos: «acaba de salir otra vez el para dentro, es la tercera ya»): el id del verde lleva la fecha de HOY;
+    # pasada la medianoche el verde de la Fiorentina del 16 tenía otro id y volvió a salir. Un pick, un verde: si ya hay
+    # un verde de ese pick en la cola (de cualquier día), no se hace otro
+    verde_ya = {p.get("verde_de") for p in cola if p.get("verde_de")}
     ahora = datetime.now(MADRID)
     originales = {p["id"]: p for p in (leer(RAIZ / "publicaciones" / "auto.json", []) or []) + cola
                   + (leer(RAIZ / "publicaciones" / "asistente.json", []) or [])}
@@ -147,7 +151,7 @@ def main():
         from plantillas import cierre_a_veces   # 12/11 (Marcos): la frase final, solo a veces
         texto = cierre_a_veces(texto + "\n\n" + frases[sum(map(ord, p["id"])) % len(frases)], p["id"])
         pid = f"{ahora:%Y-%m-%d}-verde-auto-{p['id'][-40:]}"
-        if pid in ids_cola:
+        if pid in ids_cola or p["id"] in verde_ya:
             hechos.add(p["id"])
             continue
         # 12/11 (Marcos: «los acertados que los suba de una ni pregunte, pero tiene que estar seguro; si no, que me lo
