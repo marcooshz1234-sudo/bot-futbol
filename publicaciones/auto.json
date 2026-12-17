@@ -37504,7 +37504,7 @@
       1.44,
       1.73,
       1.67,
-      1.44,
+      1.33,
       1.4,
       1.62,
       1.62,
@@ -37521,7 +37521,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T17:33"
+    "cuotas_revisadas": "2026-12-17T18:30"
   },
   {
     "id": "2026-12-17-combi-partido-1636481",
@@ -37567,7 +37567,7 @@
       "1636463|Home Corners Over/Under|Over 3.5"
     ],
     "cuotas": [
-      1.91,
+      2.1,
       2.5,
       2.1,
       2.5,
@@ -37584,7 +37584,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-17T17:55"
+    "cuotas_revisadas": "2026-12-17T18:30"
   },
   {
     "id": "2026-12-17-loca-th-1940-x100",
@@ -37636,9 +37636,9 @@
       1.82,
       1.73,
       1.8,
-      1.9,
+      1.85,
       1.8,
-      1.73
+      1.62
     ],
     "solo_en": [
       "threads"
@@ -37649,7 +37649,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-17T18:30"
   },
   {
     "id": "2026-12-17-combi-partido-1636398",
