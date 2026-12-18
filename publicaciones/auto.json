@@ -39551,5 +39551,36 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1830-x500",
+    "fecha": "2026-12-18T18:30",
+    "texto": "💰🚀 COMBI x187 💰🚀\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Ludovit Reis: 2+ tiros\n✅ Niclas Fullkrug marca\n✅ Werder Bremen marca 2+\n\n🇮🇹 LECCE – INTER · 20:45\n✅ +9,5 córners\n✅ Lecce o empate\n✅ Petar Sucic marca\n\n💰 CUOTA 187 aprox. · 10€ → 1.870€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575257|Away Player Shots|Ludovit Reis - 2",
+      "1575257|Anytime Goal Scorer|Niclas Fullkrug",
+      "1575257|Total - Away|Over 1.5",
+      "1550243|Corners Over Under|Over 9.5",
+      "1550243|Double Chance|Home/Draw",
+      "1550243|Anytime Goal Scorer|Petar Sucic"
+    ],
+    "cuotas": [
+      2.0,
+      2.75,
+      2.75,
+      1.83,
+      3.5,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 187.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
