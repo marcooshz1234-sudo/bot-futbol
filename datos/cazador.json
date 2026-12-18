@@ -95,7 +95,7 @@
    "justa": 2.16,
    "ev": 0.02,
    "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 7.2
   },
   {
    "local": "Alcione",
@@ -106,7 +106,7 @@
    "justa": 1.64,
    "ev": 0.019,
    "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 7.2
   },
   {
    "local": "Bayonne",
@@ -129,10 +129,21 @@
    "ev": 0.009,
    "fuente": "las otras casas",
    "edad_h": 0.0
+  },
+  {
+   "local": "Lecce",
+   "visitante": "Inter",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Ambos marcan en Lecce–Inter",
+   "cuota": 1.95,
+   "justa": 1.96,
+   "ev": -0.007,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-18T19:07",
+  "hora": "2026-12-18T19:34",
   "revisadas": 0,
   "mejor": null
  },
