@@ -1,10 +1,10 @@
 # Racing Colombes 92 – Le Havre
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España) · Stade Alphonse Le Gallo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 20:08_
+_Actualizadas: 18/12 05:31_
 
 - **1X2:** 1 **4.10**  ·  X **3.40**  ·  2 **1.73**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.20**
@@ -45,7 +45,7 @@ _Actualizadas: 17/12 20:08_
 - **Win Both Halves:** 1 **17.00**  ·  2 **5.00**
 - **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.50**  ·  Home/No **9.00**  ·  Draw/No **13.00**  ·  Away/No **3.40**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.85**  ·  Menos de 4 **1.95**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.25**  ·  Menos de 4 **2.30**
 
 ## Estadísticas de equipo
 | | Racing Colombes 92 (total) | Racing Colombes 92 en casa | Le Havre (total) | Le Havre fuera |

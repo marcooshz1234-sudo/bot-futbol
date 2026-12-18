@@ -1,10 +1,10 @@
 # Bayonne – Angers
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Didier-Deschamps
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 20:08_
+_Actualizadas: 18/12 05:30_
 
 - **1X2:** 1 **5.25**  ·  X **3.75**  ·  2 **1.53**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.22**  ·  X2 **1.14**
@@ -12,9 +12,10 @@ _Actualizadas: 17/12 20:08_
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
-    - 2,5: más **1.95** · menos **1.85**
-    - 3,5: más **3.40** · menos **1.30**
+    - 2,5: más **1.90** · menos **1.90**
+    - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
@@ -30,7 +31,7 @@ _Actualizadas: 17/12 20:08_
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
-- **1X2 descanso:** 1 **6.00**  ·  X **2.30**  ·  2 **2.05**
+- **1X2 descanso:** 1 **6.00**  ·  X **2.30**  ·  2 **2.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.10** · menos **1.67**
@@ -39,10 +40,10 @@ _Actualizadas: 17/12 20:08_
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **3.25**  ·  2 **1.33**
-- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **2.62**
 - **Win Both Halves:** 1 **26.00**  ·  2 **4.00**
 - **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.75**  ·  Home/No **10.00**  ·  Draw/No **10.00**  ·  Away/No **2.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.30**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.25**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 
 ## Estadísticas de equipo

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17 23:04",
+ "generado": "2026-12-18 05:38",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -168,17 +168,17 @@
        "opcion": "Yes",
        "tipo": "goles",
        "texto": "Ambos marcan en Academica–AVS",
-       "cuota": 1.8,
+       "cuota": 1.73,
        "frecuencia": 0.65,
-       "ventaja": 0.094,
+       "ventaja": 0.072,
        "detalle": "Academica 6/10 · AVS 7/10",
-       "valor_mercado": 0.053,
-       "movimiento": 0.04,
+       "valor_mercado": 0.012,
+       "movimiento": 0.0,
        "cuota_inicial": 1.73,
-       "prob_aprendida": 0.575
+       "prob_aprendida": 0.592
       }
      ],
-     "cuota": 6.32
+     "cuota": 6.07
     }
    },
    "combis_partido": []
@@ -200,8 +200,8 @@
      "frecuencia": 0.8,
      "ventaja": 0.201,
      "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
-     "valor_mercado": 0.0,
-     "prob_aprendida": 0.68
+     "valor_mercado": 0.037,
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1575258,
@@ -219,6 +219,8 @@
      "ventaja": 0.222,
      "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
      "valor_mercado": 0.03,
+     "arbitro": "Robert Schroder",
+     "arbitro_tarjetas": null,
      "posiciones": [
       5,
       1,
@@ -325,8 +327,8 @@
      "frecuencia": 0.8,
      "ventaja": 0.201,
      "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
-     "valor_mercado": 0.0,
-     "prob_aprendida": 0.68
+     "valor_mercado": 0.037,
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1575258,
@@ -344,6 +346,8 @@
      "ventaja": 0.222,
      "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
      "valor_mercado": 0.03,
+     "arbitro": "Robert Schroder",
+     "arbitro_tarjetas": null,
      "posiciones": [
       5,
       1,
@@ -454,8 +458,8 @@
        "frecuencia": 0.8,
        "ventaja": 0.201,
        "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
-       "valor_mercado": 0.0,
-       "prob_aprendida": 0.68
+       "valor_mercado": 0.037,
+       "prob_aprendida": 0.666
       },
       {
        "partido_id": 1575258,
@@ -473,6 +477,8 @@
        "ventaja": 0.222,
        "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
        "valor_mercado": 0.03,
+       "arbitro": "Robert Schroder",
+       "arbitro_tarjetas": null,
        "posiciones": [
         5,
         1,
@@ -571,30 +577,6 @@
     "tema": {
      "picks": [
       {
-       "partido_id": 1563339,
-       "fecha": "2026-12-19T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Middlesbrough",
-       "visitante": "Portsmouth",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Portsmouth hace más de 3,5 córners",
-       "cuota": 1.91,
-       "frecuencia": 0.75,
-       "ventaja": 0.226,
-       "detalle": "Middlesbrough (en contra) 6/10 · Portsmouth 9/10",
-       "valor_mercado": 0.061,
-       "posiciones": [
-        1,
-        14,
-        24
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.547
-      },
-      {
        "partido_id": 1563336,
        "fecha": "2026-12-19T13:30",
        "competicion": "Championship",
@@ -612,6 +594,8 @@
        "valor_mercado": -0.024,
        "movimiento": -0.084,
        "cuota_inicial": 2.62,
+       "arbitro": "Bobby Madley",
+       "arbitro_tarjetas": 7.0,
        "posiciones": [
         20,
         16,
@@ -619,9 +603,33 @@
        ],
        "contexto": "mejor_igualado_abajo",
        "prob_aprendida": 0.502
+      },
+      {
+       "partido_id": 1563343,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Swansea",
+       "visitante": "Preston",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Preston o empate",
+       "cuota": 2.38,
+       "frecuencia": 0.65,
+       "ventaja": 0.23,
+       "detalle": "Swansea 7/10 · Preston 6/10",
+       "valor_mercado": -0.012,
+       "posiciones": [
+        7,
+        24,
+        24
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.506
       }
      ],
-     "cuota": 4.58,
+     "cuota": 5.71,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -652,28 +660,32 @@
        "prob_aprendida": 0.618
       },
       {
-       "partido_id": 1563343,
+       "partido_id": 1563336,
        "fecha": "2026-12-19T13:30",
        "competicion": "Championship",
        "liga_id": 40,
-       "local": "Swansea",
-       "visitante": "Preston",
+       "local": "Bristol City",
+       "visitante": "Cardiff",
        "mercado": "Corners Over Under",
        "opcion": "Over 10.5",
        "tipo": "corners",
-       "texto": "Más de 10,5 córners en Swansea–Preston",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "Swansea 6/10 · Preston 8/10",
-       "valor_mercado": 0.02,
+       "texto": "Más de 10,5 córners en Bristol City–Cardiff",
+       "cuota": 1.9,
+       "frecuencia": 0.75,
+       "ventaja": 0.224,
+       "detalle": "Bristol City 8/10 · Cardiff 7/10",
+       "valor_mercado": 0.05,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.9,
+       "arbitro": "Bobby Madley",
+       "arbitro_tarjetas": 7.0,
        "posiciones": [
-        7,
-        24,
+        20,
+        16,
         24
        ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.638
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.621
       },
       {
        "partido_id": 1563335,
@@ -693,6 +705,8 @@
        "valor_mercado": 0.019,
        "movimiento": -0.06,
        "cuota_inicial": 1.67,
+       "arbitro": "James Bell",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
         5,
         10,
@@ -702,40 +716,12 @@
        "prob_aprendida": 0.639
       }
      ],
-     "cuota": 6.0,
+     "cuota": 5.7,
      "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
      "liga": "Championship"
     },
     "atreve": {
      "picks": [
-      {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.95,
-       "frecuencia": 0.65,
-       "ventaja": 0.137,
-       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
-       "valor_mercado": 0.102,
-       "movimiento": -0.025,
-       "cuota_inicial": 2.0,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        2,
-        6,
-        18
-       ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.596
-      },
       {
        "partido_id": 1563337,
        "fecha": "2026-12-19T16:00",
@@ -763,6 +749,30 @@
        "prob_aprendida": 0.608
       },
       {
+       "partido_id": 1563343,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Swansea",
+       "visitante": "Preston",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Swansea–Preston",
+       "cuota": 2.0,
+       "frecuencia": 0.7,
+       "ventaja": 0.2,
+       "detalle": "Swansea 6/10 · Preston 8/10",
+       "valor_mercado": 0.026,
+       "posiciones": [
+        7,
+        24,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.623
+      },
+      {
        "partido_id": 1563335,
        "fecha": "2026-12-19T13:30",
        "competicion": "Championship",
@@ -778,6 +788,8 @@
        "ventaja": 0.154,
        "detalle": "Birmingham 6/10 · West Ham 8/10",
        "valor_mercado": -0.011,
+       "arbitro": "James Bell",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
         5,
         10,
@@ -787,7 +799,7 @@
        "prob_aprendida": 0.633
       }
      ],
-     "cuota": 7.07
+     "cuota": 7.25
     },
     "500": {
      "picks": [
@@ -816,58 +828,6 @@
        "prob_aprendida": 0.618
       },
       {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.95,
-       "frecuencia": 0.65,
-       "ventaja": 0.137,
-       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
-       "valor_mercado": 0.102,
-       "movimiento": -0.025,
-       "cuota_inicial": 2.0,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        2,
-        6,
-        18
-       ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.596
-      },
-      {
-       "partido_id": 1563343,
-       "fecha": "2026-12-19T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Swansea",
-       "visitante": "Preston",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Swansea–Preston",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "Swansea 6/10 · Preston 8/10",
-       "valor_mercado": 0.02,
-       "posiciones": [
-        7,
-        24,
-        24
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.638
-      },
-      {
        "partido_id": 1575258,
        "fecha": "2026-12-19T18:30",
        "competicion": "Bundesliga",
@@ -883,6 +843,8 @@
        "ventaja": 0.222,
        "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
        "valor_mercado": 0.03,
+       "arbitro": "Robert Schroder",
+       "arbitro_tarjetas": null,
        "posiciones": [
         5,
         1,
@@ -902,48 +864,98 @@
        "opcion": "Over 10.5",
        "tipo": "corners",
        "texto": "Más de 10,5 córners en Bristol City–Cardiff",
-       "cuota": 1.83,
+       "cuota": 1.9,
        "frecuencia": 0.75,
-       "ventaja": 0.204,
+       "ventaja": 0.224,
        "detalle": "Bristol City 8/10 · Cardiff 7/10",
-       "valor_mercado": -0.005,
-       "movimiento": -0.037,
+       "valor_mercado": 0.05,
+       "movimiento": 0.0,
        "cuota_inicial": 1.9,
+       "arbitro": "Bobby Madley",
+       "arbitro_tarjetas": 7.0,
        "posiciones": [
         20,
         16,
         24
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.637
+       "prob_aprendida": 0.621
       },
       {
-       "partido_id": 1575261,
+       "partido_id": 1563343,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Swansea",
+       "visitante": "Preston",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Swansea–Preston",
+       "cuota": 2.0,
+       "frecuencia": 0.7,
+       "ventaja": 0.2,
+       "detalle": "Swansea 6/10 · Preston 8/10",
+       "valor_mercado": 0.026,
+       "posiciones": [
+        7,
+        24,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.623
+      },
+      {
+       "partido_id": 1575259,
        "fecha": "2026-12-19T15:30",
        "competicion": "Bundesliga",
        "liga_id": 78,
-       "local": "FC Augsburg",
-       "visitante": "SC Paderborn 07",
-       "mercado": "Corners 1x2",
-       "opcion": "Home",
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10",
        "tipo": "corners",
-       "texto": "FC Augsburg hace más córners",
-       "cuota": 1.67,
+       "texto": "Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.8,
        "frecuencia": 0.65,
-       "ventaja": 0.051,
-       "detalle": "FC Augsburg 6/10 · SC Paderborn 07 7/10",
-       "valor_mercado": 0.006,
-       "movimiento": -0.035,
-       "cuota_inicial": 1.73,
-       "arbitro": "Harm Osmers",
-       "arbitro_tarjetas": 4.4,
+       "ventaja": 0.094,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.125,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
-        9,
-        15,
+        2,
+        6,
         18
        ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.649
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.598
+      },
+      {
+       "partido_id": 1575265,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "FSV Mainz 05",
+       "visitante": "1. FC Köln",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en FSV Mainz 05–1. FC Köln",
+       "cuota": 1.78,
+       "frecuencia": 0.65,
+       "ventaja": 0.088,
+       "detalle": "FSV Mainz 05 6/10 · 1. FC Köln 7/10",
+       "valor_mercado": 0.085,
+       "arbitro": "Max Burda",
+       "arbitro_tarjetas": 4.4,
+       "posiciones": [
+        12,
+        11,
+        18
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.6
       },
       {
        "partido_id": 1563335,
@@ -963,6 +975,8 @@
        "valor_mercado": 0.019,
        "movimiento": -0.06,
        "cuota_inicial": 1.67,
+       "arbitro": "James Bell",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
         5,
         10,
@@ -1065,6 +1079,8 @@
        "detalle": "Liverpool (en contra) 8/10 · Tottenham 6/10",
        "movimiento": -0.116,
        "cuota_inicial": 1.73,
+       "arbitro": "Chris Kavanagh",
+       "arbitro_tarjetas": 4.7,
        "posiciones": [
         4,
         12,
@@ -1074,7 +1090,7 @@
        "prob_aprendida": 0.508
       }
      ],
-     "cuota": 558.75
+     "cuota": 570.77
     }
    },
    "combis_partido": []
@@ -1158,24 +1174,6 @@
      "prob_aprendida": 0.607
     },
     {
-     "partido_id": 1608416,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Giana Erminio",
-     "visitante": "Arzignano Valchiampo",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Giana Erminio marca",
-     "cuota": 1.57,
-     "frecuencia": 0.75,
-     "ventaja": 0.113,
-     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
-     "valor_mercado": 0.054,
-     "prob_aprendida": 0.641
-    },
-    {
      "partido_id": 1570079,
      "fecha": "2026-12-20T16:15",
      "competicion": "Segunda",
@@ -1186,12 +1184,12 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Tenerife gana alguna de las dos partes",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "frecuencia": 0.75,
-     "ventaja": 0.151,
+     "ventaja": 0.172,
      "detalle": "Tenerife 7/10 · Oviedo 8/10",
-     "valor_mercado": 0.031,
-     "movimiento": 0.031,
+     "valor_mercado": 0.036,
+     "movimiento": 0.068,
      "cuota_inicial": 1.62,
      "posiciones": [
       13,
@@ -1199,7 +1197,7 @@
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.622
+     "prob_aprendida": 0.621
     },
     {
      "partido_id": 1557517,
@@ -1212,12 +1210,12 @@
      "opcion": "Yes",
      "tipo": "goles",
      "texto": "Ambos marcan en Arsenal–Manchester United",
-     "cuota": 1.7,
+     "cuota": 1.67,
      "frecuencia": 0.75,
-     "ventaja": 0.162,
+     "ventaja": 0.151,
      "detalle": "Arsenal 8/10 · Manchester United 7/10",
-     "valor_mercado": 0.018,
-     "movimiento": 0.0,
+     "valor_mercado": 0.0,
+     "movimiento": -0.018,
      "cuota_inicial": 1.7,
      "prob_xg": 0.728,
      "xg_esperado": 3.92,
@@ -1228,6 +1226,35 @@
      ],
      "contexto": "total_abismo_medio",
      "prob_aprendida": 0.613
+    },
+    {
+     "partido_id": 1570079,
+     "fecha": "2026-12-20T16:15",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Tenerife",
+     "visitante": "Oviedo",
+     "mercado": "Away Player Shots",
+     "opcion": "Mikel Goti - 1",
+     "cuota": 1.3,
+     "frecuencia": 0.9,
+     "ventaja": 0.131,
+     "tipo": "jugador",
+     "jugador": "Mikel Goti",
+     "equipo": "Oviedo",
+     "jugador_id": 288384,
+     "campo": "tiros",
+     "n": 1,
+     "texto": "Mikel Goti: 1+ tiros",
+     "detalle": "Mikel Goti 9/10",
+     "temporada": "11/13",
+     "posiciones": [
+      13,
+      11,
+      22
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.654
     },
     {
      "partido_id": 1570497,
@@ -1244,7 +1271,7 @@
      "frecuencia": 0.75,
      "ventaja": 0.133,
      "detalle": "Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10",
-     "valor_mercado": 0.012,
+     "valor_mercado": -0.03,
      "movimiento": 0.059,
      "cuota_inicial": 1.53,
      "prob_xg": 0.672,
@@ -1255,35 +1282,7 @@
       20
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.626
-    },
-    {
-     "partido_id": 1570071,
-     "fecha": "2026-12-20T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "FC Andorra",
-     "visitante": "Cadiz",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en FC Andorra–Cadiz",
-     "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-     "valor_mercado": 0.029,
-     "movimiento": 0.078,
-     "cuota_inicial": 1.67,
-     "prob_xg": 0.556,
-     "xg_esperado": 2.74,
-     "posiciones": [
-      16,
-      21,
-      22
-     ],
-     "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.572
+     "prob_aprendida": 0.632
     }
    ],
    "mejores_por_partido": [
@@ -1364,24 +1363,6 @@
      "prob_aprendida": 0.607
     },
     {
-     "partido_id": 1608416,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Giana Erminio",
-     "visitante": "Arzignano Valchiampo",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Giana Erminio marca",
-     "cuota": 1.57,
-     "frecuencia": 0.75,
-     "ventaja": 0.113,
-     "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
-     "valor_mercado": 0.054,
-     "prob_aprendida": 0.641
-    },
-    {
      "partido_id": 1570079,
      "fecha": "2026-12-20T16:15",
      "competicion": "Segunda",
@@ -1392,12 +1373,12 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Tenerife gana alguna de las dos partes",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "frecuencia": 0.75,
-     "ventaja": 0.151,
+     "ventaja": 0.172,
      "detalle": "Tenerife 7/10 · Oviedo 8/10",
-     "valor_mercado": 0.031,
-     "movimiento": 0.031,
+     "valor_mercado": 0.036,
+     "movimiento": 0.068,
      "cuota_inicial": 1.62,
      "posiciones": [
       13,
@@ -1405,7 +1386,7 @@
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.622
+     "prob_aprendida": 0.621
     },
     {
      "partido_id": 1557517,
@@ -1418,12 +1399,12 @@
      "opcion": "Yes",
      "tipo": "goles",
      "texto": "Ambos marcan en Arsenal–Manchester United",
-     "cuota": 1.7,
+     "cuota": 1.67,
      "frecuencia": 0.75,
-     "ventaja": 0.162,
+     "ventaja": 0.151,
      "detalle": "Arsenal 8/10 · Manchester United 7/10",
-     "valor_mercado": 0.018,
-     "movimiento": 0.0,
+     "valor_mercado": 0.0,
+     "movimiento": -0.018,
      "cuota_inicial": 1.7,
      "prob_xg": 0.728,
      "xg_esperado": 3.92,
@@ -1434,34 +1415,6 @@
      ],
      "contexto": "total_abismo_medio",
      "prob_aprendida": 0.613
-    },
-    {
-     "partido_id": 1570071,
-     "fecha": "2026-12-20T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "FC Andorra",
-     "visitante": "Cadiz",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en FC Andorra–Cadiz",
-     "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-     "valor_mercado": 0.029,
-     "movimiento": 0.078,
-     "cuota_inicial": 1.67,
-     "prob_xg": 0.556,
-     "xg_esperado": 2.74,
-     "posiciones": [
-      16,
-      21,
-      22
-     ],
-     "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.572
     }
    ],
    "combis": {
@@ -1546,24 +1499,6 @@
        "prob_aprendida": 0.607
       },
       {
-       "partido_id": 1608416,
-       "fecha": "2026-12-20T14:30",
-       "competicion": "Serie C",
-       "liga_id": 138,
-       "local": "Giana Erminio",
-       "visitante": "Arzignano Valchiampo",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Giana Erminio marca",
-       "cuota": 1.57,
-       "frecuencia": 0.75,
-       "ventaja": 0.113,
-       "detalle": "Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10",
-       "valor_mercado": 0.054,
-       "prob_aprendida": 0.641
-      },
-      {
        "partido_id": 1570079,
        "fecha": "2026-12-20T16:15",
        "competicion": "Segunda",
@@ -1574,12 +1509,12 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Tenerife gana alguna de las dos partes",
-       "cuota": 1.67,
+       "cuota": 1.73,
        "frecuencia": 0.75,
-       "ventaja": 0.151,
+       "ventaja": 0.172,
        "detalle": "Tenerife 7/10 · Oviedo 8/10",
-       "valor_mercado": 0.031,
-       "movimiento": 0.031,
+       "valor_mercado": 0.036,
+       "movimiento": 0.068,
        "cuota_inicial": 1.62,
        "posiciones": [
         13,
@@ -1587,10 +1522,38 @@
         22
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.622
+       "prob_aprendida": 0.621
+      },
+      {
+       "partido_id": 1557517,
+       "fecha": "2026-12-20T17:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Arsenal",
+       "visitante": "Manchester United",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Arsenal–Manchester United",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Arsenal 8/10 · Manchester United 7/10",
+       "valor_mercado": 0.0,
+       "movimiento": -0.018,
+       "cuota_inicial": 1.7,
+       "prob_xg": 0.728,
+       "xg_esperado": 3.92,
+       "posiciones": [
+        1,
+        19,
+        20
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.613
       }
      ],
-     "cuota": 13.58
+     "cuota": 14.96
     },
     "doble": null
    },
@@ -1612,7 +1575,7 @@
        "frecuencia": 0.706,
        "ventaja": 0.218,
        "detalle": "Tenerife 5/8 · Oviedo 7/9",
-       "valor_mercado": 0.206,
+       "valor_mercado": 0.213,
        "posiciones": [
         13,
         11,
@@ -1636,7 +1599,7 @@
        "frecuencia": 0.688,
        "ventaja": 0.126,
        "detalle": "Albacete 6/8 · Mallorca 5/8",
-       "valor_mercado": 0.072,
+       "valor_mercado": 0.085,
        "posiciones": [
         18,
         5,
@@ -1656,12 +1619,12 @@
        "opcion": "Yes",
        "tipo": "goles",
        "texto": "Ambos marcan en FC Andorra–Cadiz",
-       "cuota": 1.8,
+       "cuota": 1.83,
        "frecuencia": 0.8,
-       "ventaja": 0.244,
+       "ventaja": 0.254,
        "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-       "valor_mercado": 0.029,
-       "movimiento": 0.078,
+       "valor_mercado": 0.046,
+       "movimiento": 0.096,
        "cuota_inicial": 1.67,
        "prob_xg": 0.556,
        "xg_esperado": 2.74,
@@ -1674,7 +1637,7 @@
        "prob_aprendida": 0.572
       }
      ],
-     "cuota": 6.57,
+     "cuota": 6.68,
      "titulo": "🇪🇸 COMBI SEGUNDA",
      "liga": "Segunda"
     },
@@ -1729,35 +1692,27 @@
        "prob_aprendida": 0.614
       },
       {
-       "partido_id": 1557517,
-       "fecha": "2026-12-20T17:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Arsenal",
-       "visitante": "Manchester United",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
+       "partido_id": 1565336,
+       "fecha": "2026-12-20T19:00",
+       "competicion": "Liga I",
+       "liga_id": 283,
+       "local": "Dinamo Bucuresti",
+       "visitante": "Rapid",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
        "tipo": "goles",
-       "texto": "Ambos marcan en Arsenal–Manchester United",
-       "cuota": 1.7,
-       "frecuencia": 0.75,
-       "ventaja": 0.162,
-       "detalle": "Arsenal 8/10 · Manchester United 7/10",
-       "valor_mercado": 0.018,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.7,
-       "prob_xg": 0.728,
-       "xg_esperado": 3.92,
-       "posiciones": [
-        1,
-        19,
-        20
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.613
+       "texto": "Más de 1,5 goles en la 2ª parte del Dinamo Bucuresti–Rapid",
+       "cuota": 2.2,
+       "frecuencia": 0.65,
+       "ventaja": 0.195,
+       "detalle": "Dinamo Bucuresti 6/10 · Rapid 7/10",
+       "valor_mercado": 0.009,
+       "movimiento": 0.048,
+       "cuota_inicial": 2.1,
+       "prob_aprendida": 0.58
       }
      ],
-     "cuota": 6.75
+     "cuota": 8.74
     }
    },
    "combis_partido": []

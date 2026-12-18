@@ -1,6 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-17 23:04 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-18 05:38 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Viernes 18/12
 
@@ -28,20 +28,19 @@ _Generado el 2026-12-17 23:04 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 ## Domingo 20/12
 
-**🤪 Combi loca · cuota 13,58**
+**🤪 Combi loca · cuota 14,96**
 - Cambuur gana alguna de las dos partes (1,73) · Cambuur 7/10 · Groningen 8/10
 - Más de 9,5 córners en Deportivo La Coruna–Real Madrid (1,73) · Deportivo La Coruna 8/9 · Real Madrid 7/10
 - Más de 9,5 córners en Atalanta–Napoli (1,73) · Atalanta 7/10 · Napoli 9/10
-- Giana Erminio marca (1,57) · Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10
-- Tenerife gana alguna de las dos partes (1,67) · Tenerife 7/10 · Oviedo 8/10
+- Tenerife gana alguna de las dos partes (1,73) · Tenerife 7/10 · Oviedo 8/10
+- Ambos marcan en Arsenal–Manchester United (1,67) · Arsenal 8/10 · Manchester United 7/10
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 14:30 | Cambuur gana alguna de las dos partes | resultado | 1.73 | 75% | Cambuur 7/10 · Groningen 8/10 |
 | 21:00 | Más de 9,5 córners en Deportivo La Coruna–Real Madrid | corners | 1.73 | 79% | Deportivo La Coruna 8/9 · Real Madrid 7/10 |
 | 20:45 | Más de 9,5 córners en Atalanta–Napoli | corners | 1.73 | 80% | Atalanta 7/10 · Napoli 9/10 |
-| 14:30 | Giana Erminio marca | goles | 1.57 | 75% | Giana Erminio 7/10 · Arzignano Valchiampo (en contra) 8/10 |
-| 16:15 | Tenerife gana alguna de las dos partes | resultado | 1.67 | 75% | Tenerife 7/10 · Oviedo 8/10 |
-| 17:30 | Ambos marcan en Arsenal–Manchester United | goles | 1.70 | 75% | Arsenal 8/10 · Manchester United 7/10 |
+| 16:15 | Tenerife gana alguna de las dos partes | resultado | 1.73 | 75% | Tenerife 7/10 · Oviedo 8/10 |
+| 17:30 | Ambos marcan en Arsenal–Manchester United | goles | 1.67 | 75% | Arsenal 8/10 · Manchester United 7/10 |
+| 16:15 | Mikel Goti: 1+ tiros | jugador | 1.30 | 90% | Mikel Goti 9/10 |
 | 21:00 | Deportivo La Coruna marca | goles | 1.62 | 75% | Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10 |
-| 18:30 | Ambos marcan en FC Andorra–Cadiz | goles | 1.80 | 80% | FC Andorra 7/10 · Cadiz 9/10 |

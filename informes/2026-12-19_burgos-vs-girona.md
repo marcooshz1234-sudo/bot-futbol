@@ -1,10 +1,10 @@
 # Burgos – Girona
 **Segunda División** · Regular Season - 19 · 19/12/2026 18:30 (hora España) · Municipal El Plantio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 20:09_
+_Actualizadas: 18/12 05:31_
 
 - **1X2:** 1 **2.80**  ·  X **3.20**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.36**  ·  X2 **1.40**

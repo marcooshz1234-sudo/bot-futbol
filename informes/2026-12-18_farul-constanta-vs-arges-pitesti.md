@@ -1,19 +1,19 @@
 # Farul Constanta – Arges Pitesti
 **Liga I** · Regular Season - 20 · 18/12/2026 16:00 (hora España) · Central Stadium Hagi Academy
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 20:07_
+_Actualizadas: 18/12 05:30_
 
 - **1X2:** 1 **1.95**  ·  X **3.20**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.33**  ·  X2 **1.73**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **2.00** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.28**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.95** · menos **1.85**
+    - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
@@ -29,9 +29,10 @@ _Actualizadas: 17/12 20:07_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
+    - 9,5: más **1.83** · menos **1.83**
     - 10: más **1.90** · menos **1.90**
     - 10,5: más **2.10** · menos **1.67**
-- **Córners 1X2:** 1 **1.57**  ·  X **8.50**  ·  2 **2.75**
+- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.20**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -46,10 +47,11 @@ _Actualizadas: 17/12 20:07_
 - **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **9.50**  ·  Away/No **6.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.30**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.83** · menos **1.83**
+    - 4,5: más **1.62** · menos **2.20**
+    - 5,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 
 ## Estadísticas de equipo
 | | Farul Constanta (total) | Farul Constanta en casa | Arges Pitesti (total) | Arges Pitesti fuera |

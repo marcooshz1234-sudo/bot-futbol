@@ -1,13 +1,13 @@
 # Millwall – Charlton
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 20:08_
+_Actualizadas: 18/12 05:31_
 
-- **1X2:** 1 **1.83**  ·  X **3.70**  ·  2 **4.20**
-- **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
+- **1X2:** 1 **1.80**  ·  X **3.75**  ·  2 **4.20**
+- **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.95**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **12.00**
@@ -30,7 +30,7 @@ _Actualizadas: 17/12 20:08_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 10,5: más **1.80** · menos **1.91**
+    - 10,5: más **1.80** · menos **2.00**
 - **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **3.00**
 - **Tarjetas más/menos:**
     - 4,5: más **1.83** · menos **1.83**
@@ -52,7 +52,7 @@ _Actualizadas: 17/12 20:08_
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **1.85**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.20**
 - **Home Team Total Cards:**
     - 2,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**

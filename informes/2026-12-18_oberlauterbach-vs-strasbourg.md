@@ -1,22 +1,22 @@
 # Oberlauterbach – Strasbourg
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade de la Meinau
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 17/12 23:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
 
 ## Cuotas Bet365
-_Actualizadas: 17/12 20:08_
+_Actualizadas: 18/12 05:30_
 
 - **1X2:** 1 **51.00**  ·  X **21.00**  ·  2 **1.02**
 - **Doble oportunidad:** 1X **19.00**  ·  12 **1.01**  ·  X2 **1.00**
-- **Ambos marcan:** Sí **3.00**  ·  No **1.36**
+- **Ambos marcan:** Sí **4.00**  ·  No **1.22**
 - **Goles más/menos:**
-    - 2,5: más **1.10** · menos **7.00**
-    - 3,5: más **1.25** · menos **3.75**
-    - 4,5: más **1.62** · menos **2.20**
-    - 5,5: más **2.20** · menos **1.62**
-    - 6,5: más **3.50** · menos **1.28**
-    - 7,5: más **5.50** · menos **1.14**
-    - 8,5: más **10.00** · menos **1.06**
+    - 2,5: más **1.11** · menos **6.50**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.67** · menos **2.10**
+    - 5,5: más **2.38** · menos **1.53**
+    - 6,5: más **3.75** · menos **1.25**
+    - 7,5: más **6.50** · menos **1.11**
+    - 8,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.07** · menos **9.00**
     - 1,5: más **1.40** · menos **2.75**
@@ -49,7 +49,7 @@ _Actualizadas: 17/12 20:08_
 - **To Win Either Half:** 1 **21.00**  ·  2 **1.01**
 - **To Score In Both Halves By Teams:** 1 **23.00**  ·  2 **1.17**
 - **Win Both Halves:** 2 **1.25**
-- **Results/Both Teams Score:** Home/Yes **67.00**  ·  Draw/Yes **26.00**  ·  Away/Yes **3.00**  ·  Home/No **101.00**  ·  Draw/No **34.00**  ·  Away/No **1.36**
+- **Results/Both Teams Score:** Home/Yes **101.00**  ·  Draw/Yes **29.00**  ·  Away/Yes **4.00**  ·  Home/No **101.00**  ·  Draw/No **34.00**  ·  Away/No **1.25**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **3.00**  ·  o/no 2.5 **1.57**  ·  u/yes 2.5 **41.00**  ·  u/no 2.5 **7.50**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 
