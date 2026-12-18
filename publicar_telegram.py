@@ -660,6 +660,12 @@ def main(objetivo=None):
         p["enviado"] = ahora.strftime("%Y-%m-%dT%H:%M")
         p["mensaje_id"] = r["result"]["message_id"]
         p.pop("error", None)
+        if p.get("fijar"):   # 18/12 (Marcos: «como fijado»): el «📌 EMPIEZA AQUÍ» se fija en el canal al salir
+            try:
+                api(token, "pinChatMessage", {"chat_id": canal, "message_id": p["mensaje_id"], "disable_notification": True})
+                p["fijado"] = True
+            except Exception as e:
+                print(f"No se pudo fijar {p['id']}: {e}")
         try:   # 11/12: calibración (cada pick de Telegram con su % estimado)
             import sistema_picks as SP
             if any(k in p["id"] for k in SP.AUTO_TG + ("-pick-claude", "-escalera")):
