@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:57",
+ "actualizado": "2026-12-18 19:07",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 575,
-   "hoy": -1,
+   "seguidores": 574,
+   "hoy": -2,
    "serie": [
     570,
     570,
@@ -50,17 +50,17 @@
     573,
     577,
     576,
-    575
+    574
    ]
   }
  },
- "total": 5190,
- "total_hoy": 10,
+ "total": 5189,
+ "total_hoy": 9,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "19:00",
+  "hora": "19:15",
   "dia": "2026-12-18",
-  "titulo": "La locura de x256"
+  "titulo": "Pick para el viernes de serie a"
  },
  "ayer": {
   "aciertos": 1,
@@ -410,7 +410,7 @@
    "instagram": 65,
    "threads": 4549,
    "facebook": 1,
-   "telegram": 575
+   "telegram": 574
   }
  },
  "tipos_instagram": {
