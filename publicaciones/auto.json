@@ -38341,9 +38341,9 @@
     "cuotas": [
       6.0,
       3.25,
-      2.75,
+      2.88,
       1.67,
-      1.83
+      1.9
     ],
     "solo_en": [
       "threads"
@@ -38354,7 +38354,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T16:01"
   },
   {
     "id": "2026-12-18-estrella-1550241",
