@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-18",
  "vistos": {
-  "bucle-avisos-2026121511": "2026-12-15T11:08",
   "bucle-avisos-2026121512": "2026-12-15T12:11",
   "bucle-avisos-2026121513": "2026-12-15T13:00",
   "prensa-1647902-a44a54f1": "2026-12-15T14:04",
@@ -285,7 +284,24 @@
   "bucle-combis_semana-2026121809": "2026-12-18T09:05",
   "repe-2026-12-18-1550243|Corners Over Under|Over 9.5": "2026-12-18T09:46",
   "bucle-avisos-2026121810": "2026-12-18T10:09",
-  "bucle-combis_semana-2026121810": "2026-12-18T10:09"
+  "bucle-combis_semana-2026121810": "2026-12-18T10:09",
+  "estrella-2026-12-18-loca-th-1130-reto-ADiouf": "2026-12-18T11:09",
+  "estrella-2026-12-18-loca-th-1400-x500-ADiouf": "2026-12-18T11:09",
+  "estrella-2026-12-18-loca-th-1430-x1000-ADiouf": "2026-12-18T11:09",
+  "estrella-2026-12-18-loca-th-1500-x50-ADiouf": "2026-12-18T11:09",
+  "estrella-2026-12-18-loca-th-1700-reto-ADiouf": "2026-12-18T11:09",
+  "estrella-2026-12-18-loca-th-1830-x500-ADiouf": "2026-12-18T11:09",
+  "estrella-2026-12-18-loca-th-1900-x500-ADiouf": "2026-12-18T11:09",
+  "regla-formato-2026-12-20-picks-manana": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1130-reto": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1400-x500": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1430-x1000": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1500-x50": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1700-reto": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1830-x500": "2026-12-18T11:09",
+  "regla-estrella-2026-12-18-loca-th-1900-x500": "2026-12-18T11:09",
+  "bucle-avisos-2026121811": "2026-12-18T11:09",
+  "bucle-combis_semana-2026121811": "2026-12-18T11:09"
  },
  "abiertos": [
   {
@@ -293,12 +309,16 @@
    "t": "🔁 18/12: el mismo pronóstico en 8 posts (loca-th-noche-2100-x100, loca-th-1300-x100, loca-th-0900-x100, loca-th-1130-reto, loca-th-1600-x500, loca-th-1730-x100, loca-th-1830-x500, loca-th-1900-x500)"
   },
   {
-   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
-   "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50, loca-th-0900-x100, loca-th-0930-x50, loca-th-1730-x100, loca-th-1800-x50)"
+   "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-0930-x50, loca-th-1800-x50)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50, loca-th-0900-x100, loca-th-0930-x50, loca-th-1730-x100, loca-th-1800-x50)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
@@ -307,10 +327,6 @@
   {
    "clave": "repe-2026-12-18-1550243|Anytime Goal Scorer|Petar Sucic",
    "t": "🔁 18/12: el mismo pronóstico en 6 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-1130-reto, loca-th-1600-x500, loca-th-1830-x500, loca-th-1900-x500)"
-  },
-  {
-   "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
-   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-0930-x50, loca-th-1800-x50)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Total - Away|Over 1.5",
@@ -325,20 +341,20 @@
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-0400-x50)"
   },
   {
-   "clave": "repe-2026-12-18-1550243|Home Corners Over/Under|Over 2.5",
-   "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-0030-x100, loca-th-1300-x100, combi-tres, loca-th-1030-lista-corners, loca-th-1200-x100, loca-th-1630-lista-corners, loca-th-1800-x50)"
-  },
-  {
    "clave": "repe-2026-12-18-1575257|To Win Either Half|Away",
    "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-1000-x500, loca-th-1200-x100, loca-th-1400-x500, loca-th-1700-reto)"
   },
   {
-   "clave": "repe-2026-12-18-1575257|Double Chance|Draw/Away",
-   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0400-x50, loca-th-1130-reto, loca-th-1430-x1000, loca-th-1730-x100, loca-th-1900-x500)"
+   "clave": "repe-2026-12-18-1550243|Home Corners Over/Under|Over 2.5",
+   "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-0030-x100, loca-th-1300-x100, combi-tres, loca-th-1030-lista-corners, loca-th-1200-x100, loca-th-1630-lista-corners, loca-th-1800-x50)"
   },
   {
    "clave": "repe-2026-12-18-1550241|To Score In Both Halves By Teams|Away",
    "t": "🔁 18/12: el mismo pronóstico en 8 posts (loca-th-0400-x50, loca-th-1300-x100, loca-th-0900-x100, loca-th-1000-x500, loca-th-1130-reto, loca-th-1100-x100, loca-th-1600-x500, loca-th-1700-reto)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Double Chance|Draw/Away",
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0400-x50, loca-th-1130-reto, loca-th-1430-x1000, loca-th-1730-x100, loca-th-1900-x500)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Away Player Shots|Ludovit Reis - 2",
@@ -353,16 +369,16 @@
    "t": "🔁 18/12: el mismo pronóstico en 4 posts (estrella-1575257, loca-th-0930-x50, loca-th-1500-x50, loca-th-1800-x50)"
   },
   {
+   "clave": "repe-2026-12-18-1575257|Both Teams Score|Yes",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1500-x50, loca-th-1800-x50)"
+  },
+  {
    "clave": "repe-2026-12-18-1550241|Away Corners Over/Under|Over 4.5",
    "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1030-lista-corners, loca-th-1230-lista-corners, loca-th-1630-lista-corners)"
   },
   {
    "clave": "repe-2026-12-18-1550243|Double Chance|Home/Draw",
    "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-0930-x50, loca-th-1000-x500, loca-th-1130-reto, loca-th-1100-x100, loca-th-1700-reto, loca-th-1830-x500, loca-th-1900-x500)"
-  },
-  {
-   "clave": "repe-2026-12-18-1575257|Both Teams Score|Yes",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1500-x50, loca-th-1800-x50)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Away Corners Over/Under|Over 2.5",
@@ -389,15 +405,79 @@
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1400-x500, loca-th-1730-x100, loca-th-1830-x500)"
   },
   {
+   "clave": "estrella-2026-12-18-loca-th-1130-reto-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💶 RETO: DE 1€ A 532€ 💶» (11:30) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "estrella-2026-12-18-loca-th-1400-x500-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💰🚀 COMBI x1.209 💰🚀» (14:00) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "estrella-2026-12-18-loca-th-1430-x1000-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💰🚀 COMBI x696 💰🚀» (14:30) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "estrella-2026-12-18-loca-th-1500-x50-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «🧨 COMBI x51,65 🧨» (15:00) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "estrella-2026-12-18-loca-th-1700-reto-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💶 RETO: DE 1€ A 451€ 💶» (17:00) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "estrella-2026-12-18-loca-th-1830-x500-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💰🚀 COMBI x187 💰🚀» (18:30) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "estrella-2026-12-18-loca-th-1900-x500-ADiouf",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «🎰 LA LOCURA DE x256 🎰» (19:00) va a favor de ese equipo: te propongo quitarlo"
+  },
+  {
+   "clave": "prensa-1550243-ddba1cf7",
+   "t": "📰 Lecce–Inter: «Inter fue sancionado por un jugador que vuelve a Cerro - Fútbol Internacional» (ABC Color) · tenemos 17 post(s) de este partido: pick-claude-lecce-corners, loca-th-1300-x100, combi-tres, loca-th-1130-reto, loca-th-1200-x100, loca-th-1230-lista-corners, loca-th-1400-x500, loca-th-1430-x1000, loca-th-1500-x50, loca-th-1530-lista-corners, loca-th-1600-x500, loca-th-1630-lista-corners, loca-th-1700-reto, loca-th-1730-x100, loca-th-1800-x50, loca-th-1830-x500, loca-th-1900-x500"
+  },
+  {
    "clave": "regla-estrella-2026-12-19-estrella-1575258",
    "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «Hoy hay partidazo: RB Leipzig 🆚 Borussia Dortmund » (17:55)"
   },
   {
-   "clave": "bucle-avisos-2026121810",
+   "clave": "regla-formato-2026-12-20-picks-manana",
+   "t": "📏 Regla (formato): «Combina máximo 2 o 3» solo con 5 picks o más (02/11) · «🔥⚽ COMBILOCAS — ¡5 PICKS PARA MAÑANA! 🍀» (23:00)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1130-reto",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «💶 RETO: DE 1€ A 532€ 💶» (11:30)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1400-x500",
+   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «💰🚀 COMBI x1.209 💰🚀» (14:00)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1430-x1000",
+   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «💰🚀 COMBI x696 💰🚀» (14:30)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1500-x50",
+   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «🧨 COMBI x51,65 🧨» (15:00)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1700-reto",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «💶 RETO: DE 1€ A 451€ 💶» (17:00)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1830-x500",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «💰🚀 COMBI x187 💰🚀» (18:30)"
+  },
+  {
+   "clave": "regla-estrella-2026-12-18-loca-th-1900-x500",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «🎰 LA LOCURA DE x256 🎰» (19:00)"
+  },
+  {
+   "clave": "bucle-avisos-2026121811",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026121810",
+   "clave": "bucle-combis_semana-2026121811",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -405,8 +485,93 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T10:59",
+ "revisado": "2026-12-18T11:09",
  "historial": [
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💶 RETO: DE 1€ A 532€ 💶» (11:30) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1130-reto-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💰🚀 COMBI x1.209 💰🚀» (14:00) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1400-x500-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💰🚀 COMBI x696 💰🚀» (14:30) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1430-x1000-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «🧨 COMBI x51,65 🧨» (15:00) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1500-x50-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💶 RETO: DE 1€ A 451€ 💶» (17:00) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1700-reto-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «💰🚀 COMBI x187 💰🚀» (18:30) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1830-x500-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «🎰 LA LOCURA DE x256 🎰» (19:00) va a favor de ese equipo: te propongo quitarlo",
+   "k": "estrella-2026-12-18-loca-th-1900-x500-ADiouf"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (formato): «Combina máximo 2 o 3» solo con 5 picks o más (02/11) · «🔥⚽ COMBILOCAS — ¡5 PICKS PARA MAÑANA! 🍀» (23:00)",
+   "k": "regla-formato-2026-12-20-picks-manana"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «💶 RETO: DE 1€ A 532€ 💶» (11:30)",
+   "k": "regla-estrella-2026-12-18-loca-th-1130-reto"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «💰🚀 COMBI x1.209 💰🚀» (14:00)",
+   "k": "regla-estrella-2026-12-18-loca-th-1400-x500"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «💰🚀 COMBI x696 💰🚀» (14:30)",
+   "k": "regla-estrella-2026-12-18-loca-th-1430-x1000"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «🧨 COMBI x51,65 🧨» (15:00)",
+   "k": "regla-estrella-2026-12-18-loca-th-1500-x50"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «💶 RETO: DE 1€ A 451€ 💶» (17:00)",
+   "k": "regla-estrella-2026-12-18-loca-th-1700-reto"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «💰🚀 COMBI x187 💰🚀» (18:30)",
+   "k": "regla-estrella-2026-12-18-loca-th-1830-x500"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «🎰 LA LOCURA DE x256 🎰» (19:00)",
+   "k": "regla-estrella-2026-12-18-loca-th-1900-x500"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121811"
+  },
+  {
+   "hora": "2026-12-18T11:09",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026121811"
+  },
   {
    "hora": "2026-12-18T10:09",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -621,91 +786,6 @@
    "hora": "2026-12-18T02:06",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-combis_semana-2026121802"
-  },
-  {
-   "hora": "2026-12-18T01:57",
-   "t": "📰 Real Sociedad II–Cordoba: «Racing de Córdoba sufrió otra baja en el sector defensivo» (Solo Ascenso) · tenemos 1 post(s) de este partido: combi-500",
-   "k": "prensa-1570077-3b313ceb"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Sevilla–Racing Santander: «Peque, otra víctima de las lesiones de larga duración en el Sevilla FC» (101TV) · tenemos 1 post(s) de este partido: ganadores-laliga",
-   "k": "prensa-1570501-344695d2"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Valencia–Espanyol: «Vicente Iborra, sancionado con dos partidos y se perderá el derbi ante el Valencia CF» (Nostresport) · tenemos 1 post(s) de este partido: ganadores-laliga",
-   "k": "prensa-1570502-IñigoVicente"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Barcelona–Real Sociedad: «Guedes enciende las alarmas en la Real Sociedad por posible lesión | Analítica Fantasy» (Howl.Link) · tenemos 2 post(s) de este partido: ganadores-laliga, pick-seguro",
-   "k": "prensa-1570495-4abf89ae"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Barcelona–Real Sociedad: «Samuel Umititi habla sin tapujos de su lesión en el Barcelona: \"Necesitaba ayuda y cariño\"» (DAZN) · tenemos 2 post(s) de este partido: ganadores-laliga, pick-seguro",
-   "k": "prensa-1570495-78c91b2a"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Manchester City–Hull City: «El Manchester City, en riesgo de ser sancionado con descenso, podría jugar en Europa» (Estadio Deportivo) · tenemos 1 post(s) de este partido: ganadores-premier",
-   "k": "prensa-1557524-0d8c99ea"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Manchester City–Hull City: «Oli McBurnie, cinco semanas de baja con el Hull City» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-premier",
-   "k": "prensa-1557524-OMcBurnie"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Liverpool–Tottenham: «¡Terrible lesión del juvenil del Liverpool Harvey Elliot!» (TUDN) · tenemos 2 post(s) de este partido: ganadores-premier, combi-500",
-   "k": "prensa-1557523-ee7d29ba"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 FC Augsburg–SC Paderborn 07: «Peque Fernández sufre una lesión del ligamento cruzado anterior | Zona Mixta» (Howl.Link) · tenemos 2 post(s) de este partido: combi-500, ganadores-resto",
-   "k": "prensa-1575261-RobertoFernández"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 Sassuolo–Parma: «Peque Fernández sufre una lesión del ligamento cruzado anterior | Zona Mixta» (Howl.Link) · tenemos 1 post(s) de este partido: ganadores-resto",
-   "k": "prensa-1550244-RobertoFernández"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "📰 AS Roma–Juventus: «Roma-Juventus: Gasperini sancionado y duda con Dybala» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-resto",
-   "k": "prensa-1550238-e7d5b0ec"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121801"
-  },
-  {
-   "hora": "2026-12-18T01:04",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026121801"
-  },
-  {
-   "hora": "2026-12-18T00:15",
-   "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)",
-   "k": "claves-2026-12-15"
-  },
-  {
-   "hora": "2026-12-18T00:05",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)",
-   "k": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4"
-  },
-  {
-   "hora": "2026-12-18T00:05",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)",
-   "k": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen"
-  },
-  {
-   "hora": "2026-12-18T00:05",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-0400-x50)",
-   "k": "repe-2026-12-18-1550241|To Win Either Half|Away"
   }
  ]
 }
