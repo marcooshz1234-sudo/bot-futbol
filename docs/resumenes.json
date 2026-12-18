@@ -5879,14 +5879,14 @@
   },
   "2026-12-18": {
     "dia": "2026-12-18",
-    "total": 8,
+    "total": 9,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 8,
+      "pendiente": 9,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 8
+      "sin_resolver": 9
     },
     "combis": [
       {
@@ -5936,6 +5936,12 @@
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-18-loca-th-1100-x100",
+        "titulo": "💰🚀 LA CENTENARIA x75,55 💰🚀",
+        "estado": "pendiente",
+        "cuota": 75.55
       }
     ],
     "picks": {
@@ -5943,6 +5949,6 @@
       "rojo": 0,
       "total": 20
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n⏳ 🎰 LA CENTENARIA x50,58 🎰 · 50,58 · pendiente\n⏳ 🎰 LA DE x29,20 🎰 · 29,20 · pendiente\n⏳ Pick para el viernes de Serie A ⚽ · 1,55 · pendiente\n⏳ 💰🚀 COMBI x355 💰🚀 · pendiente\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n⏳ 🎰 LA CENTENARIA x50,58 🎰 · 50,58 · pendiente\n⏳ 🎰 LA DE x29,20 🎰 · 29,20 · pendiente\n⏳ Pick para el viernes de Serie A ⚽ · 1,55 · pendiente\n⏳ 💰🚀 COMBI x355 💰🚀 · pendiente\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
   }
 }
