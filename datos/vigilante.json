@@ -266,9 +266,19 @@
   "bucle-combis_semana-2026121802": "2026-12-18T02:06",
   "prensa-1570501-MOlise": "2026-12-18T02:57",
   "bucle-avisos-2026121803": "2026-12-18T03:07",
-  "bucle-combis_semana-2026121803": "2026-12-18T03:07"
+  "bucle-combis_semana-2026121803": "2026-12-18T03:07",
+  "bucle-avisos-2026121804": "2026-12-18T04:01",
+  "bucle-combis_semana-2026121804": "2026-12-18T04:01"
  },
  "abiertos": [
+  {
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
+  },
   {
    "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
@@ -276,14 +286,6 @@
   {
    "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
   },
   {
    "clave": "repe-2026-12-18-1550241|To Win Either Half|Away",
@@ -294,11 +296,11 @@
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-0030-x100, loca-th-1300-x100)"
   },
   {
-   "clave": "bucle-avisos-2026121803",
+   "clave": "bucle-avisos-2026121804",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026121803",
+   "clave": "bucle-combis_semana-2026121804",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -306,8 +308,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T03:51",
+ "revisado": "2026-12-18T04:01",
  "historial": [
+  {
+   "hora": "2026-12-18T04:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121804"
+  },
+  {
+   "hora": "2026-12-18T04:01",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026121804"
+  },
   {
    "hora": "2026-12-18T03:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -597,16 +609,6 @@
    "hora": "2026-12-17T14:10",
    "t": "📰 Ajax–Getafe: «Kiko Femenía vuelve a la lista del Getafe para visitar al Ajax y Terrats no viaja» (FútbolFantasy) · tenemos 9 post(s) de este partido: loca-th-1420-x100, loca-th-1440-x50, loca-th-1500-x50, loca-th-1600-x100, loca-th-1640-x500, loca-th-1900-picks, loca-th-2000-lista-corners, combi-partido-1636380, loca-th-2040-picks",
    "k": "prensa-1636380-3fe190da"
-  },
-  {
-   "hora": "2026-12-17T14:00",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026121714"
-  },
-  {
-   "hora": "2026-12-17T13:28",
-   "t": "📰 Lecce–Inter: «Inter fue sancionado a causa de un jugador que vuelve a Cerro - Fútbol Internacional» (ABC Color) · tenemos 3 post(s) de este partido: combi-tres, combi-loca, pick-seguro-2",
-   "k": "prensa-1550243-e8346d6e"
   }
  ]
 }
