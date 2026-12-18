@@ -3970,10 +3970,145 @@
    }
   },
   "1575257": {
-   "hora": "2026-12-18T20:03:44.942419+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-18T20:14:41.328705+01:00",
+   "xi": [
+    "J. Urbig",
+    "J. Stanišić",
+    "D. Upamecano",
+    "Kim Min-Jae",
+    "A. Davies",
+    "T. Bischof",
+    "N. Brown",
+    "M. Olise",
+    "L. Karl",
+    "L. Díaz",
+    "S. Gnabry",
+    "K. Hein",
+    "Arthur",
+    "O. Wójcik",
+    "A. Pieper",
+    "Mick Schmetgens",
+    "L. Reis",
+    "S. Lynen",
+    "J. Njinmah",
+    "E. Dinkçi",
+    "M. Grüll",
+    "N. Füllkrug"
+   ],
+   "banquillo": [
+    "S. Boey",
+    "M. Cardozo",
+    "N. Codjo-Evora",
+    "David Daiber",
+    "T. Binder",
+    "H. Ito",
+    "Bara Ndiaye",
+    "J. Tah",
+    "S. Ulreich",
+    "F. Agu",
+    "Chuky San José",
+    "P. Erevbenagie",
+    "C. Itten",
+    "A. Schlager",
+    "D. Soylu",
+    "Dariusz Stalmach",
+    "N. Stark",
+    "Mats Ole Heitmann"
+   ],
+   "equipos": {
+    "157": [
+     {
+      "n": "J. Urbig",
+      "pos": "G"
+     },
+     {
+      "n": "J. Stanišić",
+      "pos": "D"
+     },
+     {
+      "n": "D. Upamecano",
+      "pos": "D"
+     },
+     {
+      "n": "Kim Min-Jae",
+      "pos": "D"
+     },
+     {
+      "n": "A. Davies",
+      "pos": "D"
+     },
+     {
+      "n": "T. Bischof",
+      "pos": "M"
+     },
+     {
+      "n": "N. Brown",
+      "pos": "M"
+     },
+     {
+      "n": "M. Olise",
+      "pos": "M"
+     },
+     {
+      "n": "L. Karl",
+      "pos": "M"
+     },
+     {
+      "n": "L. Díaz",
+      "pos": "M"
+     },
+     {
+      "n": "S. Gnabry",
+      "pos": "F"
+     }
+    ],
+    "162": [
+     {
+      "n": "K. Hein",
+      "pos": "G"
+     },
+     {
+      "n": "Arthur",
+      "pos": "D"
+     },
+     {
+      "n": "O. Wójcik",
+      "pos": "D"
+     },
+     {
+      "n": "A. Pieper",
+      "pos": "D"
+     },
+     {
+      "n": "Mick Schmetgens",
+      "pos": "D"
+     },
+     {
+      "n": "L. Reis",
+      "pos": "M"
+     },
+     {
+      "n": "S. Lynen",
+      "pos": "M"
+     },
+     {
+      "n": "J. Njinmah",
+      "pos": "M"
+     },
+     {
+      "n": "E. Dinkçi",
+      "pos": "M"
+     },
+     {
+      "n": "M. Grüll",
+      "pos": "M"
+     },
+     {
+      "n": "N. Füllkrug",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550243": {
    "hora": "2026-12-18T20:09:24.693962+01:00",
