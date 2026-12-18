@@ -266,20 +266,20 @@
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
-  },
-  {
    "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
   },
   {
-   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
   },
   {
    "clave": "repe-2026-12-18-1550241|To Win Either Half|Away",
@@ -294,46 +294,6 @@
    "t": "📰 Frosinone–Lazio: «Zaccagni y Nuno Tavares, en duda para el Frosinone» (Tu Futbolero) · tenemos 4 post(s) de este partido: escalera, combi-tres, loca-th-0400-x50, loca-th-1300-x100"
   },
   {
-   "clave": "prensa-1570501-344695d2",
-   "t": "📰 Sevilla–Racing Santander: «Peque, otra víctima de las lesiones de larga duración en el Sevilla FC» (101TV) · tenemos 1 post(s) de este partido: ganadores-laliga"
-  },
-  {
-   "clave": "prensa-1570502-IñigoVicente",
-   "t": "📰 Valencia–Espanyol: «Vicente Iborra, sancionado con dos partidos y se perderá el derbi ante el Valencia CF» (Nostresport) · tenemos 1 post(s) de este partido: ganadores-laliga"
-  },
-  {
-   "clave": "prensa-1570495-4abf89ae",
-   "t": "📰 Barcelona–Real Sociedad: «Guedes enciende las alarmas en la Real Sociedad por posible lesión | Analítica Fantasy» (Howl.Link) · tenemos 2 post(s) de este partido: ganadores-laliga, pick-seguro"
-  },
-  {
-   "clave": "prensa-1570495-78c91b2a",
-   "t": "📰 Barcelona–Real Sociedad: «Samuel Umititi habla sin tapujos de su lesión en el Barcelona: \"Necesitaba ayuda y cariño\"» (DAZN) · tenemos 2 post(s) de este partido: ganadores-laliga, pick-seguro"
-  },
-  {
-   "clave": "prensa-1557524-0d8c99ea",
-   "t": "📰 Manchester City–Hull City: «El Manchester City, en riesgo de ser sancionado con descenso, podría jugar en Europa» (Estadio Deportivo) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1557524-OMcBurnie",
-   "t": "📰 Manchester City–Hull City: «Oli McBurnie, cinco semanas de baja con el Hull City» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1557523-ee7d29ba",
-   "t": "📰 Liverpool–Tottenham: «¡Terrible lesión del juvenil del Liverpool Harvey Elliot!» (TUDN) · tenemos 2 post(s) de este partido: ganadores-premier, combi-500"
-  },
-  {
-   "clave": "prensa-1575261-RobertoFernández",
-   "t": "📰 FC Augsburg–SC Paderborn 07: «Peque Fernández sufre una lesión del ligamento cruzado anterior | Zona Mixta» (Howl.Link) · tenemos 2 post(s) de este partido: combi-500, ganadores-resto"
-  },
-  {
-   "clave": "prensa-1550244-RobertoFernández",
-   "t": "📰 Sassuolo–Parma: «Peque Fernández sufre una lesión del ligamento cruzado anterior | Zona Mixta» (Howl.Link) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
-   "clave": "prensa-1550238-e7d5b0ec",
-   "t": "📰 AS Roma–Juventus: «Roma-Juventus: Gasperini sancionado y duda con Dybala» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
    "clave": "bucle-avisos-2026121801",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
@@ -346,7 +306,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T01:04",
+ "revisado": "2026-12-18T01:15",
  "historial": [
   {
    "hora": "2026-12-18T01:04",
