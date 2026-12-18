@@ -11539,5 +11539,30 @@
    4,
    2
   ]
+ },
+ {
+  "tipster": "MisterBasquet 🏀",
+  "fuente": "-1002329712307/6949",
+  "dia": "2026-12-17",
+  "local": "Real Ávila",
+  "visitante": "Real Madrid",
+  "partido_id": 1654376,
+  "texto": "Gana el Real Madrid",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.39,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.03,
+   "prob_cuota": 0.719
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   3
+  ]
  }
 ]
