@@ -28860,6 +28860,12 @@
     "motivo": "Yellow Cards"
    },
    {
+    "equipo": 512,
+    "jugador": "O. Fayed",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
     "equipo": 487,
     "jugador": "A. Furlanetto",
     "tipo": "Missing Fixture",
@@ -28883,7 +28889,13 @@
    {
     "equipo": 427,
     "jugador": "G. Caschili",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 427,
+    "jugador": "T. Owusu",
+    "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
    {
@@ -28894,21 +28906,15 @@
    },
    {
     "equipo": 427,
-    "jugador": "T. Owusu",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 427,
     "jugador": "J. Seedorf",
     "tipo": "Questionable",
     "motivo": "Injury"
    },
    {
-    "equipo": 195,
-    "jugador": "M. Delanghe",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
+    "equipo": 427,
+    "jugador": "S. Valk",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    },
    {
     "equipo": 195,
@@ -28924,15 +28930,21 @@
    },
    {
     "equipo": 195,
-    "jugador": "T. Didillon Hodl",
-    "tipo": "Questionable",
-    "motivo": "Hamstring Injury"
+    "jugador": "F. Stam",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
    },
    {
     "equipo": 195,
-    "jugador": "F. Stam",
+    "jugador": "M. Delanghe",
     "tipo": "Questionable",
-    "motivo": "Leg Injury"
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "T. Didillon Hodl",
+    "tipo": "Questionable",
+    "motivo": "Hamstring Injury"
    },
    {
     "equipo": 195,
@@ -29029,12 +29041,6 @@
     "jugador": "I. Saibari",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 157,
-    "jugador": "J. Urbig",
-    "tipo": "Missing Fixture",
-    "motivo": "Head Injury"
    },
    {
     "equipo": 162,
@@ -30186,9 +30192,179 @@
     "motivo": "Calf Injury"
    }
   ],
-  "1575572": []
+  "1575572": [],
+  "1552269": [
+   {
+    "equipo": 207,
+    "jugador": "V. Jensen",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 207,
+    "jugador": "M. Jonathans",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 207,
+    "jugador": "N. Ohio",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 210,
+    "jugador": "R. Meerveld",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 210,
+    "jugador": "M. Willemsen",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   }
+  ],
+  "1570070": [],
+  "1550238": [
+   {
+    "equipo": 497,
+    "jugador": "G. Mancini",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "N. Molina",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "L. Pellegrini",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "D. Rensch",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "Wesley Franca",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "M. Hermoso",
+    "tipo": "Questionable",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "J. Cabal",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Grabara",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 496,
+    "jugador": "M. Locatelli",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "A. Milik",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Thuram",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "J. Ekhator",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   }
+  ],
+  "1570495": [
+   {
+    "equipo": 529,
+    "jugador": "R. Bardghji",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 529,
+    "jugador": "A. Christensen",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "F. de Jong",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "Lamine Yamal",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "Pedri",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "X. Espart",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Barrenetxea",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Odriozola",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 548,
+    "jugador": "C. Soler",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "G. Guedes",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   }
+  ],
+  "1653661": []
  },
- "ultima": "2026-12-18T14:29:22.253587+01:00",
+ "ultima": "2026-12-18T15:04:27.947235+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
