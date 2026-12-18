@@ -1,7 +1,7 @@
 # Liverpool – Tottenham
 **Premier League** · Regular Season - 16 · 19/12/2026 18:30 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 12:20_

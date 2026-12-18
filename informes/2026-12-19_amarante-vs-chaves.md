@@ -1,7 +1,7 @@
 # Amarante – Chaves
 **Segunda Liga** · Regular Season - 15 · 19/12/2026 15:00 (hora España) · Municipal de Amarante
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 12:19_

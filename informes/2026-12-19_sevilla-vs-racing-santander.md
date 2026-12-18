@@ -1,7 +1,7 @@
 # Sevilla – Racing Santander
 **LaLiga** · Regular Season - 17 · 19/12/2026 14:00 (hora España) · Estadio Ramón Sánchez-Pizjuán
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 12:19_

@@ -1,7 +1,7 @@
 # Excelsior – AZ Alkmaar
 **Eredivisie** · Regular Season - 17 · 19/12/2026 16:30 (hora España) · Van Donge & De Roo Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 12:20_

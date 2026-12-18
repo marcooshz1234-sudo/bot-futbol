@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 18/12/2026 12:21 (hora España). Partidos guardados en la base de datos: 3423._
+_Actualizado el 18/12/2026 13:38 (hora España). Partidos guardados en la base de datos: 3423._
 
 
 ## Viernes 18/12
@@ -125,8 +125,8 @@ _Actualizado el 18/12/2026 12:21 (hora España). Partidos guardados en la base d
 - 19:00 · Liga I · [Universitatea Craiova – Oţelul](informes/2026-12-21_universitatea-craiova-vs-otelul.md) · 1X2: 1.38 / 4.00 / 7.50
 - 19:45 · Primeira Liga · [Rio Ave – Benfica](informes/2026-12-21_rio-ave-vs-benfica.md) · 1X2: 19.00 / 8.50 / 1.12
 - 20:30 · Segunda División · [Celta de Vigo II – Eldense](informes/2026-12-21_celta-de-vigo-ii-vs-eldense.md) · 1X2: 2.70 / 3.10 / 2.70
-- 21:00 · LaLiga · [Athletic Club – Real Betis](informes/2026-12-21_athletic-club-vs-real-betis.md) · 1X2: 1.95 / 3.80 / 3.60
-- 21:00 · Premier League · [Chelsea – Aston Villa](informes/2026-12-21_chelsea-vs-aston-villa.md) · 1X2: 2.00 / 3.80 / 3.50
+- 21:00 · LaLiga · [Athletic Club – Real Betis](informes/2026-12-21_athletic-club-vs-real-betis.md) · 1X2: 1.91 / 3.80 / 3.70
+- 21:00 · Premier League · [Chelsea – Aston Villa](informes/2026-12-21_chelsea-vs-aston-villa.md) · 1X2: 2.00 / 3.80 / 3.40
 - 21:45 · Primeira Liga · [Famalicao – FC Porto](informes/2026-12-21_famalicao-vs-fc-porto.md) · 1X2: 6.50 / 4.33 / 1.48
 
 ## Martes 22/12
@@ -138,3 +138,8 @@ _Actualizado el 18/12/2026 12:21 (hora España). Partidos guardados en la base d
 ## Miércoles 23/12
 - 19:00 · Segunda Liga · [Portimonense – Lusitânia Lourosa](informes/2026-12-23_portimonense-vs-lusitania-lourosa.md) · 1X2: 2.45 / 2.88 / 2.75
 - 21:15 · Segunda Liga · [Tondela – Benfica B](informes/2026-12-23_tondela-vs-benfica-b.md) · 1X2: 1.80 / 3.40 / 3.80
+
+## Sábado 26/12
+- 13:30 · Premier League · [Aston Villa – Leeds](informes/2026-12-26_aston-villa-vs-leeds.md) · 1X2: 2.25 / 3.40 / 3.00
+- 13:30 · Championship · [Sheffield Utd – Middlesbrough](informes/2026-12-26_sheffield-utd-vs-middlesbrough.md)
+- 13:30 · Championship · [Bolton – Burnley](informes/2026-12-26_bolton-vs-burnley.md)

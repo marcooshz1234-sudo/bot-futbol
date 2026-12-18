@@ -38057,20 +38057,6 @@
     "cuotas_revisadas": "2026-12-18T11:00"
   },
   {
-    "id": "2026-12-18-escalera",
-    "fecha": "2026-12-18T12:35",
-    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 39,00€\n\n🇮🇹 Más de 10,5 córners en Frosinone–Lazio\n\n📈 Cuota @1,80\n💶 39,00€ → 70,20€\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550241|Corners Over Under|Over 10.5"
-    ],
-    "cuotas": [
-      1.8
-    ]
-  },
-  {
     "id": "2026-12-18-loca-th-1300-x100",
     "fecha": "2026-12-18T13:00",
     "texto": "🤑💸 LA CENTENARIA x51,39 🤑💸\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio marca en las dos partes\n✅ Gustav Isaksen marca\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Niclas Fullkrug: 4+ tiros\n✅ Niclas Fullkrug marca\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lecce +2,5 córners\n\n💰 CUOTA 51,39 aprox. · 10€ → 514€\n💚 ¡A POR EL VERDE! 💚",
@@ -38116,6 +38102,20 @@
       1.62
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-18-escalera",
+    "fecha": "2026-12-18T13:52",
+    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 39,00€\n\n🇮🇹 Más de 10,5 córners en Frosinone–Lazio\n\n📈 Cuota @1,80\n💶 39,00€ → 70,20€\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550241|Corners Over Under|Over 10.5"
+    ],
+    "cuotas": [
+      1.8
+    ]
   },
   {
     "id": "2026-12-18-loca-th-1400-x500",
@@ -38820,29 +38820,29 @@
   {
     "id": "2026-12-19-pick-seguro-3",
     "fecha": "2026-12-19T12:30",
-    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford – Newcastle · 13:30\n\n🍀 Lewis Miley: 1+ falta @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Hull City · 16:00\n\n🍀 Hull City saca 3 o más córners @1,73\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557519|Player Fouls Committed|Lewis Miley - 1"
+      "1557524|Away Corners Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.5
+      1.73
     ]
   },
   {
     "id": "2026-12-19-pick-seguro-4",
     "fecha": "2026-12-19T13:30",
-    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇩🇪 FC Augsburg – SC Paderborn 07 · 15:30\n\n🍀 SC Paderborn 07 saca menos de 4,5 córners @1,67\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Leeds – Fulham · 16:00\n\n🍀 Leeds saca menos de 5,5 córners @1,80\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1575261|Away Corners Over/Under|Under 4.5"
+      "1557522|Home Corners Over/Under|Under 5.5"
     ],
     "cuotas": [
-      1.67
+      1.8
     ]
   },
   {
@@ -38901,43 +38901,15 @@
   {
     "id": "2026-12-19-pick-seguro-5",
     "fecha": "2026-12-19T15:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇮🇹 AC Milan – Como · 18:00\n\n🍀 AC Milan saca menos de 4,5 córners @1,62\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth – Coventry · 16:00\n\n🍀 Coventry marca @1,62\n🧠 Stake 3/10\n\n👨‍💻 El Coventry ha marcado en 7 de sus últimos 10.\n👨‍💻 El Bournemouth ha encajado en 8 de sus últimos 10.\n👨‍💻 Bournemouth jugó hace 2 días: puede llegar cansado\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550237|Home Corners Over/Under|Under 4.5"
+      "1557518|Total - Away|Over 0.5"
     ],
     "cuotas": [
       1.62
-    ]
-  },
-  {
-    "id": "2026-12-19-pick-seguro-6",
-    "fecha": "2026-12-19T16:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n⚽ Osasuna – Villarreal · 18:30\n\n🍀 Osasuna marca menos de 1,5 @1,50\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570499|Total - Home|Under 1.5"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-19-pick-seguro-7",
-    "fecha": "2026-12-19T17:15",
-    "texto": "Os dejo el pick, familia 👇\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Tottenham · 18:30\n\n🍀 Tottenham marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Tottenham ha marcado en 8 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n👨‍💻 Liverpool jugó hace 2 días: puede llegar cansado\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557523|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.36
     ]
   },
   {
@@ -39011,15 +38983,15 @@
   {
     "id": "2026-12-19-pick-seguro-2",
     "fecha": "2026-12-19T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇮🇹 AS Roma – Juventus · 20:45\n\n🍀 Más de 2,5 goles en AS Roma–Juventus @1,73\n🧠 Stake 4/10\n\n👨‍💻 Más de 2,5 goles en 8 de los últimos 10 partidos del AS Roma.\n👨‍💻 Y en 9 de los últimos 10 del Juventus.\n👨‍💻 Los partidos del AS Roma llevan 3,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇮🇹 AS Roma – Juventus · 20:45\n\n🍀 Leonardo Balerdi: 2+ faltas @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550238|Goals Over/Under|Over 2.5"
+      "1550238|Player Fouls Committed|Leonardo Balerdi - 2"
     ],
     "cuotas": [
-      1.73
+      1.5
     ]
   },
   {
@@ -39275,15 +39247,15 @@
   {
     "id": "2026-12-20-pick-seguro-3",
     "fecha": "2026-12-20T12:30",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Venezia – Monza · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Manchester United · 17:30\n\n🍀 Bruno Fernandes: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550246|Player Fouls Committed|Kike Perez - 2"
+      "1557517|Away Player Shots|Bruno Fernandes - 2"
     ],
     "cuotas": [
-      1.67
+      1.44
     ]
   },
   {
@@ -39356,15 +39328,29 @@
   {
     "id": "2026-12-20-pick-seguro-5",
     "fecha": "2026-12-20T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇪🇸 Deportivo La Coruna – Real Madrid · 21:00\n\n🍀 Más de 9,5 córners en Deportivo La Coruna–Real Madrid @1,73\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Celta Vigo – Atletico Madrid · 16:15\n\n🍀 Celta Vigo marca @1,50\n🧠 Stake 3/10\n\n👨‍💻 El Celta Vigo ha marcado en 8 de sus últimos 10.\n👨‍💻 El Atletico Madrid ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570497|Corners Over Under|Over 9.5"
+      "1570496|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.73
+      1.5
+    ]
+  },
+  {
+    "id": "2026-12-20-pick-seguro-6",
+    "fecha": "2026-12-20T16:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Getafe – Levante · 18:30\n\n🍀 Levante marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 El Levante ha marcado en 7 de sus últimos 10.\n👨‍💻 El Getafe ha encajado en 9 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570498|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
     ]
   },
   {
@@ -39440,12 +39426,12 @@
   {
     "id": "2026-12-20-pick-seguro-2",
     "fecha": "2026-12-20T18:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Atalanta – Napoli · 20:45\n\n🍀 Atalanta o empate @1,50\n🧠 Stake 4/10\n\n👨‍💻 El Atalanta no ha perdido en 9 de sus últimos 10.\n👨‍💻 El Atalanta ha ganado 4 de sus últimos 5 partidos.\n👨‍💻 El Napoli solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n\n🇩🇪 FC Schalke 04 – Borussia Mönchengladbach · 19:30\n\n🍀 Mertcan Ayhan: 1+ falta @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550239|Double Chance|Home/Draw"
+      "1575263|Player Fouls Committed|Mertcan Ayhan - 1"
     ],
     "cuotas": [
       1.5
@@ -39527,23 +39513,21 @@
   {
     "id": "2026-12-21-estrella-1570494",
     "fecha": "2026-12-21T20:25",
-    "texto": "Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Marc Bartra comete 1+ faltas\n🍀 Nico Williams: 2+ tiros\n🍀 Hugo Rincon: 1+ tiros\n🍀 Nelson Deossa: 2+ tiros\n🍀 Athletic Club hace más tiros\n\n📈 Cuota @10,24 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Marc Bartra comete 1+ faltas\n🍀 Hugo Rincon: 1+ tiros\n🍀 Nelson Deossa: 2+ tiros\n🍀 Real Betis marca\n\n📈 Cuota @6,90 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1570494|Player Fouls Committed|Marc Bartra - 1",
-      "1570494|Home Player Shots|Nico Williams - 2",
       "1570494|Home Player Shots|Hugo Rincon - 1",
       "1570494|Away Player Shots|Nelson Deossa - 2",
-      "1570494|Shots.1x2|Home"
+      "1570494|Total - Away|Over 0.5"
     ],
     "cuotas": [
       1.73,
-      1.25,
       2.0,
       1.57,
-      1.44
+      1.36
     ],
     "espera_alineacion": true,
     "tarjeta": {
@@ -39557,7 +39541,7 @@
       "liga": "LaLiga"
     },
     "solo_redes": true,
-    "cuota_total": 10.24,
+    "cuota_total": 6.9,
     "cuota_calculada": true
   },
   {

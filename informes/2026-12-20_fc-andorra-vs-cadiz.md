@@ -1,7 +1,7 @@
 # FC Andorra – Cadiz
 **Segunda División** · Regular Season - 19 · 20/12/2026 18:30 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 12:21_
