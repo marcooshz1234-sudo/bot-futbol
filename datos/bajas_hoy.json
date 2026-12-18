@@ -29802,9 +29802,92 @@
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
    }
+  ],
+  "1570502": [
+   {
+    "equipo": 532,
+    "jugador": "S. Canos",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 532,
+    "jugador": "A. Dieng",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 532,
+    "jugador": "H. Duro",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 532,
+    "jugador": "D. Lopez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 540,
+    "jugador": "A. Calatrava",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 540,
+    "jugador": "K. Garcia",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 540,
+    "jugador": "G. Moscardo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
+  ],
+  "1570075": [],
+  "1552262": [
+   {
+    "equipo": 201,
+    "jugador": "J. Hornkamp",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "A. Oufkir",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Toe"
+   },
+   {
+    "equipo": 201,
+    "jugador": "S. Resink",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 201,
+    "jugador": "L. Schouten",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "K. Smit",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "Weslley Patati",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
   ]
  },
- "ultima": "2026-12-18T10:11:15.758867+01:00",
+ "ultima": "2026-12-18T10:42:49.649339+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
