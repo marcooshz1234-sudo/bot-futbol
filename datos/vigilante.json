@@ -266,24 +266,25 @@
   "bucle-avisos-2026121804": "2026-12-18T04:01",
   "bucle-combis_semana-2026121804": "2026-12-18T04:01",
   "bucle-avisos-2026121805": "2026-12-18T05:00",
-  "bucle-combis_semana-2026121805": "2026-12-18T05:00"
+  "bucle-combis_semana-2026121805": "2026-12-18T05:00",
+  "prensa-1550237-4ab5282a": "2026-12-18T05:31"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-18-1550241|To Win Either Half|Away",
@@ -292,6 +293,10 @@
   {
    "clave": "repe-2026-12-18-1550243|Home Corners Over/Under|Over 2.5",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-0030-x100, loca-th-1300-x100)"
+  },
+  {
+   "clave": "prensa-1550237-4ab5282a",
+   "t": "📰 AC Milan–Como: «El posible traspaso de Endrick al AC Milan en enero queda descartado — Fabrizio Romano» (Tribuna.com) · tenemos 1 post(s) de este partido: estrella-1550237"
   },
   {
    "clave": "bucle-avisos-2026121805",
@@ -306,8 +311,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T05:21",
+ "revisado": "2026-12-18T05:31",
  "historial": [
+  {
+   "hora": "2026-12-18T05:31",
+   "t": "📰 AC Milan–Como: «El posible traspaso de Endrick al AC Milan en enero queda descartado — Fabrizio Romano» (Tribuna.com) · tenemos 1 post(s) de este partido: estrella-1550237",
+   "k": "prensa-1550237-4ab5282a"
+  },
   {
    "hora": "2026-12-18T05:00",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -602,11 +612,6 @@
    "hora": "2026-12-17T15:01",
    "t": "📰 Bayern München–Werder Bremen: «Kompany descarta inseguridad en el Bayern antes de recibir al Werder Bremen» (Diario Ahora) · tenemos 2 post(s) de este partido: pick-seguro, estrella-1575257",
    "k": "prensa-1575257-2bfcd584"
-  },
-  {
-   "hora": "2026-12-17T15:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121715"
   }
  ]
 }
