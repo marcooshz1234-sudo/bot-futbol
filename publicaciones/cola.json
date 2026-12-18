@@ -11761,7 +11761,14 @@
       "telegram"
     ],
     "enviado": "2026-12-18T19:47",
-    "mensaje_id": 925
+    "mensaje_id": 925,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-18-verde-auto-2026-12-18-pick-claude-niza-ambos-th",
@@ -11776,6 +11783,13 @@
     ],
     "de_telegram": "2026-12-18-pick-claude-niza-ambos",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17877716274644357"
+    }
   }
 ]
