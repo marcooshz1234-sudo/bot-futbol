@@ -106,7 +106,7 @@
    "justa": 1.82,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Bayonne",
@@ -132,7 +132,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-18T09:36",
+  "hora": "2026-12-18T09:56",
   "revisadas": 0,
   "mejor": null
  },
