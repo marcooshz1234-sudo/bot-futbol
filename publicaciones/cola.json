@@ -11471,5 +11471,27 @@
     "ok_marcos": false,
     "nota": "Claude 18/12 · feed bet365 04:30",
     "texto": "Pick para el viernes de Bundesliga ⚽\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n\n🍀 2 o más goles en la 2ª parte @1,50\n\n🔎 Por qué:\n• En 8 de los 10 últimos partidos del Bayern en casa hubo 2+ goles tras el descanso.\n• El Bayern mete 2,3 goles de media solo en las segundas partes en casa.\n\n🧠 Stake 4/10"
+  },
+  {
+    "id": "2026-12-18-pick-tip-pablo-remates",
+    "fecha": "2026-12-18T09:40",
+    "sel": [
+      "1550241|Total Shots|Under 37.5"
+    ],
+    "cuotas": [
+      1.55
+    ],
+    "origen": "tipster",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "prob_estimada": 0.75,
+    "nota": "Marcos 18/12 09:34: «la de los remates del tipster la vas a meter ya como pick de hoy» (PABLO ANALISTA, @1,55)",
+    "texto": "Pick para el viernes de Serie A ⚽\n\n🇮🇹 Frosinone – Lazio · 18:30 (Serie A)\n\n🍀 Menos de 37,5 remates en el partido @1,55\n\n🔎 Por qué:\n• Los 10 últimos partidos de la Lazio fuera acabaron con menos de 37,5 remates (25 de media).\n• Partido de Serie A cerrado: la Lazio llega con 9 partidos fuera sin perder en sus 10 últimos.\n\n🧠 Stake 4/10",
+    "tipster_bueno": true
   }
 ]
