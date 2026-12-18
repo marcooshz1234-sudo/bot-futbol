@@ -29038,6 +29038,12 @@
    },
    {
     "equipo": 157,
+    "jugador": "A. Pavlovic",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 157,
     "jugador": "I. Saibari",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
@@ -29129,6 +29135,12 @@
    },
    {
     "equipo": 55,
+    "jugador": "K. Furo",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 55,
     "jugador": "R. Henry",
     "tipo": "Missing Fixture",
     "motivo": "Hip Injury"
@@ -29143,25 +29155,13 @@
     "equipo": 55,
     "jugador": "J. Schuster",
     "tipo": "Missing Fixture",
-    "motivo": "Knock"
+    "motivo": "Foot Injury"
    },
    {
     "equipo": 55,
     "jugador": "C. Wilson",
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
-   },
-   {
-    "equipo": 55,
-    "jugador": "K. Furo",
-    "tipo": "Questionable",
-    "motivo": "Surgery"
-   },
-   {
-    "equipo": 55,
-    "jugador": "Y. Yarmolyuk",
-    "tipo": "Questionable",
-    "motivo": "Concussion"
    },
    {
     "equipo": 34,
@@ -29310,15 +29310,15 @@
    },
    {
     "equipo": 536,
-    "jugador": "M. Sierra",
+    "jugador": "Marcao",
     "tipo": "Missing Fixture",
-    "motivo": "Shoulder Injury"
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 536,
-    "jugador": "A. Sangante",
-    "tipo": "Questionable",
-    "motivo": "Leg Injury"
+    "jugador": "M. Sierra",
+    "tipo": "Missing Fixture",
+    "motivo": "Shoulder Injury"
    },
    {
     "equipo": 4665,
@@ -29402,20 +29402,20 @@
   "1575265": [
    {
     "equipo": 164,
+    "jugador": "D. Kohr",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 164,
     "jugador": "K. Potulski",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
    },
    {
     "equipo": 164,
-    "jugador": "Silas",
-    "tipo": "Missing Fixture",
-    "motivo": "Broken Shinbone"
-   },
-   {
-    "equipo": 164,
     "jugador": "K. Sano",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Eye Injury"
    },
    {
@@ -29507,12 +29507,6 @@
     "motivo": "Illness"
    },
    {
-    "equipo": 168,
-    "jugador": "M. Terrier",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
     "equipo": 169,
     "jugador": "R. Koch",
     "tipo": "Missing Fixture",
@@ -29520,6 +29514,12 @@
    }
   ],
   "1575264": [
+   {
+    "equipo": 1660,
+    "jugador": "C. Campbell",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
    {
     "equipo": 175,
     "jugador": "M. Muheim",
@@ -29563,12 +29563,6 @@
     "jugador": "N. Okafor",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
-   },
-   {
-    "equipo": 63,
-    "jugador": "G. Gudmundsson",
-    "tipo": "Questionable",
-    "motivo": "Knock"
    },
    {
     "equipo": 36,
@@ -30335,7 +30329,7 @@
   "1653661": [],
   "1575573": []
  },
- "ultima": "2026-12-18T18:53:25.809668+01:00",
+ "ultima": "2026-12-18T19:29:08.629158+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
