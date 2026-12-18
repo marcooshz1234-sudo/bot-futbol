@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 19:54",
+ "actualizado": "2026-12-18 20:04",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4552,
-   "hoy": 13,
+   "seguidores": 4553,
+   "hoy": 14,
    "serie": [
     4481,
     4487,
@@ -24,7 +24,7 @@
     4532,
     4531,
     4539,
-    4552
+    4553
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5192,
- "total_hoy": 12,
+ "total": 5193,
+ "total_hoy": 13,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "19:55",
+  "hora": "23:00",
   "dia": "2026-12-18",
-  "titulo": "Hoy hay partidazo bayern münchen werde"
+  "titulo": "3 picks para mañana"
  },
  "ayer": {
   "aciertos": 1,
@@ -408,7 +408,7 @@
   },
   "2026-12-18": {
    "instagram": 65,
-   "threads": 4552,
+   "threads": 4553,
    "facebook": 1,
    "telegram": 574
   }

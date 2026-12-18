@@ -11587,5 +11587,69 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-19-loca-th-noche-2230-duelo",
+  "fecha": "2026-12-18T22:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570501|Home Player Shots|Felix Correia - 2",
+   "1570501|Away Player Shots|Sergio Canales - 2"
+  ],
+  "cuotas": [
+   1.44,
+   1.44
+  ],
+  "real": 2.11,
+  "multiplicando": 2.074,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-19-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-18T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575265|Away Player Shots|Said El Mala - 3",
+   "1575265|Away Player Shots|Mikey Moore - 2",
+   "1575265|Both Teams Score|Yes",
+   "1575265|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.5,
+   1.5,
+   1.53,
+   1.73
+  ],
+  "real": 5.18,
+  "multiplicando": 5.956,
+  "aj": 0.7513912102646128,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
