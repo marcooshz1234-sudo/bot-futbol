@@ -37894,7 +37894,7 @@
       2.25,
       2.5,
       2.5,
-      2.88,
+      2.75,
       1.62
     ],
     "solo_en": [
@@ -37906,7 +37906,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T11:34"
   },
   {
     "id": "2026-12-18-combi-tres",
