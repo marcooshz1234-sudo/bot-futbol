@@ -39744,8 +39744,8 @@
       "1570495|Results/Both Teams Score|Home/Yes"
     ],
     "cuotas": [
-      3.1,
-      2.88,
+      3.0,
+      2.75,
       4.0,
       1.91
     ],
@@ -39796,7 +39796,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-18T20:09"
   },
   {
     "id": "2026-12-19-loca-th-noche-2230-duelo",
