@@ -1,10 +1,10 @@
 # Millwall – Charlton
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:19_
+_Actualizadas: 18/12 20:04_
 
 - **1X2:** 1 **1.80**  ·  X **3.75**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.95**
@@ -52,7 +52,7 @@ _Actualizadas: 18/12 12:19_
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **1.85**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.20**
 - **Home Team Total Cards:**
     - 2,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**

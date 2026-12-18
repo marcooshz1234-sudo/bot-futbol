@@ -1,12 +1,12 @@
 # Genoa – Udinese
 **Serie A** · Regular Season - 16 · 20/12/2026 18:00 (hora España) · Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
-- **1X2:** 1 **2.30**  ·  X **3.10**  ·  2 **3.50**
+- **1X2:** 1 **2.30**  ·  X **3.00**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.36**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**
@@ -51,7 +51,7 @@ _Actualizadas: 18/12 12:21_
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
     - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
 - **Home Team Total Cards:**
     - 1,5: más **1.83** · menos **1.83**
 - **Away Team Total Cards:**

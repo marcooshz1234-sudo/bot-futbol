@@ -1,13 +1,13 @@
 # Torreense – Feirense
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 19:00 (hora España) · Estadio Manuel Marques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
 - **1X2:** 1 **1.67**  ·  X **3.50**  ·  2 **5.00**
-- **Doble oportunidad:** 1X **1.17**  ·  12 **1.28**  ·  X2 **2.00**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.28**  ·  X2 **2.15**
 - **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
     - 0,5: más **1.06** · menos **10.00**
@@ -21,13 +21,12 @@ _Actualizadas: 18/12 12:21_
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
     - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.91** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.62** · menos **2.20**
-    - 1,5: más **4.00** · menos **1.22**
-    - 2,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
 - **Córners más/menos:**
     - 9,5: más **1.82** · menos **1.98**
 - **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
@@ -38,10 +37,10 @@ _Actualizadas: 18/12 12:21_
     - 2,5: más **5.00** · menos **1.17**
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.62**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.75**
 - **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **7.00**
-- **Win Both Halves:** 1 **5.00**  ·  2 **19.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.75**  ·  Draw/No **9.00**  ·  Away/No **8.00**
+- **Win Both Halves:** 1 **5.00**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **9.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.20**
 - **Home Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**

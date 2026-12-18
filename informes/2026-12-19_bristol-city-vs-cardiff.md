@@ -1,17 +1,17 @@
 # Bristol City – Cardiff
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · Ashton Gate Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:19_
+_Actualizadas: 18/12 20:04_
 
 - **1X2:** 1 **2.62**  ·  X **3.75**  ·  2 **2.40**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.25**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.50**
+    - 2,5: más **1.57** · menos **2.38**
     - 3,5: más **2.30** · menos **1.62**
     - 4,5: más **4.00** · menos **1.25**
     - 5,5: más **7.00** · menos **1.10**
@@ -30,7 +30,7 @@ _Actualizadas: 18/12 12:19_
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 10,5: más **1.90** · menos **1.90**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **2.10**  ·  X **8.50**  ·  2 **1.95**
 - **Tarjetas más/menos:**
     - 4,5: más **1.91** · menos **1.80**
@@ -51,7 +51,7 @@ _Actualizadas: 18/12 12:19_
     - 4,5: más **1.62** · menos **2.20**
 - **Away Corners Over/Under:**
     - 5,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.05**  ·  Menos de 5 **1.75**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.40**  ·  Menos de 5 **2.05**
 - **Home Team Total Cards:**
     - 2,5: más **2.38** · menos **1.53**
 - **Away Team Total Cards:**

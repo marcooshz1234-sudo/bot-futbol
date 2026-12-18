@@ -1,10 +1,10 @@
 # GO Ahead Eagles – Ajax
 **Eredivisie** · Regular Season - 17 · 20/12/2026 16:45 (hora España) · De Adelaarshorst
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
 - **1X2:** 1 **4.75**  ·  X **4.50**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.18**  ·  X2 **1.18**
@@ -114,7 +114,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **GO Ahead Eagles:** P. Saathof (baja, Knee Injury - ACL); D. James (duda, Knock); R. Margaret (duda, Injury); M. Meulensteen (duda, Knee Injury)
-**Ajax:** D. Blind (baja, Leg Injury); K. Dolberg (baja, Knee Injury - ACL); O. Edvardsen (baja, Injury); J. Mokio (baja, Broken Leg); O. Wijndal (baja, Knee Injury)
+**Ajax:** D. Blind (baja, Leg Injury); K. Dolberg (baja, Knee Injury - ACL); O. Edvardsen (baja, Injury); J. Mokio (baja, Broken Leg); O. Wijndal (baja, Knee Injury); M. Verkuijl (duda, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-17 · Eredivisie: Ajax 2-2 GO Ahead Eagles

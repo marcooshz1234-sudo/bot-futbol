@@ -1,10 +1,10 @@
 # Sepsi OSK Sfantu Gheorghe – Csikszereda
 **Liga I** · Regular Season - 20 · 19/12/2026 12:30 (hora España) · Stadionul Sepsi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:19_
+_Actualizadas: 18/12 20:03_
 
 - **1X2:** 1 **1.75**  ·  X **3.30**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.91**
@@ -30,8 +30,9 @@ _Actualizadas: 18/12 12:19_
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
-    - 9: más **1.98** · menos **1.82**
-- **Córners 1X2:** 1 **1.40**  ·  X **8.50**  ·  2 **3.60**
+    - 9: más **1.88** · menos **1.92**
+    - 9,5: más **2.10** · menos **1.67**
+- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.40**
 - **1X2 descanso:** 1 **2.40**  ·  X **2.20**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -48,8 +49,8 @@ _Actualizadas: 18/12 12:19_
 - **Home Corners Over/Under:**
     - 5,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
-    - 3,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
+    - 3,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 
 ## Estadísticas de equipo
 | | Sepsi OSK Sfantu Gheorghe (total) | Sepsi OSK Sfantu Gheorghe en casa | Csikszereda (total) | Csikszereda fuera |

@@ -1,10 +1,10 @@
 # Lecco – Renate
 **Serie C** · Girone A - 19 · 20/12/2026 17:30 (hora España) · Stadio Rigamonti Ceppi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
 - **1X2:** 1 **2.20**  ·  X **3.20**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.55**

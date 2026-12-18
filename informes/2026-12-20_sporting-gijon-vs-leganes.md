@@ -1,10 +1,10 @@
 # Sporting Gijon – Leganes
 **Segunda División** · Regular Season - 19 · 20/12/2026 18:30 (hora España) · El Molinón-Enrique Castro Quini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
 - **1X2:** 1 **1.95**  ·  X **3.30**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.33**  ·  X2 **1.80**

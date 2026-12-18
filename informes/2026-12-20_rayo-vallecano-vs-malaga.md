@@ -1,10 +1,10 @@
 # Rayo Vallecano – Malaga
 **LaLiga** · Regular Season - 17 · 20/12/2026 14:00 (hora España) · Estadio de Vallecas
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:05_
 
 - **1X2:** 1 **1.57**  ·  X **4.10**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.30**
@@ -53,7 +53,7 @@ _Actualizadas: 18/12 12:20_
     - 3,5: más **1.67** · menos **2.10**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.78**  ·  Menos de 4.5 **2.02**
 - **Total ShotOnGoal:**
-    - 10,5: más **2.10** · menos **1.67**
+    - 10,5: más **2.00** · menos **1.73**
 - **ShotOnTarget 1x2:** 1 **1.36**  ·  X **8.50**  ·  2 **3.75**
 - **Total Shots:**
     - 29,5: más **1.91** · menos **1.80**
@@ -122,7 +122,7 @@ _Actualizadas: 18/12 12:20_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Rayo Vallecano:** A. Batalla (baja, Broken Fibula); P. Diaz (baja, Red Card); Luiz Felipe (baja, Knee Injury); F. Lejeune (duda, Muscle Injury); J. Vertrouwd (duda, Injury)
+**Rayo Vallecano:** A. Batalla (baja, Broken Fibula); P. Diaz (baja, Red Card); Luiz Felipe (baja, Knee Injury); Alemao (duda, Injury); J. Vertrouwd (duda, Injury)
 **Malaga:** C. Dotor (baja, Muscle Injury); R. Garrido (baja, Hamstring Injury); J. Lobete (baja, Knee Injury - ACL); A. Ochoa (baja, Knee Injury); C. Puga (baja, Yellow Cards); D. Lorenzo (duda, Calf Injury); J. Salinas (duda, Broken Nose)
 
 ## Enfrentamientos directos recientes

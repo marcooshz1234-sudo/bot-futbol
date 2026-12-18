@@ -1,12 +1,12 @@
 # Sassuolo – Parma
 **Serie A** · Regular Season - 16 · 19/12/2026 15:00 (hora España) · Mapei Stadium – Città del Tricolore
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:19_
+_Actualizadas: 18/12 20:04_
 
-- **1X2:** 1 **1.90**  ·  X **3.60**  ·  2 **4.10**
+- **1X2:** 1 **1.90**  ·  X **3.50**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**

@@ -1,13 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-18 13:42 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
-
-## Viernes 18/12
-
-| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
-|---|---|---|---|---|---|
-| 18:30 | Más de 10,5 córners en Frosinone–Lazio | corners | 1.80 | 80% | Frosinone 8/10 · Lazio 8/10 |
-| 18:30 | Más de 10 córners en Frosinone–Lazio | corners | 1.78 | 80% | Frosinone 8/10 · Lazio 8/10 |
+_Generado el 2026-12-18 20:10 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Sábado 19/12
 
@@ -43,4 +36,10 @@ _Generado el 2026-12-18 13:42 (hora España). Cuotas de Bet365. Criterio: cuota 
 | 16:15 | Tenerife gana alguna de las dos partes | resultado | 1.73 | 75% | Tenerife 7/10 · Oviedo 8/10 |
 | 17:30 | Ambos marcan en Arsenal–Manchester United | goles | 1.67 | 75% | Arsenal 8/10 · Manchester United 7/10 |
 | 16:15 | Mikel Goti: 1+ tiros | jugador | 1.30 | 90% | Mikel Goti 9/10 |
-| 21:00 | Deportivo La Coruna marca | goles | 1.62 | 75% | Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10 |
+| 21:00 | Deportivo La Coruna marca | goles | 1.67 | 75% | Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10 |
+
+## Sábado 26/12
+
+| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
+|---|---|---|---|---|---|
+| 16:00 | Rodrigo Muniz: 2+ tiros | jugador | 1.25 | 88% | Rodrigo Muniz 7/8 |

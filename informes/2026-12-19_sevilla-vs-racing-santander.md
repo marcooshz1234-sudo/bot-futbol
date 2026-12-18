@@ -1,12 +1,12 @@
 # Sevilla – Racing Santander
 **LaLiga** · Regular Season - 17 · 19/12/2026 14:00 (hora España) · Estadio Ramón Sánchez-Pizjuán
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:19_
+_Actualizadas: 18/12 20:04_
 
-- **1X2:** 1 **1.55**  ·  X **4.50**  ·  2 **5.25**
+- **1X2:** 1 **1.53**  ·  X **4.50**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.18**  ·  X2 **2.38**
 - **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
@@ -124,7 +124,7 @@ _Actualizadas: 18/12 12:19_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Sevilla:** J. Carmona (baja, Broken Leg); P. Fernandez (baja, Knee Injury - ACL); A. Gonzalez (baja, Knee Injury - ACL); M. Sierra (baja, Shoulder Injury); A. Sangante (duda, Leg Injury)
+**Sevilla:** J. Carmona (baja, Broken Leg); P. Fernandez (baja, Knee Injury - ACL); A. Gonzalez (baja, Knee Injury - ACL); Marcao (baja, Muscle Injury); M. Sierra (baja, Shoulder Injury)
 **Racing Santander:** P. Garcia (baja, Muscle Injury); M. Gueye (baja, Muscle Injury); A. Mantilla (baja, Knee Injury - ACL); A. Martin (baja, Muscle Injury); P. Ramon (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes

@@ -1,12 +1,12 @@
 # FC Botosani – FCSB
 **Liga I** · Regular Season - 20 · 19/12/2026 18:00 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:04_
 
-- **1X2:** 1 **4.10**  ·  X **3.60**  ·  2 **1.67**
+- **1X2:** 1 **4.33**  ·  X **3.70**  ·  2 **1.65**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.25**  ·  X2 **1.20**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
@@ -20,18 +20,20 @@ _Actualizadas: 18/12 12:20_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.75** · menos **1.40**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.12** · menos **6.00**
-    - 1,5: más **1.62** · menos **2.20**
-    - 2,5: más **3.00** · menos **1.36**
-    - 3,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 8,5: más **1.78** · menos **2.02**
-- **Córners 1X2:** 1 **2.62**  ·  X **8.00**  ·  2 **1.62**
-- **1X2 descanso:** 1 **4.50**  ·  X **2.50**  ·  2 **2.25**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **1.88** · menos **1.92**
+    - 9,5: más **2.10** · menos **1.67**
+- **Córners 1X2:** 1 **2.75**  ·  X **8.00**  ·  2 **1.57**
+- **1X2 descanso:** 1 **4.50**  ·  X **2.50**  ·  2 **2.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
@@ -39,16 +41,17 @@ _Actualizadas: 18/12 12:20_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **2.38**  ·  2 **1.40**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.36**
 - **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.38**
-- **Win Both Halves:** 1 **17.00**  ·  2 **4.50**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.10**  ·  Home/No **9.00**  ·  Draw/No **15.00**  ·  Away/No **3.40**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.00**
+- **Win Both Halves:** 1 **17.00**  ·  2 **4.33**
+- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.10**  ·  Home/No **10.00**  ·  Draw/No **15.00**  ·  Away/No **3.40**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 3,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.25**  ·  Menos de 4 **2.30**
+    - 4,5: más **1.62** · menos **2.20**
+    - 5,5: más **2.20** · menos **1.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 
 ## Estadísticas de equipo
 | | FC Botosani (total) | FC Botosani en casa | FCSB (total) | FCSB fuera |

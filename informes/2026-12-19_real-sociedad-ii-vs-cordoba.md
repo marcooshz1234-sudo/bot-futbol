@@ -1,10 +1,10 @@
 # Real Sociedad II – Cordoba
 **Segunda División** · Regular Season - 19 · 19/12/2026 18:30 (hora España) · Estadio Ciudad Deportiva Zubieta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:04_
 
 - **1X2:** 1 **2.90**  ·  X **3.60**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.28**  ·  X2 **1.40**

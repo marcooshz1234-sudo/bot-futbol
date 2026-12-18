@@ -1,20 +1,21 @@
 # Sunderland – Crystal Palace
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
-- **1X2:** 1 **2.30**  ·  X **3.25**  ·  2 **3.25**
-- **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.57**
+- **1X2:** 1 **2.30**  ·  X **3.30**  ·  2 **3.20**
+- **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.30** · menos **3.50**
     - 2,5: más **2.00** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.30**
+    - 3,5: más **3.40** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **2.75** · menos **1.40**
@@ -50,7 +51,7 @@ _Actualizadas: 18/12 12:21_
     - 5,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 - **Home Team Total Cards:**
     - 1,5: más **1.50** · menos **2.50**
 - **Away Team Total Cards:**
@@ -127,7 +128,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Sunderland:** O. Alderete (baja, Personal Reasons); D. Ballard (baja, Muscle Injury); A. Browne (baja, Ankle Injury); W. Isidor (baja, Muscle Injury); R. Mundle (baja, Knee Injury); C. Talbi (baja, Muscle Injury); G. Xhaka (baja, Calf Injury); E. Le Fee (duda, Muscle Injury); C. Rigg (duda, Injury); N. Sadiki (duda, Calf Injury)
-**Crystal Palace:** T. Mitchell (baja, Knee Injury); C. Riad (baja, Knee Injury - ACL); I. Sarr (baja, Groin Injury)
+**Crystal Palace:** H. Ahanor (baja, Hamstring Injury); C. Doucoure (baja, Injury); T. Mitchell (baja, Knee Injury); C. Riad (baja, Knee Injury - ACL); I. Sarr (baja, Groin Injury); Q. Timber (baja, Ankle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-17 · Premier League: Sunderland 2-1 Crystal Palace

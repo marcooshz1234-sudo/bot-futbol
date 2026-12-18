@@ -1,0 +1,179 @@
+# Everton – Sunderland
+**Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Hill Dickinson Stadium
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
+
+## Cuotas Bet365
+_Actualizadas: 18/12 20:06_
+
+- **1X2:** 1 **1.83**  ·  X **3.40**  ·  2 **4.33**
+- **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.91**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.10** · menos **1.73**
+    - 3,5: más **4.00** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **2.50**  ·  X **2.10**  ·  2 **4.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.50**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **6.50**
+- **Win Both Halves:** 1 **5.50**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **8.50**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
+- **Away Player Shots On Target Total:** Thomas Meunier **67.00**  ·  Malick Fofana **41.00**  ·  Trai Hume **29.00**  ·  Brian Brobbey **11.00**  ·  Habib Diarra **41.00**  ·  Hayden Hackney **51.00**  ·  Timur Tutierov **17.00**  ·  Jack Whittaker **51.00**  ·  Jenson Jones **101.00**  ·  Carlos Alcaraz **41.00**  ·  Wilson Isidor **23.00**  ·  Ainsley Maitland-Niles **81.00**  ·  Chris Rigg **67.00**  ·  Alan Browne **51.00**  ·  Luke O'Nien **41.00**  ·  Kevin Danso **34.00**  ·  Dayann Methalie **51.00**  ·  Nilson Angulo **34.00**  ·  Chemsdine Talbi **51.00**  ·  Noah Sadiki **101.00**  ·  Merlin Rohl **51.00**  ·  Vitaliy Mykolenko **81.00**  ·  Christian Norgaard **29.00**  ·  Enzo Le Fee **51.00**  ·  Reinildo Mandava **29.00**  ·  Braiden Graham **15.00**  ·  Jocelin Ta Bi **51.00**  ·  Finn Geragusyan **11.00**  ·  Jules Ahoka **41.00**  ·  Tom Proctor **67.00**  ·  Felix Scott **67.00**  ·  Omar Alderete **21.00**  ·  Kiernan Dewsbury-Hall **34.00**  ·  Jack Grealish **41.00**  ·  Jake O'Brien **15.00**  ·  James Garner **51.00**  ·  James Tarkowski **12.00**  ·  Jarrad Branthwaite **13.00**  ·  Michael Keane **12.00**  ·  Tyler Dibling **29.00**  ·  Brennan Johnson **23.00**  ·  Tyrique George **21.00**  ·  Thierno Barry **6.00**  ·  Harrison Armstrong **41.00**  ·  Trey Ogunsuyi **19.00**  ·  Granit Xhaka **101.00**  ·  Nordi Mukiele **29.00**  ·  Juan Angulo **10.00**
+- **Home Player Shots:** Tyrique George - 1 **1.05**  ·  Thierno Barry - 1 **1.02**  ·  Brennan Johnson - 1 **1.11**  ·  Kiernan Dewsbury-Hall - 1 **1.11**  ·  Carlos Alcaraz - 1 **1.14**  ·  Merlin Rohl - 1 **1.25**  ·  Tyler Dibling - 1 **1.25**  ·  Hayden Hackney - 1 **1.20**  ·  James Garner - 1 **1.33**  ·  Harrison Armstrong - 1 **1.44**  ·  Michael Keane - 1 **1.44**  ·  Jake O'Brien - 1 **1.62**  ·  James Tarkowski - 1 **1.53**  ·  Christian Norgaard - 1 **1.62**  ·  Jarrad Branthwaite - 1 **1.73**  ·  Vitaliy Mykolenko - 1 **1.83**  ·  Tyrique George - 2 **1.30**  ·  Thierno Barry - 2 **1.12**  ·  Brennan Johnson - 2 **1.53**  ·  Kiernan Dewsbury-Hall - 2 **1.53**  ·  Carlos Alcaraz - 2 **1.67**  ·  Merlin Rohl - 2 **2.10**  ·  Tyler Dibling - 2 **2.10**  ·  Hayden Hackney - 2 **1.83**  ·  James Garner - 2 **2.38**  ·  Harrison Armstrong - 2 **3.00**  ·  Michael Keane - 2 **3.00**  ·  Jake O'Brien - 2 **3.75**  ·  James Tarkowski - 2 **3.40**  ·  Christian Norgaard - 2 **3.75**  ·  Jarrad Branthwaite - 2 **4.33**  ·  Vitaliy Mykolenko - 2 **5.00**  ·  Tyrique George - 3 **1.83**  ·  Thierno Barry - 3 **1.40**  ·  Brennan Johnson - 3 **2.50**  ·  Kiernan Dewsbury-Hall - 3 **2.50**  ·  Carlos Alcaraz - 3 **2.75**  ·  Merlin Rohl - 3 **4.33**  ·  Tyler Dibling - 3 **4.33**  ·  Hayden Hackney - 3 **3.75**  ·  James Garner - 3 **5.50**  ·  Harrison Armstrong - 3 **7.00**  ·  Michael Keane - 3 **8.00**  ·  Jake O'Brien - 3 **11.00**  ·  James Tarkowski - 3 **9.00**  ·  Christian Norgaard - 3 **11.00**  ·  Jarrad Branthwaite - 3 **13.00**  ·  Vitaliy Mykolenko - 3 **15.00**  ·  Tyrique George - 4 **3.25**  ·  Thierno Barry - 4 **2.00**  ·  Brennan Johnson - 4 **4.50**  ·  Kiernan Dewsbury-Hall - 4 **4.50**  ·  Carlos Alcaraz - 4 **6.00**  ·  Merlin Rohl - 4 **11.00**  ·  Tyler Dibling - 4 **10.00**  ·  Hayden Hackney - 4 **8.00**  ·  James Garner - 4 **13.00**  ·  Harrison Armstrong - 4 **19.00**  ·  Michael Keane - 4 **19.00**  ·  Tyrique George - 5 **5.50**  ·  Thierno Barry - 5 **3.25**  ·  Brennan Johnson - 5 **10.00**  ·  Kiernan Dewsbury-Hall - 5 **10.00**  ·  Carlos Alcaraz - 5 **13.00**  ·  Tyrique George - 6 **11.00**  ·  Thierno Barry - 6 **5.50**  ·  Tyrique George - 7 **21.00**  ·  Ainsley Maitland-Niles - 1 **1.62**  ·  Ainsley Maitland-Niles - 2 **3.75**  ·  Ainsley Maitland-Niles - 3 **11.00**  ·  Ainsley Maitland-Niles - 4 **21.00**  ·  Jack Grealish - 1 **1.14**  ·  Jack Grealish - 2 **1.62**  ·  Jack Grealish - 3 **2.75**  ·  Jack Grealish - 4 **5.50**  ·  Jack Grealish - 5 **13.00**  ·  Jack Grealish - 6 **21.00**  ·  Christian Norgaard - 4 **21.00**  ·  Hayden Hackney - 5 **19.00**  ·  Kiernan Dewsbury-Hall - 6 **21.00**  ·  Jake O'Brien - 4 **21.00**  ·  James Tarkowski - 4 **21.00**  ·  Merlin Rohl - 5 **21.00**  ·  Braiden Graham - 1 **1.06**  ·  Braiden Graham - 2 **1.30**  ·  Braiden Graham - 3 **1.91**  ·  Braiden Graham - 4 **3.25**  ·  Braiden Graham - 5 **6.00**  ·  Carlos Alcaraz - 6 **21.00**  ·  Tyler Dibling - 5 **21.00**  ·  Braiden Graham - 6 **13.00**  ·  Brennan Johnson - 6 **21.00**  ·  Thierno Barry - 7 **10.00**  ·  Braiden Graham - 7 **21.00**  ·  Thierno Barry - 8 **19.00**
+- **Away Player Shots:** Malick Fofana - 1 **1.14**  ·  Malick Fofana - 2 **1.62**  ·  Malick Fofana - 3 **2.75**  ·  Malick Fofana - 4 **5.50**  ·  Malick Fofana - 5 **13.00**  ·  Malick Fofana - 6 **21.00**  ·  Dayann Methalie - 1 **2.00**  ·  Dayann Methalie - 2 **6.00**  ·  Dayann Methalie - 3 **19.00**  ·  Kevin Danso - 1 **3.00**  ·  Kevin Danso - 2 **11.00**  ·  Brian Brobbey - 1 **1.11**  ·  Wilson Isidor - 1 **1.11**  ·  Chemsdine Talbi - 1 **1.25**  ·  Enzo Le Fee - 1 **1.33**  ·  Nilson Angulo - 1 **1.25**  ·  Habib Diarra - 1 **1.44**  ·  Trai Hume - 1 **1.67**  ·  Chris Rigg - 1 **1.57**  ·  Jocelin Ta Bi - 1 **1.57**  ·  Alan Browne - 1 **1.73**  ·  Thomas Meunier - 1 **1.67**  ·  Granit Xhaka - 1 **1.73**  ·  Noah Sadiki - 1 **1.67**  ·  Omar Alderete - 1 **2.20**  ·  Nordi Mukiele - 1 **2.20**  ·  Luke O'Nien - 1 **2.50**  ·  Reinildo Mandava - 1 **3.00**  ·  Brian Brobbey - 2 **1.53**  ·  Wilson Isidor - 2 **1.53**  ·  Chemsdine Talbi - 2 **2.10**  ·  Enzo Le Fee - 2 **2.38**  ·  Nilson Angulo - 2 **2.10**  ·  Habib Diarra - 2 **3.00**  ·  Trai Hume - 2 **4.00**  ·  Chris Rigg - 2 **3.50**  ·  Jocelin Ta Bi - 2 **3.50**  ·  Alan Browne - 2 **4.33**  ·  Thomas Meunier - 2 **4.00**  ·  Granit Xhaka - 2 **4.33**  ·  Noah Sadiki - 2 **3.75**  ·  Omar Alderete - 2 **6.50**  ·  Nordi Mukiele - 2 **7.00**  ·  Luke O'Nien - 2 **9.00**  ·  Reinildo Mandava - 2 **11.00**  ·  Brian Brobbey - 3 **2.50**  ·  Wilson Isidor - 3 **2.50**  ·  Chemsdine Talbi - 3 **4.33**  ·  Enzo Le Fee - 3 **5.50**  ·  Nilson Angulo - 3 **4.33**  ·  Habib Diarra - 3 **7.00**  ·  Trai Hume - 3 **11.00**  ·  Chris Rigg - 3 **10.00**  ·  Jocelin Ta Bi - 3 **10.00**  ·  Alan Browne - 3 **13.00**  ·  Thomas Meunier - 3 **11.00**  ·  Granit Xhaka - 3 **13.00**  ·  Noah Sadiki - 3 **11.00**  ·  Omar Alderete - 3 **21.00**  ·  Nordi Mukiele - 3 **21.00**  ·  Brian Brobbey - 4 **4.50**  ·  Wilson Isidor - 4 **4.50**  ·  Chemsdine Talbi - 4 **10.00**  ·  Enzo Le Fee - 4 **13.00**  ·  Nilson Angulo - 4 **10.00**  ·  Habib Diarra - 4 **19.00**  ·  Trai Hume - 4 **21.00**  ·  Chris Rigg - 4 **21.00**  ·  Jocelin Ta Bi - 4 **21.00**  ·  Thomas Meunier - 4 **21.00**  ·  Noah Sadiki - 4 **21.00**  ·  Brian Brobbey - 5 **10.00**  ·  Wilson Isidor - 5 **10.00**  ·  Chemsdine Talbi - 5 **21.00**  ·  Nilson Angulo - 5 **21.00**  ·  Brian Brobbey - 6 **21.00**  ·  Wilson Isidor - 6 **21.00**  ·  Jules Ahoka - 1 **1.62**  ·  Jules Ahoka - 2 **3.75**  ·  Jules Ahoka - 3 **11.00**  ·  Jules Ahoka - 4 **21.00**  ·  Juan Angulo - 1 **1.11**  ·  Juan Angulo - 2 **1.53**  ·  Juan Angulo - 3 **2.50**  ·  Juan Angulo - 4 **4.50**  ·  Juan Angulo - 5 **10.00**  ·  Juan Angulo - 6 **21.00**  ·  Timur Tutierov - 1 **1.20**  ·  Timur Tutierov - 2 **1.83**  ·  Timur Tutierov - 3 **3.50**  ·  Timur Tutierov - 4 **8.00**  ·  Timur Tutierov - 5 **17.00**  ·  Trey Ogunsuyi - 1 **1.11**  ·  Trey Ogunsuyi - 2 **1.50**  ·  Trey Ogunsuyi - 3 **2.50**  ·  Trey Ogunsuyi - 4 **4.50**  ·  Trey Ogunsuyi - 5 **10.00**  ·  Trey Ogunsuyi - 6 **21.00**  ·  Finn Geragusyan - 1 **1.14**  ·  Felix Scott - 1 **1.57**  ·  Jack Whittaker - 1 **1.62**  ·  Tom Proctor - 1 **1.57**  ·  Jenson Jones - 1 **2.00**  ·  Finn Geragusyan - 2 **1.62**  ·  Felix Scott - 2 **3.50**  ·  Jack Whittaker - 2 **3.75**  ·  Tom Proctor - 2 **3.50**  ·  Jenson Jones - 2 **6.00**  ·  Finn Geragusyan - 3 **2.75**  ·  Felix Scott - 3 **10.00**  ·  Jack Whittaker - 3 **11.00**  ·  Tom Proctor - 3 **10.00**  ·  Jenson Jones - 3 **19.00**  ·  Finn Geragusyan - 4 **5.50**  ·  Felix Scott - 4 **21.00**  ·  Jack Whittaker - 4 **21.00**  ·  Tom Proctor - 4 **21.00**  ·  Finn Geragusyan - 5 **13.00**  ·  Finn Geragusyan - 6 **21.00**
+- **Anytime Goal Scorer:** Thomas Meunier **12.00**  ·  Malick Fofana **5.00**  ·  Trai Hume **6.00**  ·  Brian Brobbey **4.00**  ·  Habib Diarra **7.00**  ·  Hayden Hackney **6.00**  ·  Timur Tutierov **5.00**  ·  Jack Whittaker **8.50**  ·  Jenson Jones **13.00**  ·  Carlos Alcaraz **5.00**  ·  Wilson Isidor **4.00**  ·  Ainsley Maitland-Niles **8.50**  ·  Chris Rigg **8.00**  ·  Alan Browne **9.50**  ·  Luke O'Nien **17.00**  ·  Kevin Danso **21.00**  ·  Dayann Methalie **12.00**  ·  Nilson Angulo **6.00**  ·  Chemsdine Talbi **6.00**  ·  Noah Sadiki **11.00**  ·  Merlin Rohl **6.00**  ·  Vitaliy Mykolenko **9.50**  ·  Christian Norgaard **8.50**  ·  Enzo Le Fee **6.00**  ·  Reinildo Mandava **21.00**  ·  Braiden Graham **3.25**  ·  Jocelin Ta Bi **8.00**  ·  Finn Geragusyan **4.75**  ·  Jules Ahoka **13.00**  ·  Tom Proctor **8.00**  ·  Archie Lightfoot **12.00**  ·  Felix Scott **8.00**  ·  Omar Alderete **13.00**  ·  Kiernan Dewsbury-Hall **4.00**  ·  Jack Grealish **4.33**  ·  Jake O'Brien **9.50**  ·  James Garner **6.00**  ·  James Tarkowski **8.50**  ·  Jarrad Branthwaite **9.50**  ·  Michael Keane **8.50**  ·  Tyler Dibling **5.00**  ·  Brennan Johnson **4.00**  ·  Tyrique George **3.50**  ·  Thierno Barry **2.25**  ·  Harrison Armstrong **7.00**  ·  Trey Ogunsuyi **4.00**  ·  Granit Xhaka **11.00**  ·  Nordi Mukiele **17.00**  ·  Juan Angulo **4.33**
+- **Player to Score or Assist:** Thomas Meunier **6.50**  ·  Malick Fofana **3.25**  ·  Trai Hume **4.50**  ·  Brian Brobbey **3.10**  ·  Habib Diarra **5.00**  ·  Hayden Hackney **3.40**  ·  Timur Tutierov **3.25**  ·  Jack Whittaker **4.75**  ·  Jenson Jones **9.00**  ·  Carlos Alcaraz **2.88**  ·  Wilson Isidor **3.20**  ·  Ainsley Maitland-Niles **3.75**  ·  Chris Rigg **4.75**  ·  Alan Browne **6.00**  ·  Luke O'Nien **7.00**  ·  Kevin Danso **12.00**  ·  Dayann Methalie **6.50**  ·  Nilson Angulo **4.00**  ·  Chemsdine Talbi **3.75**  ·  Noah Sadiki **7.00**  ·  Merlin Rohl **3.40**  ·  Vitaliy Mykolenko **5.50**  ·  Christian Norgaard **4.75**  ·  Enzo Le Fee **3.75**  ·  Reinildo Mandava **11.00**  ·  Braiden Graham **2.62**  ·  Jocelin Ta Bi **4.75**  ·  Finn Geragusyan **3.75**  ·  Jules Ahoka **7.50**  ·  Tom Proctor **4.33**  ·  Archie Lightfoot **5.50**  ·  Felix Scott **3.75**  ·  Omar Alderete **10.00**  ·  Kiernan Dewsbury-Hall **2.50**  ·  Jack Grealish **2.25**  ·  Jake O'Brien **6.50**  ·  James Garner **3.10**  ·  James Tarkowski **6.50**  ·  Jarrad Branthwaite **7.00**  ·  Michael Keane **6.50**  ·  Tyler Dibling **3.10**  ·  Brennan Johnson **2.75**  ·  Tyrique George **2.50**  ·  Thierno Barry **1.95**  ·  Harrison Armstrong **4.00**  ·  Trey Ogunsuyi **2.88**  ·  Granit Xhaka **4.50**  ·  Nordi Mukiele **6.00**  ·  Juan Angulo **3.40**
+
+## Estadísticas de equipo
+| | Everton (total) | Everton en casa | Sunderland (total) | Sunderland fuera |
+|---|---|---|---|---|
+| Partidos analizados | 19 | 9 | 24 | 12 |
+| Forma (últimos 5) | VDEDE | EEVVD | DEDVD | DDVDE |
+| Balance | 8V 6E 5D | 5V 3E 1D | 7V 6E 11D | 2V 3E 7D |
+| Goles a favor / partido | 1,53 | 1,67 | 0,88 | 0,92 |
+| Goles en contra / partido | 1,16 | 1,00 | 1,42 | 1,75 |
+| Goles a favor 1ª parte | 0,47 | 0,67 | 0,46 | 0,50 |
+| Goles a favor 2ª parte | 1,05 | 1,00 | 0,42 | 0,42 |
+| Goles en contra 1ª parte | 0,37 | 0,22 | 0,75 | 1,08 |
+| Goles en contra 2ª parte | 0,79 | 0,78 | 0,67 | 0,67 |
+| Más de 1,5 goles | 79% | 78% | 67% | 75% |
+| Más de 2,5 goles | 53% | 44% | 33% | 50% |
+| Más de 3,5 goles | 42% | 44% | 17% | 17% |
+| Ambos marcan | 47% | 56% | 42% | 58% |
+| Portería a cero | 37% | 33% | 29% | 17% |
+| Se queda sin marcar | 21% | 11% | 38% | 33% |
+| xG a favor | 1,50 | 1,53 | 1,55 | 1,28 |
+| xG en contra | 1,58 | 1,56 | 1,70 | 1,86 |
+| Tiros / partido | 14,7 | 15,3 | 12,5 | 12,2 |
+| Tiros a puerta / partido | 5,0 | 5,1 | 4,0 | 4,1 |
+| Tiros recibidos | 14,8 | 15,7 | 13,4 | 15,7 |
+| Tiros a puerta recibidos | 4,2 | 4,7 | 4,3 | 4,9 |
+| Posesión media % | 49 | 47 | 45 | 46 |
+| Córners a favor | 5,1 | 5,0 | 4,3 | 4,0 |
+| Córners en contra | 5,3 | 4,7 | 5,2 | 5,8 |
+| Córners a favor 1ª parte | 2,5 | 2,3 | 1,9 | 1,8 |
+| Córners a favor 2ª parte | 2,6 | 2,7 | 2,5 | 2,2 |
+| Córners totales del partido | 10,4 | 9,7 | 9,5 | 9,8 |
+| Córners totales 1ª parte | 5,0 | 4,1 | 4,5 | 4,9 |
+| Córners totales 2ª parte | 5,4 | 5,6 | 5,0 | 4,9 |
+| Más de 8,5 córners | 58% | 44% | 50% | 58% |
+| Más de 9,5 córners | 47% | 44% | 38% | 42% |
+| Más de 10,5 córners | 47% | 44% | 38% | 42% |
+| Faltas cometidas | 9,0 | 9,3 | 12,1 | 12,6 |
+| Faltas recibidas | 11,2 | 11,9 | 13,3 | 12,7 |
+| Amarillas propias | 1,8 | 2,0 | 1,9 | 1,7 |
+| Amarillas del rival | 1,7 | 2,2 | 1,9 | 1,4 |
+| Rojas / partido | 0,05 | 0,00 | 0,17 | 0,17 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Everton | Recibe Everton | Tarjetas Everton | Goles Sunderland | Recibe Sunderland | Tarjetas Sunderland |
+|---|---|---|---|---|---|---|
+| 1-15' | 2 | 2 | 3 | 3 | 4 | 3 |
+| 16-30' | 4 | 4 | 3 | 2 | 4 | 6 |
+| 31-45' | 3 | 1 | 6 | 6 | 10 | 10 |
+| 46-60' | 7 | 5 | 3 | 2 | 8 | 5 |
+| 61-75' | 7 | 5 | 7 | 6 | 2 | 9 |
+| 76-90' | 6 | 5 | 16 | 2 | 6 | 18 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-05-17 · Premier League: Everton 1-3 Sunderland
+- 2026-01-10 · FA Cup: Everton 1-1 Sunderland
+- 2025-11-03 · Premier League: Sunderland 1-1 Everton
+- 2017-09-20 · League Cup: Everton 3-0 Sunderland
+- 2017-02-25 · Premier League: Everton 2-0 Sunderland
+- 2016-09-12 · Premier League: Sunderland 0-3 Everton
+
+## Últimos partidos de Everton
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-17 | Carabao Cup | Fleetwood Town 0-4 Everton | fuera | 5-2 | 17 (6) - 6 (1) | 0-0 |
+| 2026-12-13 | Premier League | Brighton 2-1 Everton | fuera | 6-1 | 13 (3) - 18 (6) | 2-2 |
+| 2026-12-06 | Premier League | Everton 2-2 Fulham | casa | 11-5 | 20 (6) - 15 (6) | 1-2 |
+| 2026-12-02 | Premier League | Aston Villa 2-1 Everton | fuera | 6-9 | 14 (3) - 14 (4) | 4-3 |
+| 2026-11-29 | Premier League | Everton 1-1 Liverpool | casa | 5-9 | 14 (4) - 21 (3) | 2-1 |
+| 2026-11-23 | Premier League | Brentford 4-0 Everton | fuera | 3-6 | 4 (2) - 21 (7) | 1-0 |
+
+## Jugadores de Everton
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| J. Pickford | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 8 | 0,4 | 1 | 0 |
+| K. Dewsbury-Hall | M | 19 | 1647 | 4 | 3 | 38 | 2,0 | 16 | 0,8 | 8 | 23 | 1,2 | 3 | 0 |
+| V. Mykolenko | D | 18 | 1589 | 0 | 2 | 5 | 0,3 | 1 | 0,1 | 11 | 18 | 1,0 | 5 | 0 |
+| T. Barry | F | 19 | 1545 | 13 | 4 | 53 | 2,8 | 29 | 1,5 | 19 | 19 | 1,0 | 0 | 0 |
+| J. Garner | M | 19 | 1536 | 1 | 1 | 18 | 0,9 | 5 | 0,3 | 19 | 13 | 0,7 | 4 | 0 |
+| J. Tarkowski | D | 15 | 1300 | 2 | 1 | 6 | 0,4 | 2 | 0,1 | 9 | 19 | 1,3 | 3 | 1 |
+| J. Branthwaite | D | 14 | 1251 | 0 | 0 | 10 | 0,7 | 4 | 0,3 | 9 | 10 | 0,7 | 1 | 0 |
+| H. Armstrong | M | 18 | 1228 | 0 | 1 | 13 | 0,7 | 5 | 0,3 | 12 | 10 | 0,6 | 3 | 0 |
+| M. Röhl | D | 15 | 1199 | 0 | 1 | 3 | 0,2 | 2 | 0,1 | 9 | 8 | 0,5 | 1 | 0 |
+| Tyrique George | M | 19 | 922 | 2 | 0 | 17 | 0,9 | 5 | 0,3 | 4 | 8 | 0,4 | 1 | 0 |
+| J. Grealish | M | 12 | 776 | 0 | 1 | 8 | 0,7 | 3 | 0,2 | 9 | 33 | 2,8 | 4 | 0 |
+| T. Dibling | M | 11 | 685 | 1 | 1 | 12 | 1,1 | 6 | 0,5 | 9 | 13 | 1,2 | 1 | 0 |
+| J. O&apos;Brien | D | 11 | 674 | 1 | 0 | 6 | 0,5 | 3 | 0,3 | 6 | 1 | 0,1 | 0 | 0 |
+| H. Hackney | M | 17 | 666 | 1 | 2 | 9 | 0,5 | 4 | 0,2 | 18 | 11 | 0,6 | 1 | 0 |
+| M. Keane | D | 10 | 593 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 4 | 1 | 0,1 | 0 | 0 |
+| B. Johnson | F | 18 | 547 | 1 | 1 | 9 | 0,5 | 3 | 0,2 | 12 | 3 | 0,2 | 3 | 0 |
+| A. Maitland-Niles | M | 9 | 482 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
+| Iliman Ndiaye | M | 3 | 261 | 0 | 1 | 4 | 1,3 | 3 | 1,0 | 4 | 2 | 0,7 | 0 | 0 |
+| C. Alcaraz | M | 12 | 118 | 1 | 0 | 8 | 0,7 | 3 | 0,2 | 3 | 2 | 0,2 | 2 | 0 |
+| Beto | F | 2 | 31 | 0 | 0 | 1 | 0,5 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+
+## Últimos partidos de Sunderland
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-16 | Carabao Cup | Crystal Palace 1-0 Sunderland | fuera | 5-8 | 7 (3) - 10 (5) | 1-4 |
+| 2026-12-13 | Premier League | Sunderland 2-2 Nottingham Forest | casa | 3-2 | 13 (3) - 13 (5) | 2-3 |
+| 2026-12-10 | Europa League | AC Milan 3-0 Sunderland | fuera | 4-2 | 8 (4) - 14 (8) | 1-0 |
+| 2026-12-06 | Premier League | Newcastle 0-1 Sunderland | fuera | 0-16 | 5 (3) - 20 (4) | 3-1 |
+| 2026-12-02 | Premier League | Liverpool 2-1 Sunderland | fuera | 2-10 | 10 (2) - 27 (7) | 1-1 |
+| 2026-11-29 | Premier League | Sunderland 0-2 Tottenham | casa | 1-6 | 7 (1) - 10 (4) | 2-2 |
+
+## Jugadores de Sunderland
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| R. Roefs | G | 21 | 1890 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,3 | 0 | 0 |
+| T. Hume | D | 22 | 1551 | 1 | 2 | 17 | 0,8 | 2 | 0,1 | 30 | 15 | 0,7 | 6 | 0 |
+| Reinildo | D | 20 | 1516 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 15 | 22 | 1,1 | 3 | 1 |
+| N. Sadiki | M | 20 | 1505 | 1 | 0 | 11 | 0,6 | 4 | 0,2 | 18 | 24 | 1,2 | 2 | 0 |
+| N. Mukiele | D | 18 | 1417 | 0 | 2 | 16 | 0,9 | 5 | 0,3 | 16 | 12 | 0,7 | 5 | 0 |
+| L. O&apos;Nien | D | 17 | 1349 | 1 | 0 | 8 | 0,5 | 1 | 0,1 | 11 | 10 | 0,6 | 4 | 0 |
+| E. Le Fée | M | 17 | 1285 | 4 | 2 | 29 | 1,7 | 11 | 0,6 | 10 | 31 | 1,8 | 2 | 0 |
+| K. Danso | D | 15 | 1259 | 0 | 0 | 9 | 0,6 | 3 | 0,2 | 13 | 10 | 0,7 | 3 | 1 |
+| Jules Ahoka | M | 15 | 1147 | 1 | 0 | 21 | 1,4 | 7 | 0,5 | 18 | 21 | 1,4 | 1 | 0 |
+| N. Angulo | F | 21 | 1090 | 1 | 2 | 14 | 0,7 | 8 | 0,4 | 18 | 26 | 1,2 | 3 | 0 |
+| G. Xhaka | M | 14 | 1089 | 0 | 1 | 10 | 0,7 | 4 | 0,3 | 9 | 20 | 1,4 | 3 | 0 |
+| C. Rigg | M | 19 | 989 | 0 | 0 | 16 | 0,8 | 3 | 0,2 | 15 | 14 | 0,7 | 3 | 0 |
+| T. Meunier | M | 17 | 988 | 0 | 2 | 7 | 0,4 | 5 | 0,3 | 13 | 2 | 0,1 | 1 | 1 |
+| M. Fofana | M | 16 | 927 | 1 | 0 | 17 | 1,1 | 10 | 0,6 | 9 | 13 | 0,8 | 0 | 0 |
+| W. Isidor | F | 18 | 921 | 3 | 0 | 28 | 1,6 | 8 | 0,4 | 23 | 13 | 0,7 | 0 | 0 |
+| C. Talbi | M | 13 | 775 | 2 | 0 | 13 | 1,0 | 3 | 0,2 | 2 | 4 | 0,3 | 0 | 0 |
+| B. Brobbey | F | 12 | 737 | 3 | 0 | 16 | 1,3 | 8 | 0,7 | 14 | 19 | 1,6 | 2 | 0 |
+| O. Alderete | D | 10 | 640 | 0 | 0 | 9 | 0,9 | 1 | 0,1 | 13 | 2 | 0,2 | 2 | 1 |
+| D. Methalie | M | 10 | 637 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 13 | 4 | 0,4 | 1 | 0 |
+| Timur Tuterov | F | 10 | 510 | 3 | 0 | 9 | 0,9 | 5 | 0,5 | 9 | 7 | 0,7 | 0 | 0 |

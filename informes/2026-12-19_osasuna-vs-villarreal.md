@@ -1,10 +1,10 @@
 # Osasuna – Villarreal
 **LaLiga** · Regular Season - 17 · 19/12/2026 18:30 (hora España) · Estadio El Sadar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:04_
 
 - **1X2:** 1 **3.20**  ·  X **3.50**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.36**
@@ -120,7 +120,7 @@ _Actualizadas: 18/12 12:20_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Osasuna:** A. Bretones (baja, Calf Injury); A. Fernandez (baja, Calf Injury); M. Gomez (baja, Muscle Injury)
+**Osasuna:** A. Fernandez (baja, Calf Injury)
 **Villarreal:** T. Buchanan (baja, Hamstring Injury); A. Diatta (baja, Muscle Injury); N. Saliba (baja, Ankle Injury); R. Veiga (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes

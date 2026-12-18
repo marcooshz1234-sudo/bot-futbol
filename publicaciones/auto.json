@@ -38104,111 +38104,6 @@
     "solo_redes": true
   },
   {
-    "id": "2026-12-18-escalera",
-    "fecha": "2026-12-18T13:52",
-    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 39,00€\n\n🇮🇹 Más de 10,5 córners en Frosinone–Lazio\n\n📈 Cuota @1,80\n💶 39,00€ → 70,20€\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550241|Corners Over Under|Over 10.5"
-    ],
-    "cuotas": [
-      1.8
-    ]
-  },
-  {
-    "id": "2026-12-18-loca-th-1400-x500",
-    "fecha": "2026-12-18T14:00",
-    "texto": "💰🚀 COMBI x1.209 💰🚀\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Niclas Fullkrug: 4+ tiros\n➡️ Werder Bremen marca 2+\n➡️ Werder Bremen gana una parte\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ +9,5 córners\n➡️ Gana el Lecce\n\n💰 CUOTA 1.209 aprox. · 10€ → 12.093€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1550241|Win Both Halves|Away",
-      "1575257|Away Player Shots|Niclas Fullkrug - 4",
-      "1575257|Total - Away|Over 1.5",
-      "1575257|To Win Either Half|Away",
-      "1550243|Corners Over Under|Over 9.5",
-      "1550243|Match Winner|Home"
-    ],
-    "cuotas": [
-      6.0,
-      2.5,
-      2.75,
-      3.4,
-      1.9,
-      9.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 1209.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-18T12:31"
-  },
-  {
-    "id": "2026-12-18-loca-th-1430-x1000",
-    "fecha": "2026-12-18T14:30",
-    "texto": "💰🚀 COMBI x696 💰🚀\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ +11,5 córners\n✅ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Ludovit Reis: 2+ tiros\n✅ Werder Bremen o empate\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Gana el Lecce\n\n💰 CUOTA 696 aprox. · 10€ → 6.963€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1550241|Corners Over Under|Over 11.5",
-      "1550241|Win Both Halves|Away",
-      "1575257|Away Player Shots|Ludovit Reis - 2",
-      "1575257|Double Chance|Draw/Away",
-      "1550243|Match Winner|Home"
-    ],
-    "cuotas": [
-      2.0,
-      6.0,
-      2.0,
-      3.25,
-      9.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 696.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-18-loca-th-1500-x50",
-    "fecha": "2026-12-18T15:00",
-    "texto": "🧨 COMBI x51,65 🧨\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ +10,5 córners\n➡️ Fares Ghedjemis: 4+ tiros\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ambos marcan\n➡️ +1,5 goles en la 2ª parte\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ Gana el Lecce\n\n💰 CUOTA 51,65 aprox. · 10€ → 516€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1550241|Corners Over Under|Over 10.5",
-      "1550241|Home Player Shots|Fares Ghedjemis - 4",
-      "1575257|Both Teams Score|Yes",
-      "1575257|Goals Over/Under - Second Half|Over 1.5",
-      "1550243|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.8,
-      1.73,
-      1.5,
-      1.44,
-      9.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 51.65,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-18T13:34"
-  },
-  {
     "id": "2026-12-18-loca-th-1530-lista-corners",
     "fecha": "2026-12-18T15:30",
     "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ +10 córners @1,78\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Werder Bremen +2,5 córners @1,62\n\n🇮🇹 LECCE – INTER · 20:45\n✅ +9 córners @1,90\n\n👇 ¿Con cuál os quedáis? 👇",
@@ -38294,40 +38189,6 @@
     "cuotas_revisadas": "2026-12-18T15:50"
   },
   {
-    "id": "2026-12-18-loca-th-1700-reto",
-    "fecha": "2026-12-18T17:00",
-    "texto": "💶 RETO: DE 1€ A 451€ 💶\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ +11,5 córners\n➡️ Lazio marca en las dos partes\n➡️ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ludovit Reis: 2+ tiros\n➡️ Werder Bremen gana una parte\n➡️ Werder Bremen marca 2+\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ Lecce o empate\n\n💰 CUOTA 451 aprox. · 1€ → 451€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1550241|Corners Over Under|Over 11.5",
-      "1550241|To Score In Both Halves By Teams|Away",
-      "1550241|Win Both Halves|Away",
-      "1575257|Away Player Shots|Ludovit Reis - 2",
-      "1575257|To Win Either Half|Away",
-      "1575257|Total - Away|Over 1.5",
-      "1550243|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      2.0,
-      2.25,
-      6.0,
-      2.0,
-      3.4,
-      3.0,
-      3.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 451.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-18T15:30"
-  },
-  {
     "id": "2026-12-18-loca-th-1730-x100",
     "fecha": "2026-12-18T17:30",
     "texto": "🧨 COMBI POR 128 🧨\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Werder Bremen o empate\n✅ Niclas Fullkrug marca\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lautaro Martinez: 4+ tiros\n✅ +9,5 córners\n\n💰 CUOTA 128 aprox. · 10€ → 1.284€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -38393,20 +38254,6 @@
     "cuotas_revisadas": "2026-12-18T16:25"
   },
   {
-    "id": "2026-12-18-pick-seguro-2",
-    "fecha": "2026-12-18T18:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇮🇹 Lecce – Inter · 20:45\n\n🍀 Carlos Augusto: 1+ falta @1,36\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550243|Player Fouls Committed|Carlos Augusto - 1"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
     "id": "2026-12-18-loca-th-1800-x50",
     "fecha": "2026-12-18T18:00",
     "texto": "🤑💸 LA DE x32,62 🤑💸\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ Lazio marca 2+\n➡️ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ambos marcan\n➡️ +1,5 goles en la 2ª parte\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ Lautaro Martinez: 4+ tiros\n➡️ Lecce +2,5 córners\n\n💰 CUOTA 32,62 aprox. · 10€ → 326€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
@@ -38437,104 +38284,6 @@
     "directo": true,
     "enlace_telegram": false,
     "cuotas_revisadas": "2026-12-18T16:32"
-  },
-  {
-    "id": "2026-12-18-loca-th-1830-x500",
-    "fecha": "2026-12-18T18:30",
-    "texto": "💰🚀 COMBI x187 💰🚀\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Ludovit Reis: 2+ tiros\n✅ Niclas Fullkrug marca\n✅ Werder Bremen marca 2+\n\n🇮🇹 LECCE – INTER · 20:45\n✅ +9,5 córners\n✅ Lecce o empate\n✅ Petar Sucic marca\n\n💰 CUOTA 187 aprox. · 10€ → 1.870€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575257|Away Player Shots|Ludovit Reis - 2",
-      "1575257|Anytime Goal Scorer|Niclas Fullkrug",
-      "1575257|Total - Away|Over 1.5",
-      "1550243|Corners Over Under|Over 9.5",
-      "1550243|Double Chance|Home/Draw",
-      "1550243|Anytime Goal Scorer|Petar Sucic"
-    ],
-    "cuotas": [
-      2.0,
-      2.88,
-      3.0,
-      1.9,
-      3.5,
-      3.4
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 187.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-18T17:00"
-  },
-  {
-    "id": "2026-12-18-loca-th-1900-x500",
-    "fecha": "2026-12-18T19:00",
-    "texto": "🎰 LA LOCURA DE x256 🎰\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Niclas Fullkrug: 4+ tiros\n✅ Werder Bremen o empate\n✅ Niclas Fullkrug marca\n\n🇮🇹 LECCE – INTER · 20:45\n✅ +9 córners\n✅ Lecce o empate\n✅ Petar Sucic marca\n\n💰 CUOTA 256 aprox. · 10€ → 2.560€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575257|Away Player Shots|Niclas Fullkrug - 4",
-      "1575257|Double Chance|Draw/Away",
-      "1575257|Anytime Goal Scorer|Niclas Fullkrug",
-      "1550243|Corners Over Under|Over 9",
-      "1550243|Double Chance|Home/Draw",
-      "1550243|Anytime Goal Scorer|Petar Sucic"
-    ],
-    "cuotas": [
-      2.5,
-      3.25,
-      2.88,
-      1.9,
-      3.5,
-      3.4
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 256.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-18T17:30"
-  },
-  {
-    "id": "2026-12-18-estrella-1575257",
-    "fecha": "2026-12-18T19:55",
-    "texto": "Hoy hay partidazo: Bayern München 🆚 Werder Bremen 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (20:30) 🔥\n\n🍀 Dayot Upamecano comete 1+ faltas\n🍀 Ludovit Reis: 1+ tiros\n🍀 Niclas Fullkrug: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,26 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575257|Player Fouls Committed|Dayot Upamecano - 1",
-      "1575257|Away Player Shots|Ludovit Reis - 1",
-      "1575257|Away Player Shots|Niclas Fullkrug - 3",
-      "1575257|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.25,
-      1.67,
-      1.44
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Bayern München",
-      "visitante": "Werder Bremen",
-      "id_l": 157,
-      "id_v": 162,
-      "logo_l": "https://media.api-sports.io/football/teams/157.png",
-      "logo_v": "https://media.api-sports.io/football/teams/162.png",
-      "fecha": "2026-12-18T20:30",
-      "liga": "Bundesliga"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.26,
-    "cuota_calculada": true
   },
   {
     "id": "2026-12-19-picks-manana",
@@ -38571,10 +38320,10 @@
       "1570495|Match Winner|Home"
     ],
     "cuotas": [
-      1.55,
+      1.53,
       2.2,
       2.2,
-      1.12
+      1.14
     ],
     "ganadores_img": {
       "titulo": "LALIGA",
@@ -38648,7 +38397,7 @@
     ],
     "cuotas": [
       1.95,
-      1.38,
+      1.4,
       1.8,
       1.25,
       1.83
@@ -38704,33 +38453,35 @@
   {
     "id": "2026-12-19-combi-500",
     "fecha": "2026-12-19T12:00",
-    "texto": "Vamos con la combi del día familia 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 10,5 córners en Bristol City–Cardiff\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 10,5 córners en Swansea–Preston\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Birmingham o empate\n🇩🇪 Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt\n🇩🇪 Más de 4,5 córners en la 1ª parte en FSV Mainz 05–1. FC Köln\n🇩🇪 SV Elversberg hace más tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 4 córners en la 1ª parte en Burnley–Stoke City\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Bournemouth–Coventry\n🇩🇪 RB Leipzig hace más de 4,5 córners\n🇪🇸 Gana el Cordoba\n\n📈 Cuota @404,14\n\n🔔 Activad las notificaciones 👀\n\nℹ️ No hace falta coger todos los picks: es info de los que hemos analizado entre todos los partidos. Quédate con los que más te gusten 👌",
+    "texto": "Vamos con la combi del día familia 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 10,5 córners en Swansea–Preston\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 10,5 córners en Bristol City–Cardiff\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Birmingham o empate\n🇩🇪 Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt\n🇩🇪 Más de 4,5 córners en la 1ª parte en FSV Mainz 05–1. FC Köln\n🇩🇪 SV Elversberg hace más tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 4 córners en la 1ª parte en Burnley–Stoke City\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Bournemouth–Coventry\n🇩🇪 RB Leipzig hace más de 4,5 córners\n🇪🇸 Gana el Cordoba\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham hace más de 1,5 fueras de juego\n\n📈 Cuota @565,45\n\n🔔 Activad las notificaciones 👀\n\nℹ️ No hace falta coger todos los picks: es info de los que hemos analizado entre todos los partidos. Quédate con los que más te gusten 👌",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1563336|Corners Over Under|Over 10.5",
       "1563343|Corners Over Under|Over 10.5",
+      "1563336|Corners Over Under|Over 10.5",
       "1563335|Double Chance|Home/Draw",
-      "1575259|Corners Over Under|Over 10.5",
+      "1575259|Corners Over Under|Over 10",
       "1575265|Total Corners (1st Half)|Over 4.5",
       "1575264|Shots.1x2|Home",
       "1563337|Total Corners (1st Half)|Over 4",
       "1557518|Both Teams Score|Yes",
       "1575258|Home Corners Over/Under|Over 4.5",
-      "1570077|Match Winner|Away"
+      "1570077|Match Winner|Away",
+      "1557523|Offsides Away Total|Over 1.5"
     ],
     "cuotas": [
-      1.9,
       2.0,
+      1.83,
       1.57,
-      1.95,
+      1.8,
       1.78,
       1.5,
       1.91,
-      1.75,
+      1.8,
       1.73,
-      2.25
+      2.25,
+      1.53
     ],
     "solo_redes": true
   },
@@ -38754,10 +38505,10 @@
     ],
     "cuotas": [
       1.9,
-      1.48,
-      1.62,
+      1.45,
+      1.57,
       1.95,
-      1.73,
+      1.7,
       1.95,
       1.91
     ],
@@ -38828,29 +38579,29 @@
   {
     "id": "2026-12-19-pick-seguro-3",
     "fecha": "2026-12-19T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Hull City · 16:00\n\n🍀 Hull City saca 3 o más córners @1,73\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford – Newcastle · 13:30\n\n🍀 Lewis Miley: 1+ falta @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557524|Away Corners Over/Under|Over 2.5"
+      "1557519|Player Fouls Committed|Lewis Miley - 1"
     ],
     "cuotas": [
-      1.73
+      1.5
     ]
   },
   {
     "id": "2026-12-19-pick-seguro-4",
     "fecha": "2026-12-19T13:30",
-    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Leeds – Fulham · 16:00\n\n🍀 Leeds saca menos de 5,5 córners @1,80\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇩🇪 FC Augsburg – SC Paderborn 07 · 15:30\n\n🍀 SC Paderborn 07 saca menos de 4,5 córners @1,67\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557522|Home Corners Over/Under|Under 5.5"
+      "1575261|Away Corners Over/Under|Under 4.5"
     ],
     "cuotas": [
-      1.8
+      1.67
     ]
   },
   {
@@ -38873,7 +38624,7 @@
   {
     "id": "2026-12-19-combi-partido-1575261",
     "fecha": "2026-12-19T14:55",
-    "texto": "Os dejo la combi del FC Augsburg – SC Paderborn 07 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Anton Kade: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Robin Fellhauer comete 1+ faltas\n🍀 FC Augsburg marca 2 o más\n🍀 Gana el FC Augsburg\n\n📈 Cuota @4,96 aprox.",
+    "texto": "Os dejo la combi del FC Augsburg – SC Paderborn 07 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Anton Kade: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Robin Fellhauer comete 1+ faltas\n🍀 FC Augsburg marca 2 o más\n🍀 Gana el FC Augsburg\n\n📈 Cuota @4,83 aprox.",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -38889,7 +38640,7 @@
       1.57,
       1.4,
       1.4,
-      1.62
+      1.57
     ],
     "espera_alineacion": true,
     "tarjeta": {
@@ -38903,27 +38654,55 @@
       "liga": "Bundesliga"
     },
     "solo_redes": true,
-    "cuota_total": 4.96,
+    "cuota_total": 4.83,
     "cuota_calculada": true
   },
   {
     "id": "2026-12-19-pick-seguro-5",
     "fecha": "2026-12-19T15:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth – Coventry · 16:00\n\n🍀 Coventry marca @1,62\n🧠 Stake 3/10\n\n👨‍💻 El Coventry ha marcado en 7 de sus últimos 10.\n👨‍💻 El Bournemouth ha encajado en 8 de sus últimos 10.\n👨‍💻 Bournemouth jugó hace 2 días: puede llegar cansado\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇮🇹 AC Milan – Como · 18:00\n\n🍀 AC Milan saca menos de 4,5 córners @1,62\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557518|Total - Away|Over 0.5"
+      "1550237|Home Corners Over/Under|Under 4.5"
     ],
     "cuotas": [
       1.62
     ]
   },
   {
+    "id": "2026-12-19-pick-seguro-6",
+    "fecha": "2026-12-19T16:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n⚽ Osasuna – Villarreal · 18:30\n\n🍀 Osasuna marca menos de 1,5 @1,50\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570499|Total - Home|Under 1.5"
+    ],
+    "cuotas": [
+      1.5
+    ]
+  },
+  {
+    "id": "2026-12-19-pick-seguro-7",
+    "fecha": "2026-12-19T17:15",
+    "texto": "Os dejo el pick, familia 👇\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Tottenham · 18:30\n\n🍀 Tottenham marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Tottenham ha marcado en 8 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n👨‍💻 Liverpool jugó hace 2 días: puede llegar cansado\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557523|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
     "id": "2026-12-19-estrella-1550237",
     "fecha": "2026-12-19T17:25",
-    "texto": "Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:00) 🔥\n\n🍀 Goncalo Ramos comete 1+ faltas\n🍀 Diego Moreira: 2+ tiros\n🍀 Como hace más tiros\n🍀 AC Milan o empate\n\n📈 Cuota @5,52 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:00) 🔥\n\n🍀 Goncalo Ramos comete 1+ faltas\n🍀 Diego Moreira: 2+ tiros\n🍀 Como hace más tiros\n🍀 AC Milan o empate\n\n📈 Cuota @5,54 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -38951,13 +38730,13 @@
       "liga": "Serie A"
     },
     "solo_redes": true,
-    "cuota_total": 5.52,
+    "cuota_total": 5.54,
     "cuota_calculada": true
   },
   {
     "id": "2026-12-19-estrella-1575258",
     "fecha": "2026-12-19T17:55",
-    "texto": "Hoy hay partidazo: RB Leipzig 🆚 Borussia Dortmund 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Christoph Baumgartner: 3+ tiros\n🍀 RB Leipzig hace más tiros\n🍀 Brajan Gruda comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @5,21 aprox.",
+    "texto": "Hoy hay partidazo: RB Leipzig 🆚 Borussia Dortmund 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Christoph Baumgartner: 3+ tiros\n🍀 RB Leipzig hace más tiros\n🍀 Brajan Gruda comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @5,31 aprox.",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -38971,7 +38750,7 @@
       1.44,
       1.67,
       1.36,
-      1.5
+      1.53
     ],
     "espera_alineacion": true,
     "tarjeta": {
@@ -38985,21 +38764,21 @@
       "liga": "Bundesliga"
     },
     "solo_redes": true,
-    "cuota_total": 5.21,
+    "cuota_total": 5.31,
     "cuota_calculada": true
   },
   {
     "id": "2026-12-19-pick-seguro-2",
     "fecha": "2026-12-19T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇮🇹 AS Roma – Juventus · 20:45\n\n🍀 Leonardo Balerdi: 2+ faltas @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇮🇹 AS Roma – Juventus · 20:45\n\n🍀 Más de 2,5 goles en AS Roma–Juventus @1,73\n🧠 Stake 4/10\n\n👨‍💻 Más de 2,5 goles en 8 de los últimos 10 partidos del AS Roma.\n👨‍💻 Y en 9 de los últimos 10 del Juventus.\n👨‍💻 Los partidos del AS Roma llevan 3,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550238|Player Fouls Committed|Leonardo Balerdi - 2"
+      "1550238|Goals Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.5
+      1.73
     ]
   },
   {
@@ -39255,15 +39034,15 @@
   {
     "id": "2026-12-20-pick-seguro-3",
     "fecha": "2026-12-20T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Manchester United · 17:30\n\n🍀 Bruno Fernandes: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Venezia – Monza · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557517|Away Player Shots|Bruno Fernandes - 2"
+      "1550246|Player Fouls Committed|Kike Perez - 2"
     ],
     "cuotas": [
-      1.44
+      1.67
     ]
   },
   {
@@ -39283,7 +39062,7 @@
   {
     "id": "2026-12-20-combi-tres",
     "fecha": "2026-12-20T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🇪🇸 Getafe hace más tiros\n🇪🇸 Deportivo La Coruna marca\n\n📈 Cuota @2,62",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🇪🇸 Getafe hace más tiros\n🇪🇸 Deportivo La Coruna marca\n\n📈 Cuota @2,71",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -39293,14 +39072,14 @@
     ],
     "cuotas": [
       1.62,
-      1.62
+      1.67
     ],
     "solo_redes": true
   },
   {
     "id": "2026-12-20-estrella-1557525",
     "fecha": "2026-12-20T14:25",
-    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Liam Delap comete 2+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,40 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Liam Delap comete 2+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,43 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -39330,35 +39109,21 @@
       "liga": "Premier"
     },
     "solo_redes": true,
-    "cuota_total": 4.4,
+    "cuota_total": 4.43,
     "cuota_calculada": true
   },
   {
     "id": "2026-12-20-pick-seguro-5",
     "fecha": "2026-12-20T15:00",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Celta Vigo – Atletico Madrid · 16:15\n\n🍀 Celta Vigo marca @1,50\n🧠 Stake 3/10\n\n👨‍💻 El Celta Vigo ha marcado en 8 de sus últimos 10.\n👨‍💻 El Atletico Madrid ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇪🇸 Deportivo La Coruna – Real Madrid · 21:00\n\n🍀 Más de 9,5 córners en Deportivo La Coruna–Real Madrid @1,73\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570496|Total - Home|Over 0.5"
+      "1570497|Corners Over Under|Over 9.5"
     ],
     "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-20-pick-seguro-6",
-    "fecha": "2026-12-20T16:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Getafe – Levante · 18:30\n\n🍀 Levante marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 El Levante ha marcado en 7 de sus últimos 10.\n👨‍💻 El Getafe ha encajado en 9 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570498|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
+      1.73
     ]
   },
   {
@@ -39434,12 +39199,12 @@
   {
     "id": "2026-12-20-pick-seguro-2",
     "fecha": "2026-12-20T18:00",
-    "texto": "Este lo tenemos claro 🔥\n\n🇩🇪 FC Schalke 04 – Borussia Mönchengladbach · 19:30\n\n🍀 Mertcan Ayhan: 1+ falta @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Atalanta – Napoli · 20:45\n\n🍀 Atalanta o empate @1,50\n🧠 Stake 4/10\n\n👨‍💻 El Atalanta no ha perdido en 9 de sus últimos 10.\n👨‍💻 El Atalanta ha ganado 4 de sus últimos 5 partidos.\n👨‍💻 El Napoli solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1575263|Player Fouls Committed|Mertcan Ayhan - 1"
+      "1550239|Double Chance|Home/Draw"
     ],
     "cuotas": [
       1.5
@@ -39701,160 +39466,157 @@
     ]
   },
   {
-    "id": "2026-12-19-loca-th-noche-2100-x100",
-    "fecha": "2026-12-18T21:00",
-    "texto": "🤑 LA CENTENARIA x57,83 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 BRENTFORD – NEWCASTLE · 13:30\n✅ Dan Burn: 1+ tiros\n✅ Newcastle o empate\n\n🇩🇪 FSV MAINZ 05 – 1. FC KÖLN · 15:30\n✅ 1. FC Köln o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LEEDS – FULHAM · 16:00\n✅ Jayden Bogle comete 2+ faltas\n\n🇪🇸 VALENCIA – ESPANYOL · 16:15\n✅ Valencia gana una parte\n\n🇩🇪 RB LEIPZIG – DORTMUND · 18:30\n✅ Dortmund o empate\n\n🇮🇹 AS ROMA – JUVENTUS · 20:45\n✅ Ambos marcan\n\n💰 CUOTA 57,83 aprox. · 10€ → 578€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "id": "2026-12-26-ganadores-premier",
+    "fecha": "2026-12-26T09:00",
+    "texto": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton - Win\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham - Win\n6. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n\n🍀 ¿CUÁNTOS ACERTAMOS HOY? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
     "sel": [
-      "1557519|Away Player Shots|Dan Burn - 1",
-      "1557519|Double Chance|Draw/Away",
-      "1575265|Double Chance|Draw/Away",
-      "1557522|Player Fouls Committed|Jayden Bogle - 2",
-      "1570502|To Win Either Half|Home",
-      "1575258|Double Chance|Draw/Away",
-      "1550238|Both Teams Score|Yes"
+      "1557527|Match Winner|Home",
+      "1557533|Match Winner|Away",
+      "1557531|Match Winner|Away",
+      "1557530|Match Winner|Home",
+      "1557536|Match Winner|Home",
+      "1557532|Match Winner|Away"
     ],
     "cuotas": [
-      1.73,
+      2.25,
       1.8,
-      1.8,
-      2.0,
-      1.67,
-      1.8,
-      1.62
+      2.1,
+      1.83,
+      2.1,
+      1.55
     ],
-    "origen": "threads_locas",
-    "cuota_bet365": 57.83,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true
-  },
-  {
-    "id": "2026-12-19-loca-th-noche-2130-ganaambos",
-    "fecha": "2026-12-18T21:30",
-    "texto": "👑⚽ GANA Y AMBOS MARCAN 👑⚽\n\n🇩🇪 SV ELVERSBERG – HAMBURGER SV · 15:30\n➡️ Gana SV Elversberg y ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 BOURNEMOUTH – COVENTRY · 16:00\n➡️ Gana Bournemouth y ambos marcan\n\n🇪🇸 OSASUNA – VILLARREAL · 18:30\n➡️ Gana Villarreal y ambos marcan\n\n🇪🇸 BARCELONA – REAL SOCIEDAD · 21:00\n➡️ Gana Barcelona y ambos marcan\n\n💰 CUOTA 68,21 · 10€ → 682€\n\n🔥 Goles y victoria: así nos gusta 🔥",
-    "sel": [
-      "1575264|Results/Both Teams Score|Home/Yes",
-      "1557518|Results/Both Teams Score|Home/Yes",
-      "1570499|Results/Both Teams Score|Away/Yes",
-      "1570495|Results/Both Teams Score|Home/Yes"
-    ],
-    "cuotas": [
-      3.0,
-      2.75,
-      4.0,
-      1.91
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 68.21,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_porque": true,
     "ganadores_img": {
-      "titulo": "GANA Y AMBOS MARCAN",
-      "liga": null,
+      "titulo": "PREMIER LEAGUE",
+      "liga": 39,
       "filas": [
         {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/1660.png",
-          "nombre": "SV Elversberg",
-          "pick": "WIN + BTTS",
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/66.png",
+          "nombre": "Aston Villa",
+          "pick": "WIN",
           "seleccion": false
         },
         {
           "pais": "England",
           "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/35.png",
-          "nombre": "Bournemouth",
-          "pick": "WIN + BTTS",
+          "escudo_url": "https://media.api-sports.io/football/teams/55.png",
+          "nombre": "Brentford",
+          "pick": "WIN",
           "seleccion": false
         },
         {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/533.png",
-          "nombre": "Villarreal",
-          "pick": "WIN + BTTS",
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
+          "nombre": "Brighton",
+          "pick": "WIN",
           "seleccion": false
         },
         {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/529.png",
-          "nombre": "Barcelona",
-          "pick": "WIN + BTTS",
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/45.png",
+          "nombre": "Everton",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/47.png",
+          "nombre": "Tottenham",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
+          "nombre": "Liverpool",
+          "pick": "WIN",
           "seleccion": false
         }
       ],
-      "lema": null
-    },
-    "cuotas_revisadas": "2026-12-18T20:09"
+      "lema": "¿CUÁNTOS ACERTAMOS HOY?"
+    }
   },
   {
-    "id": "2026-12-19-loca-th-noche-2230-duelo",
-    "fecha": "2026-12-18T22:30",
-    "texto": "🥊 EL DUELO DE TIROS 🥊\n\n⭐ Sevilla vs Racing Santander · 14:00\n\n✅ 🎯 Felix Correia: 2+ tiros (Sevilla)\n✅ 🎯 Sergio Canales: 2+ tiros (Racing Santander)\n\n🎯 CUOTA 2,11 aprox. 💎 · 10€ → 21,10€\n\n👇 ¿Quién dispara más? 👇",
+    "id": "2026-12-26-pick-seguro",
+    "fecha": "2026-12-26T10:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham – Brighton · 16:00\n\n🍀 Diego Gomez: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1570501|Home Player Shots|Felix Correia - 2",
-      "1570501|Away Player Shots|Sergio Canales - 2"
+      "1557531|Away Player Shots|Diego Gomez - 2"
     ],
     "cuotas": [
-      1.44,
       1.44
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 2.11,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true
+    ]
   },
   {
-    "id": "2026-12-19-loca-th-noche-2330-escudos",
-    "fecha": "2026-12-18T23:30",
-    "texto": "🚨 COMBI FSV MAINZ 05 – 1. FC KÖLN 🚨\n\n⭐ FSV Mainz 05 vs 1. FC Köln · 15:30\n\n🔫 Said El Mala: 3+ tiros\n🔫 Mikey Moore: 2+ tiros\n🔁 Ambos marcan\n💣 +1,5 goles en la 2ª parte del FSV Mainz 05–1. FC Köln\n\n🎯 CUOTA 5,18 aprox. 💎 10€ → 51,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "id": "2026-12-26-pick-seguro-3",
+    "fecha": "2026-12-26T12:30",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich – Brentford · 16:00\n\n🍀 Brentford gana una parte @1,44\n🧠 Stake 4/10\n\n👨‍💻 El Ipswich no ha ganado ninguno de sus últimos 5.\n👨‍💻 El Brentford ha ganado 3 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1575265|Away Player Shots|Said El Mala - 3",
-      "1575265|Away Player Shots|Mikey Moore - 2",
-      "1575265|Both Teams Score|Yes",
-      "1575265|Goals Over/Under - Second Half|Over 1.5"
+      "1557533|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.5,
-      1.5,
-      1.53,
-      1.73
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 5.18,
-    "fijo": true,
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-26-pick-seguro-4",
+    "fecha": "2026-12-26T13:30",
+    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Sunderland · 16:00\n\n🍀 Gol en la 1.ª parte de Everton–Sunderland @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
     "directo": true,
-    "enlace_telegram": true,
-    "solo_redes": true,
-    "tarjeta": {
-      "local": "FSV Mainz 05",
-      "visitante": "1. FC Köln",
-      "id_l": 164,
-      "id_v": 192,
-      "logo_l": "https://media.api-sports.io/football/teams/164.png",
-      "logo_v": "https://media.api-sports.io/football/teams/192.png",
-      "fecha": "2026-12-19T15:30",
-      "liga": "Bundesliga"
-    },
-    "cuota_total": 5.18,
-    "cuota_calculada": true
+    "sel": [
+      "1557530|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-26-combi-tres",
+    "fecha": "2026-12-26T13:30",
+    "texto": "Vamos con la combi del sábado familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Hull City–Liverpool\n\n📈 Cuota @2,45",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557533|Total - Home|Over 0.5",
+      "1557532|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.36,
+      1.8
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-26-pick-seguro-5",
+    "fecha": "2026-12-26T15:00",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 El Hull City ha marcado en 8 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557532|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
   }
 ]

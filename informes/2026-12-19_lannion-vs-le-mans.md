@@ -1,10 +1,16 @@
 # Lannion – Le Mans
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 18/12 20:04_
+
+- **1X2:** 1 **29.00**  ·  X **19.00**  ·  2 **1.04**
+- **Doble oportunidad:** 1X **21.00**  ·  12 **1.01**  ·  X2 **1.00**
+- **Goles más/menos:**
+    - 2,5: más **1.07** · menos **9.00**
+- **1X2 descanso:** 1 **21.00**  ·  X **5.50**  ·  2 **1.17**
 
 ## Estadísticas de equipo
 | | Lannion (total) | Lannion en casa | Le Mans (total) | Le Mans fuera |

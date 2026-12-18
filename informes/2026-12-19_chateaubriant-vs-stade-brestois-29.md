@@ -1,37 +1,37 @@
 # Châteaubriant – Stade Brestois 29
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España) · Stade de la Ville en Bois
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:04_
 
-- **1X2:** 1 **8.00**  ·  X **5.75**  ·  2 **1.27**
-- **Doble oportunidad:** 1X **3.75**  ·  12 **1.14**  ·  X2 **1.08**
-- **Ambos marcan:** Sí **1.91**  ·  No **1.80**
+- **1X2:** 1 **8.00**  ·  X **5.50**  ·  2 **1.30**
+- **Doble oportunidad:** 1X **3.25**  ·  12 **1.17**  ·  X2 **1.10**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
-    - 1,5: más **1.14** · menos **5.50**
-    - 2,5: más **1.50** · menos **2.50**
-    - 3,5: más **2.25** · menos **1.57**
-    - 4,5: más **3.75** · menos **1.25**
-    - 5,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
-- **1X2 descanso:** 1 **8.50**  ·  X **2.75**  ·  2 **1.67**
+    - 9,5: más **1.92** · menos **1.88**
+- **1X2 descanso:** 1 **8.50**  ·  X **2.62**  ·  2 **1.73**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
-- **To Win Either Half:** 1 **4.33**  ·  2 **1.17**
-- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.83**
-- **Win Both Halves:** 1 **41.00**  ·  2 **2.62**
-- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **2.88**  ·  Home/No **15.00**  ·  Draw/No **19.00**  ·  Away/No **2.10**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
+- **To Win Either Half:** 1 **4.00**  ·  2 **1.17**
+- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.91**
+- **Win Both Halves:** 1 **41.00**  ·  2 **2.75**
+- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **7.00**  ·  Away/Yes **3.00**  ·  Home/No **15.00**  ·  Draw/No **17.00**  ·  Away/No **2.10**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 
 ## Estadísticas de equipo

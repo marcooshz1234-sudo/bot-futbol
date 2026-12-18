@@ -1,10 +1,10 @@
 # PSV Eindhoven – PEC Zwolle
 **Eredivisie** · Regular Season - 17 · 20/12/2026 20:00 (hora España) · Philips Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:06_
 
 - **1X2:** 1 **1.14**  ·  X **9.00**  ·  2 **15.00**
 - **Doble oportunidad:** 1X **1.03**  ·  12 **1.07**  ·  X2 **5.50**
@@ -15,7 +15,7 @@ _Actualizadas: 18/12 12:21_
     - 3,5: más **1.50** · menos **2.50**
     - 4,5: más **2.10** · menos **1.67**
     - 5,5: más **3.40** · menos **1.30**
-    - 6,5: más **6.00** · menos **1.12**
+    - 6,5: más **5.50** · menos **1.14**
     - 7,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.12** · menos **6.00**

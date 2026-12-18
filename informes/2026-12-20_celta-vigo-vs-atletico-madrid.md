@@ -1,12 +1,12 @@
 # Celta Vigo – Atletico Madrid
 **LaLiga** · Regular Season - 17 · 20/12/2026 16:15 (hora España) · Municipal de Balaídos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:21_
+_Actualizadas: 18/12 20:05_
 
-- **1X2:** 1 **4.10**  ·  X **3.60**  ·  2 **1.85**
+- **1X2:** 1 **4.10**  ·  X **3.70**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
@@ -31,8 +31,8 @@ _Actualizadas: 18/12 12:21_
     - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 8: más **1.78** · menos **2.02**
-    - 8,5: más **1.91** · menos **1.80**
-- **Córners 1X2:** 1 **2.60**  ·  X **7.50**  ·  2 **1.67**
+    - 8,5: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **2.50**  ·  X **7.50**  ·  2 **1.67**
 - **1X2 descanso:** 1 **4.50**  ·  X **2.20**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -121,7 +121,7 @@ _Actualizadas: 18/12 12:21_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Celta Vigo:** I. Aspas (baja, Muscle Injury); S. Caceres (baja, Hamstring Injury); A. Febas (baja, Red Card); A. Nunez (baja, Surgery); B. Iglesias (duda, Injury)
+**Celta Vigo:** I. Aspas (baja, Muscle Injury); S. Caceres (baja, Hamstring Injury); A. Febas (baja, Red Card); A. Nunez (baja, Surgery)
 **Atletico Madrid:** J. Alvarez (baja, Foot Injury); A. Baena (baja, Groin Injury); M. Hjulmand (baja, Thigh Injury); A. Lookman (baja, Knee Injury); A. Sorloth (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes

@@ -1,12 +1,12 @@
 # Liverpool – Tottenham
 **Premier League** · Regular Season - 16 · 19/12/2026 18:30 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:04_
 
-- **1X2:** 1 **1.83**  ·  X **3.90**  ·  2 **4.10**
+- **1X2:** 1 **1.83**  ·  X **3.80**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
@@ -29,7 +29,7 @@ _Actualizadas: 18/12 12:20_
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 10,5: más **1.95** · menos **1.85**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **3.00**
 - **Tarjetas más/menos:**
     - 4,5: más **1.80** · menos **1.91**
@@ -45,12 +45,12 @@ _Actualizadas: 18/12 12:20_
 - **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **4.33**
 - **Win Both Halves:** 1 **5.00**  ·  2 **15.00**
 - **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.50**  ·  Draw/No **15.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.88**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 5,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.40**  ·  Menos de 5 **2.05**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.05**  ·  Menos de 5 **1.75**
 - **Home Team Total Cards:**
     - 2,5: más **2.10** · menos **1.67**
 - **Away Team Total Cards:**

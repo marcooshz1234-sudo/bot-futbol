@@ -1,12 +1,12 @@
 # Alverca – GIL Vicente
 **Primeira Liga** · Regular Season - 15 · 19/12/2026 19:00 (hora España) · Complexo Desportivo FC Alverca
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 12:20_
+_Actualizadas: 18/12 20:04_
 
-- **1X2:** 1 **2.55**  ·  X **3.25**  ·  2 **2.75**
+- **1X2:** 1 **2.45**  ·  X **3.25**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**

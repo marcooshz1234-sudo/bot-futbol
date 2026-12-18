@@ -1,7 +1,7 @@
 # FC Porto B – Sporting CP B
 **Segunda Liga** · Regular Season - 15 · 22/12/2026 19:00 (hora España) · Estadio Luis Filipe Menezes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 13:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 05:32_
