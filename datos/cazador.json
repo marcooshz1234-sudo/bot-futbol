@@ -95,7 +95,7 @@
    "justa": 2.16,
    "ev": 0.02,
    "fuente": "las otras casas",
-   "edad_h": 5.0
+   "edad_h": 5.4
   },
   {
    "local": "Alcione",
@@ -106,7 +106,7 @@
    "justa": 1.64,
    "ev": 0.019,
    "fuente": "las otras casas",
-   "edad_h": 5.0
+   "edad_h": 5.4
   },
   {
    "local": "Bayonne",
@@ -132,7 +132,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-18T17:19",
+  "hora": "2026-12-18T17:41",
   "revisadas": 0,
   "mejor": null
  },
