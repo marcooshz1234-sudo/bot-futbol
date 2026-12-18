@@ -10064,6 +10064,63 @@
     }
   },
   {
+    "id": "2026-12-15-pick-tip-1",
+    "fecha": "2026-12-15T13:01",
+    "texto": "Este nos encanta para hoy 🔥\n\n🍀 Malaga marca 2 o más @1,91\n\n⚽ Europa Fc – Malaga · hoy 19:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1654361|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.91
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "foto_tg": "publicaciones/media/2026-12-15-pick-tip-1.tg.jpg",
+    "enviado": "2026-12-15T13:01",
+    "mensaje_id": 878,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-15-pick-tip-2",
+    "fecha": "2026-12-15T13:44",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Más de 2,5 goles @1,50\n\n⚽ Leixões sub-23 – Santa Clara sub-23 · hoy 16:00\n\n👨‍💻 Liga sub-23: defensas jóvenes y partidos abiertos, con muchos goles de media\n👨‍💻 Cuota corta que indica que la casa también espera un partido con goles",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-15-combi-tip-1",
+    "fecha": "2026-12-15T13:44",
+    "texto": "Os dejo una combinada que pinta bien 👀\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: ambos marcan + Betis se clasifica @2,35\n🍀 Crear apuesta: ambos marcan + Villarreal se clasifica @2,15\n🍀 Crear apuesta: ambos marcan + Sevilla se clasifica @2,15\n🍀 Crear apuesta: ambos marcan + Barcelona se clasifica @2,10\n\n📈 Cuota @22,81",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
     "origen": "claude",
     "directo": true,
     "solo_en": [
@@ -10122,63 +10179,6 @@
       "instagram_story": null,
       "facebook": null
     }
-  },
-  {
-    "id": "2026-12-15-pick-tip-1",
-    "fecha": "2026-12-15T13:01",
-    "texto": "Este nos encanta para hoy 🔥\n\n🍀 Malaga marca 2 o más @1,91\n\n⚽ Europa Fc – Malaga · hoy 19:00",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [
-      "1654361|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.91
-    ],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "foto_tg": "publicaciones/media/2026-12-15-pick-tip-1.tg.jpg",
-    "enviado": "2026-12-15T13:01",
-    "mensaje_id": 878,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-12-15-pick-tip-2",
-    "fecha": "2026-12-15T13:44",
-    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Más de 2,5 goles @1,50\n\n⚽ Leixões sub-23 – Santa Clara sub-23 · hoy 16:00\n\n👨‍💻 Liga sub-23: defensas jóvenes y partidos abiertos, con muchos goles de media\n👨‍💻 Cuota corta que indica que la casa también espera un partido con goles",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
-  },
-  {
-    "id": "2026-12-15-combi-tip-1",
-    "fecha": "2026-12-15T13:44",
-    "texto": "Os dejo una combinada que pinta bien 👀\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: ambos marcan + Betis se clasifica @2,35\n🍀 Crear apuesta: ambos marcan + Villarreal se clasifica @2,15\n🍀 Crear apuesta: ambos marcan + Sevilla se clasifica @2,15\n🍀 Crear apuesta: ambos marcan + Barcelona se clasifica @2,10\n\n📈 Cuota @22,81",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": false,
-    "sel": [],
-    "cuotas": [],
-    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   },
   {
     "id": "2026-12-15-pick-claude-doble-cartagena-city",
@@ -10422,28 +10422,6 @@
     "mensaje_id": 892
   },
   {
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "foto": null,
-    "prob_estimada": 0.88,
-    "id": "2026-12-16-pick-claude-mctominay",
-    "fecha": "2026-12-16T19:55",
-    "sel": [
-      "1639883|Home Player Shots|Scott McTominay - 3"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "nota": "16/12 11:14 Marcos: «sube lo que tengas que subir, pero ya»; cuota vista en bet365 (Chrome). Sale solo si es titular. · 16/12 13:02 Marcos: «sí» (las dos de jugador hoy, excepción a 1 de jugador al día)",
-    "texto": "Pick para la noche de Copa ⚽\n\n🇮🇹 Nápoles – Fiorentina · 21:00 (Copa de Italia)\n\n🍀 Scott McTominay (Nápoles): 3 o más remates @1,40\n\n🔎 Por qué:\n• McTominay ha hecho 3 o más remates en sus 10 últimos partidos de titular (14 de los últimos 15).\n• El Nápoles tira 16 veces por partido en casa y la Fiorentina concede casi 16 fuera.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
-    "ok_marcos": true,
-    "caducada": "no es titular (once oficial 20:30)"
-  },
-  {
     "id": "2026-12-16-escalera-r2",
     "fecha": "2026-12-16T11:19",
     "texto": "🪜 Reto escalera · Día 1/7\n\nAyer se nos escapó en el día 5. Volvemos desde 20€ y con más ganas que nunca 💪\n\n🇮🇹 Nápoles – Fiorentina · 21:00 (Copa de Italia)\n🚩 La Fiorentina saca más de 2 córners\n\n🔎 Por qué: la Fiorentina ha sacado 3 o más córners en 8 de sus últimos 10 partidos fuera, y al Nápoles le sacan 3 o más en 8 de sus últimos 10 en casa.\n\n📈 Cuota @1,40\n💶 20,00€ → 28,00€\n\n🔔 Activad las notificaciones 👀",
@@ -10560,28 +10538,6 @@
     ],
     "sin_instagram": true,
     "foto": null,
-    "prob_estimada": 0.88,
-    "id": "2026-12-16-pick-claude-wirtz",
-    "fecha": "2026-12-16T19:55",
-    "sel": [
-      "1647902|Home Player Shots On Target Total|Florian Wirtz - 1"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "ok_marcos": true,
-    "nota": "16/12 13:02 Marcos: «sí» a las dos de jugador (excepción solo hoy a 1 de jugador al día). Cuota bet365 1,44 (StatsHub, bookmaker Bet365). Sale solo si es titular.",
-    "texto": "Otro pick para la noche de Copa ⚽\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Bournemouth · 21:00 (Copa de la Liga)\n\n🍀 Florian Wirtz (Liverpool): 1 o más remates a puerta @1,44\n\n🔎 Por qué:\n• Wirtz ha hecho al menos un remate a puerta en sus 10 últimos partidos de titular.\n• El Liverpool remata 18 veces por partido en casa.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
-    "caducada": "no es titular (once oficial 20:30)"
-  },
-  {
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "foto": null,
     "prob_estimada": 0.83,
     "id": "2026-12-16-pick-claude-fiorentina-corners",
     "fecha": "2026-12-16T13:30",
@@ -10658,6 +10614,50 @@
     "texto": "Uno más para la noche de Copa 🚩\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Bournemouth · 21:00 (Copa de la Liga)\n\n🍀 El Liverpool saca 5 o más córners @1,40\n\n🔎 Por qué:\n• El Liverpool ha sacado 5 o más córners en 9 de sus 10 últimos partidos en casa.\n• El Bournemouth concede de media 4,7 córners por partido fuera.\n\n🧠 Stake 4/10",
     "nota": "16/12 18:08 Marcos: «mete la de los corners ya». Cuota vista por Claude en bet365 (Crear apuesta → Córners → Liverpool → Más de 4 córners @1,40).",
     "caducada": true
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "prob_estimada": 0.88,
+    "id": "2026-12-16-pick-claude-mctominay",
+    "fecha": "2026-12-16T19:55",
+    "sel": [
+      "1639883|Home Player Shots|Scott McTominay - 3"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "nota": "16/12 11:14 Marcos: «sube lo que tengas que subir, pero ya»; cuota vista en bet365 (Chrome). Sale solo si es titular. · 16/12 13:02 Marcos: «sí» (las dos de jugador hoy, excepción a 1 de jugador al día)",
+    "texto": "Pick para la noche de Copa ⚽\n\n🇮🇹 Nápoles – Fiorentina · 21:00 (Copa de Italia)\n\n🍀 Scott McTominay (Nápoles): 3 o más remates @1,40\n\n🔎 Por qué:\n• McTominay ha hecho 3 o más remates en sus 10 últimos partidos de titular (14 de los últimos 15).\n• El Nápoles tira 16 veces por partido en casa y la Fiorentina concede casi 16 fuera.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
+    "ok_marcos": true,
+    "caducada": "no es titular (once oficial 20:30)"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "prob_estimada": 0.88,
+    "id": "2026-12-16-pick-claude-wirtz",
+    "fecha": "2026-12-16T19:55",
+    "sel": [
+      "1647902|Home Player Shots On Target Total|Florian Wirtz - 1"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "ok_marcos": true,
+    "nota": "16/12 13:02 Marcos: «sí» a las dos de jugador (excepción solo hoy a 1 de jugador al día). Cuota bet365 1,44 (StatsHub, bookmaker Bet365). Sale solo si es titular.",
+    "texto": "Otro pick para la noche de Copa ⚽\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Bournemouth · 21:00 (Copa de la Liga)\n\n🍀 Florian Wirtz (Liverpool): 1 o más remates a puerta @1,44\n\n🔎 Por qué:\n• Wirtz ha hecho al menos un remate a puerta en sus 10 últimos partidos de titular.\n• El Liverpool remata 18 veces por partido en casa.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
+    "caducada": "no es titular (once oficial 20:30)"
   },
   {
     "id": "2026-12-16-balance-claude",
@@ -10756,36 +10756,6 @@
     }
   },
   {
-    "id": "2026-12-17-pick-claude-craiova-gol1t",
-    "fecha": "2026-12-17T19:30",
-    "origen": "claude",
-    "ok_marcos": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "directo": true,
-    "sel": [
-      "1636481|Goals Over/Under First Half|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "prob_estimada": 0.8,
-    "texto": "Pick para la noche de Conference ⚽\n\n🇷🇴 Universitatea Craiova – Copenhague · 21:00 (Conference League)\n\n🍀 Gol en la 1.ª parte @1,40\n\n🔎 Por qué:\n• El Craiova en casa ha visto gol antes del descanso en 8 de sus 10 últimos.\n• El Copenhague fuera, en 9 de sus 10 últimos.\n\n🧠 Stake 4/10",
-    "nota": "17/12 11:33 Marcos: «Dale» (tabla de la mañana #1)",
-    "foto_tg": "publicaciones/media/2026-12-17-pick-claude-craiova-gol1t.tg.jpg",
-    "enviado": "2026-12-17T19:30",
-    "mensaje_id": 909,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-12-17-combi-larga-b",
     "fecha": "2026-12-17T12:31",
     "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 11 PARTIDOS 💣\n\n➡️ 🇪🇸 Sporting Gijon — X2\n➡️ 🇳🇱 Ajax — BTTS\n➡️ 🇩🇰 Midtjylland — Over 1.5\n➡️ 🇮🇹 Atalanta — Win\n➡️ 🇨🇭 Lugano — X1\n➡️ 🇧🇪 Gent — Win\n➡️ 🇧🇬 CSKA Sofia — BTTS\n➡️ 🇦🇩 Inter Club d'Escaldes — BTTS\n➡️ 🇨🇾 Pafos — BTTS\n➡️ 🇪🇸 Granada — Over 1.5\n➡️ 🇵🇹 Benfica — Over 2.5\n\n📈 Cuota @55,39\n💶 10€ → 554€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -10808,186 +10778,6 @@
       "threads": "18206679196378175",
       "instagram": "17915733714606026"
     }
-  },
-  {
-    "id": "2026-12-18-pick-claude-lecce-corners",
-    "fecha": "2026-12-18T19:15",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1550243|Home Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.62
-    ],
-    "prob_estimada": 0.83,
-    "texto": "Pick para el viernes de Serie A ⚽\n\n🇮🇹 Lecce – Inter · 20:45 (Serie A)\n\n🍀 El Lecce saca 3 o más córners @1,62\n\n🔎 Por qué:\n• El Lecce en casa: 3+ córners en 6 de sus 7 últimos.\n• Al Inter fuera le sacan 3+ córners en 9 de sus 10 últimos.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-19-pick-claude-mainz-btts",
-    "fecha": "2026-12-19T14:00",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1575265|Both Teams Score|Yes"
-    ],
-    "cuotas": [
-      1.5
-    ],
-    "prob_estimada": 0.78,
-    "texto": "Arrancamos el sábado ⚽\n\n🇩🇪 Mainz – Colonia · 15:30 (Bundesliga)\n\n🍀 Ambos marcan @1,50\n\n🔎 Por qué:\n• En casa del Mainz han marcado los dos en 6 de sus 7 últimos.\n• En los del Colonia fuera, en 6 de 8.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-19-pick-claude-espanyol-marca",
-    "fecha": "2026-12-19T14:45",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1570502|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "prob_estimada": 0.84,
-    "texto": "Pick de LaLiga 🇪🇸\n\n🇪🇸 Valencia – Espanyol · 16:15 (LaLiga)\n\n🍀 Marca el Espanyol @1,44\n\n🔎 Por qué:\n• El Espanyol ha marcado en sus 9 últimos partidos fuera.\n• El Valencia ha encajado en 6 de sus 8 últimos en casa.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-19-pick-claude-rsociedad-marca",
-    "fecha": "2026-12-19T19:30",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1570495|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.57
-    ],
-    "prob_estimada": 0.87,
-    "texto": "Pick para el partidazo del sábado 🔥\n\n🇪🇸 Barcelona – Real Sociedad · 21:00 (LaLiga)\n\n🍀 Marca la Real Sociedad @1,57\n\n🔎 Por qué:\n• La Real ha marcado en sus 10 últimos partidos fuera.\n• El Barça ha encajado en 8 de sus 10 últimos en casa.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-19-escalera-r1",
-    "fecha": "2026-12-19T11:00",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "🪜 Escalera del sábado. Sale solo con ✅; revisa el día y la apuesta según cómo vaya el reto.",
-    "sel": [
-      "1575258|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.83
-    ],
-    "prob_estimada": 0.68,
-    "texto": "🪜 Reto escalera\n\n🇩🇪 RB Leipzig – Borussia Dortmund · 18:30 (Bundesliga)\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Leipzig ha tenido 10 o más córners en 6 de sus 9 últimos en casa y el Dortmund en 7 de sus 10 últimos fuera.\n\n📈 Cuota @1,83\n\n🔔 Activad las notificaciones 👀",
-    "nota": "Preparada por Claude el 17/12."
-  },
-  {
-    "id": "2026-12-20-pick-claude-cagliari-marca",
-    "fecha": "2026-12-20T13:30",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1550245|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.5
-    ],
-    "prob_estimada": 0.78,
-    "texto": "Empezamos el domingo ⚽\n\n🇮🇹 Torino – Cagliari · 15:00 (Serie A)\n\n🍀 Marca el Cagliari @1,50\n\n🔎 Por qué:\n• El Cagliari ha marcado en 6 de sus 8 últimos fuera.\n• Al Torino le han marcado en 8 de sus 9 últimos en casa.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-20-pick-claude-elche-marca",
-    "fecha": "2026-12-20T17:00",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1570493|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.5
-    ],
-    "prob_estimada": 0.76,
-    "texto": "Pick de LaLiga del domingo 🇪🇸\n\n🇪🇸 Alavés – Elche · 18:30 (LaLiga)\n\n🍀 Marca el Elche @1,50\n\n🔎 Por qué:\n• El Elche ha marcado en 8 de sus 10 últimos fuera.\n• Al Alavés le han marcado en 6 de sus 8 últimos en casa.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-20-pick-claude-depor-marca",
-    "fecha": "2026-12-20T19:30",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
-    "sel": [
-      "1570497|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.62
-    ],
-    "prob_estimada": 0.77,
-    "texto": "Pick para cerrar el domingo 🔥\n\n🇪🇸 Deportivo – Real Madrid · 21:00 (LaLiga)\n\n🍀 Marca el Deportivo @1,62\n\n🔎 Por qué:\n• El Depor ha marcado en 7 de sus 8 últimos en casa.\n• Al Madrid le han marcado en 7 de sus 10 últimos fuera.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
-  },
-  {
-    "id": "2026-12-20-escalera-r1",
-    "fecha": "2026-12-20T11:00",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "🪜 Escalera del domingo. Sale solo con ✅; revisa el día y la apuesta según cómo vaya el reto.",
-    "sel": [
-      "1550242|Both Teams Score|Yes"
-    ],
-    "cuotas": [
-      1.95
-    ],
-    "prob_estimada": 0.65,
-    "texto": "🪜 Reto escalera\n\n🇮🇹 Genoa – Udinese · 18:00 (Serie A)\n🍀 Ambos marcan\n\n🔎 Por qué: en casa del Genoa han marcado los dos en 6 de sus 10 últimos y en los de la Udinese fuera, en 5 de 7.\n\n📈 Cuota @1,95\n\n🔔 Activad las notificaciones 👀",
-    "nota": "Preparada por Claude el 17/12."
   },
   {
     "id": "2026-12-17-combi-claude-madrid-ajax",
@@ -11056,6 +10846,36 @@
     }
   },
   {
+    "id": "2026-12-17-pick-tip-1",
+    "fecha": "2026-12-17T18:42",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Gana el Athletic @1,60\n\n⚽ Granada – Athletic Club · hoy 21:00\n\n👨‍💻 Diferencia de categoría: el Athletic es de Primera y el Granada compite en Segunda\n👨‍💻 Eliminatoria a partido único: el Athletic tiene plantilla para rotar sin perder mucho nivel",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-17-pick-tip-2",
+    "fecha": "2026-12-17T18:42",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Más de 2,5 goles en Ajax–Getafe @1,50\n\n⚽ Ajax – Getafe · hoy 21:00\n\n👨‍💻 El Ajax en casa necesita ganar para pelear el Top 8 y saldrá a por el partido\n👨‍💻 El Getafe llega con mala racha reciente y le cuesta sostener a rivales ofensivos fuera\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
     "id": "2026-12-17-pick-claude-athletic-corners",
     "fecha": "2026-12-17T19:00",
     "origen": "claude",
@@ -11088,50 +10908,34 @@
     }
   },
   {
-    "id": "2026-12-17-pick-tip-1",
-    "fecha": "2026-12-17T18:42",
-    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Gana el Athletic @1,60\n\n⚽ Granada – Athletic Club · hoy 21:00\n\n👨‍💻 Diferencia de categoría: el Athletic es de Primera y el Granada compite en Segunda\n👨‍💻 Eliminatoria a partido único: el Athletic tiene plantilla para rotar sin perder mucho nivel",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
-  },
-  {
-    "id": "2026-12-17-pick-tip-2",
-    "fecha": "2026-12-17T18:42",
-    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Más de 2,5 goles en Ajax–Getafe @1,50\n\n⚽ Ajax – Getafe · hoy 21:00\n\n👨‍💻 El Ajax en casa necesita ganar para pelear el Top 8 y saldrá a por el partido\n👨‍💻 El Getafe llega con mala racha reciente y le cuesta sostener a rivales ofensivos fuera\n\n🧠 Stake 3/10",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
-  },
-  {
-    "id": "2026-12-18-pick-seguro-2",
-    "fecha": "2026-12-18T18:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Bayern München – Werder Bremen · 20:30\n\n🍀 Dayot Upamecano: 1+ falta @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
+    "id": "2026-12-17-pick-claude-craiova-gol1t",
+    "fecha": "2026-12-17T19:30",
+    "origen": "claude",
+    "ok_marcos": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
     "directo": true,
     "sel": [
-      "1575257|Player Fouls Committed|Dayot Upamecano - 1"
+      "1636481|Goals Over/Under First Half|Over 0.5"
     ],
     "cuotas": [
       1.4
     ],
-    "rehecho_bajas": true,
-    "forzar": false
+    "prob_estimada": 0.8,
+    "texto": "Pick para la noche de Conference ⚽\n\n🇷🇴 Universitatea Craiova – Copenhague · 21:00 (Conference League)\n\n🍀 Gol en la 1.ª parte @1,40\n\n🔎 Por qué:\n• El Craiova en casa ha visto gol antes del descanso en 8 de sus 10 últimos.\n• El Copenhague fuera, en 9 de sus 10 últimos.\n\n🧠 Stake 4/10",
+    "nota": "17/12 11:33 Marcos: «Dale» (tabla de la mañana #1)",
+    "foto_tg": "publicaciones/media/2026-12-17-pick-claude-craiova-gol1t.tg.jpg",
+    "enviado": "2026-12-17T19:30",
+    "mensaje_id": 909,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-17-combi-partido-1636380",
@@ -11290,29 +11094,6 @@
     }
   },
   {
-    "id": "2026-12-17-verde-auto-2026-12-17-escalera",
-    "fecha": "2026-12-17T23:20",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Panathinaikos o empate\n\n📈 Cuota @1,95\n💶 20,00€ → 39,00€\n\nOtra más pa' la saca familia 😎",
-    "foto": "publicaciones/media/2026-12-17-verde-auto-2026-12-17-escalera.tarjeta.jpg",
-    "origen": "bot",
-    "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-12-17-escalera",
-    "solo_en": [
-      "telegram"
-    ],
-    "enviado": "2026-12-17T23:20",
-    "mensaje_id": 916,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-12-17-verde-auto-2026-12-17-combi-claude-madrid-ajax",
     "fecha": "2026-12-17T23:16",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Real Madrid gana las dos partes\n✅ Ajax gana alguna de las dos partes\n\n📈 Cuota @1,80",
@@ -11382,6 +11163,29 @@
     }
   },
   {
+    "id": "2026-12-17-verde-auto-2026-12-17-escalera",
+    "fecha": "2026-12-17T23:20",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Panathinaikos o empate\n\n📈 Cuota @1,95\n💶 20,00€ → 39,00€\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-12-17-verde-auto-2026-12-17-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-17-escalera",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-17T23:20",
+    "mensaje_id": 916,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "id": "2026-12-17-verde-auto-2026-12-17-escalera-th",
     "fecha": "2026-12-17T23:20",
     "texto": "✅ ACERTADO EN NUESTRO TELEGRAM 🤑\n\n✅ Panathinaikos o empate @1,95 ✔️\n\nLo dimos antes del partido, gratis y con datos 📊\nLos próximos salen aquí 👇\nt.me/tipscombilocas",
@@ -11428,51 +11232,6 @@
     }
   },
   {
-    "id": "2026-12-18-escalera",
-    "fecha": "2026-12-18T11:00",
-    "sel": [
-      "1550241|Double Chance|Draw/Away",
-      "1575257|Both Teams Score|Yes"
-    ],
-    "cuotas": [
-      1.36,
-      1.5
-    ],
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
-    "nota": "Claude 18/12 08:45 · cuotas feed bet365 04:30 · espera OK de Marcos (no sale sola)",
-    "prob_estimada": 0.66,
-    "ok_marcos": false,
-    "texto": "🪜 Reto escalera · Día 2/7\n\n🇮🇹 Frosinone – Lazio · 18:30 (Serie A)\n🍀 Lazio o empate @1,36\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n🍀 Ambos marcan @1,50\n\n🔎 Por qué: la Lazio no ha perdido en 9 de sus 10 últimos fuera (7 victorias). El Bayern ha marcado en sus 10 últimos en casa y en 7 de ellos marcaron los dos.\n\n📈 Cuota @2,04\n💶 39,00€ → 79,56€\n\n🔔 Activad las notificaciones 👀"
-  },
-  {
-    "id": "2026-12-18-pick-claude-bayern-2parte",
-    "fecha": "2026-12-18T19:45",
-    "sel": [
-      "1575257|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.5
-    ],
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "prob_estimada": 0.75,
-    "ok_marcos": false,
-    "nota": "Claude 18/12 · feed bet365 04:30",
-    "texto": "Pick para el viernes de Bundesliga ⚽\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n\n🍀 2 o más goles en la 2ª parte @1,50\n\n🔎 Por qué:\n• En 8 de los 10 últimos partidos del Bayern en casa hubo 2+ goles tras el descanso.\n• El Bayern mete 2,3 goles de media solo en las segundas partes en casa.\n\n🧠 Stake 4/10"
-  },
-  {
     "id": "2026-12-18-pick-tip-pablo-remates",
     "fecha": "2026-12-18T09:40",
     "sel": [
@@ -11505,6 +11264,30 @@
     }
   },
   {
+    "id": "2026-12-18-escalera",
+    "fecha": "2026-12-18T11:00",
+    "sel": [
+      "1550241|Double Chance|Draw/Away",
+      "1575257|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.36,
+      1.5
+    ],
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "Claude 18/12 08:45 · cuotas feed bet365 04:30 · espera OK de Marcos (no sale sola)",
+    "prob_estimada": 0.66,
+    "ok_marcos": false,
+    "texto": "🪜 Reto escalera · Día 2/7\n\n🇮🇹 Frosinone – Lazio · 18:30 (Serie A)\n🍀 Lazio o empate @1,36\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n🍀 Ambos marcan @1,50\n\n🔎 Por qué: la Lazio no ha perdido en 9 de sus 10 últimos fuera (7 victorias). El Bayern ha marcado en sus 10 últimos en casa y en 7 de ellos marcaron los dos.\n\n📈 Cuota @2,04\n💶 39,00€ → 79,56€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
     "id": "2026-12-18-escalera-r1",
     "fecha": "2026-12-18T11:00",
     "sel": [
@@ -11526,6 +11309,224 @@
     "nota": "Marcos 18/12 10:45: escalera Upamecano falta + ambos marcan Bayern–Werder (mismo partido). Chrome no conectado: cuota Crear apuesta sin ver. · 10:48 Marcos: cuota Crear apuesta 1.86",
     "prob_estimada": 0.6,
     "texto": "🪜 Reto escalera · Día 2/7\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n🍀 Upamecano hace 1 o más faltas\n🍀 Ambos marcan\n\n🔎 Por qué: Upamecano ha hecho falta en sus 10 últimas titularidades (1,6 de media). En 7 de los 10 últimos del Bayern en casa marcaron los dos, y también en 7 de los 10 últimos del Werder fuera.\n\n📈 Cuota @1,86\n💶 39,00€ → 72,54€\n\n🔔 Activad las notificaciones 👀",
-    "cuota_comprobada": true
+    "cuota_comprobada": true,
+    "caducada": "cancelado"
+  },
+  {
+    "id": "2026-12-18-pick-seguro-2",
+    "fecha": "2026-12-18T18:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Bayern München – Werder Bremen · 20:30\n\n🍀 Dayot Upamecano: 1+ falta @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575257|Player Fouls Committed|Dayot Upamecano - 1"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "rehecho_bajas": true,
+    "forzar": false
+  },
+  {
+    "id": "2026-12-18-pick-claude-lecce-corners",
+    "fecha": "2026-12-18T19:15",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1550243|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "prob_estimada": 0.83,
+    "texto": "Pick para el viernes de Serie A ⚽\n\n🇮🇹 Lecce – Inter · 20:45 (Serie A)\n\n🍀 El Lecce saca 3 o más córners @1,62\n\n🔎 Por qué:\n• El Lecce en casa: 3+ córners en 6 de sus 7 últimos.\n• Al Inter fuera le sacan 3+ córners en 9 de sus 10 últimos.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+  },
+  {
+    "id": "2026-12-18-pick-claude-bayern-2parte",
+    "fecha": "2026-12-18T19:45",
+    "sel": [
+      "1575257|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "prob_estimada": 0.75,
+    "ok_marcos": false,
+    "nota": "Claude 18/12 · feed bet365 04:30",
+    "texto": "Pick para el viernes de Bundesliga ⚽\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n\n🍀 2 o más goles en la 2ª parte @1,50\n\n🔎 Por qué:\n• En 8 de los 10 últimos partidos del Bayern en casa hubo 2+ goles tras el descanso.\n• El Bayern mete 2,3 goles de media solo en las segundas partes en casa.\n\n🧠 Stake 4/10"
+  },
+  {
+    "id": "2026-12-19-escalera-r1",
+    "fecha": "2026-12-19T11:00",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera del sábado. Sale solo con ✅; revisa el día y la apuesta según cómo vaya el reto.",
+    "sel": [
+      "1575258|Corners Over Under|Over 9.5"
+    ],
+    "cuotas": [
+      1.83
+    ],
+    "prob_estimada": 0.68,
+    "texto": "🪜 Reto escalera\n\n🇩🇪 RB Leipzig – Borussia Dortmund · 18:30 (Bundesliga)\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Leipzig ha tenido 10 o más córners en 6 de sus 9 últimos en casa y el Dortmund en 7 de sus 10 últimos fuera.\n\n📈 Cuota @1,83\n\n🔔 Activad las notificaciones 👀",
+    "nota": "Preparada por Claude el 17/12."
+  },
+  {
+    "id": "2026-12-19-pick-claude-mainz-btts",
+    "fecha": "2026-12-19T14:00",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1575265|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "prob_estimada": 0.78,
+    "texto": "Arrancamos el sábado ⚽\n\n🇩🇪 Mainz – Colonia · 15:30 (Bundesliga)\n\n🍀 Ambos marcan @1,50\n\n🔎 Por qué:\n• En casa del Mainz han marcado los dos en 6 de sus 7 últimos.\n• En los del Colonia fuera, en 6 de 8.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+  },
+  {
+    "id": "2026-12-19-pick-claude-espanyol-marca",
+    "fecha": "2026-12-19T14:45",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1570502|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "prob_estimada": 0.84,
+    "texto": "Pick de LaLiga 🇪🇸\n\n🇪🇸 Valencia – Espanyol · 16:15 (LaLiga)\n\n🍀 Marca el Espanyol @1,44\n\n🔎 Por qué:\n• El Espanyol ha marcado en sus 9 últimos partidos fuera.\n• El Valencia ha encajado en 6 de sus 8 últimos en casa.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+  },
+  {
+    "id": "2026-12-19-pick-claude-rsociedad-marca",
+    "fecha": "2026-12-19T19:30",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1570495|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.57
+    ],
+    "prob_estimada": 0.87,
+    "texto": "Pick para el partidazo del sábado 🔥\n\n🇪🇸 Barcelona – Real Sociedad · 21:00 (LaLiga)\n\n🍀 Marca la Real Sociedad @1,57\n\n🔎 Por qué:\n• La Real ha marcado en sus 10 últimos partidos fuera.\n• El Barça ha encajado en 8 de sus 10 últimos en casa.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+  },
+  {
+    "id": "2026-12-20-escalera-r1",
+    "fecha": "2026-12-20T11:00",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera del domingo. Sale solo con ✅; revisa el día y la apuesta según cómo vaya el reto.",
+    "sel": [
+      "1550242|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.95
+    ],
+    "prob_estimada": 0.65,
+    "texto": "🪜 Reto escalera\n\n🇮🇹 Genoa – Udinese · 18:00 (Serie A)\n🍀 Ambos marcan\n\n🔎 Por qué: en casa del Genoa han marcado los dos en 6 de sus 10 últimos y en los de la Udinese fuera, en 5 de 7.\n\n📈 Cuota @1,95\n\n🔔 Activad las notificaciones 👀",
+    "nota": "Preparada por Claude el 17/12."
+  },
+  {
+    "id": "2026-12-20-pick-claude-cagliari-marca",
+    "fecha": "2026-12-20T13:30",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1550245|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "prob_estimada": 0.78,
+    "texto": "Empezamos el domingo ⚽\n\n🇮🇹 Torino – Cagliari · 15:00 (Serie A)\n\n🍀 Marca el Cagliari @1,50\n\n🔎 Por qué:\n• El Cagliari ha marcado en 6 de sus 8 últimos fuera.\n• Al Torino le han marcado en 8 de sus 9 últimos en casa.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+  },
+  {
+    "id": "2026-12-20-pick-claude-elche-marca",
+    "fecha": "2026-12-20T17:00",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1570493|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "prob_estimada": 0.76,
+    "texto": "Pick de LaLiga del domingo 🇪🇸\n\n🇪🇸 Alavés – Elche · 18:30 (LaLiga)\n\n🍀 Marca el Elche @1,50\n\n🔎 Por qué:\n• El Elche ha marcado en 8 de sus 10 últimos fuera.\n• Al Alavés le han marcado en 6 de sus 8 últimos en casa.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+  },
+  {
+    "id": "2026-12-20-pick-claude-depor-marca",
+    "fecha": "2026-12-20T19:30",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
+    "sel": [
+      "1570497|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "prob_estimada": 0.77,
+    "texto": "Pick para cerrar el domingo 🔥\n\n🇪🇸 Deportivo – Real Madrid · 21:00 (LaLiga)\n\n🍀 Marca el Deportivo @1,62\n\n🔎 Por qué:\n• El Depor ha marcado en 7 de sus 8 últimos en casa.\n• Al Madrid le han marcado en 7 de sus 10 últimos fuera.\n\n🧠 Stake 4/10",
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
   }
 ]
