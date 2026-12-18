@@ -38485,10 +38485,10 @@
     "cuotas": [
       2.5,
       3.25,
-      2.75,
+      2.88,
       1.9,
       3.5,
-      3.25
+      3.4
     ],
     "solo_en": [
       "threads"
@@ -38499,7 +38499,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T17:30"
   },
   {
     "id": "2026-12-18-estrella-1575257",
