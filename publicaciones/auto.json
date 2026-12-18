@@ -38452,11 +38452,11 @@
     ],
     "cuotas": [
       2.0,
-      2.75,
-      2.75,
-      1.83,
+      2.88,
+      3.0,
+      1.9,
       3.5,
-      3.25
+      3.4
     ],
     "solo_en": [
       "threads"
@@ -38467,7 +38467,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T17:00"
   },
   {
     "id": "2026-12-18-loca-th-1900-x500",
