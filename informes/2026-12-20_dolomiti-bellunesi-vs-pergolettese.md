@@ -1,7 +1,7 @@
 # Dolomiti Bellunesi – Pergolettese
 **Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Zugni Tauro
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 20:05_

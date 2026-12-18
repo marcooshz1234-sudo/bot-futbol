@@ -1,14 +1,14 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 845 · aciertos: 525 (62%) · beneficio a 1 € por pick: -72.68 €
+Picks ya jugados: 847 · aciertos: 525 (62%) · beneficio a 1 € por pick: -74.68 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| corners | 43 | 67 | 64% | +3.83 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
 | goles | 171 | 270 | 63% | -24.64 € |
+| corners | 43 | 69 | 62% | +1.83 € |
 | resultado | 101 | 168 | 60% | -11.27 € |
 | tarjetas | 33 | 56 | 59% | -3.60 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
@@ -64,6 +64,10 @@ Picks ya jugados: 845 · aciertos: 525 (62%) · beneficio a 1 € por pick: -72.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-18 · 0/2
+- ❌ Más de 10 córners en Frosinone–Lazio · 1.78 (2-6)
+- ❌ Más de 10,5 córners en Frosinone–Lazio · 1.80 (2-6)
 
 ### 2026-12-17 · 1/2
 - ❌ Inter Club d'Escaldes marca · 1.62 (0-0)
@@ -126,19 +130,4 @@ Picks ya jugados: 845 · aciertos: 525 (62%) · beneficio a 1 € por pick: -72.
 ### 2026-12-11 · 1/2
 - ❌ Gana el Hamburger SV · 2.25 (1-3)
 - ✅ Gana el Frosinone · 2.20 (2-3)
-
-### 2026-12-10 · 10/13
-- ✅ Gana el Universitatea Craiova · 2.10 (0-3)
-- ✅ Ambos marcan en SC Freiburg–Panathinaikos · 1.73 (2-1)
-- ❌ Marseille gana alguna de las dos partes · 1.67 (1-1)
-- ✅ Hapoel Beer Sheva hace más de 2,5 córners · 1.62 (1-5)
-- ✅ Ararat-Armenia hace más de 2,5 córners · 1.57 (2-3)
-- ✅ Celje ve más de 1,5 tarjetas · 1.50 (1-1)
-- ✅ Riga marca · 1.53 (1-6)
-- ❌ Brighton ve más de 1,5 tarjetas · 1.73 (2-2)
-- ❌ Plzen hace más de 2,5 córners · 1.62 (2-3)
-- ✅ Ferencvarosi TC ve más de 1,5 tarjetas · 1.62 (2-1)
-- ✅ Benfica hace más córners · 1.25 (6-1)
-- ✅ Real Sociedad ve más de 1,5 tarjetas · 1.73 (3-2)
-- ✅ Torreense marca · 1.80 (3-2)
 

@@ -1,7 +1,7 @@
 # Brentford – Newcastle
 **Premier League** · Regular Season - 16 · 19/12/2026 13:30 (hora España) · Gtech Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 20:03_

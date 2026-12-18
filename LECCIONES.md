@@ -1,5 +1,37 @@
 # Lecciones del bot
 
+## 2026-12-18
+
+```
+🧠 LECCIONES DEL 18/12
+Picks del bot: 0 ✅ · 2 ❌
+
+❌ Lo que falló en lo publicado:
+• Ambos marcan en Bayern München–Werder Bremen → 1 de 2 equipos que marcan
+• Dayot Upamecano comete 1+ faltas → 0 de 1 falta
+• Lazio hace más de 4,5 córners → 4 de 5 córners
+• Menos de 37,5 tiros en Frosinone–Lazio → Marcador: 2–6
+• Más de 1,5 goles en la 2ª parte del Bayern München–Werder Bremen → Marcador: 2–0
+• Más de 10 córners en Frosinone–Lazio → 9 de 11 córners
+• Más de 11 córners en Frosinone–Lazio → 9 de 12 córners
+• Niclas Fullkrug marca → 0 de 1 gol
+• Niclas Fullkrug: 4+ tiros → 1 de 4 tiros
+• Werder Bremen gana alguna de las dos partes → Marcador: 2–0
+• Werder Bremen hace más de 2,5 córners → 1 de 3 córners
+• Werder Bremen marca 2 o más → 0 de 2 goles
+• Werder Bremen o empate → Marcador: 2–0
+
+❌ Fallos de los picks del bot y por qué:
+• Más de 10 córners en Frosinone–Lazio — no llegó a la línea (2-6)
+• Más de 10,5 córners en Frosinone–Lazio — no llegó a la línea (2-6)
+
+⚠️ Partidos donde cayeron varios picks a la vez (van ligados, no conviene meter dos del mismo partido en distintas combis): Frosinone–Lazio
+
+📐 Modelo: 525/847 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-17
 
 ```

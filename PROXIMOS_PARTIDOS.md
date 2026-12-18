@@ -1,16 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 18/12/2026 20:06 (hora España). Partidos guardados en la base de datos: 3425._
+_Actualizado el 18/12/2026 22:56 (hora España). Partidos guardados en la base de datos: 3434._
 
-
-## Viernes 18/12
-- 20:30 · Bundesliga · [Bayern München – Werder Bremen](informes/2026-12-18_bayern-munchen-vs-werder-bremen.md) · 1X2: 1.33 / 6.00 / 7.50
-- 20:45 · Serie A · [Lecce – Inter](informes/2026-12-18_lecce-vs-inter.md) · 1X2: 9.50 / 6.00 / 1.28
-- 20:45 · Coupe de France · [Stade Bordelais – Lorient](informes/2026-12-18_stade-bordelais-vs-lorient.md) · 1X2: 17.00 / 7.50 / 1.12
-- 20:45 · Coupe de France · [Oberlauterbach – Strasbourg](informes/2026-12-18_oberlauterbach-vs-strasbourg.md) · 1X2: 51.00 / 21.00 / 1.02
-- 20:45 · Coupe de France · [Bayonne – Angers](informes/2026-12-18_bayonne-vs-angers.md) · 1X2: 3.75 / 3.40 / 1.83
-- 21:00 · Championship · [West Brom – Sheffield Utd](informes/2026-12-18_west-brom-vs-sheffield-utd.md) · 1X2: 2.10 / 3.20 / 3.60
-- 21:15 · Segunda Liga · [Academica – AVS](informes/2026-12-18_academica-vs-avs.md) · 1X2: 1.75 / 3.50 / 4.20
 
 ## Sábado 19/12
 - 12:30 · Liga I · [Sepsi OSK Sfantu Gheorghe – Csikszereda](informes/2026-12-19_sepsi-osk-sfantu-gheorghe-vs-csikszereda.md) · 1X2: 1.75 / 3.30 / 4.00
@@ -153,3 +144,4 @@ _Actualizado el 18/12/2026 20:06 (hora España). Partidos guardados en la base d
 - 16:00 · Championship · [Portsmouth – Watford](informes/2026-12-26_portsmouth-vs-watford.md)
 - 16:00 · Championship · [Lincoln – West Brom](informes/2026-12-26_lincoln-vs-west-brom.md)
 - 18:30 · Premier League · [Hull City – Liverpool](informes/2026-12-26_hull-city-vs-liverpool.md) · 1X2: 5.00 / 4.33 / 1.55
+- 21:00 · Premier League · [Newcastle – Manchester City](informes/2026-12-26_newcastle-vs-manchester-city.md) · 1X2: 4.10 / 4.00 / 1.73

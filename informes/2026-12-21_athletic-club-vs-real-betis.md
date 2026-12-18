@@ -1,10 +1,10 @@
 # Athletic Club – Real Betis
 **LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 13:38_
+_Actualizadas: 18/12 22:55_
 
 - **1X2:** 1 **1.91**  ·  X **3.80**  ·  2 **3.70**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.25**  ·  X2 **1.83**
@@ -56,7 +56,8 @@ _Actualizadas: 18/12 13:38_
 - **ShotOnTarget 1x2:** 1 **1.62**  ·  X **7.50**  ·  2 **2.75**
 - **Total Shots:**
     - 26,5: más **1.80** · menos **1.91**
-- **Shots.1x2:** 1 **1.44**  ·  X **15.00**  ·  2 **2.88**
+    - 27,5: más **1.83** · menos **1.83**
+- **Shots.1x2:** 1 **1.36**  ·  X **17.00**  ·  2 **3.20**
 - **Away Player Shots On Target Total:** Alejandro Rego **15.00**  ·  Valentin Gomez **41.00**  ·  Hugo Rincon **41.00**  ·  Troy Parrott **19.00**  ·  Nelson Deossa **26.00**  ·  Nico Williams **26.00**  ·  Aymeric Laporte **12.00**  ·  Facundo Bernal **34.00**  ·  Abdessamad Ezzalzouli **41.00**  ·  Benat Gerenabarrena **51.00**  ·  Junior Firpo **29.00**  ·  Cucho Hernandez **19.00**  ·  Antony **67.00**  ·  Benat Prados **51.00**  ·  Inigo Ruiz de Galarreta **34.00**  ·  Alvarez Yeray **19.00**  ·  Alarcon Isco **41.00**  ·  Hector Bellerin **151.00**  ·  Jesus Areso **101.00**  ·  Alvaro Fidalgo **51.00**  ·  Johaneko Louisjean **34.00**  ·  Christian Imga **34.00**  ·  Robert Navarro **21.00**  ·  Txus Vizcay **8.00**  ·  Benat Larrea **21.00**  ·  Aitor Ruibal **29.00**  ·  Diego Llorente **21.00**  ·  Giovani Lo Celso **51.00**  ·  Marc Roca **81.00**  ·  Pablo Fornals **51.00**  ·  Natan Bernardo **23.00**  ·  Angel Ortiz **81.00**  ·  Rodrigo Riquelme **101.00**  ·  Marc Bartra **26.00**  ·  Aitor Paredes **9.50**  ·  Alex Berenguer **29.00**  ·  Dani Vivian **15.00**  ·  Gorka Guruzeta **10.00**  ·  Mikel Jauregizar **51.00**  ·  Nico Serrano **23.00**  ·  Oihan Sancet **17.00**  ·  Peio Canales **51.00**  ·  Alvaro Djalo **34.00**  ·  Inaki Williams **23.00**  ·  Dani Ceballos **81.00**  ·  Berchiche Yuri **29.00**  ·  Francisco Garcia **151.00**  ·  Maroan Sannadi **17.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.83** · menos **1.83**

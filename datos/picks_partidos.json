@@ -12,7 +12,7 @@
      "sel": "1565340|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Sepsi OSK Sfantu Gheorghe–Csikszereda",
      "cuota": 1.73,
-     "prob": 0.6
+     "prob": 0.53
     }
    ]
   },
@@ -55,7 +55,7 @@
      "sel": "1563336|Double Chance|Draw/Away",
      "texto": "Cardiff o empate",
      "cuota": 1.44,
-     "prob": 0.41
+     "prob": 0.42
     }
    ]
   },
@@ -76,7 +76,7 @@
      "sel": "1563340|Away Corners Over/Under|Over 3.5",
      "texto": "Charlton hace más de 3,5 córners",
      "cuota": 1.67,
-     "prob": 0.59
+     "prob": 0.58
     },
     {
      "sel": "1563340|Total - Away|Over 0.5",
@@ -109,28 +109,28 @@
      "prob": 0.58
     },
     {
+     "sel": "1563335|Shots.1x2|Away",
+     "texto": "West Ham hace más tiros",
+     "cuota": 1.53,
+     "prob": 0.57
+    },
+    {
      "sel": "1563335|Away Corners Over/Under|Over 4.5",
      "texto": "West Ham hace más de 4,5 córners",
      "cuota": 1.73,
      "prob": 0.56
     },
     {
-     "sel": "1563335|Shots.1x2|Away",
-     "texto": "West Ham hace más tiros",
-     "cuota": 1.53,
-     "prob": 0.56
-    },
-    {
      "sel": "1563335|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Birmingham–West Ham",
      "cuota": 1.8,
-     "prob": 0.55
+     "prob": 0.54
     },
     {
      "sel": "1563335|Double Chance|Home/Draw",
      "texto": "Birmingham o empate",
      "cuota": 1.57,
-     "prob": 0.5
+     "prob": 0.51
     }
    ]
   },
@@ -152,7 +152,7 @@
      "sel": "1563344|Home Team Total Cards|Over 1.5",
      "texto": "Watford ve más de 1,5 tarjetas",
      "cuota": 1.53,
-     "prob": 0.58
+     "prob": 0.59
     },
     {
      "sel": "1563344|Home Player Shots|Iker Bravo - 2",
@@ -198,13 +198,13 @@
      "sel": "1563343|Total - Away|Over 0.5",
      "texto": "Preston marca",
      "cuota": 1.57,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1563343|Both Teams Score|Yes",
      "texto": "Ambos marcan en Swansea–Preston",
      "cuota": 1.8,
-     "prob": 0.43
+     "prob": 0.42
     }
    ]
   },
@@ -226,7 +226,7 @@
      "sel": "1570501|Corners 1x2|Home",
      "texto": "Sevilla hace más córners",
      "cuota": 1.4,
-     "prob": 0.62
+     "prob": 0.61
     },
     {
      "sel": "1570501|ShotOnTarget 1x2|Home",
@@ -244,7 +244,7 @@
      "sel": "1570501|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Sevilla–Racing Santander",
      "cuota": 1.67,
-     "prob": 0.52
+     "prob": 0.51
     },
     {
      "sel": "1570501|Total - Away|Over 0.5",
@@ -270,7 +270,7 @@
      "sel": "1570078|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Sabadell–Las Palmas",
      "cuota": 1.73,
-     "prob": 0.6
+     "prob": 0.54
     },
     {
      "sel": "1570078|Total - Away|Over 0.5",
@@ -324,7 +324,7 @@
      "sel": "1608419|To Win Either Half|Home",
      "texto": "Trento gana alguna de las dos partes",
      "cuota": 1.4,
-     "prob": 0.56
+     "prob": 0.57
     },
     {
      "sel": "1608419|Total - Away|Over 0.5",
@@ -351,7 +351,7 @@
      "sel": "1550244|Corners 1x2|Home",
      "texto": "Sassuolo hace más córners",
      "cuota": 1.5,
-     "prob": 0.58
+     "prob": 0.57
     },
     {
      "sel": "1550244|Home Team Total Cards|Over 1.5",
@@ -397,13 +397,13 @@
      "sel": "1576567|Double Chance|Home/Draw",
      "texto": "Amarante o empate",
      "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1576567|Total - Away|Over 0.5",
      "texto": "Chaves marca",
      "cuota": 1.44,
-     "prob": 0.48
+     "prob": 0.49
     }
    ]
   },
@@ -467,13 +467,7 @@
      "sel": "1575265|Corners 1x2|Home",
      "texto": "FSV Mainz 05 hace más córners",
      "cuota": 1.5,
-     "prob": 0.59
-    },
-    {
-     "sel": "1575265|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en FSV Mainz 05–1. FC Köln",
-     "cuota": 1.78,
-     "prob": 0.55
+     "prob": 0.58
     },
     {
      "sel": "1575265|Away Player Shots|Said El Mala - 3",
@@ -482,10 +476,16 @@
      "prob": 0.55
     },
     {
+     "sel": "1575265|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en FSV Mainz 05–1. FC Köln",
+     "cuota": 1.78,
+     "prob": 0.53
+    },
+    {
      "sel": "1575265|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del FSV Mainz 05–1. FC Köln",
      "cuota": 1.73,
-     "prob": 0.54
+     "prob": 0.53
     }
    ]
   },
@@ -499,14 +499,15 @@
     "El SC Paderborn 07 no ha ganado fuera en sus últimos 6 partidos.",
     "El FC Augsburg ha ganado 4 de sus últimos 5 partidos.",
     "El SC Paderborn 07 solo ha ganado 1 de sus últimos 5.",
-    "El árbitro (Harm Osmers) saca 4,4 tarjetas por partido"
+    "El árbitro (Harm Osmers) saca 4,4 tarjetas por partido",
+    "Los partidos del FC Augsburg llevan 4,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1575261|Corners 1x2|Home",
      "texto": "FC Augsburg hace más córners",
      "cuota": 1.53,
-     "prob": 0.59
+     "prob": 0.58
     },
     {
      "sel": "1575261|Home Player Shots|Anton Kade - 3",
@@ -521,16 +522,16 @@
      "prob": 0.56
     },
     {
-     "sel": "1575261|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en FC Augsburg–SC Paderborn 07",
-     "cuota": 1.8,
-     "prob": 0.54
-    },
-    {
      "sel": "1575261|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del FC Augsburg–SC Paderborn 07",
      "cuota": 1.57,
      "prob": 0.54
+    },
+    {
+     "sel": "1575261|Player Fouls Committed|Robin Fellhauer - 1",
+     "texto": "Robin Fellhauer comete 1+ faltas",
+     "cuota": 1.4,
+     "prob": 0.53
     }
    ]
   },
@@ -547,16 +548,10 @@
    ],
    "picks": [
     {
-     "sel": "1575259|Corners Over Under|Over 10",
-     "texto": "Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt",
-     "cuota": 1.8,
-     "prob": 0.59
-    },
-    {
      "sel": "1575259|Home Team Total Cards|Over 1.5",
      "texto": "Bayer Leverkusen ve más de 1,5 tarjetas",
      "cuota": 1.5,
-     "prob": 0.56
+     "prob": 0.57
     },
     {
      "sel": "1575259|Goals Over/Under - Second Half|Over 1.5",
@@ -568,7 +563,13 @@
      "sel": "1575259|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
      "cuota": 1.75,
-     "prob": 0.54
+     "prob": 0.53
+    },
+    {
+     "sel": "1575259|Corners Over Under|Over 10",
+     "texto": "Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt",
+     "cuota": 1.8,
+     "prob": 0.53
     }
    ]
   },
@@ -593,7 +594,7 @@
      "sel": "1575264|Home Corners Over/Under|Over 5.5",
      "texto": "SV Elversberg hace más de 5,5 córners",
      "cuota": 1.67,
-     "prob": 0.56
+     "prob": 0.55
     },
     {
      "sel": "1575264|ShotOnTarget 1x2|Home",
@@ -611,7 +612,7 @@
      "sel": "1575264|Both Teams Score|Yes",
      "texto": "Ambos marcan en SV Elversberg–Hamburger SV",
      "cuota": 1.53,
-     "prob": 0.47
+     "prob": 0.46
     }
    ]
   },
@@ -673,24 +674,24 @@
    "visitante": "Coventry",
    "liga": "Premier",
    "datos": [
-    "Los partidos del Bournemouth llevan 3,2 goles de media (últimos 8).",
-    "Los partidos del Coventry llevan 3,6 goles de media (últimos 8).",
     "El Bournemouth ha marcado 2 o más en 7 de sus últimos 10.",
     "El Coventry ha encajado 2 o más en 6 de sus últimos 10.",
+    "Los partidos del Bournemouth llevan 3,2 goles de media (últimos 8).",
+    "Los partidos del Coventry llevan 3,6 goles de media (últimos 8).",
     "El Coventry ha marcado en 7 de sus últimos 10."
    ],
    "picks": [
+    {
+     "sel": "1557518|Total - Home|Over 1.5",
+     "texto": "Bournemouth marca 2 o más",
+     "cuota": 1.4,
+     "prob": 0.53
+    },
     {
      "sel": "1557518|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Bournemouth–Coventry",
      "cuota": 1.73,
      "prob": 0.53
-    },
-    {
-     "sel": "1557518|Total - Home|Over 1.5",
-     "texto": "Bournemouth marca 2 o más",
-     "cuota": 1.4,
-     "prob": 0.52
     },
     {
      "sel": "1557518|Total - Away|Over 0.5",
@@ -724,28 +725,28 @@
    ],
    "picks": [
     {
-     "sel": "1563342|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners en Southampton–Blackburn",
-     "cuota": 1.67,
-     "prob": 0.6
-    },
-    {
      "sel": "1563342|Home Team Total Cards|Over 1.5",
      "texto": "Southampton ve más de 1,5 tarjetas",
      "cuota": 1.57,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563342|Away Corners Over/Under|Over 3.5",
-     "texto": "Blackburn hace más de 3,5 córners",
-     "cuota": 1.67,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
      "sel": "1563342|To Win Either Half|Home",
      "texto": "Southampton gana alguna de las dos partes",
      "cuota": 1.36,
      "prob": 0.56
+    },
+    {
+     "sel": "1563342|Away Corners Over/Under|Over 3.5",
+     "texto": "Blackburn hace más de 3,5 córners",
+     "cuota": 1.67,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563342|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners en Southampton–Blackburn",
+     "cuota": 1.67,
+     "prob": 0.54
     },
     {
      "sel": "1563342|Goals Over/Under - Second Half|Over 1.5",
@@ -768,22 +769,22 @@
    ],
    "picks": [
     {
-     "sel": "1563338|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Derby–Lincoln",
-     "cuota": 1.8,
-     "prob": 0.59
+     "sel": "1563338|Home Team Total Cards|Over 1.5",
+     "texto": "Derby ve más de 1,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.58
     },
     {
      "sel": "1563338|Away Player Shots|Reeco Hackett - 2",
      "texto": "Reeco Hackett: 2+ tiros",
      "cuota": 1.5,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
-     "sel": "1563338|Home Team Total Cards|Over 1.5",
-     "texto": "Derby ve más de 1,5 tarjetas",
-     "cuota": 1.57,
-     "prob": 0.57
+     "sel": "1563338|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Derby–Lincoln",
+     "cuota": 1.8,
+     "prob": 0.53
     },
     {
      "sel": "1563338|Double Chance|Home/Draw",
@@ -847,7 +848,7 @@
      "sel": "1563341|Away Player Shots|Fernando Lopez - 2",
      "texto": "Fernando Lopez: 2+ tiros",
      "cuota": 1.44,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
      "sel": "1563341|Away Player Shots|Ladislav Krejci - 1",
@@ -859,7 +860,7 @@
      "sel": "1563341|Both Teams Score|Yes",
      "texto": "Ambos marcan en Norwich–Wolves",
      "cuota": 1.62,
-     "prob": 0.44
+     "prob": 0.43
     },
     {
      "sel": "1563341|Double Chance|Draw/Away",
@@ -911,22 +912,22 @@
    ],
    "picks": [
     {
-     "sel": "1563337|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Burnley–Stoke City",
-     "cuota": 1.8,
-     "prob": 0.6
-    },
-    {
      "sel": "1563337|Corners 1x2|Home",
      "texto": "Burnley hace más córners",
      "cuota": 1.8,
-     "prob": 0.6
+     "prob": 0.59
     },
     {
      "sel": "1563337|Home Team Total Cards|Over 1.5",
      "texto": "Burnley ve más de 1,5 tarjetas",
      "cuota": 1.67,
      "prob": 0.59
+    },
+    {
+     "sel": "1563337|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Burnley–Stoke City",
+     "cuota": 1.8,
+     "prob": 0.54
     },
     {
      "sel": "1563337|Double Chance|Draw/Away",
@@ -1022,18 +1023,12 @@
    "visitante": "Como",
    "liga": "Serie A",
    "datos": [
-    "Hernán Pellerano fue confirmado como nuevo técnico de San Martín de San Juan (Diario Huarpe)",
-    "Eduardo Berizzo sería anunciado este viernes como nuevo técnico de Newell’s: su trayectoria como DT (Cadena 3 Argentina)",
     "El árbitro (Livio Marinelli) saca 3,8 tarjetas por partido",
+    "Liga de Fútbol de San Carlos: Se juega una nueva fecha este domingo con San Carlos como único líder (El Cuco Digital)",
+    "Hernán Pellerano fue confirmado como nuevo técnico de San Martín de San Juan (Diario Huarpe)",
     "El AC Milan no ha perdido en 8 de sus últimos 10."
    ],
    "picks": [
-    {
-     "sel": "1550237|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en AC Milan–Como",
-     "cuota": 1.8,
-     "prob": 0.58
-    },
     {
      "sel": "1550237|Home Team Total Cards|Over 1.5",
      "texto": "AC Milan ve más de 1,5 tarjetas",
@@ -1045,6 +1040,12 @@
      "texto": "Como hace más tiros",
      "cuota": 1.73,
      "prob": 0.55
+    },
+    {
+     "sel": "1550237|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en AC Milan–Como",
+     "cuota": 1.8,
+     "prob": 0.52
     },
     {
      "sel": "1550237|Double Chance|Home/Draw",
@@ -1078,7 +1079,7 @@
      "sel": "1565338|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en FC Botosani–FCSB",
      "cuota": 1.73,
-     "prob": 0.59
+     "prob": 0.53
     },
     {
      "sel": "1565338|Corners 1x2|Away",
@@ -1096,7 +1097,7 @@
      "sel": "1565338|Total - Away|Over 1.5",
      "texto": "FCSB marca 2 o más",
      "cuota": 1.57,
-     "prob": 0.36
+     "prob": 0.37
     }
    ]
   },
@@ -1118,7 +1119,7 @@
      "sel": "1570499|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en Osasuna–Villarreal",
      "cuota": 1.8,
-     "prob": 0.59
+     "prob": 0.53
     },
     {
      "sel": "1570499|Both Teams Score|Yes",
@@ -1130,7 +1131,7 @@
      "sel": "1570499|Double Chance|Draw/Away",
      "texto": "Villarreal o empate",
      "cuota": 1.36,
-     "prob": 0.4
+     "prob": 0.41
     }
    ]
   },
@@ -1149,7 +1150,7 @@
      "sel": "1575258|Shots.1x2|Home",
      "texto": "RB Leipzig hace más tiros",
      "cuota": 1.67,
-     "prob": 0.66
+     "prob": 0.65
     },
     {
      "sel": "1575258|Home Team Total Cards|Over 1.5",
@@ -1208,7 +1209,7 @@
     "El Burgos ha marcado en 7 de sus últimos 10.",
     "El Girona ha encajado en 7 de sus últimos 10.",
     "Los partidos del Burgos llevan 3,2 goles de media (últimos 8).",
-    "Un virus en la plantilla de Unionistas B obliga a aplazar su partido contra el Burgos Promesas (La Gaceta de Salamanca)",
+    "Un virus en la plantilla de Unionistas B obliga a aplazar su partido en Burgos (La Gaceta de Salamanca)",
     "El Burgos no ha perdido en 6 de sus últimos 10."
    ],
    "picks": [
@@ -1222,7 +1223,7 @@
      "sel": "1570072|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Burgos–Girona",
      "cuota": 1.73,
-     "prob": 0.61
+     "prob": 0.55
     },
     {
      "sel": "1570072|Double Chance|Home/Draw",
@@ -1262,7 +1263,7 @@
      "sel": "1570077|Corners 1x2|Away",
      "texto": "Cordoba hace más córners",
      "cuota": 1.73,
-     "prob": 0.48
+     "prob": 0.47
     },
     {
      "sel": "1570077|Both Teams Score|Yes",
@@ -1291,22 +1292,22 @@
    "visitante": "Sparta Rotterdam",
    "liga": "Eredivisie",
    "datos": [
-    "Los partidos del Fortuna Sittard llevan 2,0 goles de media (últimos 8).",
-    "Los partidos del Sparta Rotterdam llevan 4,2 goles de media (últimos 8).",
     "El Fortuna Sittard no ha perdido en 8 de sus últimos 10.",
-    "El Sparta Rotterdam solo ha ganado 1 de sus últimos 5."
+    "El Sparta Rotterdam solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Fortuna Sittard llevan 2,0 goles de media (últimos 8).",
+    "Los partidos del Sparta Rotterdam llevan 4,2 goles de media (últimos 8)."
    ],
    "picks": [
-    {
-     "sel": "1552267|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Fortuna Sittard–Sparta Rotterdam",
-     "cuota": 1.8,
-     "prob": 0.52
-    },
     {
      "sel": "1552267|Double Chance|Home/Draw",
      "texto": "Fortuna Sittard o empate",
      "cuota": 1.44,
+     "prob": 0.53
+    },
+    {
+     "sel": "1552267|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Fortuna Sittard–Sparta Rotterdam",
+     "cuota": 1.8,
      "prob": 0.52
     },
     {
@@ -1375,19 +1376,19 @@
      "sel": "1550238|Corners 1x2|Home",
      "texto": "AS Roma hace más córners",
      "cuota": 1.73,
-     "prob": 0.57
+     "prob": 0.56
     },
     {
      "sel": "1550238|Total - Away|Over 0.5",
      "texto": "Juventus marca",
      "cuota": 1.36,
-     "prob": 0.49
+     "prob": 0.5
     },
     {
      "sel": "1550238|Both Teams Score|Yes",
      "texto": "Ambos marcan en AS Roma–Juventus",
      "cuota": 1.62,
-     "prob": 0.44
+     "prob": 0.45
     }
    ]
   },
@@ -1408,7 +1409,7 @@
      "sel": "1570495|Corners Over Under|Over 10.5",
      "texto": "Más de 10,5 córners en Barcelona–Real Sociedad",
      "cuota": 1.73,
-     "prob": 0.57
+     "prob": 0.51
     },
     {
      "sel": "1570495|Both Teams Score|Yes",
@@ -1454,13 +1455,13 @@
      "sel": "1552269|Double Chance|Draw/Away",
      "texto": "Heerenveen o empate",
      "cuota": 1.36,
-     "prob": 0.42
+     "prob": 0.43
     },
     {
      "sel": "1552269|Total - Away|Over 1.5",
      "texto": "Heerenveen marca 2 o más",
      "cuota": 1.73,
-     "prob": 0.38
+     "prob": 0.39
     }
    ]
   },
@@ -1544,7 +1545,7 @@
      "sel": "1576574|Double Chance|Home/Draw",
      "texto": "Vizela o empate",
      "cuota": 1.44,
-     "prob": 0.48
+     "prob": 0.49
     }
    ]
   },
@@ -1566,7 +1567,7 @@
      "sel": "1552265|Total - Home|Over 1.5",
      "texto": "NEC Nijmegen marca 2 o más",
      "cuota": 1.36,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1552265|Goals Over/Under - Second Half|Over 1.5",
@@ -1578,7 +1579,7 @@
      "sel": "1552265|Match Winner|Home",
      "texto": "Gana el NEC Nijmegen",
      "cuota": 1.45,
-     "prob": 0.51
+     "prob": 0.52
     },
     {
      "sel": "1552265|Total - Away|Over 0.5",
@@ -1609,7 +1610,7 @@
      "sel": "1550240|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en Fiorentina–Bologna",
      "cuota": 1.73,
-     "prob": 0.58
+     "prob": 0.52
     },
     {
      "sel": "1550240|Both Teams Score|Yes",
@@ -1643,7 +1644,7 @@
      "sel": "1608414|Total - Away|Over 0.5",
      "texto": "Pergolettese marca",
      "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1608414|Double Chance|Draw/Away",
@@ -1695,13 +1696,13 @@
      "sel": "1570500|Corners 1x2|Home",
      "texto": "Rayo Vallecano hace más córners",
      "cuota": 1.44,
-     "prob": 0.58
+     "prob": 0.57
     },
     {
      "sel": "1570500|Away Corners Over/Under|Over 2.5",
      "texto": "Malaga hace 3+ córners",
      "cuota": 1.37,
-     "prob": 0.57
+     "prob": 0.56
     },
     {
      "sel": "1570500|ShotOnTarget 1x2|Home",
@@ -1713,7 +1714,7 @@
      "sel": "1570500|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Rayo Vallecano–Malaga",
      "cuota": 1.78,
-     "prob": 0.54
+     "prob": 0.53
     },
     {
      "sel": "1570500|Match Winner|Home",
@@ -1740,13 +1741,13 @@
      "sel": "1570069|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Albacete–Mallorca",
      "cuota": 1.78,
-     "prob": 0.56
+     "prob": 0.55
     },
     {
      "sel": "1570069|Double Chance|Home/Draw",
      "texto": "Albacete o empate",
      "cuota": 1.4,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1570069|Total - Away|Over 0.5",
@@ -1846,7 +1847,7 @@
      "sel": "1552261|Total - Away|Over 1.5",
      "texto": "Groningen marca 2 o más",
      "cuota": 1.73,
-     "prob": 0.35
+     "prob": 0.36
     }
    ]
   },
@@ -1879,13 +1880,13 @@
      "sel": "1552263|Both Teams Score|Yes",
      "texto": "Ambos marcan en Feyenoord–Twente",
      "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.49
     },
     {
      "sel": "1552263|Double Chance|Draw/Away",
      "texto": "Twente o empate",
      "cuota": 1.67,
-     "prob": 0.4
+     "prob": 0.41
     }
    ]
   },
@@ -1903,7 +1904,7 @@
      "sel": "1608415|Double Chance|Home/Draw",
      "texto": "Folgore Caratese o empate",
      "cuota": 1.67,
-     "prob": 0.48
+     "prob": 0.49
     }
    ]
   },
@@ -1923,7 +1924,7 @@
      "sel": "1608412|Total - Home|Over 1.5",
      "texto": "Union Brescia marca 2 o más",
      "cuota": 1.5,
-     "prob": 0.53
+     "prob": 0.54
     }
    ]
   },
@@ -1949,7 +1950,7 @@
      "sel": "1557520|Total - Home|Over 1.5",
      "texto": "Brighton marca 2 o más",
      "cuota": 1.36,
-     "prob": 0.58
+     "prob": 0.59
     }
    ]
   },
@@ -1994,13 +1995,13 @@
      "sel": "1550246|Shots.1x2|Home",
      "texto": "Venezia hace más tiros",
      "cuota": 1.36,
-     "prob": 0.66
+     "prob": 0.67
     },
     {
      "sel": "1550246|Total Corners (1st Half)|Over 4",
      "texto": "Más de 4 córners en la 1ª parte en Venezia–Monza",
      "cuota": 1.78,
-     "prob": 0.54
+     "prob": 0.52
     },
     {
      "sel": "1550246|Double Chance|Home/Draw",
@@ -2021,16 +2022,16 @@
    ],
    "picks": [
     {
+     "sel": "1557525|Home Team Total Cards|Over 1.5",
+     "texto": "Nottingham Forest ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.58
+    },
+    {
      "sel": "1557525|Corners 1x2|Home",
      "texto": "Nottingham Forest hace más córners",
      "cuota": 1.62,
      "prob": 0.58
-    },
-    {
-     "sel": "1557525|Home Team Total Cards|Over 1.5",
-     "texto": "Nottingham Forest ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.57
     },
     {
      "sel": "1557525|Away Player Shots|Thierno Barry - 2",
@@ -2042,13 +2043,13 @@
      "sel": "1557525|ShotOnTarget 1x2|Home",
      "texto": "Nottingham Forest hace más tiros a puerta",
      "cuota": 1.62,
-     "prob": 0.55
+     "prob": 0.56
     },
     {
      "sel": "1557525|Total - Away|Over 0.5",
      "texto": "Everton marca",
      "cuota": 1.44,
-     "prob": 0.5
+     "prob": 0.51
     }
    ]
   },
@@ -2063,10 +2064,10 @@
    ],
    "picks": [
     {
-     "sel": "1557526|Corners Over Under|Over 9",
-     "texto": "Más de 9 córners en Sunderland–Crystal Palace",
-     "cuota": 1.78,
-     "prob": 0.59
+     "sel": "1557526|Home Team Total Cards|Over 1.5",
+     "texto": "Sunderland ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "prob": 0.58
     },
     {
      "sel": "1557526|Corners 1x2|Home",
@@ -2075,10 +2076,10 @@
      "prob": 0.57
     },
     {
-     "sel": "1557526|Home Team Total Cards|Over 1.5",
-     "texto": "Sunderland ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "prob": 0.57
+     "sel": "1557526|Corners Over Under|Over 9",
+     "texto": "Más de 9 córners en Sunderland–Crystal Palace",
+     "cuota": 1.78,
+     "prob": 0.53
     },
     {
      "sel": "1557526|Double Chance|Home/Draw",
@@ -2176,7 +2177,7 @@
      "sel": "1570496|Total Corners (1st Half)|Over 3.5",
      "texto": "Más de 3,5 córners en la 1ª parte en Celta Vigo–Atletico Madrid",
      "cuota": 1.72,
-     "prob": 0.55
+     "prob": 0.54
     },
     {
      "sel": "1570496|Both Teams Score|Yes",
@@ -2236,7 +2237,7 @@
      "sel": "1575577|Home Corners Over/Under|Over 2.5",
      "texto": "Nacional hace 3+ córners",
      "cuota": 1.37,
-     "prob": 0.62
+     "prob": 0.61
     },
     {
      "sel": "1575577|Both Teams Cards|Yes",
@@ -2254,7 +2255,7 @@
      "sel": "1575577|Total - Away|Over 0.5",
      "texto": "Moreirense marca",
      "cuota": 1.4,
-     "prob": 0.49
+     "prob": 0.5
     }
    ]
   },
@@ -2273,22 +2274,22 @@
    ],
    "picks": [
     {
-     "sel": "1552264|Corners Over Under|Over 10",
-     "texto": "Más de 10 córners en GO Ahead Eagles–Ajax",
-     "cuota": 1.78,
-     "prob": 0.59
-    },
-    {
      "sel": "1552264|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del GO Ahead Eagles–Ajax",
      "cuota": 1.57,
      "prob": 0.56
     },
     {
+     "sel": "1552264|Corners Over Under|Over 10",
+     "texto": "Más de 10 córners en GO Ahead Eagles–Ajax",
+     "cuota": 1.78,
+     "prob": 0.53
+    },
+    {
      "sel": "1552264|Match Winner|Away",
      "texto": "Gana el Ajax",
      "cuota": 1.62,
-     "prob": 0.42
+     "prob": 0.43
     },
     {
      "sel": "1552264|Total - Away|Over 1.5",
@@ -2361,7 +2362,7 @@
      "sel": "1557517|Home Team Total Cards|Over 1.5",
      "texto": "Arsenal ve más de 1,5 tarjetas",
      "cuota": 1.62,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
      "sel": "1557517|Total - Home|Over 1.5",
@@ -2373,13 +2374,13 @@
      "sel": "1557517|Match Winner|Home",
      "texto": "Gana el Arsenal",
      "cuota": 1.38,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1557517|Total - Away|Over 0.5",
      "texto": "Manchester United marca",
      "cuota": 1.5,
-     "prob": 0.46
+     "prob": 0.47
     },
     {
      "sel": "1557517|Both Teams Score|Yes",
@@ -2424,7 +2425,7 @@
      "sel": "1608420|Total - Away|Over 0.5",
      "texto": "Athletic Carpi marca",
      "cuota": 1.57,
-     "prob": 0.46
+     "prob": 0.47
     }
    ]
   },
@@ -2444,7 +2445,7 @@
      "sel": "1550242|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Genoa–Udinese",
      "cuota": 1.73,
-     "prob": 0.59
+     "prob": 0.53
     },
     {
      "sel": "1550242|Total - Away|Over 0.5",
@@ -2472,7 +2473,7 @@
      "sel": "1570493|Away Corners Over/Under|Over 2.5",
      "texto": "Elche hace 3+ córners",
      "cuota": 1.37,
-     "prob": 0.57
+     "prob": 0.56
     },
     {
      "sel": "1570493|Shots. Away Total|Over 7.5",
@@ -2484,13 +2485,13 @@
      "sel": "1570493|Total - Home|Over 1.5",
      "texto": "Alaves marca 2 o más",
      "cuota": 1.8,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1570493|Match Winner|Home",
      "texto": "Gana el Alaves",
      "cuota": 1.8,
-     "prob": 0.51
+     "prob": 0.5
     },
     {
      "sel": "1570493|Total - Away|Over 0.5",
@@ -2518,7 +2519,7 @@
      "sel": "1570498|Shots.1x2|Home",
      "texto": "Getafe hace más tiros",
      "cuota": 1.62,
-     "prob": 0.64
+     "prob": 0.63
     },
     {
      "sel": "1570498|Away Player Shots|Jon Ander Olasagasti - 1",
@@ -2530,7 +2531,7 @@
      "sel": "1570498|Total - Away|Over 0.5",
      "texto": "Levante marca",
      "cuota": 1.4,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1570498|Double Chance|Draw/Away",
@@ -2575,22 +2576,22 @@
    ],
    "picks": [
     {
-     "sel": "1570071|Home Corners Over/Under|Over 5.5",
-     "texto": "FC Andorra hace más de 5,5 córners",
-     "cuota": 1.73,
-     "prob": 0.6
-    },
-    {
      "sel": "1570071|To Win Either Half|Home",
      "texto": "FC Andorra gana alguna de las dos partes",
      "cuota": 1.36,
      "prob": 0.59
     },
     {
+     "sel": "1570071|Home Corners Over/Under|Over 5.5",
+     "texto": "FC Andorra hace más de 5,5 córners",
+     "cuota": 1.73,
+     "prob": 0.59
+    },
+    {
      "sel": "1570071|Total - Home|Over 1.5",
      "texto": "FC Andorra marca 2 o más",
      "cuota": 1.67,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1570071|Match Winner|Home",
@@ -2623,7 +2624,7 @@
      "sel": "1575575|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Estrela–Maritimo",
      "cuota": 1.8,
-     "prob": 0.6
+     "prob": 0.53
     },
     {
      "sel": "1575575|Total - Away|Over 0.5",
@@ -2779,16 +2780,16 @@
    ],
    "picks": [
     {
-     "sel": "1550239|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.73,
-     "prob": 0.6
-    },
-    {
      "sel": "1550239|Home Team Total Cards|Over 1.5",
      "texto": "Atalanta ve más de 1,5 tarjetas",
      "cuota": 1.62,
      "prob": 0.55
+    },
+    {
+     "sel": "1550239|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.73,
+     "prob": 0.53
     },
     {
      "sel": "1550239|Double Chance|Home/Draw",
@@ -2830,22 +2831,22 @@
      "prob": 0.62
     },
     {
-     "sel": "1570497|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
-     "cuota": 1.73,
-     "prob": 0.59
+     "sel": "1570497|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Deportivo La Coruna–Real Madrid",
+     "cuota": 1.53,
+     "prob": 0.53
     },
     {
      "sel": "1570497|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Deportivo La Coruna–Real Madrid",
      "cuota": 1.8,
-     "prob": 0.54
+     "prob": 0.52
     },
     {
-     "sel": "1570497|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Deportivo La Coruna–Real Madrid",
-     "cuota": 1.53,
-     "prob": 0.53
+     "sel": "1570497|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Deportivo La Coruna–Real Madrid",
+     "cuota": 1.73,
+     "prob": 0.52
     },
     {
      "sel": "1570497|Both Teams Score|Yes",
@@ -2873,13 +2874,13 @@
      "sel": "1575579|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Santa Clara–Vitória SC",
      "cuota": 1.73,
-     "prob": 0.61
+     "prob": 0.54
     },
     {
      "sel": "1575579|Double Chance|Home/Draw",
      "texto": "Santa Clara o empate",
      "cuota": 1.4,
-     "prob": 0.51
+     "prob": 0.52
     },
     {
      "sel": "1575579|Total - Away|Over 0.5",
@@ -3538,39 +3539,6 @@
  ],
  "2026-12-18": [
   {
-   "partido_id": 1565337,
-   "fecha": "2026-12-18T16:00",
-   "local": "Farul Constanta",
-   "visitante": "Arges Pitesti",
-   "liga": "Liga I",
-   "datos": [
-    "El Arges Pitesti ha marcado en 5 de sus últimos 10.",
-    "El Farul Constanta ha encajado en sus 10 últimos.",
-    "Los partidos del Farul Constanta llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Arges Pitesti llevan 1,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1565337|Corners 1x2|Home",
-     "texto": "Farul Constanta hace más córners",
-     "cuota": 1.73,
-     "prob": 0.58
-    },
-    {
-     "sel": "1565337|Total - Away|Over 0.5",
-     "texto": "Arges Pitesti marca",
-     "cuota": 1.44,
-     "prob": 0.47
-    },
-    {
-     "sel": "1565337|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Farul Constanta–Arges Pitesti",
-     "cuota": 1.8,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
    "partido_id": 1653662,
    "fecha": "2026-12-18T18:00",
    "local": "Nice",
@@ -3587,7 +3555,7 @@
      "sel": "1653662|Double Chance|Home/Draw",
      "texto": "Nice o empate",
      "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1653662|Both Teams Score|Yes",
@@ -3605,23 +3573,14 @@
    "liga": "Serie A",
    "datos": [
     "Los partidos del Frosinone llevan 4,9 goles de media (últimos 8).",
-    "Los partidos del Lazio llevan 3,6 goles de media (últimos 8).",
-    "El Lazio no ha perdido en sus 10 últimos.",
-    "El Lazio no ha perdido fuera en sus últimos 6 partidos (5V 1E).",
-    "El Lazio ha ganado 3 de sus últimos 5 partidos."
+    "Los partidos del Lazio llevan 4,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1550241|Corners Over Under|Over 10",
-     "texto": "Más de 10 córners en Frosinone–Lazio",
-     "cuota": 1.78,
-     "prob": 0.6
-    },
-    {
-     "sel": "1550241|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en Frosinone–Lazio",
-     "cuota": 1.78,
-     "prob": 0.54
+     "sel": "1550241|Away Player Shots|Mattia Zaccagni - 2",
+     "texto": "Mattia Zaccagni: 2+ tiros",
+     "cuota": 1.4,
+     "prob": 0.57
     },
     {
      "sel": "1550241|Goals Over/Under - Second Half|Over 1.5",
@@ -3630,15 +3589,21 @@
      "prob": 0.53
     },
     {
+     "sel": "1550241|Corners Over Under|Over 10",
+     "texto": "Más de 10 córners en Frosinone–Lazio",
+     "cuota": 1.78,
+     "prob": 0.53
+    },
+    {
+     "sel": "1550241|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Frosinone–Lazio",
+     "cuota": 1.78,
+     "prob": 0.53
+    },
+    {
      "sel": "1550241|Double Chance|Draw/Away",
      "texto": "Lazio o empate",
      "cuota": 1.36,
-     "prob": 0.43
-    },
-    {
-     "sel": "1550241|Away Team Total Cards|Over 1.5",
-     "texto": "Lazio ve más de 1,5 tarjetas",
-     "cuota": 1.5,
      "prob": 0.41
     }
    ]
@@ -3652,14 +3617,14 @@
    "datos": [
     "El Corvinul Hunedoara no ha perdido en 8 de sus últimos 10.",
     "El CFR 1907 Cluj solo ha ganado 1 de sus últimos 5.",
-    "El Corvinul Hunedoara ha ganado 5 de sus últimos 5 partidos."
+    "El Corvinul Hunedoara ha ganado 4 de sus últimos 5 partidos."
    ],
    "picks": [
     {
      "sel": "1565335|Double Chance|Draw/Away",
      "texto": "Corvinul Hunedoara o empate",
      "cuota": 1.4,
-     "prob": 0.44
+     "prob": 0.42
     }
    ]
   },
@@ -3670,10 +3635,10 @@
    "visitante": "Willem II",
    "liga": "Eredivisie",
    "datos": [
-    "El Willem II ha marcado en 8 de sus últimos 10.",
-    "El Telstar ha encajado en sus 10 últimos.",
-    "Los partidos del Telstar llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Willem II llevan 3,0 goles de media (últimos 8)."
+    "El Willem II ha marcado en 7 de sus últimos 10.",
+    "El Telstar ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Telstar llevan 3,2 goles de media (últimos 8).",
+    "Los partidos del Willem II llevan 2,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -3697,34 +3662,41 @@
    "visitante": "Werder Bremen",
    "liga": "Bundesliga",
    "datos": [
-    "Los partidos del Bayern München llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Werder Bremen llevan 3,6 goles de media (últimos 8).",
-    "El Werder Bremen ha marcado en 8 de sus últimos 10.",
-    "El Bayern München ha encajado en 7 de sus últimos 10."
+    "Los partidos del Bayern München llevan 3,4 goles de media (últimos 8).",
+    "Los partidos del Werder Bremen llevan 3,2 goles de media (últimos 8).",
+    "El Bayern München ha ganado 3 de sus últimos 5 partidos.",
+    "El Werder Bremen ha marcado en 7 de sus últimos 10.",
+    "El Bayern München ha encajado en 6 de sus últimos 10."
    ],
    "picks": [
+    {
+     "sel": "1575257|To Score In Both Halves By Teams|Home",
+     "texto": "Bayern München marca en las dos partes",
+     "cuota": 1.62,
+     "prob": 0.54
+    },
     {
      "sel": "1575257|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Bayern München–Werder Bremen",
      "cuota": 1.44,
-     "prob": 0.55
+     "prob": 0.53
+    },
+    {
+     "sel": "1575257|Player Fouls Committed|Dayot Upamecano - 1",
+     "texto": "Dayot Upamecano comete 1+ faltas",
+     "cuota": 1.4,
+     "prob": 0.53
     },
     {
      "sel": "1575257|Total - Away|Over 0.5",
      "texto": "Werder Bremen marca",
      "cuota": 1.4,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1575257|Away Corners Over/Under|Over 2.5",
      "texto": "Werder Bremen hace más de 2,5 córners",
      "cuota": 1.73,
-     "prob": 0.5
-    },
-    {
-     "sel": "1575257|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Bayern München–Werder Bremen",
-     "cuota": 1.5,
      "prob": 0.48
     }
    ]
@@ -3736,20 +3708,27 @@
    "visitante": "Inter",
    "liga": "Serie A",
    "datos": [
-    "El árbitro (Juan Luca Sacchi) saca 3,3 tarjetas por partido"
+    "Los partidos del Lecce llevan 3,1 goles de media (últimos 8).",
+    "Los partidos del Inter llevan 4,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1550243|Home Corners Over/Under|Over 2.5",
      "texto": "Lecce hace más de 2,5 córners",
      "cuota": 1.62,
-     "prob": 0.61
+     "prob": 0.6
     },
     {
      "sel": "1550243|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en Lecce–Inter",
      "cuota": 1.73,
-     "prob": 0.59
+     "prob": 0.52
+    },
+    {
+     "sel": "1550243|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Lecce–Inter",
+     "cuota": 1.67,
+     "prob": 0.5
     },
     {
      "sel": "1550243|Away Team Total Cards|Over 0.5",
@@ -3766,16 +3745,30 @@
    "visitante": "Sheffield Utd",
    "liga": "Championship",
    "datos": [
-    "El Sheffield Utd ha marcado en sus 10 últimos.",
-    "El West Brom ha encajado en 7 de sus últimos 10.",
-    "Los partidos del West Brom llevan 2,4 goles de media (últimos 8)."
+    "El West Brom no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
+    "El West Brom ha ganado 3 de sus últimos 5 partidos.",
+    "El Sheffield Utd solo ha ganado 1 de sus últimos 5.",
+    "El Sheffield Utd ha marcado en 9 de sus últimos 10.",
+    "El West Brom ha encajado en 6 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1563345|Corners Over Under|Over 10",
-     "texto": "Más de 10 córners en West Brom–Sheffield Utd",
-     "cuota": 1.78,
-     "prob": 0.59
+     "sel": "1563345|Corners 1x2|Home",
+     "texto": "West Brom hace más córners",
+     "cuota": 1.53,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563345|Home Team Total Cards|Over 1.5",
+     "texto": "West Brom ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563345|Player Fouls Committed|Chris Mepham - 1",
+     "texto": "Chris Mepham comete 1+ faltas",
+     "cuota": 1.44,
+     "prob": 0.55
     },
     {
      "sel": "1563345|Total - Away|Over 0.5",
@@ -3809,7 +3802,7 @@
      "sel": "1576566|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Academica–AVS",
      "cuota": 1.8,
-     "prob": 0.56
+     "prob": 0.54
     },
     {
      "sel": "1576566|Match Winner|Home",
@@ -3821,7 +3814,7 @@
      "sel": "1576566|Total - Home|Over 1.5",
      "texto": "Academica marca 2 o más",
      "cuota": 1.8,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1576566|Both Teams Score|Yes",
@@ -3851,7 +3844,7 @@
      "sel": "1565341|Total - Home|Over 1.5",
      "texto": "Universitatea Craiova marca 2 o más",
      "cuota": 1.53,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1565341|Match Winner|Home",
@@ -3936,7 +3929,7 @@
     {
      "sel": "1570494|Shots.1x2|Home",
      "texto": "Athletic Club hace más tiros",
-     "cuota": 1.44,
+     "cuota": 1.36,
      "prob": 0.64
     },
     {
@@ -3976,7 +3969,7 @@
      "sel": "1557521|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Chelsea–Aston Villa",
      "cuota": 1.78,
-     "prob": 0.56
+     "prob": 0.55
     },
     {
      "sel": "1557521|Goals Over/Under - Second Half|Over 1.5",
@@ -3988,13 +3981,13 @@
      "sel": "1557521|Total - Home|Over 1.5",
      "texto": "Chelsea marca 2 o más",
      "cuota": 1.73,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1557521|Both Teams Score|Yes",
      "texto": "Ambos marcan en Chelsea–Aston Villa",
      "cuota": 1.5,
-     "prob": 0.46
+     "prob": 0.47
     },
     {
      "sel": "1557521|Away Team Total Cards|Over 2.5",
@@ -4025,6 +4018,12 @@
      "prob": 0.6
     },
     {
+     "sel": "1575576|Corners Over Under|Over 9",
+     "texto": "Más de 9 córners en Famalicao–FC Porto",
+     "cuota": 1.78,
+     "prob": 0.53
+    },
+    {
      "sel": "1575576|Match Winner|Away",
      "texto": "Gana el FC Porto",
      "cuota": 1.48,
@@ -4034,7 +4033,7 @@
      "sel": "1575576|Total - Away|Over 1.5",
      "texto": "FC Porto marca 2 o más",
      "cuota": 1.57,
-     "prob": 0.36
+     "prob": 0.37
     }
    ]
   }
@@ -4064,7 +4063,7 @@
      "sel": "1576568|Double Chance|Home/Draw",
      "texto": "FC Porto B o empate",
      "cuota": 1.67,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1576568|Both Teams Score|Yes",
@@ -4092,13 +4091,13 @@
      "sel": "1576569|Corners 1x2|Home",
      "texto": "União de Leiria hace más córners",
      "cuota": 1.62,
-     "prob": 0.63
+     "prob": 0.62
     },
     {
      "sel": "1576569|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en União de Leiria–Felgueiras 1932",
      "cuota": 1.8,
-     "prob": 0.6
+     "prob": 0.53
     },
     {
      "sel": "1576569|Total - Away|Over 0.5",
@@ -4132,7 +4131,7 @@
      "sel": "1575574|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en SC Braga–Academico Viseu",
      "cuota": 1.73,
-     "prob": 0.61
+     "prob": 0.55
     },
     {
      "sel": "1575574|Match Winner|Home",
@@ -4144,7 +4143,7 @@
      "sel": "1575574|Total - Away|Over 0.5",
      "texto": "Academico Viseu marca",
      "cuota": 1.73,
-     "prob": 0.44
+     "prob": 0.45
     }
    ]
   },
@@ -4332,7 +4331,7 @@
      "sel": "1557532|Total - Home|Over 0.5",
      "texto": "Hull City marca",
      "cuota": 1.44,
-     "prob": 0.63
+     "prob": 0.64
     },
     {
      "sel": "1557532|Goals Over/Under - Second Half|Over 1.5",
@@ -4345,6 +4344,31 @@
      "texto": "Ambos marcan en Hull City–Liverpool",
      "cuota": 1.67,
      "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1557535,
+   "fecha": "2026-12-26T21:00",
+   "local": "Newcastle",
+   "visitante": "Manchester City",
+   "liga": "Premier",
+   "datos": [
+    "Los partidos del Newcastle llevan 2,4 goles de media (últimos 8).",
+    "Los partidos del Manchester City llevan 3,5 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1557535|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Newcastle–Manchester City",
+     "cuota": 1.73,
+     "prob": 0.53
+    },
+    {
+     "sel": "1557535|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Newcastle–Manchester City",
+     "cuota": 1.5,
+     "prob": 0.45
     }
    ]
   }

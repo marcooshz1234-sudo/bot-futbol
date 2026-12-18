@@ -1,19 +1,19 @@
 # Chelsea – Aston Villa
 **Premier League** · Regular Season - 16 · 21/12/2026 21:00 (hora España) · Stamford Bridge
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 13:38_
+_Actualizadas: 18/12 22:55_
 
 - **1X2:** 1 **2.00**  ·  X **3.80**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.25**  ·  X2 **1.80**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.38**
+    - 2,5: más **1.53** · menos **2.50**
     - 3,5: más **2.30** · menos **1.62**
-    - 4,5: más **4.33** · menos **1.22**
+    - 4,5: más **4.00** · menos **1.25**
     - 5,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
@@ -29,7 +29,7 @@ _Actualizadas: 18/12 13:38_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 10,5: más **1.91** · menos **1.80**
+    - 10,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.62**  ·  X **8.50**  ·  2 **2.75**
 - **Tarjetas más/menos:**
     - 5,5: más **1.83** · menos **1.83**
@@ -41,8 +41,8 @@ _Actualizadas: 18/12 13:38_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
 - **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
-- **To Win Either Half:** 1 **1.53**  ·  2 **2.00**
-- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **3.75**
+- **To Win Either Half:** 1 **1.50**  ·  2 **2.00**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **3.50**
 - **Win Both Halves:** 1 **6.00**  ·  2 **11.00**
 - **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **17.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.20**
@@ -68,7 +68,7 @@ _Actualizadas: 18/12 13:38_
     - 2,5: más **2.00** · menos **1.73**
 - **Offsides Away Total:**
     - 1,5: más **1.67** · menos **2.10**
-- **Away Player Shots On Target Total:** Brian Madjo **10.00**  ·  Victor Lindelof **21.00**  ·  Alysson Edward **26.00**  ·  Moises Caicedo **51.00**  ·  Jorrel Hato **26.00**  ·  George Hemmings **51.00**  ·  Ibrahim Mbaye **23.00**  ·  Emanuel Emegha **8.50**  ·  Emiliano Buendia **26.00**  ·  Romeo Lavia **15.00**  ·  Pep Chavarria **81.00**  ·  Jordan Henderson **151.00**  ·  Valentin Barco **41.00**  ·  Geovany Quenda **41.00**  ·  Mahdi Nicoll-Jazuli **41.00**  ·  Olutayo Subuloye **19.00**  ·  Maxence Lacroix **13.00**  ·  Cole Palmer **15.00**  ·  Levi Colwill **21.00**  ·  Malo Gusto **67.00**  ·  Nicolas Jackson **12.00**  ·  Wesley Fofana **15.00**  ·  Matty Cash **101.00**  ·  Morgan Rogers **29.00**  ·  Pau Torres **29.00**  ·  Ross Barkley **29.00**  ·  Danny Welbeck **8.50**  ·  Alejandro Garnacho **41.00**  ·  Taylor Harwood-Bellis **13.00**  ·  Estevao **29.00**  ·  Aaron Wan-Bissaka **151.00**  ·  Tammy Abraham **7.50**  ·  Joao Pedro **9.50**  ·  Leon Goretzka **34.00**  ·  Pedro Neto **29.00**  ·  Ian Maatsen **81.00**  ·  Lamare Bogarde **21.00**  ·  John McGinn **41.00**  ·  Josh Acheampong **29.00**  ·  Boubacar Kamara **41.00**  ·  Tyrone Mings **19.00**  ·  Marco Palestra **51.00**  ·  Matteo Ruggeri **34.00**  ·  Joao Gomes **81.00**  ·  Johan Manzambi **15.00**  ·  Jamie Bynoe-Gittens **34.00**  ·  Modou Cisse **19.00**
+- **Away Player Shots On Target Total:** Brian Madjo **9.50**  ·  Victor Lindelof **21.00**  ·  Alysson Edward **26.00**  ·  Moises Caicedo **51.00**  ·  Jorrel Hato **26.00**  ·  George Hemmings **51.00**  ·  Ibrahim Mbaye **23.00**  ·  Emanuel Emegha **8.50**  ·  Emiliano Buendia **26.00**  ·  Romeo Lavia **15.00**  ·  Pep Chavarria **81.00**  ·  Jordan Henderson **151.00**  ·  Valentin Barco **41.00**  ·  Geovany Quenda **41.00**  ·  Mahdi Nicoll-Jazuli **41.00**  ·  Olutayo Subuloye **19.00**  ·  Maxence Lacroix **13.00**  ·  Cole Palmer **15.00**  ·  Levi Colwill **19.00**  ·  Malo Gusto **67.00**  ·  Nicolas Jackson **11.00**  ·  Wesley Fofana **15.00**  ·  Matty Cash **101.00**  ·  Morgan Rogers **26.00**  ·  Pau Torres **29.00**  ·  Ross Barkley **29.00**  ·  Danny Welbeck **8.00**  ·  Alejandro Garnacho **41.00**  ·  Taylor Harwood-Bellis **13.00**  ·  Estevao **26.00**  ·  Aaron Wan-Bissaka **151.00**  ·  Tammy Abraham **7.50**  ·  Joao Pedro **9.50**  ·  Leon Goretzka **29.00**  ·  Pedro Neto **29.00**  ·  Ian Maatsen **81.00**  ·  Lamare Bogarde **21.00**  ·  John McGinn **41.00**  ·  Josh Acheampong **29.00**  ·  Boubacar Kamara **41.00**  ·  Tyrone Mings **19.00**  ·  Marco Palestra **51.00**  ·  Matteo Ruggeri **34.00**  ·  Joao Gomes **81.00**  ·  Johan Manzambi **15.00**  ·  Jamie Bynoe-Gittens **34.00**  ·  Modou Cisse **19.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.73** · menos **2.00**
 - **Home Player Shots:** Danny Welbeck - 1 **1.06**  ·  Cole Palmer - 1 **1.02**  ·  Joao Pedro - 1 **1.03**  ·  Estevao - 1 **1.04**  ·  Pedro Neto - 1 **1.14**  ·  Morgan Rogers - 1 **1.04**  ·  Jamie Bynoe-Gittens - 1 **1.12**  ·  Geovany Quenda - 1 **1.25**  ·  Valentin Barco - 1 **1.30**  ·  Marco Palestra - 1 **1.50**  ·  Romeo Lavia - 1 **1.62**  ·  Maxence Lacroix - 1 **1.80**  ·  Malo Gusto - 1 **1.53**  ·  Pep Chavarria - 1 **2.10**  ·  Josh Acheampong - 1 **1.80**  ·  Moises Caicedo - 1 **1.53**  ·  Jorrel Hato - 1 **1.80**  ·  Levi Colwill - 1 **1.73**  ·  Wesley Fofana - 1 **1.91**  ·  Danny Welbeck - 2 **1.30**  ·  Cole Palmer - 2 **1.14**  ·  Joao Pedro - 2 **1.20**  ·  Estevao - 2 **1.22**  ·  Pedro Neto - 2 **1.67**  ·  Morgan Rogers - 2 **1.25**  ·  Jamie Bynoe-Gittens - 2 **1.57**  ·  Geovany Quenda - 2 **2.10**  ·  Valentin Barco - 2 **2.25**  ·  Marco Palestra - 2 **3.25**  ·  Romeo Lavia - 2 **3.75**  ·  Maxence Lacroix - 2 **4.50**  ·  Malo Gusto - 2 **3.40**  ·  Pep Chavarria - 2 **6.50**  ·  Josh Acheampong - 2 **4.50**  ·  Moises Caicedo - 2 **3.40**  ·  Jorrel Hato - 2 **4.50**  ·  Levi Colwill - 2 **4.00**  ·  Wesley Fofana - 2 **5.50**  ·  Danny Welbeck - 3 **1.83**  ·  Cole Palmer - 3 **1.44**  ·  Joao Pedro - 3 **1.62**  ·  Estevao - 3 **1.67**  ·  Pedro Neto - 3 **3.00**  ·  Morgan Rogers - 3 **1.73**  ·  Jamie Bynoe-Gittens - 3 **2.62**  ·  Geovany Quenda - 3 **4.33**  ·  Valentin Barco - 3 **5.00**  ·  Marco Palestra - 3 **8.00**  ·  Romeo Lavia - 3 **10.00**  ·  Maxence Lacroix - 3 **15.00**  ·  Malo Gusto - 3 **9.00**  ·  Pep Chavarria - 3 **19.00**  ·  Josh Acheampong - 3 **15.00**  ·  Moises Caicedo - 3 **9.00**  ·  Jorrel Hato - 3 **15.00**  ·  Levi Colwill - 3 **11.00**  ·  Wesley Fofana - 3 **17.00**  ·  Danny Welbeck - 4 **3.25**  ·  Cole Palmer - 4 **2.00**  ·  Joao Pedro - 4 **2.50**  ·  Estevao - 4 **2.62**  ·  Pedro Neto - 4 **6.00**  ·  Morgan Rogers - 4 **2.62**  ·  Jamie Bynoe-Gittens - 4 **5.00**  ·  Geovany Quenda - 4 **10.00**  ·  Valentin Barco - 4 **13.00**  ·  Marco Palestra - 4 **19.00**  ·  Romeo Lavia - 4 **21.00**  ·  Maxence Lacroix - 4 **21.00**  ·  Malo Gusto - 4 **21.00**  ·  Pep Chavarria - 4 **21.00**  ·  Danny Welbeck - 5 **5.50**  ·  Cole Palmer - 5 **3.25**  ·  Joao Pedro - 5 **4.00**  ·  Estevao - 5 **4.33**  ·  Pedro Neto - 5 **13.00**  ·  Morgan Rogers - 5 **4.50**  ·  Jamie Bynoe-Gittens - 5 **11.00**  ·  Geovany Quenda - 5 **21.00**  ·  Valentin Barco - 5 **21.00**  ·  Danny Welbeck - 6 **11.00**  ·  Cole Palmer - 6 **5.50**  ·  Joao Pedro - 6 **8.00**  ·  Estevao - 6 **8.00**  ·  Pedro Neto - 6 **21.00**  ·  Morgan Rogers - 6 **9.00**  ·  Jamie Bynoe-Gittens - 6 **21.00**  ·  Geovany Quenda - 6 **21.00**  ·  Danny Welbeck - 7 **21.00**  ·  Cole Palmer - 7 **11.00**  ·  Joao Pedro - 7 **15.00**  ·  Estevao - 7 **17.00**  ·  Pedro Neto - 7 **21.00**  ·  Danny Welbeck - 8 **15.00**  ·  Cole Palmer - 8 **19.00**  ·  Danny Welbeck - 9 **21.00**  ·  Moises Caicedo - 4 **21.00**  ·  Morgan Rogers - 7 **17.00**  ·  Emanuel Emegha - 1 **1.02**  ·  Jordan Henderson - 1 **1.50**  ·  Emanuel Emegha - 2 **1.12**  ·  Jordan Henderson - 2 **3.25**  ·  Emanuel Emegha - 3 **1.40**  ·  Jordan Henderson - 3 **8.00**  ·  Emanuel Emegha - 4 **1.91**  ·  Emanuel Emegha - 5 **3.25**  ·  Emanuel Emegha - 6 **5.50**  ·  Jordan Henderson - 4 **19.00**  ·  Emanuel Emegha - 7 **10.00**  ·  Joao Pedro - 8 **21.00**  ·  Emanuel Emegha - 8 **19.00**  ·  Morgan Rogers - 8 **21.00**  ·  Mahdi Nicoll-Jazuli - 1 **1.33**  ·  Mahdi Nicoll-Jazuli - 2 **2.50**  ·  Mahdi Nicoll-Jazuli - 3 **5.50**  ·  Mahdi Nicoll-Jazuli - 4 **13.00**  ·  Mahdi Nicoll-Jazuli - 5 **21.00**  ·  Olutayo Subuloye - 1 **1.62**  ·  Olutayo Subuloye - 2 **3.75**  ·  Olutayo Subuloye - 3 **10.00**  ·  Olutayo Subuloye - 4 **21.00**

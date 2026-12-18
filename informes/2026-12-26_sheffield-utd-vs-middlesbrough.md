@@ -1,7 +1,7 @@
 # Sheffield Utd – Middlesbrough
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Bramall Lane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 20:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Sheffield Utd (total) | Sheffield Utd en casa | Middlesbrough (total) | Middlesbrough fuera |
 |---|---|---|---|---|
-| Partidos analizados | 24 | 11 | 24 | 13 |
-| Forma (últimos 5) | VEEEE | VEEVV | VVEDV | VVDED |
-| Balance | 10V 8E 6D | 5V 4E 2D | 14V 6E 4D | 6V 3E 4D |
-| Goles a favor / partido | 1,58 | 1,64 | 1,83 | 1,62 |
-| Goles en contra / partido | 1,08 | 0,82 | 1,17 | 1,31 |
-| Goles a favor 1ª parte | 0,92 | 0,91 | 0,71 | 0,77 |
-| Goles a favor 2ª parte | 0,67 | 0,73 | 1,12 | 0,85 |
-| Goles en contra 1ª parte | 0,50 | 0,45 | 0,42 | 0,15 |
-| Goles en contra 2ª parte | 0,58 | 0,36 | 0,75 | 1,15 |
-| Más de 1,5 goles | 75% | 73% | 83% | 85% |
-| Más de 2,5 goles | 58% | 45% | 58% | 54% |
-| Más de 3,5 goles | 29% | 27% | 38% | 38% |
-| Ambos marcan | 58% | 45% | 58% | 54% |
-| Portería a cero | 33% | 45% | 29% | 23% |
-| Se queda sin marcar | 17% | 18% | 17% | 31% |
-| xG a favor | 1,29 | 1,43 | 2,04 | 2,08 |
-| xG en contra | 1,18 | 1,17 | 0,96 | 1,00 |
-| Tiros / partido | 12,1 | 11,6 | 18,2 | 18,1 |
-| Tiros a puerta / partido | 4,5 | 4,9 | 5,8 | 5,5 |
-| Tiros recibidos | 12,4 | 12,5 | 11,0 | 12,1 |
-| Tiros a puerta recibidos | 3,5 | 3,3 | 3,4 | 3,8 |
-| Posesión media % | 47 | 48 | 59 | 57 |
-| Córners a favor | 4,2 | 4,2 | 5,8 | 5,0 |
+| Partidos analizados | 25 | 11 | 24 | 13 |
+| Forma (últimos 5) | DVEEE | VEEVV | VVEDV | VVDED |
+| Balance | 10V 8E 7D | 5V 4E 2D | 14V 6E 4D | 6V 3E 4D |
+| Goles a favor / partido | 1,52 | 1,64 | 1,83 | 1,62 |
+| Goles en contra / partido | 1,12 | 0,82 | 1,17 | 1,31 |
+| Goles a favor 1ª parte | 0,88 | 0,91 | 0,71 | 0,77 |
+| Goles a favor 2ª parte | 0,64 | 0,73 | 1,12 | 0,85 |
+| Goles en contra 1ª parte | 0,52 | 0,45 | 0,42 | 0,15 |
+| Goles en contra 2ª parte | 0,60 | 0,36 | 0,75 | 1,15 |
+| Más de 1,5 goles | 76% | 73% | 83% | 85% |
+| Más de 2,5 goles | 56% | 45% | 58% | 54% |
+| Más de 3,5 goles | 28% | 27% | 38% | 38% |
+| Ambos marcan | 56% | 45% | 58% | 54% |
+| Portería a cero | 32% | 45% | 29% | 23% |
+| Se queda sin marcar | 20% | 18% | 17% | 31% |
+| xG a favor | 1,24 | 1,43 | 2,04 | 2,08 |
+| xG en contra | 1,23 | 1,17 | 0,96 | 1,00 |
+| Tiros / partido | 11,7 | 11,6 | 18,2 | 18,1 |
+| Tiros a puerta / partido | 4,3 | 4,9 | 5,8 | 5,5 |
+| Tiros recibidos | 12,6 | 12,5 | 11,0 | 12,1 |
+| Tiros a puerta recibidos | 3,7 | 3,3 | 3,4 | 3,8 |
+| Posesión media % | 46 | 48 | 59 | 57 |
+| Córners a favor | 4,0 | 4,2 | 5,8 | 5,0 |
 | Córners en contra | 5,6 | 4,8 | 4,3 | 4,8 |
 | Córners a favor 1ª parte | 1,5 | 1,5 | 2,8 | 2,8 |
 | Córners a favor 2ª parte | 2,6 | 2,7 | 3,0 | 2,2 |
-| Córners totales del partido | 9,8 | 9,0 | 10,1 | 9,8 |
+| Córners totales del partido | 9,7 | 9,0 | 10,1 | 9,8 |
 | Córners totales 1ª parte | 4,3 | 4,2 | 4,9 | 5,0 |
 | Córners totales 2ª parte | 5,4 | 4,8 | 5,2 | 4,8 |
-| Más de 8,5 córners | 62% | 55% | 58% | 46% |
-| Más de 9,5 córners | 46% | 45% | 58% | 46% |
-| Más de 10,5 córners | 29% | 27% | 46% | 46% |
-| Faltas cometidas | 10,6 | 10,7 | 10,8 | 10,5 |
-| Faltas recibidas | 13,3 | 14,1 | 10,7 | 9,9 |
-| Amarillas propias | 1,8 | 2,3 | 1,5 | 1,5 |
+| Más de 8,5 córners | 60% | 55% | 58% | 46% |
+| Más de 9,5 córners | 44% | 45% | 58% | 46% |
+| Más de 10,5 córners | 28% | 27% | 46% | 46% |
+| Faltas cometidas | 10,7 | 10,7 | 10,8 | 10,5 |
+| Faltas recibidas | 13,2 | 14,1 | 10,7 | 9,9 |
+| Amarillas propias | 2,0 | 2,3 | 1,5 | 1,5 |
 | Amarillas del rival | 2,3 | 2,5 | 1,7 | 1,7 |
 | Rojas / partido | 0,12 | 0,09 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Sheffield Utd | Recibe Sheffield Utd | Tarjetas Sheffield Utd | Goles Middlesbrough | Recibe Middlesbrough | Tarjetas Middlesbrough |
 |---|---|---|---|---|---|---|
-| 1-15' | 9 | 7 | 6 | 6 | 4 | 1 |
+| 1-15' | 9 | 8 | 6 | 6 | 4 | 1 |
 | 16-30' | 7 | 1 | 2 | 3 | 2 | 5 |
 | 31-45' | 6 | 4 | 7 | 8 | 4 | 8 |
-| 46-60' | 3 | 4 | 10 | 8 | 9 | 7 |
+| 46-60' | 3 | 5 | 13 | 8 | 9 | 7 |
 | 61-75' | 4 | 4 | 13 | 8 | 5 | 5 |
-| 76-90' | 9 | 6 | 9 | 11 | 4 | 9 |
+| 76-90' | 9 | 6 | 13 | 11 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,36 +73,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Sheffield Utd
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | Championship | West Brom 2-0 Sheffield Utd | fuera | 1-7 | 3 (0) - 17 (7) | 7-2 |
 | 2026-12-12 | Championship | Sheffield Utd 3-0 Burnley | casa | 3-4 | 9 (4) - 9 (0) | 2-2 |
 | 2026-12-08 | Championship | Millwall 2-2 Sheffield Utd | fuera | 9-5 | 16 (7) - 7 (2) | 1-4 |
 | 2026-12-04 | Championship | Sheffield Utd 1-1 West Ham | casa | 1-7 | 6 (3) - 16 (3) | 2-4 |
 | 2026-11-28 | Championship | QPR 1-1 Sheffield Utd | fuera | 4-10 | 9 (3) - 11 (3) | 2-2 |
 | 2026-11-24 | Championship | Sheffield Utd 1-1 Southampton | casa | 9-6 | 20 (7) - 11 (3) | 3-3 |
-| 2026-11-21 | Championship | Sheffield Utd 4-0 Watford | casa | 3-1 | 12 (9) - 7 (3) | 6-7 |
 
 ## Jugadores de Sheffield Utd
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Cooper | G | 23 | 2070 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 9 | 0,4 | 0 | 0 |
-| J. Tanganga | D | 22 | 1960 | 3 | 0 | 14 | 0,6 | 6 | 0,3 | 15 | 24 | 1,1 | 6 | 1 |
-| Sydie Peck | M | 22 | 1749 | 6 | 3 | 34 | 1,5 | 19 | 0,9 | 21 | 29 | 1,3 | 4 | 0 |
-| L. Kitching | D | 16 | 1428 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 21 | 2 | 0,1 | 7 | 0 |
-| B. Brereton | F | 19 | 1370 | 4 | 3 | 24 | 1,3 | 13 | 0,7 | 15 | 19 | 1,0 | 1 | 0 |
-| H. Choudhury | D | 17 | 1296 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 11 | 6 | 0,4 | 3 | 1 |
+| M. Cooper | G | 24 | 2160 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 10 | 0,4 | 0 | 0 |
+| J. Tanganga | D | 23 | 2050 | 3 | 0 | 14 | 0,6 | 6 | 0,3 | 15 | 25 | 1,1 | 6 | 1 |
+| Sydie Peck | M | 23 | 1839 | 6 | 3 | 35 | 1,5 | 19 | 0,8 | 23 | 31 | 1,3 | 5 | 0 |
+| L. Kitching | D | 17 | 1518 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 22 | 3 | 0,2 | 8 | 0 |
+| B. Brereton | F | 20 | 1460 | 4 | 3 | 24 | 1,2 | 13 | 0,7 | 15 | 19 | 0,9 | 1 | 0 |
+| H. Choudhury | M | 18 | 1386 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 12 | 6 | 0,3 | 4 | 1 |
+| H. Burrows | M | 15 | 1227 | 0 | 4 | 13 | 0,9 | 4 | 0,3 | 11 | 15 | 1,0 | 2 | 0 |
 | M. McGuinness | D | 19 | 1221 | 1 | 0 | 8 | 0,4 | 1 | 0,1 | 13 | 10 | 0,5 | 1 | 0 |
+| R. Donovan | M | 20 | 1163 | 2 | 3 | 21 | 1,1 | 10 | 0,5 | 24 | 40 | 2,0 | 4 | 0 |
 | T. Cannon | F | 21 | 1162 | 4 | 0 | 28 | 1,3 | 12 | 0,6 | 16 | 9 | 0,4 | 1 | 0 |
-| H. Burrows | D | 14 | 1137 | 0 | 4 | 12 | 0,9 | 4 | 0,3 | 10 | 14 | 1,0 | 2 | 0 |
-| R. Donovan | M | 19 | 1129 | 2 | 3 | 21 | 1,1 | 10 | 0,5 | 23 | 39 | 2,1 | 3 | 0 |
+| K. Phillips | M | 18 | 1139 | 1 | 3 | 8 | 0,4 | 3 | 0,2 | 20 | 16 | 0,9 | 4 | 1 |
+| P. Bamford | F | 18 | 1107 | 8 | 2 | 22 | 1,2 | 11 | 0,6 | 15 | 13 | 0,7 | 1 | 0 |
 | O. Arblaster | M | 22 | 1087 | 2 | 1 | 9 | 0,4 | 3 | 0,1 | 5 | 18 | 0,8 | 3 | 0 |
-| P. Bamford | F | 17 | 1073 | 8 | 2 | 22 | 1,3 | 11 | 0,6 | 15 | 13 | 0,8 | 1 | 0 |
-| K. Phillips | M | 17 | 1049 | 1 | 3 | 8 | 0,5 | 3 | 0,2 | 18 | 16 | 0,9 | 3 | 1 |
 | S. McCallum | D | 16 | 880 | 0 | 2 | 7 | 0,4 | 2 | 0,1 | 8 | 27 | 1,7 | 3 | 0 |
+| J. Ayew | F | 15 | 854 | 4 | 1 | 18 | 1,2 | 9 | 0,6 | 15 | 25 | 1,7 | 2 | 0 |
 | T. Chong | F | 13 | 791 | 1 | 2 | 11 | 0,8 | 4 | 0,3 | 7 | 21 | 1,6 | 0 | 0 |
-| J. Ayew | F | 14 | 780 | 4 | 1 | 18 | 1,3 | 9 | 0,6 | 13 | 23 | 1,6 | 1 | 0 |
+| R. Norrington-Davies | D | 13 | 597 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 10 | 3 | 0,2 | 3 | 0 |
 | J. Rothwell | M | 10 | 592 | 0 | 3 | 8 | 0,8 | 1 | 0,1 | 4 | 1 | 0,1 | 0 | 0 |
-| R. Norrington-Davies | D | 12 | 541 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 9 | 3 | 0,2 | 3 | 0 |
-| T. Campbell | F | 17 | 455 | 0 | 1 | 9 | 0,5 | 3 | 0,2 | 12 | 0 | 0,0 | 0 | 0 |
-| J. Riedewald | M | 12 | 443 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 4 | 2 | 0,2 | 0 | 0 |
+| J. Riedewald | M | 13 | 499 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,2 | 1 | 0 |
+| T. Campbell | F | 18 | 471 | 0 | 1 | 9 | 0,5 | 3 | 0,2 | 12 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de Middlesbrough
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

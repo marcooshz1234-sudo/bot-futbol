@@ -11588,7 +11588,12 @@
   "analisis": {
    "liga": "Serie A",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   6
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -11613,7 +11618,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.33,
    "prob_cuota": 0.752
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   6
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -11638,7 +11648,12 @@
    "liga": "Liga I",
    "cuota_bet365": 1.4,
    "prob_cuota": 0.714
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -11681,7 +11696,12 @@
   "analisis": {
    "liga": "Serie A",
    "prob_cuota": 0.571
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   5
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -11704,7 +11724,12 @@
   "analisis": {
    "liga": "Bundesliga",
    "prob_cuota": 0.654
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "TipsAnalistasNBA🏀",
@@ -11724,7 +11749,12 @@
    "liga": "Bundesliga",
    "cuota_bet365": 1.07,
    "prob_cuota": 0.581
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "TipsAnalistasNBA🏀",
@@ -11744,7 +11774,12 @@
    "liga": "Bundesliga",
    "cuota_bet365": 1.25,
    "prob_cuota": 0.581
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "TipsPro🤙",
@@ -11764,7 +11799,12 @@
    "liga": "Liga I",
    "cuota_bet365": 1.4,
    "prob_cuota": 0.649
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -11784,7 +11824,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.28,
    "prob_cuota": 0.538
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   5
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -11804,7 +11849,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.36,
    "prob_cuota": 0.538
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   6
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
