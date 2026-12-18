@@ -264,7 +264,8 @@
   "bucle-combis_semana-2026121801": "2026-12-18T01:04",
   "prensa-1570077-3b313ceb": "2026-12-18T01:57",
   "bucle-avisos-2026121802": "2026-12-18T02:06",
-  "bucle-combis_semana-2026121802": "2026-12-18T02:06"
+  "bucle-combis_semana-2026121802": "2026-12-18T02:06",
+  "prensa-1570501-MOlise": "2026-12-18T02:57"
  },
  "abiertos": [
   {
@@ -272,16 +273,16 @@
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
   },
   {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
   },
   {
    "clave": "repe-2026-12-18-1550241|To Win Either Half|Away",
@@ -296,6 +297,10 @@
    "t": "📰 Frosinone–Lazio: «Zaccagni y Nuno Tavares, en duda para el Frosinone» (Tu Futbolero) · tenemos 4 post(s) de este partido: escalera, combi-tres, loca-th-0400-x50, loca-th-1300-x100"
   },
   {
+   "clave": "prensa-1570501-MOlise",
+   "t": "📰 Sevilla–Racing Santander: «El Bayern Múnich acumula bajas y duda de Olise para cerrar el año» (Dosya Haber) · tenemos 1 post(s) de este partido: ganadores-laliga"
+  },
+  {
    "clave": "bucle-avisos-2026121802",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
@@ -308,8 +313,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T02:47",
+ "revisado": "2026-12-18T02:57",
  "historial": [
+  {
+   "hora": "2026-12-18T02:57",
+   "t": "📰 Sevilla–Racing Santander: «El Bayern Múnich acumula bajas y duda de Olise para cerrar el año» (Dosya Haber) · tenemos 1 post(s) de este partido: ganadores-laliga",
+   "k": "prensa-1570501-MOlise"
+  },
   {
    "hora": "2026-12-18T02:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -604,11 +614,6 @@
    "hora": "2026-12-17T12:37",
    "t": "📰 Kauno Žalgiris–SC Freiburg: «El margen que tendrá José Ignacio Navarro para fichar tras la lesión de Peque Fernández» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1300-x500, loca-th-1400-x1000, loca-th-1940-x100",
    "k": "prensa-1636436-RobertoFernández"
-  },
-  {
-   "hora": "2026-12-17T12:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121712"
   }
  ]
 }
