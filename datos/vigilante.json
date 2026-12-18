@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-18",
  "vistos": {
-  "redes-2026-12-15-combi-loca-threads-instagram": "2026-12-15T16:29",
   "bucle-avisos-2026121517": "2026-12-15T17:09",
   "prensa-1648198-de8050f3": "2026-12-15T17:39",
   "bucle-avisos-2026121518": "2026-12-15T18:10",
@@ -312,7 +311,10 @@
   "bucle-combis_semana-2026121815": "2026-12-18T15:06",
   "redes-2026-12-18-loca-th-1500-x50-threads": "2026-12-18T15:27",
   "bucle-avisos-2026121816": "2026-12-18T16:07",
-  "bucle-combis_semana-2026121816": "2026-12-18T16:07"
+  "bucle-combis_semana-2026121816": "2026-12-18T16:07",
+  "prensa-1557519-5f947a5a": "2026-12-18T16:37",
+  "prensa-1563336-10846654": "2026-12-18T16:37",
+  "prensa-1563343-ebd28069": "2026-12-18T16:37"
  },
  "abiertos": [
   {
@@ -344,6 +346,10 @@
    "t": "🔁 18/12: el mismo pronóstico en 8 posts (pick-claude-lecce-corners, loca-th-0030-x100, loca-th-1030-lista-corners, loca-th-1200-x100, loca-th-1300-x100, combi-tres, loca-th-1630-lista-corners, loca-th-1800-x50)"
   },
   {
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+  },
+  {
    "clave": "repe-2026-12-18-1550243|Anytime Goal Scorer|Petar Sucic",
    "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-1600-x500, loca-th-1830-x500, loca-th-1900-x500)"
   },
@@ -352,20 +358,20 @@
    "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50, loca-th-0900-x100, loca-th-0930-x50, loca-th-1730-x100, loca-th-1800-x50)"
   },
   {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
+   "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0900-x100, loca-th-1000-x500, loca-th-1100-x100, loca-th-1300-x100, loca-th-1600-x500)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Anytime Goal Scorer|Niclas Fullkrug",
    "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0900-x100, loca-th-1300-x100, loca-th-1600-x500, loca-th-1730-x100, loca-th-1830-x500, loca-th-1900-x500)"
   },
   {
-   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
-   "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0900-x100, loca-th-1000-x500, loca-th-1100-x100, loca-th-1300-x100, loca-th-1600-x500)"
-  },
-  {
    "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
    "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-0930-x50, loca-th-1800-x50)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|Home Player Shots|Fares Ghedjemis - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-1500-x50)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Total - Away|Over 1.5",
@@ -376,10 +382,6 @@
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-0400-x50)"
   },
   {
-   "clave": "repe-2026-12-18-1550241|Home Player Shots|Fares Ghedjemis - 4",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-1500-x50)"
-  },
-  {
    "clave": "repe-2026-12-18-1575257|To Win Either Half|Away",
    "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-1000-x500, loca-th-1200-x100, loca-th-1400-x500, loca-th-1700-reto)"
   },
@@ -388,12 +390,12 @@
    "t": "🔁 18/12: el mismo pronóstico en 7 posts (loca-th-0400-x50, loca-th-0900-x100, loca-th-1000-x500, loca-th-1100-x100, loca-th-1300-x100, loca-th-1600-x500, loca-th-1700-reto)"
   },
   {
-   "clave": "repe-2026-12-18-1575257|Double Chance|Draw/Away",
-   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0400-x50, loca-th-1430-x1000, loca-th-1730-x100, loca-th-1900-x500)"
-  },
-  {
    "clave": "repe-2026-12-18-1575257|Away Player Shots|Ludovit Reis - 2",
    "t": "🔁 18/12: el mismo pronóstico en 6 posts (loca-th-0400-x50, loca-th-1000-x500, loca-th-1430-x1000, loca-th-1600-x500, loca-th-1700-reto, loca-th-1830-x500)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Double Chance|Draw/Away",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0400-x50, loca-th-1430-x1000, loca-th-1730-x100, loca-th-1900-x500)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 4",
@@ -404,12 +406,12 @@
    "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1030-lista-corners, loca-th-1230-lista-corners, loca-th-1630-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-18-1550243|Double Chance|Home/Draw",
-   "t": "🔁 18/12: el mismo pronóstico en 6 posts (loca-th-0930-x50, loca-th-1000-x500, loca-th-1100-x100, loca-th-1700-reto, loca-th-1830-x500, loca-th-1900-x500)"
-  },
-  {
    "clave": "repe-2026-12-18-1575257|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1500-x50, loca-th-1800-x50, estrella-1575257)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Double Chance|Home/Draw",
+   "t": "🔁 18/12: el mismo pronóstico en 6 posts (loca-th-0930-x50, loca-th-1000-x500, loca-th-1100-x100, loca-th-1700-reto, loca-th-1830-x500, loca-th-1900-x500)"
   },
   {
    "clave": "repe-2026-12-18-1575257|Away Corners Over/Under|Over 2.5",
@@ -433,11 +435,7 @@
   },
   {
    "clave": "prensa-1550243-ddba1cf7",
-   "t": "📰 Lecce–Inter: «Inter fue sancionado por un jugador que vuelve a Cerro - Fútbol Internacional» (ABC Color) · tenemos 7 post(s) de este partido: pick-claude-lecce-corners, loca-th-1630-lista-corners, loca-th-1700-reto, loca-th-1730-x100, loca-th-1800-x50, loca-th-1830-x500, loca-th-1900-x500"
-  },
-  {
-   "clave": "estrella-2026-12-19-ganadores-resto-ANusa",
-   "t": "⭐ RB Leipzig–Borussia Dortmund: «El RB Leipzig descarta la venta de Antonio Nusa en enero» (السعودية نيوز). «🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽» (12:00) va a favor de ese equipo: te propongo quitarlo"
+   "t": "📰 Lecce–Inter: «Inter fue sancionado por un jugador que vuelve a Cerro - Fútbol Internacional» (ABC Color) · tenemos 6 post(s) de este partido: pick-claude-lecce-corners, loca-th-1700-reto, loca-th-1730-x100, loca-th-1800-x50, loca-th-1830-x500, loca-th-1900-x500"
   },
   {
    "clave": "prensa-1570501-MOlise",
@@ -448,12 +446,20 @@
    "t": "📰 Sevilla–Racing Santander: «Peque, otra víctima de las lesiones de larga duración en el Sevilla FC» (101TV) · tenemos 1 post(s) de este partido: ganadores-laliga"
   },
   {
-   "clave": "prensa-1557524-0d8c99ea",
-   "t": "📰 Manchester City–Hull City: «El Manchester City, en riesgo de ser sancionado con descenso, podría jugar en Europa» (Estadio Deportivo) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres"
+   "clave": "prensa-1557519-5f947a5a",
+   "t": "📰 Brentford–Newcastle: «Brentford-Newcastle: el Brentford llega con cuatro bajas por lesión» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-premier"
   },
   {
    "clave": "prensa-1557524-OMcBurnie",
    "t": "📰 Manchester City–Hull City: «Oli McBurnie, cinco semanas de baja con el Hull City» (Tu Futbolero) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres"
+  },
+  {
+   "clave": "prensa-1563336-10846654",
+   "t": "📰 Bristol City–Cardiff: «Bristol City-Cardiff, sábado: el Cardiff llega con una baja» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1563343-ebd28069",
+   "t": "📰 Swansea–Preston: «Swansea-Preston el sábado: el Preston llega con dos bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
    "clave": "prensa-1570077-3b313ceb",
@@ -481,19 +487,34 @@
   },
   {
    "clave": "bucle-avisos-2026121816",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 10 veces en la última hora"
   },
   {
    "clave": "bucle-combis_semana-2026121816",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 10 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-15",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T16:28",
+ "revisado": "2026-12-18T16:37",
  "historial": [
+  {
+   "hora": "2026-12-18T16:37",
+   "t": "📰 Brentford–Newcastle: «Brentford-Newcastle: el Brentford llega con cuatro bajas por lesión» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-premier",
+   "k": "prensa-1557519-5f947a5a"
+  },
+  {
+   "hora": "2026-12-18T16:37",
+   "t": "📰 Bristol City–Cardiff: «Bristol City-Cardiff, sábado: el Cardiff llega con una baja» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1563336-10846654"
+  },
+  {
+   "hora": "2026-12-18T16:37",
+   "t": "📰 Swansea–Preston: «Swansea-Preston el sábado: el Preston llega con dos bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1563343-ebd28069"
+  },
   {
    "hora": "2026-12-18T16:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -778,21 +799,6 @@
    "hora": "2026-12-18T08:04",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1030-lista-corners, loca-th-1230-lista-corners, loca-th-1530-lista-corners)",
    "k": "repe-2026-12-18-1575257|Away Corners Over/Under|Over 2.5"
-  },
-  {
-   "hora": "2026-12-18T08:04",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1200-x100, loca-th-1400-x500, loca-th-1430-x1000)",
-   "k": "repe-2026-12-18-1550241|Win Both Halves|Away"
-  },
-  {
-   "hora": "2026-12-18T08:04",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1400-x500, loca-th-1430-x1000, loca-th-1500-x50)",
-   "k": "repe-2026-12-18-1550243|Match Winner|Home"
-  },
-  {
-   "hora": "2026-12-18T08:04",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121808"
   }
  ]
 }
