@@ -39129,7 +39129,7 @@
     "cuotas": [
       1.85,
       2.25,
-      2.4,
+      2.5,
       2.0,
       3.25,
       2.75,
@@ -39145,7 +39145,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-18T08:32"
+    "cuotas_revisadas": "2026-12-18T09:50"
   },
   {
     "id": "2026-12-18-loca-th-1030-lista-corners",
@@ -39157,7 +39157,7 @@
       "1550243|Home Corners Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.73,
+      1.62,
       1.62,
       1.62
     ],
@@ -39170,7 +39170,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-18T09:50"
   },
   {
     "id": "2026-12-18-loca-th-1130-reto",
@@ -39384,7 +39385,7 @@
     ],
     "cuotas": [
       2.25,
-      2.4,
+      2.5,
       1.62,
       2.5,
       3.5
@@ -39399,7 +39400,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-18T09:33"
+    "cuotas_revisadas": "2026-12-18T09:50"
   },
   {
     "id": "2026-12-18-loca-th-1600-x500",
