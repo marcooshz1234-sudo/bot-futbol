@@ -85,9 +85,54 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Oberlauterbach",
+   "visitante": "Strasbourg",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Más de 2,5 goles en la 2ª parte del Oberlauterbach–Strasbourg",
+   "cuota": 1.73,
+   "justa": 1.69,
+   "ev": 0.024,
+   "fuente": "las otras casas",
+   "edad_h": 0.5
+  },
+  {
+   "local": "Oberlauterbach",
+   "visitante": "Strasbourg",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Strasbourg marca 5 o más",
+   "cuota": 1.8,
+   "justa": 1.77,
+   "ev": 0.018,
+   "fuente": "las otras casas",
+   "edad_h": 0.5
+  },
+  {
+   "local": "Bayonne",
+   "visitante": "Angers",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Ambos marcan en Bayonne–Angers",
+   "cuota": 2.0,
+   "justa": 2.0,
+   "ev": 0.0,
+   "fuente": "Pinnacle",
+   "edad_h": 0.5
+  },
+  {
+   "local": "Bayonne",
+   "visitante": "Angers",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Bayonne marca",
+   "cuota": 1.67,
+   "justa": 1.7,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 0.5
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-18T05:41",
+  "hora": "2026-12-18T06:02",
   "revisadas": 0,
   "mejor": null
  },
