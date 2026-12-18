@@ -11631,5 +11631,26 @@
     "enviado": "2026-12-18T17:00",
     "mensaje_id": 921,
     "fijado": true
+  },
+  {
+    "id": "2026-12-18-combi-tip-2",
+    "fecha": "2026-12-18T17:10",
+    "texto": "Os dejo una combinada que pinta bien 👀\n🧠 Pensada con calma, sin prisas\n\n🍀 Combinada (captura recortada): Frosinone-Lazio ambos marcan @1,33\n🍀 Combinada: Crear apuesta Werder más de 8,5 remates + más de 1 córner @1,53\n\n📈 Cuota @2,03",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1550241|Both Teams Score|Yes",
+      "1575257|Crear apuesta|Werder Bremen +8,5 remates + Werder +1,5 córners"
+    ],
+    "cuotas": [
+      1.33,
+      1.53
+    ],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]

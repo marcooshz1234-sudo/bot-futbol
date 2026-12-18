@@ -11583,7 +11583,12 @@
    "Lazio llega arriba en la tabla y con pegada, así que lo normal es que los dos generen ocasiones",
    "Un gol temprano abre el partido y facilita superar la línea de 2,5"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550241,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.667
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -11602,7 +11607,13 @@
    "Lazio llega muy en forma y sin apenas derrotas, con gol asegurado casi cada jornada",
    "Frosinone tiene uno de los ataques más productivos de la liga y en casa suele marcar"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550241,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.752
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -11621,7 +11632,13 @@
    "El Cluj vive una crisis institucional con impagos y sanción de puntos que pesa en el vestuario",
    "Corvinul encadena una buena racha sin perder"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1565335,
+  "analisis": {
+   "liga": "Liga I",
+   "cuota_bet365": 1.4,
+   "prob_cuota": 0.714
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -11659,7 +11676,12 @@
    "El Lecce en casa ha superado estas líneas de tiros y córners en casi todos sus partidos de liga",
    "Ante un grande suele jugar con ritmo y buscar el balón parado"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550243,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.571
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -11677,6 +11699,51 @@
    "Werder viene cumpliendo estas líneas de remates y córners con mucha regularidad",
    "Contra el Bayern el partido suele ser abierto y el rival también acaba llegando"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1575257,
+  "analisis": {
+   "liga": "Bundesliga",
+   "prob_cuota": 0.654
+  }
+ },
+ {
+  "tipster": "TipsAnalistasNBA🏀",
+  "fuente": "-1001061550504/36252",
+  "dia": "2026-12-18",
+  "local": "Bayern München",
+  "visitante": "Werder Bremen",
+  "partido_id": 1575257,
+  "texto": "Más de 1,5 goles en Bayern München–Werder Bremen",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.72,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Bundesliga",
+   "cuota_bet365": 1.07,
+   "prob_cuota": 0.581
+  }
+ },
+ {
+  "tipster": "TipsAnalistasNBA🏀",
+  "fuente": "-1001061550504/36252",
+  "dia": "2026-12-18",
+  "local": "Bayern München",
+  "visitante": "Werder Bremen",
+  "partido_id": 1575257,
+  "texto": "Más de 2,5 goles en Bayern München–Werder Bremen",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.72,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Bundesliga",
+   "cuota_bet365": 1.25,
+   "prob_cuota": 0.581
+  }
  }
 ]
