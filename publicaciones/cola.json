@@ -11503,5 +11503,29 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-18-escalera-r1",
+    "fecha": "2026-12-18T11:00",
+    "sel": [
+      "1575257|Player Fouls Committed|Dayot Upamecano - 1",
+      "1575257|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.4,
+      1.5
+    ],
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "ok_marcos": true,
+    "aviso": "🪜 Escalera (idea de Marcos). Cuota multiplicada 2,10: en Crear apuesta bet365 puede salir algo menos; si es así, edítala con ✏️ antes de ✅.",
+    "nota": "Marcos 18/12 10:45: escalera Upamecano falta + ambos marcan Bayern–Werder (mismo partido). Chrome no conectado: cuota Crear apuesta sin ver.",
+    "prob_estimada": 0.6,
+    "texto": "🪜 Reto escalera · Día 2/7\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n🍀 Upamecano hace 1 o más faltas\n🍀 Ambos marcan\n\n🔎 Por qué: Upamecano ha hecho falta en sus 10 últimas titularidades (1,6 de media). En 7 de los 10 últimos del Bayern en casa marcaron los dos, y también en 7 de los 10 últimos del Werder fuera.\n\n📈 Cuota @2,10\n💶 39,00€ → 81,90€\n\n🔔 Activad las notificaciones 👀"
   }
 ]
