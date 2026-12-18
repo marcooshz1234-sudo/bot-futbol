@@ -49,7 +49,7 @@
      "sel": "1563336|Both Teams Score|Yes",
      "texto": "Ambos marcan en Bristol City–Cardiff",
      "cuota": 1.44,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1563336|Double Chance|Draw/Away",
@@ -141,11 +141,11 @@
    "visitante": "Bolton",
    "liga": "Championship",
    "datos": [
+    "El árbitro (Edward Duckworth) saca 3,4 tarjetas por partido",
     "Los partidos del Watford llevan 2,5 goles de media (últimos 8).",
     "Los partidos del Bolton llevan 3,1 goles de media (últimos 8).",
     "El Bolton no ha perdido en 6 de sus últimos 10.",
-    "El Watford no ha ganado ninguno de sus últimos 5.",
-    "El Bolton ha ganado 4 de sus últimos 5 partidos."
+    "El Watford no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
     {
@@ -164,7 +164,7 @@
      "sel": "1563344|Both Teams Score|Yes",
      "texto": "Ambos marcan en Watford–Bolton",
      "cuota": 1.62,
-     "prob": 0.44
+     "prob": 0.43
     },
     {
      "sel": "1563344|Double Chance|Draw/Away",
@@ -181,6 +181,7 @@
    "visitante": "Preston",
    "liga": "Championship",
    "datos": [
+    "El árbitro (Tim Robinson) saca 5,2 tarjetas por partido",
     "El Preston ha marcado en 8 de sus últimos 10.",
     "El Swansea ha encajado en 8 de sus últimos 10.",
     "Los partidos del Swansea llevan 3,5 goles de media (últimos 8).",
@@ -604,7 +605,7 @@
      "sel": "1575264|Both Teams Score|Yes",
      "texto": "Ambos marcan en SV Elversberg–Hamburger SV",
      "cuota": 1.53,
-     "prob": 0.47
+     "prob": 0.46
     }
    ]
   },
@@ -636,7 +637,8 @@
    "liga": "Premier",
    "datos": [
     "Los partidos del Manchester City llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Hull City llevan 2,5 goles de media (últimos 8)."
+    "Los partidos del Hull City llevan 2,5 goles de media (últimos 8).",
+    "El árbitro (Simon Hooper) saca 4,4 tarjetas por partido"
    ],
    "picks": [
     {
@@ -895,6 +897,7 @@
    "visitante": "Stoke City",
    "liga": "Championship",
    "datos": [
+    "El árbitro (Sam Allison) saca 3,7 tarjetas por partido",
     "El Stoke City no ha perdido en 8 de sus últimos 10.",
     "El Burnley no ha ganado en casa en sus últimos 6 partidos.",
     "El Burnley solo ha ganado 1 de sus últimos 5."
@@ -1006,8 +1009,9 @@
    "visitante": "Como",
    "liga": "Serie A",
    "datos": [
-    "El nuevo técnico del Málaga: \"No hay fórmulas mágicas\" (Flashscore.es)",
+    "Eduardo Berizzo sería anunciado este viernes como nuevo técnico de Newell’s: su trayectoria como DT (Cadena 3 Argentina)",
     "El español Óscar Fernández es anunciado como nuevo entrenador del Tigres UANL femenino (HolaNews)",
+    "El árbitro (Livio Marinelli) saca 3,8 tarjetas por partido",
     "El AC Milan no ha perdido en 8 de sus últimos 10."
    ],
    "picks": [
@@ -1060,7 +1064,7 @@
     {
      "sel": "1565338|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en FC Botosani–FCSB",
-     "cuota": 1.73,
+     "cuota": 1.78,
      "prob": 0.59
     },
     {
@@ -1151,12 +1155,6 @@
      "texto": "Más de 1,5 goles en la 2ª parte del RB Leipzig–Borussia Dortmund",
      "cuota": 1.5,
      "prob": 0.54
-    },
-    {
-     "sel": "1575258|Total - Home|Over 1.5",
-     "texto": "RB Leipzig marca 2 o más",
-     "cuota": 1.5,
-     "prob": 0.5
     }
    ]
   },
@@ -1396,7 +1394,7 @@
     {
      "sel": "1570495|Corners Over Under|Over 10.5",
      "texto": "Más de 10,5 córners en Barcelona–Real Sociedad",
-     "cuota": 1.8,
+     "cuota": 1.73,
      "prob": 0.57
     },
     {
@@ -1468,9 +1466,9 @@
    "datos": [
     "El Almeria ha ganado 4 de sus últimos 10.",
     "El Valladolid no ha ganado en 5 de sus últimos 10.",
+    "Fran Escribá, nuevo entrenador del Real Valladolid (Real Valladolid CF)",
     "El Valladolid ha marcado en 7 de sus últimos 10.",
-    "El Almeria ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Almeria llevan 2,8 goles de media (últimos 8)."
+    "El Almeria ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -1482,7 +1480,7 @@
     {
      "sel": "1570070|Total - Away|Over 0.5",
      "texto": "Valladolid marca",
-     "cuota": 1.36,
+     "cuota": 1.4,
      "prob": 0.49
     },
     {
@@ -1508,7 +1506,7 @@
     {
      "sel": "1575573|Total - Away|Over 0.5",
      "texto": "Casa Pia marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "prob": 0.45
     }
    ]
@@ -1596,21 +1594,14 @@
    "visitante": "Bologna",
    "liga": "Serie A",
    "datos": [
-    "El Bologna solo ha ganado 1 de sus últimos 5.",
     "Los partidos del Fiorentina llevan 3,1 goles de media (últimos 8).",
     "Los partidos del Bologna llevan 2,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1550240|Shots.1x2|Home",
-     "texto": "Fiorentina hace más tiros",
-     "cuota": 1.4,
-     "prob": 0.64
-    },
-    {
      "sel": "1550240|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en Fiorentina–Bologna",
-     "cuota": 1.73,
+     "cuota": 1.78,
      "prob": 0.58
     },
     {
@@ -1829,13 +1820,13 @@
     {
      "sel": "1552261|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Cambuur–Groningen",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "prob": 0.54
     },
     {
      "sel": "1552261|Double Chance|Home/Draw",
      "texto": "Cambuur o empate",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "prob": 0.51
     },
     {
@@ -1999,12 +1990,6 @@
      "prob": 0.66
     },
     {
-     "sel": "1550246|Total Corners (1st Half)|Over 4",
-     "texto": "Más de 4 córners en la 1ª parte en Venezia–Monza",
-     "cuota": 1.78,
-     "prob": 0.54
-    },
-    {
      "sel": "1550246|Double Chance|Home/Draw",
      "texto": "Venezia o empate",
      "cuota": 1.36,
@@ -2123,12 +2108,6 @@
     "Los partidos del VfB Stuttgart llevan 2,6 goles de media (últimos 8)."
    ],
    "picks": [
-    {
-     "sel": "1575260|Total Corners (1st Half)|Over 4",
-     "texto": "Más de 4 córners en la 1ª parte en SC Freiburg–VfB Stuttgart",
-     "cuota": 1.75,
-     "prob": 0.54
-    },
     {
      "sel": "1575260|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del SC Freiburg–VfB Stuttgart",
@@ -2303,147 +2282,6 @@
    ]
   },
   {
-   "partido_id": 1576571,
-   "fecha": "2026-12-20T17:00",
-   "local": "Portimonense",
-   "visitante": "Lusitânia Lourosa",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Portimonense ha marcado en 4 de sus últimos 10.",
-    "El Lusitânia Lourosa ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Portimonense llevan 1,1 goles de media (últimos 8).",
-    "Los partidos del Lusitânia Lourosa llevan 2,9 goles de media (últimos 8).",
-    "El Lusitânia Lourosa ha marcado en 9 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1576571|Total - Home|Over 0.5",
-     "texto": "Portimonense marca",
-     "cuota": 1.4,
-     "prob": 0.62
-    },
-    {
-     "sel": "1576571|Goals Over/Under - Second Half|Over 0.5",
-     "texto": "Gol en la 2ª parte del Portimonense–Lusitânia Lourosa",
-     "cuota": 1.36,
-     "prob": 0.59
-    },
-    {
-     "sel": "1576571|Total - Away|Over 0.5",
-     "texto": "Lusitânia Lourosa marca",
-     "cuota": 1.44,
-     "prob": 0.5
-    },
-    {
-     "sel": "1576571|Double Chance|Home/Draw",
-     "texto": "Portimonense o empate",
-     "cuota": 1.36,
-     "prob": 0.49
-    }
-   ]
-  },
-  {
-   "partido_id": 1576572,
-   "fecha": "2026-12-20T17:00",
-   "local": "Tondela",
-   "visitante": "Benfica B",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Benfica B ha marcado en 7 de sus últimos 10.",
-    "El Tondela ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Tondela llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Benfica B llevan 2,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576572|Total - Away|Over 0.5",
-     "texto": "Benfica B marca",
-     "cuota": 1.44,
-     "prob": 0.5
-    },
-    {
-     "sel": "1576572|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Tondela–Benfica B",
-     "cuota": 1.67,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1576568,
-   "fecha": "2026-12-20T17:00",
-   "local": "FC Porto B",
-   "visitante": "Sporting CP B",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El FC Porto B ha marcado en 7 de sus últimos 10.",
-    "El Sporting CP B ha encajado en 8 de sus últimos 10.",
-    "Los partidos del FC Porto B llevan 3,1 goles de media (últimos 8).",
-    "El FC Porto B no ha perdido en 5 de sus últimos 10.",
-    "El Sporting CP B solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1576568|Total - Home|Over 0.5",
-     "texto": "FC Porto B marca",
-     "cuota": 1.36,
-     "prob": 0.63
-    },
-    {
-     "sel": "1576568|Double Chance|Home/Draw",
-     "texto": "FC Porto B o empate",
-     "cuota": 1.67,
-     "prob": 0.48
-    },
-    {
-     "sel": "1576568|Both Teams Score|Yes",
-     "texto": "Ambos marcan en FC Porto B–Sporting CP B",
-     "cuota": 1.67,
-     "prob": 0.43
-    }
-   ]
-  },
-  {
-   "partido_id": 1576569,
-   "fecha": "2026-12-20T17:00",
-   "local": "União de Leiria",
-   "visitante": "Felgueiras 1932",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Felgueiras 1932 solo ha ganado 1 de sus últimos 5.",
-    "El Felgueiras 1932 ha marcado en 8 de sus últimos 10.",
-    "El União de Leiria ha encajado en 9 de sus últimos 10.",
-    "Los partidos del União de Leiria llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Felgueiras 1932 llevan 3,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576569|Corners 1x2|Home",
-     "texto": "União de Leiria hace más córners",
-     "cuota": 1.62,
-     "prob": 0.63
-    },
-    {
-     "sel": "1576569|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en União de Leiria–Felgueiras 1932",
-     "cuota": 1.8,
-     "prob": 0.6
-    },
-    {
-     "sel": "1576569|Total - Away|Over 0.5",
-     "texto": "Felgueiras 1932 marca",
-     "cuota": 1.4,
-     "prob": 0.5
-    },
-    {
-     "sel": "1576569|Both Teams Score|Yes",
-     "texto": "Ambos marcan en União de Leiria–Felgueiras 1932",
-     "cuota": 1.73,
-     "prob": 0.42
-    }
-   ]
-  },
-  {
    "partido_id": 1575262,
    "fecha": "2026-12-20T17:30",
    "local": "Union Berlin",
@@ -2594,7 +2432,7 @@
     {
      "sel": "1550242|Total - Away|Over 0.5",
      "texto": "Udinese marca",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "prob": 0.47
     }
    ]
@@ -2797,16 +2635,16 @@
    ],
    "picks": [
     {
-     "sel": "1576573|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Torreense–Feirense",
-     "cuota": 1.8,
-     "prob": 0.59
+     "sel": "1576573|To Win Either Half|Home",
+     "texto": "Torreense gana alguna de las dos partes",
+     "cuota": 1.44,
+     "prob": 0.54
     },
     {
      "sel": "1576573|Total - Away|Over 0.5",
      "texto": "Feirense marca",
      "cuota": 1.62,
-     "prob": 0.47
+     "prob": 0.46
     }
    ]
   },
@@ -2932,7 +2770,7 @@
     {
      "sel": "1550239|Home Team Total Cards|Over 1.5",
      "texto": "Atalanta ve más de 1,5 tarjetas",
-     "cuota": 1.53,
+     "cuota": 1.62,
      "prob": 0.55
     },
     {
@@ -3023,7 +2861,7 @@
     {
      "sel": "1575579|Double Chance|Home/Draw",
      "texto": "Santa Clara o empate",
-     "cuota": 1.36,
+     "cuota": 1.4,
      "prob": 0.51
     },
     {
@@ -3699,13 +3537,13 @@
      "sel": "1565337|Total - Away|Over 0.5",
      "texto": "Arges Pitesti marca",
      "cuota": 1.44,
-     "prob": 0.48
+     "prob": 0.47
     },
     {
      "sel": "1565337|Both Teams Score|Yes",
      "texto": "Ambos marcan en Farul Constanta–Arges Pitesti",
      "cuota": 1.8,
-     "prob": 0.48
+     "prob": 0.47
     }
    ]
   },
@@ -3717,7 +3555,6 @@
    "liga": "Coupe de France",
    "datos": [
     "El Nice no ha perdido en 6 de sus últimos 10.",
-    "La cuota de que gane Nice ha bajado de 2,2 a 2,0: el mercado lo ve más claro",
     "Los partidos del Nice llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Toulouse llevan 2,5 goles de media (últimos 8)."
    ],
@@ -3765,7 +3602,7 @@
     {
      "sel": "1550241|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Frosinone–Lazio",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "prob": 0.53
     },
     {
@@ -3778,7 +3615,7 @@
      "sel": "1550241|Away Team Total Cards|Over 1.5",
      "texto": "Lazio ve más de 1,5 tarjetas",
      "cuota": 1.5,
-     "prob": 0.4
+     "prob": 0.41
     }
    ]
   },
@@ -3845,7 +3682,7 @@
     {
      "sel": "1575257|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Bayern München–Werder Bremen",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "prob": 0.55
     },
     {
@@ -3875,18 +3712,11 @@
    "visitante": "Inter",
    "liga": "Serie A",
    "datos": [
-    "El Lecce ha marcado en 7 de sus últimos 10.",
-    "El Inter ha encajado en 5 de sus últimos 10.",
     "Los partidos del Lecce llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Inter llevan 4,2 goles de media (últimos 8)."
+    "Los partidos del Inter llevan 4,2 goles de media (últimos 8).",
+    "El árbitro (Juan Luca Sacchi) saca 3,3 tarjetas por partido"
    ],
    "picks": [
-    {
-     "sel": "1550243|Total - Home|Over 0.5",
-     "texto": "Lecce marca",
-     "cuota": 1.57,
-     "prob": 0.61
-    },
     {
      "sel": "1550243|Home Corners Over/Under|Over 2.5",
      "texto": "Lecce hace más de 2,5 córners",
@@ -3896,8 +3726,14 @@
     {
      "sel": "1550243|Both Teams Score|Yes",
      "texto": "Ambos marcan en Lecce–Inter",
-     "cuota": 1.7,
-     "prob": 0.44
+     "cuota": 1.75,
+     "prob": 0.43
+    },
+    {
+     "sel": "1550243|Away Team Total Cards|Over 0.5",
+     "texto": "Inter ve más de 0,5 tarjetas",
+     "cuota": 1.44,
+     "prob": 0.38
     }
    ]
   },
@@ -3910,7 +3746,8 @@
    "datos": [
     "El Sheffield Utd ha marcado en sus 10 últimos.",
     "El West Brom ha encajado en 7 de sus últimos 10.",
-    "Los partidos del West Brom llevan 2,4 goles de media (últimos 8)."
+    "Los partidos del West Brom llevan 2,4 goles de media (últimos 8).",
+    "El Sheffield Utd no ha perdido en 9 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3924,6 +3761,12 @@
      "texto": "Sheffield Utd marca",
      "cuota": 1.5,
      "prob": 0.48
+    },
+    {
+     "sel": "1563345|Double Chance|Draw/Away",
+     "texto": "Sheffield Utd o empate",
+     "cuota": 1.8,
+     "prob": 0.4
     }
    ]
   },
@@ -4174,6 +4017,80 @@
   }
  ],
  "2026-12-22": [
+  {
+   "partido_id": 1576568,
+   "fecha": "2026-12-22T19:00",
+   "local": "FC Porto B",
+   "visitante": "Sporting CP B",
+   "liga": "Segunda Liga",
+   "datos": [
+    "El FC Porto B ha marcado en 7 de sus últimos 10.",
+    "El Sporting CP B ha encajado en 8 de sus últimos 10.",
+    "Los partidos del FC Porto B llevan 3,1 goles de media (últimos 8).",
+    "El FC Porto B no ha perdido en 5 de sus últimos 10.",
+    "El Sporting CP B solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1576568|Total - Home|Over 0.5",
+     "texto": "FC Porto B marca",
+     "cuota": 1.36,
+     "prob": 0.63
+    },
+    {
+     "sel": "1576568|Double Chance|Home/Draw",
+     "texto": "FC Porto B o empate",
+     "cuota": 1.67,
+     "prob": 0.48
+    },
+    {
+     "sel": "1576568|Both Teams Score|Yes",
+     "texto": "Ambos marcan en FC Porto B–Sporting CP B",
+     "cuota": 1.67,
+     "prob": 0.43
+    }
+   ]
+  },
+  {
+   "partido_id": 1576569,
+   "fecha": "2026-12-22T19:00",
+   "local": "União de Leiria",
+   "visitante": "Felgueiras 1932",
+   "liga": "Segunda Liga",
+   "datos": [
+    "El Felgueiras 1932 solo ha ganado 1 de sus últimos 5.",
+    "El Felgueiras 1932 ha marcado en 8 de sus últimos 10.",
+    "El União de Leiria ha encajado en 9 de sus últimos 10.",
+    "Los partidos del União de Leiria llevan 2,9 goles de media (últimos 8).",
+    "Los partidos del Felgueiras 1932 llevan 3,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1576569|Corners 1x2|Home",
+     "texto": "União de Leiria hace más córners",
+     "cuota": 1.62,
+     "prob": 0.63
+    },
+    {
+     "sel": "1576569|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en União de Leiria–Felgueiras 1932",
+     "cuota": 1.8,
+     "prob": 0.6
+    },
+    {
+     "sel": "1576569|Total - Away|Over 0.5",
+     "texto": "Felgueiras 1932 marca",
+     "cuota": 1.4,
+     "prob": 0.5
+    },
+    {
+     "sel": "1576569|Both Teams Score|Yes",
+     "texto": "Ambos marcan en União de Leiria–Felgueiras 1932",
+     "cuota": 1.73,
+     "prob": 0.42
+    }
+   ]
+  },
   {
    "partido_id": 1575574,
    "fecha": "2026-12-22T19:45",

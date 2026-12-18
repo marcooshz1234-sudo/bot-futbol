@@ -1,10 +1,10 @@
 # Celta Vigo – Atletico Madrid
 **LaLiga** · Regular Season - 17 · 20/12/2026 16:15 (hora España) · Municipal de Balaídos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:32_
+_Actualizadas: 18/12 12:21_
 
 - **1X2:** 1 **4.10**  ·  X **3.60**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.22**
@@ -122,7 +122,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Celta Vigo:** I. Aspas (baja, Muscle Injury); S. Caceres (baja, Hamstring Injury); A. Febas (baja, Red Card); A. Nunez (baja, Surgery); B. Iglesias (duda, Injury)
-**Atletico Madrid:** J. Alvarez (baja, Foot Injury); A. Baena (baja, Groin Injury); A. Lookman (baja, Knee Injury); A. Sorloth (baja, Calf Injury); M. Hjulmand (duda, Thigh Injury)
+**Atletico Madrid:** J. Alvarez (baja, Foot Injury); A. Baena (baja, Groin Injury); M. Hjulmand (baja, Thigh Injury); A. Lookman (baja, Knee Injury); A. Sorloth (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-05-09 · La Liga: Atletico Madrid 0-1 Celta Vigo

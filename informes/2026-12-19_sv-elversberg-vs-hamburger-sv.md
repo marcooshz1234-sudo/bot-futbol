@@ -1,12 +1,12 @@
 # SV Elversberg – Hamburger SV
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Ursapharm-Arena an der Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:31_
+_Actualizadas: 18/12 12:20_
 
-- **1X2:** 1 **1.75**  ·  X **4.00**  ·  2 **4.10**
+- **1X2:** 1 **1.73**  ·  X **4.10**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
@@ -30,7 +30,7 @@ _Actualizadas: 18/12 05:31_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
-    - 10,5: más **1.95** · menos **1.85**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **3.00**
 - **Tarjetas más/menos:**
     - 4,5: más **1.83** · menos **1.83**
@@ -46,7 +46,7 @@ _Actualizadas: 18/12 05:31_
 - **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **4.00**
 - **Win Both Halves:** 1 **4.50**  ·  2 **15.00**
 - **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.75**  ·  Draw/No **17.00**  ·  Away/No **9.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.20**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.25**
 - **Home Corners Over/Under:**
     - 5,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**

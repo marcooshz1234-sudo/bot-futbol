@@ -1,10 +1,10 @@
 # AC Milan – Como
 **Serie A** · Regular Season - 16 · 19/12/2026 18:00 (hora España) · San Siro/Giuseppe Meazza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:31_
+_Actualizadas: 18/12 12:20_
 
 - **1X2:** 1 **2.55**  ·  X **3.50**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.50**
@@ -30,11 +30,11 @@ _Actualizadas: 18/12 05:31_
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 8,5: más **1.80** · menos **1.91**
+    - 8,5: más **1.80** · menos **2.00**
 - **Córners 1X2:** 1 **2.10**  ·  X **7.50**  ·  2 **1.95**
 - **Tarjetas más/menos:**
     - 3,5: más **1.80** · menos **1.91**
-- **1X2 descanso:** 1 **3.00**  ·  X **2.30**  ·  2 **3.20**
+- **1X2 descanso:** 1 **3.10**  ·  X **2.25**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.91** · menos **1.80**
@@ -52,7 +52,7 @@ _Actualizadas: 18/12 05:31_
     - 4,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.30**  ·  Menos de 4 **2.25**
+- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **1.85**
 - **Home Team Total Cards:**
     - 1,5: más **1.67** · menos **2.10**
 - **Away Team Total Cards:**

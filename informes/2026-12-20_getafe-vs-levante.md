@@ -1,10 +1,10 @@
 # Getafe – Levante
 **LaLiga** · Regular Season - 17 · 20/12/2026 18:30 (hora España) · Coliseum Alfonso Pérez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:32_
+_Actualizadas: 18/12 12:21_
 
 - **1X2:** 1 **2.40**  ·  X **3.20**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.36**  ·  X2 **1.53**

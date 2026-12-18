@@ -1,10 +1,10 @@
 # Saint-Pierre Milizac – Paris Saint Germain
 **Coupe de France** · Round of 64 · 19/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:31_
+_Actualizadas: 18/12 12:20_
 
 - **1X2:** 1 **41.00**  ·  X **26.00**  ·  2 **1.01**
 - **Doble oportunidad:** 1X **21.00**  ·  12 **1.01**  ·  X2 **1.00**
@@ -24,7 +24,7 @@ _Actualizadas: 18/12 05:31_
     - 3,5: más **4.00** · menos **1.22**
     - 4,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **34.00**  ·  X **6.50**  ·  2 **1.11**
 - **Goals Over/Under - Second Half:**
     - 1,5: más **1.22** · menos **4.00**

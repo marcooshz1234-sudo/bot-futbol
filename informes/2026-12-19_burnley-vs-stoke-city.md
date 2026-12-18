@@ -1,10 +1,10 @@
 # Burnley – Stoke City
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Turf Moor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:31_
+_Actualizadas: 18/12 12:20_
 
 - **1X2:** 1 **2.55**  ·  X **3.40**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.50**

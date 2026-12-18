@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 06:15",
+ "generado": "2026-12-18 12:22",
  "picks_usados": 845,
  "aciertos": 525,
  "prometido_medio": 0.706,
@@ -2122,6 +2122,11 @@
    "n": 2,
    "aciertos": 2
   },
+  "equipo|Malaga|Total|Over 1.5": {
+   "ajuste": -0.0558,
+   "n": 1,
+   "aciertos": 0
+  },
   "equipo|Palermo|Total|Over 0.5": {
    "ajuste": 0.0408,
    "n": 1,
@@ -2131,11 +2136,6 @@
    "ajuste": 0.0355,
    "n": 1,
    "aciertos": 1
-  },
-  "equipo|Malaga|Total|Over 1.5": {
-   "ajuste": -0.0558,
-   "n": 1,
-   "aciertos": 0
   },
   "equipo|FC Cartagena|Corners Over/Under|Over 2.5": {
    "ajuste": 0.0355,

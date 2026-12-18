@@ -1,10 +1,10 @@
 # Arsenal – Manchester United
 **Premier League** · Regular Season - 16 · 20/12/2026 17:30 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:32_
+_Actualizadas: 18/12 12:21_
 
 - **1X2:** 1 **1.38**  ·  X **5.50**  ·  2 **6.50**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.14**  ·  X2 **3.00**

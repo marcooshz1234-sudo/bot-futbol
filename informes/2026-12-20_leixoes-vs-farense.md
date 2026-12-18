@@ -1,10 +1,10 @@
 # Leixoes – Farense
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 15:00 (hora España) · Estadio do Mar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:32_
+_Actualizadas: 18/12 12:21_
 
 - **1X2:** 1 **2.15**  ·  X **3.25**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.30**  ·  X2 **1.62**

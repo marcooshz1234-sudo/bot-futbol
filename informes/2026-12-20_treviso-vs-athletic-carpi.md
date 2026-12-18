@@ -1,10 +1,10 @@
 # Treviso – Athletic Carpi
 **Serie C** · Girone A - 19 · 20/12/2026 17:30 (hora España) · Stadio Omobono Tenni
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:32_
+_Actualizadas: 18/12 12:21_
 
 - **1X2:** 1 **1.70**  ·  X **3.40**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **1.95**

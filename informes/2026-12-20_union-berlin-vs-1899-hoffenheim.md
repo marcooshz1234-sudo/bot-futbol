@@ -1,10 +1,10 @@
 # Union Berlin – 1899 Hoffenheim
 **Bundesliga** · Regular Season - 14 · 20/12/2026 17:30 (hora España) · An der Alten Försterei
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:32_
+_Actualizadas: 18/12 12:21_
 
 - **1X2:** 1 **4.00**  ·  X **4.33**  ·  2 **1.75**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.20**  ·  X2 **1.22**
@@ -32,7 +32,7 @@ _Actualizadas: 18/12 05:32_
     - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **3.00**  ·  X **8.50**  ·  2 **1.50**
 - **Tarjetas más/menos:**
     - 4,5: más **1.83** · menos **1.83**

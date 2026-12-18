@@ -1,19 +1,19 @@
 # Châteaubriant – Stade Brestois 29
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España) · Stade de la Ville en Bois
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:31_
+_Actualizadas: 18/12 12:20_
 
 - **1X2:** 1 **8.00**  ·  X **5.75**  ·  2 **1.27**
 - **Doble oportunidad:** 1X **3.75**  ·  12 **1.14**  ·  X2 **1.08**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.40**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.50** · menos **2.50**
     - 3,5: más **2.25** · menos **1.57**
-    - 4,5: más **4.00** · menos **1.22**
+    - 4,5: más **3.75** · menos **1.25**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
@@ -21,7 +21,7 @@ _Actualizadas: 18/12 05:31_
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.92** · menos **1.88**
+    - 9,5: más **1.83** · menos **1.83**
 - **1X2 descanso:** 1 **8.50**  ·  X **2.75**  ·  2 **1.67**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -31,7 +31,7 @@ _Actualizadas: 18/12 05:31_
 - **To Win Either Half:** 1 **4.33**  ·  2 **1.17**
 - **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.83**
 - **Win Both Halves:** 1 **41.00**  ·  2 **2.62**
-- **Results/Both Teams Score:** Home/Yes **17.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **2.88**  ·  Home/No **17.00**  ·  Draw/No **19.00**  ·  Away/No **2.00**
+- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **2.88**  ·  Home/No **15.00**  ·  Draw/No **19.00**  ·  Away/No **2.10**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 
 ## Estadísticas de equipo

@@ -1,55 +1,55 @@
 # Nice – Toulouse
 **Coupe de France** · Round of 64 · 18/12/2026 18:00 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:30_
+_Actualizadas: 18/12 12:19_
 
-- **1X2:** 1 **2.00**  ·  X **3.70**  ·  2 **2.90**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.25**  ·  X2 **1.67**
+- **1X2:** 1 **2.20**  ·  X **3.60**  ·  2 **2.70**
+- **Doble oportunidad:** 1X **1.36**  ·  12 **1.25**  ·  X2 **1.62**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
-    - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
-    - 3,5: más **2.50** · menos **1.50**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **4.50** · menos **1.18**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.30** · menos **3.40**
+    - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **6.00** · menos **1.12**
+    - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 3,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.90** · menos **1.90**
-- **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.50**
-- **1X2 descanso:** 1 **2.60**  ·  X **2.38**  ·  2 **3.60**
+    - 9,5: más **1.83** · menos **1.83**
+- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.50**
+- **1X2 descanso:** 1 **2.75**  ·  X **2.38**  ·  2 **3.50**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.18** · menos **4.50**
+    - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **1.53**  ·  2 **2.00**
-- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **4.00**
-- **Win Both Halves:** 1 **6.00**  ·  2 **11.00**
-- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.75**  ·  Away/Yes **5.00**  ·  Home/No **4.00**  ·  Draw/No **15.00**  ·  Away/No **6.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.88**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.62**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.75**
+- **Win Both Halves:** 1 **6.50**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **4.33**  ·  Draw/No **15.00**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
-    - 5,5: más **2.10** · menos **1.67**
+    - 5,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
-- **Anytime Goal Scorer:** Ilyas Azizi **4.00**  ·  Jonathan Clauss **4.75**  ·  Aron Donnum **5.50**  ·  Thomas Jorgensen **4.75**  ·  Jacen Russell-Rowe **3.50**  ·  Mohamed Amoura **2.75**  ·  Hicham Boudaoui **4.00**  ·  Rasmus Nicolaisen **10.00**  ·  Cristian Casseres Jr **8.00**  ·  Mohamed Abdelmonem **10.00**  ·  Christ Tape **8.00**  ·  Djibril Coulibaly **6.00**  ·  Seny Koumbassa **9.00**  ·  Alexis Vossah **6.00**  ·  Julien Vignolo **3.20**  ·  Mark McKenzie **12.00**  ·  Gauthier Hein **2.88**  ·  Elye Wahi **2.25**  ·  Santiago Hidalgo **3.40**  ·  Morgan Sanson **4.75**  ·  Issiaga Camara **4.00**  ·  Sofiane Diop **2.88**  ·  Ali Abdi **6.50**  ·  Youssouf Ndayishimiye **7.50**  ·  Antoine Mendy **10.00**  ·  Mathis Amougou **6.50**  ·  Alidu Seidu **10.00**  ·  Niklas Schmidt **6.50**  ·  Abu Francis **6.50**  ·  Isak Jansson **3.75**  ·  Casper Tengstedt **2.88**  ·  Nathan Ngoumou **3.50**  ·  Niko Sigur **7.50**  ·  Pereira Everton **7.50**  ·  Rafik Messali **8.00**  ·  Hamza Koutone **9.00**  ·  Ismail Diallo **9.00**  ·  Xavier Mandza **10.00**  ·  Aboulaye Camara **4.75**  ·  Djelan Morana **3.10**  ·  Aymen Amaaouch **6.00**  ·  Salis Abdul Samed **7.50**  ·  Axel Witsel **10.00**  ·  Mathis Saka **6.00**  ·  Niels Nkounkou **7.50**  ·  David Odogu **8.00**  ·  Zoumana Diallo **3.50**  ·  Sion Oppong **4.33**
+- **Anytime Goal Scorer:** Ilyas Azizi **4.00**  ·  Jonathan Clauss **4.75**  ·  Aron Donnum **5.50**  ·  Thomas Jorgensen **4.75**  ·  Jacen Russell-Rowe **3.40**  ·  Mohamed Amoura **2.75**  ·  Hicham Boudaoui **4.33**  ·  Rasmus Nicolaisen **10.00**  ·  Cristian Casseres Jr **7.50**  ·  Mohamed Abdelmonem **10.00**  ·  Christ Tape **8.00**  ·  Djibril Coulibaly **6.00**  ·  Seny Koumbassa **9.00**  ·  Alexis Vossah **6.00**  ·  Julien Vignolo **3.00**  ·  Mark McKenzie **12.00**  ·  Gauthier Hein **2.88**  ·  Elye Wahi **2.38**  ·  Santiago Hidalgo **3.20**  ·  Morgan Sanson **4.75**  ·  Issiaga Camara **4.33**  ·  Sofiane Diop **2.88**  ·  Ali Abdi **6.50**  ·  Youssouf Ndayishimiye **7.50**  ·  Antoine Mendy **10.00**  ·  Mathis Amougou **6.50**  ·  Alidu Seidu **10.00**  ·  Niklas Schmidt **6.50**  ·  Abu Francis **6.50**  ·  Isak Jansson **4.00**  ·  Casper Tengstedt **2.88**  ·  Nathan Ngoumou **3.50**  ·  Niko Sigur **7.50**  ·  Pereira Everton **7.50**  ·  Rafik Messali **8.00**  ·  Hamza Koutone **9.00**  ·  Ismail Diallo **9.00**  ·  Xavier Mandza **10.00**  ·  Aboulaye Camara **4.75**  ·  Djelan Morana **3.00**  ·  Aymen Amaaouch **6.00**  ·  Salis Abdul Samed **7.50**  ·  Axel Witsel **10.00**  ·  Mathis Saka **6.00**  ·  Niels Nkounkou **7.50**  ·  David Odogu **7.50**  ·  Zoumana Diallo **3.50**  ·  Sion Oppong **4.33**
 
 ## Estadísticas de equipo
 | | Nice (total) | Nice en casa | Toulouse (total) | Toulouse fuera |

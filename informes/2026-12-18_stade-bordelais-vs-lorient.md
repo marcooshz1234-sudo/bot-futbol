@@ -1,10 +1,10 @@
 # Stade Bordelais – Lorient
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Sainte-Germaine
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 12:21._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:30_
+_Actualizadas: 18/12 12:19_
 
 - **1X2:** 1 **19.00**  ·  X **8.00**  ·  2 **1.11**
 - **Doble oportunidad:** 1X **6.50**  ·  12 **1.08**  ·  X2 **1.02**
@@ -17,20 +17,19 @@ _Actualizadas: 18/12 05:30_
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **15.00**  ·  X **3.40**  ·  2 **1.40**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
-    - 4,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
 - **To Win Either Half:** 1 **7.00**  ·  2 **1.07**
 - **To Score In Both Halves By Teams:** 1 **13.00**  ·  2 **1.53**
 - **Win Both Halves:** 1 **101.00**  ·  2 **1.91**

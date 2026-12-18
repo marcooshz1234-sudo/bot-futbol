@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 06:19",
+ "generado": "2026-12-18 12:25",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -101,6 +101,67 @@
     "doble": null
    },
    "estilos": {
+    "tema": {
+     "picks": [
+      {
+       "partido_id": 1563345,
+       "fecha": "2026-12-18T21:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "West Brom",
+       "visitante": "Sheffield Utd",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "West Brom gana alguna de las dos partes",
+       "cuota": 1.67,
+       "frecuencia": 0.7,
+       "ventaja": 0.101,
+       "detalle": "West Brom 7/10 · Sheffield Utd 7/10",
+       "valor_mercado": 0.044,
+       "movimiento": 0.113,
+       "cuota_inicial": 1.5,
+       "arbitro": "Matt Donohue",
+       "arbitro_tarjetas": 4.3,
+       "posiciones": [
+        4,
+        8,
+        24
+       ],
+       "contexto": "mejor_igualado_arriba",
+       "prob_aprendida": 0.62
+      },
+      {
+       "partido_id": 1552268,
+       "fecha": "2026-12-18T20:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Telstar",
+       "visitante": "Willem II",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Willem II o empate",
+       "cuota": 2.0,
+       "frecuencia": 0.75,
+       "ventaja": 0.25,
+       "detalle": "Telstar 9/10 · Willem II 6/10",
+       "valor_mercado": -0.01,
+       "movimiento": -0.048,
+       "cuota_inicial": 2.1,
+       "posiciones": [
+        16,
+        18,
+        18
+       ],
+       "contexto": "peor_igualado_abajo",
+       "prob_aprendida": 0.52
+      }
+     ],
+     "cuota": 3.34,
+     "titulo": "👑 VIERNES DE FAVORITOS",
+     "tema": "favoritos"
+    },
     "atreve": {
      "picks": [
       {
@@ -158,33 +219,67 @@
        "prob_aprendida": 0.599
       },
       {
-       "partido_id": 1576566,
-       "fecha": "2026-12-18T21:15",
-       "competicion": "Segunda Liga",
-       "liga_id": 95,
-       "local": "Academica",
-       "visitante": "AVS",
+       "partido_id": 1563345,
+       "fecha": "2026-12-18T21:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "West Brom",
+       "visitante": "Sheffield Utd",
        "mercado": "Both Teams Score",
        "opcion": "Yes",
        "tipo": "goles",
-       "texto": "Ambos marcan en Academica–AVS",
-       "cuota": 1.73,
+       "texto": "Ambos marcan en West Brom–Sheffield Utd",
+       "cuota": 1.83,
        "frecuencia": 0.65,
-       "ventaja": 0.072,
-       "detalle": "Academica 6/10 · AVS 7/10",
-       "valor_mercado": 0.012,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.73,
-       "prob_aprendida": 0.592
+       "ventaja": 0.104,
+       "detalle": "West Brom 6/10 · Sheffield Utd 7/10",
+       "valor_mercado": 0.0,
+       "arbitro": "Matt Donohue",
+       "arbitro_tarjetas": 4.3,
+       "prob_xg": 0.566,
+       "xg_esperado": 2.85,
+       "posiciones": [
+        4,
+        8,
+        24
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.589
       }
      ],
-     "cuota": 6.07
+     "cuota": 6.42
     }
    },
    "combis_partido": []
   },
   "2026-12-19": {
    "picks": [
+    {
+     "partido_id": 1575258,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "RB Leipzig",
+     "visitante": "Borussia Dortmund",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "RB Leipzig hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+     "valor_mercado": 0.131,
+     "arbitro": "Robert Schroder",
+     "arbitro_tarjetas": null,
+     "posiciones": [
+      5,
+      1,
+      18
+     ],
+     "contexto": "peor_lejos_arriba",
+     "prob_aprendida": 0.652
+    },
     {
      "partido_id": 1576567,
      "fecha": "2026-12-19T15:00",
@@ -201,33 +296,9 @@
      "ventaja": 0.201,
      "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
      "valor_mercado": 0.037,
-     "prob_aprendida": 0.666
-    },
-    {
-     "partido_id": 1575258,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "Borussia Dortmund",
-     "mercado": "Home Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "RB Leipzig hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-     "valor_mercado": 0.03,
-     "arbitro": "Robert Schroder",
+     "arbitro": "Jose Rodrigues",
      "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      1,
-      18
-     ],
-     "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1575259,
@@ -278,6 +349,8 @@
      "temporada": "16/20",
      "movimiento": -0.132,
      "cuota_inicial": 1.44,
+     "arbitro": "Sam Allison",
+     "arbitro_tarjetas": 3.7,
      "posiciones": [
       23,
       3,
@@ -313,6 +386,32 @@
    ],
    "mejores_por_partido": [
     {
+     "partido_id": 1575258,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "RB Leipzig",
+     "visitante": "Borussia Dortmund",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "RB Leipzig hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+     "valor_mercado": 0.131,
+     "arbitro": "Robert Schroder",
+     "arbitro_tarjetas": null,
+     "posiciones": [
+      5,
+      1,
+      18
+     ],
+     "contexto": "peor_lejos_arriba",
+     "prob_aprendida": 0.652
+    },
+    {
      "partido_id": 1576567,
      "fecha": "2026-12-19T15:00",
      "competicion": "Segunda Liga",
@@ -328,33 +427,9 @@
      "ventaja": 0.201,
      "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
      "valor_mercado": 0.037,
-     "prob_aprendida": 0.666
-    },
-    {
-     "partido_id": 1575258,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "Borussia Dortmund",
-     "mercado": "Home Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "RB Leipzig hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-     "valor_mercado": 0.03,
-     "arbitro": "Robert Schroder",
+     "arbitro": "Jose Rodrigues",
      "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      1,
-      18
-     ],
-     "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1575259,
@@ -405,6 +480,8 @@
      "temporada": "16/20",
      "movimiento": -0.132,
      "cuota_inicial": 1.44,
+     "arbitro": "Sam Allison",
+     "arbitro_tarjetas": 3.7,
      "posiciones": [
       23,
       3,
@@ -444,6 +521,32 @@
     "loca": {
      "picks": [
       {
+       "partido_id": 1575258,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "RB Leipzig",
+       "visitante": "Borussia Dortmund",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "RB Leipzig hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.8,
+       "ventaja": 0.222,
+       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+       "valor_mercado": 0.131,
+       "arbitro": "Robert Schroder",
+       "arbitro_tarjetas": null,
+       "posiciones": [
+        5,
+        1,
+        18
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.652
+      },
+      {
        "partido_id": 1576567,
        "fecha": "2026-12-19T15:00",
        "competicion": "Segunda Liga",
@@ -459,33 +562,9 @@
        "ventaja": 0.201,
        "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
        "valor_mercado": 0.037,
-       "prob_aprendida": 0.666
-      },
-      {
-       "partido_id": 1575258,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "RB Leipzig",
-       "visitante": "Borussia Dortmund",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "RB Leipzig hace más de 4,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.8,
-       "ventaja": 0.222,
-       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-       "valor_mercado": 0.03,
-       "arbitro": "Robert Schroder",
+       "arbitro": "Jose Rodrigues",
        "arbitro_tarjetas": null,
-       "posiciones": [
-        5,
-        1,
-        18
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.652
+       "prob_aprendida": 0.666
       },
       {
        "partido_id": 1575259,
@@ -536,6 +615,8 @@
        "temporada": "16/20",
        "movimiento": -0.132,
        "cuota_inicial": 1.44,
+       "arbitro": "Sam Allison",
+       "arbitro_tarjetas": 3.7,
        "posiciones": [
         23,
         3,
@@ -577,6 +658,34 @@
     "tema": {
      "picks": [
       {
+       "partido_id": 1563339,
+       "fecha": "2026-12-19T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Middlesbrough",
+       "visitante": "Portsmouth",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Portsmouth hace más de 3,5 córners",
+       "cuota": 1.8,
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Middlesbrough (en contra) 6/10 · Portsmouth 9/10",
+       "valor_mercado": 0.011,
+       "movimiento": -0.058,
+       "cuota_inicial": 1.91,
+       "arbitro": "Farai Hallam",
+       "arbitro_tarjetas": 4.2,
+       "posiciones": [
+        1,
+        14,
+        24
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.564
+      },
+      {
        "partido_id": 1563336,
        "fecha": "2026-12-19T13:30",
        "competicion": "Championship",
@@ -591,7 +700,7 @@
        "frecuencia": 0.6,
        "ventaja": 0.183,
        "detalle": "Bristol City 7/10 · Cardiff 5/10",
-       "valor_mercado": -0.024,
+       "valor_mercado": -0.02,
        "movimiento": -0.084,
        "cuota_inicial": 2.62,
        "arbitro": "Bobby Madley",
@@ -602,34 +711,10 @@
         24
        ],
        "contexto": "mejor_igualado_abajo",
-       "prob_aprendida": 0.502
-      },
-      {
-       "partido_id": 1563343,
-       "fecha": "2026-12-19T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Swansea",
-       "visitante": "Preston",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Preston o empate",
-       "cuota": 2.38,
-       "frecuencia": 0.65,
-       "ventaja": 0.23,
-       "detalle": "Swansea 7/10 · Preston 6/10",
-       "valor_mercado": -0.012,
-       "posiciones": [
-        7,
-        24,
-        24
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.506
+       "prob_aprendida": 0.495
       }
      ],
-     "cuota": 5.71,
+     "cuota": 4.32,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -651,6 +736,8 @@
        "ventaja": 0.126,
        "detalle": "Burnley 7/10 · Stoke City 6/10",
        "valor_mercado": 0.172,
+       "arbitro": "Sam Allison",
+       "arbitro_tarjetas": 3.7,
        "posiciones": [
         23,
         3,
@@ -674,7 +761,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.224,
        "detalle": "Bristol City 8/10 · Cardiff 7/10",
-       "valor_mercado": 0.05,
+       "valor_mercado": 0.08,
        "movimiento": 0.0,
        "cuota_inicial": 1.9,
        "arbitro": "Bobby Madley",
@@ -702,7 +789,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.063,
        "detalle": "Birmingham 6/10 · West Ham 8/10",
-       "valor_mercado": 0.019,
+       "valor_mercado": 0.013,
        "movimiento": -0.06,
        "cuota_inicial": 1.67,
        "arbitro": "James Bell",
@@ -723,30 +810,32 @@
     "atreve": {
      "picks": [
       {
-       "partido_id": 1563337,
-       "fecha": "2026-12-19T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Burnley",
-       "visitante": "Stoke City",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
        "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Burnley–Stoke City",
-       "cuota": 1.98,
+       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.95,
        "frecuencia": 0.65,
-       "ventaja": 0.145,
-       "detalle": "Burnley 7/10 · Stoke City 6/10",
-       "valor_mercado": 0.082,
-       "movimiento": 0.015,
-       "cuota_inicial": 1.95,
+       "ventaja": 0.137,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.102,
+       "movimiento": -0.025,
+       "cuota_inicial": 2.0,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
        "posiciones": [
-        23,
-        3,
-        24
+        2,
+        6,
+        18
        ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.608
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.596
       },
       {
        "partido_id": 1563343,
@@ -763,7 +852,9 @@
        "frecuencia": 0.7,
        "ventaja": 0.2,
        "detalle": "Swansea 6/10 · Preston 8/10",
-       "valor_mercado": 0.026,
+       "valor_mercado": 0.047,
+       "arbitro": "Tim Robinson",
+       "arbitro_tarjetas": 5.2,
        "posiciones": [
         7,
         24,
@@ -799,10 +890,36 @@
        "prob_aprendida": 0.633
       }
      ],
-     "cuota": 7.25
+     "cuota": 7.14
     },
     "500": {
      "picks": [
+      {
+       "partido_id": 1575258,
+       "fecha": "2026-12-19T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "RB Leipzig",
+       "visitante": "Borussia Dortmund",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "RB Leipzig hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.8,
+       "ventaja": 0.222,
+       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
+       "valor_mercado": 0.131,
+       "arbitro": "Robert Schroder",
+       "arbitro_tarjetas": null,
+       "posiciones": [
+        5,
+        1,
+        18
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.652
+      },
       {
        "partido_id": 1563337,
        "fecha": "2026-12-19T16:00",
@@ -819,6 +936,8 @@
        "ventaja": 0.126,
        "detalle": "Burnley 7/10 · Stoke City 6/10",
        "valor_mercado": 0.172,
+       "arbitro": "Sam Allison",
+       "arbitro_tarjetas": 3.7,
        "posiciones": [
         23,
         3,
@@ -826,32 +945,6 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.618
-      },
-      {
-       "partido_id": 1575258,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "RB Leipzig",
-       "visitante": "Borussia Dortmund",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "RB Leipzig hace más de 4,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.8,
-       "ventaja": 0.222,
-       "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-       "valor_mercado": 0.03,
-       "arbitro": "Robert Schroder",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        5,
-        1,
-        18
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.652
       },
       {
        "partido_id": 1563336,
@@ -868,7 +961,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.224,
        "detalle": "Bristol City 8/10 · Cardiff 7/10",
-       "valor_mercado": 0.05,
+       "valor_mercado": 0.08,
        "movimiento": 0.0,
        "cuota_inicial": 1.9,
        "arbitro": "Bobby Madley",
@@ -880,6 +973,34 @@
        ],
        "contexto": "total_igualado_abajo",
        "prob_aprendida": 0.621
+      },
+      {
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.95,
+       "frecuencia": 0.65,
+       "ventaja": 0.137,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.102,
+       "movimiento": -0.025,
+       "cuota_inicial": 2.0,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
+       "posiciones": [
+        2,
+        6,
+        18
+       ],
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.596
       },
       {
        "partido_id": 1563343,
@@ -896,7 +1017,9 @@
        "frecuencia": 0.7,
        "ventaja": 0.2,
        "detalle": "Swansea 6/10 · Preston 8/10",
-       "valor_mercado": 0.026,
+       "valor_mercado": 0.047,
+       "arbitro": "Tim Robinson",
+       "arbitro_tarjetas": 5.2,
        "posiciones": [
         7,
         24,
@@ -904,32 +1027,6 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.623
-      },
-      {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10",
-       "tipo": "corners",
-       "texto": "Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
-       "valor_mercado": 0.125,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        2,
-        6,
-        18
-       ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.598
       },
       {
        "partido_id": 1575265,
@@ -972,7 +1069,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.063,
        "detalle": "Birmingham 6/10 · West Ham 8/10",
-       "valor_mercado": 0.019,
+       "valor_mercado": 0.013,
        "movimiento": -0.06,
        "cuota_inicial": 1.67,
        "arbitro": "James Bell",
@@ -1003,6 +1100,8 @@
        "valor_mercado": 0.0,
        "movimiento": 0.029,
        "cuota_inicial": 1.7,
+       "arbitro": "Craig Pawson",
+       "arbitro_tarjetas": 4.0,
        "prob_xg": 0.685,
        "xg_esperado": 3.56,
        "posiciones": [
@@ -1061,36 +1160,9 @@
        ],
        "contexto": "total_lejos_medio",
        "prob_aprendida": 0.573
-      },
-      {
-       "partido_id": 1557523,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Liverpool",
-       "visitante": "Tottenham",
-       "mercado": "Offsides Away Total",
-       "opcion": "Over 1.5",
-       "tipo": "fueras de juego",
-       "texto": "Tottenham hace más de 1,5 fueras de juego",
-       "cuota": 1.53,
-       "frecuencia": 0.7,
-       "ventaja": 0.046,
-       "detalle": "Liverpool (en contra) 8/10 · Tottenham 6/10",
-       "movimiento": -0.116,
-       "cuota_inicial": 1.73,
-       "arbitro": "Chris Kavanagh",
-       "arbitro_tarjetas": 4.7,
-       "posiciones": [
-        4,
-        12,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.508
       }
      ],
-     "cuota": 570.77
+     "cuota": 404.14
     }
    },
    "combis_partido": []
