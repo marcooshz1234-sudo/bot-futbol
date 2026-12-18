@@ -29281,9 +29281,72 @@
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
    }
+  ],
+  "1570078": [],
+  "1570501": [
+   {
+    "equipo": 536,
+    "jugador": "J. Carmona",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 536,
+    "jugador": "P. Fernandez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 536,
+    "jugador": "A. Gonzalez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 536,
+    "jugador": "M. Sierra",
+    "tipo": "Missing Fixture",
+    "motivo": "Shoulder Injury"
+   },
+   {
+    "equipo": 536,
+    "jugador": "A. Sangante",
+    "tipo": "Questionable",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 4665,
+    "jugador": "P. Garcia",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 4665,
+    "jugador": "M. Gueye",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 4665,
+    "jugador": "A. Mantilla",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 4665,
+    "jugador": "A. Martin",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 4665,
+    "jugador": "P. Ramon",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
   ]
  },
- "ultima": "2026-12-18T07:50:29.203108+01:00",
+ "ultima": "2026-12-18T08:26:54.848599+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
