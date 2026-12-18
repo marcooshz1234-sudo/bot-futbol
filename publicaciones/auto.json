@@ -39825,7 +39825,7 @@
     ],
     "cuotas": [
       3.0,
-      2.75,
+      2.88,
       4.0,
       1.91
     ],
@@ -39876,7 +39876,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-19T00:06"
   },
   {
     "id": "2026-12-19-loca-th-0100-picks",
@@ -39914,7 +39915,7 @@
       1.83,
       1.62,
       1.4,
-      1.53
+      1.5
     ],
     "solo_en": [
       "threads"
@@ -39925,7 +39926,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T00:06"
   },
   {
     "id": "2026-12-19-loca-th-0200-duelo",
