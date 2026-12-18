@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 12:50",
+ "actualizado": "2026-12-18 13:00",
  "redes": {
   "instagram": {
    "seguidores": 64,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4541,
-   "hoy": 2,
+   "seguidores": 4542,
+   "hoy": 3,
    "serie": [
     4481,
     4487,
@@ -24,7 +24,7 @@
     4532,
     4531,
     4539,
-    4541
+    4542
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5181,
- "total_hoy": 1,
+ "total": 5182,
+ "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "13:00",
+  "hora": "13:30",
   "dia": "2026-12-18",
-  "titulo": "La centenaria x51,39"
+  "titulo": "Vamos con la combi del viernes familia"
  },
  "ayer": {
   "aciertos": 1,
@@ -408,7 +408,7 @@
   },
   "2026-12-18": {
    "instagram": 64,
-   "threads": 4541,
+   "threads": 4542,
    "facebook": 1,
    "telegram": 575
   }
