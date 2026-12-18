@@ -87,28 +87,6 @@
  },
  "top": [
   {
-   "local": "Oberlauterbach",
-   "visitante": "Strasbourg",
-   "inicio": "2026-12-18T20:45",
-   "texto": "Más de 2,5 goles en la 2ª parte del Oberlauterbach–Strasbourg",
-   "cuota": 1.73,
-   "justa": 1.69,
-   "ev": 0.024,
-   "fuente": "las otras casas",
-   "edad_h": 3.1
-  },
-  {
-   "local": "Oberlauterbach",
-   "visitante": "Strasbourg",
-   "inicio": "2026-12-18T20:45",
-   "texto": "Strasbourg marca 5 o más",
-   "cuota": 1.8,
-   "justa": 1.77,
-   "ev": 0.018,
-   "fuente": "las otras casas",
-   "edad_h": 3.1
-  },
-  {
    "local": "Bayonne",
    "visitante": "Angers",
    "inicio": "2026-12-18T20:45",
@@ -117,7 +95,7 @@
    "justa": 2.0,
    "ev": 0.0,
    "fuente": "Pinnacle",
-   "edad_h": 3.1
+   "edad_h": 0.0
   },
   {
    "local": "Bayonne",
@@ -125,14 +103,25 @@
    "inicio": "2026-12-18T20:45",
    "texto": "Bayonne marca",
    "cuota": 1.67,
+   "justa": 1.69,
+   "ev": -0.01,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Oberlauterbach",
+   "visitante": "Strasbourg",
+   "inicio": "2026-12-18T20:45",
+   "texto": "Más de 2,5 goles en la 2ª parte del Oberlauterbach–Strasbourg",
+   "cuota": 1.67,
    "justa": 1.7,
-   "ev": -0.016,
+   "ev": -0.017,
    "fuente": "las otras casas",
-   "edad_h": 3.1
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-18T08:35",
+  "hora": "2026-12-18T08:55",
   "revisadas": 0,
   "mejor": null
  },

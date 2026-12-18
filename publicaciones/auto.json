@@ -39370,5 +39370,185 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1100-x100",
+    "fecha": "2026-12-18T11:00",
+    "texto": "💰🚀 LA CENTENARIA x75,55 💰🚀\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio marca en las dos partes\n✅ Gustav Isaksen marca\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Werder Bremen +2,5 córners\n✅ Niclas Fullkrug: 4+ tiros\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lecce o empate\n\n💰 CUOTA 75,55 aprox. · 10€ → 756€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1550241|To Score In Both Halves By Teams|Away",
+      "1550241|Anytime Goal Scorer|Gustav Isaksen",
+      "1575257|Away Corners Over/Under|Over 2.5",
+      "1575257|Away Player Shots|Niclas Fullkrug - 4",
+      "1550243|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      2.25,
+      2.5,
+      1.62,
+      2.5,
+      3.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 75.55,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1600-x500",
+    "fecha": "2026-12-18T16:00",
+    "texto": "🧨 COMBI x391 🧨\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ Lazio marca en las dos partes\n➡️ Gustav Isaksen marca\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ludovit Reis: 2+ tiros\n➡️ Werder Bremen marca 2+\n➡️ Niclas Fullkrug marca\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ +9 córners\n➡️ Petar Sucic marca\n\n💰 CUOTA 391 aprox. · 10€ → 3.914€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550241|To Score In Both Halves By Teams|Away",
+      "1550241|Anytime Goal Scorer|Gustav Isaksen",
+      "1575257|Away Player Shots|Ludovit Reis - 2",
+      "1575257|Total - Away|Over 1.5",
+      "1575257|Anytime Goal Scorer|Niclas Fullkrug",
+      "1550243|Corners Over Under|Over 9",
+      "1550243|Anytime Goal Scorer|Petar Sucic"
+    ],
+    "cuotas": [
+      2.25,
+      2.5,
+      2.0,
+      2.75,
+      2.75,
+      1.9,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 391.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1630-lista-corners",
+    "fecha": "2026-12-18T16:30",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio +4,5 córners @1,73\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Werder Bremen +2,5 córners @1,62\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lecce +2,5 córners @1,62\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1550241|Away Corners Over/Under|Over 4.5",
+      "1575257|Away Corners Over/Under|Over 2.5",
+      "1550243|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.62,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1700-reto",
+    "fecha": "2026-12-18T17:00",
+    "texto": "💶 RETO: DE 1€ A 451€ 💶\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ +11,5 córners\n➡️ Lazio marca en las dos partes\n➡️ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ludovit Reis: 2+ tiros\n➡️ Werder Bremen gana una parte\n➡️ Werder Bremen marca 2+\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ Lecce o empate\n\n💰 CUOTA 451 aprox. · 1€ → 451€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550241|Corners Over Under|Over 11.5",
+      "1550241|To Score In Both Halves By Teams|Away",
+      "1550241|Win Both Halves|Away",
+      "1575257|Away Player Shots|Ludovit Reis - 2",
+      "1575257|To Win Either Half|Away",
+      "1575257|Total - Away|Over 1.5",
+      "1550243|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      2.0,
+      2.25,
+      6.0,
+      2.0,
+      3.25,
+      2.75,
+      3.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 451.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-18-loca-th-1730-x100",
+    "fecha": "2026-12-18T17:30",
+    "texto": "🧨 COMBI POR 128 🧨\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n✅ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n✅ Werder Bremen o empate\n✅ Niclas Fullkrug marca\n\n🇮🇹 LECCE – INTER · 20:45\n✅ Lautaro Martinez: 4+ tiros\n✅ +9,5 córners\n\n💰 CUOTA 128 aprox. · 10€ → 1.284€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550241|Win Both Halves|Away",
+      "1575257|Double Chance|Draw/Away",
+      "1575257|Anytime Goal Scorer|Niclas Fullkrug",
+      "1550243|Away Player Shots|Lautaro Martinez - 4",
+      "1550243|Corners Over Under|Over 9.5"
+    ],
+    "cuotas": [
+      6.0,
+      3.25,
+      2.75,
+      1.67,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 128.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-18-loca-th-1800-x50",
+    "fecha": "2026-12-18T18:00",
+    "texto": "🤑💸 LA DE x32,62 🤑💸\n\n🇮🇹 FROSINONE – LAZIO · 18:30\n➡️ Lazio marca 2+\n➡️ Lazio gana las dos partes\n\n🇩🇪 BAYERN MÜNCHEN – WERDER BREMEN · 20:30\n➡️ Ambos marcan\n➡️ +1,5 goles en la 2ª parte\n\n🇮🇹 LECCE – INTER · 20:45\n➡️ Lautaro Martinez: 4+ tiros\n➡️ Lecce +2,5 córners\n\n💰 CUOTA 32,62 aprox. · 10€ → 326€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550241|Total - Away|Over 1.5",
+      "1550241|Win Both Halves|Away",
+      "1575257|Both Teams Score|Yes",
+      "1575257|Goals Over/Under - Second Half|Over 1.5",
+      "1550243|Away Player Shots|Lautaro Martinez - 4",
+      "1550243|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.53,
+      6.0,
+      1.5,
+      1.5,
+      1.67,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 32.62,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
