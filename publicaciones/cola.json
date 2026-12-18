@@ -11829,5 +11829,16 @@
     "cuota_total": 4.26,
     "cuota_calculada": true,
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-18-verde-auto-2026-12-18-pick-tip-2",
+    "fecha": "2026-12-18T21:16",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Corvinul Hunedoara o empate\n\n📈 Cuota @1,54",
+    "foto": "publicaciones/media/2026-12-18-verde-auto-2026-12-18-pick-tip-2.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-18-pick-tip-2"
   }
 ]

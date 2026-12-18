@@ -5881,12 +5881,12 @@
     "dia": "2026-12-18",
     "total": 21,
     "cuentas": {
-      "verde": 1,
+      "verde": 2,
       "rojo": 5,
       "pendiente": 13,
-      "sin_datos": 2,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 15
+      "sin_resolver": 14
     },
     "combis": [
       {
@@ -6000,7 +6000,7 @@
       {
         "id": "2026-12-18-pick-tip-2",
         "titulo": "Corvinul Hunedoara o empate",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.54
       },
       {
@@ -6017,10 +6017,10 @@
       }
     ],
     "picks": {
-      "verde": 9,
+      "verde": 10,
       "rojo": 4,
       "total": 32
     },
-    "texto": "📊 BALANCE DEL VIERNES: 1 DE 6 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n⏳ 🎰 LA CENTENARIA x50,58 🎰 · 50,58 · pendiente\n❌ 🎰 LA DE x29,20 🎰 · 29,20\n❌ Pick para el viernes de Serie A ⚽ · 1,55\n❌ 💰🚀 COMBI x355 💰🚀\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n⏳ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55 · pendiente\n⏳ 🧨 LA CENTENARIA x83,66 🧨 · 83,66 · pendiente\n⏳ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39 · pendiente\n❌ Vamos con la combi del viernes familia 🔥\n⏳ Pick de Serie A 🇮🇹🟨 · 1,66 · pendiente\n⏳ 🧨 COMBI x391 🧨 · pendiente\n✅ Pick de Copa de Francia 🇫🇷 · 1,57\n⏳ 🧨 COMBI POR 128 🧨 · pendiente\n❔ Hoy hay partidazo: Frosinone 🆚 Lazio 🇮🇹⭐ · faltan datos\n⏳ 🤑💸 LA DE x32,62 🤑💸 · 32,62 · pendiente\n❔ Corvinul Hunedoara o empate · 1,54 · faltan datos\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🤑 LA CENTENARIA x52,05 🤑 · 52,05 · pendiente\n\n✅ 1 acertadas · ❌ 5 falladas · ⏳ 15 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 2 DE 7 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n⏳ 🎰 LA CENTENARIA x50,58 🎰 · 50,58 · pendiente\n❌ 🎰 LA DE x29,20 🎰 · 29,20\n❌ Pick para el viernes de Serie A ⚽ · 1,55\n❌ 💰🚀 COMBI x355 💰🚀\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n⏳ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55 · pendiente\n⏳ 🧨 LA CENTENARIA x83,66 🧨 · 83,66 · pendiente\n⏳ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39 · pendiente\n❌ Vamos con la combi del viernes familia 🔥\n⏳ Pick de Serie A 🇮🇹🟨 · 1,66 · pendiente\n⏳ 🧨 COMBI x391 🧨 · pendiente\n✅ Pick de Copa de Francia 🇫🇷 · 1,57\n⏳ 🧨 COMBI POR 128 🧨 · pendiente\n❔ Hoy hay partidazo: Frosinone 🆚 Lazio 🇮🇹⭐ · faltan datos\n⏳ 🤑💸 LA DE x32,62 🤑💸 · 32,62 · pendiente\n✅ Corvinul Hunedoara o empate · 1,54\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🤑 LA CENTENARIA x52,05 🤑 · 52,05 · pendiente\n\n✅ 2 acertadas · ❌ 5 falladas · ⏳ 14 sin resolver"
   }
 }
