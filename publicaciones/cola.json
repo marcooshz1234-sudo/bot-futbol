@@ -11746,5 +11746,19 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
+  },
+  {
+    "id": "2026-12-18-verde-auto-2026-12-18-pick-claude-niza-ambos",
+    "fecha": "2026-12-18T19:46",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ambos marcan\n\n📈 Cuota @1,57\n\nA cobrar señores 🤑",
+    "foto": "publicaciones/media/2026-12-18-verde-auto-2026-12-18-pick-claude-niza-ambos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-18-pick-claude-niza-ambos",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
