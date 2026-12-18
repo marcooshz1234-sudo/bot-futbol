@@ -11724,5 +11724,24 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-19-pick-tip-1",
+    "fecha": "2026-12-18T18:40",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🍀 Gana el 1. FC Köln @1,66\n\n⚽ FSV Mainz 05 – 1. FC Köln · mañana 15:30",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1575265|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.66
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
   }
 ]

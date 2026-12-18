@@ -11805,5 +11805,25 @@
    "cuota_bet365": 1.36,
    "prob_cuota": 0.538
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102647",
+  "dia": "2026-12-19",
+  "local": "FSV Mainz 05",
+  "visitante": "1. FC Köln",
+  "partido_id": 1575265,
+  "texto": "Gana el 1. FC Köln",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Bundesliga",
+   "cuota_bet365": 3.6,
+   "prob_cuota": 0.602
+  }
  }
 ]

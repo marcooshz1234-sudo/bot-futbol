@@ -3824,10 +3824,150 @@
    }
   },
   "1565335": {
-   "hora": "2026-12-18T18:27:04.636324+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-18T18:37:39.298377+01:00",
+   "xi": [
+    "Árpád Tordai",
+    "Renato Pantalon",
+    "Cristian Ignat",
+    "Simão Rocha",
+    "Christopher Braun",
+    "Ervin Omić",
+    "Ovidiu Perianu",
+    "Alin Fică",
+    "Mário Camora",
+    "Andrei Cordea",
+    "Andres Șfaiț",
+    "Adrian Frânculescu",
+    "Flavius Iacob",
+    "Mihajlo Ivančević",
+    "Antoniu Manolache",
+    "Alexandru Neacșa",
+    "Andrej Fábry",
+    "Ion Cărăruș",
+    "Roger Ferreira",
+    "Nicolae Pîrvulescu",
+    "Emmanuel Yeboah",
+    "Ángel Gillard"
+   ],
+   "banquillo": [
+    "Rareș Gal",
+    "Viktor Kun",
+    "Leonard Saca",
+    "Iva Gelashvili",
+    "Francisco Barrios",
+    "Amin Ziblim",
+    "Cristian David",
+    "Adi Nalić",
+    "Adrian Păun",
+    "Lorenzo Biliboc",
+    "Jelani Dumas",
+    "Billel Omrani",
+    "Codruț Sandu",
+    "Florin Ilie",
+    "Mo Abualnadi",
+    "Muhammed Hayatu",
+    "Gideon Goodlad",
+    "Denis Hrezdac",
+    "Dragoș Albu",
+    "Ronaldo Deaconu",
+    "Sérgio Ribeiro",
+    "Emmanuel Okoro",
+    "Renato Espinosa"
+   ],
+   "equipos": {
+    "2246": [
+     {
+      "n": "Árpád Tordai",
+      "pos": "G"
+     },
+     {
+      "n": "Renato Pantalon",
+      "pos": "D"
+     },
+     {
+      "n": "Cristian Ignat",
+      "pos": "D"
+     },
+     {
+      "n": "Simão Rocha",
+      "pos": "D"
+     },
+     {
+      "n": "Christopher Braun",
+      "pos": "M"
+     },
+     {
+      "n": "Ervin Omić",
+      "pos": "M"
+     },
+     {
+      "n": "Ovidiu Perianu",
+      "pos": "M"
+     },
+     {
+      "n": "Alin Fică",
+      "pos": "M"
+     },
+     {
+      "n": "Mário Camora",
+      "pos": "M"
+     },
+     {
+      "n": "Andrei Cordea",
+      "pos": "F"
+     },
+     {
+      "n": "Andres Șfaiț",
+      "pos": "F"
+     }
+    ],
+    "20034": [
+     {
+      "n": "Adrian Frânculescu",
+      "pos": "G"
+     },
+     {
+      "n": "Flavius Iacob",
+      "pos": "D"
+     },
+     {
+      "n": "Mihajlo Ivančević",
+      "pos": "D"
+     },
+     {
+      "n": "Antoniu Manolache",
+      "pos": "D"
+     },
+     {
+      "n": "Alexandru Neacșa",
+      "pos": "D"
+     },
+     {
+      "n": "Andrej Fábry",
+      "pos": "M"
+     },
+     {
+      "n": "Ion Cărăruș",
+      "pos": "M"
+     },
+     {
+      "n": "Roger Ferreira",
+      "pos": "M"
+     },
+     {
+      "n": "Nicolae Pîrvulescu",
+      "pos": "M"
+     },
+     {
+      "n": "Emmanuel Yeboah",
+      "pos": "F"
+     },
+     {
+      "n": "Ángel Gillard",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
