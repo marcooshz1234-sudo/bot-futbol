@@ -11792,5 +11792,40 @@
       "threads": "17877716274644357",
       "threads_enlace": "18082666115436352"
     }
+  },
+  {
+    "id": "2026-12-18-estrella-1575257",
+    "fecha": "2026-12-18T20:06",
+    "texto": "Hoy hay partidazo: Bayern München 🆚 Werder Bremen 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (20:30) 🔥\n\n🍀 Dayot Upamecano comete 1+ faltas\n🍀 Ludovit Reis: 1+ tiros\n🍀 Niclas Fullkrug: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,26 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575257|Player Fouls Committed|Dayot Upamecano - 1",
+      "1575257|Away Player Shots|Ludovit Reis - 1",
+      "1575257|Away Player Shots|Niclas Fullkrug - 3",
+      "1575257|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.25,
+      1.67,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Bayern München",
+      "visitante": "Werder Bremen",
+      "id_l": 157,
+      "id_v": 162,
+      "logo_l": "https://media.api-sports.io/football/teams/157.png",
+      "logo_v": "https://media.api-sports.io/football/teams/162.png",
+      "fecha": "2026-12-18T20:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.26,
+    "cuota_calculada": true,
+    "alineacion_ok": true
   }
 ]
