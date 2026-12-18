@@ -29113,9 +29113,177 @@
    }
   ],
   "1576566": [],
-  "1565340": []
+  "1565340": [],
+  "1557519": [
+   {
+    "equipo": 55,
+    "jugador": "N. Collins",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "R. Henry",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "A. Hickey",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "J. Schuster",
+    "tipo": "Missing Fixture",
+    "motivo": "Knock"
+   },
+   {
+    "equipo": 55,
+    "jugador": "C. Wilson",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "K. Furo",
+    "tipo": "Questionable",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 55,
+    "jugador": "Y. Yarmolyuk",
+    "tipo": "Questionable",
+    "motivo": "Concussion"
+   },
+   {
+    "equipo": 34,
+    "jugador": "E. Jaouen",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "V. Livramento",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   }
+  ],
+  "1563336": [
+   {
+    "equipo": 43,
+    "jugador": "C. Chambers",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee"
+   },
+   {
+    "equipo": 56,
+    "jugador": "L. Tolaj",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563340": [
+   {
+    "equipo": 58,
+    "jugador": "M. Luongo",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee"
+   },
+   {
+    "equipo": 1335,
+    "jugador": "H. Knibbs",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 1335,
+    "jugador": "C. Sichenje",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee"
+   }
+  ],
+  "1563335": [
+   {
+    "equipo": 48,
+    "jugador": "K. Lamadrid",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee"
+   },
+   {
+    "equipo": 54,
+    "jugador": "E. Laird",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 54,
+    "jugador": "M. Leonard",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Problems"
+   }
+  ],
+  "1563344": [
+   {
+    "equipo": 38,
+    "jugador": "K. Diatta",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 38,
+    "jugador": "N. Chikovani",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 68,
+    "jugador": "B. Davies",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 68,
+    "jugador": "S. Dalby",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 68,
+    "jugador": "K. Dong",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563343": [
+   {
+    "equipo": 59,
+    "jugador": "A. McCann",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "Pol Valentín",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 76,
+    "jugador": "B. Manuel",
+    "tipo": "Missing Fixture",
+    "motivo": "Rest"
+   },
+   {
+    "equipo": 76,
+    "jugador": "Gonçalo Franco",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ]
  },
- "ultima": "2026-12-18T07:17:38.432260+01:00",
+ "ultima": "2026-12-18T07:50:29.203108+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
