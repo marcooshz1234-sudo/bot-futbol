@@ -30315,27 +30315,21 @@
    },
    {
     "equipo": 548,
-    "jugador": "A. Odriozola",
+    "jugador": "J. Ochieng",
     "tipo": "Missing Fixture",
-    "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 548,
-    "jugador": "G. Guedes",
-    "tipo": "Questionable",
     "motivo": "Ankle Injury"
    },
    {
     "equipo": 548,
-    "jugador": "C. Soler",
+    "jugador": "A. Odriozola",
     "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury"
+    "motivo": "Knee Injury - ACL"
    }
   ],
   "1653661": [],
   "1575573": []
  },
- "ultima": "2026-12-18T20:37:50.435848+01:00",
+ "ultima": "2026-12-18T21:12:17.869213+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
