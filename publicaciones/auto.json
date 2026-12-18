@@ -38193,7 +38193,7 @@
       1.8,
       1.73,
       1.5,
-      1.5,
+      1.44,
       9.0
     ],
     "solo_en": [
@@ -38205,7 +38205,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T13:34"
   },
   {
     "id": "2026-12-18-loca-th-1530-lista-corners",
