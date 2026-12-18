@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 20:56",
+ "actualizado": "2026-12-18 21:07",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4558,
-   "hoy": 19,
+   "seguidores": 4559,
+   "hoy": 20,
    "serie": [
     4481,
     4487,
@@ -24,7 +24,7 @@
     4532,
     4531,
     4539,
-    4558
+    4559
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": -2,
+   "seguidores": 575,
+   "hoy": -1,
    "serie": [
     570,
     570,
@@ -50,17 +50,17 @@
     573,
     577,
     576,
-    574
+    575
    ]
   }
  },
- "total": 5198,
- "total_hoy": 18,
+ "total": 5200,
+ "total_hoy": 20,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "21:00",
+  "hora": "21:30",
   "dia": "2026-12-18",
-  "titulo": "La centenaria x52,05"
+  "titulo": "Gana y ambos marcan"
  },
  "ayer": {
   "aciertos": 1,
@@ -408,9 +408,9 @@
   },
   "2026-12-18": {
    "instagram": 65,
-   "threads": 4558,
+   "threads": 4559,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 575
   }
  },
  "tipos_instagram": {
