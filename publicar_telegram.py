@@ -343,6 +343,17 @@ def con_porque(p, texto):
     return texto.rstrip() + "\n\n🧠 Por qué:\n" + "\n".join(f"👨‍💻 {f}" for f in frases)
 
 
+def descancelar(p, control):
+    """18/12: la escalera del Bayern se canceló a las 10:55, volvió a la cola y Marcos la aprobó a las 11:00, pero se
+    quedó con «caducada: cancelado» y el bot la saltaba (ni esperaba al once). Si ya no está en control.cancelados y no
+    salió, se le quita la marca para que vuelva a pasar por todo lo de siempre."""
+    if p.get("caducada") == "cancelado" and p["id"] not in control.get("cancelados", []) \
+            and not (p.get("enviado") or p.get("mensaje_id")):
+        p.pop("caducada")
+        return True
+    return False
+
+
 def estado_guardado(reg):
     """11/12: «fuera de las 5 grandes» no se queda pegado al id. El 09/12 se bloqueó bien un Almería–Albacete en el
     hueco 2026-12-11-pick-seguro; luego el bot metió ahí otro pick (Auxerre, Ligue 1) y heredó el bloqueo. Como esa
@@ -411,6 +422,8 @@ def main(objetivo=None):
     for p in sorted(cola + [p for p in auto if p['id'] not in ids_cola], key=lambda x: x["fecha"]):
         if objetivo and (p['id'], 'telegram') != objetivo:
             continue
+        if descancelar(p, control):
+            cambios += 1
         if p.get("enviado") or p.get("mensaje_id") or p.get("caducada") or p.get("solo_redes") or p.get("borrar"):
             continue
         if p.get("solo_en") and "telegram" not in p["solo_en"]:   # 12/11: la combi de solo Threads salió en Telegram
