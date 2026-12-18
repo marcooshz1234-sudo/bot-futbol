@@ -5879,14 +5879,14 @@
   },
   "2026-12-18": {
     "dia": "2026-12-18",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5894,13 +5894,19 @@
         "titulo": "🤑 COMBI POR 57,22 🤑",
         "estado": "pendiente",
         "cuota": 57.22
+      },
+      {
+        "id": "2026-12-18-loca-th-0400-x50",
+        "titulo": "💰🚀 COMBI x31,26 💰🚀",
+        "estado": "pendiente",
+        "cuota": 31.26
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 6
+      "total": 10
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
