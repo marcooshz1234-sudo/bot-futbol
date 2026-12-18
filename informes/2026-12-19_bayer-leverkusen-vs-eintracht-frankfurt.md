@@ -1,7 +1,7 @@
 # Bayer Leverkusen – Eintracht Frankfurt
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 05:31_

@@ -475,9 +475,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
+   "lluvia_mm": 0.0,
    "viento_kmh": 13.7,
-   "temperatura": 7.9
+   "temperatura": 7.6
   }
  },
  "1550237": {
@@ -1300,7 +1300,11 @@
    "puesto": 8,
    "de": 18
   },
-  "tiempo": null
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 1.6,
+   "temperatura": 3.7
+  }
  },
  "1653664": {
   "local": {
@@ -1319,7 +1323,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.9,
+   "viento_kmh": 7.6,
    "temperatura": 6.8
   }
  },
@@ -1552,9 +1556,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 20.2,
-   "temperatura": 9.3
+   "lluvia_mm": 2.0,
+   "viento_kmh": 19.8,
+   "temperatura": 9.7
   },
   "cuotas": {
    "Away": [

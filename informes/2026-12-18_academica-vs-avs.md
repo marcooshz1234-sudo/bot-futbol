@@ -1,7 +1,7 @@
 # Academica – AVS
 **Segunda Liga** · Regular Season - 15 · 18/12/2026 21:15 (hora España) · Estadio EFAPEL Cidade de Coimbra
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 05:33._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 06:15._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 05:30_
