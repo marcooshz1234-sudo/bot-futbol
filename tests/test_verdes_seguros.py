@@ -32,7 +32,10 @@ class VerdesSeguros(unittest.TestCase):
             (d / "docs").mkdir()
             (d / "publicaciones" / "media").mkdir(parents=True)
             (d / "docs" / "datos.json").write_text(json.dumps({"publicados_hoy": publicados}))
-            (d / "publicaciones" / "cola.json").write_text(json.dumps(cola or []))
+            # 18/12: verdes_auto solo celebra posts que salieron; aquí los originales cuentan como publicados
+            cola = [dict(x, mensaje_id=x.get("mensaje_id", 1)) if not (x.get("caducada") or x.get("verde_de")) else x
+                    for x in (cola or [])]
+            (d / "publicaciones" / "cola.json").write_text(json.dumps(cola))
             with mock.patch.multiple(V, RAIZ=d, COLA=d / "publicaciones" / "cola.json", ESTADO=d / "verdes.json",
                                      ESPERA=d / "espera.json", MEDIA=d / "publicaciones" / "media", DATOS=d), \
                     mock.patch.dict(sys.modules, {"playwright.sync_api": None}):

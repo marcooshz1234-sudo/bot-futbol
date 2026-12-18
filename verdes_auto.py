@@ -71,7 +71,9 @@ def main():
         # 13/12 (Marcos: «a cobrar señores… y no la habíamos subido»): la doble de gol en la 1.ª parte caducó sin salir
         # y su verde salió igual. Sin publicar (ni Telegram ni redes), no hay verde.
         o_ = originales.get(p["id"])
-        if o_ is not None and o_.get("caducada") and not _ya_salio(o_):
+        # 18/12: la copia del Corvinul (pick-tip-2) nunca salió (ni caducada ni enviada) y su verde salió «por la cara»:
+        # da igual por qué no salió; si no salió, no hay verde
+        if o_ is not None and not _ya_salio(o_):
             continue
         if p.get("picks") and p["id"] not in hechos and clave(p) in celebrados and p.get("estado") == "verde":
             print("Verde repetido (misma selección ya celebrada):", p["id"])
@@ -321,8 +323,9 @@ NOMBRES = [("pick-seguro-2", "Segundo pick"), ("pick-seguro-3", "Otro pick"), ("
 def _ya_salio(p):
     env = leer(RAIZ / "publicaciones" / "enviados.json", {}) or {}
     e = env.get(p["id"]) or {}
+    redes_ = leer(RAIZ / "publicaciones" / "enviados_redes.json", {}) or {}   # 18/12: las locas de Threads se apuntan ahí
     return bool(p.get("enviado") or p.get("mensaje_id") or e.get("enviado") or e.get("mensaje_id")
-                or any((p.get("redes") or {}).values()))
+                or any((p.get("redes") or {}).values()) or p["id"] in redes_)
 
 
 COMPARTIR = DATOS / "compartir.json"
