@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-17",
  "vistos": {
-  "repe-2026-12-15-1654365|To Score In Both Halves By Teams|Away": "2026-12-15T08:03",
-  "repe-2026-12-15-1647903|To Score In Both Halves By Teams|Home": "2026-12-15T08:03",
-  "bucle-avisos-2026121508": "2026-12-15T08:03",
   "repe-2026-12-15-1654361|To Win Either Half|Away": "2026-12-15T08:55",
   "repe-2026-12-15-1654364|Corners 1x2|Away": "2026-12-15T08:55",
   "repe-2026-12-15-1654362|Away Corners Over/Under|Over 5.5": "2026-12-15T08:55",
@@ -272,52 +269,214 @@
   "bucle-combis_semana-2026121807": "2026-12-18T07:03",
   "estrella-2026-12-19-ganadores-resto-ANusa": "2026-12-18T07:15",
   "estrella-2026-12-19-estrella-1575258-ANusa": "2026-12-18T07:15",
-  "regla-estrella-2026-12-19-estrella-1575258": "2026-12-18T07:15"
+  "regla-estrella-2026-12-19-estrella-1575258": "2026-12-18T07:15",
+  "repe-2026-12-18-1575257|Anytime Goal Scorer|Niclas Fullkrug": "2026-12-18T08:04",
+  "repe-2026-12-18-1550243|Anytime Goal Scorer|Petar Sucic": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|Total - Away|Over 1.5": "2026-12-18T08:04",
+  "repe-2026-12-18-1550241|Home Player Shots|Fares Ghedjemis - 4": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|To Win Either Half|Away": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|Double Chance|Draw/Away": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|Away Player Shots|Ludovit Reis - 2": "2026-12-18T08:04",
+  "repe-2026-12-18-1550241|To Score In Both Halves By Teams|Away": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 4": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|Goals Over/Under - Second Half|Over 1.5": "2026-12-18T08:04",
+  "repe-2026-12-18-1550243|Double Chance|Home/Draw": "2026-12-18T08:04",
+  "repe-2026-12-18-1550241|Away Corners Over/Under|Over 4.5": "2026-12-18T08:04",
+  "repe-2026-12-18-1575257|Away Corners Over/Under|Over 2.5": "2026-12-18T08:04",
+  "repe-2026-12-18-1550241|Win Both Halves|Away": "2026-12-18T08:04",
+  "repe-2026-12-18-1550243|Match Winner|Home": "2026-12-18T08:04",
+  "bucle-avisos-2026121808": "2026-12-18T08:04",
+  "bucle-combis_semana-2026121808": "2026-12-18T08:04"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100)"
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
   },
   {
-   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50)"
+   "clave": "repe-2026-12-18-1550241|Anytime Goal Scorer|Gustav Isaksen",
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1300-x100, loca-th-0900-x100, loca-th-1000-x500)"
   },
   {
    "clave": "repe-2026-12-18-1550241|Total - Away|Over 1.5",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-0930-x50)"
   },
   {
-   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, estrella-1575257)"
+   "clave": "repe-2026-12-18-1575257|Anytime Goal Scorer|Niclas Fullkrug",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-1300-x100, loca-th-0900-x100, loca-th-1130-reto)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Away Player Shots|Lautaro Martinez - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x50, loca-th-0900-x100, loca-th-0930-x50)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Anytime Goal Scorer|Petar Sucic",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-1130-reto)"
   },
   {
    "clave": "repe-2026-12-18-1550241|To Win Either Half|Away",
    "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-0400-x50)"
   },
   {
+   "clave": "repe-2026-12-18-1575257|Total - Away|Over 1.5",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x50, loca-th-0030-x100, loca-th-1000-x500, loca-th-1400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|Home Player Shots|Fares Ghedjemis - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|To Win Either Half|Away",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-1000-x500, loca-th-1200-x100, loca-th-1400-x500)"
+  },
+  {
    "clave": "repe-2026-12-18-1550243|Home Corners Over/Under|Over 2.5",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1300-x100, combi-tres)"
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-1300-x100, combi-tres, loca-th-1030-lista-corners, loca-th-1200-x100)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Double Chance|Draw/Away",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0400-x50, loca-th-1130-reto, loca-th-1430-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Ludovit Reis - 2",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0400-x50, loca-th-1000-x500, loca-th-1130-reto, loca-th-1430-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|To Score In Both Halves By Teams|Away",
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0400-x50, loca-th-1300-x100, loca-th-0900-x100, loca-th-1000-x500, loca-th-1130-reto)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 4",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-1300-x100, loca-th-0900-x100, loca-th-1200-x100, loca-th-1400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (estrella-1575257, loca-th-0930-x50, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Double Chance|Home/Draw",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1000-x500, loca-th-1130-reto)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|Away Corners Over/Under|Over 4.5",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1030-lista-corners, loca-th-1230-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-18-1575257|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1030-lista-corners, loca-th-1230-lista-corners, loca-th-1530-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550241|Win Both Halves|Away",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1200-x100, loca-th-1400-x500, loca-th-1430-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-18-1550243|Match Winner|Home",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1400-x500, loca-th-1430-x1000, loca-th-1500-x50)"
   },
   {
    "clave": "regla-estrella-2026-12-19-estrella-1575258",
    "t": "📏 Regla (estrella): Double Chance|Home/Draw: a ese equipo le falta su estrella · «Hoy hay partidazo: RB Leipzig 🆚 Borussia Dortmund » (17:55)"
   },
   {
-   "clave": "bucle-avisos-2026121807",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-avisos-2026121808",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026121807",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026121808",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-15",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-18T07:57",
+ "revisado": "2026-12-18T08:04",
  "historial": [
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-1300-x100, loca-th-0900-x100, loca-th-1130-reto)",
+   "k": "repe-2026-12-18-1575257|Anytime Goal Scorer|Niclas Fullkrug"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-1130-reto)",
+   "k": "repe-2026-12-18-1550243|Anytime Goal Scorer|Petar Sucic"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x50, loca-th-0030-x100, loca-th-1000-x500, loca-th-1400-x500)",
+   "k": "repe-2026-12-18-1575257|Total - Away|Over 1.5"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-1500-x50)",
+   "k": "repe-2026-12-18-1550241|Home Player Shots|Fares Ghedjemis - 4"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-1000-x500, loca-th-1200-x100, loca-th-1400-x500)",
+   "k": "repe-2026-12-18-1575257|To Win Either Half|Away"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0400-x50, loca-th-1130-reto, loca-th-1430-x1000)",
+   "k": "repe-2026-12-18-1575257|Double Chance|Draw/Away"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-0400-x50, loca-th-1000-x500, loca-th-1130-reto, loca-th-1430-x1000)",
+   "k": "repe-2026-12-18-1575257|Away Player Shots|Ludovit Reis - 2"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 5 posts (loca-th-0400-x50, loca-th-1300-x100, loca-th-0900-x100, loca-th-1000-x500, loca-th-1130-reto)",
+   "k": "repe-2026-12-18-1550241|To Score In Both Halves By Teams|Away"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 4 posts (loca-th-1300-x100, loca-th-0900-x100, loca-th-1200-x100, loca-th-1400-x500)",
+   "k": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 4"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (estrella-1575257, loca-th-0930-x50, loca-th-1500-x50)",
+   "k": "repe-2026-12-18-1575257|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1000-x500, loca-th-1130-reto)",
+   "k": "repe-2026-12-18-1550243|Double Chance|Home/Draw"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1030-lista-corners, loca-th-1230-lista-corners)",
+   "k": "repe-2026-12-18-1550241|Away Corners Over/Under|Over 4.5"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1030-lista-corners, loca-th-1230-lista-corners, loca-th-1530-lista-corners)",
+   "k": "repe-2026-12-18-1575257|Away Corners Over/Under|Over 2.5"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1200-x100, loca-th-1400-x500, loca-th-1430-x1000)",
+   "k": "repe-2026-12-18-1550241|Win Both Halves|Away"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-1400-x500, loca-th-1430-x1000, loca-th-1500-x50)",
+   "k": "repe-2026-12-18-1550243|Match Winner|Home"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121808"
+  },
+  {
+   "hora": "2026-12-18T08:04",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026121808"
+  },
   {
    "hora": "2026-12-18T07:15",
    "t": "⭐ RB Leipzig–Borussia Dortmund: «El RB Leipzig descarta la venta de Antonio Nusa en enero» (السعودية نيوز). «🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽» (12:00) va a favor de ese equipo: te propongo quitarlo",
@@ -532,91 +691,6 @@
    "hora": "2026-12-17T22:01",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 10 veces en la última hora",
    "k": "bucle-combis_semana-2026121722"
-  },
-  {
-   "hora": "2026-12-17T22:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121722"
-  },
-  {
-   "hora": "2026-12-17T21:10",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121721"
-  },
-  {
-   "hora": "2026-12-17T21:10",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026121721"
-  },
-  {
-   "hora": "2026-12-17T20:28",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (pick-seguro-2, pick-seguro, estrella-1575257)",
-   "k": "repe-2026-12-18-1575257|Player Fouls Committed|Dayot Upamecano - 1"
-  },
-  {
-   "hora": "2026-12-17T20:28",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 3 veces en la última hora",
-   "k": "bucle-combis_semana-2026121720"
-  },
-  {
-   "hora": "2026-12-17T20:08",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (estrella-1575257, loca-th-noche-2100-x100, loca-th-noche-2130-x50)",
-   "k": "repe-2026-12-18-1575257|Away Player Shots|Niclas Fullkrug - 3"
-  },
-  {
-   "hora": "2026-12-17T20:08",
-   "t": "🔁 18/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)",
-   "k": "repe-2026-12-18-1550241|Total - Away|Over 1.5"
-  },
-  {
-   "hora": "2026-12-17T20:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121720"
-  },
-  {
-   "hora": "2026-12-17T19:06",
-   "t": "📉 Pafos–Heart Of Midlothian Home/Draw: la cuota ha pasado de 1.40 a 1.67 (+19%) desde que se hizo «🔥 PICKS DE COMBILOCAS | JUEVES ⚽» (20:40). Suele haber una noticia detrás",
-   "k": "cuotamov-2026-12-17-loca-th-2040-picks-1636461|Double Chance|Home/Draw"
-  },
-  {
-   "hora": "2026-12-17T19:06",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121719"
-  },
-  {
-   "hora": "2026-12-17T18:18",
-   "t": "📉 Monaco–Lincoln Red Imps FC Yes: la cuota ha pasado de 2.50 a 2.10 (-16%) desde que se hizo «🎰 COMBI POR 87,09 🎰» (19:20). Suele haber una noticia detrás",
-   "k": "cuotamov-2026-12-17-loca-th-1920-x100-1636455|Both Teams Score|Yes"
-  },
-  {
-   "hora": "2026-12-17T18:07",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121718"
-  },
-  {
-   "hora": "2026-12-17T17:46",
-   "t": "📰 Panathinaikos–Brighton: «Dunk recae de su lesión y se pierde el viaje a Panathinaikos» (السعودية نيوز) · tenemos 3 post(s) de este partido: loca-th-1800-empates, loca-th-1820-reto, loca-th-1920-x100",
-   "k": "prensa-1636463-486499a7"
-  },
-  {
-   "hora": "2026-12-17T17:04",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121717"
-  },
-  {
-   "hora": "2026-12-17T16:54",
-   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «Vamos con la combi del viernes familia 🔥» (13:30) va a favor de ese equipo: te propongo quitarlo",
-   "k": "estrella-2026-12-18-combi-tres-ADiouf"
-  },
-  {
-   "hora": "2026-12-17T16:54",
-   "t": "⭐ Lecce–Inter: «Andy Diouf, baja en Lecce: Chivu suma tres juveniles» (Tu Futbolero). «Y para los valientes, la loca del viernes 🤪🔥» (16:00) va a favor de ese equipo: te propongo quitarlo",
-   "k": "estrella-2026-12-18-combi-loca-ADiouf"
-  },
-  {
-   "hora": "2026-12-17T16:54",
-   "t": "📏 Regla (estrella): Total - Home|Over 0.5: a ese equipo le falta su estrella · «Vamos con la combi del viernes familia 🔥» (13:30)",
-   "k": "regla-estrella-2026-12-18-combi-tres"
   }
  ]
 }
