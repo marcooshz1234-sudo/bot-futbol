@@ -11919,5 +11919,20 @@
       "threads": "18127920104285002",
       "threads_enlace": "18364434535223784"
     }
+  },
+  {
+    "id": "2026-12-18-balance-auto",
+    "fecha": "2026-12-18T23:12",
+    "texto": "📊 RESUMEN DEL VIERNES 🍀\n\n✅ 2 de 5 picks en verde\n\n😤 Se nos escaparon:\n🔸 Menos de 37,5 tiros en Frosinone–Lazio @1,55\nPor uno: acabó 2-6 y hubo 38 tiros.\n🔸 Escalera: Upamecano 1+ falta + ambos marcan @1,86\nUpamecano jugó 90 minutos y no hizo ni una falta. Bayern 2-0 Werder.\n🔸 Ambos ven tarjeta en Lecce–Inter @1,66\nAcabó Lecce 1-5 Inter.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-18-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "ok_marcos": true,
+    "nota": "18/12 23:07 Marcos: «ha fallado tmb, sube el resumen» (tarjetas Lecce–Inter en rojo a mano: el bot no tenía las tarjetas)"
   }
 ]
