@@ -29885,9 +29885,77 @@
     "tipo": "Questionable",
     "motivo": "Injury"
    }
-  ]
+  ],
+  "1653652": [],
+  "1653673": [],
+  "1550237": [
+   {
+    "equipo": 489,
+    "jugador": "S. Chukwueze",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "P. Estupinan",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "M. Gabbia",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "R. Loftus-Cheek",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "A. Rabiot",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "A. Saelemaekers",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "P. Terracciano",
+    "tipo": "Questionable",
+    "motivo": "Shoulder Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "M. Kean",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "J. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "J. Addai",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1653667": [],
+  "1653654": [],
+  "1653656": [],
+  "1565338": []
  },
- "ultima": "2026-12-18T11:46:11.653652+01:00",
+ "ultima": "2026-12-18T12:16:15.428013+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
