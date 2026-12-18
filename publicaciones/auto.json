@@ -38250,10 +38250,10 @@
       2.25,
       2.5,
       2.0,
-      2.75,
-      2.75,
+      3.0,
+      2.88,
       1.9,
-      3.25
+      3.4
     ],
     "solo_en": [
       "threads"
@@ -38264,7 +38264,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T14:36"
   },
   {
     "id": "2026-12-18-loca-th-1630-lista-corners",
