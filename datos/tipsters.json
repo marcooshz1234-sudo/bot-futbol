@@ -11564,5 +11564,119 @@
    1,
    3
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102624",
+  "dia": "2026-12-18",
+  "hora": "18:30",
+  "local": "Frosinone",
+  "visitante": "Lazio",
+  "texto": "Crear apuesta: gol en la 1ª parte + más de 2,5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Más de 0,5 goles 1ª parte + Más de 2,5 goles",
+  "cuota": 1.5,
+  "stake": null,
+  "combinada": false,
+  "argumento": [
+   "Frosinone es de los equipos que más marcan de la Serie A y en casa sale a por el partido",
+   "Lazio llega arriba en la tabla y con pegada, así que lo normal es que los dos generen ocasiones",
+   "Un gol temprano abre el partido y facilita superar la línea de 2,5"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5483",
+  "dia": "2026-12-18",
+  "hora": "18:30",
+  "local": "Frosinone",
+  "visitante": "Lazio",
+  "texto": "Combinada (captura recortada): Frosinone-Lazio ambos marcan",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "cuota": null,
+  "stake": null,
+  "combinada": "oc_5483",
+  "argumento": [
+   "Lazio llega muy en forma y sin apenas derrotas, con gol asegurado casi cada jornada",
+   "Frosinone tiene uno de los ataques más productivos de la liga y en casa suele marcar"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5483",
+  "dia": "2026-12-18",
+  "hora": "19:00",
+  "local": "CFR Cluj",
+  "visitante": "CS Corvinul Hunedoara",
+  "texto": "Combinada: empate o Corvinul",
+  "mercado": "Double Chance",
+  "opcion": "Draw/Away",
+  "cuota": 1.4,
+  "stake": null,
+  "combinada": "oc_5483",
+  "argumento": [
+   "El Cluj vive una crisis institucional con impagos y sanción de puntos que pesa en el vestuario",
+   "Corvinul encadena una buena racha sin perder"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5483",
+  "dia": "2026-12-18",
+  "hora": "18:00",
+  "local": "Amed SK",
+  "visitante": "Goztepe",
+  "texto": "Combinada: Amed gana alguna de las dos partes",
+  "mercado": "Win Either Half",
+  "opcion": "Home",
+  "cuota": 1.72,
+  "stake": null,
+  "combinada": "oc_5483",
+  "argumento": [
+   "Amed es la sorpresa del campeonato turco y en su estadio casi no pierde",
+   "Goztepe llega con varias bajas importantes"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5483",
+  "dia": "2026-12-18",
+  "hora": "20:45",
+  "local": "Lecce",
+  "visitante": "Inter",
+  "texto": "Combinada: Crear apuesta Lecce más de 2,5 remates a puerta + más de 1 córner",
+  "mercado": "Crear apuesta",
+  "opcion": "Lecce +2,5 remates a puerta + Lecce +1,5 córners",
+  "cuota": 1.75,
+  "stake": null,
+  "combinada": "oc_5483",
+  "argumento": [
+   "El Lecce en casa ha superado estas líneas de tiros y córners en casi todos sus partidos de liga",
+   "Ante un grande suele jugar con ritmo y buscar el balón parado"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5483",
+  "dia": "2026-12-18",
+  "local": "Bayern Munich",
+  "visitante": "Werder Bremen",
+  "texto": "Combinada: Crear apuesta Werder más de 8,5 remates + más de 1 córner",
+  "mercado": "Crear apuesta",
+  "opcion": "Werder Bremen +8,5 remates + Werder +1,5 córners",
+  "cuota": 1.53,
+  "stake": null,
+  "combinada": "oc_5483",
+  "argumento": [
+   "Werder viene cumpliendo estas líneas de remates y córners con mucha regularidad",
+   "Contra el Bayern el partido suele ser abierto y el rival también acaba llegando"
+  ],
+  "argumento_propio": true
  }
 ]

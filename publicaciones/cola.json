@@ -11550,5 +11550,35 @@
     "prob_estimada": 0.72,
     "nota": "Marcos 18/12 12:56 «si»",
     "texto": "Pick de Copa de Francia 🇫🇷\n\n⚽ Niza – Toulouse · 18:00\n\n🍀 Ambos marcan @1,57\n\n🔎 Por qué:\n• En 8 de los 10 últimos partidos del Niza en casa marcaron los dos.\n• En 8 de los 10 últimos del Toulouse fuera, también.\n• El Toulouse solo se ha quedado sin marcar 1 vez en esas 10 salidas.\n\n🧠 Stake 4/10"
+  },
+  {
+    "id": "2026-12-18-pick-tip-1",
+    "fecha": "2026-12-18T13:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: gol en la 1ª parte + más de 2,5 goles @1,50\n\n⚽ Frosinone – Lazio · hoy 18:30\n\n👨‍💻 Frosinone es de los equipos que más marcan de la Serie A y en casa sale a por el partido\n👨‍💻 Lazio llega arriba en la tabla y con pegada, así que lo normal es que los dos generen ocasiones\n👨‍💻 Un gol temprano abre el partido y facilita superar la línea de 2,5",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-18-combi-tip-1",
+    "fecha": "2026-12-18T13:42",
+    "texto": "Os dejo una combinada que pinta bien 👀\n\n🍀 Combinada: Amed gana alguna de las dos partes @1,72\n🍀 Combinada: empate o Corvinul @1,40\n🍀 Combinada: Crear apuesta Lecce más de 2,5 remates a puerta + más de 1 córner @1,75\n\n📈 Cuota @4,21",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
