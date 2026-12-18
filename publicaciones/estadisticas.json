@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 00:03",
+ "actualizado": "2026-12-19 00:13",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4565,
-   "hoy": 0,
+   "seguidores": 4566,
+   "hoy": 1,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4565
+    4566
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5207,
- "total_hoy": 0,
+ "total": 5208,
+ "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:00",
+  "hora": "00:20",
   "dia": "2026-12-19",
-  "titulo": "Sábado | laliga - ganadores"
+  "titulo": "La centenaria x48,18"
  },
  "ayer": {
   "aciertos": 0,
@@ -414,7 +414,7 @@
   },
   "2026-12-19": {
    "instagram": 65,
-   "threads": 4565,
+   "threads": 4566,
    "facebook": 1,
    "telegram": 576
   }
