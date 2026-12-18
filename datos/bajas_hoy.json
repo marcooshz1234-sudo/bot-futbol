@@ -29344,9 +29344,57 @@
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    }
+  ],
+  "1608411": [],
+  "1576567": [],
+  "1565339": [],
+  "1608419": [],
+  "1550244": [
+   {
+    "equipo": 488,
+    "jugador": "V. Adzic",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 488,
+    "jugador": "D. Boloca",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 488,
+    "jugador": "I. Kone",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 488,
+    "jugador": "F. Leysen",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 488,
+    "jugador": "S. Turati",
+    "tipo": "Missing Fixture",
+    "motivo": "Head Injury"
+   },
+   {
+    "equipo": 523,
+    "jugador": "Diego Carlos",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 523,
+    "jugador": "L. Valenti",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   }
   ]
  },
- "ultima": "2026-12-18T08:26:54.848599+01:00",
+ "ultima": "2026-12-18T09:00:05.169155+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
