@@ -38419,7 +38419,7 @@
     "cuotas": [
       1.5,
       1.5,
-      1.53,
+      1.5,
       1.73
     ],
     "origen": "threads_locas",
@@ -38439,7 +38439,8 @@
       "liga": "Bundesliga"
     },
     "cuota_total": 5.18,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-18T23:05"
   },
   {
     "id": "2026-12-19-ganadores-laliga",
