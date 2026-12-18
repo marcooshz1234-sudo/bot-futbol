@@ -1,12 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-07-loca-th-1700-escudos|1575554|To Win Either Half|Home|Chiquinho",
-  "clave|2026-12-07-loca-th-1730-escudos|1575554|To Win Either Half|Home|Chiquinho",
-  "clave|2026-12-07-loca-th-1830-x50|1575554|To Win Either Half|Home|Chiquinho",
-  "clave|2026-12-07-loca-th-1900-x50|1575554|To Win Either Half|Home|Chiquinho",
-  "clave|2026-12-07-loca-th-2030-reto|1575554|Anytime Goal Scorer|Dawda Camara|Chiquinho",
-  "clave|2026-12-08-combi-partido-1635608|1635608|Home Player Shots|Razvan Marin - 1|A. Koita",
-  "clave|2026-12-08-escalera|1635618|Match Winner|Away|Fabián Ruiz",
   "clave|2026-12-08-escalera|1635618|Match Winner|Away|M. Godts",
   "clave|2026-12-08-ganadores-champions|1635618|Match Winner|Away|Fabián Ruiz",
   "clave|2026-12-08-ganadores-champions|1635618|Match Winner|Away|M. Godts",
@@ -486,6 +479,13 @@
   "clave|2026-12-17-loca-th-1940-x100|1636479|Total - Away|Over 0.5|Marc Gual",
   "clave|2026-12-17-loca-th-2040-picks|1636380|Match Winner|Home|D. Klaassen",
   "clave|2026-12-17-loca-th-2040-picks|1636450|Away Player Shots|Khalil Fayad - 1|Dalisson de Almeida",
+  "clave|2026-12-18-loca-th-0030-x100|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-18-loca-th-0400-x50|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-18-loca-th-0900-x100|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-18-loca-th-0930-x50|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-18-loca-th-1730-x100|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-18-loca-th-1800-x50|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-18-loca-th-noche-2100-x100|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -4111,10 +4111,152 @@
    }
   },
   "1550243": {
-   "hora": "2026-12-18T20:09:24.693962+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-18T20:20:20.924699+01:00",
+   "xi": [
+    "W. Falcone",
+    "Danilo Veiga",
+    "Kialonda Gaspar",
+    "J. Siebert",
+    "A. Gallo",
+    "A. Dembélé",
+    "O. Ngom",
+    "Y. Maleh",
+    "L. Coulibaly",
+    "W. Geubbels",
+    "A. Ahmed Fatah",
+    "I. Provedel",
+    "B. Pavard",
+    "M. Akanji",
+    "Y. Bisseck",
+    "D. Spence",
+    "N. Barella",
+    "A. Stanković",
+    "H. Mkhitaryan",
+    "F. Dimarco",
+    "F. Esposito",
+    "Lautaro Martínez"
+   ],
+   "banquillo": [
+    "Tiago Gabriel",
+    "A. Borbei",
+    "M. Bleve",
+    "Paco Esteban",
+    "S. Fofana",
+    "Olaf Gorter",
+    "G. Jean",
+    "M. Kaba",
+    "Joël Monteiro",
+    "C. Ndaba",
+    "K. N’Dri",
+    "E. Scott",
+    "N. Štulić",
+    "M. Thuram",
+    "P. Sučić",
+    "J. Stones",
+    "Josep Martínez",
+    "M. Marello",
+    "Luis Henrique",
+    "C. Jones",
+    "R. Di Gennaro",
+    "Leonardo Bovo",
+    "L. Bovio",
+    "A. Bonny",
+    "A. Bastoni"
+   ],
+   "equipos": {
+    "867": [
+     {
+      "n": "W. Falcone",
+      "pos": "G"
+     },
+     {
+      "n": "Danilo Veiga",
+      "pos": "D"
+     },
+     {
+      "n": "Kialonda Gaspar",
+      "pos": "D"
+     },
+     {
+      "n": "J. Siebert",
+      "pos": "D"
+     },
+     {
+      "n": "A. Gallo",
+      "pos": "D"
+     },
+     {
+      "n": "A. Dembélé",
+      "pos": "M"
+     },
+     {
+      "n": "O. Ngom",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Maleh",
+      "pos": "M"
+     },
+     {
+      "n": "L. Coulibaly",
+      "pos": "F"
+     },
+     {
+      "n": "W. Geubbels",
+      "pos": "F"
+     },
+     {
+      "n": "A. Ahmed Fatah",
+      "pos": "F"
+     }
+    ],
+    "505": [
+     {
+      "n": "I. Provedel",
+      "pos": "G"
+     },
+     {
+      "n": "B. Pavard",
+      "pos": "D"
+     },
+     {
+      "n": "M. Akanji",
+      "pos": "D"
+     },
+     {
+      "n": "Y. Bisseck",
+      "pos": "D"
+     },
+     {
+      "n": "D. Spence",
+      "pos": "M"
+     },
+     {
+      "n": "N. Barella",
+      "pos": "M"
+     },
+     {
+      "n": "A. Stanković",
+      "pos": "M"
+     },
+     {
+      "n": "H. Mkhitaryan",
+      "pos": "M"
+     },
+     {
+      "n": "F. Dimarco",
+      "pos": "M"
+     },
+     {
+      "n": "F. Esposito",
+      "pos": "F"
+     },
+     {
+      "n": "Lautaro Martínez",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
