@@ -29392,9 +29392,155 @@
     "tipo": "Missing Fixture",
     "motivo": "Coach's Decision"
    }
+  ],
+  "1575265": [
+   {
+    "equipo": 164,
+    "jugador": "K. Potulski",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 164,
+    "jugador": "Silas",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Shinbone"
+   },
+   {
+    "equipo": 164,
+    "jugador": "K. Sano",
+    "tipo": "Questionable",
+    "motivo": "Eye Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "A. Castro-Montes",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "T. Dallinga",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "T. Hubers",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "I. Rondic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "J. Schmied",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "M. Schwabe",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "E. Skhiri",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 192,
+    "jugador": "R. van den Berg",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1575261": [
+   {
+    "equipo": 170,
+    "jugador": "C. Matsima",
+    "tipo": "Missing Fixture",
+    "motivo": "Tooth Injury"
+   },
+   {
+    "equipo": 170,
+    "jugador": "S. Mounie",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 185,
+    "jugador": "L. Curda",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 185,
+    "jugador": "M. Hansen",
+    "tipo": "Missing Fixture",
+    "motivo": "Concussion"
+   }
+  ],
+  "1575259": [
+   {
+    "equipo": 168,
+    "jugador": "R. Andrich",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 168,
+    "jugador": "K. Eichhorn",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 168,
+    "jugador": "M. Terrier",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 169,
+    "jugador": "R. Koch",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1575264": [
+   {
+    "equipo": 175,
+    "jugador": "M. Muheim",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "B. Nadir",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "W. Omari",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "N. Remberg",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
   ]
  },
- "ultima": "2026-12-18T09:00:05.169155+01:00",
+ "ultima": "2026-12-18T09:34:00.278310+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
