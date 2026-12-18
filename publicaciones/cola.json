@@ -11426,5 +11426,50 @@
       "threads": "18138618817663822",
       "threads_enlace": "18158326891535407"
     }
+  },
+  {
+    "id": "2026-12-18-escalera",
+    "fecha": "2026-12-18T11:00",
+    "sel": [
+      "1550241|Double Chance|Draw/Away",
+      "1575257|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.36,
+      1.5
+    ],
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "Claude 18/12 08:45 · cuotas feed bet365 04:30 · espera OK de Marcos (no sale sola)",
+    "prob_estimada": 0.66,
+    "ok_marcos": false,
+    "texto": "🪜 Reto escalera · Día 2/7\n\n🇮🇹 Frosinone – Lazio · 18:30 (Serie A)\n🍀 Lazio o empate @1,36\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n🍀 Ambos marcan @1,50\n\n🔎 Por qué: la Lazio no ha perdido en 9 de sus 10 últimos fuera (7 victorias). El Bayern ha marcado en sus 10 últimos en casa y en 7 de ellos marcaron los dos.\n\n📈 Cuota @2,04\n💶 39,00€ → 79,56€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "id": "2026-12-18-pick-claude-bayern-2parte",
+    "fecha": "2026-12-18T19:45",
+    "sel": [
+      "1575257|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "prob_estimada": 0.75,
+    "ok_marcos": false,
+    "nota": "Claude 18/12 · feed bet365 04:30",
+    "texto": "Pick para el viernes de Bundesliga ⚽\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n\n🍀 2 o más goles en la 2ª parte @1,50\n\n🔎 Por qué:\n• En 8 de los 10 últimos partidos del Bayern en casa hubo 2+ goles tras el descanso.\n• El Bayern mete 2,3 goles de media solo en las segundas partes en casa.\n\n🧠 Stake 4/10"
   }
 ]
