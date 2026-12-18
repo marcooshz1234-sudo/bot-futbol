@@ -46,7 +46,7 @@
    "prob_cuota": 14.411
   },
   "MERIDIANPICKS 🌐": {
-   "n": 26,
+   "n": 27,
    "verdes": 13,
    "rojos": 13,
    "nulos": 0,
@@ -82,7 +82,7 @@
    "prob_cuota": 2.453
   },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 19,
+   "n": 20,
    "verdes": 14,
    "rojos": 5,
    "nulos": 0,
@@ -292,7 +292,7 @@
    "prob_cuota": 17.313
   },
   "Match Winner Away": {
-   "n": 30,
+   "n": 31,
    "verdes": 17,
    "rojos": 12,
    "nulos": 0,
@@ -319,7 +319,7 @@
    "prob_cuota": 6.29
   },
   "Double Chance Draw/Away": {
-   "n": 13,
+   "n": 14,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -1725,6 +1725,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.53
   },
+  "Inter": {
+   "n": 4,
+   "verdes": 1,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": -0.75,
+   "resueltos_con_cuota": 3,
+   "prob_cuota": 1.058
+  },
   "Albacete": {
    "n": 3,
    "verdes": 3,
@@ -1778,15 +1787,6 @@
    "unidades": 2.15,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.339
-  },
-  "Inter": {
-   "n": 3,
-   "verdes": 1,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": -0.75,
-   "resueltos_con_cuota": 3,
-   "prob_cuota": 1.058
   },
   "Atletico Madrid": {
    "n": 2,
@@ -2421,11 +2421,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Lazio": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 263,
+   "n": 265,
    "verdes": 114,
    "rojos": 53,
    "nulos": 0,
@@ -2526,7 +2533,7 @@
    "prob_cuota": 40.67
   },
   "1,80-2,20": {
-   "n": 65,
+   "n": 67,
    "verdes": 34,
    "rojos": 13,
    "nulos": 0,
@@ -2589,7 +2596,7 @@
    "prob_cuota": 17.352
   },
   "Serie A": {
-   "n": 34,
+   "n": 36,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -2758,7 +2765,7 @@
    "prob_cuota": 54.79
   },
   "visitante": {
-   "n": 67,
+   "n": 69,
    "verdes": 38,
    "rojos": 21,
    "nulos": 0,
@@ -2769,7 +2776,7 @@
  },
  "por_que": {
   "—": {
-   "n": 364,
+   "n": 366,
    "verdes": 115,
    "rojos": 66,
    "nulos": 0,
@@ -2843,7 +2850,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 422,
+   "n": 424,
    "verdes": 148,
    "rojos": 73,
    "nulos": 0,
