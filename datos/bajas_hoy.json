@@ -30002,21 +30002,9 @@
   "1570499": [
    {
     "equipo": 727,
-    "jugador": "A. Bretones",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 727,
     "jugador": "A. Fernandez",
     "tipo": "Missing Fixture",
     "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 727,
-    "jugador": "M. Gomez",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
    },
    {
     "equipo": 533,
@@ -30104,12 +30092,6 @@
     "jugador": "E. dos Santos",
     "tipo": "Questionable",
     "motivo": "Illness"
-   },
-   {
-    "equipo": 165,
-    "jugador": "M. Sabitzer",
-    "tipo": "Questionable",
-    "motivo": "Calf Injury"
    },
    {
     "equipo": 165,
@@ -30326,18 +30308,6 @@
     "motivo": "Hamstring Injury"
    },
    {
-    "equipo": 529,
-    "jugador": "Pedri",
-    "tipo": "Missing Fixture",
-    "motivo": "Groin Injury"
-   },
-   {
-    "equipo": 529,
-    "jugador": "X. Espart",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
-   },
-   {
     "equipo": 548,
     "jugador": "A. Barrenetxea",
     "tipo": "Missing Fixture",
@@ -30351,21 +30321,21 @@
    },
    {
     "equipo": 548,
-    "jugador": "C. Soler",
-    "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 548,
     "jugador": "G. Guedes",
     "tipo": "Questionable",
     "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "C. Soler",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
    }
   ],
   "1653661": [],
   "1575573": []
  },
- "ultima": "2026-12-18T16:42:01.675912+01:00",
+ "ultima": "2026-12-18T17:16:57.389128+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
