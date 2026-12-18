@@ -5879,14 +5879,14 @@
   },
   "2026-12-18": {
     "dia": "2026-12-18",
-    "total": 12,
+    "total": 13,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 12,
+      "pendiente": 13,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -5960,13 +5960,19 @@
         "titulo": "Vamos con la combi del viernes familia 🔥",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-18-pick-tip-lecce-tarjetas",
+        "titulo": "Pick de Serie A 🇮🇹🟨",
+        "estado": "pendiente",
+        "cuota": 1.66
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 22
+      "total": 23
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n⏳ 🎰 LA CENTENARIA x50,58 🎰 · 50,58 · pendiente\n⏳ 🎰 LA DE x29,20 🎰 · 29,20 · pendiente\n⏳ Pick para el viernes de Serie A ⚽ · 1,55 · pendiente\n⏳ 💰🚀 COMBI x355 💰🚀 · pendiente\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55 · pendiente\n⏳ 🧨 LA CENTENARIA x83,66 🧨 · 83,66 · pendiente\n⏳ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39 · pendiente\n⏳ Vamos con la combi del viernes familia 🔥 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 57,22 🤑 · 57,22 · pendiente\n⏳ 💰🚀 COMBI x31,26 💰🚀 · 31,26 · pendiente\n⏳ 🎰 LA CENTENARIA x50,58 🎰 · 50,58 · pendiente\n⏳ 🎰 LA DE x29,20 🎰 · 29,20 · pendiente\n⏳ Pick para el viernes de Serie A ⚽ · 1,55 · pendiente\n⏳ 💰🚀 COMBI x355 💰🚀 · pendiente\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55 · pendiente\n⏳ 🧨 LA CENTENARIA x83,66 🧨 · 83,66 · pendiente\n⏳ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39 · pendiente\n⏳ Vamos con la combi del viernes familia 🔥 · pendiente\n⏳ Pick de Serie A 🇮🇹🟨 · 1,66 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
   }
 }
