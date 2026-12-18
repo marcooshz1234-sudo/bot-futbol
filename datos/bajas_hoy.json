@@ -28876,12 +28876,6 @@
     "jugador": "J. Sutalo",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 487,
-    "jugador": "M. Zaccagni",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
    }
   ],
   "1565335": [],
@@ -28975,12 +28969,6 @@
     "motivo": "Ankle Injury"
    },
    {
-    "equipo": 867,
-    "jugador": "K. Gaspar",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
-   },
-   {
     "equipo": 505,
     "jugador": "C. Augusto",
     "tipo": "Missing Fixture",
@@ -29038,12 +29026,6 @@
    },
    {
     "equipo": 157,
-    "jugador": "M. Olise",
-    "tipo": "Missing Fixture",
-    "motivo": "Foot Injury"
-   },
-   {
-    "equipo": 157,
     "jugador": "I. Saibari",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
@@ -29053,12 +29035,6 @@
     "jugador": "J. Urbig",
     "tipo": "Missing Fixture",
     "motivo": "Head Injury"
-   },
-   {
-    "equipo": 157,
-    "jugador": "L. Karl",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    },
    {
     "equipo": 162,
@@ -29139,7 +29115,7 @@
   "1576566": [],
   "1565340": []
  },
- "ultima": "2026-12-18T06:43:47.741693+01:00",
+ "ultima": "2026-12-18T07:17:38.432260+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
