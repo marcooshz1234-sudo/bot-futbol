@@ -38934,7 +38934,7 @@
       "1550243|Away Player Shots|Lautaro Martinez - 4"
     ],
     "cuotas": [
-      1.53,
+      1.5,
       2.25,
       2.0,
       3.25,
@@ -38949,7 +38949,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T02:30"
   },
   {
     "id": "2026-12-18-loca-th-1300-x100",
