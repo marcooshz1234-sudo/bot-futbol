@@ -87,6 +87,28 @@
  },
  "top": [
   {
+   "local": "Alcione",
+   "visitante": "Juventus U23",
+   "inicio": "2026-12-19T14:30",
+   "texto": "Alcione marca 2 o más",
+   "cuota": 2.2,
+   "justa": 2.16,
+   "ev": 0.02,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Alcione",
+   "visitante": "Juventus U23",
+   "inicio": "2026-12-19T14:30",
+   "texto": "Ambos marcan en Alcione–Juventus U23",
+   "cuota": 1.67,
+   "justa": 1.64,
+   "ev": 0.019,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
+  },
+  {
    "local": "Oberlauterbach",
    "visitante": "Strasbourg",
    "inicio": "2026-12-18T20:45",
@@ -95,22 +117,22 @@
    "justa": 1.65,
    "ev": 0.015,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "West Brom",
    "visitante": "Sheffield Utd",
    "inicio": "2026-12-18T21:00",
-   "texto": "Sheffield Utd o empate",
-   "cuota": 1.8,
-   "justa": 1.8,
-   "ev": -0.0,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "texto": "Gana el West Brom",
+   "cuota": 2.15,
+   "justa": 2.19,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-18T12:14",
+  "hora": "2026-12-18T12:40",
   "revisadas": 0,
   "mejor": null
  },
