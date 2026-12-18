@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 17:52",
+ "actualizado": "2026-12-18 18:02",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -58,9 +58,9 @@
  "total_hoy": 9,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "17:55",
+  "hora": "18:30",
   "dia": "2026-12-18",
-  "titulo": "Hoy hay partidazo frosinone lazio"
+  "titulo": "Combi x187"
  },
  "ayer": {
   "aciertos": 1,
@@ -414,19 +414,19 @@
   }
  },
  "tipos_instagram": {
+  "Combi de partido (reel)": {
+   "posts": 6,
+   "likes_media": 0.2,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 44,
+   "posts": 43,
    "likes_media": 0.3,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
    "posts": 4,
    "likes_media": 0.5,
-   "comentarios_media": 0.0
-  },
-  "Combi de partido (reel)": {
-   "posts": 5,
-   "likes_media": 0.2,
    "comentarios_media": 0.0
   },
   "Picks": {
