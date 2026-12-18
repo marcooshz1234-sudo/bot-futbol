@@ -11745,5 +11745,25 @@
    "cuota_bet365": 1.25,
    "prob_cuota": 0.581
   }
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10426",
+  "dia": "2026-12-18",
+  "local": "CFR 1907 Cluj",
+  "visitante": "Corvinul Hunedoara",
+  "partido_id": 1565335,
+  "texto": "Corvinul Hunedoara o empate",
+  "mercado": "Double Chance",
+  "opcion": "Draw/Away",
+  "cuota": 1.54,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Liga I",
+   "cuota_bet365": 1.4,
+   "prob_cuota": 0.649
+  }
  }
 ]

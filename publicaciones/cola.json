@@ -11659,5 +11659,22 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-18-pick-tip-2",
+    "fecha": "2026-12-18T18:06",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Corvinul Hunedoara o empate @1,54\n\n⚽ CFR 1907 Cluj – Corvinul Hunedoara · hoy 19:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1565335|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.54
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

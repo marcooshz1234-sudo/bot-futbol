@@ -64,7 +64,7 @@
    "prob_cuota": 8.034
   },
   "TipsPro🤙": {
-   "n": 21,
+   "n": 22,
    "verdes": 11,
    "rojos": 3,
    "nulos": 0,
@@ -319,7 +319,7 @@
    "prob_cuota": 6.29
   },
   "Double Chance Draw/Away": {
-   "n": 12,
+   "n": 13,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -2414,11 +2414,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Corvinul Hunedoara": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 262,
+   "n": 263,
    "verdes": 114,
    "rojos": 53,
    "nulos": 0,
@@ -2492,7 +2499,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 160,
+   "n": 161,
    "verdes": 55,
    "rojos": 30,
    "nulos": 0,
@@ -2689,6 +2696,13 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.456
   },
+  "Liga I": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Serie C - Girone A": {
    "n": 1,
    "verdes": 0,
@@ -2722,13 +2736,6 @@
    "unidades": 0.61,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.621
-  },
-  "Liga I": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   }
  },
  "lado": {
@@ -2751,7 +2758,7 @@
    "prob_cuota": 54.79
   },
   "visitante": {
-   "n": 66,
+   "n": 67,
    "verdes": 38,
    "rojos": 21,
    "nulos": 0,
@@ -2762,7 +2769,7 @@
  },
  "por_que": {
   "—": {
-   "n": 363,
+   "n": 364,
    "verdes": 115,
    "rojos": 66,
    "nulos": 0,
@@ -2836,7 +2843,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 421,
+   "n": 422,
    "verdes": 148,
    "rojos": 73,
    "nulos": 0,
