@@ -39219,7 +39219,7 @@
     "cuotas": [
       6.0,
       2.5,
-      3.25,
+      3.4,
       1.62
     ],
     "solo_en": [
@@ -39231,7 +39231,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-18T10:54"
   },
   {
     "id": "2026-12-18-loca-th-1230-lista-corners",
