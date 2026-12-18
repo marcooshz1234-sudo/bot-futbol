@@ -29538,9 +29538,273 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
+  ],
+  "1557522": [
+   {
+    "equipo": 63,
+    "jugador": "B. Aaronson",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 63,
+    "jugador": "M. Joseph",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 63,
+    "jugador": "N. Okafor",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 63,
+    "jugador": "G. Gudmundsson",
+    "tipo": "Questionable",
+    "motivo": "Knock"
+   },
+   {
+    "equipo": 36,
+    "jugador": "O. Bobb",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "J. King",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "H. Larsson",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "B. Lecomte",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "R. Sessegnon",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "E. Smith Rowe",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   }
+  ],
+  "1563342": [
+   {
+    "equipo": 67,
+    "jugador": "L. Miller",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Problems"
+   },
+   {
+    "equipo": 41,
+    "jugador": "F. Downes",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 41,
+    "jugador": "C. Jander",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 67,
+    "jugador": "O. Afolayan",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563338": [
+   {
+    "equipo": 69,
+    "jugador": "D. Murkin",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 1379,
+    "jugador": "C. McGrandles",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563339": [
+   {
+    "equipo": 70,
+    "jugador": "W. Lankshear",
+    "tipo": "Missing Fixture",
+    "motivo": "Wound"
+   },
+   {
+    "equipo": 1355,
+    "jugador": "C. Ogilvie",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee"
+   }
+  ],
+  "1557524": [
+   {
+    "equipo": 50,
+    "jugador": "M. Kovacic",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 64,
+    "jugador": "R. Giles",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "T. Iroegbunam",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "E. Matazo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "O. McBurnie",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "H. Morita",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "E. Stroud",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "M. Targett",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "R. Vaz",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563341": [
+   {
+    "equipo": 39,
+    "jugador": "R. Jiménez",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee"
+   }
+  ],
+  "1563346": [
+   {
+    "equipo": 72,
+    "jugador": "K. Poku",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 1837,
+    "jugador": "Z. Vyner",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 1837,
+    "jugador": "O. Rathbone",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 1837,
+    "jugador": "S. Revan",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 1837,
+    "jugador": "C. O&apos;Hare",
+    "tipo": "Missing Fixture",
+    "motivo": "Sprained Ankle"
+   }
+  ],
+  "1557518": [
+   {
+    "equipo": 35,
+    "jugador": "J. Araujo",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 35,
+    "jugador": "J. Sanchez",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 35,
+    "jugador": "A. Toth",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "T. Awoniyi",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "J. Eccles",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "H. Wright",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1563337": [
+   {
+    "equipo": 44,
+    "jugador": "B. Amos",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 44,
+    "jugador": "M. Obafemi",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
   ]
  },
- "ultima": "2026-12-18T09:34:00.278310+01:00",
+ "ultima": "2026-12-18T10:11:15.758867+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
