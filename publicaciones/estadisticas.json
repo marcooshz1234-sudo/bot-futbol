@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 23:22",
+ "actualizado": "2026-12-18 23:31",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4564,
-   "hoy": 25,
+   "seguidores": 4565,
+   "hoy": 26,
    "serie": [
     4481,
     4487,
@@ -24,7 +24,7 @@
     4532,
     4531,
     4539,
-    4564
+    4565
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5206,
- "total_hoy": 26,
+ "total": 5207,
+ "total_hoy": 27,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-18",
-  "titulo": "Combi fsv mainz 05 – 1. fc köln"
+  "hora": "09:00",
+  "dia": "2026-12-19",
+  "titulo": "Sábado | laliga - ganadores"
  },
  "ayer": {
   "aciertos": 1,
@@ -408,7 +408,7 @@
   },
   "2026-12-18": {
    "instagram": 65,
-   "threads": 4564,
+   "threads": 4565,
    "facebook": 1,
    "telegram": 576
   }
