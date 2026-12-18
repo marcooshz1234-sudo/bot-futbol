@@ -1,192 +1,4 @@
 {
-  "2026-11-19": {
-    "dia": "2026-11-19",
-    "total": 28,
-    "cuentas": {
-      "verde": 3,
-      "rojo": 19,
-      "pendiente": 0,
-      "sin_datos": 6,
-      "no_jugo": 0,
-      "sin_resolver": 6
-    },
-    "combis": [
-      {
-        "id": "2026-11-19-ganadores-champions-fem",
-        "titulo": "🏆 CHAMPIONS FEMENINA - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-0030-x100",
-        "titulo": "💯 LA CENTENARIA x10,85 💯",
-        "estado": "rojo",
-        "cuota": 10.85
-      },
-      {
-        "id": "2026-11-19-loca-th-0100-ganaambos",
-        "titulo": "⚽🏆 GANA Y AMBOS MARCAN 🏆⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-0200-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-0300-duelo",
-        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "sin_datos",
-        "cuota": 2.01
-      },
-      {
-        "id": "2026-11-19-loca-th-0400-x50",
-        "titulo": "🤑 COMBI x24,20 🤑",
-        "estado": "rojo",
-        "cuota": 24.2
-      },
-      {
-        "id": "2026-11-19-loca-th-0500-hora",
-        "titulo": "⏰ TODO A LAS 21:00 ⏰",
-        "estado": "rojo",
-        "cuota": 2.74
-      },
-      {
-        "id": "2026-11-19-loca-th-0600-tapados",
-        "titulo": "🐶 LA DE LOS TAPADOS 🐶",
-        "estado": "rojo",
-        "cuota": 7.02
-      },
-      {
-        "id": "2026-11-19-loca-th-0700-x500",
-        "titulo": "🤪 LA LOCURA DE x91,37 🤪",
-        "estado": "rojo",
-        "cuota": 91.37
-      },
-      {
-        "id": "2026-11-19-loca-th-0930-tiros",
-        "titulo": "🎯 COMBI DE TIROS · PARIS FC (FEM.) vs KØGE (FEM.) 🎯",
-        "estado": "sin_datos",
-        "cuota": 1.95
-      },
-      {
-        "id": "2026-11-19-escalera",
-        "titulo": "🪜 Reto escalera · Día 3/7",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-1130-hora",
-        "titulo": "⏳ TODO A LAS 21:00 ⏳",
-        "estado": "sin_datos",
-        "cuota": 2.74
-      },
-      {
-        "id": "2026-11-19-loca-th-1400-x500",
-        "titulo": "🤑💸 LA LOCURA DE x156 🤑💸",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-1430-escudos",
-        "titulo": "🔥 COMBI AUSTRIA WIEN (FEM.) – BAYERN MUNICH (FEM.) 🔥",
-        "estado": "sin_datos",
-        "cuota": 3.7
-      },
-      {
-        "id": "2026-11-19-loca-th-1500-escudos",
-        "titulo": "🔥 COMBI PARIS FC (FEM.) – KØGE (FEM.) 🔥",
-        "estado": "sin_datos",
-        "cuota": 2.72
-      },
-      {
-        "id": "2026-11-19-pick-tip-2",
-        "titulo": "Os dejo otro pick que pinta muy bien 👀",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-1530-duelo",
-        "titulo": "🤺 EL DUELO DE TIROS 🤺",
-        "estado": "sin_datos",
-        "cuota": 2.06
-      },
-      {
-        "id": "2026-11-19-loca-th-1630-x100",
-        "titulo": "🤑 COMBI POR 12,83 🤑",
-        "estado": "rojo",
-        "cuota": 12.83
-      },
-      {
-        "id": "2026-11-19-loca-th-1700-escudos",
-        "titulo": "🚨 COMBI ARSENAL (FEM.) – LYON (FEM.) 🚨",
-        "estado": "rojo",
-        "cuota": 10.79
-      },
-      {
-        "id": "2026-11-19-pick-seguro-2",
-        "titulo": "SL Benfica (fem.) o empate",
-        "estado": "rojo",
-        "cuota": 1.4
-      },
-      {
-        "id": "2026-11-19-pick-claude-1",
-        "titulo": "Vamos con el pick de la tarde 👇",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-19-loca-th-1930-ganaambos",
-        "titulo": "⚽🏆 GANA Y AMBOS MARCAN ⚽🏆",
-        "estado": "rojo",
-        "cuota": 48.75
-      },
-      {
-        "id": "2026-11-19-combi-ambos",
-        "titulo": "Combi de la noche de Champions femenina 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-20-loca-th-noche-2100-x100",
-        "titulo": "🎰 LA CENTENARIA x28,93 🎰",
-        "estado": "rojo",
-        "cuota": 28.93
-      },
-      {
-        "id": "2026-11-20-loca-th-noche-2200-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-20-loca-th-noche-2230-duelo",
-        "titulo": "🥊 EL DUELO DE TIROS 🥊",
-        "estado": "rojo",
-        "cuota": 2.06
-      },
-      {
-        "id": "2026-11-20-loca-th-noche-2300-x50",
-        "titulo": "🧨 LA DE x24,52 🧨",
-        "estado": "rojo",
-        "cuota": 24.52
-      },
-      {
-        "id": "2026-11-20-loca-th-noche-2330-escudos",
-        "titulo": "🚨 COMBI BAYERN MÜNCHEN – 1. FC KÖLN 🚨",
-        "estado": "rojo",
-        "cuota": 20.87
-      }
-    ],
-    "picks": {
-      "verde": 36,
-      "rojo": 31,
-      "total": 88
-    },
-    "texto": "📊 BALANCE DEL JUEVES: 3 DE 22 EN VERDE 📊\n\n❌ 🏆 CHAMPIONS FEMENINA - GANADORES\n❌ 💯 LA CENTENARIA x10,85 💯 · 10,85\n❌ ⚽🏆 GANA Y AMBOS MARCAN 🏆⚽\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❔ ⚔️ EL DUELO DE TIROS ⚔️ · 2,01 · faltan datos\n❌ 🤑 COMBI x24,20 🤑 · 24,20\n❌ ⏰ TODO A LAS 21:00 ⏰ · 2,74\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 7,02\n❌ 🤪 LA LOCURA DE x91,37 🤪 · 91,37\n❔ 🎯 COMBI DE TIROS · PARIS FC (FEM.) vs KØGE (FEM.) 🎯 · 1,95 · faltan datos\n✅ 🪜 Reto escalera · Día 3/7\n❔ ⏳ TODO A LAS 21:00 ⏳ · 2,74 · faltan datos\n❌ 🤑💸 LA LOCURA DE x156 🤑💸\n❔ 🔥 COMBI AUSTRIA WIEN (FEM.) – BAYERN MUNICH (FEM.) 🔥 · 3,70 · faltan datos\n❔ 🔥 COMBI PARIS FC (FEM.) – KØGE (FEM.) 🔥 · 2,72 · faltan datos\n✅ Os dejo otro pick que pinta muy bien 👀\n❔ 🤺 EL DUELO DE TIROS 🤺 · 2,06 · faltan datos\n❌ 🤑 COMBI POR 12,83 🤑 · 12,83\n❌ 🚨 COMBI ARSENAL (FEM.) – LYON (FEM.) 🚨 · 10,79\n❌ Vamos con el pick de hoy familia 🔥\n✅ Vamos con el pick de la tarde 👇\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 48,75\n❌ Combi de la noche de Champions femenina 🔥\n❌ 🎰 LA CENTENARIA x28,93 🎰 · 28,93\n❌ ⚽ AMBOS MARCAN MAÑANA ⚽\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,06\n❌ 🧨 LA DE x24,52 🧨 · 24,52\n❌ 🚨 COMBI BAYERN MÜNCHEN – 1. FC KÖLN 🚨 · 20,87\n\n✅ 3 acertadas · ❌ 19 falladas · ⏳ 6 sin resolver"
-  },
   "2026-11-20": {
     "dia": "2026-11-20",
     "total": 32,
@@ -6034,5 +5846,31 @@
       "total": 32
     },
     "texto": "📊 BALANCE DEL VIERNES: 2 DE 17 EN VERDE 📊\n\n❌ 🤑 COMBI POR 57,22 🤑 · 57,22\n❌ 💰🚀 COMBI x31,26 💰🚀 · 31,26\n❌ 🎰 LA CENTENARIA x50,58 🎰 · 50,58\n❌ 🎰 LA DE x29,20 🎰 · 29,20\n❌ Pick para el viernes de Serie A ⚽ · 1,55\n❌ 💰🚀 COMBI x355 💰🚀\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55\n❌ 🧨 LA CENTENARIA x83,66 🧨 · 83,66\n❌ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39\n❌ Vamos con la combi del viernes familia 🔥\n❔ Pick de Serie A 🇮🇹🟨 · 1,66 · faltan datos\n❌ 🧨 COMBI x391 🧨\n✅ Pick de Copa de Francia 🇫🇷 · 1,57\n❌ 🧨 COMBI POR 128 🧨\n❔ Hoy hay partidazo: Frosinone 🆚 Lazio 🇮🇹⭐ · faltan datos\n❌ 🤑💸 LA DE x32,62 🤑💸 · 32,62\n✅ Corvinul Hunedoara o empate · 1,54\n❌ 🪜 Reto escalera · Día 2/7\n⏳ 🤑 LA CENTENARIA x52,05 🤑 · 52,05 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n\n✅ 2 acertadas · ❌ 15 falladas · ⏳ 6 sin resolver"
+  },
+  "2026-12-19": {
+    "dia": "2026-12-19",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-19-loca-th-0020-x100",
+        "titulo": "🤑 LA CENTENARIA x48,18 🤑",
+        "estado": "pendiente",
+        "cuota": 48.18
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 7
+    },
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
