@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 09:04",
+ "actualizado": "2026-12-19 09:14",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -420,14 +420,14 @@
   }
  },
  "tipos_instagram": {
-  "Combi de partido (reel)": {
-   "posts": 6,
-   "likes_media": 0.2,
-   "comentarios_media": 0.0
-  },
   "Otros (reel)": {
    "posts": 43,
    "likes_media": 0.3,
+   "comentarios_media": 0.0
+  },
+  "Combi de partido (reel)": {
+   "posts": 6,
+   "likes_media": 0.2,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
