@@ -1,7 +1,7 @@
 # AC Milan – Como
 **Serie A** · Regular Season - 16 · 19/12/2026 18:00 (hora España) · San Siro/Giuseppe Meazza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 12:24_

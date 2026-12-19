@@ -19313,7 +19313,7 @@
   "valor_mercado": 0.018,
   "movimiento": -0.039,
   "ventaja": 0.172,
-  "prob_aprendida": 0.638,
+  "prob_aprendida": 0.635,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19402,7 +19402,7 @@
   "valor_mercado": 0.0,
   "movimiento": -0.018,
   "ventaja": 0.151,
-  "prob_aprendida": 0.611,
+  "prob_aprendida": 0.612,
   "acierto": null
  },
  "1638336|Total - Home|Over 0.5": {
@@ -19470,7 +19470,7 @@
   "valor_mercado": 0.092,
   "movimiento": -0.035,
   "ventaja": 0.201,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1570499|Corners Over Under|Over 9.5": {
@@ -19514,7 +19514,7 @@
   "valor_mercado": 0.068,
   "movimiento": -0.028,
   "ventaja": 0.222,
-  "prob_aprendida": 0.586,
+  "prob_aprendida": 0.585,
   "acierto": null
  },
  "1636427|Total - Home|Over 0.5": {
@@ -19560,7 +19560,8 @@
   "movimiento": null,
   "ventaja": 0.179,
   "prob_aprendida": 0.579,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-1"
  },
  "1636390|Corners Over Under|Over 8.5": {
   "partido_id": 1636390,
@@ -19605,7 +19606,8 @@
   "movimiento": null,
   "ventaja": 0.1,
   "prob_aprendida": 0.657,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-2"
  },
  "1570079|Home Corners Over/Under|Over 4.5": {
   "partido_id": 1570079,
@@ -19692,7 +19694,7 @@
   "valor_mercado": 0.009,
   "movimiento": 0.0,
   "ventaja": 0.206,
-  "prob_aprendida": 0.512,
+  "prob_aprendida": 0.513,
   "acierto": null
  },
  "1575577|Home Player Shots|Miguel Baeza - 1": {
@@ -19850,7 +19852,8 @@
   "movimiento": null,
   "ventaja": 0.201,
   "prob_aprendida": 0.654,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-2"
  },
  "1570072|Corners Over Under|Over 8.5": {
   "partido_id": 1570072,
@@ -19937,7 +19940,7 @@
   "valor_mercado": 0.153,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.58,
+  "prob_aprendida": 0.579,
   "acierto": null
  },
  "1563337|Away Player Shots|Ethan Galbraith - 1": {
@@ -19960,7 +19963,8 @@
   "movimiento": -0.132,
   "ventaja": 0.2,
   "prob_aprendida": 0.679,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-3"
  },
  "1570079|To Win Either Half|Home": {
   "partido_id": 1570079,
@@ -19981,7 +19985,7 @@
   "valor_mercado": -0.011,
   "movimiento": 0.068,
   "ventaja": 0.172,
-  "prob_aprendida": 0.637,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1570497|Total - Home|Over 0.5": {
@@ -20003,7 +20007,7 @@
   "valor_mercado": 0.006,
   "movimiento": 0.092,
   "ventaja": 0.151,
-  "prob_aprendida": 0.627,
+  "prob_aprendida": 0.621,
   "acierto": null
  },
  "1557531|Home Player Shots|Rodrigo Muniz - 2": {
@@ -20047,7 +20051,7 @@
   "valor_mercado": -0.007,
   "movimiento": 0.071,
   "ventaja": 0.133,
-  "prob_aprendida": 0.669,
+  "prob_aprendida": 0.667,
   "acierto": null
  },
  "1552269|Goals Over/Under - Second Half|Over 1.5": {

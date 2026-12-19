@@ -1,14 +1,14 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 847 · aciertos: 525 (62%) · beneficio a 1 € por pick: -74.68 €
+Picks ya jugados: 851 · aciertos: 528 (62%) · beneficio a 1 € por pick: -74.43 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| jugador | 163 | 255 | 64% | -29.92 € |
+| jugador | 165 | 257 | 64% | -29.42 € |
 | goles | 171 | 270 | 63% | -24.64 € |
-| corners | 43 | 69 | 62% | +1.83 € |
+| corners | 44 | 71 | 62% | +1.58 € |
 | resultado | 101 | 168 | 60% | -11.27 € |
 | tarjetas | 33 | 56 | 59% | -3.60 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
@@ -22,7 +22,7 @@ Picks ya jugados: 847 · aciertos: 525 (62%) · beneficio a 1 € por pick: -74.
 | Player Fouls Committed · Jayden Bogle - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · Omar Marmoush - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
-| Total Corners (1st Half) · Over 4.5 | 3 | 3 | 100% |
+| Total Corners (1st Half) · Over 4.5 | 4 | 4 | 100% |
 | Corners 1x2 · Home | 4 | 4 | 100% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | To Win Either Half · Home | 14 | 18 | 78% |
@@ -64,6 +64,12 @@ Picks ya jugados: 847 · aciertos: 525 (62%) · beneficio a 1 € por pick: -74.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-19 · 3/4
+- ✅ Edo Kayembe: 1+ tiros · 1.25 (3-2)
+- ❌ Amarante hace más de 4,5 córners · 1.67 (0-2)
+- ✅ Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt · 1.75 (4-1)
+- ✅ Ethan Galbraith: 1+ tiros · 1.25 (3-3)
 
 ### 2026-12-18 · 0/2
 - ❌ Más de 10 córners en Frosinone–Lazio · 1.78 (2-6)
@@ -126,8 +132,4 @@ Picks ya jugados: 847 · aciertos: 525 (62%) · beneficio a 1 € por pick: -74.
 - ❌ Gana el Stade Brestois 29 · 1.75 (0-1)
 - ✅ Estac Troyes hace más de 3,5 córners · 1.67 (0-1)
 - ❌ Real Betis ve más de 1,5 tarjetas · 1.62 (1-1)
-
-### 2026-12-11 · 1/2
-- ❌ Gana el Hamburger SV · 2.25 (1-3)
-- ✅ Gana el Frosinone · 2.20 (2-3)
 

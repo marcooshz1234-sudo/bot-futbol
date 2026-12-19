@@ -1,7 +1,7 @@
 # Ipswich – Brentford
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Portman Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 20:06_
@@ -51,51 +51,51 @@ _Actualizadas: 18/12 20:06_
 ## Estadísticas de equipo
 | | Ipswich (total) | Ipswich en casa | Brentford (total) | Brentford fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 18 | 10 |
-| Forma (últimos 5) | DDDED | DEDEV | VEEVV | VVDDE |
-| Balance | 4V 3E 10D | 3V 2E 4D | 8V 7E 3D | 4V 4E 2D |
-| Goles a favor / partido | 1,35 | 1,44 | 2,11 | 2,20 |
-| Goles en contra / partido | 2,12 | 1,89 | 1,00 | 1,30 |
-| Goles a favor 1ª parte | 0,47 | 0,33 | 1,06 | 1,30 |
-| Goles a favor 2ª parte | 0,88 | 1,11 | 1,06 | 0,90 |
-| Goles en contra 1ª parte | 1,18 | 1,33 | 0,61 | 0,90 |
-| Goles en contra 2ª parte | 0,94 | 0,56 | 0,39 | 0,40 |
+| Partidos analizados | 17 | 9 | 19 | 10 |
+| Forma (últimos 5) | DDDED | DEDEV | DVEEV | VVDDE |
+| Balance | 4V 3E 10D | 3V 2E 4D | 8V 7E 4D | 4V 4E 2D |
+| Goles a favor / partido | 1,35 | 1,44 | 2,05 | 2,20 |
+| Goles en contra / partido | 2,12 | 1,89 | 1,16 | 1,30 |
+| Goles a favor 1ª parte | 0,47 | 0,33 | 1,05 | 1,30 |
+| Goles a favor 2ª parte | 0,88 | 1,11 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 1,18 | 1,33 | 0,63 | 0,90 |
+| Goles en contra 2ª parte | 0,94 | 0,56 | 0,53 | 0,40 |
 | Más de 1,5 goles | 94% | 100% | 100% | 100% |
-| Más de 2,5 goles | 71% | 78% | 56% | 60% |
-| Más de 3,5 goles | 41% | 33% | 33% | 50% |
-| Ambos marcan | 71% | 78% | 61% | 70% |
-| Portería a cero | 0% | 0% | 33% | 20% |
-| Se queda sin marcar | 29% | 22% | 6% | 10% |
-| xG a favor | 1,16 | 1,05 | 1,79 | 1,66 |
-| xG en contra | 1,93 | 1,58 | 1,68 | 1,93 |
+| Más de 2,5 goles | 71% | 78% | 58% | 60% |
+| Más de 3,5 goles | 41% | 33% | 37% | 50% |
+| Ambos marcan | 71% | 78% | 63% | 70% |
+| Portería a cero | 0% | 0% | 32% | 20% |
+| Se queda sin marcar | 29% | 22% | 5% | 10% |
+| xG a favor | 1,16 | 1,05 | 1,78 | 1,66 |
+| xG en contra | 1,93 | 1,58 | 1,66 | 1,93 |
 | Tiros / partido | 11,1 | 11,3 | 14,6 | 14,6 |
-| Tiros a puerta / partido | 3,8 | 4,1 | 4,6 | 4,8 |
-| Tiros recibidos | 16,2 | 14,8 | 15,2 | 16,4 |
-| Tiros a puerta recibidos | 5,7 | 5,7 | 4,6 | 5,1 |
+| Tiros a puerta / partido | 3,8 | 4,1 | 4,5 | 4,8 |
+| Tiros recibidos | 16,2 | 14,8 | 15,4 | 16,4 |
+| Tiros a puerta recibidos | 5,7 | 5,7 | 4,9 | 5,1 |
 | Posesión media % | 45 | 45 | 49 | 51 |
-| Córners a favor | 3,5 | 3,1 | 4,5 | 4,4 |
-| Córners en contra | 4,8 | 4,6 | 4,7 | 4,3 |
-| Córners a favor 1ª parte | 1,5 | 1,6 | 2,2 | 1,8 |
-| Córners a favor 2ª parte | 2,1 | 1,6 | 2,3 | 2,6 |
-| Córners totales del partido | 8,4 | 7,7 | 9,2 | 8,7 |
+| Córners a favor | 3,5 | 3,1 | 4,4 | 4,4 |
+| Córners en contra | 4,8 | 4,6 | 4,8 | 4,3 |
+| Córners a favor 1ª parte | 1,5 | 1,6 | 2,1 | 1,8 |
+| Córners a favor 2ª parte | 2,1 | 1,6 | 2,4 | 2,6 |
+| Córners totales del partido | 8,4 | 7,7 | 9,3 | 8,7 |
 | Córners totales 1ª parte | 4,1 | 3,9 | 4,1 | 3,5 |
-| Córners totales 2ª parte | 4,2 | 3,8 | 5,1 | 5,2 |
-| Más de 8,5 córners | 47% | 33% | 67% | 70% |
-| Más de 9,5 córners | 24% | 11% | 61% | 70% |
-| Más de 10,5 córners | 24% | 11% | 39% | 40% |
-| Faltas cometidas | 11,8 | 10,1 | 12,6 | 13,3 |
-| Faltas recibidas | 11,5 | 12,9 | 10,2 | 8,9 |
-| Amarillas propias | 2,2 | 1,9 | 1,8 | 1,9 |
-| Amarillas del rival | 2,2 | 2,6 | 1,8 | 2,0 |
-| Rojas / partido | 0,06 | 0,00 | 0,17 | 0,10 |
+| Córners totales 2ª parte | 4,2 | 3,8 | 5,2 | 5,2 |
+| Más de 8,5 córners | 47% | 33% | 68% | 70% |
+| Más de 9,5 córners | 24% | 11% | 63% | 70% |
+| Más de 10,5 córners | 24% | 11% | 42% | 40% |
+| Faltas cometidas | 11,8 | 10,1 | 12,4 | 13,3 |
+| Faltas recibidas | 11,5 | 12,9 | 10,1 | 8,9 |
+| Amarillas propias | 2,2 | 1,9 | 1,7 | 1,9 |
+| Amarillas del rival | 2,2 | 2,6 | 1,9 | 2,0 |
+| Rojas / partido | 0,06 | 0,00 | 0,21 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Ipswich | Recibe Ipswich | Tarjetas Ipswich | Goles Brentford | Recibe Brentford | Tarjetas Brentford |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 12 | 1 | 6 | 2 | 1 |
+| 1-15' | 0 | 12 | 1 | 7 | 2 | 1 |
 | 16-30' | 6 | 4 | 2 | 4 | 5 | 5 |
-| 31-45' | 2 | 4 | 10 | 9 | 5 | 3 |
-| 46-60' | 1 | 7 | 8 | 3 | 1 | 2 |
+| 31-45' | 2 | 4 | 10 | 9 | 6 | 4 |
+| 46-60' | 1 | 7 | 8 | 3 | 4 | 2 |
 | 61-75' | 6 | 6 | 7 | 5 | 3 | 9 |
 | 76-90' | 8 | 3 | 11 | 11 | 3 | 15 |
 
@@ -149,33 +149,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Brentford
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Premier League | Brentford 1-4 Newcastle | casa | 3-8 | 16 (3) - 19 (10) | 0-4 |
 | 2026-12-12 | Premier League | Fulham 0-2 Brentford | fuera | 2-8 | 13 (4) - 23 (7) | 1-3 |
 | 2026-12-05 | Premier League | Brentford 1-1 Manchester City | casa | 7-4 | 14 (4) - 17 (7) | 1-1 |
 | 2026-12-02 | Premier League | Brentford 1-1 Arsenal | casa | 3-3 | 13 (4) - 17 (6) | 1-2 |
 | 2026-11-28 | Premier League | Manchester United 0-4 Brentford | fuera | 5-5 | 12 (4) - 25 (8) | 1-3 |
 | 2026-11-23 | Premier League | Brentford 4-0 Everton | casa | 6-3 | 21 (7) - 4 (2) | 0-1 |
-| 2026-11-08 | Premier League | Brighton 2-0 Brentford | fuera | 3-7 | 5 (0) - 20 (6) | 2-4 |
 
 ## Jugadores de Brentford
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| V. Janelt | D | 16 | 1403 | 3 | 1 | 7 | 0,4 | 4 | 0,2 | 21 | 11 | 0,7 | 7 | 1 |
-| K. Ajer | D | 16 | 1369 | 2 | 0 | 7 | 0,4 | 3 | 0,2 | 9 | 8 | 0,5 | 3 | 0 |
-| M. Kayode | D | 18 | 1363 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 21 | 15 | 0,8 | 2 | 0 |
-| C. Kelleher | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| K. Lewis-Potter | D | 17 | 1275 | 5 | 1 | 26 | 1,5 | 9 | 0,5 | 17 | 11 | 0,6 | 0 | 0 |
-| Thiago | F | 15 | 1137 | 5 | 2 | 30 | 2,0 | 11 | 0,7 | 21 | 14 | 0,9 | 4 | 1 |
-| M. Sangaré | M | 18 | 1085 | 0 | 2 | 14 | 0,8 | 3 | 0,2 | 19 | 11 | 0,6 | 2 | 0 |
-| J. Anthony | M | 17 | 1056 | 2 | 7 | 23 | 1,4 | 8 | 0,5 | 17 | 11 | 0,6 | 1 | 0 |
-| K. Schade | M | 17 | 1048 | 4 | 0 | 23 | 1,4 | 10 | 0,6 | 19 | 19 | 1,1 | 4 | 0 |
-| M. Damsgaard | M | 16 | 1047 | 1 | 0 | 15 | 0,9 | 4 | 0,2 | 6 | 8 | 0,5 | 0 | 0 |
-| D. Ouattara | M | 18 | 990 | 2 | 5 | 19 | 1,1 | 5 | 0,3 | 6 | 21 | 1,2 | 0 | 0 |
-| S. van den Berg | D | 9 | 771 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 6 | 5 | 0,6 | 0 | 0 |
-| Y. Yarmolyuk | M | 14 | 640 | 1 | 2 | 5 | 0,4 | 2 | 0,1 | 14 | 7 | 0,5 | 2 | 1 |
+| V. Janelt | M | 17 | 1493 | 3 | 1 | 7 | 0,4 | 4 | 0,2 | 22 | 11 | 0,6 | 7 | 1 |
+| K. Ajer | D | 17 | 1459 | 2 | 0 | 7 | 0,4 | 3 | 0,2 | 11 | 9 | 0,5 | 3 | 0 |
+| M. Kayode | D | 19 | 1453 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 21 | 16 | 0,8 | 2 | 0 |
+| C. Kelleher | G | 16 | 1381 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 0 | 1 |
+| K. Lewis-Potter | D | 18 | 1338 | 5 | 1 | 27 | 1,5 | 9 | 0,5 | 17 | 12 | 0,7 | 0 | 0 |
+| Thiago | F | 16 | 1218 | 5 | 3 | 32 | 2,0 | 12 | 0,8 | 24 | 14 | 0,9 | 4 | 1 |
+| M. Sangaré | M | 19 | 1148 | 0 | 2 | 14 | 0,7 | 3 | 0,2 | 19 | 12 | 0,6 | 2 | 0 |
+| J. Anthony | M | 18 | 1146 | 2 | 7 | 24 | 1,3 | 8 | 0,4 | 17 | 12 | 0,7 | 1 | 0 |
+| M. Damsgaard | M | 17 | 1080 | 1 | 0 | 15 | 0,9 | 4 | 0,2 | 6 | 9 | 0,5 | 0 | 0 |
+| K. Schade | M | 18 | 1075 | 4 | 0 | 23 | 1,3 | 10 | 0,6 | 19 | 20 | 1,1 | 4 | 0 |
+| D. Ouattara | M | 19 | 1053 | 3 | 5 | 20 | 1,1 | 6 | 0,3 | 7 | 21 | 1,1 | 0 | 0 |
+| S. van den Berg | D | 10 | 861 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 6 | 5 | 0,5 | 0 | 0 |
+| Y. Yarmolyuk | M | 15 | 667 | 1 | 2 | 6 | 0,4 | 3 | 0,2 | 14 | 7 | 0,5 | 2 | 1 |
 | Jannik Schuster | D | 7 | 507 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 11 | 4 | 0,6 | 2 | 0 |
 | A. Hickey | D | 13 | 486 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 9 | 10 | 0,8 | 1 | 0 |
-| M. Jensen | M | 12 | 451 | 0 | 2 | 5 | 0,4 | 1 | 0,1 | 6 | 5 | 0,4 | 0 | 0 |
+| M. Jensen | M | 13 | 460 | 0 | 2 | 5 | 0,4 | 1 | 0,1 | 6 | 5 | 0,4 | 0 | 0 |
+| E. Diouf | D | 14 | 430 | 0 | 0 | 6 | 0,4 | 0 | 0,0 | 7 | 6 | 0,4 | 0 | 0 |
 | C. Wilson | F | 12 | 416 | 5 | 0 | 13 | 1,1 | 8 | 0,7 | 8 | 6 | 0,5 | 1 | 0 |
-| E. Diouf | D | 13 | 403 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 7 | 6 | 0,5 | 0 | 0 |
 | N. Collins | D | 6 | 403 | 2 | 0 | 7 | 1,2 | 5 | 0,8 | 5 | 6 | 1,0 | 1 | 0 |
-| H. Valdimarsson | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |
+| H. Valdimarsson | G | 3 | 237 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,3 | 0 | 0 |

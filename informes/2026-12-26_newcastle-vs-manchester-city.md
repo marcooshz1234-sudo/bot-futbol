@@ -1,7 +1,7 @@
 # Newcastle – Manchester City
 **Premier League** · Regular Season - 17 · 26/12/2026 21:00 (hora España) · St. James' Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 22:56_
@@ -51,53 +51,53 @@ _Actualizadas: 18/12 22:56_
 ## Estadísticas de equipo
 | | Newcastle (total) | Newcastle en casa | Manchester City (total) | Manchester City fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 24 | 10 |
-| Forma (últimos 5) | VDVVE | DVEDD | VEDEV | DEEDV |
-| Balance | 8V 4E 6D | 3V 3E 3D | 13V 6E 5D | 5V 2E 3D |
-| Goles a favor / partido | 1,44 | 1,44 | 2,38 | 1,90 |
-| Goles en contra / partido | 1,39 | 1,44 | 1,38 | 1,30 |
-| Goles a favor 1ª parte | 0,56 | 0,67 | 0,79 | 0,40 |
-| Goles a favor 2ª parte | 0,89 | 0,78 | 1,58 | 1,50 |
-| Goles en contra 1ª parte | 0,67 | 0,67 | 0,67 | 0,50 |
-| Goles en contra 2ª parte | 0,72 | 0,78 | 0,71 | 0,80 |
-| Más de 1,5 goles | 72% | 67% | 88% | 90% |
-| Más de 2,5 goles | 56% | 67% | 71% | 70% |
-| Más de 3,5 goles | 39% | 44% | 54% | 40% |
-| Ambos marcan | 56% | 67% | 67% | 70% |
-| Portería a cero | 28% | 0% | 29% | 30% |
-| Se queda sin marcar | 17% | 33% | 4% | 0% |
+| Partidos analizados | 19 | 9 | 24 | 10 |
+| Forma (últimos 5) | VVDVV | DVEDD | VEDEV | DEEDV |
+| Balance | 9V 4E 6D | 3V 3E 3D | 13V 6E 5D | 5V 2E 3D |
+| Goles a favor / partido | 1,58 | 1,44 | 2,38 | 1,90 |
+| Goles en contra / partido | 1,37 | 1,44 | 1,38 | 1,30 |
+| Goles a favor 1ª parte | 0,58 | 0,67 | 0,79 | 0,40 |
+| Goles a favor 2ª parte | 1,00 | 0,78 | 1,58 | 1,50 |
+| Goles en contra 1ª parte | 0,68 | 0,67 | 0,67 | 0,50 |
+| Goles en contra 2ª parte | 0,68 | 0,78 | 0,71 | 0,80 |
+| Más de 1,5 goles | 74% | 67% | 88% | 90% |
+| Más de 2,5 goles | 58% | 67% | 71% | 70% |
+| Más de 3,5 goles | 42% | 44% | 54% | 40% |
+| Ambos marcan | 58% | 67% | 67% | 70% |
+| Portería a cero | 26% | 0% | 29% | 30% |
+| Se queda sin marcar | 16% | 33% | 4% | 0% |
 | xG a favor | 1,33 | 1,43 | 1,94 | 1,71 |
 | xG en contra | 1,59 | 1,72 | 1,21 | 1,10 |
-| Tiros / partido | 14,1 | 14,0 | 15,3 | 13,8 |
-| Tiros a puerta / partido | 4,1 | 3,7 | 5,6 | 5,9 |
+| Tiros / partido | 14,3 | 14,0 | 15,3 | 13,8 |
+| Tiros a puerta / partido | 4,4 | 3,7 | 5,6 | 5,9 |
 | Tiros recibidos | 14,9 | 15,7 | 10,3 | 11,9 |
-| Tiros a puerta recibidos | 4,5 | 4,1 | 3,8 | 3,8 |
-| Posesión media % | 50 | 50 | 62 | 59 |
-| Córners a favor | 6,1 | 5,6 | 6,0 | 5,2 |
-| Córners en contra | 4,1 | 3,8 | 4,0 | 4,5 |
-| Córners a favor 1ª parte | 2,7 | 2,4 | 3,0 | 2,6 |
-| Córners a favor 2ª parte | 3,3 | 3,1 | 3,0 | 2,6 |
-| Córners totales del partido | 10,1 | 9,3 | 10,1 | 9,7 |
+| Tiros a puerta recibidos | 4,4 | 4,1 | 3,8 | 3,8 |
+| Posesión media % | 51 | 50 | 62 | 59 |
+| Córners a favor | 6,2 | 5,6 | 6,0 | 5,2 |
+| Córners en contra | 4,0 | 3,8 | 4,0 | 4,5 |
+| Córners a favor 1ª parte | 2,8 | 2,4 | 3,0 | 2,6 |
+| Córners a favor 2ª parte | 3,4 | 3,1 | 3,0 | 2,6 |
+| Córners totales del partido | 10,2 | 9,3 | 10,1 | 9,7 |
 | Córners totales 1ª parte | 4,4 | 3,9 | 4,8 | 4,9 |
 | Córners totales 2ª parte | 5,7 | 5,4 | 5,3 | 4,8 |
-| Más de 8,5 córners | 61% | 56% | 75% | 70% |
-| Más de 9,5 córners | 39% | 22% | 62% | 50% |
-| Más de 10,5 córners | 33% | 22% | 42% | 40% |
-| Faltas cometidas | 12,9 | 14,1 | 10,5 | 13,0 |
-| Faltas recibidas | 12,1 | 12,1 | 13,5 | 15,9 |
-| Amarillas propias | 2,5 | 2,8 | 1,3 | 2,2 |
-| Amarillas del rival | 2,6 | 2,9 | 1,9 | 2,4 |
+| Más de 8,5 córners | 63% | 56% | 75% | 70% |
+| Más de 9,5 córners | 42% | 22% | 62% | 50% |
+| Más de 10,5 córners | 37% | 22% | 42% | 40% |
+| Faltas cometidas | 12,6 | 14,1 | 10,5 | 13,0 |
+| Faltas recibidas | 11,8 | 12,1 | 13,5 | 15,9 |
+| Amarillas propias | 2,6 | 2,8 | 1,3 | 2,2 |
+| Amarillas del rival | 2,4 | 2,9 | 1,9 | 2,4 |
 | Rojas / partido | 0,11 | 0,22 | 0,04 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Newcastle | Recibe Newcastle | Tarjetas Newcastle | Goles Manchester City | Recibe Manchester City | Tarjetas Manchester City |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 1 | 3 | 6 | 0 |
+| 1-15' | 7 | 3 | 1 | 3 | 6 | 0 |
 | 16-30' | 1 | 1 | 7 | 6 | 6 | 4 |
-| 31-45' | 2 | 9 | 9 | 10 | 4 | 6 |
-| 46-60' | 5 | 4 | 9 | 18 | 7 | 4 |
-| 61-75' | 4 | 2 | 3 | 9 | 4 | 3 |
-| 76-90' | 7 | 7 | 21 | 11 | 6 | 17 |
+| 31-45' | 3 | 9 | 10 | 10 | 4 | 6 |
+| 46-60' | 8 | 4 | 10 | 18 | 7 | 4 |
+| 61-75' | 4 | 2 | 4 | 9 | 4 | 3 |
+| 76-90' | 7 | 7 | 22 | 11 | 6 | 17 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,34 +115,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Newcastle
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Premier League | Brentford 1-4 Newcastle | fuera | 8-3 | 19 (10) - 16 (3) | 4-0 |
 | 2026-12-12 | Premier League | Ipswich 0-3 Newcastle | fuera | 4-5 | 12 (3) - 13 (2) | 2-4 |
 | 2026-12-06 | Premier League | Newcastle 0-1 Sunderland | casa | 16-0 | 20 (4) - 5 (3) | 1-3 |
 | 2026-12-02 | Premier League | Newcastle 2-1 Manchester United | casa | 4-3 | 12 (5) - 13 (3) | 3-3 |
 | 2026-11-29 | Premier League | Brighton 0-1 Newcastle | fuera | 5-3 | 6 (2) - 26 (8) | 4-3 |
 | 2026-11-21 | Premier League | Newcastle 2-2 Arsenal | casa | 6-3 | 12 (3) - 13 (4) | 3-3 |
-| 2026-11-07 | Premier League | Fulham 1-1 Newcastle | fuera | 3-3 | 9 (5) - 11 (5) | 2-0 |
 
 ## Jugadores de Newcastle
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Hall | D | 18 | 1617 | 1 | 2 | 16 | 0,9 | 7 | 0,4 | 16 | 36 | 2,0 | 2 | 0 |
-| L. Horníček | G | 17 | 1530 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
-| H. Barnes | F | 18 | 1502 | 8 | 2 | 44 | 2,4 | 19 | 1,1 | 9 | 22 | 1,2 | 1 | 0 |
-| M. Thiaw | D | 15 | 1256 | 1 | 2 | 5 | 0,3 | 3 | 0,2 | 17 | 9 | 0,6 | 1 | 0 |
-| J. Willock | M | 17 | 1098 | 3 | 2 | 31 | 1,8 | 11 | 0,6 | 19 | 18 | 1,1 | 0 | 0 |
-| L. Miley | D | 15 | 1059 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 12 | 5 | 0,3 | 3 | 0 |
+| L. Hall | D | 19 | 1707 | 1 | 3 | 16 | 0,8 | 7 | 0,4 | 16 | 38 | 2,0 | 2 | 0 |
+| L. Horníček | G | 18 | 1620 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
+| H. Barnes | M | 19 | 1592 | 10 | 3 | 47 | 2,5 | 22 | 1,2 | 9 | 22 | 1,2 | 1 | 0 |
+| M. Thiaw | D | 16 | 1346 | 1 | 2 | 5 | 0,3 | 3 | 0,2 | 18 | 9 | 0,6 | 1 | 0 |
+| L. Miley | D | 16 | 1149 | 0 | 0 | 7 | 0,4 | 2 | 0,1 | 14 | 6 | 0,4 | 3 | 0 |
+| J. Willock | M | 18 | 1129 | 3 | 2 | 32 | 1,8 | 11 | 0,6 | 19 | 18 | 1,0 | 0 | 0 |
 | A. Dedić | D | 15 | 1027 | 0 | 4 | 5 | 0,3 | 0 | 0,0 | 17 | 8 | 0,5 | 2 | 1 |
-| Y. Wissa | F | 17 | 902 | 1 | 1 | 28 | 1,6 | 7 | 0,4 | 17 | 19 | 1,1 | 4 | 0 |
-| Nico González | M | 13 | 858 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 24 | 8 | 0,6 | 3 | 0 |
-| J. Murphy | F | 17 | 820 | 1 | 3 | 15 | 0,9 | 3 | 0,2 | 10 | 12 | 0,7 | 3 | 0 |
-| S. Botman | D | 11 | 813 | 1 | 0 | 5 | 0,5 | 3 | 0,3 | 3 | 6 | 0,5 | 2 | 0 |
-| D. Burn | D | 11 | 810 | 1 | 0 | 9 | 0,8 | 1 | 0,1 | 13 | 6 | 0,5 | 5 | 0 |
-| A. Elanga | M | 13 | 728 | 2 | 1 | 16 | 1,2 | 8 | 0,6 | 6 | 13 | 1,0 | 2 | 0 |
+| Nico González | M | 14 | 934 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 26 | 8 | 0,6 | 4 | 0 |
+| Y. Wissa | F | 18 | 915 | 1 | 1 | 29 | 1,6 | 8 | 0,4 | 17 | 19 | 1,1 | 5 | 0 |
+| J. Murphy | M | 18 | 903 | 1 | 4 | 16 | 0,9 | 4 | 0,2 | 10 | 13 | 0,7 | 3 | 0 |
+| D. Burn | D | 12 | 869 | 1 | 0 | 9 | 0,8 | 1 | 0,1 | 13 | 7 | 0,6 | 5 | 0 |
+| S. Botman | D | 12 | 844 | 1 | 0 | 6 | 0,5 | 3 | 0,2 | 3 | 7 | 0,6 | 2 | 0 |
+| J. Ramsey | M | 14 | 775 | 1 | 1 | 11 | 0,8 | 2 | 0,1 | 19 | 16 | 1,1 | 6 | 1 |
+| A. Elanga | F | 14 | 735 | 2 | 1 | 16 | 1,1 | 8 | 0,6 | 6 | 13 | 0,9 | 2 | 0 |
 | W. Osula | F | 12 | 716 | 1 | 2 | 8 | 0,7 | 1 | 0,1 | 10 | 11 | 0,9 | 2 | 0 |
-| J. Ramsey | M | 13 | 685 | 1 | 0 | 10 | 0,8 | 1 | 0,1 | 19 | 16 | 1,2 | 5 | 1 |
+| M. Fernandez-Pardo | F | 10 | 508 | 3 | 0 | 7 | 0,7 | 4 | 0,4 | 8 | 5 | 0,5 | 0 | 0 |
+| Joelinton | M | 8 | 472 | 1 | 0 | 7 | 0,9 | 1 | 0,1 | 13 | 7 | 0,9 | 4 | 0 |
 | Sean Steur | M | 12 | 450 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 0 | 0,0 | 1 | 0 |
-| M. Fernandez-Pardo | F | 9 | 431 | 2 | 0 | 5 | 0,6 | 3 | 0,3 | 7 | 5 | 0,6 | 0 | 0 |
-| Joelinton | M | 7 | 413 | 0 | 0 | 6 | 0,9 | 0 | 0,0 | 12 | 5 | 0,7 | 3 | 0 |
 | F. Schär | D | 7 | 390 | 0 | 0 | 8 | 1,1 | 1 | 0,1 | 6 | 3 | 0,4 | 4 | 0 |
 | T. Livramento | D | 7 | 230 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 1 | 2 | 0,3 | 1 | 0 |
 

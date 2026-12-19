@@ -1,7 +1,7 @@
 # Lyon – Nancy
 **Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Parc Olympique Lyonnais
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 12:25_

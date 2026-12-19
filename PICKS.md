@@ -1,20 +1,12 @@
 # Picks del Analista
 
-_Generado el 2026-12-19 12:56 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-19 18:06 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Sábado 19/12
-
-**💥 Combi cuota 3-4 · cuota 3,13**
-- RB Leipzig hace más de 4,5 córners (1,67) · RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10
-- Ethan Galbraith: 1+ tiros (1,25) · Ethan Galbraith 10/10
-- Fortuna Sittard o empate (1,50) · Fortuna Sittard 8/10 · Sparta Rotterdam 8/10
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 18:30 | RB Leipzig hace más de 4,5 córners | corners | 1.67 | 80% | RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10 |
-| 15:00 | Amarante hace más de 4,5 córners | corners | 1.67 | 80% | Amarante 7/8 · Chaves (en contra) 5/7 |
-| 16:00 | Ethan Galbraith: 1+ tiros | jugador | 1.25 | 100% | Ethan Galbraith 10/10 |
-| 15:30 | Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt | corners | 1.75 | 75% | Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10 |
 | 18:45 | Fortuna Sittard o empate | resultado | 1.50 | 80% | Fortuna Sittard 8/10 · Sparta Rotterdam 8/10 |
 | 21:00 | Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen | goles | 1.67 | 80% | Utrecht 8/10 · Heerenveen 8/10 |
 | 18:30 | Gana el Cordoba | resultado | 2.25 | 65% | Real Sociedad II 6/10 · Cordoba 7/10 |
@@ -36,10 +28,3 @@ _Generado el 2026-12-19 12:56 (hora España). Cuotas de Bet365. Criterio: cuota 
 | 17:30 | Ambos marcan en Arsenal–Manchester United | goles | 1.67 | 75% | Arsenal 8/10 · Manchester United 7/10 |
 | 16:15 | Tenerife gana alguna de las dos partes | resultado | 1.73 | 75% | Tenerife 7/10 · Oviedo 8/10 |
 | 21:00 | Deportivo La Coruna marca | goles | 1.67 | 75% | Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10 |
-| 16:15 | Mikel Goti: 1+ tiros | jugador | 1.30 | 90% | Mikel Goti 9/10 |
-
-## Sábado 26/12
-
-| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
-|---|---|---|---|---|---|
-| 16:00 | Rodrigo Muniz: 2+ tiros | jugador | 1.25 | 88% | Rodrigo Muniz 7/8 |

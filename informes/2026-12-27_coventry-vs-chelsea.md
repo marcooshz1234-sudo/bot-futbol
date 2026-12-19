@@ -1,0 +1,175 @@
+# Coventry – Chelsea
+**Premier League** · Regular Season - 17 · 27/12/2026 15:00 (hora España) · Coventry Building Society Arena
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+
+## Cuotas Bet365
+_Actualizadas: 19/12 17:59_
+
+- **1X2:** 1 **4.33**  ·  X **4.10**  ·  2 **1.67**
+- **Doble oportunidad:** 1X **2.15**  ·  12 **1.22**  ·  X2 **1.20**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.38** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+- **Goles del local:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **1X2 descanso:** 1 **4.50**  ·  X **2.50**  ·  2 **2.20**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.36**
+- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.25**
+- **Win Both Halves:** 1 **17.00**  ·  2 **4.33**
+- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.00**  ·  Home/No **10.00**  ·  Draw/No **17.00**  ·  Away/No **3.40**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.10**
+- **Away Player Shots On Target Total:** Moises Caicedo **51.00**  ·  Caleb Yirenkyi **34.00**  ·  Jorrel Hato **23.00**  ·  Frank Onyeka **41.00**  ·  Stephen Mfuni **26.00**  ·  Brandon Thomas-Asante **41.00**  ·  Ellis Simms **8.00**  ·  Yann Gboho **21.00**  ·  Matt Grimes **101.00**  ·  Ephron Mason-Clark **26.00**  ·  Jack Rudoni **11.00**  ·  Tatsuhiro Sakamoto **51.00**  ·  Victor Torp **41.00**  ·  Milan van Ewijk **126.00**  ·  Bobby Thomas **15.00**  ·  Jay Dasilva **151.00**  ·  Joel Latibeaudiere **23.00**  ·  Kaine Kesler-Hayden **67.00**  ·  Gustavo Hamer **41.00**  ·  Emanuel Emegha **9.50**  ·  Sidiki Cherif **21.00**  ·  Romeo Lavia **15.00**  ·  Pep Chavarria **81.00**  ·  Jordan Henderson **126.00**  ·  Valentin Barco **41.00**  ·  Geovany Quenda **34.00**  ·  Mahdi Nicoll-Jazuli **41.00**  ·  Olutayo Subuloye **17.00**  ·  Maxence Lacroix **12.00**  ·  Taiwo Awoniyi **10.00**  ·  Cole Palmer **15.00**  ·  Levi Colwill **17.00**  ·  Malo Gusto **51.00**  ·  Wesley Fofana **13.00**  ·  Morgan Rogers **26.00**  ·  Danny Welbeck **8.00**  ·  Ethan Pinnock **19.00**  ·  Estevao **26.00**  ·  Joao Pedro **9.00**  ·  Pedro Neto **29.00**  ·  Loum Tchaouna **41.00**  ·  Josh Acheampong **26.00**  ·  Marco Palestra **51.00**  ·  Jamie Bynoe-Gittens **34.00**
+- **Home Player Shots:** Ellis Simms - 1 **1.05**  ·  Sidiki Cherif - 1 **1.08**  ·  Taiwo Awoniyi - 1 **1.05**  ·  Brandon Thomas-Asante - 1 **1.10**  ·  Ephron Mason-Clark - 1 **1.14**  ·  Gustavo Hamer - 1 **1.20**  ·  Victor Torp - 1 **1.20**  ·  Jack Rudoni - 1 **1.11**  ·  Loum Tchaouna - 1 **1.17**  ·  Tatsuhiro Sakamoto - 1 **1.40**  ·  Frank Onyeka - 1 **1.44**  ·  Caleb Yirenkyi - 1 **1.44**  ·  Kaine Kesler-Hayden - 1 **1.53**  ·  Bobby Thomas - 1 **1.73**  ·  Matt Grimes - 1 **1.83**  ·  Milan van Ewijk - 1 **2.25**  ·  Jay Dasilva - 1 **2.50**  ·  Joel Latibeaudiere - 1 **2.50**  ·  Ellis Simms - 2 **1.28**  ·  Sidiki Cherif - 2 **1.40**  ·  Taiwo Awoniyi - 2 **1.30**  ·  Brandon Thomas-Asante - 2 **1.44**  ·  Ephron Mason-Clark - 2 **1.62**  ·  Gustavo Hamer - 2 **1.83**  ·  Victor Torp - 2 **1.83**  ·  Jack Rudoni - 2 **1.50**  ·  Loum Tchaouna - 2 **1.73**  ·  Tatsuhiro Sakamoto - 2 **2.62**  ·  Frank Onyeka - 2 **3.00**  ·  Caleb Yirenkyi - 2 **3.00**  ·  Kaine Kesler-Hayden - 2 **3.40**  ·  Bobby Thomas - 2 **4.33**  ·  Matt Grimes - 2 **5.00**  ·  Milan van Ewijk - 2 **8.00**  ·  Jay Dasilva - 2 **9.00**  ·  Joel Latibeaudiere - 2 **9.00**  ·  Ellis Simms - 3 **1.80**  ·  Sidiki Cherif - 3 **2.20**  ·  Taiwo Awoniyi - 3 **1.83**  ·  Brandon Thomas-Asante - 3 **2.25**  ·  Ephron Mason-Clark - 3 **2.75**  ·  Gustavo Hamer - 3 **3.75**  ·  Victor Torp - 3 **3.75**  ·  Jack Rudoni - 3 **2.50**  ·  Loum Tchaouna - 3 **3.25**  ·  Tatsuhiro Sakamoto - 3 **6.00**  ·  Frank Onyeka - 3 **8.00**  ·  Caleb Yirenkyi - 3 **7.00**  ·  Kaine Kesler-Hayden - 3 **9.00**  ·  Bobby Thomas - 3 **13.00**  ·  Matt Grimes - 3 **15.00**  ·  Milan van Ewijk - 3 **21.00**  ·  Jay Dasilva - 3 **21.00**  ·  Joel Latibeaudiere - 3 **21.00**  ·  Ellis Simms - 4 **3.00**  ·  Sidiki Cherif - 4 **3.75**  ·  Taiwo Awoniyi - 4 **3.00**  ·  Brandon Thomas-Asante - 4 **4.00**  ·  Ephron Mason-Clark - 4 **5.50**  ·  Gustavo Hamer - 4 **8.00**  ·  Victor Torp - 4 **8.00**  ·  Jack Rudoni - 4 **4.50**  ·  Loum Tchaouna - 4 **6.50**  ·  Tatsuhiro Sakamoto - 4 **15.00**  ·  Frank Onyeka - 4 **19.00**  ·  Caleb Yirenkyi - 4 **19.00**  ·  Kaine Kesler-Hayden - 4 **21.00**  ·  Ellis Simms - 5 **5.50**  ·  Sidiki Cherif - 5 **8.00**  ·  Taiwo Awoniyi - 5 **5.50**  ·  Brandon Thomas-Asante - 5 **9.00**  ·  Ephron Mason-Clark - 5 **13.00**  ·  Gustavo Hamer - 5 **19.00**  ·  Victor Torp - 5 **19.00**  ·  Jack Rudoni - 5 **10.00**  ·  Loum Tchaouna - 5 **15.00**  ·  Ellis Simms - 6 **11.00**  ·  Sidiki Cherif - 6 **15.00**  ·  Taiwo Awoniyi - 6 **11.00**  ·  Brandon Thomas-Asante - 6 **17.00**  ·  Ephron Mason-Clark - 6 **21.00**  ·  Jack Rudoni - 6 **19.00**  ·  Ellis Simms - 7 **21.00**  ·  Sidiki Cherif - 7 **21.00**  ·  Taiwo Awoniyi - 7 **21.00**  ·  Yann Gboho - 1 **1.05**  ·  Yann Gboho - 2 **1.28**  ·  Yann Gboho - 3 **1.80**  ·  Yann Gboho - 4 **3.00**  ·  Yann Gboho - 5 **5.50**  ·  Yann Gboho - 6 **11.00**  ·  Yann Gboho - 7 **21.00**  ·  Stephen Mfuni - 1 **1.83**  ·  Stephen Mfuni - 2 **5.00**  ·  Stephen Mfuni - 3 **15.00**  ·  Ethan Pinnock - 1 **2.25**  ·  Ethan Pinnock - 2 **8.00**  ·  Ethan Pinnock - 3 **21.00**
+- **Away Player Shots:** Danny Welbeck - 1 **1.01**  ·  Cole Palmer - 1 **1.02**  ·  Joao Pedro - 1 **1.02**  ·  Estevao - 1 **1.03**  ·  Pedro Neto - 1 **1.07**  ·  Morgan Rogers - 1 **1.02**  ·  Jamie Bynoe-Gittens - 1 **1.08**  ·  Geovany Quenda - 1 **1.14**  ·  Valentin Barco - 1 **1.30**  ·  Marco Palestra - 1 **1.36**  ·  Romeo Lavia - 1 **1.44**  ·  Maxence Lacroix - 1 **1.53**  ·  Malo Gusto - 1 **1.50**  ·  Pep Chavarria - 1 **1.53**  ·  Josh Acheampong - 1 **1.73**  ·  Moises Caicedo - 1 **1.62**  ·  Jorrel Hato - 1 **1.73**  ·  Levi Colwill - 1 **1.73**  ·  Wesley Fofana - 1 **1.73**  ·  Danny Welbeck - 2 **1.07**  ·  Cole Palmer - 2 **1.14**  ·  Joao Pedro - 2 **1.12**  ·  Estevao - 2 **1.18**  ·  Pedro Neto - 2 **1.36**  ·  Morgan Rogers - 2 **1.14**  ·  Jamie Bynoe-Gittens - 2 **1.40**  ·  Geovany Quenda - 2 **1.62**  ·  Valentin Barco - 2 **2.25**  ·  Marco Palestra - 2 **2.50**  ·  Romeo Lavia - 2 **3.00**  ·  Maxence Lacroix - 2 **3.40**  ·  Malo Gusto - 2 **3.25**  ·  Pep Chavarria - 2 **3.40**  ·  Josh Acheampong - 2 **4.33**  ·  Moises Caicedo - 2 **3.75**  ·  Jorrel Hato - 2 **4.33**  ·  Levi Colwill - 2 **4.33**  ·  Wesley Fofana - 2 **4.33**  ·  Danny Welbeck - 3 **1.25**  ·  Cole Palmer - 3 **1.44**  ·  Joao Pedro - 3 **1.40**  ·  Estevao - 3 **1.57**  ·  Pedro Neto - 3 **2.00**  ·  Morgan Rogers - 3 **1.44**  ·  Jamie Bynoe-Gittens - 3 **2.20**  ·  Geovany Quenda - 3 **2.75**  ·  Valentin Barco - 3 **5.00**  ·  Marco Palestra - 3 **6.00**  ·  Romeo Lavia - 3 **7.00**  ·  Maxence Lacroix - 3 **9.00**  ·  Malo Gusto - 3 **8.00**  ·  Pep Chavarria - 3 **9.00**  ·  Josh Acheampong - 3 **13.00**  ·  Moises Caicedo - 3 **11.00**  ·  Jorrel Hato - 3 **13.00**  ·  Levi Colwill - 3 **13.00**  ·  Wesley Fofana - 3 **13.00**  ·  Danny Welbeck - 4 **1.62**  ·  Cole Palmer - 4 **2.00**  ·  Joao Pedro - 4 **1.91**  ·  Estevao - 4 **2.38**  ·  Pedro Neto - 4 **3.50**  ·  Morgan Rogers - 4 **2.00**  ·  Jamie Bynoe-Gittens - 4 **3.75**  ·  Geovany Quenda - 4 **5.50**  ·  Valentin Barco - 4 **11.00**  ·  Marco Palestra - 4 **15.00**  ·  Romeo Lavia - 4 **19.00**  ·  Maxence Lacroix - 4 **21.00**  ·  Malo Gusto - 4 **21.00**  ·  Pep Chavarria - 4 **21.00**  ·  Danny Welbeck - 5 **2.25**  ·  Cole Palmer - 5 **3.40**  ·  Joao Pedro - 5 **3.00**  ·  Estevao - 5 **4.00**  ·  Pedro Neto - 5 **7.00**  ·  Morgan Rogers - 5 **3.40**  ·  Jamie Bynoe-Gittens - 5 **8.00**  ·  Geovany Quenda - 5 **13.00**  ·  Valentin Barco - 5 **21.00**  ·  Danny Welbeck - 6 **3.50**  ·  Cole Palmer - 6 **5.50**  ·  Joao Pedro - 6 **5.00**  ·  Estevao - 6 **7.00**  ·  Pedro Neto - 6 **13.00**  ·  Morgan Rogers - 6 **5.50**  ·  Jamie Bynoe-Gittens - 6 **15.00**  ·  Geovany Quenda - 6 **21.00**  ·  Danny Welbeck - 7 **6.00**  ·  Cole Palmer - 7 **11.00**  ·  Joao Pedro - 7 **10.00**  ·  Estevao - 7 **15.00**  ·  Pedro Neto - 7 **21.00**  ·  Danny Welbeck - 8 **11.00**  ·  Cole Palmer - 8 **19.00**  ·  Estevao - 8 **21.00**  ·  Danny Welbeck - 9 **19.00**  ·  Moises Caicedo - 4 **21.00**  ·  Morgan Rogers - 7 **11.00**  ·  Emanuel Emegha - 1 **1.03**  ·  Jordan Henderson - 1 **1.62**  ·  Emanuel Emegha - 2 **1.20**  ·  Jordan Henderson - 2 **3.75**  ·  Emanuel Emegha - 3 **1.57**  ·  Jordan Henderson - 3 **11.00**  ·  Emanuel Emegha - 4 **2.38**  ·  Emanuel Emegha - 5 **4.00**  ·  Emanuel Emegha - 6 **8.00**  ·  Jordan Henderson - 4 **21.00**  ·  Emanuel Emegha - 7 **15.00**  ·  Joao Pedro - 8 **17.00**  ·  Emanuel Emegha - 8 **21.00**  ·  Morgan Rogers - 8 **19.00**  ·  Mahdi Nicoll-Jazuli - 1 **1.33**  ·  Mahdi Nicoll-Jazuli - 2 **2.38**  ·  Mahdi Nicoll-Jazuli - 3 **5.50**  ·  Mahdi Nicoll-Jazuli - 4 **13.00**  ·  Olutayo Subuloye - 1 **1.62**  ·  Olutayo Subuloye - 2 **3.75**  ·  Olutayo Subuloye - 3 **11.00**  ·  Olutayo Subuloye - 4 **21.00**
+- **Anytime Goal Scorer:** Moises Caicedo **8.50**  ·  Caleb Yirenkyi **7.00**  ·  Jorrel Hato **9.50**  ·  Frank Onyeka **8.50**  ·  Stephen Mfuni **11.00**  ·  Brandon Thomas-Asante **3.75**  ·  Ellis Simms **3.40**  ·  Yann Gboho **3.40**  ·  Matt Grimes **11.00**  ·  Ephron Mason-Clark **4.33**  ·  Jack Rudoni **4.33**  ·  Tatsuhiro Sakamoto **6.50**  ·  Victor Torp **5.00**  ·  Milan van Ewijk **13.00**  ·  Bobby Thomas **9.50**  ·  Jay Dasilva **17.00**  ·  Joel Latibeaudiere **17.00**  ·  Kaine Kesler-Hayden **7.50**  ·  Gustavo Hamer **5.00**  ·  Emanuel Emegha **2.50**  ·  Sidiki Cherif **3.60**  ·  Romeo Lavia **7.00**  ·  Pep Chavarria **8.50**  ·  Jordan Henderson **8.50**  ·  Valentin Barco **6.50**  ·  Geovany Quenda **4.33**  ·  Mahdi Nicoll-Jazuli **6.00**  ·  Olutayo Subuloye **8.50**  ·  Maxence Lacroix **9.50**  ·  Taiwo Awoniyi **3.10**  ·  Cole Palmer **2.30**  ·  Levi Colwill **9.50**  ·  Malo Gusto **9.50**  ·  Wesley Fofana **9.50**  ·  Morgan Rogers **2.88**  ·  Danny Welbeck **2.30**  ·  Ethan Pinnock **13.00**  ·  Estevao **2.88**  ·  Joao Pedro **2.20**  ·  Pedro Neto **3.40**  ·  Loum Tchaouna **5.00**  ·  Josh Acheampong **9.50**  ·  Marco Palestra **8.50**  ·  Jamie Bynoe-Gittens **3.60**
+- **Player to Score or Assist:** Moises Caicedo **4.75**  ·  Caleb Yirenkyi **4.33**  ·  Jorrel Hato **4.33**  ·  Frank Onyeka **5.00**  ·  Stephen Mfuni **7.50**  ·  Brandon Thomas-Asante **2.75**  ·  Ellis Simms **2.75**  ·  Yann Gboho **2.40**  ·  Matt Grimes **6.00**  ·  Ephron Mason-Clark **2.62**  ·  Jack Rudoni **2.88**  ·  Tatsuhiro Sakamoto **3.60**  ·  Victor Torp **3.00**  ·  Milan van Ewijk **5.50**  ·  Bobby Thomas **6.00**  ·  Jay Dasilva **8.50**  ·  Joel Latibeaudiere **10.00**  ·  Kaine Kesler-Hayden **4.33**  ·  Gustavo Hamer **2.75**  ·  Emanuel Emegha **1.91**  ·  Sidiki Cherif **2.75**  ·  Romeo Lavia **3.75**  ·  Pep Chavarria **3.75**  ·  Jordan Henderson **3.60**  ·  Valentin Barco **2.88**  ·  Geovany Quenda **2.10**  ·  Mahdi Nicoll-Jazuli **3.20**  ·  Olutayo Subuloye **5.00**  ·  Maxence Lacroix **6.00**  ·  Taiwo Awoniyi **2.60**  ·  Cole Palmer **1.62**  ·  Levi Colwill **6.00**  ·  Malo Gusto **3.60**  ·  Wesley Fofana **6.50**  ·  Morgan Rogers **1.80**  ·  Danny Welbeck **1.95**  ·  Ethan Pinnock **9.50**  ·  Estevao **1.91**  ·  Joao Pedro **1.67**  ·  Pedro Neto **2.10**  ·  Loum Tchaouna **3.60**  ·  Josh Acheampong **4.50**  ·  Marco Palestra **3.75**  ·  Jamie Bynoe-Gittens **2.25**
+
+## Estadísticas de equipo
+| | Coventry (total) | Coventry en casa | Chelsea (total) | Chelsea fuera |
+|---|---|---|---|---|
+| Partidos analizados | 18 | 9 | 18 | 8 |
+| Forma (últimos 5) | EDDVD | DVVVD | EVVDD | EDDEV |
+| Balance | 6V 1E 11D | 4V 0E 5D | 9V 3E 6D | 2V 2E 4D |
+| Goles a favor / partido | 1,22 | 1,44 | 2,17 | 1,50 |
+| Goles en contra / partido | 2,17 | 2,22 | 1,72 | 1,88 |
+| Goles a favor 1ª parte | 0,50 | 0,78 | 0,72 | 0,62 |
+| Goles a favor 2ª parte | 0,72 | 0,67 | 1,44 | 0,88 |
+| Goles en contra 1ª parte | 1,00 | 0,78 | 0,56 | 0,62 |
+| Goles en contra 2ª parte | 1,17 | 1,44 | 1,17 | 1,25 |
+| Más de 1,5 goles | 78% | 78% | 94% | 88% |
+| Más de 2,5 goles | 67% | 67% | 67% | 62% |
+| Más de 3,5 goles | 56% | 67% | 44% | 38% |
+| Ambos marcan | 50% | 44% | 61% | 62% |
+| Portería a cero | 11% | 11% | 22% | 12% |
+| Se queda sin marcar | 39% | 44% | 17% | 25% |
+| xG a favor | 1,15 | 1,36 | 1,58 | 1,27 |
+| xG en contra | 1,85 | 1,76 | 1,60 | 1,99 |
+| Tiros / partido | 11,7 | 13,3 | 14,8 | 12,2 |
+| Tiros a puerta / partido | 3,9 | 4,6 | 5,8 | 4,2 |
+| Tiros recibidos | 17,1 | 15,3 | 12,3 | 11,6 |
+| Tiros a puerta recibidos | 5,4 | 4,9 | 4,9 | 5,6 |
+| Posesión media % | 42 | 44 | 52 | 51 |
+| Córners a favor | 3,6 | 3,9 | 5,6 | 5,0 |
+| Córners en contra | 5,7 | 5,4 | 4,9 | 5,4 |
+| Córners a favor 1ª parte | 1,6 | 1,9 | 2,6 | 1,9 |
+| Córners a favor 2ª parte | 2,0 | 2,0 | 3,1 | 3,1 |
+| Córners totales del partido | 9,3 | 9,3 | 10,5 | 10,4 |
+| Córners totales 1ª parte | 4,3 | 4,2 | 5,2 | 4,6 |
+| Córners totales 2ª parte | 5,0 | 5,1 | 5,3 | 5,8 |
+| Más de 8,5 córners | 56% | 56% | 67% | 62% |
+| Más de 9,5 córners | 44% | 56% | 67% | 62% |
+| Más de 10,5 córners | 22% | 22% | 50% | 50% |
+| Faltas cometidas | 10,9 | 10,7 | 9,1 | 10,2 |
+| Faltas recibidas | 11,7 | 11,3 | 12,8 | 12,6 |
+| Amarillas propias | 1,3 | 1,1 | 2,0 | 3,0 |
+| Amarillas del rival | 1,4 | 1,8 | 2,8 | 2,5 |
+| Rojas / partido | 0,06 | 0,11 | 0,06 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Coventry | Recibe Coventry | Tarjetas Coventry | Goles Chelsea | Recibe Chelsea | Tarjetas Chelsea |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 7 | 2 | 7 | 1 | 3 |
+| 16-30' | 3 | 5 | 5 | 3 | 5 | 3 |
+| 31-45' | 2 | 6 | 3 | 3 | 4 | 7 |
+| 46-60' | 6 | 7 | 4 | 9 | 9 | 6 |
+| 61-75' | 1 | 5 | 5 | 7 | 5 | 8 |
+| 76-90' | 6 | 9 | 6 | 10 | 7 | 13 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+_Sin precedentes recientes._
+
+## Últimos partidos de Coventry
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | Premier League | Bournemouth 1-1 Coventry | fuera | 3-14 | 7 (3) - 22 (8) | 1-1 |
+| 2026-12-13 | Premier League | Coventry 0-6 Aston Villa | casa | 4-6 | 14 (0) - 17 (8) | 2-2 |
+| 2026-12-05 | Premier League | Manchester United 3-1 Coventry | fuera | 5-4 | 10 (6) - 24 (10) | 2-1 |
+| 2026-12-01 | Premier League | Coventry 2-0 Ipswich | casa | 4-7 | 21 (8) - 13 (2) | 0-2 |
+| 2026-11-28 | Premier League | Leeds 3-0 Coventry | fuera | 3-9 | 8 (3) - 22 (6) | 1-1 |
+| 2026-11-21 | Premier League | Coventry 3-2 Crystal Palace | casa | 4-6 | 11 (7) - 14 (5) | 1-2 |
+
+## Jugadores de Coventry
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| C. Rushworth | G | 16 | 1440 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| B. Thomas | D | 16 | 1353 | 0 | 0 | 13 | 0,8 | 1 | 0,1 | 14 | 15 | 0,9 | 0 | 0 |
+| E. Pinnock | D | 16 | 1350 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 5 | 3 | 0,2 | 2 | 0 |
+| M. van Ewijk | M | 15 | 1322 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 8 | 10 | 0,7 | 3 | 0 |
+| J. Rudoni | M | 17 | 1285 | 5 | 3 | 25 | 1,5 | 11 | 0,6 | 16 | 24 | 1,4 | 1 | 0 |
+| J. Dasilva | M | 13 | 1095 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 6 | 1 | 0,1 | 2 | 0 |
+| T. Sakamoto | M | 14 | 980 | 3 | 0 | 13 | 0,9 | 4 | 0,3 | 20 | 16 | 1,1 | 1 | 0 |
+| M. Grimes | M | 14 | 963 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 10 | 6 | 0,4 | 1 | 0 |
+| S. Mfuni | M | 12 | 925 | 1 | 0 | 9 | 0,8 | 5 | 0,4 | 10 | 11 | 0,9 | 1 | 0 |
+| B. Thomas-Asante | F | 17 | 896 | 2 | 2 | 27 | 1,6 | 12 | 0,7 | 8 | 26 | 1,5 | 0 | 0 |
+| Caleb Marfo Yirenkyi | M | 14 | 856 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 29 | 13 | 0,9 | 5 | 0 |
+| V. Torp | M | 14 | 826 | 2 | 2 | 19 | 1,4 | 7 | 0,5 | 8 | 13 | 0,9 | 1 | 0 |
+| T. Awoniyi | F | 10 | 561 | 3 | 1 | 14 | 1,4 | 6 | 0,6 | 6 | 4 | 0,4 | 0 | 1 |
+| F. Onyeka | M | 12 | 538 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 11 | 14 | 1,2 | 1 | 0 |
+| G. Hamer | M | 14 | 527 | 0 | 1 | 7 | 0,5 | 0 | 0,0 | 10 | 5 | 0,4 | 2 | 0 |
+| S. Cherif | F | 14 | 497 | 1 | 0 | 10 | 0,7 | 3 | 0,2 | 2 | 9 | 0,6 | 0 | 0 |
+| A. Amenda | D | 7 | 481 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 7 | 0 | 0,0 | 1 | 0 |
+| Y. Gboho | F | 9 | 480 | 1 | 0 | 14 | 1,6 | 6 | 0,7 | 8 | 11 | 1,2 | 0 | 0 |
+| E. Mason-Clark | M | 11 | 424 | 1 | 0 | 5 | 0,5 | 4 | 0,4 | 10 | 7 | 0,6 | 0 | 0 |
+| L. Tchaouna | F | 6 | 250 | 0 | 0 | 6 | 1,0 | 3 | 0,5 | 1 | 3 | 0,5 | 0 | 0 |
+
+## Últimos partidos de Chelsea
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | Premier League | Manchester City 3-3 Chelsea | fuera | 5-13 | 7 (3) - 15 (6) | 4-2 |
+| 2026-12-05 | Premier League | Chelsea 3-0 Liverpool | casa | 7-3 | 23 (10) - 9 (2) | 4-3 |
+| 2026-12-02 | Premier League | Chelsea 2-1 Crystal Palace | casa | 12-1 | 24 (10) - 9 (2) | 1-4 |
+| 2026-11-27 | Premier League | Nottingham Forest 3-2 Chelsea | fuera | 2-1 | 9 (3) - 10 (7) | 3-2 |
+| 2026-11-21 | Premier League | Chelsea 1-4 Leeds | casa | 3-2 | 14 (3) - 21 (8) | 1-3 |
+| 2026-11-08 | Premier League | Sunderland 1-0 Chelsea | fuera | 2-2 | 10 (4) - 9 (2) | 4-5 |
+
+## Jugadores de Chelsea
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Rogers | M | 18 | 1536 | 7 | 5 | 37 | 2,1 | 17 | 0,9 | 19 | 24 | 1,3 | 3 | 0 |
+| C. Palmer | M | 17 | 1466 | 6 | 3 | 47 | 2,8 | 19 | 1,1 | 14 | 27 | 1,6 | 3 | 1 |
+| Pedro Neto | M | 18 | 1282 | 4 | 5 | 23 | 1,3 | 15 | 0,8 | 13 | 9 | 0,5 | 4 | 0 |
+| L. Colwill | D | 16 | 1263 | 2 | 0 | 9 | 0,6 | 3 | 0,2 | 11 | 5 | 0,3 | 4 | 0 |
+| Joshua Kofi Acheampong | D | 16 | 1217 | 0 | 1 | 7 | 0,4 | 1 | 0,1 | 7 | 11 | 0,7 | 2 | 0 |
+| R. Lavia | M | 15 | 1020 | 1 | 1 | 7 | 0,5 | 2 | 0,1 | 14 | 28 | 1,9 | 3 | 0 |
+| Pep Chavarría | D | 15 | 1000 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 9 | 10 | 0,7 | 1 | 0 |
+| E. Martínez | G | 11 | 975 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,5 | 1 | 0 |
+| M. Caicedo | M | 12 | 878 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 13 | 22 | 1,8 | 3 | 0 |
+| M. Lacroix | D | 11 | 865 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 7 | 5 | 0,5 | 1 | 0 |
+| J. Henderson | M | 10 | 776 | 2 | 1 | 4 | 0,4 | 3 | 0,3 | 5 | 1 | 0,1 | 2 | 0 |
+| W. Fofana | D | 10 | 745 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 8 | 11 | 1,1 | 3 | 0 |
+| M. Gusto | D | 14 | 603 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 4 | 4 | 0,3 | 0 | 0 |
+| D. Welbeck | F | 16 | 566 | 3 | 0 | 12 | 0,8 | 5 | 0,3 | 7 | 1 | 0,1 | 0 | 0 |
+| M. Penders | G | 7 | 555 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| João Pedro | F | 7 | 538 | 5 | 3 | 14 | 2,0 | 9 | 1,3 | 7 | 14 | 2,0 | 1 | 0 |
+| Estêvão | F | 14 | 442 | 2 | 0 | 19 | 1,4 | 9 | 0,6 | 8 | 11 | 0,8 | 0 | 0 |
+| J. Hato | M | 7 | 437 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 4 | 2 | 0,3 | 0 | 0 |
+| Reece James | M | 6 | 404 | 0 | 0 | 8 | 1,3 | 5 | 0,8 | 5 | 2 | 0,3 | 1 | 0 |
+| M. Palestra | D | 9 | 367 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 2 | 9 | 1,0 | 0 | 0 |
