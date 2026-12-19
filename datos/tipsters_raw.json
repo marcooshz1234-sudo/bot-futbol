@@ -1489,13 +1489,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48124",
-   "fecha": "2026-12-14T18:25",
-   "texto": "4",
-   "foto": false,
-   "visto": "2026-12-14T18:25"
-  },
-  {
    "id": "-1001468963672/48125",
    "fecha": "2026-12-14T18:49",
    "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
@@ -2972,6 +2965,14 @@
    "texto": "🤟🏽 STAKAZO 10 LOW COST! ⚽️🎁\n\n• Las plazas están volando como era de esperar, solo daros las gracias por la confianza depositada en mi trabajo. 🤝 \n\n🛒 Para obtener apuesta https://tipsterperez.tipsterpage.com/WA735bM5",
    "foto": false,
    "visto": "2026-12-19T15:15"
+  },
+  {
+   "id": "-1001468963672/48337",
+   "fecha": "2026-12-19T15:58",
+   "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
+   "foto": true,
+   "visto": "2026-12-19T16:03",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48337.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -25820,6 +25821,36 @@
    "foto": true,
    "visto": "2026-12-18T20:17",
    "foto_ruta": "datos/tipsters_fotos/Pick_Maestro_295.jpg"
+  },
+  {
+   "id": "-1003556259193/296",
+   "fecha": "2026-12-19T15:52",
+   "texto": "https://x.com/picksbeets/status/2134300705544663284?s=52\n🪜 y cuota 7,50 vamos a calentar motores!",
+   "foto": true,
+   "visto": "2026-12-19T16:03",
+   "foto_ruta": "datos/tipsters_fotos/Pick_Maestro_296.jpg"
+  },
+  {
+   "id": "-1003556259193/297",
+   "fecha": "2026-12-19T15:53",
+   "texto": "Ya hemos vuelto , y tengo tiempo para analizar las cosas con ustedes señores!",
+   "foto": false,
+   "visto": "2026-12-19T16:03"
+  },
+  {
+   "id": "-1003556259193/299",
+   "fecha": "2026-12-19T15:57",
+   "texto": "Listo",
+   "foto": false,
+   "visto": "2026-12-19T16:03"
+  },
+  {
+   "id": "-1003556259193/298",
+   "fecha": "2026-12-19T15:57",
+   "texto": "https://x.com/picksbeets/status/2134302018600579140?s=52",
+   "foto": true,
+   "visto": "2026-12-19T16:03",
+   "foto_ruta": "datos/tipsters_fotos/Pick_Maestro_298.jpg"
   }
  ],
  "ICARDI | PICKS": [
