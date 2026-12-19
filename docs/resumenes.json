@@ -5849,14 +5849,14 @@
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -5882,13 +5882,19 @@
         "titulo": "🥊 EL DUELO DE TIROS 🥊",
         "estado": "pendiente",
         "cuota": 2.11
+      },
+      {
+        "id": "2026-12-19-loca-th-0400-hora",
+        "titulo": "⏰ TODO A LAS 15:30 ⏰",
+        "estado": "pendiente",
+        "cuota": 5.37
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 27
+      "total": 28
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
