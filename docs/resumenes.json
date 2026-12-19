@@ -5695,8 +5695,8 @@
     "cuentas": {
       "verde": 2,
       "rojo": 16,
-      "pendiente": 2,
-      "sin_datos": 3,
+      "pendiente": 1,
+      "sin_datos": 4,
       "no_jugo": 0,
       "sin_resolver": 5
     },
@@ -5830,7 +5830,7 @@
       {
         "id": "2026-12-19-loca-th-noche-2130-ganaambos",
         "titulo": "👑⚽ GANA Y AMBOS MARCAN 👑⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 63.03
       },
       {
@@ -5845,18 +5845,18 @@
       "rojo": 16,
       "total": 32
     },
-    "texto": "📊 BALANCE DEL VIERNES: 2 DE 18 EN VERDE 📊\n\n❌ 🤑 COMBI POR 57,22 🤑 · 57,22\n❌ 💰🚀 COMBI x31,26 💰🚀 · 31,26\n❌ 🎰 LA CENTENARIA x50,58 🎰 · 50,58\n❌ 🎰 LA DE x29,20 🎰 · 29,20\n❌ Pick para el viernes de Serie A ⚽ · 1,55\n❌ 💰🚀 COMBI x355 💰🚀\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55\n❌ 🧨 LA CENTENARIA x83,66 🧨 · 83,66\n❌ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39\n❌ Vamos con la combi del viernes familia 🔥\n❔ Pick de Serie A 🇮🇹🟨 · 1,66 · faltan datos\n❌ 🧨 COMBI x391 🧨\n✅ Pick de Copa de Francia 🇫🇷 · 1,57\n❌ 🧨 COMBI POR 128 🧨\n❔ Hoy hay partidazo: Frosinone 🆚 Lazio 🇮🇹⭐ · faltan datos\n❌ 🤑💸 LA DE x32,62 🤑💸 · 32,62\n✅ Corvinul Hunedoara o empate · 1,54\n❌ 🪜 Reto escalera · Día 2/7\n❔ 🤑 LA CENTENARIA x52,05 🤑 · 52,05 · faltan datos\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n\n✅ 2 acertadas · ❌ 16 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 2 DE 18 EN VERDE 📊\n\n❌ 🤑 COMBI POR 57,22 🤑 · 57,22\n❌ 💰🚀 COMBI x31,26 💰🚀 · 31,26\n❌ 🎰 LA CENTENARIA x50,58 🎰 · 50,58\n❌ 🎰 LA DE x29,20 🎰 · 29,20\n❌ Pick para el viernes de Serie A ⚽ · 1,55\n❌ 💰🚀 COMBI x355 💰🚀\n⏳ Dayot Upamecano: 1+ tiro · 1,40 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💰🚀 LA CENTENARIA x75,55 💰🚀 · 75,55\n❌ 🧨 LA CENTENARIA x83,66 🧨 · 83,66\n❌ 🤑💸 LA CENTENARIA x51,39 🤑💸 · 51,39\n❌ Vamos con la combi del viernes familia 🔥\n❔ Pick de Serie A 🇮🇹🟨 · 1,66 · faltan datos\n❌ 🧨 COMBI x391 🧨\n✅ Pick de Copa de Francia 🇫🇷 · 1,57\n❌ 🧨 COMBI POR 128 🧨\n❔ Hoy hay partidazo: Frosinone 🆚 Lazio 🇮🇹⭐ · faltan datos\n❌ 🤑💸 LA DE x32,62 🤑💸 · 32,62\n✅ Corvinul Hunedoara o empate · 1,54\n❌ 🪜 Reto escalera · Día 2/7\n❔ 🤑 LA CENTENARIA x52,05 🤑 · 52,05 · faltan datos\n❔ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · faltan datos\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n\n✅ 2 acertadas · ❌ 16 falladas · ⏳ 5 sin resolver"
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 40,
+    "total": 41,
     "cuentas": {
       "verde": 2,
       "rojo": 7,
-      "pendiente": 22,
-      "sin_datos": 9,
+      "pendiente": 19,
+      "sin_datos": 13,
       "no_jugo": 0,
-      "sin_resolver": 31
+      "sin_resolver": 32
     },
     "combis": [
       {
@@ -5868,7 +5868,7 @@
       {
         "id": "2026-12-19-loca-th-0040-ganaambos",
         "titulo": "👑⚽ GANA Y AMBOS MARCAN 👑⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 63.03
       },
       {
@@ -5952,7 +5952,7 @@
       {
         "id": "2026-12-19-loca-th-1120-escudos",
         "titulo": "⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 6.47
       },
       {
@@ -6030,7 +6030,7 @@
       {
         "id": "2026-12-19-pick-claude-elversberg-tiros",
         "titulo": "El Elversberg hace más tiros",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.44
       },
       {
@@ -6042,7 +6042,7 @@
       {
         "id": "2026-12-19-loca-th-1440-x100",
         "titulo": "🤑 COMBI POR 54,37 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 54.37
       },
       {
@@ -6098,13 +6098,19 @@
         "titulo": "🎰 LA CENTENARIA x53,63 🎰",
         "estado": "pendiente",
         "cuota": 53.63
+      },
+      {
+        "id": "2026-12-19-estrella-1550237",
+        "titulo": "Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
-      "verde": 14,
+      "verde": 12,
       "rojo": 8,
-      "total": 103
+      "total": 107
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 2 DE 9 EN VERDE 📊\n\n❔ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · faltan datos\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n❌ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❔ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · faltan datos\n❔ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · faltan datos\n❔ 🤑 LA LOCURA DE x131 🤑 · faltan datos\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n❔ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · faltan datos\n❔ 💶 RETO: DE 1€ A 153€ 💶 · faltan datos\n❌ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n❌ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n⏳ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · pendiente\n⏳ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65 · pendiente\n❌ Vamos con la combi del día familia 🔥\n❔ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n⏳ 💥 COMBI LEEDS – FULHAM 💥 · 4,57 · pendiente\n⏳ Hull City saca 3 o más córners · 1,73 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs NEWCASTLE 🎯 · 6,05 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n✅ Pick de Serie A 🇮🇹 · 1,50\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ Combi de 2 picks · pendiente\n❔ Ambos marcan · 1,50 · faltan datos\n⏳ Pick para el partidazo de la noche 🔥 · 1,70 · pendiente\n⏳ El Elversberg hace más tiros · 1,44 · pendiente\n⏳ ⚡ COMBI OSASUNA – VILLARREAL ⚡ · 4,34 · pendiente\n⏳ 🤑 COMBI POR 54,37 🤑 · 54,37 · pendiente\n❔ Combi de 4 picks · faltan datos\n✅ Pick de LaLiga 🇪🇸 · 1,44\n⏳ Pick de jugador 🔥 · 1,44 · pendiente\n⏳ 🕘 TODO A LAS 16:00 🕘 · 4,31 · pendiente\n⏳ 🚨 COMBI OSASUNA – VILLARREAL 🚨 · 4,36 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 6,29 · pendiente\n⏳ 🤑 COMBI x236 🤑 · pendiente\n⏳ 🎰 LA CENTENARIA x76,21 🎰 · 76,21 · pendiente\n⏳ 🎰 LA CENTENARIA x53,63 🎰 · 53,63 · pendiente\n\n✅ 2 acertadas · ❌ 7 falladas · ⏳ 31 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 2 DE 9 EN VERDE 📊\n\n❔ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · faltan datos\n❔ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · faltan datos\n❌ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❔ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · faltan datos\n❔ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · faltan datos\n❔ 🤑 LA LOCURA DE x131 🤑 · faltan datos\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n❔ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · faltan datos\n❔ 💶 RETO: DE 1€ A 153€ 💶 · faltan datos\n❌ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n❌ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n❔ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · faltan datos\n⏳ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65 · pendiente\n❌ Vamos con la combi del día familia 🔥\n❔ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n⏳ 💥 COMBI LEEDS – FULHAM 💥 · 4,57 · pendiente\n⏳ Hull City saca 3 o más córners · 1,73 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs NEWCASTLE 🎯 · 6,05 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n✅ Pick de Serie A 🇮🇹 · 1,50\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ Combi de 2 picks · pendiente\n❔ Ambos marcan · 1,50 · faltan datos\n⏳ Pick para el partidazo de la noche 🔥 · 1,70 · pendiente\n❔ El Elversberg hace más tiros · 1,44 · faltan datos\n⏳ ⚡ COMBI OSASUNA – VILLARREAL ⚡ · 4,34 · pendiente\n❔ 🤑 COMBI POR 54,37 🤑 · 54,37 · faltan datos\n❔ Combi de 4 picks · faltan datos\n✅ Pick de LaLiga 🇪🇸 · 1,44\n⏳ Pick de jugador 🔥 · 1,44 · pendiente\n⏳ 🕘 TODO A LAS 16:00 🕘 · 4,31 · pendiente\n⏳ 🚨 COMBI OSASUNA – VILLARREAL 🚨 · 4,36 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 6,29 · pendiente\n⏳ 🤑 COMBI x236 🤑 · pendiente\n⏳ 🎰 LA CENTENARIA x76,21 🎰 · 76,21 · pendiente\n⏳ 🎰 LA CENTENARIA x53,63 🎰 · 53,63 · pendiente\n⏳ Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐ · pendiente\n\n✅ 2 acertadas · ❌ 7 falladas · ⏳ 32 sin resolver"
   }
 }

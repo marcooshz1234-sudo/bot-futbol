@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 17:15",
+ "actualizado": "2026-12-19 17:27",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -57,9 +57,9 @@
  "total_hoy": 15,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "17:25",
+  "hora": "17:40",
   "dia": "2026-12-19",
-  "titulo": "Hoy hay partidazo ac milan como"
+  "titulo": "Picks de combilocas | sábado"
  },
  "ayer": {
   "aciertos": 0,
@@ -418,6 +418,11 @@
   }
  },
  "tipos_instagram": {
+  "Combi de partido (reel)": {
+   "posts": 6,
+   "likes_media": 0.2,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 45,
    "likes_media": 0.3,
@@ -431,11 +436,6 @@
   "Cuota 3 (reel)": {
    "posts": 2,
    "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi de partido (reel)": {
-   "posts": 6,
-   "likes_media": 0.2,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
