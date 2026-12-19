@@ -30217,12 +30217,6 @@
    },
    {
     "equipo": 497,
-    "jugador": "D. Rensch",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 497,
     "jugador": "Wesley Franca",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
@@ -30266,6 +30260,12 @@
    {
     "equipo": 496,
     "jugador": "J. Ekhator",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Yildiz",
     "tipo": "Questionable",
     "motivo": "Illness"
    }
@@ -30317,7 +30317,7 @@
   "1653661": [],
   "1575573": []
  },
- "ultima": "2026-12-19T00:59:26.923233+01:00",
+ "ultima": "2026-12-19T01:30:41.116703+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
