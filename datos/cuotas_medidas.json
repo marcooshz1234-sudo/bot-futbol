@@ -11898,5 +11898,66 @@
   "multiplicando": 8.404,
   "aj": 0.4216100276469975,
   "parejas": []
+ },
+ {
+  "id": "2026-12-19-loca-th-0920-escudos",
+  "fecha": "2026-12-19T09:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575265|Away Player Shots|Said El Mala - 3",
+   "1575265|Away Player Shots|Mikey Moore - 2",
+   "1575265|Goals Over/Under - Second Half|Over 1.5",
+   "1575265|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.5,
+   1.5,
+   1.73,
+   1.8
+  ],
+  "real": 8.56,
+  "multiplicando": 7.006,
+  "aj": 1.0826067089889329,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-19-loca-th-1540-escudos",
+  "fecha": "2026-12-19T15:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570499|Goals Over/Under - Second Half|Over 1.5",
+   "1570499|Total - Away|Over 1.5",
+   "1570499|Match Winner|Away"
+  ],
+  "cuotas": [
+   1.91,
+   2.0,
+   2.15
+  ],
+  "real": 4.36,
+  "multiplicando": 8.213,
+  "aj": 0.4364003440607273,
+  "parejas": []
  }
 ]

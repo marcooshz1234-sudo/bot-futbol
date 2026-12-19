@@ -40617,5 +40617,137 @@
     "cuotas": [
       1.4
     ]
+  },
+  {
+    "id": "2026-12-19-loca-th-0920-escudos",
+    "fecha": "2026-12-19T09:20",
+    "texto": "💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥\n\n⭐ FSV Mainz 05 vs 1. FC Köln · 15:30\n\n✅ 🎳 Said El Mala: 3+ tiros\n✅ 🎳 Mikey Moore: 2+ tiros\n✅ ⏱️ +1,5 goles en la 2ª parte del FSV Mainz 05–1. FC Köln\n✅ 🧱 1. FC Köln o empate\n\n🎯 CUOTA 8,56 aprox. 💎 10€ → 85,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575265|Away Player Shots|Said El Mala - 3",
+      "1575265|Away Player Shots|Mikey Moore - 2",
+      "1575265|Goals Over/Under - Second Half|Over 1.5",
+      "1575265|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.5,
+      1.5,
+      1.73,
+      1.8
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "FSV Mainz 05",
+      "visitante": "1. FC Köln",
+      "id_l": 164,
+      "id_v": 192,
+      "logo_l": "https://media.api-sports.io/football/teams/164.png",
+      "logo_v": "https://media.api-sports.io/football/teams/192.png",
+      "fecha": "2026-12-19T15:30",
+      "liga": "Bundesliga"
+    },
+    "cuota_total": 8.56,
+    "cuota_calculada": true,
+    "cuota_bet365": 8.56,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-19-loca-th-1540-escudos",
+    "fecha": "2026-12-19T15:40",
+    "texto": "🚨 COMBI OSASUNA – VILLARREAL 🚨\n\n⭐ Osasuna vs Villarreal · 18:30\n\n💣 +1,5 goles en la 2ª parte del Osasuna–Villarreal\n💥 Villarreal marca 2+\n🥇 Gana el Villarreal\n\n🎯 CUOTA 4,36 aprox. 💎 10€ → 43,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570499|Goals Over/Under - Second Half|Over 1.5",
+      "1570499|Total - Away|Over 1.5",
+      "1570499|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.91,
+      2.0,
+      2.15
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Osasuna",
+      "visitante": "Villarreal",
+      "id_l": 727,
+      "id_v": 533,
+      "logo_l": "https://media.api-sports.io/football/teams/727.png",
+      "logo_v": "https://media.api-sports.io/football/teams/533.png",
+      "fecha": "2026-12-19T18:30",
+      "liga": "La Liga"
+    },
+    "cuota_total": 4.36,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.36,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-19-loca-th-1700-x100",
+    "fecha": "2026-12-19T17:00",
+    "texto": "🎰 LA CENTENARIA x53,63 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – TOTTENHAM · 18:30\n✅ James Maddison: 2+ tiros\n✅ Tottenham o empate\n\n🇩🇪 RB LEIPZIG – DORTMUND · 18:30\n✅ Felix Nmecha: 2+ tiros\n✅ Dortmund o empate\n\n🇮🇹 AS ROMA – JUVENTUS · 20:45\n✅ +1,5 goles en la 2ª parte\n✅ Ambos marcan\n\n🇪🇸 BARCELONA – REAL SOCIEDAD · 21:00\n✅ Ambos marcan\n✅ Gana el Barcelona y ambos marcan\n\n💰 CUOTA 53,63 aprox. · 10€ → 536€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1557523|Away Player Shots|James Maddison - 2",
+      "1557523|Double Chance|Draw/Away",
+      "1575258|Away Player Shots|Felix Nmecha - 2",
+      "1575258|Double Chance|Draw/Away",
+      "1550238|Goals Over/Under - Second Half|Over 1.5",
+      "1550238|Both Teams Score|Yes",
+      "1570495|Both Teams Score|Yes",
+      "1570495|Results/Both Teams Score|Home/Yes"
+    ],
+    "cuotas": [
+      1.83,
+      1.91,
+      1.62,
+      1.83,
+      1.83,
+      1.62,
+      1.57,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 53.63,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-19-loca-th-1740-picks",
+    "fecha": "2026-12-19T17:40",
+    "texto": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n\n➡️ 🇮🇹 Paz — 3+ tiros\n➡️ 🇩🇪 Nmecha — 2+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Maddison — 2+ tiros\n➡️ 🇮🇹 McKennie — 1+ tiros\n➡️ 🇪🇸 Real Sociedad — MARCA",
+    "sel": [
+      "1550237|Away Player Shots|Nicolas Paz - 3",
+      "1557523|Away Player Shots|James Maddison - 2",
+      "1575258|Away Player Shots|Felix Nmecha - 2",
+      "1550238|Away Player Shots|Weston McKennie - 1",
+      "1570495|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.83,
+      1.62,
+      1.4,
+      1.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
   }
 ]
