@@ -179,6 +179,34 @@ class Rho:
             self.rho = best
 
 
+def predecir(hrec, arec, liga, L, D, R):
+    """(probabilidades de goles por modelo, de conteos por estadística, parámetros) para un partido, con lo que se sabe."""
+    pr_g, pr_c, par = {}, {}, None
+    if len(hrec) >= MIN_PREVIOS and len(arec) >= MIN_PREVIOS:
+        lg = M.medias_partido(hrec, arec, liga, "goles", L)
+        lgc = M.medias_partido(hrec, arec, liga, "goles", L, casa_fuera=True)
+        lx = M.medias_partido(hrec, arec, liga, "xg", L)
+        pr_g["Poisson goles"] = M.mercados_goles(M.matriz_goles(lg[0], lg[1]))
+        pr_g["Poisson goles casa/fuera"] = M.mercados_goles(M.matriz_goles(lgc[0], lgc[1]))
+        mix = None
+        if lx[2] >= 4:
+            pr_g["Poisson xG"] = M.mercados_goles(M.matriz_goles(lx[0], lx[1]))
+            mix = ((lg[0] + lx[0]) / 2, (lg[1] + lx[1]) / 2)
+            pr_g["Poisson goles+xG"] = M.mercados_goles(M.matriz_goles(*mix))
+            pr_g["Dixon-Coles goles+xG"] = M.mercados_goles(M.matriz_goles(mix[0], mix[1], R.rho))
+        par = {"goles": lg, "mix": mix, "rho": R.rho}
+        for stat in ("corners", "tiros", "a_puerta", "faltas"):
+            mu = M.medias_partido(hrec, arec, liga, stat, L)
+            muc = M.medias_partido(hrec, arec, liga, stat, L, casa_fuera=True)
+            if mu[2] >= 4:
+                pr_c[stat] = {"Poisson": probs_conteo(mu[0], mu[1], None),
+                              "Binomial negativa": probs_conteo(mu[0], mu[1], D.r[stat]),
+                              "Binomial negativa casa/fuera": probs_conteo(muc[0], muc[1], D.r[stat]),
+                              "_mu": mu}
+                par[stat] = (mu[0], mu[1], D.r[stat])
+    return pr_g, pr_c, par
+
+
 # ───────────────────────── bucle principal ─────────────────────────
 MODELOS_GOLES = ["Actual (frecuencia, peor lado)", "Frecuencia Bayes", "Frecuencia casa/fuera", "Base de la liga",
                  "Poisson goles", "Poisson goles casa/fuera", "Poisson xG", "Poisson goles+xG", "Dixon-Coles goles+xG"]
@@ -186,7 +214,7 @@ MODELOS_CONTEO = ["Actual (frecuencia, peor lado)", "Frecuencia Bayes", "Frecuen
                   "Poisson", "Binomial negativa", "Binomial negativa casa/fuera"]
 
 
-def correr(partidos=None):
+def correr(partidos=None, solo_estado=False):
     partidos = partidos or cargar()
     L, D, R = M.Liga(), Dispersion(), Rho()
     hist = defaultdict(list)    # equipo → registros, el más reciente primero
@@ -195,30 +223,10 @@ def correr(partidos=None):
     params = {}                 # partido → parámetros (para el EV con cuotas)
     for m in partidos:
         hrec, arec = hist[m["h"]], hist[m["a"]]
-        evaluar = m["fecha"] >= DESDE_EVAL and len(hrec) >= MIN_PREVIOS and len(arec) >= MIN_PREVIOS
-        pr_g, pr_c = {}, {}
-        if len(hrec) >= MIN_PREVIOS and len(arec) >= MIN_PREVIOS:
-            lg = M.medias_partido(hrec, arec, m["liga"], "goles", L)
-            lgc = M.medias_partido(hrec, arec, m["liga"], "goles", L, casa_fuera=True)
-            lx = M.medias_partido(hrec, arec, m["liga"], "xg", L)
-            pr_g["Poisson goles"] = M.mercados_goles(M.matriz_goles(lg[0], lg[1]))
-            pr_g["Poisson goles casa/fuera"] = M.mercados_goles(M.matriz_goles(lgc[0], lgc[1]))
-            mix = None
-            if lx[2] >= 4:
-                pr_g["Poisson xG"] = M.mercados_goles(M.matriz_goles(lx[0], lx[1]))
-                mix = ((lg[0] + lx[0]) / 2, (lg[1] + lx[1]) / 2)
-                pr_g["Poisson goles+xG"] = M.mercados_goles(M.matriz_goles(*mix))
-                pr_g["Dixon-Coles goles+xG"] = M.mercados_goles(M.matriz_goles(mix[0], mix[1], R.rho))
-            params[m["id"]] = {"goles": lg, "mix": mix, "rho": R.rho}
-            for stat in ("corners", "tiros", "a_puerta", "faltas"):
-                mu = M.medias_partido(hrec, arec, m["liga"], stat, L)
-                muc = M.medias_partido(hrec, arec, m["liga"], stat, L, casa_fuera=True)
-                if mu[2] >= 4:
-                    pr_c[stat] = {"Poisson": probs_conteo(mu[0], mu[1], None),
-                                  "Binomial negativa": probs_conteo(mu[0], mu[1], D.r[stat]),
-                                  "Binomial negativa casa/fuera": probs_conteo(muc[0], muc[1], D.r[stat]),
-                                  "_mu": mu}
-                    params[m["id"]][stat] = (mu[0], mu[1], D.r[stat])
+        evaluar = not solo_estado and m["fecha"] >= DESDE_EVAL and len(hrec) >= MIN_PREVIOS and len(arec) >= MIN_PREVIOS
+        pr_g, pr_c, par = predecir(hrec, arec, m["liga"], L, D, R)
+        if par:
+            params[m["id"]] = par
         if evaluar:
             for fam, clave, _, res, fl, fv, km in MK:
                 y = res(m)
@@ -260,6 +268,8 @@ def correr(partidos=None):
             L.anotar(m["liga"], "visitante", stat, _f(m[pre + "a"]))
         hist[m["h"]].insert(0, registro(m, True))
         hist[m["a"]].insert(0, registro(m, False))
+    if solo_estado:
+        return hist, L, D, R
     return filas, params, {"rho": R.rho, "r": dict(D.r)}
 
 
