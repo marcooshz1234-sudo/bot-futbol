@@ -30994,9 +30994,67 @@
     "motivo": "Hip Injury"
    }
   ],
-  "1565342": []
+  "1565342": [],
+  "1575577": [],
+  "1570496": [
+   {
+    "equipo": 538,
+    "jugador": "I. Aspas",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 538,
+    "jugador": "S. Caceres",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 538,
+    "jugador": "A. Febas",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 538,
+    "jugador": "A. Nunez",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 530,
+    "jugador": "J. Alvarez",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "A. Baena",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "M. Hjulmand",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "A. Lookman",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "A. Sorloth",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   }
+  ],
+  "1570079": []
  },
- "ultima": "2026-12-19T10:10:30.314475+01:00",
+ "ultima": "2026-12-19T10:41:33.151319+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
