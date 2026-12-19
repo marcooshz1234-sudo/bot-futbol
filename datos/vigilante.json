@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-18",
  "vistos": {
-  "bucle-avisos-2026121607": "2026-12-16T07:01",
   "cuotamov-2026-12-16-loca-th-1100-x1000-1638329|To Win Either Half|Away": "2026-12-16T07:29",
   "repe-2026-12-16-1648194|To Score In Both Halves By Teams|Away": "2026-12-16T08:02",
   "repe-2026-12-16-1639883|Home Player Shots|Scott McTominay - 4": "2026-12-16T08:02",
@@ -322,16 +321,14 @@
   "prensa-1575262-eaa236e8": "2026-12-19T05:50",
   "bucle-avisos-2026121906": "2026-12-19T06:00",
   "bucle-combis_semana-2026121906": "2026-12-19T06:00",
-  "prensa-1570496-ÁlexGrimaldo": "2026-12-19T06:21"
+  "prensa-1570496-ÁlexGrimaldo": "2026-12-19T06:21",
+  "bucle-avisos-2026121907": "2026-12-19T07:09",
+  "bucle-combis_semana-2026121907": "2026-12-19T07:09"
  },
  "abiertos": [
   {
    "clave": "prohibido-2026-12-20-pick-seguro-4",
    "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 1.5): Pick que nos gusta mucho para hoy 👀"
-  },
-  {
-   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
   },
   {
    "clave": "repe-2026-12-19-1550238|Both Teams Score|Yes",
@@ -346,6 +343,10 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1440-x100)"
   },
   {
+   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
+  },
+  {
    "clave": "repe-2026-12-19-1570495|Results/Both Teams Score|Home/Yes",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1620-x500)"
   },
@@ -358,36 +359,36 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1557518|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
-  },
-  {
    "clave": "repe-2026-12-19-1557524|Total - Away|Over 0.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-picks, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
+   "clave": "repe-2026-12-19-1557518|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
   },
   {
    "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100)"
   },
   {
-   "clave": "repe-2026-12-19-1575264|Home Player Shots|Lukas Petkov - 3",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1120-escudos)"
-  },
-  {
    "clave": "repe-2026-12-19-1557522|Total - Away|Over 0.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1575261|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, combi-partido-1575261)"
+   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
+   "clave": "repe-2026-12-19-1575264|Home Player Shots|Lukas Petkov - 3",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1120-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-19-1575261|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, combi-partido-1575261)"
   },
   {
    "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
@@ -402,12 +403,12 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1600-tapados)"
   },
   {
-   "clave": "repe-2026-12-19-1557523|Double Chance|Draw/Away",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1440-x100, loca-th-1600-tapados)"
-  },
-  {
    "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1620-x500, loca-th-1640-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557523|Double Chance|Draw/Away",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1440-x100, loca-th-1600-tapados)"
   },
   {
    "clave": "repe-2026-12-19-1570499|Goals Over/Under - Second Half|Over 1.5",
@@ -419,7 +420,7 @@
   },
   {
    "clave": "prensa-1557524-d1d7d3da",
-   "t": "📰 Manchester City–Hull City: «Manchester City-Hull City, sábado: el Hull llega con siete bajas» (Tu Futbolero) · tenemos 6 post(s) de este partido: loca-th-0700-lista-ambos, ganadores-premier, loca-th-1300-picks, combi-tres, loca-th-1440-x100, loca-th-1520-hora"
+   "t": "📰 Manchester City–Hull City: «Manchester City-Hull City, sábado: el Hull llega con siete bajas» (Tu Futbolero) · tenemos 5 post(s) de este partido: ganadores-premier, loca-th-1300-picks, combi-tres, loca-th-1440-x100, loca-th-1520-hora"
   },
   {
    "clave": "prensa-1563336-10846654",
@@ -438,20 +439,30 @@
    "t": "📰 Real Sociedad II–Cordoba: «Un Noia en horas bajas, la oportunidad para el Córdoba Patrimonio (on line)» (Cordobadeporte) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
-   "clave": "bucle-combis_semana-2026121906",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026121907",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026121906",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026121907",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-19",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-19T06:59",
+ "revisado": "2026-12-19T07:09",
  "historial": [
+  {
+   "hora": "2026-12-19T07:09",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121907"
+  },
+  {
+   "hora": "2026-12-19T07:09",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026121907"
+  },
   {
    "hora": "2026-12-19T06:21",
    "t": "📰 Celta Vigo–Atletico Madrid: «Última hora sobre las molestias de Grimaldo y Julián Álvarez en el Atlético ¿Disponibles ante el Celta?» (Howl.link) · tenemos 1 post(s) de este partido: ganadores-laliga",
@@ -741,16 +752,6 @@
    "hora": "2026-12-18T20:18",
    "t": "📰 Birmingham–West Ham: «Edson Álvarez entraría en planes del América para cubrir dos bajas en la defensa de Almada» (El Futbolero México) · tenemos 1 post(s) de este partido: combi-500",
    "k": "prensa-1563335-JÁlvarez"
-  },
-  {
-   "hora": "2026-12-18T20:05",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121820"
-  },
-  {
-   "hora": "2026-12-18T20:05",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026121820"
   }
  ]
 }
