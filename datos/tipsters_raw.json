@@ -1,13 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37087",
-   "fecha": "2026-11-13T22:24",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-13T23:52"
-  },
-  {
    "id": "Tipsanalistas/37088",
    "fecha": "2026-11-13T22:24",
    "texto": "",
@@ -1485,6 +1478,14 @@
    "texto": "⚠️Además de estas 2 tenéis mi quiniela en la última historia de Instagram",
    "foto": false,
    "visto": "2026-12-19T13:14"
+  },
+  {
+   "id": "Tipsanalistas/37300",
+   "fecha": "2026-12-19T19:48",
+   "texto": "Una de cal y otra de arena ✅✖️\n\nAtentos podríamos tener un live",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37300.jpg",
+   "visto": "2026-12-19T20:48"
   }
  ],
  "Tipster Pérez": [
@@ -29032,21 +29033,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11525",
-   "fecha": "2026-12-11T00:29",
-   "texto": "➡️TYRESE HALIBURTON 15+PUNTOS\n\n➡️TRAE YOUNG 2+TRIPLES\n\n📊CUOTA 2.25\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-12-11T00:41",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11525.jpg"
-  },
-  {
-   "id": "-1002685171001/11526",
-   "fecha": "2026-12-11T00:32",
-   "texto": "FAMILIA, REVISEN EL THREADS👀\nTIENEN ESCALERA Y COMBINADAS!\n\nDENLE AMOR Y SEGUIMOS CON MÁS💪🏽",
-   "foto": false,
-   "visto": "2026-12-11T00:41"
-  },
-  {
    "id": "-1002685171001/11527",
    "fecha": "2026-12-11T01:13",
    "texto": "VAMOS CON MÁS?🤔",
@@ -30537,6 +30523,20 @@
    "foto": true,
    "visto": "2026-12-19T20:38",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11732.jpg"
+  },
+  {
+   "id": "-1002685171001/11734",
+   "fecha": "2026-12-19T20:39",
+   "texto": "https://www.threads.com/share/FW3o9znhd",
+   "foto": false,
+   "visto": "2026-12-19T20:48"
+  },
+  {
+   "id": "-1002685171001/11735",
+   "fecha": "2026-12-19T20:41",
+   "texto": "ESTAMOS A LA NOCHE CON LA NBA💪🏽",
+   "foto": false,
+   "visto": "2026-12-19T20:48"
   }
  ],
  "LOLITA BETS": [
