@@ -5849,14 +5849,14 @@
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 46,
+    "total": 47,
     "cuentas": {
       "verde": 8,
       "rojo": 30,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 8
+      "sin_resolver": 9
     },
     "combis": [
       {
@@ -6134,6 +6134,12 @@
         "titulo": "🤑 COMBI x33,83 🤑",
         "estado": "pendiente",
         "cuota": 33.83
+      },
+      {
+        "id": "2026-12-20-loca-th-noche-2330-escudos",
+        "titulo": "🚨 COMBI NOTTINGHAM FOREST – EVERTON 🚨",
+        "estado": "pendiente",
+        "cuota": 5.42
       }
     ],
     "picks": {
@@ -6141,6 +6147,6 @@
       "rojo": 49,
       "total": 111
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 8 DE 38 EN VERDE 📊\n\n❌ 🤑 LA CENTENARIA x48,18 🤑 · 48,18\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03\n❌ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❌ ⏰ TODO A LAS 15:30 ⏰ · 5,37\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 10,67\n❌ 🤑 LA LOCURA DE x131 🤑\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83\n❌ 🏆 SÁBADO | LALIGA - GANADORES ⚽\n❌ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56\n❌ 💶 RETO: DE 1€ A 153€ 💶\n❌ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n❌ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n❔ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · faltan datos\n❌ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65\n❌ Vamos con la combi del día familia 🔥\n❌ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽\n❌ 💥 COMBI LEEDS – FULHAM 💥 · 4,57\n⏳ Hull City saca 3 o más córners · 1,73 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs NEWCASTLE 🎯 · 6,05 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n✅ Pick de Serie A 🇮🇹 · 1,50\n✅ Vamos con la combi del sábado familia 🔥\n❌ Combi de 2 picks\n✅ Ambos marcan · 1,50\n✅ Pick para el partidazo de la noche 🔥 · 1,70\n✅ El Elversberg hace más tiros · 1,44\n❌ ⚡ COMBI OSASUNA – VILLARREAL ⚡ · 4,34\n❌ 🤑 COMBI POR 54,37 🤑 · 54,37\n✅ Combi de 4 picks\n✅ Pick de LaLiga 🇪🇸 · 1,44\n❌ Pick de jugador 🔥 · 1,44\n❌ 🕘 TODO A LAS 16:00 🕘 · 4,31\n❌ 🚨 COMBI OSASUNA – VILLARREAL 🚨 · 4,36\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 6,29\n❌ 🤑 COMBI x236 🤑\n❌ 🎰 LA CENTENARIA x76,21 🎰 · 76,21\n❌ 🎰 LA CENTENARIA x53,63 🎰 · 53,63\n❌ Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐\n❌ Hoy hay partidazo: RB Leipzig 🆚 Borussia Dortmund 🇩🇪⭐\n⏳ Más de 2,5 goles en AS Roma–Juventus · 1,73 · pendiente\n⏳ 🎰 COMBI POR 24,51 🎰 · 24,51 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 COMBI x33,83 🤑 · 33,83 · pendiente\n\n✅ 8 acertadas · ❌ 30 falladas · ⏳ 8 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 8 DE 38 EN VERDE 📊\n\n❌ 🤑 LA CENTENARIA x48,18 🤑 · 48,18\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03\n❌ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❌ ⏰ TODO A LAS 15:30 ⏰ · 5,37\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 10,67\n❌ 🤑 LA LOCURA DE x131 🤑\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83\n❌ 🏆 SÁBADO | LALIGA - GANADORES ⚽\n❌ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56\n❌ 💶 RETO: DE 1€ A 153€ 💶\n❌ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n❌ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n❔ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · faltan datos\n❌ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65\n❌ Vamos con la combi del día familia 🔥\n❌ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽\n❌ 💥 COMBI LEEDS – FULHAM 💥 · 4,57\n⏳ Hull City saca 3 o más córners · 1,73 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs NEWCASTLE 🎯 · 6,05 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n✅ Pick de Serie A 🇮🇹 · 1,50\n✅ Vamos con la combi del sábado familia 🔥\n❌ Combi de 2 picks\n✅ Ambos marcan · 1,50\n✅ Pick para el partidazo de la noche 🔥 · 1,70\n✅ El Elversberg hace más tiros · 1,44\n❌ ⚡ COMBI OSASUNA – VILLARREAL ⚡ · 4,34\n❌ 🤑 COMBI POR 54,37 🤑 · 54,37\n✅ Combi de 4 picks\n✅ Pick de LaLiga 🇪🇸 · 1,44\n❌ Pick de jugador 🔥 · 1,44\n❌ 🕘 TODO A LAS 16:00 🕘 · 4,31\n❌ 🚨 COMBI OSASUNA – VILLARREAL 🚨 · 4,36\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 6,29\n❌ 🤑 COMBI x236 🤑\n❌ 🎰 LA CENTENARIA x76,21 🎰 · 76,21\n❌ 🎰 LA CENTENARIA x53,63 🎰 · 53,63\n❌ Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐\n❌ Hoy hay partidazo: RB Leipzig 🆚 Borussia Dortmund 🇩🇪⭐\n⏳ Más de 2,5 goles en AS Roma–Juventus · 1,73 · pendiente\n⏳ 🎰 COMBI POR 24,51 🎰 · 24,51 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 COMBI x33,83 🤑 · 33,83 · pendiente\n⏳ 🚨 COMBI NOTTINGHAM FOREST – EVERTON 🚨 · 5,42 · pendiente\n\n✅ 8 acertadas · ❌ 30 falladas · ⏳ 9 sin resolver"
   }
 }
