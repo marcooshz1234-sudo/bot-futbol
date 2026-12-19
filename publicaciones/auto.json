@@ -38928,9 +38928,9 @@
     "cuotas": [
       1.95,
       1.38,
-      1.8,
+      1.85,
       1.22,
-      1.85
+      1.9
     ],
     "ganadores_img": {
       "titulo": "PREMIER LEAGUE",
@@ -38978,7 +38978,8 @@
         }
       ],
       "lema": "¿TODO VERDE HOY?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-19T09:07"
   },
   {
     "id": "2026-12-19-escalera",

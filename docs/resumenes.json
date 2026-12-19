@@ -5849,14 +5849,14 @@
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 9,
+    "total": 10,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 9,
+      "pendiente": 10,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 10
     },
     "combis": [
       {
@@ -5912,13 +5912,19 @@
         "titulo": "🤝 LA COMBI DE LOS EMPATES 🤝",
         "estado": "pendiente",
         "cuota": 54.83
+      },
+      {
+        "id": "2026-12-19-ganadores-laliga",
+        "titulo": "🏆 SÁBADO | LALIGA - GANADORES ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 46
+      "total": 50
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
   }
 }
