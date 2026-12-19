@@ -1,7 +1,7 @@
 # Albacete – Mallorca
 **Segunda División** · Regular Season - 19 · 20/12/2026 14:00 (hora España) · Carlos Belmonte
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 05:36_

@@ -1,7 +1,7 @@
 # Aston Villa – Leeds
 **Premier League** · Regular Season - 17 · 26/12/2026 13:30 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 13:38_

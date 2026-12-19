@@ -1,7 +1,7 @@
 # Genoa – Udinese
 **Serie A** · Regular Season - 16 · 20/12/2026 18:00 (hora España) · Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 05:36_

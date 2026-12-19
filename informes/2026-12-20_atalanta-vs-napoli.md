@@ -1,7 +1,7 @@
 # Atalanta – Napoli
 **Serie A** · Regular Season - 16 · 20/12/2026 20:45 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 05:36_

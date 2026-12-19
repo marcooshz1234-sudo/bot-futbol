@@ -1,7 +1,7 @@
 # AD Ceuta FC – Eibar
 **Segunda División** · Regular Season - 19 · 19/12/2026 16:15 (hora España) · Estadio Municipal Alfonso Murube
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 05:35_
