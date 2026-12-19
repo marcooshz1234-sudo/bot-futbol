@@ -40065,7 +40065,7 @@
       1.83,
       1.91,
       1.91,
-      1.91,
+      2.0,
       1.83,
       1.83
     ],
@@ -40078,7 +40078,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T04:32"
   },
   {
     "id": "2026-12-19-loca-th-0700-lista-ambos",
