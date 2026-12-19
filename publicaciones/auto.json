@@ -39685,11 +39685,11 @@
       1.83,
       1.91,
       1.62,
+      2.0,
       1.83,
-      1.83,
-      1.62,
       1.57,
-      1.91
+      1.57,
+      1.95
     ],
     "solo_en": [
       "threads"
@@ -39700,7 +39700,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T15:30"
   },
   {
     "id": "2026-12-19-estrella-1550237",
