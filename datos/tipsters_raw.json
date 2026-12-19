@@ -1,29 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37082",
-   "fecha": "2026-11-13T20:26",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-13T21:45"
-  },
-  {
-   "id": "Tipsanalistas/37083",
-   "fecha": "2026-11-13T20:27",
-   "texto": "Vamos con este Live \n\n🍀Empate o Dijon\n\nEstán apretando mucho, el Orleans marcó en 2 ocasiones tontas, son inferiores, debería igualarse el partido. Veremos que ocurre.\n\nTambién tenemos en juego la información top vendida a cuota 2,50 solo pudieron entrar 1000. Después os muestro el resultado.",
-   "foto": true,
-   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37083.jpg",
-   "visto": "2026-11-13T21:45"
-  },
-  {
-   "id": "Tipsanalistas/37084",
-   "fecha": "2026-11-13T20:29",
-   "texto": "",
-   "foto": true,
-   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37084.jpg",
-   "visto": "2026-11-13T21:45"
-  },
-  {
    "id": "Tipsanalistas/37085",
    "fecha": "2026-11-13T22:14",
    "texto": "",
@@ -1486,6 +1463,28 @@
    "texto": "Ya he compartido el 1º paso del reto",
    "foto": false,
    "visto": "2026-12-18T14:05"
+  },
+  {
+   "id": "Tipsanalistas/37295",
+   "fecha": "2026-12-19T10:56",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-19T12:02"
+  },
+  {
+   "id": "Tipsanalistas/37296",
+   "fecha": "2026-12-19T10:56",
+   "texto": "",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37296.jpg",
+   "visto": "2026-12-19T12:02"
+  },
+  {
+   "id": "Tipsanalistas/37297",
+   "fecha": "2026-12-19T10:56",
+   "texto": "Buenos días! Arrancamos con el finde \n\n🍀Valencia empate no valido",
+   "foto": false,
+   "visto": "2026-12-19T12:02"
   }
  ],
  "Tipster Pérez": [
@@ -5643,55 +5642,24 @@
    "foto": true,
    "visto": "2026-12-19T11:50",
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36259.jpg"
+  },
+  {
+   "id": "-1001061550504/36262",
+   "fecha": "2026-12-19T12:02",
+   "texto": "¡ATENTOS! 🚨 STAKAZO CON UNA INFO TOP A ¡CUOTA 2!\n\nEquipo con bajas importantes, entre ellos su mejor jugador que ha tenido que ser hospitalizado 🏥 y hoy visitan a nuestro equipo que tiene varios fichajes nuevos ya en perfectas condiciones \n\nVoy FUERTE con 5.000€ 💳\n¿Quieres tenerla? 🛒 CLICK AQUÍ \nSoporte 💬 @ContactPretopayBot\n➖Está en todas las casas usadas\n\nComparto toda la info detallada junto con un análisis extenso \n\n2º STAKAZO DEL MES. El anterior salió muy fácil 😎",
+   "foto": false,
+   "visto": "2026-12-19T12:02"
+  },
+  {
+   "id": "-1001061550504/36261",
+   "fecha": "2026-12-19T12:02",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-19T12:02",
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36261.jpg"
   }
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
-  {
-   "id": "-1001550157115/102481",
-   "fecha": "2026-12-16T11:54",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-16T11:54"
-  },
-  {
-   "id": "-1001550157115/102482",
-   "fecha": "2026-12-16T11:56",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-16T12:04",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102482.jpg"
-  },
-  {
-   "id": "-1001550157115/102483",
-   "fecha": "2026-12-16T11:58",
-   "texto": "🎮 PRONOSTICO GRATUITO. \n🗣 PSG anotará en ambas mitades del partido.\nℹ️ STAKE 3 👉 CUOTA @1.50\n🌍 Copa Intercontinental ⏰ 17:00h\n🎁 Realiza tu apuesta aqui y consigue TU BONO GRATIS!\n🔞 ¡Solo para mayores de 18 años! www.juegoseguro.es",
-   "foto": false,
-   "visto": "2026-12-16T12:04"
-  },
-  {
-   "id": "-1001550157115/102484",
-   "fecha": "2026-12-16T12:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-16T12:14",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102484.jpg"
-  },
-  {
-   "id": "-1001550157115/102485",
-   "fecha": "2026-12-16T13:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-16T13:29",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102485.jpg"
-  },
-  {
-   "id": "-1001550157115/102487",
-   "fecha": "2026-12-16T13:24",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-16T13:29",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102487.jpg"
-  },
   {
    "id": "-1001550157115/102486",
    "fecha": "2026-12-16T13:24",
@@ -7132,6 +7100,51 @@
    "foto": true,
    "visto": "2026-12-19T10:59",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102682.jpg"
+  },
+  {
+   "id": "-1001550157115/102683",
+   "fecha": "2026-12-19T11:54",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-19T12:02"
+  },
+  {
+   "id": "-1001550157115/102684",
+   "fecha": "2026-12-19T11:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-19T12:02",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102684.jpg"
+  },
+  {
+   "id": "-1001550157115/102688",
+   "fecha": "2026-12-19T11:58",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-19T12:02"
+  },
+  {
+   "id": "-1001550157115/102687",
+   "fecha": "2026-12-19T11:58",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-19T12:02",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102687.jpg"
+  },
+  {
+   "id": "-1001550157115/102686",
+   "fecha": "2026-12-19T11:58",
+   "texto": "🎮 PRONOSTICO GRATUITO. \n🗣 Ambos equipos anotan gol.\nℹ️ STAKE 3 👉 CUOTA @1.57\n🇪🇸 La Liga  ⏰ 14:00h\n🎁 Realiza tu apuesta aqui y consigue TU BONO GRATIS!\n🔞 ¡Solo para mayores de 18 años! www.juegoseguro.es",
+   "foto": false,
+   "visto": "2026-12-19T12:02"
+  },
+  {
+   "id": "-1001550157115/102685",
+   "fecha": "2026-12-19T11:58",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-19T12:02",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102685.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -21870,13 +21883,6 @@
  ],
  "OC TIPSTER": [
   {
-   "id": "-1002538677212/5242",
-   "fecha": "2026-11-28T18:09",
-   "texto": "Os dejo algo para el 🇪🇸🇪🇸",
-   "foto": false,
-   "visto": "2026-11-28T18:16"
-  },
-  {
    "id": "-1002538677212/5246",
    "fecha": "2026-11-28T20:15",
    "texto": "En cuanto acabe el partido os dejo algo para el 🇪🇸🇪🇸",
@@ -23355,6 +23361,14 @@
    "texto": "❤️ por el pedazo de curro",
    "foto": false,
    "visto": "2026-12-19T11:11"
+  },
+  {
+   "id": "-1002538677212/5495",
+   "fecha": "2026-12-19T12:02",
+   "texto": "Asegurada Cuota 10 Analizada\n\n🇪🇸🇪🇸\n\nhttps://x.com/octipster365/status/2134242815303618726?a=UxjfekFLobARWgHUYyI&s=46",
+   "foto": true,
+   "visto": "2026-12-19T12:02",
+   "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5495.jpg"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [
