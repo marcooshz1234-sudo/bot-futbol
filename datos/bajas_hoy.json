@@ -30315,9 +30315,54 @@
    }
   ],
   "1653661": [],
-  "1575573": []
+  "1575573": [],
+  "1552265": [
+   {
+    "equipo": 413,
+    "jugador": "B. Nuytinck",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "P. Sandler",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "P. Schuurs",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "A. Thomas",
+    "tipo": "Missing Fixture",
+    "motivo": "Disciplinary Reasons"
+   },
+   {
+    "equipo": 413,
+    "jugador": "T. Chery",
+    "tipo": "Questionable",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 198,
+    "jugador": "D. Barany",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Arm"
+   },
+   {
+    "equipo": 198,
+    "jugador": "L. Reischl",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   }
+  ],
+  "1576574": []
  },
- "ultima": "2026-12-19T05:40:53.865952+01:00",
+ "ultima": "2026-12-19T06:15:41.726865+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
