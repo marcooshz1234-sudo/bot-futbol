@@ -12239,6 +12239,38 @@
     "verde_de": "2026-12-19-pick-claude-mainz-btts",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-12-19T16:20",
+    "mensaje_id": 938,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-mainz-btts-th",
+    "fecha": "2026-12-19T16:21",
+    "texto": "✅ ACERTADO EN NUESTRO TELEGRAM 🤑\n\n✅ Ambos marcan @1,50 ✔️\n\nLo dimos antes del partido, gratis y con datos 📊\nLos próximos salen aquí 👇\nt.me/tipscombilocas",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-pick-claude-mainz-btts.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "resultado": "verde",
+    "solo_en": [
+      "threads"
+    ],
+    "de_telegram": "2026-12-19-pick-claude-mainz-btts",
+    "ok_marcos": true,
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18243040987319909",
+      "threads_enlace": "18123043024971890"
+    }
   }
 ]

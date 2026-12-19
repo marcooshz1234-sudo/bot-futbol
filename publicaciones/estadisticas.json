@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19 16:11",
+ "actualizado": "2026-12-19 16:21",
  "redes": {
   "instagram": {
-   "seguidores": 66,
-   "hoy": 1,
+   "seguidores": 67,
+   "hoy": 2,
    "serie": [
     61,
     61,
@@ -11,12 +11,12 @@
     63,
     64,
     65,
-    66
+    67
    ]
   },
   "threads": {
-   "seguidores": 4573,
-   "hoy": 8,
+   "seguidores": 4574,
+   "hoy": 9,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4573
+    4574
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5217,
- "total_hoy": 11,
+ "total": 5219,
+ "total_hoy": 13,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "16:20",
+  "hora": "16:40",
   "dia": "2026-12-19",
-  "titulo": "Combi x236"
+  "titulo": "La centenaria x76,21"
  },
  "ayer": {
   "aciertos": 0,
@@ -412,8 +412,8 @@
    "telegram": 576
   },
   "2026-12-19": {
-   "instagram": 66,
-   "threads": 4573,
+   "instagram": 67,
+   "threads": 4574,
    "telegram": 578
   }
  },
