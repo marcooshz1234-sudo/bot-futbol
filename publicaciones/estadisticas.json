@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19 16:32",
+ "actualizado": "2026-12-19 16:40",
  "redes": {
   "instagram": {
-   "seguidores": 67,
-   "hoy": 2,
+   "seguidores": 66,
+   "hoy": 1,
    "serie": [
     61,
     61,
@@ -11,7 +11,7 @@
     63,
     64,
     65,
-    67
+    66
    ]
   },
   "threads": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5220,
- "total_hoy": 14,
+ "total": 5219,
+ "total_hoy": 13,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "16:40",
+  "hora": "17:00",
   "dia": "2026-12-19",
-  "titulo": "La centenaria x76,21"
+  "titulo": "La centenaria x53,63"
  },
  "ayer": {
   "aciertos": 0,
@@ -412,7 +412,7 @@
    "telegram": 576
   },
   "2026-12-19": {
-   "instagram": 67,
+   "instagram": 66,
    "threads": 4575,
    "telegram": 578
   }
