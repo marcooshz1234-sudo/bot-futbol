@@ -38843,12 +38843,12 @@
     ],
     "cuotas": [
       2.1,
-      2.05,
+      2.1,
       2.1,
       2.38,
       2.25,
-      2.2,
-      2.25
+      2.3,
+      2.2
     ],
     "solo_en": [
       "threads"
@@ -38859,7 +38859,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T08:14"
   },
   {
     "id": "2026-12-19-loca-th-1000-escudos",
