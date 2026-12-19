@@ -40095,11 +40095,11 @@
       "1570495|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.53,
-      1.53,
-      1.8,
+      1.57,
+      1.5,
+      1.75,
       1.91,
-      1.8,
+      1.91,
       1.62,
       1.57
     ],
@@ -40112,7 +40112,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-19T05:35"
   },
   {
     "id": "2026-12-19-loca-th-0800-empates",
