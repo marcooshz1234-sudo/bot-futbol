@@ -312,7 +312,9 @@
   "bucle-avisos-2026121908": "2026-12-19T08:01",
   "bucle-combis_semana-2026121908": "2026-12-19T08:01",
   "bucle-avisos-2026121909": "2026-12-19T09:06",
-  "bucle-combis_semana-2026121909": "2026-12-19T09:06"
+  "bucle-combis_semana-2026121909": "2026-12-19T09:06",
+  "bucle-avisos-2026121910": "2026-12-19T10:03",
+  "bucle-combis_semana-2026121910": "2026-12-19T10:03"
  },
  "abiertos": [
   {
@@ -320,20 +322,20 @@
    "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 1.5): Pick que nos gusta mucho para hoy 👀"
   },
   {
-   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
-  },
-  {
    "clave": "repe-2026-12-19-1570502|To Win Either Half|Home",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1440-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1550238|Both Teams Score|Yes",
+   "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-0700-lista-ambos, loca-th-1700-x100)"
   },
   {
    "clave": "repe-2026-12-19-1575265|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-tapados, loca-th-0920-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1550238|Both Teams Score|Yes",
-   "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-0700-lista-ambos, loca-th-1700-x100)"
+   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
   },
   {
    "clave": "repe-2026-12-19-1557519|Away Player Shots|Dan Burn - 1",
@@ -344,23 +346,43 @@
    "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1620-x500, loca-th-1700-x100)"
   },
   {
-   "clave": "repe-2026-12-19-1570501|Away Player Shots|Sergio Canales - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
-  },
-  {
    "clave": "repe-2026-12-19-1570501|Home Player Shots|Felix Correia - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1557524|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-picks, loca-th-1300-picks)"
+   "clave": "repe-2026-12-19-1570501|Away Player Shots|Sergio Canales - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
    "clave": "repe-2026-12-19-1557518|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
   },
   {
-   "clave": "repe-2026-12-19-1570495|Total - Away|Over 0.5",
+   "clave": "repe-2026-12-19-1557524|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-picks, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1550238|Away Player Shots|Weston McKennie - 1",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1740-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 5 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks, loca-th-1700-x100, loca-th-1740-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 5 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100, loca-th-1700-x100, loca-th-1740-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1550237|Away Player Shots|Nicolas Paz - 3",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1740-picks)"
   },
   {
@@ -368,20 +390,12 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1550238|Away Player Shots|Weston McKennie - 1",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1740-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1550237|Away Player Shots|Nicolas Paz - 3",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1740-picks)"
-  },
-  {
    "clave": "repe-2026-12-19-1575264|Home Player Shots|Lukas Petkov - 3",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1120-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1300-picks)"
+   "clave": "repe-2026-12-19-1570495|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1740-picks)"
   },
   {
    "clave": "repe-2026-12-19-1575261|Home Player Shots|Anton Kade - 3",
@@ -392,18 +406,6 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-0920-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 5 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100, loca-th-1700-x100, loca-th-1740-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 5 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks, loca-th-1700-x100, loca-th-1740-picks)"
-  },
-  {
    "clave": "repe-2026-12-19-1575258|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-0500-tapados, loca-th-1600-tapados, loca-th-1640-x100, loca-th-1700-x100)"
   },
@@ -412,12 +414,12 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1600-tapados)"
   },
   {
-   "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1620-x500, loca-th-1640-x100, loca-th-1700-x100)"
-  },
-  {
    "clave": "repe-2026-12-19-1557523|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1440-x100, loca-th-1600-tapados, loca-th-1700-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 19/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1620-x500, loca-th-1640-x100, loca-th-1700-x100)"
   },
   {
    "clave": "repe-2026-12-19-1570495|Both Teams Score|Yes",
@@ -456,11 +458,11 @@
    "t": "📰 Real Sociedad II–Cordoba: «Un Noia en horas bajas, la oportunidad para el Córdoba Patrimonio (on line)» (Cordobadeporte) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
-   "clave": "bucle-avisos-2026121909",
+   "clave": "bucle-avisos-2026121910",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026121909",
+   "clave": "bucle-combis_semana-2026121910",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -468,8 +470,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-19T09:51",
+ "revisado": "2026-12-19T10:03",
  "historial": [
+  {
+   "hora": "2026-12-19T10:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121910"
+  },
+  {
+   "hora": "2026-12-19T10:03",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026121910"
+  },
   {
    "hora": "2026-12-19T09:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -759,16 +771,6 @@
    "hora": "2026-12-19T00:04",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)",
    "k": "claves-2026-12-19"
-  },
-  {
-   "hora": "2026-12-18T23:53",
-   "t": "⏰ No ha salido en threads ni instagram (23:30): 🚨 COMBI FSV MAINZ 05 – 1. FC KÖLN 🚨",
-   "k": "redes-2026-12-19-loca-th-noche-2330-escudos-threads-instagram"
-  },
-  {
-   "hora": "2026-12-18T23:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121823"
   }
  ]
 }
