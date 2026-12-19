@@ -31435,9 +31435,56 @@
    }
   ],
   "1570076": [],
-  "1570071": []
+  "1570071": [],
+  "1575575": [],
+  "1576573": [],
+  "1565336": [],
+  "1575263": [
+   {
+    "equipo": 174,
+    "jugador": "J. Dina Ebimbe",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "B. Lasme",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "R. Schallenberg",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "M. Wober",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 163,
+    "jugador": "D. Hashioka",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 163,
+    "jugador": "E. Leopold",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 163,
+    "jugador": "L. Ullrich",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Collarbone"
+   }
+  ]
  },
- "ultima": "2026-12-19T12:57:37.912811+01:00",
+ "ultima": "2026-12-19T13:32:48.950556+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

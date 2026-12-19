@@ -39359,7 +39359,7 @@
     "cuotas": [
       1.91,
       1.91,
-      2.2
+      2.1
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -39379,7 +39379,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-19T12:57"
+    "cuotas_revisadas": "2026-12-19T13:32"
   },
   {
     "id": "2026-12-19-loca-th-1440-x100",
