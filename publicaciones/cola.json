@@ -12546,7 +12546,14 @@
       "telegram"
     ],
     "enviado": "2026-12-19T20:46",
-    "mensaje_id": 942
+    "mensaje_id": 942,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-19-verde-auto-2026-12-19-combi-tres",
@@ -12581,6 +12588,13 @@
     ],
     "de_telegram": "2026-12-19-escalera-r1",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18059257448593004"
+    }
   }
 ]
