@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:07",
+ "actualizado": "2026-12-19 14:18",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -28,10 +28,9 @@
    ]
   },
   "facebook": {
-   "seguidores": 1,
-   "hoy": 0,
+   "seguidores": null,
+   "hoy": null,
    "serie": [
-    1,
     1,
     1,
     1,
@@ -54,13 +53,13 @@
    ]
   }
  },
- "total": 5217,
+ "total": 5216,
  "total_hoy": 10,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:15",
+  "hora": "14:20",
   "dia": "2026-12-19",
-  "titulo": "Otro pick para la tarde"
+  "titulo": "Combi osasuna – villarreal"
  },
  "ayer": {
   "aciertos": 0,
@@ -415,7 +414,6 @@
   "2026-12-19": {
    "instagram": 66,
    "threads": 4572,
-   "facebook": 1,
    "telegram": 578
   }
  },
