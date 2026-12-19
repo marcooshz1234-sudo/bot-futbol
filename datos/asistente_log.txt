@@ -1,4 +1,3 @@
-2026-10-28 14:19:11 botón gifv|s|verde|cQRL8fNySBh8s7Q1U3 → ok
 2026-10-28 14:19:12 botón gifv|s|verde|cMQNQF8BpBBu22RQ5B → ok
 2026-10-28 14:19:13 botón gifv|s|verde|1ZlFlwlinZ23xD3iKQ → ok
 2026-10-28 14:19:30 botón gifcat|verde → ok
@@ -299,3 +298,4 @@
 2026-12-19 04:41:53 arranca el bot del móvil
 2026-12-19 12:26:22 arranca el bot del móvil
 2026-12-19 17:28:31 arranca el bot del móvil
+2026-12-19 21:50:55 arranca el bot del móvil
