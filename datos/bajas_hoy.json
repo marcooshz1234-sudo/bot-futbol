@@ -29292,6 +29292,12 @@
   "1570501": [
    {
     "equipo": 536,
+    "jugador": "F. Cardoso",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 536,
     "jugador": "J. Carmona",
     "tipo": "Missing Fixture",
     "motivo": "Broken Leg"
@@ -29307,6 +29313,12 @@
     "jugador": "A. Gonzalez",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 536,
+    "jugador": "N. Guillen",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
    },
    {
     "equipo": 536,
@@ -29382,9 +29394,21 @@
    },
    {
     "equipo": 523,
+    "jugador": "S. Britschgi",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 523,
     "jugador": "Diego Carlos",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 523,
+    "jugador": "G. Fabbian",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
    },
    {
     "equipo": 523,
@@ -30438,7 +30462,7 @@
   "1608413": [],
   "1608414": []
  },
- "ultima": "2026-12-19T06:47:42.151169+01:00",
+ "ultima": "2026-12-19T07:23:20.757769+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
