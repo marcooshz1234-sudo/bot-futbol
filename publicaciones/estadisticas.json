@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 12:34",
+ "actualizado": "2026-12-19 12:44",
  "redes": {
   "instagram": {
    "seguidores": 65,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4572,
-   "hoy": 7,
+   "seguidores": 4571,
+   "hoy": 6,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4572
+    4571
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5215,
- "total_hoy": 8,
+ "total": 5214,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:40",
+  "hora": "13:00",
   "dia": "2026-12-19",
-  "titulo": "Combi de tiros · brentford vs newcastl"
+  "titulo": "Picks de combilocas | sábado"
  },
  "ayer": {
   "aciertos": 0,
@@ -414,7 +414,7 @@
   },
   "2026-12-19": {
    "instagram": 65,
-   "threads": 4572,
+   "threads": 4571,
    "facebook": 1,
    "telegram": 577
   }

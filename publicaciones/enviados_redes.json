@@ -10391,10 +10391,11 @@
   "redes": {
    "instagram_reel": null,
    "instagram": "17972621163236604",
-   "instagram_story": "18083659448768940"
+   "instagram_story": "18083659448768940",
+   "threads": null
   },
   "errores_redes": {
-   "threads": "799 caracteres (máx. 500)"
+   "threads": "caducado: no salió a tiempo"
   }
  },
  "2026-12-19-ganadores-resto": {
