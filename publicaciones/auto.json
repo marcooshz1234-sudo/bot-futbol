@@ -39008,7 +39008,7 @@
     "cuotas": [
       1.53,
       1.73,
-      2.05
+      2.1
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -39027,7 +39027,8 @@
     "cuota_bet365": 6.47,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-19T09:50"
   },
   {
     "id": "2026-12-19-loca-th-1140-escudos",
