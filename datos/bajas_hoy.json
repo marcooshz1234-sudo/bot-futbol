@@ -30360,9 +30360,85 @@
     "motivo": "Groin Injury"
    }
   ],
-  "1576574": []
+  "1576574": [],
+  "1550240": [
+   {
+    "equipo": 502,
+    "jugador": "F. Parisi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 502,
+    "jugador": "M. Pongracic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 502,
+    "jugador": "R. Sottil",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
+   },
+   {
+    "equipo": 502,
+    "jugador": "V. Valdepenas",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 502,
+    "jugador": "A. Njie",
+    "tipo": "Questionable",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "A. Dovbyk",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "J. Enem",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "L. Ferguson",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "E. Holm",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "R. Orsolini",
+    "tipo": "Missing Fixture",
+    "motivo": "Chest Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "T. Pobega",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 500,
+    "jugador": "F. Bernardeschi",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   }
+  ],
+  "1608413": [],
+  "1608414": []
  },
- "ultima": "2026-12-19T06:15:41.726865+01:00",
+ "ultima": "2026-12-19T06:47:42.151169+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
