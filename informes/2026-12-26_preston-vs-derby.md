@@ -1,7 +1,7 @@
 # Preston – Derby
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Deepdale
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

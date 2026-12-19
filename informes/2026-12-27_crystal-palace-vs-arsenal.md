@@ -1,0 +1,180 @@
+# Crystal Palace – Arsenal
+**Premier League** · Regular Season - 17 · 27/12/2026 20:00 (hora España) · Selhurst Park
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+
+## Cuotas Bet365
+_Actualizadas: 19/12 22:15_
+
+- **1X2:** 1 **7.00**  ·  X **4.20**  ·  2 **1.42**
+- **Doble oportunidad:** 1X **2.75**  ·  12 **1.22**  ·  X2 **1.10**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.50** · menos **1.53**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.62** · menos **2.20**
+    - 1,5: más **4.00** · menos **1.22**
+- **Goles del visitante:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.17**
+    - 4,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **6.50**  ·  X **2.50**  ·  2 **1.91**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **3.40**  ·  2 **1.25**
+- **To Score In Both Halves By Teams:** 1 **7.00**  ·  2 **2.10**
+- **Win Both Halves:** 1 **26.00**  ·  2 **3.40**
+- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.00**  ·  Home/No **13.00**  ·  Draw/No **15.00**  ·  Away/No **2.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.75**
+- **Away Player Shots On Target Total:** Zavier Gozo **29.00**  ·  Christos Tzolis **29.00**  ·  Quinten Timber **51.00**  ·  Viktor Gyokeres **9.50**  ·  Anan Khalaili **67.00**  ·  Piero Hincapie **15.00**  ·  Dario Osorio **67.00**  ·  Evann Guessand **15.00**  ·  Oscar Mingueza **101.00**  ·  Ismaila Sarr **19.00**  ·  Max Dowman **17.00**  ·  Marli Salmon **13.00**  ·  Bruno Guimaraes **17.00**  ·  Gabriel Magalhaes **9.50**  ·  Jaydee Canvot **34.00**  ·  Cheick Doucoure **101.00**  ·  Jurrien Timber **19.00**  ·  Ceadach O'Neill **19.00**  ·  Adam Wharton **126.00**  ·  Chris Richards **21.00**  ·  Daichi Kamada **81.00**  ·  Eberechi Eze **34.00**  ·  Eddie Nketiah **21.00**  ·  Jean-Philippe Mateta **11.00**  ·  Jefferson Lerma **34.00**  ·  Tyrick Mitchell **101.00**  ·  Will Hughes **126.00**  ·  Cristhian Mosquera **13.00**  ·  Sebastian Williams **51.00**  ·  Axel Disasi **26.00**  ·  Noni Madueke **29.00**  ·  Nathanael James Kalembo **101.00**  ·  Ben White **29.00**  ·  Declan Rice **29.00**  ·  Kai Havertz **7.00**  ·  Riccardo Calafiori **12.00**  ·  William Saliba **13.00**  ·  Martin Odegaard **81.00**  ·  Ezri Konsa **19.00**  ·  Dwight McNeil **51.00**  ·  Ben Chilwell **81.00**  ·  Yeremy Pino **41.00**  ·  Honest Ahanor **34.00**  ·  Mikel Merino **9.50**  ·  Myles Lewis-Skelly **81.00**  ·  Takehiro Tomiyasu **41.00**  ·  Jorgen Larsen **15.00**
+- **Home Player Shots:** Dario Osorio - 2 **3.40**  ·  Dario Osorio - 3 **9.00**  ·  Dario Osorio - 4 **21.00**  ·  Dario Osorio - 1 **1.53**  ·  Ben Chilwell - 1 **2.00**  ·  Ben Chilwell - 2 **5.50**  ·  Ben Chilwell - 3 **19.00**  ·  Quinten Timber - 1 **1.57**  ·  Quinten Timber - 2 **3.50**  ·  Quinten Timber - 3 **10.00**  ·  Quinten Timber - 4 **21.00**  ·  Jorgen Larsen - 1 **1.11**  ·  Jean-Philippe Mateta - 1 **1.05**  ·  Eddie Nketiah - 1 **1.14**  ·  Evann Guessand - 1 **1.25**  ·  Ismaila Sarr - 1 **1.18**  ·  Yeremy Pino - 1 **1.30**  ·  Zavier Gozo - 1 **1.40**  ·  Dwight McNeil - 1 **1.57**  ·  Adam Wharton - 1 **2.00**  ·  Daichi Kamada - 1 **1.57**  ·  Cheick Doucoure - 1 **2.00**  ·  Jefferson Lerma - 1 **1.80**  ·  Anan Khalaili - 1 **1.57**  ·  Oscar Mingueza - 1 **2.25**  ·  Takehiro Tomiyasu - 1 **2.50**  ·  Will Hughes - 1 **2.25**  ·  Chris Richards - 1 **2.38**  ·  Tyrick Mitchell - 1 **2.10**  ·  Jaydee Canvot - 1 **2.50**  ·  Jorgen Larsen - 2 **1.53**  ·  Jean-Philippe Mateta - 2 **1.28**  ·  Eddie Nketiah - 2 **1.62**  ·  Evann Guessand - 2 **2.10**  ·  Ismaila Sarr - 2 **1.80**  ·  Yeremy Pino - 2 **2.25**  ·  Zavier Gozo - 2 **2.62**  ·  Dwight McNeil - 2 **3.50**  ·  Adam Wharton - 2 **6.00**  ·  Daichi Kamada - 2 **3.50**  ·  Cheick Doucoure - 2 **5.50**  ·  Jefferson Lerma - 2 **4.33**  ·  Anan Khalaili - 2 **3.50**  ·  Oscar Mingueza - 2 **8.00**  ·  Takehiro Tomiyasu - 2 **9.00**  ·  Will Hughes - 2 **8.00**  ·  Chris Richards - 2 **8.00**  ·  Tyrick Mitchell - 2 **6.50**  ·  Jaydee Canvot - 2 **9.00**  ·  Jorgen Larsen - 3 **2.50**  ·  Jean-Philippe Mateta - 3 **1.80**  ·  Eddie Nketiah - 3 **2.75**  ·  Evann Guessand - 3 **4.33**  ·  Ismaila Sarr - 3 **3.40**  ·  Yeremy Pino - 3 **5.00**  ·  Zavier Gozo - 3 **6.00**  ·  Dwight McNeil - 3 **10.00**  ·  Adam Wharton - 3 **19.00**  ·  Daichi Kamada - 3 **10.00**  ·  Cheick Doucoure - 3 **19.00**  ·  Jefferson Lerma - 3 **13.00**  ·  Anan Khalaili - 3 **10.00**  ·  Oscar Mingueza - 3 **21.00**  ·  Takehiro Tomiyasu - 3 **21.00**  ·  Will Hughes - 3 **21.00**  ·  Chris Richards - 3 **21.00**  ·  Tyrick Mitchell - 3 **19.00**  ·  Jaydee Canvot - 3 **21.00**  ·  Jorgen Larsen - 4 **4.50**  ·  Jean-Philippe Mateta - 4 **3.00**  ·  Eddie Nketiah - 4 **5.50**  ·  Evann Guessand - 4 **10.00**  ·  Ismaila Sarr - 4 **7.00**  ·  Yeremy Pino - 4 **13.00**  ·  Zavier Gozo - 4 **15.00**  ·  Dwight McNeil - 4 **21.00**  ·  Daichi Kamada - 4 **21.00**  ·  Jorgen Larsen - 5 **10.00**  ·  Jean-Philippe Mateta - 5 **5.50**  ·  Eddie Nketiah - 5 **13.00**  ·  Evann Guessand - 5 **21.00**  ·  Ismaila Sarr - 5 **15.00**  ·  Yeremy Pino - 5 **21.00**  ·  Jorgen Larsen - 6 **21.00**  ·  Jean-Philippe Mateta - 6 **11.00**  ·  Eddie Nketiah - 6 **21.00**  ·  Jean-Philippe Mateta - 7 **21.00**  ·  Anan Khalaili - 4 **21.00**  ·  Honest Ahanor - 1 **2.50**  ·  Honest Ahanor - 2 **9.00**  ·  Honest Ahanor - 3 **21.00**  ·  Axel Disasi - 1 **2.50**  ·  Axel Disasi - 2 **9.00**  ·  Axel Disasi - 3 **21.00**  ·  Sebastian Williams - 1 **1.73**  ·  Nathanael James Kalembo - 1 **2.25**  ·  Sebastian Williams - 2 **4.33**  ·  Nathanael James Kalembo - 2 **8.00**  ·  Sebastian Williams - 3 **13.00**  ·  Nathanael James Kalembo - 3 **21.00**
+- **Away Player Shots:** Viktor Gyokeres - 1 **1.01**  ·  Kai Havertz - 1 **1.02**  ·  Christos Tzolis - 1 **1.06**  ·  Noni Madueke - 1 **1.06**  ·  Eberechi Eze - 1 **1.06**  ·  Mikel Merino - 1 **1.07**  ·  Max Dowman - 1 **1.07**  ·  Gabriel Magalhaes - 1 **1.44**  ·  Martin Odegaard - 1 **1.06**  ·  Bruno Guimaraes - 1 **1.11**  ·  Riccardo Calafiori - 1 **1.67**  ·  Declan Rice - 1 **1.33**  ·  Ben White - 1 **1.80**  ·  Marli Salmon - 1 **1.57**  ·  Myles Lewis-Skelly - 1 **1.80**  ·  Piero Hincapie - 1 **1.67**  ·  Cristhian Mosquera - 1 **1.80**  ·  Ezri Konsa - 1 **2.00**  ·  Viktor Gyokeres - 2 **1.10**  ·  Kai Havertz - 2 **1.12**  ·  Christos Tzolis - 2 **1.30**  ·  Noni Madueke - 2 **1.30**  ·  Eberechi Eze - 2 **1.30**  ·  Mikel Merino - 2 **1.40**  ·  Max Dowman - 2 **1.40**  ·  Gabriel Magalhaes - 2 **3.00**  ·  Martin Odegaard - 2 **1.30**  ·  Bruno Guimaraes - 2 **1.50**  ·  Riccardo Calafiori - 2 **4.00**  ·  Declan Rice - 2 **2.38**  ·  Ben White - 2 **4.33**  ·  Marli Salmon - 2 **3.50**  ·  Myles Lewis-Skelly - 2 **4.33**  ·  Piero Hincapie - 2 **4.00**  ·  Cristhian Mosquera - 2 **4.33**  ·  Ezri Konsa - 2 **5.50**  ·  Viktor Gyokeres - 3 **1.33**  ·  Kai Havertz - 3 **1.40**  ·  Christos Tzolis - 3 **1.91**  ·  Noni Madueke - 3 **1.91**  ·  Eberechi Eze - 3 **1.83**  ·  Mikel Merino - 3 **2.10**  ·  Max Dowman - 3 **2.10**  ·  Gabriel Magalhaes - 3 **7.00**  ·  Martin Odegaard - 3 **1.83**  ·  Bruno Guimaraes - 3 **2.50**  ·  Riccardo Calafiori - 3 **11.00**  ·  Declan Rice - 3 **5.50**  ·  Ben White - 3 **13.00**  ·  Marli Salmon - 3 **10.00**  ·  Myles Lewis-Skelly - 3 **13.00**  ·  Piero Hincapie - 3 **11.00**  ·  Cristhian Mosquera - 3 **13.00**  ·  Ezri Konsa - 3 **19.00**  ·  Viktor Gyokeres - 4 **1.83**  ·  Kai Havertz - 4 **1.91**  ·  Christos Tzolis - 4 **3.25**  ·  Noni Madueke - 4 **3.25**  ·  Eberechi Eze - 4 **3.25**  ·  Mikel Merino - 4 **3.75**  ·  Max Dowman - 4 **3.75**  ·  Gabriel Magalhaes - 4 **19.00**  ·  Martin Odegaard - 4 **3.25**  ·  Bruno Guimaraes - 4 **4.50**  ·  Declan Rice - 4 **13.00**  ·  Marli Salmon - 4 **21.00**  ·  Viktor Gyokeres - 5 **2.75**  ·  Kai Havertz - 5 **3.00**  ·  Christos Tzolis - 5 **6.00**  ·  Noni Madueke - 5 **6.00**  ·  Eberechi Eze - 5 **5.50**  ·  Mikel Merino - 5 **7.00**  ·  Max Dowman - 5 **7.00**  ·  Martin Odegaard - 5 **5.50**  ·  Bruno Guimaraes - 5 **10.00**  ·  Viktor Gyokeres - 6 **4.50**  ·  Kai Havertz - 6 **5.00**  ·  Christos Tzolis - 6 **13.00**  ·  Noni Madueke - 6 **13.00**  ·  Eberechi Eze - 6 **11.00**  ·  Mikel Merino - 6 **15.00**  ·  Max Dowman - 6 **15.00**  ·  Viktor Gyokeres - 7 **8.00**  ·  Kai Havertz - 7 **10.00**  ·  Christos Tzolis - 7 **21.00**  ·  Noni Madueke - 7 **21.00**  ·  Eberechi Eze - 7 **21.00**  ·  Viktor Gyokeres - 8 **15.00**  ·  Viktor Gyokeres - 9 **21.00**  ·  Mikel Merino - 7 **21.00**  ·  Max Dowman - 7 **21.00**  ·  Martin Odegaard - 6 **11.00**  ·  Jurrien Timber - 1 **1.57**  ·  Jurrien Timber - 2 **3.50**  ·  Jurrien Timber - 3 **10.00**  ·  Jurrien Timber - 4 **21.00**  ·  Kai Havertz - 8 **17.00**  ·  Ceadach O'Neill - 1 **1.05**  ·  Ceadach O'Neill - 2 **1.28**  ·  Ceadach O'Neill - 3 **1.80**  ·  Ceadach O'Neill - 4 **3.00**  ·  Ceadach O'Neill - 5 **5.50**  ·  Bruno Guimaraes - 6 **19.00**  ·  Martin Odegaard - 7 **21.00**  ·  Ceadach O'Neill - 6 **11.00**  ·  Ceadach O'Neill - 7 **21.00**  ·  William Saliba - 1 **1.80**  ·  William Saliba - 2 **4.33**  ·  William Saliba - 3 **13.00**
+- **Anytime Goal Scorer:** Zavier Gozo **6.50**  ·  Christos Tzolis **3.20**  ·  Quinten Timber **10.00**  ·  Viktor Gyokeres **2.05**  ·  Anan Khalaili **8.00**  ·  Piero Hincapie **10.00**  ·  Dario Osorio **7.50**  ·  Evann Guessand **5.50**  ·  Oscar Mingueza **13.00**  ·  Ismaila Sarr **4.75**  ·  Max Dowman **3.50**  ·  Marli Salmon **8.00**  ·  Bruno Guimaraes **4.33**  ·  Gabriel Magalhaes **7.50**  ·  Jaydee Canvot **17.00**  ·  Cheick Doucoure **12.00**  ·  Jurrien Timber **10.00**  ·  Ceadach O'Neill **3.00**  ·  Adam Wharton **13.00**  ·  Chris Richards **17.00**  ·  Daichi Kamada **8.00**  ·  Eberechi Eze **3.50**  ·  Eddie Nketiah **4.33**  ·  Jean-Philippe Mateta **3.40**  ·  Jefferson Lerma **10.00**  ·  Tyrick Mitchell **13.00**  ·  Will Hughes **13.00**  ·  Cristhian Mosquera **10.00**  ·  Sebastian Williams **10.00**  ·  Axel Disasi **17.00**  ·  Noni Madueke **3.20**  ·  Nathanael James Kalembo **13.00**  ·  Ben White **10.00**  ·  Declan Rice **6.00**  ·  Kai Havertz **2.20**  ·  Riccardo Calafiori **10.00**  ·  William Saliba **10.00**  ·  Martin Odegaard **3.50**  ·  Ezri Konsa **12.00**  ·  Dwight McNeil **8.00**  ·  Ben Chilwell **12.00**  ·  Yeremy Pino **7.50**  ·  Honest Ahanor **17.00**  ·  Mikel Merino **3.50**  ·  Myles Lewis-Skelly **10.00**  ·  Takehiro Tomiyasu **17.00**  ·  Jorgen Larsen **4.00**
+- **Player to Score or Assist:** Zavier Gozo **4.00**  ·  Christos Tzolis **1.83**  ·  Quinten Timber **4.75**  ·  Viktor Gyokeres **1.80**  ·  Anan Khalaili **4.75**  ·  Piero Hincapie **5.00**  ·  Dario Osorio **4.33**  ·  Evann Guessand **3.50**  ·  Oscar Mingueza **6.00**  ·  Ismaila Sarr **3.25**  ·  Max Dowman **2.20**  ·  Marli Salmon **6.00**  ·  Bruno Guimaraes **2.75**  ·  Gabriel Magalhaes **5.50**  ·  Jaydee Canvot **11.00**  ·  Cheick Doucoure **7.00**  ·  Jurrien Timber **5.00**  ·  Ceadach O'Neill **2.10**  ·  Adam Wharton **6.50**  ·  Chris Richards **11.00**  ·  Daichi Kamada **4.75**  ·  Eberechi Eze **2.00**  ·  Eddie Nketiah **3.25**  ·  Jean-Philippe Mateta **2.88**  ·  Jefferson Lerma **6.00**  ·  Tyrick Mitchell **8.00**  ·  Will Hughes **7.00**  ·  Cristhian Mosquera **6.50**  ·  Sebastian Williams **4.75**  ·  Axel Disasi **13.00**  ·  Noni Madueke **2.00**  ·  Nathanael James Kalembo **6.50**  ·  Ben White **5.50**  ·  Declan Rice **2.75**  ·  Kai Havertz **1.73**  ·  Riccardo Calafiori **5.00**  ·  William Saliba **7.50**  ·  Martin Odegaard **2.00**  ·  Ezri Konsa **7.00**  ·  Dwight McNeil **4.00**  ·  Ben Chilwell **5.50**  ·  Yeremy Pino **4.00**  ·  Honest Ahanor **10.00**  ·  Mikel Merino **2.10**  ·  Myles Lewis-Skelly **4.50**  ·  Takehiro Tomiyasu **8.50**  ·  Jorgen Larsen **3.00**
+
+## Estadísticas de equipo
+| | Crystal Palace (total) | Crystal Palace en casa | Arsenal (total) | Arsenal fuera |
+|---|---|---|---|---|
+| Partidos analizados | 24 | 12 | 23 | 13 |
+| Forma (últimos 5) | VVEED | VVDVD | VDEEE | EEEVV |
+| Balance | 8V 5E 11D | 6V 1E 5D | 14V 7E 2D | 7V 5E 1D |
+| Goles a favor / partido | 1,58 | 1,83 | 1,78 | 1,46 |
+| Goles en contra / partido | 1,88 | 1,58 | 1,00 | 1,00 |
+| Goles a favor 1ª parte | 0,71 | 0,75 | 0,74 | 0,62 |
+| Goles a favor 2ª parte | 0,88 | 1,08 | 1,04 | 0,85 |
+| Goles en contra 1ª parte | 0,88 | 0,58 | 0,52 | 0,38 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,48 | 0,62 |
+| Más de 1,5 goles | 88% | 92% | 78% | 69% |
+| Más de 2,5 goles | 71% | 75% | 52% | 38% |
+| Más de 3,5 goles | 54% | 50% | 26% | 23% |
+| Ambos marcan | 62% | 67% | 57% | 54% |
+| Portería a cero | 21% | 25% | 39% | 38% |
+| Se queda sin marcar | 21% | 8% | 4% | 8% |
+| xG a favor | 1,38 | 1,74 | 1,91 | 1,81 |
+| xG en contra | 1,91 | 1,95 | 1,11 | 1,34 |
+| Tiros / partido | 10,5 | 12,5 | 15,4 | 13,7 |
+| Tiros a puerta / partido | 4,0 | 4,7 | 5,3 | 4,5 |
+| Tiros recibidos | 16,5 | 16,2 | 11,1 | 11,7 |
+| Tiros a puerta recibidos | 5,7 | 5,8 | 3,2 | 3,1 |
+| Posesión media % | 45 | 49 | 59 | 59 |
+| Córners a favor | 3,1 | 4,2 | 5,1 | 3,9 |
+| Córners en contra | 6,6 | 5,9 | 3,7 | 3,8 |
+| Córners a favor 1ª parte | 1,5 | 2,3 | 2,2 | 1,6 |
+| Córners a favor 2ª parte | 1,6 | 1,9 | 2,9 | 2,3 |
+| Córners totales del partido | 9,8 | 10,2 | 8,8 | 7,8 |
+| Córners totales 1ª parte | 3,8 | 4,2 | 4,1 | 3,2 |
+| Córners totales 2ª parte | 5,9 | 6,0 | 4,7 | 4,5 |
+| Más de 8,5 córners | 67% | 83% | 48% | 31% |
+| Más de 9,5 córners | 54% | 67% | 39% | 23% |
+| Más de 10,5 córners | 38% | 42% | 35% | 23% |
+| Faltas cometidas | 10,9 | 10,3 | 10,0 | 9,3 |
+| Faltas recibidas | 10,2 | 11,8 | 13,8 | 14,6 |
+| Amarillas propias | 2,0 | 1,9 | 1,5 | 1,5 |
+| Amarillas del rival | 1,8 | 2,4 | 2,5 | 2,5 |
+| Rojas / partido | 0,12 | 0,17 | 0,04 | 0,08 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Crystal Palace | Recibe Crystal Palace | Tarjetas Crystal Palace | Goles Arsenal | Recibe Arsenal | Tarjetas Arsenal |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 8 | 2 | 7 | 3 | 5 |
+| 16-30' | 2 | 5 | 4 | 6 | 2 | 3 |
+| 31-45' | 11 | 8 | 9 | 4 | 7 | 5 |
+| 46-60' | 9 | 8 | 8 | 10 | 5 | 7 |
+| 61-75' | 4 | 3 | 12 | 10 | 3 | 4 |
+| 76-90' | 8 | 13 | 15 | 5 | 3 | 13 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Crystal Palace:** C. Riad (baja, Jumpers Knee)
+
+## Enfrentamientos directos recientes
+- 2026-05-24 · Premier League: Crystal Palace 1-2 Arsenal
+- 2025-12-23 · League Cup: Arsenal 1-1 Crystal Palace
+- 2025-10-26 · Premier League: Arsenal 1-0 Crystal Palace
+- 2025-04-23 · Premier League: Arsenal 2-2 Crystal Palace
+- 2024-12-21 · Premier League: Crystal Palace 1-5 Arsenal
+- 2024-12-18 · League Cup: Arsenal 3-2 Crystal Palace
+
+## Últimos partidos de Crystal Palace
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-16 | Carabao Cup | Crystal Palace 1-0 Sunderland | casa | 8-5 | 10 (5) - 7 (3) | 4-1 |
+| 2026-12-13 | Premier League | Crystal Palace 2-1 Manchester United | casa | 0-10 | 9 (4) - 25 (8) | 2-1 |
+| 2026-12-10 | Europa League | Jagiellonia 2-2 Crystal Palace | fuera | 2-3 | 9 (3) - 9 (2) | 1-1 |
+| 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | fuera | 0-12 | 5 (4) - 22 (7) | 5-1 |
+| 2026-12-02 | Premier League | Chelsea 2-1 Crystal Palace | fuera | 1-12 | 9 (2) - 24 (10) | 4-1 |
+| 2026-11-29 | Premier League | Crystal Palace 2-3 Hull City | casa | 5-5 | 9 (4) - 11 (5) | 1-4 |
+
+## Jugadores de Crystal Palace
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| C. Richards | D | 23 | 1935 | 1 | 0 | 10 | 0,4 | 4 | 0,2 | 14 | 2 | 0,1 | 3 | 0 |
+| D. Kamada | M | 24 | 1766 | 4 | 3 | 17 | 0,7 | 9 | 0,4 | 9 | 29 | 1,2 | 3 | 0 |
+| A. Wharton | M | 22 | 1754 | 1 | 3 | 10 | 0,5 | 4 | 0,2 | 18 | 24 | 1,1 | 3 | 1 |
+| Yeremy Pino | M | 22 | 1535 | 6 | 2 | 35 | 1,6 | 16 | 0,7 | 23 | 27 | 1,2 | 11 | 0 |
+| T. Mitchell | M | 19 | 1500 | 2 | 0 | 8 | 0,4 | 3 | 0,2 | 13 | 10 | 0,5 | 0 | 0 |
+| J. Canvot | D | 17 | 1372 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 7 | 0,4 | 3 | 0 |
+| A. Disasi | D | 17 | 1354 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 14 | 4 | 0,2 | 1 | 1 |
+| D. Henderson | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| A. Khalaili | M | 22 | 1309 | 1 | 1 | 13 | 0,6 | 3 | 0,1 | 18 | 4 | 0,2 | 4 | 0 |
+| Q. Timber | M | 17 | 1114 | 1 | 3 | 12 | 0,7 | 4 | 0,2 | 14 | 27 | 1,6 | 2 | 0 |
+| J. Strand Larsen | F | 19 | 1091 | 7 | 3 | 31 | 1,6 | 14 | 0,7 | 15 | 16 | 0,8 | 1 | 0 |
+| D. McNeil | M | 21 | 894 | 1 | 1 | 15 | 0,7 | 4 | 0,2 | 10 | 8 | 0,4 | 0 | 0 |
+| W. Benítez | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Óscar Mingueza | M | 13 | 728 | 0 | 2 | 2 | 0,2 | 0 | 0,0 | 14 | 8 | 0,6 | 1 | 0 |
+| E. Nketiah | M | 19 | 695 | 4 | 2 | 14 | 0,7 | 8 | 0,4 | 16 | 4 | 0,2 | 1 | 0 |
+| H. Ahanor | D | 9 | 686 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 13 | 1,4 | 1 | 0 |
+| J. Mateta | F | 12 | 679 | 7 | 1 | 23 | 1,9 | 14 | 1,2 | 7 | 8 | 0,7 | 0 | 1 |
+| J. Lerma | D | 14 | 622 | 1 | 0 | 7 | 0,5 | 3 | 0,2 | 12 | 6 | 0,4 | 5 | 0 |
+| D. Osorio | M | 16 | 499 | 0 | 3 | 8 | 0,5 | 3 | 0,2 | 14 | 13 | 0,8 | 1 | 0 |
+| W. Hughes | M | 10 | 484 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 7 | 0,7 | 1 | 0 |
+
+## Últimos partidos de Arsenal
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-13 | Premier League | Arsenal 4-1 Bournemouth | casa | 5-6 | 13 (8) - 18 (3) | 0-1 |
+| 2026-12-09 | Champions League | Arsenal 2-4 Real Madrid | casa | 9-4 | 17 (3) - 11 (6) | 3-2 |
+| 2026-12-06 | Premier League | Tottenham 1-1 Arsenal | fuera | 3-3 | 10 (4) - 13 (4) | 1-2 |
+| 2026-12-02 | Premier League | Brentford 1-1 Arsenal | fuera | 3-3 | 17 (6) - 13 (4) | 2-1 |
+| 2026-11-29 | Premier League | Arsenal 2-2 Manchester City | casa | 6-3 | 13 (5) - 15 (5) | 4-4 |
+| 2026-11-24 | Champions League | Arsenal 1-1 Borussia Dortmund | casa | 6-5 | 27 (4) - 12 (4) | –-– |
+
+## Jugadores de Arsenal
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Gabriel Magalhães | D | 22 | 1929 | 2 | 0 | 16 | 0,7 | 6 | 0,3 | 24 | 18 | 0,8 | 2 | 0 |
+| David Raya | G | 20 | 1780 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 11 | 0,6 | 1 | 0 |
+| D. Rice | M | 20 | 1660 | 1 | 7 | 20 | 1,0 | 4 | 0,2 | 15 | 5 | 0,2 | 3 | 0 |
+| M. Ødegaard | M | 23 | 1639 | 7 | 2 | 25 | 1,1 | 13 | 0,6 | 10 | 18 | 0,8 | 3 | 0 |
+| E. Konsa | D | 20 | 1515 | 1 | 0 | 4 | 0,2 | 1 | 0,1 | 14 | 29 | 1,4 | 3 | 0 |
+| N. Madueke | M | 19 | 1315 | 4 | 2 | 35 | 1,8 | 11 | 0,6 | 15 | 21 | 1,1 | 3 | 0 |
+| K. Havertz | F | 19 | 1263 | 5 | 2 | 27 | 1,4 | 11 | 0,6 | 17 | 21 | 1,1 | 3 | 0 |
+| R. Calafiori | D | 16 | 1152 | 1 | 2 | 10 | 0,6 | 2 | 0,1 | 10 | 4 | 0,2 | 1 | 0 |
+| Bruno Guimarães | M | 20 | 1101 | 3 | 0 | 24 | 1,2 | 7 | 0,3 | 17 | 30 | 1,5 | 3 | 0 |
+| J. Timber | D | 16 | 969 | 2 | 0 | 11 | 0,7 | 4 | 0,2 | 11 | 10 | 0,6 | 2 | 0 |
+| B. White | D | 14 | 967 | 0 | 3 | 3 | 0,2 | 2 | 0,1 | 4 | 8 | 0,6 | 0 | 0 |
+| E. Eze | M | 19 | 933 | 4 | 1 | 26 | 1,4 | 10 | 0,5 | 7 | 27 | 1,4 | 0 | 0 |
+| V. Gyökeres | F | 20 | 928 | 4 | 3 | 23 | 1,1 | 11 | 0,6 | 12 | 6 | 0,3 | 1 | 0 |
+| C. Tzolis | M | 16 | 910 | 0 | 3 | 22 | 1,4 | 10 | 0,6 | 7 | 21 | 1,3 | 2 | 0 |
+| M. Lewis-Skelly | D | 18 | 898 | 0 | 1 | 7 | 0,4 | 0 | 0,0 | 21 | 30 | 1,7 | 3 | 0 |
+| Mikel Merino | M | 20 | 717 | 1 | 2 | 20 | 1,0 | 11 | 0,6 | 19 | 15 | 0,8 | 3 | 0 |
+| B. Saka | F | 10 | 706 | 4 | 1 | 17 | 1,7 | 12 | 1,2 | 5 | 21 | 2,1 | 0 | 0 |
+| P. Hincapié | D | 14 | 670 | 0 | 0 | 8 | 0,6 | 2 | 0,1 | 6 | 5 | 0,4 | 0 | 0 |
+| Martín Zubimendi | M | 11 | 375 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 5 | 2 | 0,2 | 0 | 0 |
+| Cristhian Mosquera | D | 4 | 287 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |

@@ -1,21 +1,21 @@
 # Alaves – Elche
 **LaLiga** · Regular Season - 17 · 20/12/2026 18:30 (hora España) · Estadio de Mendizorroza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:25_
+_Actualizadas: 19/12 22:14_
 
 - **1X2:** 1 **1.75**  ·  X **3.70**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.25** · menos **4.00**
-    - 2,5: más **1.80** · menos **2.00**
+    - 1,5: más **1.28** · menos **3.75**
+    - 2,5: más **1.91** · menos **1.91**
     - 3,5: más **3.20** · menos **1.36**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
@@ -33,6 +33,8 @@ _Actualizadas: 19/12 12:25_
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.75**
+- **Tarjetas más/menos:**
+    - 4,5: más **1.62** · menos **2.20**
 - **1X2 descanso:** 1 **2.30**  ·  X **2.25**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -50,7 +52,7 @@ _Actualizadas: 19/12 12:25_
     - 5,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 - **Total ShotOnGoal:**
     - 8,5: más **1.83** · menos **1.83**
 - **ShotOnTarget 1x2:** 1 **1.44**  ·  X **7.50**  ·  2 **3.25**

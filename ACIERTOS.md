@@ -1,15 +1,15 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 851 · aciertos: 528 (62%) · beneficio a 1 € por pick: -74.43 €
+Picks ya jugados: 857 · aciertos: 530 (62%) · beneficio a 1 € por pick: -76.96 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | jugador | 165 | 257 | 64% | -29.42 € |
-| goles | 171 | 270 | 63% | -24.64 € |
-| corners | 44 | 71 | 62% | +1.58 € |
-| resultado | 101 | 168 | 60% | -11.27 € |
+| goles | 172 | 271 | 63% | -23.84 € |
+| corners | 45 | 74 | 61% | +0.25 € |
+| resultado | 101 | 170 | 59% | -13.27 € |
 | tarjetas | 33 | 56 | 59% | -3.60 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
@@ -27,9 +27,9 @@ Picks ya jugados: 851 · aciertos: 528 (62%) · beneficio a 1 € por pick: -74.
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | To Win Either Half · Home | 14 | 18 | 78% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
-| Double Chance · Home/Draw | 17 | 23 | 74% |
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
+| Double Chance · Home/Draw | 17 | 24 | 71% |
 | Away Corners Over/Under · Over 3.5 | 12 | 17 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
@@ -43,15 +43,15 @@ Picks ya jugados: 851 · aciertos: 528 (62%) · beneficio a 1 € por pick: -74.
 | Shots.1x2 · Away | 7 | 11 | 64% |
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Corners Over Under · Over 8.5 | 3 | 5 | 60% |
 | Total - Home · Over 0.5 | 16 | 28 | 57% |
-| Corners Over Under · Over 9.5 | 4 | 7 | 57% |
 | Match Winner · Home | 21 | 37 | 57% |
-| Total - Away · Over 0.5 | 30 | 54 | 56% |
-| Match Winner · Away | 13 | 24 | 54% |
+| Total - Away · Over 0.5 | 31 | 55 | 56% |
+| Match Winner · Away | 13 | 25 | 52% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
+| Corners Over Under · Over 9.5 | 4 | 8 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
+| Corners Over Under · Over 8.5 | 3 | 6 | 50% |
 | Both Teams Score · Yes | 15 | 31 | 48% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
@@ -59,17 +59,24 @@ Picks ya jugados: 851 · aciertos: 528 (62%) · beneficio a 1 € por pick: -74.
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Offsides Total · Over 2.5 | 1 | 3 | 33% |
+| Home Corners Over/Under · Over 4.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Home Team Total Cards · Over 0.5 | 2 | 7 | 29% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
 
-### 2026-12-19 · 3/4
+### 2026-12-19 · 5/10
 - ✅ Edo Kayembe: 1+ tiros · 1.25 (3-2)
 - ❌ Amarante hace más de 4,5 córners · 1.67 (0-2)
 - ✅ Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt · 1.75 (4-1)
+- ✅ Hull City marca · 1.80 (2-1)
 - ✅ Ethan Galbraith: 1+ tiros · 1.25 (3-3)
+- ✅ RB Leipzig hace más de 4,5 córners · 1.67 (2-0)
+- ❌ Más de 9,5 córners en Osasuna–Villarreal · 1.80 (1-3)
+- ❌ Gana el Cordoba · 2.25 (2-2)
+- ❌ Más de 8,5 córners en Burgos–Girona · 1.73 (3-1)
+- ❌ Fortuna Sittard o empate · 1.50 (1-2)
 
 ### 2026-12-18 · 0/2
 - ❌ Más de 10 córners en Frosinone–Lazio · 1.78 (2-6)

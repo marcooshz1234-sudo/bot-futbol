@@ -1,7 +1,7 @@
 # Aston Villa – Leeds
 **Premier League** · Regular Season - 17 · 26/12/2026 13:30 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 17:59_
@@ -51,53 +51,53 @@ _Actualizadas: 19/12 17:59_
 ## Estadísticas de equipo
 | | Aston Villa (total) | Aston Villa en casa | Leeds (total) | Leeds fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 11 | 17 | 10 |
-| Forma (últimos 5) | VEEVE | EEVEE | EVDVV | EDVDE |
-| Balance | 9V 8E 6D | 4V 5E 2D | 7V 6E 4D | 3V 3E 4D |
-| Goles a favor / partido | 1,87 | 1,91 | 1,41 | 1,20 |
-| Goles en contra / partido | 1,52 | 1,18 | 1,06 | 1,40 |
-| Goles a favor 1ª parte | 0,96 | 0,82 | 0,53 | 0,30 |
-| Goles a favor 2ª parte | 0,91 | 1,09 | 0,88 | 0,90 |
-| Goles en contra 1ª parte | 0,70 | 0,45 | 0,35 | 0,40 |
-| Goles en contra 2ª parte | 0,83 | 0,73 | 0,71 | 1,00 |
-| Más de 1,5 goles | 78% | 82% | 71% | 70% |
-| Más de 2,5 goles | 70% | 64% | 35% | 30% |
-| Más de 3,5 goles | 48% | 36% | 18% | 20% |
-| Ambos marcan | 57% | 73% | 47% | 40% |
-| Portería a cero | 22% | 18% | 41% | 40% |
-| Se queda sin marcar | 30% | 18% | 29% | 40% |
-| xG a favor | 1,74 | 1,67 | 1,54 | 1,34 |
-| xG en contra | 1,60 | 1,43 | 1,20 | 1,42 |
-| Tiros / partido | 14,9 | 15,8 | 13,2 | 12,6 |
-| Tiros a puerta / partido | 5,2 | 5,7 | 3,9 | 3,9 |
-| Tiros recibidos | 14,4 | 12,4 | 12,5 | 13,8 |
-| Tiros a puerta recibidos | 4,4 | 3,7 | 4,2 | 4,6 |
-| Posesión media % | 50 | 51 | 49 | 48 |
-| Córners a favor | 5,4 | 6,6 | 4,2 | 3,8 |
-| Córners en contra | 4,7 | 4,3 | 4,1 | 4,3 |
-| Córners a favor 1ª parte | 3,0 | 3,6 | 2,0 | 1,6 |
-| Córners a favor 2ª parte | 2,4 | 3,0 | 2,2 | 2,2 |
-| Córners totales del partido | 10,0 | 10,9 | 8,3 | 8,1 |
-| Córners totales 1ª parte | 5,2 | 5,5 | 3,5 | 3,1 |
-| Córners totales 2ª parte | 4,9 | 5,4 | 4,8 | 5,0 |
-| Más de 8,5 córners | 70% | 73% | 47% | 40% |
-| Más de 9,5 córners | 52% | 64% | 41% | 30% |
-| Más de 10,5 córners | 48% | 64% | 24% | 20% |
-| Faltas cometidas | 11,2 | 11,4 | 12,6 | 13,8 |
+| Partidos analizados | 23 | 11 | 18 | 10 |
+| Forma (últimos 5) | VEEVE | EEVEE | VEVDV | EDVDE |
+| Balance | 9V 8E 6D | 4V 5E 2D | 8V 6E 4D | 3V 3E 4D |
+| Goles a favor / partido | 1,87 | 1,91 | 1,50 | 1,20 |
+| Goles en contra / partido | 1,52 | 1,18 | 1,00 | 1,40 |
+| Goles a favor 1ª parte | 0,96 | 0,82 | 0,50 | 0,30 |
+| Goles a favor 2ª parte | 0,91 | 1,09 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 0,70 | 0,45 | 0,33 | 0,40 |
+| Goles en contra 2ª parte | 0,83 | 0,73 | 0,67 | 1,00 |
+| Más de 1,5 goles | 78% | 82% | 72% | 70% |
+| Más de 2,5 goles | 70% | 64% | 39% | 30% |
+| Más de 3,5 goles | 48% | 36% | 17% | 20% |
+| Ambos marcan | 57% | 73% | 44% | 40% |
+| Portería a cero | 22% | 18% | 44% | 40% |
+| Se queda sin marcar | 30% | 18% | 28% | 40% |
+| xG a favor | 1,74 | 1,67 | 1,68 | 1,34 |
+| xG en contra | 1,60 | 1,43 | 1,15 | 1,42 |
+| Tiros / partido | 14,9 | 15,8 | 13,3 | 12,6 |
+| Tiros a puerta / partido | 5,2 | 5,7 | 4,1 | 3,9 |
+| Tiros recibidos | 14,4 | 12,4 | 12,1 | 13,8 |
+| Tiros a puerta recibidos | 4,4 | 3,7 | 4,1 | 4,6 |
+| Posesión media % | 50 | 51 | 50 | 48 |
+| Córners a favor | 5,4 | 6,6 | 4,3 | 3,8 |
+| Córners en contra | 4,7 | 4,3 | 3,9 | 4,3 |
+| Córners a favor 1ª parte | 3,0 | 3,6 | 1,9 | 1,6 |
+| Córners a favor 2ª parte | 2,4 | 3,0 | 2,3 | 2,2 |
+| Córners totales del partido | 10,0 | 10,9 | 8,2 | 8,1 |
+| Córners totales 1ª parte | 5,2 | 5,5 | 3,4 | 3,1 |
+| Córners totales 2ª parte | 4,9 | 5,4 | 4,7 | 5,0 |
+| Más de 8,5 córners | 70% | 73% | 44% | 40% |
+| Más de 9,5 córners | 52% | 64% | 39% | 30% |
+| Más de 10,5 córners | 48% | 64% | 22% | 20% |
+| Faltas cometidas | 11,2 | 11,4 | 12,3 | 13,8 |
 | Faltas recibidas | 13,5 | 13,3 | 11,5 | 11,5 |
-| Amarillas propias | 2,2 | 1,8 | 1,7 | 1,9 |
-| Amarillas del rival | 2,7 | 3,0 | 2,1 | 1,7 |
+| Amarillas propias | 2,2 | 1,8 | 1,8 | 1,9 |
+| Amarillas del rival | 2,7 | 3,0 | 2,0 | 1,7 |
 | Rojas / partido | 0,04 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Aston Villa | Recibe Aston Villa | Tarjetas Aston Villa | Goles Leeds | Recibe Leeds | Tarjetas Leeds |
 |---|---|---|---|---|---|---|
-| 1-15' | 8 | 6 | 6 | 2 | 0 | 1 |
+| 1-15' | 8 | 6 | 6 | 2 | 0 | 2 |
 | 16-30' | 5 | 6 | 3 | 2 | 2 | 4 |
 | 31-45' | 9 | 4 | 11 | 5 | 4 | 9 |
 | 46-60' | 6 | 7 | 10 | 7 | 3 | 2 |
-| 61-75' | 6 | 4 | 4 | 3 | 5 | 6 |
-| 76-90' | 9 | 9 | 20 | 5 | 4 | 8 |
+| 61-75' | 6 | 4 | 4 | 3 | 5 | 7 |
+| 76-90' | 9 | 9 | 20 | 8 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,33 +149,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Leeds
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Premier League | Leeds 3-0 Fulham | casa | 5-1 | 15 (7) - 5 (2) | 3-1 |
 | 2026-12-12 | Premier League | Liverpool 0-0 Leeds | fuera | 3-9 | 12 (1) - 18 (7) | 1-2 |
 | 2026-12-05 | Premier League | Leeds 2-1 Ipswich | casa | 3-2 | 10 (3) - 6 (1) | 2-3 |
 | 2026-12-02 | Premier League | Manchester City 2-0 Leeds | fuera | 5-5 | 9 (1) - 11 (3) | 0-0 |
 | 2026-11-28 | Premier League | Leeds 3-0 Coventry | casa | 9-3 | 22 (6) - 8 (3) | 1-1 |
 | 2026-11-21 | Premier League | Chelsea 1-4 Leeds | fuera | 2-3 | 21 (8) - 14 (3) | 3-1 |
-| 2026-11-07 | Premier League | Leeds 1-0 Tottenham | casa | 6-4 | 16 (4) - 7 (4) | 2-3 |
 
 ## Jugadores de Leeds
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| E. Ampadu | M | 17 | 1530 | 0 | 1 | 10 | 0,6 | 1 | 0,1 | 27 | 15 | 0,9 | 5 | 0 |
-| T. Muharemović | D | 17 | 1530 | 1 | 2 | 12 | 0,7 | 5 | 0,3 | 9 | 11 | 0,6 | 1 | 0 |
-| J. Justin | D | 17 | 1454 | 2 | 0 | 14 | 0,8 | 4 | 0,2 | 16 | 16 | 0,9 | 2 | 0 |
-| J. Trafford | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| D. Calvert-Lewin | F | 17 | 1341 | 8 | 2 | 32 | 1,9 | 18 | 1,1 | 27 | 19 | 1,1 | 3 | 0 |
-| N. Elvedi | D | 14 | 1210 | 0 | 1 | 6 | 0,4 | 2 | 0,1 | 6 | 5 | 0,4 | 1 | 0 |
-| J. Bogle | M | 15 | 1189 | 2 | 0 | 19 | 1,3 | 7 | 0,5 | 26 | 26 | 1,7 | 5 | 0 |
-| A. Tanaka | M | 16 | 1089 | 0 | 1 | 20 | 1,2 | 4 | 0,2 | 21 | 10 | 0,6 | 3 | 0 |
-| G. Gudmundsson | M | 13 | 995 | 0 | 2 | 9 | 0,7 | 1 | 0,1 | 10 | 19 | 1,5 | 2 | 0 |
+| E. Ampadu | M | 18 | 1620 | 0 | 1 | 11 | 0,6 | 2 | 0,1 | 28 | 16 | 0,9 | 6 | 0 |
+| T. Muharemović | D | 18 | 1620 | 1 | 2 | 12 | 0,7 | 5 | 0,3 | 10 | 11 | 0,6 | 1 | 0 |
+| J. Trafford | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| J. Justin | D | 18 | 1516 | 2 | 0 | 14 | 0,8 | 4 | 0,2 | 16 | 16 | 0,9 | 2 | 0 |
+| D. Calvert-Lewin | F | 18 | 1430 | 10 | 2 | 37 | 2,1 | 22 | 1,2 | 27 | 21 | 1,2 | 3 | 0 |
+| N. Elvedi | D | 15 | 1300 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 7 | 6 | 0,4 | 2 | 0 |
+| J. Bogle | M | 16 | 1279 | 2 | 0 | 20 | 1,2 | 8 | 0,5 | 26 | 27 | 1,7 | 5 | 0 |
+| A. Tanaka | M | 17 | 1151 | 0 | 1 | 20 | 1,2 | 4 | 0,2 | 21 | 12 | 0,7 | 3 | 0 |
+| G. Gudmundsson | M | 14 | 1057 | 0 | 2 | 9 | 0,6 | 1 | 0,1 | 10 | 20 | 1,4 | 2 | 0 |
+| A. Stach | M | 16 | 846 | 1 | 0 | 14 | 0,9 | 3 | 0,2 | 17 | 12 | 0,8 | 0 | 0 |
 | N. Okafor | M | 15 | 834 | 4 | 1 | 16 | 1,1 | 5 | 0,3 | 5 | 12 | 0,8 | 1 | 0 |
-| A. Stach | M | 15 | 818 | 1 | 0 | 13 | 0,9 | 3 | 0,2 | 16 | 12 | 0,8 | 0 | 0 |
-| S. Longstaff | M | 13 | 626 | 2 | 2 | 9 | 0,7 | 7 | 0,5 | 11 | 5 | 0,4 | 4 | 0 |
-| H. Wilson | M | 15 | 599 | 0 | 2 | 8 | 0,5 | 0 | 0,0 | 10 | 8 | 0,5 | 2 | 0 |
+| S. Longstaff | M | 14 | 716 | 2 | 2 | 9 | 0,6 | 7 | 0,5 | 13 | 6 | 0,4 | 5 | 0 |
+| H. Wilson | M | 16 | 687 | 0 | 3 | 9 | 0,6 | 0 | 0,0 | 11 | 9 | 0,6 | 2 | 0 |
 | B. Aaronson | M | 14 | 468 | 2 | 0 | 7 | 0,5 | 5 | 0,4 | 5 | 9 | 0,6 | 0 | 0 |
-| L. Nmecha | F | 15 | 406 | 0 | 3 | 10 | 0,7 | 1 | 0,1 | 3 | 13 | 0,9 | 0 | 0 |
+| L. Nmecha | F | 16 | 408 | 0 | 3 | 10 | 0,6 | 1 | 0,1 | 3 | 13 | 0,8 | 0 | 0 |
 | J. Bijol | D | 7 | 355 | 0 | 0 | 2 | 0,3 | 1 | 0,1 | 2 | 1 | 0,1 | 0 | 0 |
+| D. James | F | 8 | 332 | 2 | 1 | 8 | 1,0 | 3 | 0,4 | 7 | 3 | 0,4 | 0 | 0 |
 | J. Rodon | D | 6 | 309 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 7 | 2 | 0,3 | 0 | 0 |
-| D. James | F | 7 | 304 | 1 | 0 | 7 | 1,0 | 2 | 0,3 | 7 | 3 | 0,4 | 0 | 0 |
-| M. Bard | M | 6 | 239 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 0 | 0,0 | 0 | 0 |
+| M. Bard | D | 7 | 267 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 0 | 0,0 | 0 | 0 |
 | M. Zetterer | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 1,0 | 0 | 0 |

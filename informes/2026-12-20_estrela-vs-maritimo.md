@@ -1,12 +1,12 @@
 # Estrela – Maritimo
 **Primeira Liga** · Regular Season - 15 · 20/12/2026 19:00 (hora España) · Estadio Jose Gomes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:25_
+_Actualizadas: 19/12 22:14_
 
-- **1X2:** 1 **1.95**  ·  X **3.50**  ·  2 **3.70**
+- **1X2:** 1 **2.05**  ·  X **3.50**  ·  2 **3.60**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.28**  ·  X2 **1.80**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**

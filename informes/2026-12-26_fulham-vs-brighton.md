@@ -1,10 +1,10 @@
 # Fulham – Brighton
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:06_
+_Actualizadas: 19/12 22:15_
 
 - **1X2:** 1 **3.25**  ·  X **3.40**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.70**  ·  12 **1.30**  ·  X2 **1.33**
@@ -51,53 +51,53 @@ _Actualizadas: 18/12 20:06_
 ## Estadísticas de equipo
 | | Fulham (total) | Fulham en casa | Brighton (total) | Brighton fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 25 | 14 |
-| Forma (últimos 5) | DEEDE | DDEDV | EVEEE | EEEDV |
-| Balance | 4V 7E 7D | 2V 2E 5D | 13V 8E 4D | 5V 6E 3D |
-| Goles a favor / partido | 1,17 | 1,22 | 1,96 | 1,29 |
-| Goles en contra / partido | 1,28 | 1,44 | 0,72 | 0,93 |
-| Goles a favor 1ª parte | 0,67 | 0,78 | 1,04 | 0,43 |
-| Goles a favor 2ª parte | 0,50 | 0,44 | 0,92 | 0,86 |
-| Goles en contra 1ª parte | 0,61 | 0,78 | 0,40 | 0,57 |
-| Goles en contra 2ª parte | 0,67 | 0,67 | 0,32 | 0,36 |
-| Más de 1,5 goles | 72% | 78% | 72% | 57% |
-| Más de 2,5 goles | 39% | 44% | 48% | 29% |
-| Más de 3,5 goles | 22% | 22% | 40% | 29% |
-| Ambos marcan | 61% | 56% | 28% | 29% |
-| Portería a cero | 22% | 22% | 60% | 57% |
-| Se queda sin marcar | 22% | 22% | 28% | 43% |
-| xG a favor | 1,62 | 1,97 | 1,98 | 1,64 |
-| xG en contra | 1,38 | 1,30 | 1,13 | 1,32 |
-| Tiros / partido | 14,2 | 17,1 | 19,0 | 16,7 |
-| Tiros a puerta / partido | 4,9 | 5,7 | 5,6 | 4,3 |
-| Tiros recibidos | 12,7 | 11,6 | 10,2 | 12,9 |
-| Tiros a puerta recibidos | 3,7 | 4,1 | 3,0 | 4,0 |
-| Posesión media % | 57 | 62 | 62 | 59 |
-| Córners a favor | 5,8 | 6,6 | 5,7 | 5,1 |
+| Partidos analizados | 19 | 9 | 25 | 14 |
+| Forma (últimos 5) | DDEED | DDEDV | EVEEE | EEEDV |
+| Balance | 4V 7E 8D | 2V 2E 5D | 13V 8E 4D | 5V 6E 3D |
+| Goles a favor / partido | 1,11 | 1,22 | 1,96 | 1,29 |
+| Goles en contra / partido | 1,37 | 1,44 | 0,72 | 0,93 |
+| Goles a favor 1ª parte | 0,63 | 0,78 | 1,04 | 0,43 |
+| Goles a favor 2ª parte | 0,47 | 0,44 | 0,92 | 0,86 |
+| Goles en contra 1ª parte | 0,58 | 0,78 | 0,40 | 0,57 |
+| Goles en contra 2ª parte | 0,79 | 0,67 | 0,32 | 0,36 |
+| Más de 1,5 goles | 74% | 78% | 72% | 57% |
+| Más de 2,5 goles | 42% | 44% | 48% | 29% |
+| Más de 3,5 goles | 21% | 22% | 40% | 29% |
+| Ambos marcan | 58% | 56% | 28% | 29% |
+| Portería a cero | 21% | 22% | 60% | 57% |
+| Se queda sin marcar | 26% | 22% | 28% | 43% |
+| xG a favor | 1,55 | 1,97 | 1,98 | 1,64 |
+| xG en contra | 1,52 | 1,30 | 1,13 | 1,32 |
+| Tiros / partido | 13,7 | 17,1 | 19,0 | 16,7 |
+| Tiros a puerta / partido | 4,7 | 5,7 | 5,6 | 4,3 |
+| Tiros recibidos | 12,8 | 11,6 | 10,2 | 12,9 |
+| Tiros a puerta recibidos | 3,9 | 4,1 | 3,0 | 4,0 |
+| Posesión media % | 56 | 62 | 62 | 59 |
+| Córners a favor | 5,6 | 6,6 | 5,7 | 5,1 |
 | Córners en contra | 4,5 | 3,4 | 3,9 | 4,4 |
 | Córners a favor 1ª parte | 2,4 | 3,3 | 2,5 | 2,4 |
-| Córners a favor 2ª parte | 3,4 | 3,2 | 3,2 | 2,8 |
-| Córners totales del partido | 10,3 | 10,0 | 9,6 | 9,6 |
-| Córners totales 1ª parte | 4,9 | 5,0 | 4,0 | 4,4 |
-| Córners totales 2ª parte | 5,4 | 5,0 | 5,5 | 5,2 |
-| Más de 8,5 córners | 67% | 67% | 56% | 57% |
-| Más de 9,5 córners | 56% | 56% | 48% | 50% |
-| Más de 10,5 córners | 39% | 33% | 32% | 29% |
+| Córners a favor 2ª parte | 3,2 | 3,2 | 3,2 | 2,8 |
+| Córners totales del partido | 10,1 | 10,0 | 9,6 | 9,6 |
+| Córners totales 1ª parte | 4,8 | 5,0 | 4,0 | 4,4 |
+| Córners totales 2ª parte | 5,3 | 5,0 | 5,5 | 5,2 |
+| Más de 8,5 córners | 63% | 67% | 56% | 57% |
+| Más de 9,5 córners | 53% | 56% | 48% | 50% |
+| Más de 10,5 córners | 37% | 33% | 32% | 29% |
 | Faltas cometidas | 10,4 | 10,3 | 13,8 | 14,6 |
 | Faltas recibidas | 9,2 | 9,6 | 8,8 | 8,3 |
-| Amarillas propias | 1,9 | 1,6 | 2,2 | 2,2 |
-| Amarillas del rival | 1,1 | 1,6 | 1,4 | 0,9 |
-| Rojas / partido | 0,06 | 0,11 | 0,08 | 0,14 |
+| Amarillas propias | 1,8 | 1,6 | 2,2 | 2,2 |
+| Amarillas del rival | 1,2 | 1,6 | 1,4 | 0,9 |
+| Rojas / partido | 0,11 | 0,11 | 0,08 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Fulham | Recibe Fulham | Tarjetas Fulham | Goles Brighton | Recibe Brighton | Tarjetas Brighton |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 3 | 4 | 8 | 6 | 3 |
+| 1-15' | 2 | 3 | 5 | 8 | 6 | 3 |
 | 16-30' | 5 | 3 | 4 | 5 | 2 | 4 |
-| 31-45' | 5 | 5 | 9 | 13 | 2 | 11 |
+| 31-45' | 5 | 5 | 11 | 13 | 2 | 11 |
 | 46-60' | 2 | 4 | 5 | 7 | 0 | 13 |
-| 61-75' | 2 | 3 | 2 | 10 | 6 | 9 |
-| 76-90' | 5 | 5 | 11 | 6 | 2 | 18 |
+| 61-75' | 2 | 3 | 3 | 10 | 6 | 9 |
+| 76-90' | 5 | 8 | 11 | 6 | 2 | 18 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,33 +115,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Fulham
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Premier League | Leeds 3-0 Fulham | fuera | 1-5 | 5 (2) - 15 (7) | 1-3 |
 | 2026-12-12 | Premier League | Fulham 0-2 Brentford | casa | 8-2 | 23 (7) - 13 (4) | 3-1 |
 | 2026-12-06 | Premier League | Everton 2-2 Fulham | fuera | 5-11 | 15 (6) - 20 (6) | 2-1 |
 | 2026-12-03 | Premier League | Tottenham 1-1 Fulham | fuera | 1-5 | 9 (4) - 12 (1) | 2-1 |
 | 2026-11-29 | Premier League | Fulham 1-2 Bournemouth | casa | 3-2 | 8 (3) - 11 (6) | 2-3 |
 | 2026-11-21 | Premier League | Manchester City 1-1 Fulham | fuera | 6-8 | 5 (4) - 15 (3) | 3-1 |
-| 2026-11-07 | Premier League | Fulham 1-1 Newcastle | casa | 3-3 | 11 (5) - 9 (5) | 0-2 |
 
 ## Jugadores de Fulham
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Bassey | D | 16 | 1378 | 0 | 0 | 7 | 0,4 | 4 | 0,2 | 17 | 32 | 2,0 | 5 | 0 |
-| B. Leno | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
-| A. Robinson | D | 16 | 1291 | 0 | 1 | 7 | 0,4 | 4 | 0,2 | 16 | 10 | 0,6 | 1 | 0 |
-| S. Berge | M | 16 | 1279 | 0 | 1 | 13 | 0,8 | 3 | 0,2 | 8 | 4 | 0,2 | 2 | 0 |
-| S. Charles | M | 17 | 1268 | 0 | 1 | 7 | 0,4 | 3 | 0,2 | 12 | 13 | 0,8 | 4 | 0 |
-| A. Iwobi | M | 16 | 1216 | 1 | 0 | 14 | 0,9 | 6 | 0,4 | 4 | 5 | 0,3 | 1 | 0 |
+| C. Bassey | D | 17 | 1468 | 0 | 0 | 7 | 0,4 | 4 | 0,2 | 17 | 34 | 2,0 | 5 | 0 |
+| B. Leno | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| S. Berge | M | 17 | 1369 | 0 | 1 | 14 | 0,8 | 3 | 0,2 | 10 | 4 | 0,2 | 2 | 0 |
+| S. Charles | M | 18 | 1358 | 0 | 1 | 7 | 0,4 | 3 | 0,2 | 12 | 14 | 0,8 | 5 | 0 |
+| A. Robinson | D | 17 | 1336 | 0 | 1 | 7 | 0,4 | 4 | 0,2 | 18 | 10 | 0,6 | 1 | 1 |
+| A. Iwobi | M | 17 | 1284 | 1 | 0 | 14 | 0,8 | 6 | 0,4 | 4 | 5 | 0,3 | 1 | 0 |
+| D. Affengruber | D | 13 | 1162 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 21 | 6 | 0,5 | 2 | 0 |
 | Joshua King | M | 16 | 1126 | 2 | 2 | 23 | 1,4 | 12 | 0,8 | 11 | 22 | 1,4 | 3 | 0 |
-| D. Affengruber | D | 12 | 1080 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 19 | 6 | 0,5 | 2 | 0 |
-| Gonzalo García | F | 17 | 1012 | 2 | 0 | 23 | 1,4 | 8 | 0,5 | 13 | 7 | 0,4 | 0 | 0 |
+| Gonzalo García | F | 18 | 1057 | 2 | 0 | 23 | 1,3 | 8 | 0,4 | 13 | 7 | 0,4 | 0 | 0 |
+| T. Castagne | M | 15 | 1045 | 0 | 1 | 6 | 0,4 | 3 | 0,2 | 17 | 7 | 0,5 | 2 | 0 |
 | Oscar Bobb | M | 14 | 965 | 2 | 1 | 14 | 1,0 | 7 | 0,5 | 8 | 15 | 1,1 | 0 | 0 |
-| T. Castagne | D | 14 | 963 | 0 | 1 | 6 | 0,4 | 3 | 0,2 | 16 | 6 | 0,4 | 2 | 0 |
-| Rodrigo Muniz | F | 16 | 756 | 6 | 1 | 27 | 1,7 | 14 | 0,9 | 12 | 15 | 0,9 | 2 | 0 |
-| K. Tete | D | 12 | 661 | 1 | 1 | 7 | 0,6 | 2 | 0,2 | 12 | 6 | 0,5 | 3 | 0 |
+| Rodrigo Muniz | F | 17 | 824 | 6 | 1 | 27 | 1,6 | 14 | 0,8 | 13 | 16 | 0,9 | 2 | 0 |
+| K. Tete | D | 13 | 751 | 1 | 1 | 7 | 0,5 | 2 | 0,2 | 15 | 7 | 0,5 | 3 | 0 |
 | César Palacios | M | 16 | 610 | 2 | 1 | 14 | 0,9 | 5 | 0,3 | 13 | 4 | 0,2 | 1 | 0 |
 | R. Sessegnon | M | 11 | 499 | 1 | 1 | 12 | 1,1 | 5 | 0,5 | 5 | 0 | 0,0 | 1 | 1 |
-| J. Andersen | D | 7 | 455 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
-| Kevin | M | 10 | 383 | 0 | 0 | 7 | 0,7 | 4 | 0,4 | 6 | 4 | 0,4 | 0 | 0 |
+| J. Andersen | D | 8 | 477 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 6 | 3 | 0,4 | 1 | 0 |
+| Kevin | F | 11 | 391 | 0 | 0 | 7 | 0,6 | 4 | 0,4 | 6 | 4 | 0,4 | 0 | 0 |
 | H. Larsson | M | 12 | 333 | 1 | 0 | 3 | 0,2 | 2 | 0,2 | 0 | 0 | 0,0 | 0 | 0 |
 | B. Lecomte | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | Jorge Cuenca | D | 3 | 247 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,3 | 1 | 0 |

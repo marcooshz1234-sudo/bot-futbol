@@ -1,20 +1,20 @@
 # Universitatea Craiova – Oţelul
 **Liga I** · Regular Season - 20 · 21/12/2026 19:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:26_
+_Actualizadas: 19/12 22:14_
 
-- **1X2:** 1 **1.38**  ·  X **4.00**  ·  2 **7.50**
+- **1X2:** 1 **1.33**  ·  X **4.20**  ·  2 **8.00**
 - **Doble oportunidad:** 1X **1.08**  ·  12 **1.20**  ·  X2 **2.75**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **6.00** · menos **1.12**
+    - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
@@ -35,7 +35,7 @@ _Actualizadas: 19/12 12:26_
 - **Córners 1X2:** 1 **1.18**  ·  X **11.00**  ·  2 **5.50**
 - **1X2 descanso:** 1 **1.91**  ·  X **2.40**  ·  2 **7.50**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.22** · menos **4.00**
+    - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
@@ -50,7 +50,7 @@ _Actualizadas: 19/12 12:26_
     - 6,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 2,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 
 ## Estadísticas de equipo
 | | Universitatea Craiova (total) | Universitatea Craiova en casa | Oţelul (total) | Oţelul fuera |

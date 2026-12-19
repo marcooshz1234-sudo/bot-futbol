@@ -39747,41 +39747,221 @@
     "cuotas_revisadas": "2026-12-19T17:41"
   },
   {
-    "id": "2026-12-19-escalera",
-    "fecha": "2026-12-19T18:16",
-    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 2 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🇩🇪 Más de 9,5 córners en el partido\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
+    "id": "2026-12-20-loca-th-noche-2100-x100",
+    "fecha": "2026-12-19T21:00",
+    "texto": "🎰 COMBI POR 24,51 🎰\n\n🇮🇹 FIORENTINA – BOLOGNA · 12:30\n✅ Bologna o empate\n\n🇩🇪 SC FREIBURG – VFB STUTTGART · 15:30\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 GENOA – UDINESE · 18:00\n✅ Genoa gana una parte\n\n🇩🇪 FC SCHALKE 04 – BORUSSIA · 19:30\n✅ Wael Mohya: 2+ tiros\n\n🇮🇹 ATALANTA – NAPOLI · 20:45\n✅ Atalanta gana una parte\n\n🇪🇸 DEPORTIVO – REAL MADRID · 21:00\n✅ Ambos marcan\n\n💰 CUOTA 24,51 · 10€ → 245€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
     "sel": [
-      "1575258|Corners Over Under|Over 9.5"
+      "1550240|Double Chance|Draw/Away",
+      "1575260|Goals Over/Under - Second Half|Over 1.5",
+      "1550242|To Win Either Half|Home",
+      "1575263|Away Player Shots|Wael Mohya - 2",
+      "1550239|To Win Either Half|Home",
+      "1570497|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.83
+      1.67,
+      1.73,
+      1.73,
+      1.73,
+      1.73,
+      1.75
     ],
-    "excepcion_cuota": true
+    "origen": "threads_locas",
+    "cuota_bet365": 24.51,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-19T20:10"
   },
   {
-    "id": "2026-12-20-picks-manana",
-    "fecha": "2026-12-19T23:00",
-    "texto": "🔥⚽ COMBILOCAS — ¡4 PICKS PARA MAÑANA! 🍀\n\n🇳🇱 Cambuur gana alguna de las dos partes\n🇪🇸 Tenerife gana alguna de las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Arsenal–Manchester United\n🇪🇸 Deportivo La Coruna marca\n\n⚽ ¡Cógelos sueltos o combínalos! ✅",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
+    "id": "2026-12-20-loca-th-noche-2130-ganaambos",
+    "fecha": "2026-12-19T21:30",
+    "texto": "👑⚽ GANA Y AMBOS MARCAN 👑⚽\n\n🇮🇹 TORINO – CAGLIARI · 15:00\n➡️ Gana Torino y ambos marcan\n\n🇮🇹 VENEZIA – MONZA · 15:00\n➡️ Gana Venezia y ambos marcan\n\n🇩🇪 UNIÓN BERLÍN – 1899 HOFFENHEIM · 17:30\n➡️ Gana 1899 Hoffenheim y ambos marcan\n\n🇪🇸 GETAFE – LEVANTE · 18:30\n➡️ Gana Getafe y ambos marcan\n\n💰 CUOTA 297 · 10€ → 2.970€\n\n🔥 Goles y victoria: así nos gusta 🔥",
     "sel": [
-      "1552261|To Win Either Half|Home",
-      "1570079|To Win Either Half|Home",
-      "1557517|Both Teams Score|Yes",
+      "1550245|Results/Both Teams Score|Home/Yes",
+      "1550246|Results/Both Teams Score|Home/Yes",
+      "1575262|Results/Both Teams Score|Away/Yes",
+      "1570498|Results/Both Teams Score|Home/Yes"
+    ],
+    "cuotas": [
+      4.33,
+      4.33,
+      3.0,
+      5.5
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 297.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_porque": true,
+    "ganadores_img": {
+      "titulo": "GANA Y AMBOS MARCAN",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/503.png",
+          "nombre": "Torino",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/517.png",
+          "nombre": "Venezia",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/167.png",
+          "nombre": "1899 Hoffenheim",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/546.png",
+          "nombre": "Getafe",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    },
+    "cuotas_revisadas": "2026-12-19T20:10"
+  },
+  {
+    "id": "2026-12-20-loca-th-noche-2200-picks",
+    "fecha": "2026-12-19T22:00",
+    "texto": "🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n\n➡️ 🇮🇹 Bologna — GANA O EMPATA\n➡️ 🇪🇸 Málaga — MARCA\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Enciso — 2+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Barry — 2+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace — GANA O EMPATA\n➡️ 🇩🇪 Fuhrich — 2+ tiros\n➡️ 🇪🇸 Celta Vigo — MARCA\n➡️ 🇩🇪 Asllani — 3+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fernandes — 2+ tiros\n➡️ 🇮🇹 Vasquez — 1+ tiros\n➡️ 🇪🇸 Garcia — 1+ tiros\n➡️ 🇩🇪 Mohya — 2+ tiros\n➡️ 🇮🇹 Atalanta — GANA O EMPATA\n➡️ 🇪🇸 Deportivo — MARCA",
+    "sel": [
+      "1550240|Double Chance|Draw/Away",
+      "1570500|Total - Away|Over 0.5",
+      "1557520|Away Player Shots|Julio Enciso - 2",
+      "1557525|Away Player Shots|Thierno Barry - 2",
+      "1557526|Double Chance|Draw/Away",
+      "1575260|Away Player Shots|Chris Fuhrich - 2",
+      "1570496|Total - Home|Over 0.5",
+      "1557517|Away Player Shots|Bruno Fernandes - 2",
+      "1575262|Away Player Shots|Fisnik Asllani - 3",
+      "1550242|Home Player Shots|Johan Vasquez - 1",
+      "1570498|Home Player Shots|Andres Garcia - 1",
+      "1575263|Away Player Shots|Wael Mohya - 2",
+      "1550239|Double Chance|Home/Draw",
       "1570497|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.73,
-      1.83,
       1.67,
+      1.5,
+      1.5,
+      1.4,
+      1.57,
+      1.62,
+      1.44,
+      1.44,
+      1.5,
+      1.57,
+      1.4,
+      1.73,
+      1.5,
       1.67
     ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-19T20:31"
+  },
+  {
+    "id": "2026-12-20-loca-th-noche-2230-x50",
+    "fecha": "2026-12-19T22:30",
+    "texto": "🤑 COMBI x33,83 🤑\n\n🇪🇸 RAYO – MÁLAGA · 14:00\n➡️ Málaga marca\n\n🇮🇹 TORINO – CAGLIARI · 15:00\n➡️ Torino gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NOTT. FOREST – EVERTON · 15:00\n➡️ Everton o empate\n\n🇪🇸 CELTA VIGO – ATLÉTICO · 16:15\n➡️ Atlético gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – MAN. UNITED · 17:30\n➡️ Man. United marca\n\n🇮🇹 GENOA – UDINESE · 18:00\n➡️ Johan Vasquez: 1+ tiros\n➡️ Udinese marca\n\n🇪🇸 DEPORTIVO – REAL MADRID · 21:00\n➡️ +1,5 goles en la 2ª parte\n\n💰 CUOTA 33,83 aprox. · 10€ → 338€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1570500|Total - Away|Over 0.5",
+      "1550245|To Win Either Half|Home",
+      "1557525|Double Chance|Draw/Away",
+      "1570496|To Win Either Half|Away",
+      "1557517|Total - Away|Over 0.5",
+      "1550242|Home Player Shots|Johan Vasquez - 1",
+      "1550242|Total - Away|Over 0.5",
+      "1570497|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.53,
+      1.7,
+      1.62,
+      1.5,
+      1.57,
+      1.5,
+      1.53
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 33.83,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-19T22:12"
+  },
+  {
+    "id": "2026-12-20-loca-th-noche-2330-escudos",
+    "fecha": "2026-12-19T23:30",
+    "texto": "🚨 COMBI NOTTINGHAM FOREST – EVERTON 🚨\n\n⭐ Nottingham Forest vs Everton · 15:00\n\n✅ 🦵 Liam Delap comete 2+ faltas\n✅ 🎯 Thierno Barry: 2+ tiros\n✅ 🥅 Everton marca\n✅ 🦁 Everton gana una parte\n\n🎯 CUOTA 5,42 aprox. 💎 10€ → 54,20€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557525|Player Fouls Committed|Liam Delap - 2",
+      "1557525|Away Player Shots|Thierno Barry - 2",
+      "1557525|Total - Away|Over 0.5",
+      "1557525|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.44,
+      2.2
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.42,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
     "solo_redes": true,
-    "cuotas_revisadas": "2026-12-19T21:32"
+    "tarjeta": {
+      "local": "Nottingham Forest",
+      "visitante": "Everton",
+      "id_l": 65,
+      "id_v": 45,
+      "logo_l": "https://media.api-sports.io/football/teams/65.png",
+      "logo_v": "https://media.api-sports.io/football/teams/45.png",
+      "fecha": "2026-12-20T15:00",
+      "liga": "Premier League"
+    },
+    "cuota_total": 5.42,
+    "cuota_calculada": true
   },
   {
     "id": "2026-12-20-ganadores-laliga",
@@ -39800,7 +39980,7 @@
     ],
     "cuotas": [
       1.57,
-      2.0,
+      2.05,
       1.75,
       1.22
     ],
@@ -39861,7 +40041,7 @@
   {
     "id": "2026-12-20-ganadores-premier",
     "fecha": "2026-12-20T10:30",
-    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Nottingham Forest - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
+    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Nottingham Forest - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -39870,13 +40050,11 @@
     "sel": [
       "1557520|Match Winner|Home",
       "1557525|Match Winner|Home",
-      "1557526|Match Winner|Home",
       "1557517|Match Winner|Home"
     ],
     "cuotas": [
       1.3,
       2.1,
-      2.3,
       1.38
     ],
     "ganadores_img": {
@@ -39902,14 +40080,6 @@
         {
           "pais": "England",
           "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/746.png",
-          "nombre": "Sunderland",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
           "escudo_url": "https://media.api-sports.io/football/teams/42.png",
           "nombre": "Arsenal",
           "pick": "WIN",
@@ -39918,6 +40088,21 @@
       ],
       "lema": "¿TODO VERDE HOY?"
     }
+  },
+  {
+    "id": "2026-12-20-escalera",
+    "fecha": "2026-12-20T11:00",
+    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 36,60€\n\n🇮🇹 Bologna gana una parte\n\n📈 Cuota @2,10\n💶 36,60€ → 76,86€\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550240|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      2.1
+    ],
+    "excepcion_cuota": true
   },
   {
     "id": "2026-12-20-ganadores-resto",
@@ -39938,9 +40123,9 @@
       "1575263|Match Winner|Home"
     ],
     "cuotas": [
-      2.25,
-      2.0,
-      2.25,
+      2.15,
+      2.05,
+      2.3,
       2.0,
       1.8,
       2.3,
@@ -40013,15 +40198,15 @@
   {
     "id": "2026-12-20-pick-seguro-3",
     "fecha": "2026-12-20T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Manchester United · 17:30\n\n🍀 Bruno Fernandes: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Venezia – Monza · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557517|Away Player Shots|Bruno Fernandes - 2"
+      "1550246|Player Fouls Committed|Kike Perez - 2"
     ],
     "cuotas": [
-      1.44
+      1.67
     ]
   },
   {
@@ -40041,24 +40226,24 @@
   {
     "id": "2026-12-20-combi-tres",
     "fecha": "2026-12-20T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton ve más de 1,5 tarjetas\n🇪🇸 Deportivo La Coruna marca\n\n📈 Cuota @2,62",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton ve más de 1,5 tarjetas\n🇪🇸 Getafe hace más tiros\n\n📈 Cuota @2,75",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1557520|Home Team Total Cards|Over 1.5",
-      "1570497|Total - Home|Over 0.5"
+      "1570498|Shots.1x2|Home"
     ],
     "cuotas": [
-      1.57,
-      1.67
+      1.8,
+      1.53
     ],
     "solo_redes": true
   },
   {
     "id": "2026-12-20-estrella-1557525",
     "fecha": "2026-12-20T14:25",
-    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Liam Delap comete 2+ faltas\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,43 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Liam Delap comete 2+ faltas\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,40 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -40088,36 +40273,8 @@
       "liga": "Premier"
     },
     "solo_redes": true,
-    "cuota_total": 4.43,
+    "cuota_total": 4.4,
     "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-20-pick-seguro-5",
-    "fecha": "2026-12-20T15:00",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Celta Vigo – Atletico Madrid · 16:15\n\n🍀 Celta Vigo marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 El Celta Vigo ha marcado en 8 de sus últimos 10.\n👨‍💻 El Atletico Madrid ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570496|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-20-pick-seguro-6",
-    "fecha": "2026-12-20T16:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Getafe – Levante · 18:30\n\n🍀 Levante marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 El Levante ha marcado en 7 de sus últimos 10.\n👨‍💻 El Getafe ha encajado en 9 de sus últimos 10.\n👨‍💻 Getafe jugó hace 2 días (Conference League): puede llegar cansado\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570498|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
   },
   {
     "id": "2026-12-20-estrella-1557517",
@@ -40192,12 +40349,12 @@
   {
     "id": "2026-12-20-pick-seguro-2",
     "fecha": "2026-12-20T18:00",
-    "texto": "Este lo tenemos claro 🔥\n\n🇩🇪 FC Schalke 04 – Borussia Mönchengladbach · 19:30\n\n🍀 Mertcan Ayhan: 1+ falta @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Atalanta – Napoli · 20:45\n\n🍀 Atalanta o empate @1,50\n🧠 Stake 4/10\n\n👨‍💻 El Atalanta no ha perdido en 9 de sus últimos 10.\n👨‍💻 La cuota de que gane Atalanta ha bajado de 3,0 a 2,5: el mercado lo ve más claro\n👨‍💻 El Atalanta ha ganado 4 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1575263|Player Fouls Committed|Mertcan Ayhan - 1"
+      "1550239|Double Chance|Home/Draw"
     ],
     "cuotas": [
       1.5
@@ -40431,41 +40588,6 @@
     "solo_redes": true
   },
   {
-    "id": "2026-12-22-pick-seguro-5",
-    "fecha": "2026-12-22T15:00",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇵🇹 SC Braga – Academico Viseu · 19:45\n\n🍀 Más de 8,5 córners en SC Braga–Academico Viseu @1,73\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575574|Corners Over Under|Over 8.5"
-    ],
-    "cuotas": [
-      1.73
-    ]
-  },
-  {
-    "id": "2026-12-22-combi-loca",
-    "fecha": "2026-12-22T16:00",
-    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🍿 Para darle emoción al día, con calma en el stake\n\n🇵🇹 FC Porto B marca\n🇵🇹 Más de 9,5 córners en União de Leiria–Felgueiras 1932\n🇵🇹 Academico Viseu hace más de 2,5 córners\n🇵🇹 Más de 8,5 córners en SC Braga–Academico Viseu\n\n📈 Cuota @7,54",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1576568|Total - Home|Over 0.5",
-      "1576569|Corners Over Under|Over 9.5",
-      "1575574|Away Corners Over/Under|Over 2.5",
-      "1575574|Corners Over Under|Over 8.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.8,
-      1.73,
-      1.73
-    ],
-    "solo_redes": true
-  },
-  {
     "id": "2026-12-22-pick-seguro-2",
     "fecha": "2026-12-22T18:00",
     "texto": "Vamos con el pick de hoy familia 🔥\n\n🇵🇹 Sporting CP – Estoril · 21:45\n\n🍀 Sporting CP saca menos de 7,5 córners @1,73\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
@@ -40494,220 +40616,113 @@
     ]
   },
   {
-    "id": "2026-12-20-loca-th-noche-2100-x100",
-    "fecha": "2026-12-19T21:00",
-    "texto": "🎰 COMBI POR 24,51 🎰\n\n🇮🇹 FIORENTINA – BOLOGNA · 12:30\n✅ Bologna o empate\n\n🇩🇪 SC FREIBURG – VFB STUTTGART · 15:30\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 GENOA – UDINESE · 18:00\n✅ Genoa gana una parte\n\n🇩🇪 FC SCHALKE 04 – BORUSSIA · 19:30\n✅ Wael Mohya: 2+ tiros\n\n🇮🇹 ATALANTA – NAPOLI · 20:45\n✅ Atalanta gana una parte\n\n🇪🇸 DEPORTIVO – REAL MADRID · 21:00\n✅ Ambos marcan\n\n💰 CUOTA 24,51 · 10€ → 245€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "id": "2026-12-27-ganadores-premier",
+    "fecha": "2026-12-27T09:00",
+    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man United - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n\n🍀 ¿QUIÉN SE APUNTA? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
     "sel": [
-      "1550240|Double Chance|Draw/Away",
-      "1575260|Goals Over/Under - Second Half|Over 1.5",
-      "1550242|To Win Either Half|Home",
-      "1575263|Away Player Shots|Wael Mohya - 2",
-      "1550239|To Win Either Half|Home",
-      "1570497|Both Teams Score|Yes"
+      "1557528|Match Winner|Away",
+      "1557534|Match Winner|Home",
+      "1557529|Match Winner|Away"
     ],
     "cuotas": [
       1.67,
-      1.73,
-      1.73,
-      1.73,
-      1.73,
-      1.75
+      2.1,
+      1.42
     ],
-    "origen": "threads_locas",
-    "cuota_bet365": 24.51,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-12-19T20:10"
-  },
-  {
-    "id": "2026-12-20-loca-th-noche-2130-ganaambos",
-    "fecha": "2026-12-19T21:30",
-    "texto": "👑⚽ GANA Y AMBOS MARCAN 👑⚽\n\n🇮🇹 TORINO – CAGLIARI · 15:00\n➡️ Gana Torino y ambos marcan\n\n🇮🇹 VENEZIA – MONZA · 15:00\n➡️ Gana Venezia y ambos marcan\n\n🇩🇪 UNIÓN BERLÍN – 1899 HOFFENHEIM · 17:30\n➡️ Gana 1899 Hoffenheim y ambos marcan\n\n🇪🇸 GETAFE – LEVANTE · 18:30\n➡️ Gana Getafe y ambos marcan\n\n💰 CUOTA 297 · 10€ → 2.970€\n\n🔥 Goles y victoria: así nos gusta 🔥",
-    "sel": [
-      "1550245|Results/Both Teams Score|Home/Yes",
-      "1550246|Results/Both Teams Score|Home/Yes",
-      "1575262|Results/Both Teams Score|Away/Yes",
-      "1570498|Results/Both Teams Score|Home/Yes"
-    ],
-    "cuotas": [
-      4.33,
-      4.33,
-      3.0,
-      5.5
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 297.0,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_porque": true,
     "ganadores_img": {
-      "titulo": "GANA Y AMBOS MARCAN",
-      "liga": null,
+      "titulo": "PREMIER LEAGUE",
+      "liga": 39,
       "filas": [
         {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/503.png",
-          "nombre": "Torino",
-          "pick": "WIN + BTTS",
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/49.png",
+          "nombre": "Chelsea",
+          "pick": "WIN",
           "seleccion": false
         },
         {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/517.png",
-          "nombre": "Venezia",
-          "pick": "WIN + BTTS",
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/33.png",
+          "nombre": "Man United",
+          "pick": "WIN",
           "seleccion": false
         },
         {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/167.png",
-          "nombre": "1899 Hoffenheim",
-          "pick": "WIN + BTTS",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/546.png",
-          "nombre": "Getafe",
-          "pick": "WIN + BTTS",
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
+          "nombre": "Arsenal",
+          "pick": "WIN",
           "seleccion": false
         }
       ],
-      "lema": null
-    },
-    "cuotas_revisadas": "2026-12-19T20:10"
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
   },
   {
-    "id": "2026-12-20-loca-th-noche-2200-picks",
-    "fecha": "2026-12-19T22:00",
-    "texto": "🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n\n➡️ 🇮🇹 Bologna — GANA O EMPATA\n➡️ 🇪🇸 Málaga — MARCA\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Enciso — 2+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Barry — 2+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace — GANA O EMPATA\n➡️ 🇩🇪 Fuhrich — 2+ tiros\n➡️ 🇪🇸 Celta Vigo — MARCA\n➡️ 🇩🇪 Asllani — 3+ tiros\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fernandes — 2+ tiros\n➡️ 🇮🇹 Vasquez — 1+ tiros\n➡️ 🇪🇸 Garcia — 1+ tiros\n➡️ 🇩🇪 Mohya — 2+ tiros\n➡️ 🇮🇹 Atalanta — GANA O EMPATA\n➡️ 🇪🇸 Deportivo — MARCA",
+    "id": "2026-12-27-pick-seguro",
+    "fecha": "2026-12-27T10:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Brandon Thomas-Asante: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1550240|Double Chance|Draw/Away",
-      "1570500|Total - Away|Over 0.5",
-      "1557520|Away Player Shots|Julio Enciso - 2",
-      "1557525|Away Player Shots|Thierno Barry - 2",
-      "1557526|Double Chance|Draw/Away",
-      "1575260|Away Player Shots|Chris Fuhrich - 2",
-      "1570496|Total - Home|Over 0.5",
-      "1557517|Away Player Shots|Bruno Fernandes - 2",
-      "1575262|Away Player Shots|Fisnik Asllani - 3",
-      "1550242|Home Player Shots|Johan Vasquez - 1",
-      "1570498|Home Player Shots|Andres Garcia - 1",
-      "1575263|Away Player Shots|Wael Mohya - 2",
-      "1550239|Double Chance|Home/Draw",
-      "1570497|Total - Home|Over 0.5"
+      "1557528|Home Player Shots|Brandon Thomas-Asante - 2"
     ],
     "cuotas": [
-      1.67,
-      1.5,
-      1.5,
-      1.4,
-      1.57,
-      1.62,
-      1.44,
-      1.44,
-      1.5,
-      1.57,
-      1.4,
-      1.73,
-      1.5,
-      1.67
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": null,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-12-19T20:31"
+      1.44
+    ]
   },
   {
-    "id": "2026-12-20-loca-th-noche-2230-x50",
-    "fecha": "2026-12-19T22:30",
-    "texto": "🤑 COMBI x33,83 🤑\n\n🇪🇸 RAYO – MÁLAGA · 14:00\n➡️ Málaga marca\n\n🇮🇹 TORINO – CAGLIARI · 15:00\n➡️ Torino gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NOTT. FOREST – EVERTON · 15:00\n➡️ Everton o empate\n\n🇪🇸 CELTA VIGO – ATLÉTICO · 16:15\n➡️ Atlético gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – MAN. UNITED · 17:30\n➡️ Man. United marca\n\n🇮🇹 GENOA – UDINESE · 18:00\n➡️ Johan Vasquez: 1+ tiros\n➡️ Udinese marca\n\n🇪🇸 DEPORTIVO – REAL MADRID · 21:00\n➡️ +1,5 goles en la 2ª parte\n\n💰 CUOTA 33,83 aprox. · 10€ → 338€\n💚 ¡A POR EL VERDE! 💚",
+    "id": "2026-12-27-pick-seguro-3",
+    "fecha": "2026-12-27T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Kobbie Mainoo: 1+ tiro @1,62\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1570500|Total - Away|Over 0.5",
-      "1550245|To Win Either Half|Home",
-      "1557525|Double Chance|Draw/Away",
-      "1570496|To Win Either Half|Away",
-      "1557517|Total - Away|Over 0.5",
-      "1550242|Home Player Shots|Johan Vasquez - 1",
-      "1550242|Total - Away|Over 0.5",
-      "1570497|Goals Over/Under - Second Half|Over 1.5"
+      "1557534|Home Player Shots|Kobbie Mainoo - 1"
     ],
     "cuotas": [
-      1.5,
-      1.53,
-      1.7,
-      1.62,
-      1.5,
-      1.57,
-      1.5,
-      1.53
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 33.83,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-12-19T22:12"
+      1.62
+    ]
   },
   {
-    "id": "2026-12-20-loca-th-noche-2330-escudos",
-    "fecha": "2026-12-19T23:30",
-    "texto": "🚨 COMBI NOTTINGHAM FOREST – EVERTON 🚨\n\n⭐ Nottingham Forest vs Everton · 15:00\n\n✅ 🦵 Liam Delap comete 2+ faltas\n✅ 🎯 Thierno Barry: 2+ tiros\n✅ 🥅 Everton marca\n✅ 🦁 Everton gana una parte\n\n🎯 CUOTA 5,42 aprox. 💎 10€ → 54,20€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "id": "2026-12-27-combi-tres",
+    "fecha": "2026-12-27T13:30",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Coventry–Chelsea\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace marca\n\n📈 Cuota @2,92\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1557525|Player Fouls Committed|Liam Delap - 2",
-      "1557525|Away Player Shots|Thierno Barry - 2",
-      "1557525|Total - Away|Over 0.5",
-      "1557525|To Win Either Half|Away"
+      "1557528|Goals Over/Under - Second Half|Over 1.5",
+      "1557529|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.44,
-      1.4,
-      1.44,
-      2.2
+      1.8,
+      1.62
     ],
-    "origen": "threads_locas",
-    "cuota_bet365": 5.42,
-    "fijo": true,
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-27-pick-seguro-2",
+    "fecha": "2026-12-27T18:00",
+    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00\n\n🍀 Ambos marcan en Crystal Palace–Arsenal @1,80\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Crystal Palace llevan 3,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Arsenal llevan 3,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
     "directo": true,
-    "enlace_telegram": false,
-    "solo_redes": true,
-    "tarjeta": {
-      "local": "Nottingham Forest",
-      "visitante": "Everton",
-      "id_l": 65,
-      "id_v": 45,
-      "logo_l": "https://media.api-sports.io/football/teams/65.png",
-      "logo_v": "https://media.api-sports.io/football/teams/45.png",
-      "fecha": "2026-12-20T15:00",
-      "liga": "Premier League"
-    },
-    "cuota_total": 5.42,
-    "cuota_calculada": true
+    "sel": [
+      "1557529|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.8
+    ]
   }
 ]

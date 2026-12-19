@@ -1,10 +1,10 @@
 # Folgore Caratese – Ospitaletto
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Sportitalia Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:25_
+_Actualizadas: 19/12 22:14_
 
 - **1X2:** 1 **3.25**  ·  X **3.20**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.25**
@@ -28,6 +28,9 @@ _Actualizadas: 19/12 12:25_
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **4.50** · menos **1.17**
     - 3,5: más **9.00** · menos **1.04**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.95** · menos **1.85**
 - **1X2 descanso:** 1 **4.00**  ·  X **2.05**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -40,6 +43,7 @@ _Actualizadas: 19/12 12:25_
 - **Win Both Halves:** 1 **15.00**  ·  2 **7.00**
 - **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.75**  ·  Home/No **5.50**  ·  Draw/No **8.50**  ·  Away/No **3.40**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
 
 ## Estadísticas de equipo
 | | Folgore Caratese (total) | Folgore Caratese en casa | Ospitaletto (total) | Ospitaletto fuera |

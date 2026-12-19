@@ -1,10 +1,10 @@
 # Vizela – Penafiel
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 12:00 (hora España) · Estadio do FC Vizela
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:24_
+_Actualizadas: 19/12 22:13_
 
 - **1X2:** 1 **2.45**  ·  X **3.30**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.50**
@@ -46,7 +46,7 @@ _Actualizadas: 19/12 12:24_
     - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 3,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.02**  ·  Menos de 4 **1.78**
 
 ## Estadísticas de equipo
 | | Vizela (total) | Vizela en casa | Penafiel (total) | Penafiel fuera |

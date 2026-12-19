@@ -1,10 +1,10 @@
 # Dinamo Bucuresti – Rapid
 **Liga I** · Regular Season - 20 · 20/12/2026 19:00 (hora España) · Arena Nationala
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:25_
+_Actualizadas: 19/12 22:14_
 
 - **1X2:** 1 **1.95**  ·  X **3.50**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.25**  ·  X2 **1.73**
@@ -29,8 +29,8 @@ _Actualizadas: 19/12 12:25_
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.85** · menos **1.95**
-- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
+    - 9,5: más **1.83** · menos **1.83**
+- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.20**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.20**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -45,9 +45,9 @@ _Actualizadas: 19/12 12:25_
 - **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **5.00**  ·  Away/Yes **6.50**  ·  Home/No **3.50**  ·  Draw/No **11.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.25**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.83** · menos **1.83**
+    - 5,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.73** · menos **2.00**
+    - 3,5: más **1.80** · menos **1.91**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
 
 ## Estadísticas de equipo

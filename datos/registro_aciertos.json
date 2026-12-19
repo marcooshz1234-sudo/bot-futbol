@@ -19087,7 +19087,8 @@
   "movimiento": null,
   "ventaja": 0.294,
   "prob_aprendida": 0.564,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-1"
  },
  "1563325|Corners Over Under|Over 10.5": {
   "partido_id": 1563325,
@@ -19313,7 +19314,7 @@
   "valor_mercado": 0.018,
   "movimiento": -0.039,
   "ventaja": 0.172,
-  "prob_aprendida": 0.635,
+  "prob_aprendida": 0.626,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19399,10 +19400,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": 0.012,
   "movimiento": -0.018,
   "ventaja": 0.151,
-  "prob_aprendida": 0.612,
+  "prob_aprendida": 0.605,
   "acierto": null
  },
  "1638336|Total - Home|Over 0.5": {
@@ -19471,7 +19472,8 @@
   "movimiento": -0.035,
   "ventaja": 0.201,
   "prob_aprendida": 0.634,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-0"
  },
  "1570499|Corners Over Under|Over 9.5": {
   "partido_id": 1570499,
@@ -19493,7 +19495,8 @@
   "movimiento": null,
   "ventaja": 0.287,
   "prob_aprendida": 0.622,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-3"
  },
  "1550239|Corners Over Under|Over 9.5": {
   "partido_id": 1550239,
@@ -19695,7 +19698,8 @@
   "movimiento": 0.0,
   "ventaja": 0.206,
   "prob_aprendida": 0.513,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1575577|Home Player Shots|Miguel Baeza - 1": {
   "partido_id": 1575577,
@@ -19875,7 +19879,8 @@
   "movimiento": null,
   "ventaja": 0.234,
   "prob_aprendida": 0.634,
-  "acierto": null
+  "acierto": false,
+  "marcador": "3-1"
  },
  "1608416|Total - Home|Over 0.5": {
   "partido_id": 1608416,
@@ -20052,7 +20057,8 @@
   "movimiento": 0.071,
   "ventaja": 0.133,
   "prob_aprendida": 0.667,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-2"
  },
  "1552269|Goals Over/Under - Second Half|Over 1.5": {
   "partido_id": 1552269,
@@ -20074,6 +20080,50 @@
   "movimiento": 0.031,
   "ventaja": 0.201,
   "prob_aprendida": 0.611,
+  "acierto": null
+ },
+ "1557529|Total - Home|Over 0.5": {
+  "partido_id": 1557529,
+  "fecha": "2026-12-27T20:00",
+  "competicion": "Premier",
+  "local": "Crystal Palace",
+  "visitante": "Arsenal",
+  "mercado": "Total - Home",
+  "opcion": "Over 0.5",
+  "tipo": "goles",
+  "texto": "Crystal Palace marca",
+  "cuota": 1.62,
+  "frecuencia": 0.9,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.045,
+  "movimiento": null,
+  "ventaja": 0.283,
+  "prob_aprendida": 0.637,
+  "acierto": null
+ },
+ "1557529|Both Teams Score|Yes": {
+  "partido_id": 1557529,
+  "fecha": "2026-12-27T20:00",
+  "competicion": "Premier",
+  "local": "Crystal Palace",
+  "visitante": "Arsenal",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "tipo": "goles",
+  "texto": "Ambos marcan en Crystal Palace–Arsenal",
+  "cuota": 1.8,
+  "frecuencia": 0.85,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.029,
+  "movimiento": null,
+  "ventaja": 0.294,
+  "prob_aprendida": 0.578,
   "acierto": null
  }
 }

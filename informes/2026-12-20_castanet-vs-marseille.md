@@ -1,10 +1,10 @@
 # Castanet – Marseille
 **Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stadium de Toulouse
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 17:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 12:25_
+_Actualizadas: 19/12 22:14_
 
 - **1X2:** 1 **21.00**  ·  X **9.00**  ·  2 **1.09**
 - **Doble oportunidad:** 1X **8.00**  ·  12 **1.07**  ·  X2 **1.01**
@@ -36,7 +36,7 @@ _Actualizadas: 19/12 12:25_
 - **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.40**
 - **Win Both Halves:** 1 **101.00**  ·  2 **1.73**
 - **Results/Both Teams Score:** Home/Yes **34.00**  ·  Draw/Yes **11.00**  ·  Away/Yes **2.50**  ·  Home/No **41.00**  ·  Draw/No **29.00**  ·  Away/No **1.80**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 
 ## Estadísticas de equipo
 | | Castanet (total) | Castanet en casa | Marseille (total) | Marseille fuera |
