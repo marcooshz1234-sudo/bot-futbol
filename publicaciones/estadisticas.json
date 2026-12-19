@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 21:26",
+ "actualizado": "2026-12-19 21:37",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4592,
-   "hoy": 27,
+   "seguidores": 4593,
+   "hoy": 28,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4592
+    4593
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5238,
- "total_hoy": 32,
+ "total": 5239,
+ "total_hoy": 33,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "21:30",
+  "hora": "22:00",
   "dia": "2026-12-19",
-  "titulo": "Gana y ambos marcan"
+  "titulo": "Picks de combilocas | domingo"
  },
  "ayer": {
   "aciertos": 0,
@@ -413,7 +413,7 @@
   },
   "2026-12-19": {
    "instagram": 66,
-   "threads": 4592,
+   "threads": 4593,
    "telegram": 580
   }
  },
