@@ -12684,27 +12684,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17052",
-   "fecha": "2026-12-11T05:28",
-   "texto": "💔💔💔💔💔💔💔💔💔💔",
-   "foto": false,
-   "visto": "2026-12-11T05:30"
-  },
-  {
-   "id": "-1001393609245/17053",
-   "fecha": "2026-12-11T05:29",
-   "texto": "Llegamos en 25 al último y se pierde..",
-   "foto": false,
-   "visto": "2026-12-11T05:30"
-  },
-  {
-   "id": "-1001393609245/17054",
-   "fecha": "2026-12-11T08:20",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-11T08:22"
-  },
-  {
    "id": "-1001393609245/17056",
    "fecha": "2026-12-11T18:34",
    "texto": "",
@@ -14166,6 +14145,29 @@
    "foto": true,
    "visto": "2026-12-19T03:14",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17259.jpg"
+  },
+  {
+   "id": "-1001393609245/17262",
+   "fecha": "2026-12-19T03:35",
+   "texto": "23/24 EDICIONES DICIEMBRE ✅",
+   "foto": false,
+   "visto": "2026-12-19T03:38"
+  },
+  {
+   "id": "-1001393609245/17261",
+   "fecha": "2026-12-19T03:35",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-19T03:38",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17261.jpg"
+  },
+  {
+   "id": "-1001393609245/17260",
+   "fecha": "2026-12-19T03:35",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-19T03:38",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17260.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
