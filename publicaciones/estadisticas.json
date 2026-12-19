@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 23:29",
+ "actualizado": "2026-12-19 23:37",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4600,
-   "hoy": 35,
+   "seguidores": 4601,
+   "hoy": 36,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4600
+    4601
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5246,
- "total_hoy": 40,
+ "total": 5247,
+ "total_hoy": 41,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-19",
-  "titulo": "Combi nottingham forest – everton"
+  "hora": "09:00",
+  "dia": "2026-12-20",
+  "titulo": "Domingo | laliga - ganadores"
  },
  "ayer": {
   "aciertos": 0,
@@ -413,19 +413,19 @@
   },
   "2026-12-19": {
    "instagram": 66,
-   "threads": 4600,
+   "threads": 4601,
    "telegram": 580
   }
  },
  "tipos_instagram": {
-  "Combi de partido (reel)": {
-   "posts": 7,
-   "likes_media": 0.1,
+  "Otros (reel)": {
+   "posts": 45,
+   "likes_media": 0.3,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 44,
-   "likes_media": 0.3,
+  "Combi de partido (reel)": {
+   "posts": 6,
+   "likes_media": 0.2,
    "comentarios_media": 0.0
   },
   "Picks (reel)": {
