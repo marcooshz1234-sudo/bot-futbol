@@ -12597,5 +12597,35 @@
       "threads": "18059257448593004",
       "threads_enlace": "17963820462326729"
     }
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-rsociedad-tiros",
+    "fecha": "2026-12-19T23:18",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ La Real Sociedad hace 8 o más tiros\n\n📈 Cuota @1,70",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-pick-claude-rsociedad-tiros.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-19-pick-claude-rsociedad-tiros",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-19T23:18",
+    "mensaje_id": 943
+  },
+  {
+    "id": "2026-12-19-balance-auto",
+    "fecha": "2026-12-19T23:19",
+    "texto": "📊 RESUMEN DEL SÁBADO 🍀\n\n✅ 6 de 7 picks en verde\n\n😤 Se nos escapó:\n🔸 Calvin Bassey comete 1+ faltas @1,44\nBassey jugó 90 minutos y no hizo ni una falta: partido limpísimo, le hicieron 2 a él (nota 6,1). Leeds 3-0 Fulham.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-19-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram",
+      "threads"
+    ]
   }
 ]
