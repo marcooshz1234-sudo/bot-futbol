@@ -12287,7 +12287,14 @@
       "telegram"
     ],
     "enviado": "2026-12-19T16:51",
-    "mensaje_id": 939
+    "mensaje_id": 939,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-espanyol-marca-th",
@@ -12302,6 +12309,13 @@
     ],
     "de_telegram": "2026-12-19-pick-claude-espanyol-marca",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18083082887758815"
+    }
   }
 ]
