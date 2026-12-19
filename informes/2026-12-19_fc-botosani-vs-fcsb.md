@@ -1,13 +1,13 @@
 # FC Botosani – FCSB
 **Liga I** · Regular Season - 20 · 19/12/2026 18:00 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:04_
+_Actualizadas: 19/12 05:35_
 
 - **1X2:** 1 **4.33**  ·  X **3.70**  ·  2 **1.65**
-- **Doble oportunidad:** 1X **2.00**  ·  12 **1.25**  ·  X2 **1.20**
+- **Doble oportunidad:** 1X **2.10**  ·  12 **1.25**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
@@ -51,7 +51,7 @@ _Actualizadas: 18/12 20:04_
 - **Away Corners Over/Under:**
     - 4,5: más **1.62** · menos **2.20**
     - 5,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
 
 ## Estadísticas de equipo
 | | FC Botosani (total) | FC Botosani en casa | FCSB (total) | FCSB fuera |

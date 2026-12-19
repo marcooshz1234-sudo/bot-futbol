@@ -1,10 +1,10 @@
 # Uta Arad – Universitatea Cluj
 **Liga I** · Regular Season - 20 · 20/12/2026 16:00 (hora España) · Arena Francisc Neuman
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:05_
+_Actualizadas: 19/12 05:36_
 
 - **1X2:** 1 **2.50**  ·  X **3.20**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
@@ -29,6 +29,7 @@ _Actualizadas: 18/12 20:05_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
+    - 9,5: más **1.80** · menos **1.91**
     - 10: más **1.85** · menos **1.95**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.30**
@@ -46,10 +47,11 @@ _Actualizadas: 18/12 20:05_
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **4.50**  ·  Draw/No **11.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
+    - 4,5: más **1.67** · menos **2.10**
     - 5,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+    - 4,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
 
 ## Estadísticas de equipo
 | | Uta Arad (total) | Uta Arad en casa | Universitatea Cluj (total) | Universitatea Cluj fuera |

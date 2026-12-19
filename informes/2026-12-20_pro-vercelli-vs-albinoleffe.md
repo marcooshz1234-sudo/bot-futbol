@@ -1,10 +1,10 @@
 # PRO Vercelli – Albinoleffe
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Silvio Piola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:05_
+_Actualizadas: 19/12 05:36_
 
 - **1X2:** 1 **2.40**  ·  X **3.20**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.44**

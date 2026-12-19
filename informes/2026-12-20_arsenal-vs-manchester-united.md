@@ -1,13 +1,13 @@
 # Arsenal – Manchester United
 **Premier League** · Regular Season - 16 · 20/12/2026 17:30 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:05_
+_Actualizadas: 19/12 05:36_
 
-- **1X2:** 1 **1.38**  ·  X **5.50**  ·  2 **6.50**
-- **Doble oportunidad:** 1X **1.11**  ·  12 **1.14**  ·  X2 **3.00**
+- **1X2:** 1 **1.38**  ·  X **5.25**  ·  2 **6.50**
+- **Doble oportunidad:** 1X **1.11**  ·  12 **1.17**  ·  X2 **3.00**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
@@ -44,10 +44,10 @@ _Actualizadas: 18/12 20:05_
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
 - **To Win Either Half:** 1 **1.20**  ·  2 **3.40**
 - **To Score In Both Halves By Teams:** 1 **1.83**  ·  2 **6.00**
-- **Win Both Halves:** 1 **3.00**  ·  2 **26.00**
+- **Win Both Halves:** 1 **3.25**  ·  2 **26.00**
 - **Results/Both Teams Score:** Home/Yes **2.60**  ·  Draw/Yes **6.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **21.00**  ·  Away/No **15.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **3.40**
 - **Home Corners Over/Under:**
@@ -60,7 +60,7 @@ _Actualizadas: 18/12 20:05_
 - **Away Team Total Cards:**
     - 2,5: más **1.91** · menos **1.80**
 - **Total ShotOnGoal:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.80** · menos **1.91**
 - **ShotOnTarget 1x2:** 1 **1.22**  ·  X **9.50**  ·  2 **5.00**
 - **Total Shots:**
     - 27,5: más **1.80** · menos **1.91**

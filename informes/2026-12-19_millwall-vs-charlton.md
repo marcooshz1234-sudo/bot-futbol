@@ -1,21 +1,21 @@
 # Millwall – Charlton
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:04_
+_Actualizadas: 19/12 05:35_
 
 - **1X2:** 1 **1.80**  ·  X **3.75**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.95**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.25** · menos **4.00**
-    - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.40**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.33**
+    - 2,5: más **1.73** · menos **2.10**
+    - 3,5: más **2.75** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
@@ -33,7 +33,7 @@ _Actualizadas: 18/12 20:04_
     - 10,5: más **1.80** · menos **2.00**
 - **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **3.00**
 - **Tarjetas más/menos:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **2.20** · menos **1.62**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.30**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -54,9 +54,10 @@ _Actualizadas: 18/12 20:04_
     - 4,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.20**
 - **Home Team Total Cards:**
+    - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**
-    - 2,5: más **2.10** · menos **1.67**
+    - 2,5: más **2.50** · menos **1.50**
 - **Total ShotOnGoal:**
     - 8,5: más **2.10** · menos **1.67**
 - **ShotOnTarget 1x2:** 1 **1.40**  ·  X **7.50**  ·  2 **3.75**

@@ -1,10 +1,10 @@
 # Sporting CP – Estoril
 **Primeira Liga** · Regular Season - 15 · 22/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 05:33_
+_Actualizadas: 19/12 05:37_
 
 - **1X2:** 1 **1.20**  ·  X **7.00**  ·  2 **12.00**
 - **Doble oportunidad:** 1X **1.05**  ·  12 **1.10**  ·  X2 **4.33**

@@ -1,13 +1,13 @@
 # Petrolul Ploiesti – FC Voluntari
 **Liga I** · Regular Season - 20 · 19/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 20:04_
+_Actualizadas: 19/12 05:35_
 
 - **1X2:** 1 **1.57**  ·  X **3.60**  ·  2 **5.00**
-- **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **1.91**
+- **Doble oportunidad:** 1X **1.14**  ·  12 **1.25**  ·  X2 **2.20**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **12.00**
@@ -21,16 +21,16 @@ _Actualizadas: 18/12 20:04_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.50** · menos **2.50**
-    - 1,5: más **3.50** · menos **1.28**
-    - 2,5: más **10.00** · menos **1.06**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **1.91**
+    - 9,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.30**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**

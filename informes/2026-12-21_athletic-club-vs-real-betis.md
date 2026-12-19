@@ -1,10 +1,10 @@
 # Athletic Club – Real Betis
 **LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 18/12 22:56._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 05:37._
 
 ## Cuotas Bet365
-_Actualizadas: 18/12 22:55_
+_Actualizadas: 19/12 05:37_
 
 - **1X2:** 1 **1.91**  ·  X **3.80**  ·  2 **3.70**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.25**  ·  X2 **1.83**
@@ -122,7 +122,8 @@ _Actualizadas: 18/12 22:55_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Athletic Club:** Y. Alvarez (baja, Calf Injury); U. Egiluz (baja, Knee Injury); G. Guruzeta (baja, Knee Injury - ACL)
+**Real Betis:** Antony (baja, Muscle Injury); D. Ceballos (baja, Muscle Injury); P. Fornals (baja, Muscle Injury); V. Gomez (baja, Back Injury); G. Lo Celso (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-03-22 · La Liga: Athletic Club 2-1 Real Betis

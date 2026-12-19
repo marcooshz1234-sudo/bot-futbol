@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 23:00",
+ "generado": "2026-12-19 05:43",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -20,11 +20,13 @@
      "opcion": "Over 4.5",
      "tipo": "corners",
      "texto": "RB Leipzig hace más de 4,5 córners",
-     "cuota": 1.73,
+     "cuota": 1.67,
      "frecuencia": 0.8,
-     "ventaja": 0.222,
+     "ventaja": 0.201,
      "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-     "valor_mercado": 0.131,
+     "valor_mercado": 0.092,
+     "movimiento": -0.035,
+     "cuota_inicial": 1.73,
      "arbitro": "Robert Schroder",
      "arbitro_tarjetas": null,
      "posiciones": [
@@ -33,7 +35,7 @@
       18
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.638
+     "prob_aprendida": 0.639
     },
     {
      "partido_id": 1576567,
@@ -115,6 +117,58 @@
      "prob_aprendida": 0.579
     },
     {
+     "partido_id": 1552267,
+     "fecha": "2026-12-19T18:45",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Fortuna Sittard",
+     "visitante": "Sparta Rotterdam",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Fortuna Sittard o empate",
+     "cuota": 1.5,
+     "frecuencia": 0.8,
+     "ventaja": 0.133,
+     "detalle": "Fortuna Sittard 8/10 · Sparta Rotterdam 8/10",
+     "valor_mercado": -0.007,
+     "movimiento": 0.071,
+     "cuota_inicial": 1.4,
+     "posiciones": [
+      7,
+      16,
+      18
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.669
+    },
+    {
+     "partido_id": 1552269,
+     "fecha": "2026-12-19T21:00",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Utrecht",
+     "visitante": "Heerenveen",
+     "mercado": "Goals Over/Under - Second Half",
+     "opcion": "Over 1.5",
+     "tipo": "goles",
+     "texto": "Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Utrecht 8/10 · Heerenveen 8/10",
+     "valor_mercado": 0.006,
+     "movimiento": 0.031,
+     "cuota_inicial": 1.62,
+     "posiciones": [
+      13,
+      3,
+      18
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.605
+    },
+    {
      "partido_id": 1570077,
      "fecha": "2026-12-19T18:30",
      "competicion": "Segunda",
@@ -125,18 +179,20 @@
      "opcion": "Away",
      "tipo": "resultado",
      "texto": "Gana el Cordoba",
-     "cuota": 2.25,
+     "cuota": 2.2,
      "frecuencia": 0.65,
-     "ventaja": 0.206,
+     "ventaja": 0.195,
      "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-     "valor_mercado": 0.009,
+     "valor_mercado": -0.013,
+     "movimiento": -0.022,
+     "cuota_inicial": 2.25,
      "posiciones": [
       20,
       8,
       22
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.512
+     "prob_aprendida": 0.513
     }
    ],
    "mejores_por_partido": [
@@ -151,11 +207,13 @@
      "opcion": "Over 4.5",
      "tipo": "corners",
      "texto": "RB Leipzig hace más de 4,5 córners",
-     "cuota": 1.73,
+     "cuota": 1.67,
      "frecuencia": 0.8,
-     "ventaja": 0.222,
+     "ventaja": 0.201,
      "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-     "valor_mercado": 0.131,
+     "valor_mercado": 0.092,
+     "movimiento": -0.035,
+     "cuota_inicial": 1.73,
      "arbitro": "Robert Schroder",
      "arbitro_tarjetas": null,
      "posiciones": [
@@ -164,7 +222,7 @@
       18
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.638
+     "prob_aprendida": 0.639
     },
     {
      "partido_id": 1576567,
@@ -246,6 +304,58 @@
      "prob_aprendida": 0.579
     },
     {
+     "partido_id": 1552267,
+     "fecha": "2026-12-19T18:45",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Fortuna Sittard",
+     "visitante": "Sparta Rotterdam",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Fortuna Sittard o empate",
+     "cuota": 1.5,
+     "frecuencia": 0.8,
+     "ventaja": 0.133,
+     "detalle": "Fortuna Sittard 8/10 · Sparta Rotterdam 8/10",
+     "valor_mercado": -0.007,
+     "movimiento": 0.071,
+     "cuota_inicial": 1.4,
+     "posiciones": [
+      7,
+      16,
+      18
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.669
+    },
+    {
+     "partido_id": 1552269,
+     "fecha": "2026-12-19T21:00",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Utrecht",
+     "visitante": "Heerenveen",
+     "mercado": "Goals Over/Under - Second Half",
+     "opcion": "Over 1.5",
+     "tipo": "goles",
+     "texto": "Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Utrecht 8/10 · Heerenveen 8/10",
+     "valor_mercado": 0.006,
+     "movimiento": 0.031,
+     "cuota_inicial": 1.62,
+     "posiciones": [
+      13,
+      3,
+      18
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.605
+    },
+    {
      "partido_id": 1570077,
      "fecha": "2026-12-19T18:30",
      "competicion": "Segunda",
@@ -256,24 +366,25 @@
      "opcion": "Away",
      "tipo": "resultado",
      "texto": "Gana el Cordoba",
-     "cuota": 2.25,
+     "cuota": 2.2,
      "frecuencia": 0.65,
-     "ventaja": 0.206,
+     "ventaja": 0.195,
      "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-     "valor_mercado": 0.009,
+     "valor_mercado": -0.013,
+     "movimiento": -0.022,
+     "cuota_inicial": 2.25,
      "posiciones": [
       20,
       8,
       22
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.512
+     "prob_aprendida": 0.513
     }
    ],
    "combis": {
     "segura": null,
-    "cuota_3": null,
-    "loca": {
+    "cuota_3": {
      "picks": [
       {
        "partido_id": 1575258,
@@ -286,11 +397,13 @@
        "opcion": "Over 4.5",
        "tipo": "corners",
        "texto": "RB Leipzig hace más de 4,5 córners",
-       "cuota": 1.73,
+       "cuota": 1.67,
        "frecuencia": 0.8,
-       "ventaja": 0.222,
+       "ventaja": 0.201,
        "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-       "valor_mercado": 0.131,
+       "valor_mercado": 0.092,
+       "movimiento": -0.035,
+       "cuota_inicial": 1.73,
        "arbitro": "Robert Schroder",
        "arbitro_tarjetas": null,
        "posiciones": [
@@ -299,27 +412,7 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.638
-      },
-      {
-       "partido_id": 1576567,
-       "fecha": "2026-12-19T15:00",
-       "competicion": "Segunda Liga",
-       "liga_id": 95,
-       "local": "Amarante",
-       "visitante": "Chaves",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Amarante hace más de 4,5 córners",
-       "cuota": 1.67,
-       "frecuencia": 0.8,
-       "ventaja": 0.201,
-       "detalle": "Amarante 7/8 · Chaves (en contra) 5/7",
-       "valor_mercado": 0.037,
-       "arbitro": "Jose Rodrigues",
-       "arbitro_tarjetas": null,
-       "prob_aprendida": 0.654
+       "prob_aprendida": 0.639
       },
       {
        "partido_id": 1563337,
@@ -355,58 +448,35 @@
        "prob_aprendida": 0.679
       },
       {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.75,
-       "frecuencia": 0.75,
-       "ventaja": 0.179,
-       "detalle": "Bayer Leverkusen 7/10 · Eintracht Frankfurt 8/10",
-       "valor_mercado": 0.122,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
+       "partido_id": 1552267,
+       "fecha": "2026-12-19T18:45",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Fortuna Sittard",
+       "visitante": "Sparta Rotterdam",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Fortuna Sittard o empate",
+       "cuota": 1.5,
+       "frecuencia": 0.8,
+       "ventaja": 0.133,
+       "detalle": "Fortuna Sittard 8/10 · Sparta Rotterdam 8/10",
+       "valor_mercado": -0.007,
+       "movimiento": 0.071,
+       "cuota_inicial": 1.4,
        "posiciones": [
-        3,
-        6,
+        7,
+        16,
         18
        ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.579
-      },
-      {
-       "partido_id": 1570077,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Real Sociedad II",
-       "visitante": "Cordoba",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Cordoba",
-       "cuota": 2.25,
-       "frecuencia": 0.65,
-       "ventaja": 0.206,
-       "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-       "valor_mercado": 0.009,
-       "posiciones": [
-        20,
-        8,
-        22
-       ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.512
+       "prob_aprendida": 0.669
       }
      ],
-     "cuota": 14.22
+     "cuota": 3.13
     },
+    "loca": null,
     "doble": null
    },
    "estilos": {
@@ -455,7 +525,7 @@
        "frecuencia": 0.6,
        "ventaja": 0.183,
        "detalle": "Bristol City 7/10 · Cardiff 5/10",
-       "valor_mercado": -0.02,
+       "valor_mercado": 0.008,
        "movimiento": -0.084,
        "cuota_inicial": 2.62,
        "arbitro": "Bobby Madley",
@@ -490,7 +560,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Burnley 7/10 · Stoke City 6/10",
-       "valor_mercado": 0.179,
+       "valor_mercado": 0.172,
        "arbitro": "Sam Allison",
        "arbitro_tarjetas": 3.7,
        "posiciones": [
@@ -502,67 +572,6 @@
        "prob_aprendida": 0.598
       },
       {
-       "partido_id": 1563343,
-       "fecha": "2026-12-19T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Swansea",
-       "visitante": "Preston",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Swansea–Preston",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "Swansea 6/10 · Preston 8/10",
-       "valor_mercado": 0.047,
-       "arbitro": "Tim Robinson",
-       "arbitro_tarjetas": 5.2,
-       "posiciones": [
-        7,
-        24,
-        24
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.603
-      },
-      {
-       "partido_id": 1563335,
-       "fecha": "2026-12-19T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Birmingham",
-       "visitante": "West Ham",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Birmingham o empate",
-       "cuota": 1.57,
-       "frecuencia": 0.7,
-       "ventaja": 0.063,
-       "detalle": "Birmingham 6/10 · West Ham 8/10",
-       "valor_mercado": 0.013,
-       "movimiento": -0.06,
-       "cuota_inicial": 1.67,
-       "arbitro": "James Bell",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        5,
-        10,
-        24
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.64
-      }
-     ],
-     "cuota": 6.0,
-     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
-     "liga": "Championship"
-    },
-    "atreve": {
-     "picks": [
-      {
        "partido_id": 1563336,
        "fecha": "2026-12-19T13:30",
        "competicion": "Championship",
@@ -573,12 +582,12 @@
        "opcion": "Over 10.5",
        "tipo": "corners",
        "texto": "Más de 10,5 córners en Bristol City–Cardiff",
-       "cuota": 1.83,
+       "cuota": 1.9,
        "frecuencia": 0.75,
-       "ventaja": 0.204,
+       "ventaja": 0.224,
        "detalle": "Bristol City 8/10 · Cardiff 7/10",
-       "valor_mercado": 0.04,
-       "movimiento": -0.037,
+       "valor_mercado": 0.08,
+       "movimiento": 0.0,
        "cuota_inicial": 1.9,
        "arbitro": "Bobby Madley",
        "arbitro_tarjetas": 7.0,
@@ -588,33 +597,7 @@
         24
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.603
-      },
-      {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10",
-       "tipo": "corners",
-       "texto": "Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
-       "valor_mercado": 0.125,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        3,
-        6,
-        18
-       ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.584
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1563335,
@@ -640,10 +623,91 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.633
+       "prob_aprendida": 0.632
       }
      ],
-     "cuota": 6.03
+     "cuota": 6.64,
+     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
+     "liga": "Championship"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.95,
+       "frecuencia": 0.65,
+       "ventaja": 0.137,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.102,
+       "movimiento": -0.025,
+       "cuota_inicial": 2.0,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
+       "posiciones": [
+        3,
+        6,
+        18
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.581
+      },
+      {
+       "partido_id": 1563337,
+       "fecha": "2026-12-19T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Burnley",
+       "visitante": "Stoke City",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "Burnley hace más córners",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Burnley 6/10 · Stoke City 7/10",
+       "valor_mercado": -0.027,
+       "arbitro": "Sam Allison",
+       "arbitro_tarjetas": 3.7,
+       "posiciones": [
+        23,
+        4,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.662
+      },
+      {
+       "partido_id": 1576567,
+       "fecha": "2026-12-19T15:00",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Amarante",
+       "visitante": "Chaves",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Amarante–Chaves",
+       "cuota": 1.91,
+       "frecuencia": 0.7,
+       "ventaja": 0.176,
+       "detalle": "Amarante 7/10 · Chaves 7/10",
+       "valor_mercado": 0.005,
+       "arbitro": "Jose Rodrigues",
+       "arbitro_tarjetas": null,
+       "prob_aprendida": 0.587
+      }
+     ],
+     "cuota": 6.7
     },
     "500": {
      "picks": [
@@ -658,11 +722,13 @@
        "opcion": "Over 4.5",
        "tipo": "corners",
        "texto": "RB Leipzig hace más de 4,5 córners",
-       "cuota": 1.73,
+       "cuota": 1.67,
        "frecuencia": 0.8,
-       "ventaja": 0.222,
+       "ventaja": 0.201,
        "detalle": "RB Leipzig 8/10 · Borussia Dortmund (en contra) 8/10",
-       "valor_mercado": 0.131,
+       "valor_mercado": 0.092,
+       "movimiento": -0.035,
+       "cuota_inicial": 1.73,
        "arbitro": "Robert Schroder",
        "arbitro_tarjetas": null,
        "posiciones": [
@@ -671,7 +737,7 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.638
+       "prob_aprendida": 0.639
       },
       {
        "partido_id": 1563337,
@@ -688,7 +754,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Burnley 7/10 · Stoke City 6/10",
-       "valor_mercado": 0.179,
+       "valor_mercado": 0.172,
        "arbitro": "Sam Allison",
        "arbitro_tarjetas": 3.7,
        "posiciones": [
@@ -698,6 +764,62 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.598
+      },
+      {
+       "partido_id": 1575259,
+       "fecha": "2026-12-19T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Bayer Leverkusen",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bayer Leverkusen–Eintracht Frankfurt",
+       "cuota": 1.95,
+       "frecuencia": 0.65,
+       "ventaja": 0.137,
+       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.102,
+       "movimiento": -0.025,
+       "cuota_inicial": 2.0,
+       "arbitro": "Daniel Siebert",
+       "arbitro_tarjetas": 3.9,
+       "posiciones": [
+        3,
+        6,
+        18
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.581
+      },
+      {
+       "partido_id": 1563336,
+       "fecha": "2026-12-19T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Bristol City",
+       "visitante": "Cardiff",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Bristol City–Cardiff",
+       "cuota": 1.9,
+       "frecuencia": 0.75,
+       "ventaja": 0.224,
+       "detalle": "Bristol City 8/10 · Cardiff 7/10",
+       "valor_mercado": 0.08,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.9,
+       "arbitro": "Bobby Madley",
+       "arbitro_tarjetas": 7.0,
+       "posiciones": [
+        20,
+        16,
+        24
+       ],
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1563343,
@@ -732,17 +854,15 @@
        "liga_id": 40,
        "local": "Birmingham",
        "visitante": "West Ham",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
        "tipo": "resultado",
-       "texto": "Birmingham o empate",
-       "cuota": 1.57,
+       "texto": "Birmingham gana alguna de las dos partes",
+       "cuota": 1.83,
        "frecuencia": 0.7,
-       "ventaja": 0.063,
+       "ventaja": 0.154,
        "detalle": "Birmingham 6/10 · West Ham 8/10",
-       "valor_mercado": 0.013,
-       "movimiento": -0.06,
-       "cuota_inicial": 1.67,
+       "valor_mercado": -0.011,
        "arbitro": "James Bell",
        "arbitro_tarjetas": 3.9,
        "posiciones": [
@@ -751,61 +871,7 @@
         24
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.64
-      },
-      {
-       "partido_id": 1563336,
-       "fecha": "2026-12-19T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Bristol City",
-       "visitante": "Cardiff",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10.5",
-       "tipo": "corners",
-       "texto": "Más de 10,5 córners en Bristol City–Cardiff",
-       "cuota": 1.83,
-       "frecuencia": 0.75,
-       "ventaja": 0.204,
-       "detalle": "Bristol City 8/10 · Cardiff 7/10",
-       "valor_mercado": 0.04,
-       "movimiento": -0.037,
-       "cuota_inicial": 1.9,
-       "arbitro": "Bobby Madley",
-       "arbitro_tarjetas": 7.0,
-       "posiciones": [
-        20,
-        16,
-        24
-       ],
-       "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.603
-      },
-      {
-       "partido_id": 1575259,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 10",
-       "tipo": "corners",
-       "texto": "Más de 10 córners en Bayer Leverkusen–Eintracht Frankfurt",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Bayer Leverkusen 6/10 · Eintracht Frankfurt 7/10",
-       "valor_mercado": 0.125,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        3,
-        6,
-        18
-       ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.584
+       "prob_aprendida": 0.632
       },
       {
        "partido_id": 1575265,
@@ -831,7 +897,33 @@
         18
        ],
        "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.579
+       "prob_aprendida": 0.578
+      },
+      {
+       "partido_id": 1552267,
+       "fecha": "2026-12-19T18:45",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Fortuna Sittard",
+       "visitante": "Sparta Rotterdam",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Fortuna Sittard o empate",
+       "cuota": 1.5,
+       "frecuencia": 0.8,
+       "ventaja": 0.133,
+       "detalle": "Fortuna Sittard 8/10 · Sparta Rotterdam 8/10",
+       "valor_mercado": -0.007,
+       "movimiento": 0.071,
+       "cuota_inicial": 1.4,
+       "posiciones": [
+        7,
+        16,
+        18
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.669
       },
       {
        "partido_id": 1557518,
@@ -844,12 +936,12 @@
        "opcion": "Yes",
        "tipo": "goles",
        "texto": "Ambos marcan en Bournemouth–Coventry",
-       "cuota": 1.8,
+       "cuota": 1.75,
        "frecuencia": 0.65,
-       "ventaja": 0.094,
+       "ventaja": 0.079,
        "detalle": "Bournemouth 7/10 · Coventry 6/10",
-       "valor_mercado": 0.029,
-       "movimiento": 0.059,
+       "valor_mercado": 0.0,
+       "movimiento": 0.029,
        "cuota_inicial": 1.7,
        "arbitro": "Craig Pawson",
        "arbitro_tarjetas": 4.1,
@@ -861,7 +953,33 @@
         20
        ],
        "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.581
+       "prob_aprendida": 0.604
+      },
+      {
+       "partido_id": 1552269,
+       "fecha": "2026-12-19T21:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Utrecht",
+       "visitante": "Heerenveen",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen",
+       "cuota": 1.67,
+       "frecuencia": 0.8,
+       "ventaja": 0.201,
+       "detalle": "Utrecht 8/10 · Heerenveen 8/10",
+       "valor_mercado": 0.006,
+       "movimiento": 0.031,
+       "cuota_inicial": 1.62,
+       "posiciones": [
+        13,
+        3,
+        18
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.605
       },
       {
        "partido_id": 1570077,
@@ -874,73 +992,23 @@
        "opcion": "Away",
        "tipo": "resultado",
        "texto": "Gana el Cordoba",
-       "cuota": 2.25,
+       "cuota": 2.2,
        "frecuencia": 0.65,
-       "ventaja": 0.206,
+       "ventaja": 0.195,
        "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
-       "valor_mercado": 0.009,
+       "valor_mercado": -0.013,
+       "movimiento": -0.022,
+       "cuota_inicial": 2.25,
        "posiciones": [
         20,
         8,
         22
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.512
-      },
-      {
-       "partido_id": 1575264,
-       "fecha": "2026-12-19T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "SV Elversberg",
-       "visitante": "Hamburger SV",
-       "mercado": "Shots.1x2",
-       "opcion": "Home",
-       "tipo": "tiros",
-       "texto": "SV Elversberg hace más tiros",
-       "cuota": 1.5,
-       "frecuencia": 0.7,
-       "ventaja": 0.033,
-       "detalle": "SV Elversberg 6/10 · Hamburger SV 8/10",
-       "arbitro": "Daniel Schlager",
-       "arbitro_tarjetas": 3.6,
-       "posiciones": [
-        8,
-        14,
-        18
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.573
-      },
-      {
-       "partido_id": 1557523,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Liverpool",
-       "visitante": "Tottenham",
-       "mercado": "Offsides Away Total",
-       "opcion": "Over 1.5",
-       "tipo": "fueras de juego",
-       "texto": "Tottenham hace más de 1,5 fueras de juego",
-       "cuota": 1.53,
-       "frecuencia": 0.7,
-       "ventaja": 0.046,
-       "detalle": "Liverpool (en contra) 8/10 · Tottenham 6/10",
-       "movimiento": -0.116,
-       "cuota_inicial": 1.73,
-       "arbitro": "Chris Kavanagh",
-       "arbitro_tarjetas": 4.7,
-       "posiciones": [
-        4,
-        12,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.505
+       "prob_aprendida": 0.513
       }
      ],
-     "cuota": 565.45
+     "cuota": 742.52
     }
    },
    "combis_partido": []
@@ -971,7 +1039,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.639
+     "prob_aprendida": 0.638
     },
     {
      "partido_id": 1570497,
@@ -988,7 +1056,7 @@
      "frecuencia": 0.789,
      "ventaja": 0.211,
      "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
-     "valor_mercado": 0.146,
+     "valor_mercado": 0.153,
      "posiciones": [
       11,
       2,
@@ -1015,6 +1083,8 @@
      "valor_mercado": 0.068,
      "movimiento": -0.028,
      "cuota_inicial": 1.78,
+     "arbitro": "Maurizio Mariani",
+     "arbitro_tarjetas": 4.0,
      "posiciones": [
       9,
       10,
@@ -1067,6 +1137,8 @@
      "valor_mercado": 0.0,
      "movimiento": -0.018,
      "cuota_inicial": 1.7,
+     "arbitro": "Jarred Gillett",
+     "arbitro_tarjetas": 5.2,
      "prob_xg": 0.728,
      "xg_esperado": 3.92,
      "posiciones": [
@@ -1121,7 +1193,7 @@
      "frecuencia": 0.75,
      "ventaja": 0.151,
      "detalle": "Deportivo La Coruna 8/10 · Real Madrid (en contra) 7/10",
-     "valor_mercado": -0.012,
+     "valor_mercado": -0.018,
      "movimiento": 0.092,
      "cuota_inicial": 1.53,
      "prob_xg": 0.672,
@@ -1160,7 +1232,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.639
+     "prob_aprendida": 0.638
     },
     {
      "partido_id": 1570497,
@@ -1177,7 +1249,7 @@
      "frecuencia": 0.789,
      "ventaja": 0.211,
      "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
-     "valor_mercado": 0.146,
+     "valor_mercado": 0.153,
      "posiciones": [
       11,
       2,
@@ -1204,6 +1276,8 @@
      "valor_mercado": 0.068,
      "movimiento": -0.028,
      "cuota_inicial": 1.78,
+     "arbitro": "Maurizio Mariani",
+     "arbitro_tarjetas": 4.0,
      "posiciones": [
       9,
       10,
@@ -1256,6 +1330,8 @@
      "valor_mercado": 0.0,
      "movimiento": -0.018,
      "cuota_inicial": 1.7,
+     "arbitro": "Jarred Gillett",
+     "arbitro_tarjetas": 5.2,
      "prob_xg": 0.728,
      "xg_esperado": 3.92,
      "posiciones": [
@@ -1296,7 +1372,7 @@
         18
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.638
       },
       {
        "partido_id": 1570497,
@@ -1313,7 +1389,7 @@
        "frecuencia": 0.789,
        "ventaja": 0.211,
        "detalle": "Deportivo La Coruna 8/9 · Real Madrid 7/10",
-       "valor_mercado": 0.146,
+       "valor_mercado": 0.153,
        "posiciones": [
         11,
         2,
@@ -1340,6 +1416,8 @@
        "valor_mercado": 0.068,
        "movimiento": -0.028,
        "cuota_inicial": 1.78,
+       "arbitro": "Maurizio Mariani",
+       "arbitro_tarjetas": 4.0,
        "posiciones": [
         9,
         10,
@@ -1392,6 +1470,8 @@
        "valor_mercado": 0.0,
        "movimiento": -0.018,
        "cuota_inicial": 1.7,
+       "arbitro": "Jarred Gillett",
+       "arbitro_tarjetas": 5.2,
        "prob_xg": 0.728,
        "xg_esperado": 3.92,
        "posiciones": [
@@ -1456,7 +1536,7 @@
         22
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.593
+       "prob_aprendida": 0.592
       },
       {
        "partido_id": 1570071,
@@ -1518,53 +1598,25 @@
        "prob_aprendida": 0.589
       },
       {
-       "partido_id": 1550239,
-       "fecha": "2026-12-20T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Atalanta",
-       "visitante": "Napoli",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Atalanta hace más de 4,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.7,
-       "ventaja": 0.122,
-       "detalle": "Atalanta 7/10 · Napoli (en contra) 7/10",
-       "valor_mercado": 0.048,
-       "movimiento": -0.055,
-       "cuota_inicial": 1.83,
-       "posiciones": [
-        9,
-        10,
-        20
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.627
-      },
-      {
-       "partido_id": 1565336,
-       "fecha": "2026-12-20T19:00",
+       "partido_id": 1565342,
+       "fecha": "2026-12-20T16:00",
        "competicion": "Liga I",
        "liga_id": 283,
-       "local": "Dinamo Bucuresti",
-       "visitante": "Rapid",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Dinamo Bucuresti–Rapid",
-       "cuota": 2.2,
-       "frecuencia": 0.65,
-       "ventaja": 0.195,
-       "detalle": "Dinamo Bucuresti 6/10 · Rapid 7/10",
-       "valor_mercado": 0.009,
-       "movimiento": 0.048,
-       "cuota_inicial": 2.1,
-       "prob_aprendida": 0.577
+       "local": "Uta Arad",
+       "visitante": "Universitatea Cluj",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4",
+       "tipo": "corners",
+       "texto": "Más de 4 córners en la 1ª parte en Uta Arad–Universitatea Cluj",
+       "cuota": 1.95,
+       "frecuencia": 0.75,
+       "ventaja": 0.237,
+       "detalle": "Uta Arad 8/10 · Universitatea Cluj 7/10",
+       "valor_mercado": 0.089,
+       "prob_aprendida": 0.605
       }
      ],
-     "cuota": 7.92
+     "cuota": 4.06
     }
    },
    "combis_partido": []
