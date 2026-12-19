@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:49",
+ "actualizado": "2026-12-19 14:58",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4572,
-   "hoy": 7,
+   "seguidores": 4571,
+   "hoy": 6,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4572
+    4571
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5215,
- "total_hoy": 9,
+ "total": 5214,
+ "total_hoy": 8,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:55",
+  "hora": "15:00",
   "dia": "2026-12-19",
-  "titulo": "Os dejo la combi del fc augsburg – sc "
+  "titulo": "Pick de laliga"
  },
  "ayer": {
   "aciertos": 0,
@@ -413,13 +413,13 @@
   },
   "2026-12-19": {
    "instagram": 66,
-   "threads": 4572,
+   "threads": 4571,
    "telegram": 577
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 44,
+   "posts": 45,
    "likes_media": 0.3,
    "comentarios_media": 0.0
   },
@@ -429,7 +429,7 @@
    "comentarios_media": 0.0
   },
   "Cuota 3 (reel)": {
-   "posts": 3,
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

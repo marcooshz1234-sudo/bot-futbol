@@ -39536,7 +39536,7 @@
     ],
     "cuotas": [
       1.91,
-      1.83,
+      2.0,
       1.8
     ],
     "solo_en": [
@@ -39579,7 +39579,7 @@
       ],
       "lema": null
     },
-    "cuotas_revisadas": "2026-12-19T14:35"
+    "cuotas_revisadas": "2026-12-19T14:58"
   },
   {
     "id": "2026-12-19-loca-th-1620-x500",
@@ -39599,9 +39599,9 @@
     "cuotas": [
       1.8,
       1.91,
-      1.91,
+      1.83,
+      2.1,
       2.2,
-      2.25,
       1.83,
       2.1,
       1.95,
@@ -39617,7 +39617,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-19T14:51"
+    "cuotas_revisadas": "2026-12-19T14:58"
   },
   {
     "id": "2026-12-19-pick-seguro-6",
