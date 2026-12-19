@@ -31593,6 +31593,12 @@
     "jugador": "Rodrygo",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 544,
+    "jugador": "P. Aubameyang",
+    "tipo": "Questionable",
+    "motivo": "Injury"
    }
   ],
   "1570073": [],
@@ -31629,9 +31635,9 @@
    },
    {
     "equipo": 492,
-    "jugador": "David Neres",
+    "jugador": "K. De Bruyne",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
+    "motivo": "Ankle Injury"
    },
    {
     "equipo": 492,
@@ -31641,33 +31647,33 @@
    },
    {
     "equipo": 492,
+    "jugador": "L. Lucca",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 492,
     "jugador": "A. Meret",
     "tipo": "Missing Fixture",
     "motivo": "Back Injury"
    },
    {
     "equipo": 492,
+    "jugador": "A. Rrahmani",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 492,
     "jugador": "A. Vergara",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
-   },
-   {
-    "equipo": 492,
-    "jugador": "F. Anguissa",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 492,
-    "jugador": "K. De Bruyne",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
    }
   ],
   "1653669": [],
   "1575579": []
  },
- "ultima": "2026-12-19T19:00:02.401788+01:00",
+ "ultima": "2026-12-19T19:33:52.574444+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

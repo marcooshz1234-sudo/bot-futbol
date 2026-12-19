@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 19:23",
+ "actualizado": "2026-12-19 19:34",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4584,
-   "hoy": 19,
+   "seguidores": 4585,
+   "hoy": 20,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4584
+    4585
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5231,
- "total_hoy": 25,
+ "total": 5232,
+ "total_hoy": 26,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "19:30",
+  "hora": "23:00",
   "dia": "2026-12-19",
-  "titulo": "Pick para el partidazo del sábado"
+  "titulo": "4 picks para mañana"
  },
  "ayer": {
   "aciertos": 0,
@@ -413,7 +413,7 @@
   },
   "2026-12-19": {
    "instagram": 66,
-   "threads": 4584,
+   "threads": 4585,
    "telegram": 581
   }
  },
