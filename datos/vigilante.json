@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-18",
  "vistos": {
-  "bucle-avisos-2026121602": "2026-12-16T02:01",
   "prensa-1636432-ef4bc9ad": "2026-12-16T02:22",
   "bucle-avisos-2026121603": "2026-12-16T03:02",
   "bucle-avisos-2026121604": "2026-12-16T04:04",
@@ -311,7 +310,9 @@
   "bucle-combis_semana-2026121900": "2026-12-19T00:04",
   "claves-2026-12-19": "2026-12-19T00:04",
   "bucle-avisos-2026121901": "2026-12-19T01:08",
-  "bucle-combis_semana-2026121901": "2026-12-19T01:08"
+  "bucle-combis_semana-2026121901": "2026-12-19T01:08",
+  "bucle-avisos-2026121902": "2026-12-19T02:11",
+  "bucle-combis_semana-2026121902": "2026-12-19T02:11"
  },
  "abiertos": [
   {
@@ -323,31 +324,31 @@
    "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 1.5): Pick que nos gusta mucho para hoy 👀"
   },
   {
-   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
-  },
-  {
    "clave": "repe-2026-12-19-1550238|Both Teams Score|Yes",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-0700-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-12-19-1570502|To Win Either Half|Home",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1440-x100)"
   },
   {
    "clave": "repe-2026-12-19-1557519|Away Player Shots|Dan Burn - 1",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0100-picks, loca-th-1300-picks)"
   },
   {
+   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-19-1570502|To Win Either Half|Home",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1440-x100)"
+  },
+  {
    "clave": "repe-2026-12-19-1570495|Results/Both Teams Score|Home/Yes",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1620-x500)"
   },
   {
-   "clave": "repe-2026-12-19-1570501|Away Player Shots|Sergio Canales - 2",
+   "clave": "repe-2026-12-19-1570501|Home Player Shots|Felix Correia - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1570501|Home Player Shots|Felix Correia - 2",
+   "clave": "repe-2026-12-19-1570501|Away Player Shots|Sergio Canales - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
@@ -367,44 +368,44 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
   },
   {
-   "clave": "repe-2026-12-19-1557522|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
-  },
-  {
    "clave": "repe-2026-12-19-1575264|Home Player Shots|Lukas Petkov - 3",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1120-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
   },
   {
    "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100)"
   },
   {
-   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
-  },
-  {
    "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1575258|Double Chance|Draw/Away",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-1600-tapados, loca-th-1640-x100)"
+   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557522|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
   },
   {
    "clave": "repe-2026-12-19-1550238|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1600-tapados)"
   },
   {
-   "clave": "repe-2026-12-19-1557523|Double Chance|Draw/Away",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1440-x100, loca-th-1600-tapados)"
+   "clave": "repe-2026-12-19-1575258|Double Chance|Draw/Away",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-1600-tapados, loca-th-1640-x100)"
   },
   {
    "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1620-x500, loca-th-1640-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557523|Double Chance|Draw/Away",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1440-x100, loca-th-1600-tapados)"
   },
   {
    "clave": "repe-2026-12-19-1570499|Goals Over/Under - Second Half|Over 1.5",
@@ -416,7 +417,7 @@
   },
   {
    "clave": "prensa-1570501-344695d2",
-   "t": "📰 Sevilla–Racing Santander: «Peque, otra víctima de las lesiones de larga duración en el Sevilla FC» (101TV) · tenemos 5 post(s) de este partido: ganadores-laliga, loca-th-0200-duelo, loca-th-0700-lista-ambos, loca-th-1000-escudos, loca-th-1300-picks"
+   "t": "📰 Sevilla–Racing Santander: «Peque, otra víctima de las lesiones de larga duración en el Sevilla FC» (101TV) · tenemos 4 post(s) de este partido: ganadores-laliga, loca-th-0700-lista-ambos, loca-th-1000-escudos, loca-th-1300-picks"
   },
   {
    "clave": "prensa-1557519-5f947a5a",
@@ -443,11 +444,11 @@
    "t": "📰 Real Sociedad II–Cordoba: «Un Noia en horas bajas, la oportunidad para el Córdoba Patrimonio (on line)» (Cordobadeporte) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
-   "clave": "bucle-avisos-2026121901",
+   "clave": "bucle-avisos-2026121902",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026121901",
+   "clave": "bucle-combis_semana-2026121902",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -455,8 +456,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-19T01:56",
+ "revisado": "2026-12-19T02:11",
  "historial": [
+  {
+   "hora": "2026-12-19T02:11",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121902"
+  },
+  {
+   "hora": "2026-12-19T02:11",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026121902"
+  },
   {
    "hora": "2026-12-19T01:08",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -746,16 +757,6 @@
    "hora": "2026-12-18T16:07",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-combis_semana-2026121816"
-  },
-  {
-   "hora": "2026-12-18T15:27",
-   "t": "⏰ No ha salido en threads (15:00): 🧨 COMBI x51,65 🧨",
-   "k": "redes-2026-12-18-loca-th-1500-x50-threads"
-  },
-  {
-   "hora": "2026-12-18T15:06",
-   "t": "🔧 El paso «avisos» del bot ha fallado 10 veces en la última hora",
-   "k": "bucle-avisos-2026121815"
   }
  ]
 }
