@@ -11381,7 +11381,6 @@
       "telegram"
     ],
     "sin_instagram": true,
-    "requiere_ok": true,
     "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
     "sel": [
       "1575265|Both Teams Score|Yes"
@@ -11391,7 +11390,8 @@
     ],
     "prob_estimada": 0.78,
     "texto": "Arrancamos el sábado ⚽\n\n🇩🇪 Mainz – Colonia · 15:30 (Bundesliga)\n\n🍀 Ambos marcan @1,50\n\n🔎 Por qué:\n• En casa del Mainz han marcado los dos en 6 de sus 7 últimos.\n• En los del Colonia fuera, en 6 de 8.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir.",
+    "ok_marcos": true
   },
   {
     "id": "2026-12-19-pick-claude-espanyol-marca",
@@ -11401,7 +11401,6 @@
       "telegram"
     ],
     "sin_instagram": true,
-    "requiere_ok": true,
     "aviso": "👀 Preparado el 17/12. Sale a su hora solo si le das a ✅ Publicar (✏️ para cambiar el texto).",
     "sel": [
       "1570502|Total - Away|Over 0.5"
@@ -11411,7 +11410,8 @@
     ],
     "prob_estimada": 0.84,
     "texto": "Pick de LaLiga 🇪🇸\n\n🇪🇸 Valencia – Espanyol · 16:15 (LaLiga)\n\n🍀 Marca el Espanyol @1,44\n\n🔎 Por qué:\n• El Espanyol ha marcado en sus 9 últimos partidos fuera.\n• El Valencia ha encajado en 6 de sus 8 últimos en casa.\n\n🧠 Stake 4/10",
-    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir."
+    "nota": "Preparado por Claude el 17/12 (Marcos sin créditos hasta el domingo). Cuota bet365 del feed del 17/12: se revisa al salir.",
+    "ok_marcos": true
   },
   {
     "id": "2026-12-19-pick-claude-rsociedad-marca",
@@ -11918,13 +11918,13 @@
   },
   {
     "id": "2026-12-19-escalera-r1",
-    "fecha": "2026-12-19T11:00",
-    "texto": "🪜 Reto escalera · Día 1/7\n\n🇩🇪 RB Leipzig – Borussia Dortmund · 18:30 (Bundesliga)\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Leipzig ha tenido 10 o más córners en 6 de sus 10 últimos partidos en casa y el Dortmund en 7 de sus 10 últimos fuera. De media, 11 por partido en los dos casos.\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€\n\n🔔 Activad las notificaciones 👀",
+    "fecha": "2026-12-19T11:35",
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🇩🇪 RB Leipzig – Borussia Dortmund · 18:30 (Bundesliga)\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Leipzig ha tenido 10 o más córners en 6 de sus 9 últimos partidos en casa y el Dortmund en 7 de sus 10 últimos fuera. De media, 11 por partido en los dos casos.\n\n📈 Cuota @1,85\n💶 20,00€ → 37,00€\n\n🔔 Activad las notificaciones 👀",
     "sel": [
       "1575258|Corners Over Under|Over 9.5"
     ],
     "cuotas": [
-      1.83
+      1.85
     ],
     "foto": null,
     "origen": "claude",
@@ -11933,9 +11933,10 @@
       "telegram"
     ],
     "sin_instagram": true,
-    "requiere_ok": true,
     "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
     "nota": "proponer_escalera.py 19/12 09:40",
-    "prob_estimada": 0.65
+    "prob_estimada": 0.65,
+    "ok_marcos": true,
+    "cuota_bet365": 1.85
   }
 ]
