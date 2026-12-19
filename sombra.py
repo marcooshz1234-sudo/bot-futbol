@@ -30,14 +30,37 @@ VENTANA_H = 48
 CUOTA_RANGO = (1.20, 3.50)
 MERCADOS = ("Goals Over/Under", "Both Teams Score", "Total - Home", "Total - Away", "Match Winner", "Double Chance",
             "Corners Over Under", "Home Corners Over/Under", "Away Corners Over/Under", "Corners 1x2",
-            "Shots.1x2", "Total Shots", "ShotOnTarget 1x2", "Total ShotOnGoal")
+            "Shots.1x2", "Total Shots", "ShotOnTarget 1x2", "Total ShotOnGoal",
+            "Results/Both Teams Score", "Total Goals/Both Teams To Score")   # 20/12: combinados, del mismo modelo de goles
+
+
+def prob_combinada(par, mercado, opcion):
+    """Resultado + ambos marcan y goles + ambos marcan, sumando la matriz de marcadores del modelo de goles."""
+    import modelos as M
+    lam = par.get("mix") or par.get("goles")
+    m = M.matriz_goles(lam[0], lam[1], par.get("rho", 0.0) if par.get("mix") else 0.0)
+    if mercado == "Results/Both Teams Score":
+        r, b = (opcion.split("/") + [""])[:2]
+        f = lambda i, j: ({"Home": i > j, "Draw": i == j, "Away": i < j}.get(r) and (i > 0 and j > 0) == (b == "Yes"))
+    else:
+        mm = re.match(r"(o|u)/(yes|no) (\d+(?:\.\d+)?)$", opcion)
+        if not mm:
+            return None
+        L = float(mm.group(3))
+        f = lambda i, j: ((i + j > L) == (mm.group(1) == "o")) and ((i > 0 and j > 0) == (mm.group(2) == "yes"))
+    return sum(m[i][j] for i in range(M.MAXG) for j in range(M.MAXG) if f(i, j))
 
 
 def sin_margen(ops, opcion):
     """Probabilidad de bet365 sin margen si están todos los lados del mercado; si no, None."""
     ops = {str(o): float(c) for o, c in ops.items() if c}
     m = re.match(r"(Over|Under) (.+)$", opcion)
-    if m:
+    mc = re.match(r"[ou]/(?:yes|no) (.+)$", opcion)
+    if mc:
+        grupo = [f"{a}/{b} {mc.group(1)}" for a in ("o", "u") for b in ("yes", "no")]
+    elif re.match(r"(Home|Draw|Away)/(Yes|No)$", opcion):
+        grupo = [f"{a}/{b}" for a in ("Home", "Draw", "Away") for b in ("Yes", "No")]
+    elif m:
         otro = ("Under " if m.group(1) == "Over" else "Over ") + m.group(2)
         grupo = [opcion, otro]
     elif opcion in ("Yes", "No"):
@@ -123,7 +146,8 @@ def anotar(ahora=None, estado=None):
                     continue
                 if not CUOTA_RANGO[0] <= c <= CUOTA_RANGO[1]:
                     continue
-                p = EVC.prob_modelo(par, mercado, opcion)
+                p = (prob_combinada(par, mercado, opcion) if mercado in ("Results/Both Teams Score",
+                     "Total Goals/Both Teams To Score") else EVC.prob_modelo(par, mercado, opcion))
                 if p is None:
                     continue
                 pm = sin_margen(ops, opcion)
@@ -184,6 +208,12 @@ def resultado(m, mercado, opcion):
         return {"Home": gh > ga, "Draw": gh == ga, "Away": gh < ga}.get(opcion)
     if mercado == "Double Chance":
         return {"Home/Draw": gh >= ga, "Draw/Away": gh <= ga, "Home/Away": gh != ga}.get(opcion)
+    if mercado == "Results/Both Teams Score":
+        r, b = (opcion.split("/") + [""])[:2]
+        return bool({"Home": gh > ga, "Draw": gh == ga, "Away": gh < ga}.get(r)) and ((gh > 0 and ga > 0) == (b == "Yes"))
+    mc = re.match(r"(o|u)/(yes|no) (\d+(?:\.\d+)?)$", str(opcion))
+    if mercado == "Total Goals/Both Teams To Score" and mc:
+        return ((gh + ga > float(mc.group(3))) == (mc.group(1) == "o")) and ((gh > 0 and ga > 0) == (mc.group(2) == "yes"))
     pre = {"Corners": "c", "Shots": "t", "ShotOnTarget": "s", "Total Shots": "t", "Total ShotOnGoal": "s"}
     k = next((v for kk, v in pre.items() if mercado.startswith(kk) or kk in mercado), None)
     if mercado in ("Home Corners Over/Under", "Away Corners Over/Under"):

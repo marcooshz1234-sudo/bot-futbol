@@ -31,6 +31,18 @@ class Sombra(unittest.TestCase):
         self.assertTrue(S.resultado(m, "Shots.1x2", "Away"))
         self.assertTrue(S.resultado(m, "Double Chance", "Home/Draw"))
 
+    def test_combinadas_suman_1_y_resultado(self):
+        par = {"goles": (1.6, 1.1, 10), "mix": (1.5, 1.2), "rho": 0.0}
+        t = sum(S.prob_combinada(par, "Results/Both Teams Score", f"{a}/{b}") for a in ("Home", "Draw", "Away") for b in ("Yes", "No"))
+        self.assertAlmostEqual(t, 1, places=6)
+        t2 = sum(S.prob_combinada(par, "Total Goals/Both Teams To Score", f"{a}/{b} 2.5") for a in ("o", "u") for b in ("yes", "no"))
+        self.assertAlmostEqual(t2, 1, places=6)
+        m = {"gh": 2, "ga": 1}
+        self.assertTrue(S.resultado(m, "Results/Both Teams Score", "Home/Yes"))
+        self.assertTrue(S.resultado(m, "Total Goals/Both Teams To Score", "o/yes 2.5"))
+        self.assertFalse(S.resultado(m, "Total Goals/Both Teams To Score", "u/yes 2.5"))
+        self.assertIsNotNone(S.sin_margen({"o/yes 2.5": 2.2, "o/no 2.5": 4.5, "u/yes 2.5": 5.0, "u/no 2.5": 2.6}, "o/yes 2.5"))
+
 
 if __name__ == "__main__":
     unittest.main()
