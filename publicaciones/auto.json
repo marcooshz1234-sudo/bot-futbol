@@ -40505,11 +40505,11 @@
       "1570497|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.62,
-      1.73,
-      1.73,
-      1.73,
       1.67,
+      1.73,
+      1.73,
+      1.73,
+      1.73,
       1.75
     ],
     "origen": "threads_locas",
@@ -40521,7 +40521,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-19T20:10"
   },
   {
     "id": "2026-12-20-loca-th-noche-2130-ganaambos",
@@ -40536,7 +40537,7 @@
     "cuotas": [
       4.33,
       4.33,
-      2.88,
+      3.0,
       5.5
     ],
     "origen": "threads_locas",
@@ -40586,7 +40587,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-19T20:10"
   },
   {
     "id": "2026-12-20-loca-th-noche-2200-picks",
