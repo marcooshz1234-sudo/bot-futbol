@@ -116,6 +116,25 @@ unas semanas.
 6. **A retirar o fusionar** (cuando Marcos lo apruebe): la probabilidad por frecuencia de `picks_datos`/`picks.py`,
    `valor.py` y `selector_v2`. `aprender`/`modelo_patas` quedan solo como calibración hasta que la nueva los sustituya.
 
+## 6 bis. Jugadores (añadido el 20/12, «El Becario jugadores»)
+Modelo: ritmo por 90' (media ponderada, encogido hacia su posición) × minutos esperados si es titular × contexto del
+partido (lo que se espera hoy de su equipo frente a lo habitual), con Poisson. Backtest walk-forward con jugadores que
+jugaron más de 45' (no hay dato de titular). `python3 backtest/jugadores.py` y `backtest/ev_jugadores.py`.
+
+| Estadística | Predicciones | Brier modelo | Brier actual | Mejora | IC 95 % |
+|---|---|---|---|---|---|
+| Tiros (1+, 2+, 3+) | 65.265 | 0,1407 | 0,1685 | −16,5 % | −0,029 a −0,027 |
+| Tiros a puerta (1+, 2+) | 43.710 | 0,1136 | 0,1516 | −25,1 % | −0,039 a −0,036 |
+| Faltas cometidas (1+, 2+) | 43.616 | 0,1891 | 0,2062 | −8,3 % | −0,018 a −0,016 |
+
+- Estable en los 3 bloques de tiempo. El «contexto» mejora algo en tiros (−0,0013, sólido); en tiros a puerta y faltas,
+  apenas.
+- El actual exagera mucho: estima un 42 % de media en tiros cuando pasa un 30 %; en faltas, un «83 %» sale un 72 %.
+- Con cuotas reales (224 picks de jugador del bot): Brier del modelo 0,2219 frente a 0,2222 de 1/cuota y 0,2578 de la
+  frecuencia del bot. Con EV > 0: 65 picks, ROI +0,9 % (IC −16 % a +17 %); descartados: −9,2 %. **Sin EV demostrado.**
+- El Becario apunta los mercados de jugador de bet365 («Nombre - N»: tiros y faltas) como «si es titular». Ahí bet365
+  solo da un lado y no se puede quitar el margen. Las reglas de anulación si no juega o sale tarde están [REVISAR EN BET365].
+
 ## 7. Limitaciones
 - Una sola temporada (5 meses). Sin cuotas históricas salvo 398 candidatos y con un solo lado.
 - Líneas fijas: en la práctica bet365 mueve las líneas; el archivo nuevo permitirá evaluar las reales.

@@ -22,6 +22,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "backtest"))
 import correr as C       # noqa: E402
+import jugadores as J    # noqa: E402
 import ev_cuotas as EVC  # noqa: E402
 
 PROXIMOS = RAIZ / "datos" / "proximos"
@@ -32,6 +33,7 @@ MERCADOS = ("Goals Over/Under", "Both Teams Score", "Total - Home", "Total - Awa
             "Corners Over Under", "Home Corners Over/Under", "Away Corners Over/Under", "Corners 1x2",
             "Shots.1x2", "Total Shots", "ShotOnTarget 1x2", "Total ShotOnGoal",
             "Results/Both Teams Score", "Total Goals/Both Teams To Score")   # 20/12: combinados, del mismo modelo de goles
+JUGADOR = {"Home Player Shots": ("tiros", "h"), "Away Player Shots": ("tiros", "a"), "Player Fouls Committed": ("faltas", None)}
 
 
 def prob_combinada(par, mercado, opcion):
@@ -111,9 +113,23 @@ def picks_telegram():
     return out
 
 
-def anotar(ahora=None, estado=None):
+def _mismo(a, b):
+    try:
+        import picks
+        return picks.mismo_jugador(a, b)
+    except Exception:
+        return a.lower() == b.lower()
+
+
+def anotar(ahora=None, estado=None, estado_j=None):
     ahora = ahora or datetime.now(timezone.utc)
-    hist, L, D, R = estado or C.correr(C.cargar(), solo_estado=True)
+    partidos = None if estado else C.cargar()
+    hist, L, D, R = estado or C.correr(partidos, solo_estado=True)
+    try:
+        est_j = estado_j or J.estado(partidos)
+    except Exception as e:
+        print("El Becario: sin modelo de jugadores:", e)
+        est_j = None
     picks = picks_telegram()
     ts = ahora.strftime("%Y-%m-%dT%H:%M")
     archivos, n = {}, 0
@@ -136,6 +152,9 @@ def anotar(ahora=None, estado=None):
             archivos[dia] = [leer(SOMBRA / f"{dia}.json.gz") or {}, False]
         dest = archivos[dia][0]
         for mercado, lista in (ex.get("cuotas") or {}).items():
+            if mercado in JUGADOR and est_j:
+                n += anotar_jugador(dest, archivos, dia, ts, pa, fid, inicio, liga, par, mercado, lista, est_j, picks)
+                continue
             if mercado not in MERCADOS:
                 continue
             ops = {o: c for o, c in lista}
@@ -174,6 +193,48 @@ def anotar(ahora=None, estado=None):
         if cambio:
             guardar(SOMBRA / f"{dia}.json.gz", d)
     return n
+
+
+def anotar_jugador(dest, archivos, dia, ts, pa, fid, inicio, liga, par, mercado, lista, est_j, picks):
+    """Mercados de jugador («Nombre - N» = N o más). Probabilidad SI ES TITULAR; bet365 solo da un lado (sin quitar
+    margen), así que el nivel máximo es B."""
+    st, lado_m = JUGADOR[mercado]
+    hecho = 0
+    for opcion, c in lista:
+        mm = re.match(r"(.+?) - (\d+)$", str(opcion))
+        try:
+            c = float(c)
+        except (TypeError, ValueError):
+            continue
+        if not mm or not CUOTA_RANGO[0] <= c <= CUOTA_RANGO[1]:
+            continue
+        nombre, nn = mm.group(1), int(mm.group(2))
+        p = None
+        for lado in ([lado_m] if lado_m else ["h", "a"]):
+            eq = pa["teams"]["home" if lado == "h" else "away"]["id"]
+            p = J.prob_jugador(est_j, eq, lado, par, nombre, st, nn, _mismo)
+            if p is not None:
+                break
+        if p is None:
+            continue
+        ev = p * c - 1
+        sel = f"{fid}|{mercado}|{opcion}"
+        obs = {"ts": ts, "cuota": c, "p_mercado": None, "p_modelo": round(p, 4), "ev": round(ev, 4),
+               "cuota_justa": round(1 / p, 3), "ventaja": None, "nivel": "B" if ev > 0 else "C"}
+        if sel not in dest:
+            archivos[dia][1] = True
+        r = dest.setdefault(sel, {"fixture": fid, "partido": f"{pa['teams']['home']['name']} – {pa['teams']['away']['name']}",
+                                  "liga": liga, "inicio": inicio.strftime("%Y-%m-%dT%H:%M"), "mercado": mercado,
+                                  "opcion": opcion, "jugador": nombre, "si_titular": True, "primera": obs})
+        u = r.get("ultima")
+        if not u or u["cuota"] != obs["cuota"] or abs(u["p_modelo"] - obs["p_modelo"]) >= 0.005:
+            r["ultima"] = obs
+            archivos[dia][1] = True
+        if sel in picks and r.get("pick_telegram") != picks[sel][0]:
+            r["pick_telegram"], r["prob_actual"] = picks[sel]
+            archivos[dia][1] = True
+        hecho += 1
+    return hecho
 
 
 def leer(r):

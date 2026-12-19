@@ -1,0 +1,496 @@
+{
+ "tiros": {
+  "n_filas": 65265,
+  "n_partidos": 1333,
+  "tasa_real": 0.301,
+  "modelos": {
+   "Actual (frecuencia últimos 10)": {
+    "brier": 0.1685,
+    "logloss": 0.51833,
+    "ece": 0.1186,
+    "media_estimada": 0.419
+   },
+   "Modelo por minutos": {
+    "brier": 0.14197,
+    "logloss": 0.43195,
+    "ece": 0.0204,
+    "media_estimada": 0.285
+   },
+   "Modelo por minutos + contexto": {
+    "brier": 0.14071,
+    "logloss": 0.4287,
+    "ece": 0.0192,
+    "media_estimada": 0.282
+   }
+  },
+  "orden": [
+   "Modelo por minutos + contexto",
+   "Modelo por minutos",
+   "Actual (frecuencia últimos 10)"
+  ],
+  "mejor_vs_actual": [
+   -0.02778,
+   -0.02901,
+   -0.02657
+  ],
+  "mejor_vs_segundo": [
+   -0.00126,
+   -0.00184,
+   -0.00065
+  ],
+  "bloques": {
+   "bloque1": {
+    "Actual (frecuencia últimos 10)": 0.16964,
+    "Modelo por minutos": 0.13539,
+    "Modelo por minutos + contexto": 0.13524
+   },
+   "bloque2": {
+    "Actual (frecuencia últimos 10)": 0.16907,
+    "Modelo por minutos": 0.14772,
+    "Modelo por minutos + contexto": 0.14665
+   },
+   "bloque3": {
+    "Actual (frecuencia últimos 10)": 0.16735,
+    "Modelo por minutos": 0.14095,
+    "Modelo por minutos + contexto": 0.13889
+   }
+  },
+  "lineas": {
+   "1+": {
+    "n": 21755,
+    "tasa": 0.52,
+    "Actual (frecuencia últimos 10)": 0.1996,
+    "Modelo por minutos": 0.18659,
+    "Modelo por minutos + contexto": 0.18483
+   },
+   "2+": {
+    "n": 21755,
+    "tasa": 0.259,
+    "Actual (frecuencia últimos 10)": 0.175,
+    "Modelo por minutos": 0.14906,
+    "Modelo por minutos + contexto": 0.148
+   },
+   "3+": {
+    "n": 21755,
+    "tasa": 0.122,
+    "Actual (frecuencia últimos 10)": 0.13088,
+    "Modelo por minutos": 0.09026,
+    "Modelo por minutos + contexto": 0.08932
+   }
+  },
+  "calibracion": {
+   "Modelo por minutos + contexto": {
+    "0.0-0.1": {
+     "n": 24372,
+     "estimado": 0.03,
+     "real": 0.045
+    },
+    "0.1-0.2": {
+     "n": 8227,
+     "estimado": 0.147,
+     "real": 0.176
+    },
+    "0.2-0.3": {
+     "n": 6446,
+     "estimado": 0.249,
+     "real": 0.286
+    },
+    "0.3-0.4": {
+     "n": 5655,
+     "estimado": 0.35,
+     "real": 0.389
+    },
+    "0.4-0.5": {
+     "n": 5392,
+     "estimado": 0.449,
+     "real": 0.462
+    },
+    "0.5-0.6": {
+     "n": 4687,
+     "estimado": 0.548,
+     "real": 0.546
+    },
+    "0.6-0.7": {
+     "n": 3702,
+     "estimado": 0.648,
+     "real": 0.646
+    },
+    "0.7-0.8": {
+     "n": 3223,
+     "estimado": 0.749,
+     "real": 0.773
+    },
+    "0.8-0.9": {
+     "n": 2638,
+     "estimado": 0.846,
+     "real": 0.852
+    },
+    "0.9-1.0": {
+     "n": 923,
+     "estimado": 0.93,
+     "real": 0.918
+    }
+   },
+   "Actual (frecuencia últimos 10)": {
+    "0.2-0.3": {
+     "n": 24553,
+     "estimado": 0.248,
+     "real": 0.068
+    },
+    "0.3-0.4": {
+     "n": 10747,
+     "estimado": 0.344,
+     "real": 0.194
+    },
+    "0.4-0.5": {
+     "n": 10592,
+     "estimado": 0.446,
+     "real": 0.357
+    },
+    "0.5-0.6": {
+     "n": 6123,
+     "estimado": 0.546,
+     "real": 0.478
+    },
+    "0.6-0.7": {
+     "n": 6762,
+     "estimado": 0.646,
+     "real": 0.605
+    },
+    "0.7-0.8": {
+     "n": 3533,
+     "estimado": 0.746,
+     "real": 0.739
+    },
+    "0.8-0.9": {
+     "n": 2955,
+     "estimado": 0.841,
+     "real": 0.831
+    }
+   }
+  }
+ },
+ "a_puerta": {
+  "n_filas": 43710,
+  "n_partidos": 1352,
+  "tasa_real": 0.175,
+  "modelos": {
+   "Actual (frecuencia últimos 10)": {
+    "brier": 0.15156,
+    "logloss": 0.48218,
+    "ece": 0.1781,
+    "media_estimada": 0.353
+   },
+   "Modelo por minutos": {
+    "brier": 0.11398,
+    "logloss": 0.35891,
+    "ece": 0.0154,
+    "media_estimada": 0.173
+   },
+   "Modelo por minutos + contexto": {
+    "brier": 0.11363,
+    "logloss": 0.35809,
+    "ece": 0.0128,
+    "media_estimada": 0.171
+   }
+  },
+  "orden": [
+   "Modelo por minutos + contexto",
+   "Modelo por minutos",
+   "Actual (frecuencia últimos 10)"
+  ],
+  "mejor_vs_actual": [
+   -0.03793,
+   -0.0392,
+   -0.03647
+  ],
+  "mejor_vs_segundo": [
+   -0.00034,
+   -0.00079,
+   8e-05
+  ],
+  "bloques": {
+   "bloque1": {
+    "Actual (frecuencia últimos 10)": 0.15903,
+    "Modelo por minutos": 0.11396,
+    "Modelo por minutos + contexto": 0.11394
+   },
+   "bloque2": {
+    "Actual (frecuencia últimos 10)": 0.15094,
+    "Modelo por minutos": 0.11428,
+    "Modelo por minutos + contexto": 0.11399
+   },
+   "bloque3": {
+    "Actual (frecuencia últimos 10)": 0.14774,
+    "Modelo por minutos": 0.11373,
+    "Modelo por minutos + contexto": 0.11316
+   }
+  },
+  "lineas": {
+   "1+": {
+    "n": 21855,
+    "tasa": 0.273,
+    "Actual (frecuencia últimos 10)": 0.19047,
+    "Modelo por minutos": 0.16494,
+    "Modelo por minutos + contexto": 0.16431
+   },
+   "2+": {
+    "n": 21855,
+    "tasa": 0.076,
+    "Actual (frecuencia últimos 10)": 0.11266,
+    "Modelo por minutos": 0.06302,
+    "Modelo por minutos + contexto": 0.06296
+   }
+  },
+  "calibracion": {
+   "Modelo por minutos + contexto": {
+    "0.0-0.1": {
+     "n": 21504,
+     "estimado": 0.029,
+     "real": 0.04
+    },
+    "0.1-0.2": {
+     "n": 7477,
+     "estimado": 0.149,
+     "real": 0.159
+    },
+    "0.2-0.3": {
+     "n": 5343,
+     "estimado": 0.246,
+     "real": 0.233
+    },
+    "0.3-0.4": {
+     "n": 3411,
+     "estimado": 0.347,
+     "real": 0.332
+    },
+    "0.4-0.5": {
+     "n": 2473,
+     "estimado": 0.448,
+     "real": 0.463
+    },
+    "0.5-0.6": {
+     "n": 1850,
+     "estimado": 0.548,
+     "real": 0.549
+    },
+    "0.6-0.7": {
+     "n": 1099,
+     "estimado": 0.645,
+     "real": 0.595
+    },
+    "0.7-0.8": {
+     "n": 476,
+     "estimado": 0.74,
+     "real": 0.685
+    },
+    "0.8-0.9": {
+     "n": 76,
+     "estimado": 0.828,
+     "real": 0.816
+    }
+   },
+   "Actual (frecuencia últimos 10)": {
+    "0.2-0.3": {
+     "n": 21405,
+     "estimado": 0.248,
+     "real": 0.058
+    },
+    "0.3-0.4": {
+     "n": 9192,
+     "estimado": 0.344,
+     "real": 0.15
+    },
+    "0.4-0.5": {
+     "n": 6484,
+     "estimado": 0.443,
+     "real": 0.275
+    },
+    "0.5-0.6": {
+     "n": 3034,
+     "estimado": 0.545,
+     "real": 0.43
+    },
+    "0.6-0.7": {
+     "n": 2570,
+     "estimado": 0.641,
+     "real": 0.507
+    },
+    "0.7-0.8": {
+     "n": 712,
+     "estimado": 0.744,
+     "real": 0.587
+    },
+    "0.8-0.9": {
+     "n": 313,
+     "estimado": 0.833,
+     "real": 0.706
+    }
+   }
+  }
+ },
+ "faltas": {
+  "n_filas": 43616,
+  "n_partidos": 1341,
+  "tasa_real": 0.4,
+  "modelos": {
+   "Actual (frecuencia últimos 10)": {
+    "brier": 0.2062,
+    "logloss": 0.60097,
+    "ece": 0.0847,
+    "media_estimada": 0.485
+   },
+   "Modelo por minutos": {
+    "brier": 0.18934,
+    "logloss": 0.55113,
+    "ece": 0.0114,
+    "media_estimada": 0.4
+   },
+   "Modelo por minutos + contexto": {
+    "brier": 0.18909,
+    "logloss": 0.55054,
+    "ece": 0.0117,
+    "media_estimada": 0.401
+   }
+  },
+  "orden": [
+   "Modelo por minutos + contexto",
+   "Modelo por minutos",
+   "Actual (frecuencia últimos 10)"
+  ],
+  "mejor_vs_actual": [
+   -0.01711,
+   -0.01822,
+   -0.01606
+  ],
+  "mejor_vs_segundo": [
+   -0.00025,
+   -0.0007,
+   0.00015
+  ],
+  "bloques": {
+   "bloque1": {
+    "Actual (frecuencia últimos 10)": 0.20834,
+    "Modelo por minutos": 0.18801,
+    "Modelo por minutos + contexto": 0.18774
+   },
+   "bloque2": {
+    "Actual (frecuencia últimos 10)": 0.20495,
+    "Modelo por minutos": 0.18906,
+    "Modelo por minutos + contexto": 0.18867
+   },
+   "bloque3": {
+    "Actual (frecuencia últimos 10)": 0.20601,
+    "Modelo por minutos": 0.19034,
+    "Modelo por minutos + contexto": 0.19022
+   }
+  },
+  "lineas": {
+   "1+": {
+    "n": 21808,
+    "tasa": 0.555,
+    "Actual (frecuencia últimos 10)": 0.21684,
+    "Modelo por minutos": 0.20676,
+    "Modelo por minutos + contexto": 0.20678
+   },
+   "2+": {
+    "n": 21808,
+    "tasa": 0.246,
+    "Actual (frecuencia últimos 10)": 0.19555,
+    "Modelo por minutos": 0.17192,
+    "Modelo por minutos + contexto": 0.1714
+   }
+  },
+  "calibracion": {
+   "Modelo por minutos + contexto": {
+    "0.0-0.1": {
+     "n": 5172,
+     "estimado": 0.018,
+     "real": 0.02
+    },
+    "0.1-0.2": {
+     "n": 5249,
+     "estimado": 0.155,
+     "real": 0.186
+    },
+    "0.2-0.3": {
+     "n": 6501,
+     "estimado": 0.249,
+     "real": 0.25
+    },
+    "0.3-0.4": {
+     "n": 4930,
+     "estimado": 0.348,
+     "real": 0.355
+    },
+    "0.4-0.5": {
+     "n": 4566,
+     "estimado": 0.452,
+     "real": 0.455
+    },
+    "0.5-0.6": {
+     "n": 5719,
+     "estimado": 0.553,
+     "real": 0.543
+    },
+    "0.6-0.7": {
+     "n": 6325,
+     "estimado": 0.649,
+     "real": 0.635
+    },
+    "0.7-0.8": {
+     "n": 4094,
+     "estimado": 0.743,
+     "real": 0.723
+    },
+    "0.8-0.9": {
+     "n": 1025,
+     "estimado": 0.833,
+     "real": 0.781
+    },
+    "0.9-1.0": {
+     "n": 35,
+     "estimado": 0.916,
+     "real": 0.914
+    }
+   },
+   "Actual (frecuencia últimos 10)": {
+    "0.2-0.3": {
+     "n": 8717,
+     "estimado": 0.25,
+     "real": 0.099
+    },
+    "0.3-0.4": {
+     "n": 6249,
+     "estimado": 0.348,
+     "real": 0.241
+    },
+    "0.4-0.5": {
+     "n": 9058,
+     "estimado": 0.448,
+     "real": 0.38
+    },
+    "0.5-0.6": {
+     "n": 6360,
+     "estimado": 0.547,
+     "real": 0.494
+    },
+    "0.6-0.7": {
+     "n": 7621,
+     "estimado": 0.645,
+     "real": 0.602
+    },
+    "0.7-0.8": {
+     "n": 3836,
+     "estimado": 0.746,
+     "real": 0.688
+    },
+    "0.8-0.9": {
+     "n": 1775,
+     "estimado": 0.832,
+     "real": 0.715
+    }
+   }
+  }
+ }
+}
