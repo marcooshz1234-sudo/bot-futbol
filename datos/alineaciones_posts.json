@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-09-loca-th-1430-duelo|1635610|Home Player Shots|Noni Madueke - 2|K. Havertz",
-  "clave|2026-12-09-loca-th-1500-x50|1635650|To Win Either Half|Away|F. Esposito",
-  "clave|2026-12-09-loca-th-1500-x50|1635706|To Win Either Half|Home|S. Mijnans",
-  "clave|2026-12-09-loca-th-1530-x100|1635650|To Win Either Half|Away|F. Esposito",
-  "clave|2026-12-09-loca-th-1630-reto|1635650|Anytime Goal Scorer|Marcus Thuram|F. Esposito",
   "clave|2026-12-09-loca-th-1630-reto|1635706|Anytime Goal Scorer|Guus Til|S. Mijnans",
   "clave|2026-12-09-loca-th-1630-reto|1635706|Total - Home|Over 1.5|S. Mijnans",
   "clave|2026-12-09-loca-th-1830-reto|1635650|Anytime Goal Scorer|Marcus Thuram|F. Esposito",
@@ -436,6 +431,7 @@
   "clave|2026-12-19-ganadores-premier|1557523|Match Winner|Home|Víctor Muñoz",
   "clave|2026-12-19-ganadores-resto|1575265|Match Winner|Home|R. Königsdörffer",
   "clave|2026-12-19-loca-th-0020-x100|1557524|Total - Away|Over 0.5|O. McBurnie",
+  "clave|2026-12-19-loca-th-0100-picks|1550238|Away Player Shots|Weston McKennie - 1|Douglas Luiz",
   "clave|2026-12-19-loca-th-0100-picks|1557519|Away Player Shots|Dan Burn - 1|A. Elanga",
   "clave|2026-12-19-loca-th-0100-picks|1557522|Total - Away|Over 0.5|Oscar Bobb",
   "clave|2026-12-19-loca-th-0100-picks|1557524|Total - Away|Over 0.5|O. McBurnie",
@@ -450,6 +446,7 @@
   "clave|2026-12-19-loca-th-0600-x500|1575265|To Win Either Half|Away|M. Bülter",
   "clave|2026-12-19-loca-th-0920-escudos|1575265|Away Player Shots|Mikey Moore - 2|M. Bülter",
   "clave|2026-12-19-loca-th-0920-escudos|1575265|Away Player Shots|Said El Mala - 3|M. Bülter",
+  "clave|2026-12-19-loca-th-0940-reto|1550238|To Win Either Half|Away|Douglas Luiz",
   "clave|2026-12-19-loca-th-0940-reto|1557518|Away Player Shots|Victor Torp - 2|Y. Gboho",
   "clave|2026-12-19-loca-th-0940-reto|1557519|To Win Either Half|Away|A. Elanga",
   "clave|2026-12-19-loca-th-0940-reto|1575258|Anytime Goal Scorer|Serhou Guirassy|F. Nmecha",
@@ -458,6 +455,7 @@
   "clave|2026-12-19-loca-th-1140-escudos|1557518|Away Player Shots|Victor Torp - 2|Y. Gboho",
   "clave|2026-12-19-loca-th-1140-escudos|1557518|Total - Away|Over 0.5|Y. Gboho",
   "clave|2026-12-19-loca-th-1220-escudos|1557522|Total - Away|Over 0.5|Oscar Bobb",
+  "clave|2026-12-19-loca-th-1300-picks|1550238|Away Player Shots|Weston McKennie - 1|Douglas Luiz",
   "clave|2026-12-19-loca-th-1300-picks|1557519|Away Player Shots|Dan Burn - 1|A. Elanga",
   "clave|2026-12-19-loca-th-1300-picks|1557522|Total - Away|Over 0.5|Oscar Bobb",
   "clave|2026-12-19-loca-th-1300-picks|1557524|Total - Away|Over 0.5|O. McBurnie",
@@ -474,6 +472,7 @@
   "clave|2026-12-19-loca-th-1540-escudos|1570499|Match Winner|Away|T. Buchanan",
   "clave|2026-12-19-loca-th-1540-escudos|1570499|Total - Away|Over 1.5|Ayoze Pérez",
   "clave|2026-12-19-loca-th-1540-escudos|1570499|Total - Away|Over 1.5|T. Buchanan",
+  "clave|2026-12-19-loca-th-1620-x500|1550238|To Win Either Half|Away|Douglas Luiz",
   "clave|2026-12-19-loca-th-1620-x500|1570499|Total - Away|Over 1.5|Ayoze Pérez",
   "clave|2026-12-19-loca-th-1620-x500|1570499|Total - Away|Over 1.5|T. Buchanan",
   "clave|2026-12-19-loca-th-1620-x500|1575258|Anytime Goal Scorer|Serhou Guirassy|F. Nmecha",
@@ -482,6 +481,7 @@
   "clave|2026-12-19-loca-th-1640-x100|1550237|Match Winner|Home|A. Jashari",
   "clave|2026-12-19-loca-th-1640-x100|1550237|Match Winner|Home|O. Hutchinson",
   "clave|2026-12-19-loca-th-1700-x100|1575258|Away Player Shots|Felix Nmecha - 2|F. Nmecha",
+  "clave|2026-12-19-loca-th-1740-picks|1550238|Away Player Shots|Weston McKennie - 1|Douglas Luiz",
   "clave|2026-12-19-loca-th-1740-picks|1575258|Away Player Shots|Felix Nmecha - 2|F. Nmecha",
   "clave|2026-12-19-loca-th-noche-2100-x100|1557518|Total - Away|Over 0.5|Y. Gboho",
   "clave|2026-12-19-loca-th-noche-2100-x100|1557519|Away Player Shots|Dan Burn - 1|A. Elanga",
@@ -7114,25 +7114,162 @@
    }
   },
   "1550238": {
-   "hora": "2026-12-19T20:10:11.579919+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-19T20:20:50.874624+01:00",
+   "xi": [
+    "M. Svilar",
+    "L. Balerdi",
+    "E. Ndicka",
+    "Hermoso",
+    "E. Lulli",
+    "M. de Roon",
+    "B. Cristante",
+    "D. Rensch",
+    "P. Dybala",
+    "M. Soulé",
+    "D. Malen",
+    "G. Vicario",
+    "P. Kalulu",
+    "Bremer",
+    "J. Lucumí",
+    "Z. Çelik",
+    "W. McKennie",
+    "T. Koopmeiners",
+    "A. Cambiaso",
+    "N. González",
+    "R. Kolo Muani",
+    "N. Woltemade"
+   ],
+   "banquillo": [
+    "S. Castro",
+    "G. De Marzi",
+    "D. Ghilardi",
+    "M. Koné",
+    "K. Koulierakis",
+    "Rodrigo Mora",
+    "N. Pisilli",
+    "D. Vásquez",
+    "Francisco Conceição",
+    "E. Zhegrova",
+    "P. Sarr",
+    "D. Rugani",
+    "C. Pinsoglio",
+    "Neto",
+    "L. Kelly",
+    "F. Gatti",
+    "J. Ekhator",
+    "Douglas Luiz",
+    "J. Boga",
+    "Kerim-Sam Alajbegović"
+   ],
+   "equipos": {
+    "497": [
+     {
+      "n": "M. Svilar",
+      "pos": "G"
+     },
+     {
+      "n": "L. Balerdi",
+      "pos": "D"
+     },
+     {
+      "n": "E. Ndicka",
+      "pos": "D"
+     },
+     {
+      "n": "Hermoso",
+      "pos": "D"
+     },
+     {
+      "n": "E. Lulli",
+      "pos": "M"
+     },
+     {
+      "n": "M. de Roon",
+      "pos": "M"
+     },
+     {
+      "n": "B. Cristante",
+      "pos": "M"
+     },
+     {
+      "n": "D. Rensch",
+      "pos": "M"
+     },
+     {
+      "n": "P. Dybala",
+      "pos": "M"
+     },
+     {
+      "n": "M. Soulé",
+      "pos": "M"
+     },
+     {
+      "n": "D. Malen",
+      "pos": "F"
+     }
+    ],
+    "496": [
+     {
+      "n": "G. Vicario",
+      "pos": "G"
+     },
+     {
+      "n": "P. Kalulu",
+      "pos": "D"
+     },
+     {
+      "n": "Bremer",
+      "pos": "D"
+     },
+     {
+      "n": "J. Lucumí",
+      "pos": "D"
+     },
+     {
+      "n": "Z. Çelik",
+      "pos": "M"
+     },
+     {
+      "n": "W. McKennie",
+      "pos": "M"
+     },
+     {
+      "n": "T. Koopmeiners",
+      "pos": "M"
+     },
+     {
+      "n": "A. Cambiaso",
+      "pos": "M"
+     },
+     {
+      "n": "N. González",
+      "pos": "M"
+     },
+     {
+      "n": "R. Kolo Muani",
+      "pos": "M"
+     },
+     {
+      "n": "N. Woltemade",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570495": {
-   "hora": "2026-12-19T20:10:11.579919+01:00",
+   "hora": "2026-12-19T20:20:50.874624+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552269": {
-   "hora": "2026-12-19T20:10:11.579919+01:00",
+   "hora": "2026-12-19T20:20:50.874624+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570070": {
-   "hora": "2026-12-19T20:10:11.579919+01:00",
+   "hora": "2026-12-19T20:20:50.874624+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
