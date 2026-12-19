@@ -11877,43 +11877,96 @@
   }
  },
  {
-  "tipster": "INSIDER",
-  "fuente": "-1001299202120/45447",
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37296",
   "dia": "2026-12-19",
+  "hora": "16:15",
   "local": "Valencia",
   "visitante": "Espanyol",
-  "partido_id": 1570502,
-  "texto": "Valencia o empate",
-  "mercado": "Double Chance",
-  "opcion": "Home/Draw",
-  "cuota": 1.35,
+  "texto": "Valencia, apuesta sin empate",
+  "mercado": "Draw No Bet",
+  "opcion": "Home",
+  "cuota": 1.52,
   "stake": null,
-  "argumento": [],
-  "auto": true,
-  "analisis": {
-   "liga": "La Liga",
-   "cuota_bet365": 1.28,
-   "prob_cuota": 0.741
-  }
+  "argumento": [
+   "El Valencia llega en buena racha: cuatro jornadas seguidas sin caer",
+   "El Espanyol encadena empates y le cuesta ganar, con bajas en defensa",
+   "Sin empate: si acaban igualados se recupera lo jugado"
+  ],
+  "argumento_propio": true
  },
  {
-  "tipster": "INSIDER",
-  "fuente": "-1001299202120/45447",
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37298",
   "dia": "2026-12-19",
-  "local": "Almeria",
-  "visitante": "Valladolid",
-  "partido_id": 1570070,
-  "texto": "Almeria o empate",
-  "mercado": "Double Chance",
-  "opcion": "Home/Draw",
-  "cuota": 1.2,
+  "hora": "18:30",
+  "local": "Osasuna",
+  "visitante": "Villarreal",
+  "texto": "Villarreal, apuesta sin empate",
+  "mercado": "Draw No Bet",
+  "opcion": "Away",
+  "cuota": 1.52,
   "stake": null,
-  "argumento": [],
-  "auto": true,
-  "analisis": {
-   "liga": "Segunda División",
-   "cuota_bet365": 1.22,
-   "prob_cuota": 0.833
-  }
+  "argumento": [
+   "El Villarreal suma tres triunfos ligueros seguidos y pelea por Europa",
+   "Osasuna llega tocado tras una goleada encajada y la eliminación copera",
+   "Históricamente al Villarreal se le da bien este cruce"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48322",
+  "dia": "2026-12-19",
+  "hora": "21:00",
+  "local": "Barcelona",
+  "visitante": "Real Sociedad",
+  "texto": "Real Sociedad más de 7,5 remates",
+  "mercado": "Remates equipo",
+  "opcion": "Real Sociedad Over 7.5",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [
+   "El Barça defiende muy adelantado y deja espacios para que el rival dispare",
+   "La Real tiene jugadores que prueban mucho desde fuera del área"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11720",
+  "dia": "2026-12-19",
+  "hora": "15:30",
+  "local": "Bayer Leverkusen",
+  "visitante": "Eintracht Frankfurt",
+  "texto": "Crear apuesta: ambos marcan + Patrik Schick 2+ remates a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Ambos marcan + Schick 2+ remates a puerta",
+  "cuota": 2.3,
+  "stake": null,
+  "argumento": [
+   "Dos equipos con mucho gol que suelen dejar marcar al rival",
+   "Schick es la referencia del Leverkusen y concentra los disparos en el área"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5495",
+  "dia": "2026-12-19",
+  "hora": "21:00",
+  "local": "Barcelona",
+  "visitante": "Real Sociedad",
+  "texto": "Crear apuesta: Barça marca en ambas mitades + ambos marcan + más tarjetas Real Sociedad + Fermín y Oyarzabal 1+ remate a puerta + Sucic y Kubo 1+ remate",
+  "mercado": "Crear apuesta",
+  "opcion": "Barça gol en ambas mitades + ambos marcan + más tarjetas Real Sociedad + Fermín 1+ RP + Oyarzabal 1+ RP + Sucic 1+ remate + Kubo 1+ remate",
+  "cuota": 10.5,
+  "stake": null,
+  "argumento": [
+   "El Barça está marcando con mucha facilidad y en las dos partes",
+   "Ninguna de las dos defensas da garantías, así que el gol de ambos es probable",
+   "La Real suele ver más amarillas que el Barça en este duelo y sus atacantes rematan casi siempre"
+  ],
+  "argumento_propio": true
  }
 ]

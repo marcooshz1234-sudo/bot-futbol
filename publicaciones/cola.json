@@ -12060,28 +12060,48 @@
     }
   },
   {
-    "id": "2026-12-19-combi-tip-1",
-    "fecha": "2026-12-19T13:43",
-    "texto": "Combinada para hoy, con cabeza ⚽\n\n🍀 Valencia o empate @1,28\n🍀 Almeria o empate @1,20\n\n📈 Cuota @1,54",
+    "id": "2026-12-19-pick-tip-2",
+    "fecha": "2026-12-19T13:45",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n📋 Números en la mano antes de meterla\n\n🍀 Valencia, apuesta sin empate @1,52\n\n⚽ Valencia – Espanyol · hoy 16:15\n\n👨‍💻 El Valencia llega en buena racha: cuatro jornadas seguidas sin caer\n👨‍💻 El Espanyol encadena empates y le cuesta ganar, con bajas en defensa\n👨‍💻 Sin empate: si acaban igualados se recupera lo jugado",
     "foto": null,
     "origen": "tipster",
     "directo": true,
     "forzar": true,
-    "tipster_bueno": true,
-    "sel": [
-      "1570502|Double Chance|Home/Draw",
-      "1570070|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.28,
-      1.2
-    ],
-    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "redes": {
-      "instagram_reel": null,
-      "threads": "18093580847702007",
-      "instagram": "18346953601277514",
-      "threads_enlace": "18357205516282024"
-    }
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-19-pick-tip-3",
+    "fecha": "2026-12-19T13:45",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Villarreal, apuesta sin empate @1,52\n\n⚽ Osasuna – Villarreal · hoy 18:30\n\n👨‍💻 El Villarreal suma tres triunfos ligueros seguidos y pelea por Europa\n👨‍💻 Osasuna llega tocado tras una goleada encajada y la eliminación copera\n👨‍💻 Históricamente al Villarreal se le da bien este cruce",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-19-pick-tip-4",
+    "fecha": "2026-12-19T13:45",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🍀 Real Sociedad más de 7,5 remates @1,66\n\n⚽ Barcelona – Real Sociedad · hoy 21:00\n\n👨‍💻 El Barça defiende muy adelantado y deja espacios para que el rival dispare\n👨‍💻 La Real tiene jugadores que prueban mucho desde fuera del área",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
