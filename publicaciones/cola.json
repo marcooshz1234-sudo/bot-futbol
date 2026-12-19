@@ -11822,7 +11822,9 @@
     "prob_estimada": 0.65,
     "ok_marcos": true,
     "cuota_bet365": 1.85,
-    "requiere_ok": true
+    "requiere_ok": true,
+    "enviado": "2026-12-19T13:14",
+    "mensaje_id": 931
   },
   {
     "origen": "claude",
