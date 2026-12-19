@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:38",
+ "actualizado": "2026-12-19 14:49",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -40,8 +40,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 578,
-   "hoy": 2,
+   "seguidores": 577,
+   "hoy": 1,
    "serie": [
     570,
     572,
@@ -49,17 +49,17 @@
     577,
     576,
     576,
-    578
+    577
    ]
   }
  },
- "total": 5216,
- "total_hoy": 10,
+ "total": 5215,
+ "total_hoy": 9,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:40",
+  "hora": "14:55",
   "dia": "2026-12-19",
-  "titulo": "Combi por 54,37"
+  "titulo": "Os dejo la combi del fc augsburg – sc "
  },
  "ayer": {
   "aciertos": 0,
@@ -414,7 +414,7 @@
   "2026-12-19": {
    "instagram": 66,
    "threads": 4572,
-   "telegram": 578
+   "telegram": 577
   }
  },
  "tipos_instagram": {
