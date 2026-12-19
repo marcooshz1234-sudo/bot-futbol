@@ -39647,11 +39647,11 @@
       "1570495|Both Teams Score|Yes"
     ],
     "cuotas": [
-      2.55,
+      2.62,
       1.67,
       1.83,
       1.91,
-      1.8,
+      2.0,
       1.83,
       1.57
     ],
@@ -39664,7 +39664,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T15:13"
   },
   {
     "id": "2026-12-19-loca-th-1700-x100",
