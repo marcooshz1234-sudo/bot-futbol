@@ -313,7 +313,14 @@
   "bucle-avisos-2026121904": "2026-12-19T04:04",
   "bucle-combis_semana-2026121904": "2026-12-19T04:04",
   "bucle-avisos-2026121905": "2026-12-19T05:05",
-  "bucle-combis_semana-2026121905": "2026-12-19T05:05"
+  "bucle-combis_semana-2026121905": "2026-12-19T05:05",
+  "prensa-1557523-0f90acfd": "2026-12-19T05:50",
+  "prensa-1550238-68900e9c": "2026-12-19T05:50",
+  "prensa-1552267-23bb335b": "2026-12-19T05:50",
+  "prensa-1552269-8b07ce60": "2026-12-19T05:50",
+  "prensa-1550237-a6be41d5": "2026-12-19T05:50",
+  "prensa-1550240-dcfadf79": "2026-12-19T05:50",
+  "prensa-1575262-eaa236e8": "2026-12-19T05:50"
  },
  "abiertos": [
   {
@@ -321,64 +328,48 @@
    "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 1.5): Pick que nos gusta mucho para hoy 👀"
   },
   {
-   "clave": "repe-2026-12-19-1570502|To Win Either Half|Home",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1440-x100)"
+   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
   },
   {
    "clave": "repe-2026-12-19-1550238|Both Teams Score|Yes",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-0700-lista-ambos)"
   },
   {
-   "clave": "repe-2026-12-19-1557522|Player Fouls Committed|Jayden Bogle - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1220-escudos)"
-  },
-  {
    "clave": "repe-2026-12-19-1557519|Away Player Shots|Dan Burn - 1",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0100-picks, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1570502|To Win Either Half|Home",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1440-x100)"
   },
   {
    "clave": "repe-2026-12-19-1570495|Results/Both Teams Score|Home/Yes",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1620-x500)"
   },
   {
-   "clave": "repe-2026-12-19-1570501|Home Player Shots|Felix Correia - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
-  },
-  {
    "clave": "repe-2026-12-19-1570501|Away Player Shots|Sergio Canales - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1575265|Away Player Shots|Said El Mala - 3",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0100-picks, loca-th-0400-hora)"
-  },
-  {
-   "clave": "repe-2026-12-19-1575261|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (combi-partido-1575261, loca-th-0100-picks, loca-th-1300-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1557518|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
+   "clave": "repe-2026-12-19-1570501|Home Player Shots|Felix Correia - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1000-escudos)"
   },
   {
    "clave": "repe-2026-12-19-1557524|Total - Away|Over 0.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-picks, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1557522|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
+   "clave": "repe-2026-12-19-1557518|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
   },
   {
    "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1300-picks)"
   },
   {
-   "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100)"
+   "clave": "repe-2026-12-19-1575261|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, combi-partido-1575261)"
   },
   {
    "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
@@ -389,12 +380,24 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1120-escudos)"
   },
   {
-   "clave": "repe-2026-12-19-1550238|Double Chance|Draw/Away",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1600-tapados)"
+   "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1557522|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
   },
   {
    "clave": "repe-2026-12-19-1575258|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-1600-tapados, loca-th-1640-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1550238|Double Chance|Draw/Away",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1600-tapados)"
   },
   {
    "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
@@ -413,32 +416,52 @@
    "t": "⭐ RB Leipzig–Borussia Dortmund: «El RB Leipzig descarta la venta de Antonio Nusa en enero» (السعودية نيوز). «🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽» (12:00) va a favor de ese equipo: te propongo quitarlo"
   },
   {
-   "clave": "prensa-1570501-344695d2",
-   "t": "📰 Sevilla–Racing Santander: «Peque, otra víctima de las lesiones de larga duración en el Sevilla FC» (101TV) · tenemos 4 post(s) de este partido: ganadores-laliga, loca-th-0700-lista-ambos, loca-th-1000-escudos, loca-th-1300-picks"
+   "clave": "prensa-1557523-0f90acfd",
+   "t": "📰 Liverpool–Tottenham: «Mourinho duda de la continuidad de Eriksen en el Tottenham» (TUDN) · tenemos 7 post(s) de este partido: loca-th-0600-x500, loca-th-0800-empates, ganadores-premier, loca-th-1300-picks, loca-th-1440-x100, loca-th-1600-tapados, loca-th-1640-x100"
   },
   {
-   "clave": "prensa-1557519-5f947a5a",
-   "t": "📰 Brentford–Newcastle: «Brentford-Newcastle: el Brentford llega con cuatro bajas por lesión» (Tu Futbolero) · tenemos 5 post(s) de este partido: ganadores-premier, loca-th-0800-empates, loca-th-0940-reto, loca-th-1240-tiros, loca-th-1300-picks"
-  },
-  {
-   "clave": "prensa-1557518-3cad01fc",
-   "t": "📰 Bournemouth–Coventry: «Rose informó sobre el estado de las lesiones antes del partido contra Coventry» (Premier League) · tenemos 6 post(s) de este partido: ganadores-premier, combi-500, loca-th-0700-lista-ambos, loca-th-0940-reto, loca-th-1140-escudos, loca-th-1520-hora"
+   "clave": "prensa-1550238-68900e9c",
+   "t": "📰 AS Roma–Juventus: «AS Roma-Juventus, sábado: la Roma llega con cinco bajas» (Tu Futbolero) · tenemos 8 post(s) de este partido: loca-th-0600-x500, loca-th-0700-lista-ambos, loca-th-0940-reto, ganadores-resto, loca-th-1300-picks, loca-th-1600-tapados, loca-th-1620-x500, loca-th-1640-x100"
   },
   {
    "clave": "prensa-1557524-d1d7d3da",
-   "t": "📰 Manchester City–Hull City: «Manchester City-Hull City, sábado: el Hull llega con siete bajas» (Tu Futbolero) · tenemos 5 post(s) de este partido: ganadores-premier, loca-th-0700-lista-ambos, loca-th-1300-picks, loca-th-1440-x100, loca-th-1520-hora"
-  },
-  {
-   "clave": "prensa-1563335-JÁlvarez",
-   "t": "📰 Birmingham–West Ham: «Edson Álvarez entraría en planes del América para cubrir dos bajas en la defensa de Almada» (El Futbolero México) · tenemos 1 post(s) de este partido: combi-500"
+   "t": "📰 Manchester City–Hull City: «Manchester City-Hull City, sábado: el Hull llega con siete bajas» (Tu Futbolero) · tenemos 6 post(s) de este partido: loca-th-0700-lista-ambos, ganadores-premier, loca-th-1300-picks, combi-tres, loca-th-1440-x100, loca-th-1520-hora"
   },
   {
    "clave": "prensa-1563336-10846654",
    "t": "📰 Bristol City–Cardiff: «Bristol City-Cardiff, sábado: el Cardiff llega con una baja» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
+   "clave": "prensa-1563343-ebd28069",
+   "t": "📰 Swansea–Preston: «Swansea-Preston el sábado: el Preston llega con dos bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1563335-JÁlvarez",
+   "t": "📰 Birmingham–West Ham: «Edson Álvarez entraría en planes del América para cubrir dos bajas en la defensa de Almada» (El Futbolero México) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
    "clave": "prensa-1570077-571f1800",
    "t": "📰 Real Sociedad II–Cordoba: «Un Noia en horas bajas, la oportunidad para el Córdoba Patrimonio (on line)» (Cordobadeporte) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1552267-23bb335b",
+   "t": "📰 Fortuna Sittard–Sparta Rotterdam: «Fortuna Sittard-Sparta: el Fortuna llega con cuatro bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1552269-8b07ce60",
+   "t": "📰 Utrecht–Heerenveen: «Utrecht-Heerenveen, sábado: el Utrecht llega con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1550237-a6be41d5",
+   "t": "📰 AC Milan–Como: «Racing de Nueva Italia ya tiene 15 bajas: una de sus figuras fue presentada como refuerzo en el fútbol extranj» (Canal Showsport) · tenemos 3 post(s) de este partido: loca-th-1300-picks, loca-th-1640-x100, estrella-1550237"
+  },
+  {
+   "clave": "prensa-1550240-dcfadf79",
+   "t": "📰 Fiorentina–Bologna: «Dovbyk, de baja con el Bologna: sobrecarga en el isquiotibial» (Tu Futbolero) · tenemos 2 post(s) de este partido: pick-seguro, ganadores-resto"
+  },
+  {
+   "clave": "prensa-1575262-eaa236e8",
+   "t": "📰 Union Berlin–1899 Hoffenheim: «Conté y Machida, en duda para el Hoffenheim ante el Union Berlin» (Tu Futbolero) · tenemos 2 post(s) de este partido: ganadores-resto, pick-seguro-4"
   },
   {
    "clave": "bucle-avisos-2026121905",
@@ -453,8 +476,43 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-19T05:39",
+ "revisado": "2026-12-19T05:50",
  "historial": [
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 Liverpool–Tottenham: «Mourinho duda de la continuidad de Eriksen en el Tottenham» (TUDN) · tenemos 7 post(s) de este partido: loca-th-0600-x500, loca-th-0800-empates, ganadores-premier, loca-th-1300-picks, loca-th-1440-x100, loca-th-1600-tapados, loca-th-1640-x100",
+   "k": "prensa-1557523-0f90acfd"
+  },
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 AS Roma–Juventus: «AS Roma-Juventus, sábado: la Roma llega con cinco bajas» (Tu Futbolero) · tenemos 8 post(s) de este partido: loca-th-0600-x500, loca-th-0700-lista-ambos, loca-th-0940-reto, ganadores-resto, loca-th-1300-picks, loca-th-1600-tapados, loca-th-1620-x500, loca-th-1640-x100",
+   "k": "prensa-1550238-68900e9c"
+  },
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 Fortuna Sittard–Sparta Rotterdam: «Fortuna Sittard-Sparta: el Fortuna llega con cuatro bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1552267-23bb335b"
+  },
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 Utrecht–Heerenveen: «Utrecht-Heerenveen, sábado: el Utrecht llega con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1552269-8b07ce60"
+  },
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 AC Milan–Como: «Racing de Nueva Italia ya tiene 15 bajas: una de sus figuras fue presentada como refuerzo en el fútbol extranj» (Canal Showsport) · tenemos 3 post(s) de este partido: loca-th-1300-picks, loca-th-1640-x100, estrella-1550237",
+   "k": "prensa-1550237-a6be41d5"
+  },
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 Fiorentina–Bologna: «Dovbyk, de baja con el Bologna: sobrecarga en el isquiotibial» (Tu Futbolero) · tenemos 2 post(s) de este partido: pick-seguro, ganadores-resto",
+   "k": "prensa-1550240-dcfadf79"
+  },
+  {
+   "hora": "2026-12-19T05:50",
+   "t": "📰 Union Berlin–1899 Hoffenheim: «Conté y Machida, en duda para el Hoffenheim ante el Union Berlin» (Tu Futbolero) · tenemos 2 post(s) de este partido: ganadores-resto, pick-seguro-4",
+   "k": "prensa-1575262-eaa236e8"
+  },
   {
    "hora": "2026-12-19T05:05",
    "t": "🔧 El paso «avisos» del bot ha fallado 10 veces en la última hora",
@@ -719,41 +777,6 @@
    "hora": "2026-12-18T19:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026121819"
-  },
-  {
-   "hora": "2026-12-18T19:07",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026121819"
-  },
-  {
-   "hora": "2026-12-18T18:57",
-   "t": "⏰ No ha salido en threads (18:30): 💰🚀 COMBI x187 💰🚀",
-   "k": "redes-2026-12-18-loca-th-1830-x500-threads"
-  },
-  {
-   "hora": "2026-12-18T18:02",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121818"
-  },
-  {
-   "hora": "2026-12-18T18:02",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026121818"
-  },
-  {
-   "hora": "2026-12-18T17:31",
-   "t": "⏰ No ha salido en threads (17:00): 💶 RETO: DE 1€ A 451€ 💶",
-   "k": "redes-2026-12-18-loca-th-1700-reto-threads"
-  },
-  {
-   "hora": "2026-12-18T17:31",
-   "t": "📰 Real Sociedad II–Cordoba: «Un Noia en horas bajas, la oportunidad para el Córdoba Patrimonio (on line)» (Cordobadeporte) · tenemos 1 post(s) de este partido: combi-500",
-   "k": "prensa-1570077-571f1800"
-  },
-  {
-   "hora": "2026-12-18T17:09",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121817"
   }
  ]
 }
