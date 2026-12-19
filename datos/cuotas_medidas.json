@@ -11959,5 +11959,47 @@
   "multiplicando": 8.213,
   "aj": 0.4364003440607273,
   "parejas": []
+ },
+ {
+  "id": "2026-12-20-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-19T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557525|Player Fouls Committed|Liam Delap - 2",
+   "1557525|Away Player Shots|Thierno Barry - 2",
+   "1557525|Total - Away|Over 0.5",
+   "1557525|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.44,
+   1.4,
+   1.44,
+   2.2
+  ],
+  "real": 5.42,
+  "multiplicando": 6.387,
+  "aj": 0.6669779474636871,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
  }
 ]
