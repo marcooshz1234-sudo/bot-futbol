@@ -31482,9 +31482,77 @@
     "tipo": "Missing Fixture",
     "motivo": "Broken Collarbone"
    }
+  ],
+  "1552266": [
+   {
+    "equipo": 197,
+    "jugador": "Mauro Junior",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "S. Mijnans",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "A. Nagalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Health Problems"
+   },
+   {
+    "equipo": 197,
+    "jugador": "S. Ouaissa",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "A. Plea",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 197,
+    "jugador": "J. Schouten",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 197,
+    "jugador": "I. Perisic",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 193,
+    "jugador": "N. Fichtinger",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 193,
+    "jugador": "F. Krastev",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 193,
+    "jugador": "G. Rahajaan",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 193,
+    "jugador": "R. Thomas",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
   ]
  },
- "ultima": "2026-12-19T13:32:48.950556+01:00",
+ "ultima": "2026-12-19T14:06:06.040258+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
