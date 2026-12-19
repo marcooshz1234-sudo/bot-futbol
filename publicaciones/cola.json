@@ -12435,6 +12435,13 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-19-combi-partido-1575261",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18141756004658671"
+    }
   }
 ]
