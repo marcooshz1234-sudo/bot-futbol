@@ -31291,9 +31291,153 @@
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
    }
-  ]
+  ],
+  "1570493": [
+   {
+    "equipo": 542,
+    "jugador": "F. Garces",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 542,
+    "jugador": "A. Guevara",
+    "tipo": "Missing Fixture",
+    "motivo": "Face Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "H. Novoa",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "M. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 542,
+    "jugador": "A. Sivera",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 542,
+    "jugador": "L. Boye",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 797,
+    "jugador": "A. Boayar",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 797,
+    "jugador": "F. Buonanotte",
+    "tipo": "Missing Fixture",
+    "motivo": "Suspended"
+   },
+   {
+    "equipo": 797,
+    "jugador": "T. Lemar",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 797,
+    "jugador": "F. Redondo Solari",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 797,
+    "jugador": "Y. Santiago",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
+  ],
+  "1570498": [
+   {
+    "equipo": 546,
+    "jugador": "D. Carvajal",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "D. Dakonam",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "Davinchi",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 546,
+    "jugador": "Juanmi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "O. Mangala",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "R. Terrats",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "C. Uche",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 539,
+    "jugador": "D. Requena",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 539,
+    "jugador": "O. Rey",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 539,
+    "jugador": "M. Sanchez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 539,
+    "jugador": "J. Toljan",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 539,
+    "jugador": "I. Romero",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ],
+  "1570076": [],
+  "1570071": []
  },
- "ultima": "2026-12-19T12:23:31.427380+01:00",
+ "ultima": "2026-12-19T12:57:37.912811+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
