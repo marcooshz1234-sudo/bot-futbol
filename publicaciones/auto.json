@@ -38751,7 +38751,7 @@
       "1557523|Match Winner|Draw"
     ],
     "cuotas": [
-      3.9,
+      3.75,
       3.7,
       3.8
     ],
@@ -38764,7 +38764,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T06:31"
   },
   {
     "id": "2026-12-19-ganadores-laliga",
