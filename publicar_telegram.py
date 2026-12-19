@@ -116,6 +116,16 @@ def pausa_contenido(p, control):
         and not (control.get("aprobados") or {}).get(p.get("id"))   # lo que Marcos aprueba (chat o ✅) sí sale (17/12)
 
 
+def ok_marcos_desde(p, ahora):
+    """19/12 (Marcos: «arréglalo para que salga todo automático hoy»): un post con requiere_ok y "ok_marcos": true
+    ya está aprobado; antes solo valía control.aprobados y la escalera se quedó esperando. Sale a su hora; si esa hora
+    ya pasó, cuenta desde ahora (no caduca por el retraso del OK)."""
+    if not p.get("ok_marcos"):
+        return None
+    f = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)
+    return (f if f > ahora else ahora).strftime("%Y-%m-%dT%H:%M")
+
+
 def ok_automatico(p, ahora):
     """16/12 (orden de Marcos, punto 1: «Si a las 10:30 no he contestado, sale la tuya»): un post con requiere_ok y
     «ok_auto»: "HH:MM" (la escalera que propone Claude) sale solo a esa hora de su día si Marcos no ha dicho nada.
@@ -491,7 +501,7 @@ def main(objetivo=None):
         if rel and not p.get("requiere_ok"):   # 22/11: relanzar un post que caducó por retraso (el cron se saltó 3 h)
             cuando = max(cuando, datetime.fromisoformat(rel).replace(tzinfo=MADRID))
         if p.get("requiere_ok"):   # 09/11 (Marcos): los verdes solo salen cuando él le da a «✅ Publicar»
-            ok = (control.get("aprobados") or {}).get(p["id"]) or ok_automatico(p, ahora)
+            ok = (control.get("aprobados") or {}).get(p["id"]) or ok_marcos_desde(p, ahora) or ok_automatico(p, ahora)
             if not ok:
                 continue
             cuando = datetime.fromisoformat(ok).replace(tzinfo=MADRID)
