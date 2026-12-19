@@ -12612,7 +12612,14 @@
       "telegram"
     ],
     "enviado": "2026-12-19T23:18",
-    "mensaje_id": 943
+    "mensaje_id": 943,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-19-balance-auto",
@@ -12626,6 +12633,15 @@
     "solo_en": [
       "telegram",
       "threads"
-    ]
+    ],
+    "enviado": "2026-12-19T23:19",
+    "mensaje_id": 944,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18098644316695458"
+    }
   }
 ]
