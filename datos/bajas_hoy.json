@@ -30011,6 +30011,18 @@
     "motivo": "Yellow Cards"
    },
    {
+    "equipo": 205,
+    "jugador": "J. Hubner",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "L. Zeefuik",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
     "equipo": 426,
     "jugador": "M. Brouwer",
     "tipo": "Missing Fixture",
@@ -30113,12 +30125,6 @@
    },
    {
     "equipo": 165,
-    "jugador": "E. dos Santos",
-    "tipo": "Questionable",
-    "motivo": "Illness"
-   },
-   {
-    "equipo": 165,
     "jugador": "D. Svensson",
     "tipo": "Questionable",
     "motivo": "Hip Injury"
@@ -30208,15 +30214,15 @@
   "1552269": [
    {
     "equipo": 207,
-    "jugador": "V. Jensen",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 207,
     "jugador": "M. Jonathans",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 207,
+    "jugador": "P. Kloosterboer",
+    "tipo": "Missing Fixture",
+    "motivo": "Knock"
    },
    {
     "equipo": 207,
@@ -30225,16 +30231,16 @@
     "motivo": "Knee Injury"
    },
    {
-    "equipo": 210,
-    "jugador": "R. Meerveld",
+    "equipo": 207,
+    "jugador": "V. Jensen",
     "tipo": "Questionable",
     "motivo": "Knee Injury"
    },
    {
     "equipo": 210,
-    "jugador": "M. Willemsen",
-    "tipo": "Questionable",
-    "motivo": "Illness"
+    "jugador": "R. Meerveld",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
    }
   ],
   "1570070": [],
@@ -30262,12 +30268,6 @@
     "jugador": "Wesley Franca",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
-   },
-   {
-    "equipo": 497,
-    "jugador": "M. Hermoso",
-    "tipo": "Questionable",
-    "motivo": "Leg Injury"
    },
    {
     "equipo": 496,
@@ -30302,7 +30302,7 @@
    {
     "equipo": 496,
     "jugador": "K. Yildiz",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Illness"
    }
   ],
@@ -30663,6 +30663,12 @@
    },
    {
     "equipo": 535,
+    "jugador": "D. Lorenzo",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 535,
     "jugador": "A. Ochoa",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -30672,6 +30678,12 @@
     "jugador": "C. Puga",
     "tipo": "Missing Fixture",
     "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 535,
+    "jugador": "J. Salinas",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Nose"
    },
    {
     "equipo": 535,
@@ -31426,12 +31438,6 @@
     "jugador": "J. Toljan",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 539,
-    "jugador": "I. Romero",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1570076": [],
@@ -31451,12 +31457,6 @@
     "jugador": "B. Lasme",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 174,
-    "jugador": "R. Schallenberg",
-    "tipo": "Missing Fixture",
-    "motivo": "Leg Injury"
    },
    {
     "equipo": 174,
@@ -31673,7 +31673,7 @@
   "1653669": [],
   "1575579": []
  },
- "ultima": "2026-12-19T16:50:19.123668+01:00",
+ "ultima": "2026-12-19T17:22:55.406452+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
