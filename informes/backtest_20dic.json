@@ -1,0 +1,2431 @@
+{
+ "partidos_historial": 3479,
+ "desde_eval": "2026-08-15",
+ "estimados_finales": {
+  "rho": 0.02,
+  "r": {
+   "corners": 9.029225166523352,
+   "tiros": 16.09794859821289,
+   "a_puerta": 17.058801921584955,
+   "faltas": 101.9120429804904
+  }
+ },
+ "familias": {
+  "goles": {
+   "n_filas": 10024,
+   "n_partidos": 1253,
+   "tasa_real": 0.581,
+   "modelos": {
+    "Actual (frecuencia, peor lado)": {
+     "brier": 0.23062,
+     "logloss": 0.65501,
+     "ece": 0.0657,
+     "media_estimada": 0.52
+    },
+    "Frecuencia Bayes": {
+     "brier": 0.21848,
+     "logloss": 0.62734,
+     "ece": 0.0146,
+     "media_estimada": 0.581
+    },
+    "Frecuencia casa/fuera": {
+     "brier": 0.21878,
+     "logloss": 0.62819,
+     "ece": 0.015,
+     "media_estimada": 0.579
+    },
+    "Base de la liga": {
+     "brier": 0.21925,
+     "logloss": 0.62895,
+     "ece": 0.0187,
+     "media_estimada": 0.569
+    },
+    "Poisson goles": {
+     "brier": 0.2162,
+     "logloss": 0.62196,
+     "ece": 0.0285,
+     "media_estimada": 0.579
+    },
+    "Poisson goles casa/fuera": {
+     "brier": 0.21966,
+     "logloss": 0.63109,
+     "ece": 0.0349,
+     "media_estimada": 0.577
+    },
+    "Poisson xG": {
+     "brier": 0.21269,
+     "logloss": 0.61395,
+     "ece": 0.016,
+     "media_estimada": 0.595
+    },
+    "Poisson goles+xG": {
+     "brier": 0.21232,
+     "logloss": 0.61268,
+     "ece": 0.0154,
+     "media_estimada": 0.59
+    },
+    "Dixon-Coles goles+xG": {
+     "brier": 0.21229,
+     "logloss": 0.61261,
+     "ece": 0.0138,
+     "media_estimada": 0.589
+    }
+   },
+   "orden": [
+    "Dixon-Coles goles+xG",
+    "Poisson goles+xG",
+    "Poisson xG",
+    "Poisson goles",
+    "Frecuencia Bayes",
+    "Frecuencia casa/fuera",
+    "Base de la liga",
+    "Poisson goles casa/fuera",
+    "Actual (frecuencia, peor lado)"
+   ],
+   "mejor_vs_actual": [
+    -0.01832,
+    -0.02181,
+    -0.01485
+   ],
+   "mejor_vs_segundo": [
+    -2e-05,
+    -7e-05,
+    3e-05
+   ],
+   "mejor_vs_base": [
+    -0.00695,
+    -0.00987,
+    -0.00408
+   ],
+   "bloques": {
+    "bloque1": {
+     "desde": "2026-08-23",
+     "hasta": "2026-10-23",
+     "n_partidos": 349,
+     "Dixon-Coles goles+xG": 0.21556,
+     "Poisson goles+xG": 0.2155,
+     "Actual (frecuencia, peor lado)": 0.23869,
+     "Base de la liga": 0.21891
+    },
+    "bloque2": {
+     "desde": "2026-10-24",
+     "hasta": "2026-11-23",
+     "n_partidos": 423,
+     "Dixon-Coles goles+xG": 0.21016,
+     "Poisson goles+xG": 0.21026,
+     "Actual (frecuencia, peor lado)": 0.22648,
+     "Base de la liga": 0.21932
+    },
+    "bloque3": {
+     "desde": "2026-11-24",
+     "hasta": "2026-12-19",
+     "n_partidos": 481,
+     "Dixon-Coles goles+xG": 0.2118,
+     "Poisson goles+xG": 0.21182,
+     "Actual (frecuencia, peor lado)": 0.22839,
+     "Base de la liga": 0.21942
+    }
+   },
+   "grupos": {
+    "big5": {
+     "n_partidos": 476,
+     "mejor": "Poisson xG",
+     "brier": {
+      "Poisson xG": 0.20913,
+      "Actual (frecuencia, peor lado)": 0.2278,
+      "Base de la liga": 0.2183
+     },
+     "dif_mejor_vs_actual": [
+      -0.01867,
+      -0.0259,
+      -0.01083
+     ]
+    },
+    "europa": {
+     "n_partidos": 129,
+     "mejor": "Poisson xG",
+     "brier": {
+      "Poisson xG": 0.21164,
+      "Actual (frecuencia, peor lado)": 0.23394,
+      "Base de la liga": 0.21663
+     },
+     "dif_mejor_vs_actual": [
+      -0.02229,
+      -0.03748,
+      -0.00705
+     ]
+    },
+    "resto": {
+     "n_partidos": 648,
+     "mejor": "Dixon-Coles goles+xG",
+     "brier": {
+      "Dixon-Coles goles+xG": 0.2142,
+      "Actual (frecuencia, peor lado)": 0.23202,
+      "Base de la liga": 0.22047
+     },
+     "dif_mejor_vs_actual": [
+      -0.01782,
+      -0.02269,
+      -0.01305
+     ]
+    }
+   },
+   "mercados": {
+    "btts": {
+     "n": 1253,
+     "tasa_real": 0.563,
+     "mejor": "Dixon-Coles goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.2637,
+      "Frecuencia Bayes": 0.25377,
+      "Frecuencia casa/fuera": 0.25592,
+      "Base de la liga": 0.24767,
+      "Poisson goles": 0.24976,
+      "Poisson goles casa/fuera": 0.25264,
+      "Poisson xG": 0.24663,
+      "Poisson goles+xG": 0.24636,
+      "Dixon-Coles goles+xG": 0.24617
+     },
+     "dif_mejor_vs_actual": [
+      -0.01753,
+      -0.02424,
+      -0.00965
+     ]
+    },
+    "loc>0.5": {
+     "n": 1253,
+     "tasa_real": 0.796,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.18752,
+      "Frecuencia Bayes": 0.16378,
+      "Frecuencia casa/fuera": 0.16396,
+      "Base de la liga": 0.1678,
+      "Poisson goles": 0.15553,
+      "Poisson goles casa/fuera": 0.15724,
+      "Poisson xG": 0.15607,
+      "Poisson goles+xG": 0.15445,
+      "Dixon-Coles goles+xG": 0.15445
+     },
+     "dif_mejor_vs_actual": [
+      -0.03307,
+      -0.0399,
+      -0.02629
+     ]
+    },
+    "loc>1.5": {
+     "n": 1253,
+     "tasa_real": 0.492,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26451,
+      "Frecuencia Bayes": 0.24573,
+      "Frecuencia casa/fuera": 0.24495,
+      "Base de la liga": 0.25119,
+      "Poisson goles": 0.23979,
+      "Poisson goles casa/fuera": 0.24375,
+      "Poisson xG": 0.23562,
+      "Poisson goles+xG": 0.2348,
+      "Dixon-Coles goles+xG": 0.2348
+     },
+     "dif_mejor_vs_actual": [
+      -0.02972,
+      -0.03841,
+      -0.02154
+     ]
+    },
+    "tot>1.5": {
+     "n": 1253,
+     "tasa_real": 0.789,
+     "mejor": "Dixon-Coles goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.18418,
+      "Frecuencia Bayes": 0.17069,
+      "Frecuencia casa/fuera": 0.17049,
+      "Base de la liga": 0.17049,
+      "Poisson goles": 0.16975,
+      "Poisson goles casa/fuera": 0.17101,
+      "Poisson xG": 0.1673,
+      "Poisson goles+xG": 0.16715,
+      "Dixon-Coles goles+xG": 0.16714
+     },
+     "dif_mejor_vs_actual": [
+      -0.01703,
+      -0.02261,
+      -0.01141
+     ]
+    },
+    "tot>2.5": {
+     "n": 1253,
+     "tasa_real": 0.563,
+     "mejor": "Poisson xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.25533,
+      "Frecuencia Bayes": 0.24614,
+      "Frecuencia casa/fuera": 0.24652,
+      "Base de la liga": 0.24581,
+      "Poisson goles": 0.24876,
+      "Poisson goles casa/fuera": 0.25344,
+      "Poisson xG": 0.24375,
+      "Poisson goles+xG": 0.24376,
+      "Dixon-Coles goles+xG": 0.24376
+     },
+     "dif_mejor_vs_actual": [
+      -0.01158,
+      -0.01931,
+      -0.00264
+     ]
+    },
+    "tot>3.5": {
+     "n": 1253,
+     "tasa_real": 0.368,
+     "mejor": "Poisson xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.24214,
+      "Frecuencia Bayes": 0.23509,
+      "Frecuencia casa/fuera": 0.23487,
+      "Base de la liga": 0.23217,
+      "Poisson goles": 0.23867,
+      "Poisson goles casa/fuera": 0.24107,
+      "Poisson xG": 0.22923,
+      "Poisson goles+xG": 0.23149,
+      "Dixon-Coles goles+xG": 0.23149
+     },
+     "dif_mejor_vs_actual": [
+      -0.01291,
+      -0.01968,
+      -0.00553
+     ]
+    },
+    "vis>0.5": {
+     "n": 1253,
+     "tasa_real": 0.716,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.2143,
+      "Frecuencia Bayes": 0.20382,
+      "Frecuencia casa/fuera": 0.20509,
+      "Base de la liga": 0.20644,
+      "Poisson goles": 0.20202,
+      "Poisson goles casa/fuera": 0.20497,
+      "Poisson xG": 0.20083,
+      "Poisson goles+xG": 0.19955,
+      "Dixon-Coles goles+xG": 0.19955
+     },
+     "dif_mejor_vs_actual": [
+      -0.01475,
+      -0.02139,
+      -0.0089
+     ]
+    },
+    "vis>1.5": {
+     "n": 1253,
+     "tasa_real": 0.363,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23324,
+      "Frecuencia Bayes": 0.22881,
+      "Frecuencia casa/fuera": 0.22846,
+      "Base de la liga": 0.2324,
+      "Poisson goles": 0.22536,
+      "Poisson goles casa/fuera": 0.23316,
+      "Poisson xG": 0.22214,
+      "Poisson goles+xG": 0.221,
+      "Dixon-Coles goles+xG": 0.221
+     },
+     "dif_mejor_vs_actual": [
+      -0.01225,
+      -0.01768,
+      -0.00689
+     ]
+    }
+   },
+   "calibracion": {
+    "Dixon-Coles goles+xG": {
+     "0.1-0.2": {
+      "n": 79,
+      "estimado": 0.178,
+      "real": 0.215
+     },
+     "0.2-0.3": {
+      "n": 654,
+      "estimado": 0.258,
+      "real": 0.286
+     },
+     "0.3-0.4": {
+      "n": 1195,
+      "estimado": 0.352,
+      "real": 0.352
+     },
+     "0.4-0.5": {
+      "n": 1474,
+      "estimado": 0.453,
+      "real": 0.459
+     },
+     "0.5-0.6": {
+      "n": 1656,
+      "estimado": 0.55,
+      "real": 0.535
+     },
+     "0.6-0.7": {
+      "n": 1613,
+      "estimado": 0.651,
+      "real": 0.636
+     },
+     "0.7-0.8": {
+      "n": 1819,
+      "estimado": 0.751,
+      "real": 0.733
+     },
+     "0.8-0.9": {
+      "n": 1342,
+      "estimado": 0.841,
+      "real": 0.822
+     },
+     "0.9-1.0": {
+      "n": 192,
+      "estimado": 0.919,
+      "real": 0.922
+     }
+    },
+    "Actual (frecuencia, peor lado)": {
+     "0.1-0.2": {
+      "n": 447,
+      "estimado": 0.171,
+      "real": 0.349
+     },
+     "0.2-0.3": {
+      "n": 930,
+      "estimado": 0.27,
+      "real": 0.397
+     },
+     "0.3-0.4": {
+      "n": 1397,
+      "estimado": 0.356,
+      "real": 0.424
+     },
+     "0.4-0.5": {
+      "n": 1664,
+      "estimado": 0.444,
+      "real": 0.529
+     },
+     "0.5-0.6": {
+      "n": 1624,
+      "estimado": 0.535,
+      "real": 0.596
+     },
+     "0.6-0.7": {
+      "n": 2512,
+      "estimado": 0.649,
+      "real": 0.687
+     },
+     "0.7-0.8": {
+      "n": 1031,
+      "estimado": 0.762,
+      "real": 0.771
+     },
+     "0.8-0.9": {
+      "n": 354,
+      "estimado": 0.847,
+      "real": 0.811
+     },
+     "0.9-1.0": {
+      "n": 65,
+      "estimado": 0.929,
+      "real": 0.815
+     }
+    }
+   }
+  },
+  "resultado": {
+   "n_filas": 6265,
+   "n_partidos": 1253,
+   "tasa_real": 0.448,
+   "modelos": {
+    "Actual (frecuencia, peor lado)": {
+     "brier": 0.22573,
+     "logloss": 0.64583,
+     "ece": 0.0569,
+     "media_estimada": 0.392
+    },
+    "Frecuencia Bayes": {
+     "brier": 0.21511,
+     "logloss": 0.62071,
+     "ece": 0.0228,
+     "media_estimada": 0.45
+    },
+    "Frecuencia casa/fuera": {
+     "brier": 0.21656,
+     "logloss": 0.6241,
+     "ece": 0.0188,
+     "media_estimada": 0.451
+    },
+    "Base de la liga": {
+     "brier": 0.22376,
+     "logloss": 0.63916,
+     "ece": 0.0202,
+     "media_estimada": 0.457
+    },
+    "Poisson goles": {
+     "brier": 0.20647,
+     "logloss": 0.60065,
+     "ece": 0.0069,
+     "media_estimada": 0.446
+    },
+    "Poisson goles casa/fuera": {
+     "brier": 0.21127,
+     "logloss": 0.61213,
+     "ece": 0.0163,
+     "media_estimada": 0.446
+    },
+    "Poisson xG": {
+     "brier": 0.20653,
+     "logloss": 0.60117,
+     "ece": 0.0153,
+     "media_estimada": 0.446
+    },
+    "Poisson goles+xG": {
+     "brier": 0.20427,
+     "logloss": 0.59583,
+     "ece": 0.0129,
+     "media_estimada": 0.446
+    },
+    "Dixon-Coles goles+xG": {
+     "brier": 0.20438,
+     "logloss": 0.59613,
+     "ece": 0.0118,
+     "media_estimada": 0.445
+    }
+   },
+   "orden": [
+    "Poisson goles+xG",
+    "Dixon-Coles goles+xG",
+    "Poisson goles",
+    "Poisson xG",
+    "Poisson goles casa/fuera",
+    "Frecuencia Bayes",
+    "Frecuencia casa/fuera",
+    "Base de la liga",
+    "Actual (frecuencia, peor lado)"
+   ],
+   "mejor_vs_actual": [
+    -0.02146,
+    -0.02543,
+    -0.01764
+   ],
+   "mejor_vs_segundo": [
+    -0.00011,
+    -0.00028,
+    7e-05
+   ],
+   "mejor_vs_base": [
+    -0.0195,
+    -0.02401,
+    -0.01533
+   ],
+   "bloques": {
+    "bloque1": {
+     "desde": "2026-08-23",
+     "hasta": "2026-10-23",
+     "n_partidos": 349,
+     "Poisson goles+xG": 0.20479,
+     "Dixon-Coles goles+xG": 0.20482,
+     "Actual (frecuencia, peor lado)": 0.22508,
+     "Base de la liga": 0.22493
+    },
+    "bloque2": {
+     "desde": "2026-10-24",
+     "hasta": "2026-11-23",
+     "n_partidos": 423,
+     "Poisson goles+xG": 0.20152,
+     "Dixon-Coles goles+xG": 0.20151,
+     "Actual (frecuencia, peor lado)": 0.22042,
+     "Base de la liga": 0.22495
+    },
+    "bloque3": {
+     "desde": "2026-11-24",
+     "hasta": "2026-12-19",
+     "n_partidos": 481,
+     "Poisson goles+xG": 0.20631,
+     "Dixon-Coles goles+xG": 0.20659,
+     "Actual (frecuencia, peor lado)": 0.23086,
+     "Base de la liga": 0.22187
+    }
+   },
+   "grupos": {
+    "big5": {
+     "n_partidos": 476,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Poisson goles+xG": 0.20248,
+      "Actual (frecuencia, peor lado)": 0.22227,
+      "Base de la liga": 0.22364
+     },
+     "dif_mejor_vs_actual": [
+      -0.01979,
+      -0.0252,
+      -0.01332
+     ]
+    },
+    "europa": {
+     "n_partidos": 129,
+     "mejor": "Poisson xG",
+     "brier": {
+      "Poisson xG": 0.20602,
+      "Actual (frecuencia, peor lado)": 0.23037,
+      "Base de la liga": 0.21885
+     },
+     "dif_mejor_vs_actual": [
+      -0.02435,
+      -0.03811,
+      -0.01075
+     ]
+    },
+    "resto": {
+     "n_partidos": 648,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Poisson goles+xG": 0.20502,
+      "Actual (frecuencia, peor lado)": 0.22734,
+      "Base de la liga": 0.22483
+     },
+     "dif_mejor_vs_actual": [
+      -0.02232,
+      -0.02746,
+      -0.01733
+     ]
+    }
+   },
+   "mercados": {
+    "1": {
+     "n": 1253,
+     "tasa_real": 0.453,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.25702,
+      "Frecuencia Bayes": 0.23853,
+      "Frecuencia casa/fuera": 0.23985,
+      "Base de la liga": 0.2491,
+      "Poisson goles": 0.22738,
+      "Poisson goles casa/fuera": 0.23421,
+      "Poisson xG": 0.22802,
+      "Poisson goles+xG": 0.2248,
+      "Dixon-Coles goles+xG": 0.22482
+     },
+     "dif_mejor_vs_actual": [
+      -0.03223,
+      -0.04125,
+      -0.02408
+     ]
+    },
+    "1X": {
+     "n": 1253,
+     "tasa_real": 0.693,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.236,
+      "Frecuencia Bayes": 0.20666,
+      "Frecuencia casa/fuera": 0.20696,
+      "Base de la liga": 0.21736,
+      "Poisson goles": 0.19819,
+      "Poisson goles casa/fuera": 0.20301,
+      "Poisson xG": 0.19788,
+      "Poisson goles+xG": 0.19548,
+      "Dixon-Coles goles+xG": 0.1956
+     },
+     "dif_mejor_vs_actual": [
+      -0.04052,
+      -0.05034,
+      -0.03079
+     ]
+    },
+    "2": {
+     "n": 1253,
+     "tasa_real": 0.307,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.20831,
+      "Frecuencia Bayes": 0.20666,
+      "Frecuencia casa/fuera": 0.20696,
+      "Base de la liga": 0.21736,
+      "Poisson goles": 0.19819,
+      "Poisson goles casa/fuera": 0.20301,
+      "Poisson xG": 0.19788,
+      "Poisson goles+xG": 0.19548,
+      "Dixon-Coles goles+xG": 0.1956
+     },
+     "dif_mejor_vs_actual": [
+      -0.01283,
+      -0.01915,
+      -0.00745
+     ]
+    },
+    "X": {
+     "n": 1253,
+     "tasa_real": 0.239,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.187,
+      "Frecuencia Bayes": 0.18516,
+      "Frecuencia casa/fuera": 0.18918,
+      "Base de la liga": 0.18589,
+      "Poisson goles": 0.18118,
+      "Poisson goles casa/fuera": 0.18191,
+      "Poisson xG": 0.18084,
+      "Poisson goles+xG": 0.18078,
+      "Dixon-Coles goles+xG": 0.18106
+     },
+     "dif_mejor_vs_actual": [
+      -0.00622,
+      -0.01068,
+      -0.00232
+     ]
+    },
+    "X2": {
+     "n": 1253,
+     "tasa_real": 0.547,
+     "mejor": "Poisson goles+xG",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.2403,
+      "Frecuencia Bayes": 0.23853,
+      "Frecuencia casa/fuera": 0.23985,
+      "Base de la liga": 0.2491,
+      "Poisson goles": 0.22738,
+      "Poisson goles casa/fuera": 0.23421,
+      "Poisson xG": 0.22802,
+      "Poisson goles+xG": 0.2248,
+      "Dixon-Coles goles+xG": 0.22482
+     },
+     "dif_mejor_vs_actual": [
+      -0.0155,
+      -0.02204,
+      -0.00946
+     ]
+    }
+   },
+   "calibracion": {
+    "Poisson goles+xG": {
+     "0.1-0.2": {
+      "n": 360,
+      "estimado": 0.171,
+      "real": 0.147
+     },
+     "0.2-0.3": {
+      "n": 1649,
+      "estimado": 0.245,
+      "real": 0.237
+     },
+     "0.3-0.4": {
+      "n": 820,
+      "estimado": 0.351,
+      "real": 0.343
+     },
+     "0.4-0.5": {
+      "n": 920,
+      "estimado": 0.45,
+      "real": 0.445
+     },
+     "0.5-0.6": {
+      "n": 920,
+      "estimado": 0.55,
+      "real": 0.555
+     },
+     "0.6-0.7": {
+      "n": 811,
+      "estimado": 0.649,
+      "real": 0.657
+     },
+     "0.7-0.8": {
+      "n": 577,
+      "estimado": 0.744,
+      "real": 0.79
+     },
+     "0.8-0.9": {
+      "n": 189,
+      "estimado": 0.837,
+      "real": 0.868
+     }
+    },
+    "Actual (frecuencia, peor lado)": {
+     "0.1-0.2": {
+      "n": 1078,
+      "estimado": 0.166,
+      "real": 0.261
+     },
+     "0.2-0.3": {
+      "n": 1232,
+      "estimado": 0.268,
+      "real": 0.308
+     },
+     "0.3-0.4": {
+      "n": 1154,
+      "estimado": 0.354,
+      "real": 0.38
+     },
+     "0.4-0.5": {
+      "n": 993,
+      "estimado": 0.445,
+      "real": 0.523
+     },
+     "0.5-0.6": {
+      "n": 827,
+      "estimado": 0.535,
+      "real": 0.608
+     },
+     "0.6-0.7": {
+      "n": 789,
+      "estimado": 0.641,
+      "real": 0.678
+     },
+     "0.7-0.8": {
+      "n": 164,
+      "estimado": 0.755,
+      "real": 0.787
+     },
+     "0.8-0.9": {
+      "n": 27,
+      "estimado": 0.837,
+      "real": 0.778
+     }
+    }
+   }
+  },
+  "corners": {
+   "n_filas": 14030,
+   "n_partidos": 1403,
+   "tasa_real": 0.525,
+   "modelos": {
+    "Actual (frecuencia, peor lado)": {
+     "brier": 0.24997,
+     "logloss": 0.69638,
+     "ece": 0.0806,
+     "media_estimada": 0.445
+    },
+    "Frecuencia Bayes": {
+     "brier": 0.2371,
+     "logloss": 0.66672,
+     "ece": 0.0207,
+     "media_estimada": 0.504
+    },
+    "Frecuencia casa/fuera": {
+     "brier": 0.23838,
+     "logloss": 0.66943,
+     "ece": 0.0227,
+     "media_estimada": 0.506
+    },
+    "Base de la liga": {
+     "brier": 0.24225,
+     "logloss": 0.67747,
+     "ece": 0.0193,
+     "media_estimada": 0.507
+    },
+    "Poisson": {
+     "brier": 0.23694,
+     "logloss": 0.66932,
+     "ece": 0.0585,
+     "media_estimada": 0.527
+    },
+    "Binomial negativa": {
+     "brier": 0.23363,
+     "logloss": 0.65934,
+     "ece": 0.0333,
+     "media_estimada": 0.502
+    },
+    "Binomial negativa casa/fuera": {
+     "brier": 0.2393,
+     "logloss": 0.67257,
+     "ece": 0.0443,
+     "media_estimada": 0.5
+    }
+   },
+   "orden": [
+    "Binomial negativa",
+    "Poisson",
+    "Frecuencia Bayes",
+    "Frecuencia casa/fuera",
+    "Binomial negativa casa/fuera",
+    "Base de la liga",
+    "Actual (frecuencia, peor lado)"
+   ],
+   "mejor_vs_actual": [
+    -0.01634,
+    -0.01993,
+    -0.01257
+   ],
+   "mejor_vs_segundo": [
+    -0.00331,
+    -0.0046,
+    -0.00195
+   ],
+   "mejor_vs_base": [
+    -0.00862,
+    -0.01246,
+    -0.00476
+   ],
+   "bloques": {
+    "bloque1": {
+     "desde": "2026-08-20",
+     "hasta": "2026-10-23",
+     "n_partidos": 406,
+     "Binomial negativa": 0.24197,
+     "Poisson": 0.24863,
+     "Actual (frecuencia, peor lado)": 0.25039,
+     "Base de la liga": 0.24342
+    },
+    "bloque2": {
+     "desde": "2026-10-23",
+     "hasta": "2026-11-23",
+     "n_partidos": 464,
+     "Binomial negativa": 0.23189,
+     "Poisson": 0.23445,
+     "Actual (frecuencia, peor lado)": 0.25118,
+     "Base de la liga": 0.24132
+    },
+    "bloque3": {
+     "desde": "2026-11-24",
+     "hasta": "2026-12-19",
+     "n_partidos": 533,
+     "Binomial negativa": 0.2288,
+     "Poisson": 0.2302,
+     "Actual (frecuencia, peor lado)": 0.2486,
+     "Base de la liga": 0.24216
+    }
+   },
+   "grupos": {
+    "big5": {
+     "n_partidos": 476,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.23214,
+      "Actual (frecuencia, peor lado)": 0.25033,
+      "Base de la liga": 0.24239
+     },
+     "dif_mejor_vs_actual": [
+      -0.01819,
+      -0.02411,
+      -0.01167
+     ]
+    },
+    "europa": {
+     "n_partidos": 244,
+     "mejor": "Frecuencia Bayes",
+     "brier": {
+      "Frecuencia Bayes": 0.23162,
+      "Actual (frecuencia, peor lado)": 0.24329,
+      "Base de la liga": 0.24086
+     },
+     "dif_mejor_vs_actual": [
+      -0.01166,
+      -0.01836,
+      -0.00594
+     ]
+    },
+    "resto": {
+     "n_partidos": 676,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.23539,
+      "Actual (frecuencia, peor lado)": 0.25219,
+      "Base de la liga": 0.24257
+     },
+     "dif_mejor_vs_actual": [
+      -0.0168,
+      -0.02193,
+      -0.01195
+     ]
+    }
+   },
+   "mercados": {
+    "loc>3.5": {
+     "n": 1403,
+     "tasa_real": 0.706,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23418,
+      "Frecuencia Bayes": 0.20673,
+      "Frecuencia casa/fuera": 0.20581,
+      "Base de la liga": 0.21097,
+      "Poisson": 0.2064,
+      "Binomial negativa": 0.20303,
+      "Binomial negativa casa/fuera": 0.20654
+     },
+     "dif_mejor_vs_actual": [
+      -0.03115,
+      -0.0421,
+      -0.02272
+     ]
+    },
+    "loc>4.5": {
+     "n": 1403,
+     "tasa_real": 0.574,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26567,
+      "Frecuencia Bayes": 0.24235,
+      "Frecuencia casa/fuera": 0.24097,
+      "Base de la liga": 0.24734,
+      "Poisson": 0.24312,
+      "Binomial negativa": 0.23882,
+      "Binomial negativa casa/fuera": 0.24159
+     },
+     "dif_mejor_vs_actual": [
+      -0.02685,
+      -0.03614,
+      -0.01894
+     ]
+    },
+    "loc>5.5": {
+     "n": 1403,
+     "tasa_real": 0.44,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.25849,
+      "Frecuencia Bayes": 0.24267,
+      "Frecuencia casa/fuera": 0.24139,
+      "Base de la liga": 0.24862,
+      "Poisson": 0.24302,
+      "Binomial negativa": 0.23868,
+      "Binomial negativa casa/fuera": 0.24424
+     },
+     "dif_mejor_vs_actual": [
+      -0.01981,
+      -0.02868,
+      -0.01132
+     ]
+    },
+    "loc_mas": {
+     "n": 1403,
+     "tasa_real": 0.535,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26192,
+      "Frecuencia Bayes": 0.24079,
+      "Frecuencia casa/fuera": 0.24177,
+      "Base de la liga": 0.25228,
+      "Poisson": 0.23667,
+      "Binomial negativa": 0.23268,
+      "Binomial negativa casa/fuera": 0.24094
+     },
+     "dif_mejor_vs_actual": [
+      -0.02924,
+      -0.0392,
+      -0.0204
+     ]
+    },
+    "tot>10.5": {
+     "n": 1403,
+     "tasa_real": 0.418,
+     "mejor": "Base de la liga",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.25736,
+      "Frecuencia Bayes": 0.249,
+      "Frecuencia casa/fuera": 0.25092,
+      "Base de la liga": 0.24586,
+      "Poisson": 0.25483,
+      "Binomial negativa": 0.24974,
+      "Binomial negativa casa/fuera": 0.25296
+     },
+     "dif_mejor_vs_actual": [
+      -0.0115,
+      -0.01774,
+      -0.00519
+     ]
+    },
+    "tot>8.5": {
+     "n": 1403,
+     "tasa_real": 0.645,
+     "mejor": "Base de la liga",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.25083,
+      "Frecuencia Bayes": 0.23576,
+      "Frecuencia casa/fuera": 0.23803,
+      "Base de la liga": 0.23508,
+      "Poisson": 0.23688,
+      "Binomial negativa": 0.23611,
+      "Binomial negativa casa/fuera": 0.24113
+     },
+     "dif_mejor_vs_actual": [
+      -0.01575,
+      -0.02205,
+      -0.00943
+     ]
+    },
+    "tot>9.5": {
+     "n": 1403,
+     "tasa_real": 0.515,
+     "mejor": "Base de la liga",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26258,
+      "Frecuencia Bayes": 0.25241,
+      "Frecuencia casa/fuera": 0.2553,
+      "Base de la liga": 0.2518,
+      "Poisson": 0.25866,
+      "Binomial negativa": 0.25456,
+      "Binomial negativa casa/fuera": 0.25981
+     },
+     "dif_mejor_vs_actual": [
+      -0.01077,
+      -0.01702,
+      -0.00349
+     ]
+    },
+    "vis>3.5": {
+     "n": 1403,
+     "tasa_real": 0.597,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23835,
+      "Frecuencia Bayes": 0.23283,
+      "Frecuencia casa/fuera": 0.23578,
+      "Base de la liga": 0.24441,
+      "Poisson": 0.22934,
+      "Binomial negativa": 0.22823,
+      "Binomial negativa casa/fuera": 0.23519
+     },
+     "dif_mejor_vs_actual": [
+      -0.01012,
+      -0.01499,
+      -0.00473
+     ]
+    },
+    "vis>4.5": {
+     "n": 1403,
+     "tasa_real": 0.443,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.24452,
+      "Frecuencia Bayes": 0.24097,
+      "Frecuencia casa/fuera": 0.24406,
+      "Base de la liga": 0.2489,
+      "Poisson": 0.23698,
+      "Binomial negativa": 0.23502,
+      "Binomial negativa casa/fuera": 0.24391
+     },
+     "dif_mejor_vs_actual": [
+      -0.00951,
+      -0.01454,
+      -0.00448
+     ]
+    },
+    "vis_mas": {
+     "n": 1403,
+     "tasa_real": 0.374,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.22582,
+      "Frecuencia Bayes": 0.22754,
+      "Frecuencia casa/fuera": 0.22975,
+      "Base de la liga": 0.23723,
+      "Poisson": 0.2235,
+      "Binomial negativa": 0.21948,
+      "Binomial negativa casa/fuera": 0.22673
+     },
+     "dif_mejor_vs_actual": [
+      -0.00634,
+      -0.01196,
+      -0.00016
+     ]
+    }
+   },
+   "calibracion": {
+    "Binomial negativa": {
+     "0.0-0.1": {
+      "n": 29,
+      "estimado": 0.081,
+      "real": 0.103
+     },
+     "0.1-0.2": {
+      "n": 366,
+      "estimado": 0.165,
+      "real": 0.219
+     },
+     "0.2-0.3": {
+      "n": 1189,
+      "estimado": 0.258,
+      "real": 0.338
+     },
+     "0.3-0.4": {
+      "n": 2317,
+      "estimado": 0.353,
+      "real": 0.406
+     },
+     "0.4-0.5": {
+      "n": 3066,
+      "estimado": 0.451,
+      "real": 0.489
+     },
+     "0.5-0.6": {
+      "n": 3060,
+      "estimado": 0.548,
+      "real": 0.56
+     },
+     "0.6-0.7": {
+      "n": 2336,
+      "estimado": 0.646,
+      "real": 0.629
+     },
+     "0.7-0.8": {
+      "n": 1259,
+      "estimado": 0.743,
+      "real": 0.72
+     },
+     "0.8-0.9": {
+      "n": 383,
+      "estimado": 0.837,
+      "real": 0.849
+     },
+     "0.9-1.0": {
+      "n": 25,
+      "estimado": 0.921,
+      "real": 0.8
+     }
+    },
+    "Actual (frecuencia, peor lado)": {
+     "0.1-0.2": {
+      "n": 888,
+      "estimado": 0.167,
+      "real": 0.356
+     },
+     "0.2-0.3": {
+      "n": 1833,
+      "estimado": 0.268,
+      "real": 0.424
+     },
+     "0.3-0.4": {
+      "n": 2838,
+      "estimado": 0.356,
+      "real": 0.475
+     },
+     "0.4-0.5": {
+      "n": 3147,
+      "estimado": 0.445,
+      "real": 0.506
+     },
+     "0.5-0.6": {
+      "n": 2659,
+      "estimado": 0.536,
+      "real": 0.576
+     },
+     "0.6-0.7": {
+      "n": 2177,
+      "estimado": 0.638,
+      "real": 0.654
+     },
+     "0.7-0.8": {
+      "n": 416,
+      "estimado": 0.753,
+      "real": 0.745
+     },
+     "0.8-0.9": {
+      "n": 65,
+      "estimado": 0.84,
+      "real": 0.846
+     }
+    }
+   }
+  },
+  "tiros": {
+   "n_filas": 10952,
+   "n_partidos": 1369,
+   "tasa_real": 0.655,
+   "modelos": {
+    "Actual (frecuencia, peor lado)": {
+     "brier": 0.21718,
+     "logloss": 0.6237,
+     "ece": 0.1028,
+     "media_estimada": 0.552
+    },
+    "Frecuencia Bayes": {
+     "brier": 0.19673,
+     "logloss": 0.57844,
+     "ece": 0.048,
+     "media_estimada": 0.631
+    },
+    "Frecuencia casa/fuera": {
+     "brier": 0.19502,
+     "logloss": 0.5743,
+     "ece": 0.0409,
+     "media_estimada": 0.628
+    },
+    "Base de la liga": {
+     "brier": 0.20761,
+     "logloss": 0.60342,
+     "ece": 0.0422,
+     "media_estimada": 0.615
+    },
+    "Poisson": {
+     "brier": 0.18411,
+     "logloss": 0.55204,
+     "ece": 0.0393,
+     "media_estimada": 0.675
+    },
+    "Binomial negativa": {
+     "brier": 0.18342,
+     "logloss": 0.54626,
+     "ece": 0.0311,
+     "media_estimada": 0.627
+    },
+    "Binomial negativa casa/fuera": {
+     "brier": 0.1898,
+     "logloss": 0.56207,
+     "ece": 0.0308,
+     "media_estimada": 0.626
+    }
+   },
+   "orden": [
+    "Binomial negativa",
+    "Poisson",
+    "Binomial negativa casa/fuera",
+    "Frecuencia casa/fuera",
+    "Frecuencia Bayes",
+    "Base de la liga",
+    "Actual (frecuencia, peor lado)"
+   ],
+   "mejor_vs_actual": [
+    -0.03376,
+    -0.03743,
+    -0.03003
+   ],
+   "mejor_vs_segundo": [
+    -0.00069,
+    -0.00233,
+    0.00104
+   ],
+   "mejor_vs_base": [
+    -0.0242,
+    -0.02804,
+    -0.02035
+   ],
+   "bloques": {
+    "bloque1": {
+     "desde": "2026-08-23",
+     "hasta": "2026-10-24",
+     "n_partidos": 389,
+     "Binomial negativa": 0.19586,
+     "Poisson": 0.19792,
+     "Actual (frecuencia, peor lado)": 0.22753,
+     "Base de la liga": 0.21061
+    },
+    "bloque2": {
+     "desde": "2026-10-24",
+     "hasta": "2026-11-25",
+     "n_partidos": 464,
+     "Binomial negativa": 0.17901,
+     "Poisson": 0.17958,
+     "Actual (frecuencia, peor lado)": 0.21418,
+     "Base de la liga": 0.20725
+    },
+    "bloque3": {
+     "desde": "2026-11-25",
+     "hasta": "2026-12-19",
+     "n_partidos": 516,
+     "Binomial negativa": 0.17801,
+     "Poisson": 0.17776,
+     "Actual (frecuencia, peor lado)": 0.21206,
+     "Base de la liga": 0.20568
+    }
+   },
+   "grupos": {
+    "big5": {
+     "n_partidos": 476,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.17775,
+      "Actual (frecuencia, peor lado)": 0.21142,
+      "Base de la liga": 0.20066
+     },
+     "dif_mejor_vs_actual": [
+      -0.03366,
+      -0.03941,
+      -0.02828
+     ]
+    },
+    "europa": {
+     "n_partidos": 211,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.17598,
+      "Actual (frecuencia, peor lado)": 0.20963,
+      "Base de la liga": 0.20773
+     },
+     "dif_mejor_vs_actual": [
+      -0.03366,
+      -0.04334,
+      -0.02276
+     ]
+    },
+    "resto": {
+     "n_partidos": 676,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.19051,
+      "Actual (frecuencia, peor lado)": 0.22398,
+      "Base de la liga": 0.21251
+     },
+     "dif_mejor_vs_actual": [
+      -0.03348,
+      -0.03901,
+      -0.02792
+     ]
+    }
+   },
+   "mercados": {
+    "loc>10.5": {
+     "n": 1369,
+     "tasa_real": 0.802,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.19849,
+      "Frecuencia Bayes": 0.15887,
+      "Frecuencia casa/fuera": 0.15483,
+      "Base de la liga": 0.16541,
+      "Poisson": 0.14453,
+      "Binomial negativa": 0.1443,
+      "Binomial negativa casa/fuera": 0.14693
+     },
+     "dif_mejor_vs_actual": [
+      -0.05419,
+      -0.06237,
+      -0.04708
+     ]
+    },
+    "loc>12.5": {
+     "n": 1369,
+     "tasa_real": 0.676,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26162,
+      "Frecuencia Bayes": 0.21778,
+      "Frecuencia casa/fuera": 0.21031,
+      "Base de la liga": 0.22318,
+      "Poisson": 0.20136,
+      "Binomial negativa": 0.19982,
+      "Binomial negativa casa/fuera": 0.20296
+     },
+     "dif_mejor_vs_actual": [
+      -0.0618,
+      -0.07186,
+      -0.05195
+     ]
+    },
+    "loc_mas": {
+     "n": 1369,
+     "tasa_real": 0.604,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26084,
+      "Frecuencia Bayes": 0.22371,
+      "Frecuencia casa/fuera": 0.22121,
+      "Base de la liga": 0.23984,
+      "Poisson": 0.20087,
+      "Binomial negativa": 0.19918,
+      "Binomial negativa casa/fuera": 0.2096
+     },
+     "dif_mejor_vs_actual": [
+      -0.06166,
+      -0.07313,
+      -0.05061
+     ]
+    },
+    "tot>21.5": {
+     "n": 1369,
+     "tasa_real": 0.86,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.14036,
+      "Frecuencia Bayes": 0.12238,
+      "Frecuencia casa/fuera": 0.12334,
+      "Base de la liga": 0.12778,
+      "Poisson": 0.11801,
+      "Binomial negativa": 0.12343,
+      "Binomial negativa casa/fuera": 0.12671
+     },
+     "dif_mejor_vs_actual": [
+      -0.02235,
+      -0.02765,
+      -0.01742
+     ]
+    },
+    "tot>24.5": {
+     "n": 1369,
+     "tasa_real": 0.703,
+     "mejor": "Frecuencia Bayes",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.22014,
+      "Frecuencia Bayes": 0.20109,
+      "Frecuencia casa/fuera": 0.20193,
+      "Base de la liga": 0.20846,
+      "Poisson": 0.20188,
+      "Binomial negativa": 0.20328,
+      "Binomial negativa casa/fuera": 0.20651
+     },
+     "dif_mejor_vs_actual": [
+      -0.01905,
+      -0.024,
+      -0.01426
+     ]
+    },
+    "vis>11.5": {
+     "n": 1369,
+     "tasa_real": 0.539,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23657,
+      "Frecuencia Bayes": 0.23139,
+      "Frecuencia casa/fuera": 0.23221,
+      "Base de la liga": 0.2485,
+      "Poisson": 0.21869,
+      "Binomial negativa": 0.21662,
+      "Binomial negativa casa/fuera": 0.22813
+     },
+     "dif_mejor_vs_actual": [
+      -0.01994,
+      -0.02591,
+      -0.01364
+     ]
+    },
+    "vis>9.5": {
+     "n": 1369,
+     "tasa_real": 0.696,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.20348,
+      "Frecuencia Bayes": 0.20092,
+      "Frecuencia casa/fuera": 0.20354,
+      "Base de la liga": 0.21648,
+      "Poisson": 0.19545,
+      "Binomial negativa": 0.19063,
+      "Binomial negativa casa/fuera": 0.19765
+     },
+     "dif_mejor_vs_actual": [
+      -0.01284,
+      -0.01856,
+      -0.00709
+     ]
+    },
+    "vis_mas": {
+     "n": 1369,
+     "tasa_real": 0.357,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.21591,
+      "Frecuencia Bayes": 0.21773,
+      "Frecuencia casa/fuera": 0.21277,
+      "Base de la liga": 0.23126,
+      "Poisson": 0.19207,
+      "Binomial negativa": 0.19007,
+      "Binomial negativa casa/fuera": 0.19988
+     },
+     "dif_mejor_vs_actual": [
+      -0.02584,
+      -0.03239,
+      -0.0194
+     ]
+    }
+   },
+   "calibracion": {
+    "Binomial negativa": {
+     "0.0-0.1": {
+      "n": 92,
+      "estimado": 0.07,
+      "real": 0.087
+     },
+     "0.1-0.2": {
+      "n": 280,
+      "estimado": 0.159,
+      "real": 0.114
+     },
+     "0.2-0.3": {
+      "n": 447,
+      "estimado": 0.253,
+      "real": 0.237
+     },
+     "0.3-0.4": {
+      "n": 761,
+      "estimado": 0.353,
+      "real": 0.361
+     },
+     "0.4-0.5": {
+      "n": 1086,
+      "estimado": 0.453,
+      "real": 0.483
+     },
+     "0.5-0.6": {
+      "n": 1578,
+      "estimado": 0.553,
+      "real": 0.573
+     },
+     "0.6-0.7": {
+      "n": 2137,
+      "estimado": 0.651,
+      "real": 0.695
+     },
+     "0.7-0.8": {
+      "n": 2327,
+      "estimado": 0.751,
+      "real": 0.783
+     },
+     "0.8-0.9": {
+      "n": 1791,
+      "estimado": 0.846,
+      "real": 0.886
+     },
+     "0.9-1.0": {
+      "n": 453,
+      "estimado": 0.926,
+      "real": 0.947
+     }
+    },
+    "Actual (frecuencia, peor lado)": {
+     "0.1-0.2": {
+      "n": 391,
+      "estimado": 0.169,
+      "real": 0.309
+     },
+     "0.2-0.3": {
+      "n": 691,
+      "estimado": 0.268,
+      "real": 0.438
+     },
+     "0.3-0.4": {
+      "n": 1288,
+      "estimado": 0.357,
+      "real": 0.498
+     },
+     "0.4-0.5": {
+      "n": 1747,
+      "estimado": 0.446,
+      "real": 0.556
+     },
+     "0.5-0.6": {
+      "n": 1935,
+      "estimado": 0.538,
+      "real": 0.656
+     },
+     "0.6-0.7": {
+      "n": 2700,
+      "estimado": 0.65,
+      "real": 0.751
+     },
+     "0.7-0.8": {
+      "n": 1360,
+      "estimado": 0.76,
+      "real": 0.81
+     },
+     "0.8-0.9": {
+      "n": 649,
+      "estimado": 0.85,
+      "real": 0.86
+     },
+     "0.9-1.0": {
+      "n": 191,
+      "estimado": 0.932,
+      "real": 0.932
+     }
+    }
+   }
+  },
+  "a_puerta": {
+   "n_filas": 11224,
+   "n_partidos": 1403,
+   "tasa_real": 0.601,
+   "modelos": {
+    "Actual (frecuencia, peor lado)": {
+     "brier": 0.23593,
+     "logloss": 0.66596,
+     "ece": 0.093,
+     "media_estimada": 0.51
+    },
+    "Frecuencia Bayes": {
+     "brier": 0.22004,
+     "logloss": 0.63088,
+     "ece": 0.0335,
+     "media_estimada": 0.582
+    },
+    "Frecuencia casa/fuera": {
+     "brier": 0.21917,
+     "logloss": 0.62886,
+     "ece": 0.026,
+     "media_estimada": 0.581
+    },
+    "Base de la liga": {
+     "brier": 0.22649,
+     "logloss": 0.64483,
+     "ece": 0.0332,
+     "media_estimada": 0.571
+    },
+    "Poisson": {
+     "brier": 0.21362,
+     "logloss": 0.61779,
+     "ece": 0.0326,
+     "media_estimada": 0.599
+    },
+    "Binomial negativa": {
+     "brier": 0.21328,
+     "logloss": 0.61547,
+     "ece": 0.024,
+     "media_estimada": 0.58
+    },
+    "Binomial negativa casa/fuera": {
+     "brier": 0.21818,
+     "logloss": 0.62635,
+     "ece": 0.0308,
+     "media_estimada": 0.579
+    }
+   },
+   "orden": [
+    "Binomial negativa",
+    "Poisson",
+    "Binomial negativa casa/fuera",
+    "Frecuencia casa/fuera",
+    "Frecuencia Bayes",
+    "Base de la liga",
+    "Actual (frecuencia, peor lado)"
+   ],
+   "mejor_vs_actual": [
+    -0.02265,
+    -0.02656,
+    -0.01915
+   ],
+   "mejor_vs_segundo": [
+    -0.00034,
+    -0.00114,
+    0.00046
+   ],
+   "mejor_vs_base": [
+    -0.01321,
+    -0.01715,
+    -0.00956
+   ],
+   "bloques": {
+    "bloque1": {
+     "desde": "2026-08-20",
+     "hasta": "2026-10-23",
+     "n_partidos": 406,
+     "Binomial negativa": 0.21992,
+     "Poisson": 0.21993,
+     "Actual (frecuencia, peor lado)": 0.24773,
+     "Base de la liga": 0.22693
+    },
+    "bloque2": {
+     "desde": "2026-10-23",
+     "hasta": "2026-11-23",
+     "n_partidos": 464,
+     "Binomial negativa": 0.21491,
+     "Poisson": 0.21603,
+     "Actual (frecuencia, peor lado)": 0.23434,
+     "Base de la liga": 0.22807
+    },
+    "bloque3": {
+     "desde": "2026-11-24",
+     "hasta": "2026-12-19",
+     "n_partidos": 533,
+     "Binomial negativa": 0.2068,
+     "Poisson": 0.20672,
+     "Actual (frecuencia, peor lado)": 0.22833,
+     "Base de la liga": 0.22477
+    }
+   },
+   "grupos": {
+    "big5": {
+     "n_partidos": 476,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.21164,
+      "Actual (frecuencia, peor lado)": 0.23539,
+      "Base de la liga": 0.22308
+     },
+     "dif_mejor_vs_actual": [
+      -0.02375,
+      -0.02933,
+      -0.01789
+     ]
+    },
+    "europa": {
+     "n_partidos": 244,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.20588,
+      "Actual (frecuencia, peor lado)": 0.23276,
+      "Base de la liga": 0.22083
+     },
+     "dif_mejor_vs_actual": [
+      -0.02688,
+      -0.03609,
+      -0.01836
+     ]
+    },
+    "resto": {
+     "n_partidos": 676,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.21767,
+      "Actual (frecuencia, peor lado)": 0.23798,
+      "Base de la liga": 0.231
+     },
+     "dif_mejor_vs_actual": [
+      -0.02032,
+      -0.02521,
+      -0.01534
+     ]
+    }
+   },
+   "mercados": {
+    "loc>3.5": {
+     "n": 1403,
+     "tasa_real": 0.73,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23201,
+      "Frecuencia Bayes": 0.19741,
+      "Frecuencia casa/fuera": 0.19397,
+      "Base de la liga": 0.20348,
+      "Poisson": 0.18782,
+      "Binomial negativa": 0.18906,
+      "Binomial negativa casa/fuera": 0.19124
+     },
+     "dif_mejor_vs_actual": [
+      -0.04419,
+      -0.05317,
+      -0.03533
+     ]
+    },
+    "loc>4.5": {
+     "n": 1403,
+     "tasa_real": 0.574,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.26921,
+      "Frecuencia Bayes": 0.23991,
+      "Frecuencia casa/fuera": 0.23861,
+      "Base de la liga": 0.24497,
+      "Poisson": 0.23124,
+      "Binomial negativa": 0.23111,
+      "Binomial negativa casa/fuera": 0.23468
+     },
+     "dif_mejor_vs_actual": [
+      -0.0381,
+      -0.04636,
+      -0.02968
+     ]
+    },
+    "loc_mas": {
+     "n": 1403,
+     "tasa_real": 0.563,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.27061,
+      "Frecuencia Bayes": 0.23925,
+      "Frecuencia casa/fuera": 0.23638,
+      "Base de la liga": 0.24836,
+      "Poisson": 0.22643,
+      "Binomial negativa": 0.22568,
+      "Binomial negativa casa/fuera": 0.23209
+     },
+     "dif_mejor_vs_actual": [
+      -0.04493,
+      -0.05497,
+      -0.03455
+     ]
+    },
+    "tot>7.5": {
+     "n": 1403,
+     "tasa_real": 0.718,
+     "mejor": "Frecuencia Bayes",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.21224,
+      "Frecuencia Bayes": 0.19936,
+      "Frecuencia casa/fuera": 0.20149,
+      "Base de la liga": 0.20458,
+      "Poisson": 0.1995,
+      "Binomial negativa": 0.20044,
+      "Binomial negativa casa/fuera": 0.20512
+     },
+     "dif_mejor_vs_actual": [
+      -0.01288,
+      -0.01753,
+      -0.00843
+     ]
+    },
+    "tot>8.5": {
+     "n": 1403,
+     "tasa_real": 0.599,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.25097,
+      "Frecuencia Bayes": 0.2376,
+      "Frecuencia casa/fuera": 0.23839,
+      "Base de la liga": 0.23917,
+      "Poisson": 0.23666,
+      "Binomial negativa": 0.23614,
+      "Binomial negativa casa/fuera": 0.24306
+     },
+     "dif_mejor_vs_actual": [
+      -0.01483,
+      -0.0208,
+      -0.00827
+     ]
+    },
+    "vis>2.5": {
+     "n": 1403,
+     "tasa_real": 0.736,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.19911,
+      "Frecuencia Bayes": 0.192,
+      "Frecuencia casa/fuera": 0.19259,
+      "Base de la liga": 0.19828,
+      "Poisson": 0.19096,
+      "Binomial negativa": 0.18948,
+      "Binomial negativa casa/fuera": 0.19231
+     },
+     "dif_mejor_vs_actual": [
+      -0.00963,
+      -0.01448,
+      -0.00444
+     ]
+    },
+    "vis>3.5": {
+     "n": 1403,
+     "tasa_real": 0.555,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23948,
+      "Frecuencia Bayes": 0.23943,
+      "Frecuencia casa/fuera": 0.23897,
+      "Base de la liga": 0.24728,
+      "Poisson": 0.23583,
+      "Binomial negativa": 0.23378,
+      "Binomial negativa casa/fuera": 0.2395
+     },
+     "dif_mejor_vs_actual": [
+      -0.00569,
+      -0.01151,
+      -0.00019
+     ]
+    },
+    "vis_mas": {
+     "n": 1403,
+     "tasa_real": 0.331,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.21381,
+      "Frecuencia Bayes": 0.21538,
+      "Frecuencia casa/fuera": 0.21294,
+      "Base de la liga": 0.22575,
+      "Poisson": 0.20052,
+      "Binomial negativa": 0.20052,
+      "Binomial negativa casa/fuera": 0.20747
+     },
+     "dif_mejor_vs_actual": [
+      -0.01329,
+      -0.01969,
+      -0.00673
+     ]
+    }
+   },
+   "calibracion": {
+    "Binomial negativa": {
+     "0.0-0.1": {
+      "n": 39,
+      "estimado": 0.076,
+      "real": 0.128
+     },
+     "0.1-0.2": {
+      "n": 249,
+      "estimado": 0.16,
+      "real": 0.169
+     },
+     "0.2-0.3": {
+      "n": 554,
+      "estimado": 0.254,
+      "real": 0.271
+     },
+     "0.3-0.4": {
+      "n": 1062,
+      "estimado": 0.354,
+      "real": 0.388
+     },
+     "0.4-0.5": {
+      "n": 1682,
+      "estimado": 0.454,
+      "real": 0.503
+     },
+     "0.5-0.6": {
+      "n": 2094,
+      "estimado": 0.55,
+      "real": 0.58
+     },
+     "0.6-0.7": {
+      "n": 2347,
+      "estimado": 0.649,
+      "real": 0.672
+     },
+     "0.7-0.8": {
+      "n": 2008,
+      "estimado": 0.748,
+      "real": 0.748
+     },
+     "0.8-0.9": {
+      "n": 1020,
+      "estimado": 0.842,
+      "real": 0.828
+     },
+     "0.9-1.0": {
+      "n": 169,
+      "estimado": 0.924,
+      "real": 0.888
+     }
+    },
+    "Actual (frecuencia, peor lado)": {
+     "0.1-0.2": {
+      "n": 499,
+      "estimado": 0.172,
+      "real": 0.355
+     },
+     "0.2-0.3": {
+      "n": 973,
+      "estimado": 0.268,
+      "real": 0.411
+     },
+     "0.3-0.4": {
+      "n": 1591,
+      "estimado": 0.356,
+      "real": 0.492
+     },
+     "0.4-0.5": {
+      "n": 2085,
+      "estimado": 0.446,
+      "real": 0.547
+     },
+     "0.5-0.6": {
+      "n": 2071,
+      "estimado": 0.537,
+      "real": 0.645
+     },
+     "0.6-0.7": {
+      "n": 2669,
+      "estimado": 0.646,
+      "real": 0.7
+     },
+     "0.7-0.8": {
+      "n": 986,
+      "estimado": 0.759,
+      "real": 0.765
+     },
+     "0.8-0.9": {
+      "n": 311,
+      "estimado": 0.845,
+      "real": 0.807
+     },
+     "0.9-1.0": {
+      "n": 39,
+      "estimado": 0.925,
+      "real": 0.872
+     }
+    }
+   }
+  },
+  "faltas": {
+   "n_filas": 10816,
+   "n_partidos": 1352,
+   "tasa_real": 0.538,
+   "modelos": {
+    "Actual (frecuencia, peor lado)": {
+     "brier": 0.23354,
+     "logloss": 0.66063,
+     "ece": 0.0816,
+     "media_estimada": 0.457
+    },
+    "Frecuencia Bayes": {
+     "brier": 0.22234,
+     "logloss": 0.63493,
+     "ece": 0.0208,
+     "media_estimada": 0.529
+    },
+    "Frecuencia casa/fuera": {
+     "brier": 0.22257,
+     "logloss": 0.63552,
+     "ece": 0.0233,
+     "media_estimada": 0.528
+    },
+    "Base de la liga": {
+     "brier": 0.2346,
+     "logloss": 0.66105,
+     "ece": 0.0144,
+     "media_estimada": 0.527
+    },
+    "Poisson": {
+     "brier": 0.21692,
+     "logloss": 0.62264,
+     "ece": 0.0168,
+     "media_estimada": 0.53
+    },
+    "Binomial negativa": {
+     "brier": 0.21684,
+     "logloss": 0.62233,
+     "ece": 0.0163,
+     "media_estimada": 0.523
+    },
+    "Binomial negativa casa/fuera": {
+     "brier": 0.22015,
+     "logloss": 0.62941,
+     "ece": 0.0179,
+     "media_estimada": 0.523
+    }
+   },
+   "orden": [
+    "Binomial negativa",
+    "Poisson",
+    "Binomial negativa casa/fuera",
+    "Frecuencia Bayes",
+    "Frecuencia casa/fuera",
+    "Actual (frecuencia, peor lado)",
+    "Base de la liga"
+   ],
+   "mejor_vs_actual": [
+    -0.0167,
+    -0.01984,
+    -0.01319
+   ],
+   "mejor_vs_segundo": [
+    -8e-05,
+    -0.00069,
+    0.0005
+   ],
+   "mejor_vs_base": [
+    -0.01775,
+    -0.02196,
+    -0.0136
+   ],
+   "bloques": {
+    "bloque1": {
+     "desde": "2026-08-20",
+     "hasta": "2026-10-23",
+     "n_partidos": 389,
+     "Binomial negativa": 0.22563,
+     "Poisson": 0.22662,
+     "Actual (frecuencia, peor lado)": 0.24101,
+     "Base de la liga": 0.23653
+    },
+    "bloque2": {
+     "desde": "2026-10-23",
+     "hasta": "2026-11-22",
+     "n_partidos": 454,
+     "Binomial negativa": 0.21349,
+     "Poisson": 0.213,
+     "Actual (frecuencia, peor lado)": 0.23145,
+     "Base de la liga": 0.23451
+    },
+    "bloque3": {
+     "desde": "2026-11-23",
+     "hasta": "2026-12-19",
+     "n_partidos": 509,
+     "Binomial negativa": 0.21312,
+     "Poisson": 0.21302,
+     "Actual (frecuencia, peor lado)": 0.2297,
+     "Base de la liga": 0.23319
+    }
+   },
+   "grupos": {
+    "big5": {
+     "n_partidos": 476,
+     "mejor": "Poisson",
+     "brier": {
+      "Poisson": 0.2191,
+      "Actual (frecuencia, peor lado)": 0.23677,
+      "Base de la liga": 0.23887
+     },
+     "dif_mejor_vs_actual": [
+      -0.01767,
+      -0.02345,
+      -0.01078
+     ]
+    },
+    "europa": {
+     "n_partidos": 223,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.2225,
+      "Actual (frecuencia, peor lado)": 0.24564,
+      "Base de la liga": 0.23786
+     },
+     "dif_mejor_vs_actual": [
+      -0.02314,
+      -0.03417,
+      -0.01336
+     ]
+    },
+    "resto": {
+     "n_partidos": 646,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Binomial negativa": 0.2131,
+      "Actual (frecuencia, peor lado)": 0.22725,
+      "Base de la liga": 0.23026
+     },
+     "dif_mejor_vs_actual": [
+      -0.01415,
+      -0.01834,
+      -0.0105
+     ]
+    }
+   },
+   "mercados": {
+    "loc>10.5": {
+     "n": 1352,
+     "tasa_real": 0.609,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.22795,
+      "Frecuencia Bayes": 0.21897,
+      "Frecuencia casa/fuera": 0.21977,
+      "Base de la liga": 0.23209,
+      "Poisson": 0.21623,
+      "Binomial negativa": 0.2164,
+      "Binomial negativa casa/fuera": 0.22027
+     },
+     "dif_mejor_vs_actual": [
+      -0.01171,
+      -0.01787,
+      -0.00425
+     ]
+    },
+    "loc>11.5": {
+     "n": 1352,
+     "tasa_real": 0.501,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23595,
+      "Frecuencia Bayes": 0.22569,
+      "Frecuencia casa/fuera": 0.22733,
+      "Base de la liga": 0.24045,
+      "Poisson": 0.22125,
+      "Binomial negativa": 0.22172,
+      "Binomial negativa casa/fuera": 0.22798
+     },
+     "dif_mejor_vs_actual": [
+      -0.0147,
+      -0.02092,
+      -0.00808
+     ]
+    },
+    "loc_mas": {
+     "n": 1352,
+     "tasa_real": 0.449,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23682,
+      "Frecuencia Bayes": 0.22928,
+      "Frecuencia casa/fuera": 0.23021,
+      "Base de la liga": 0.24837,
+      "Poisson": 0.2201,
+      "Binomial negativa": 0.22026,
+      "Binomial negativa casa/fuera": 0.22614
+     },
+     "dif_mejor_vs_actual": [
+      -0.01672,
+      -0.02233,
+      -0.01114
+     ]
+    },
+    "tot>21.5": {
+     "n": 1352,
+     "tasa_real": 0.654,
+     "mejor": "Poisson",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.21772,
+      "Frecuencia Bayes": 0.20446,
+      "Frecuencia casa/fuera": 0.20484,
+      "Base de la liga": 0.21374,
+      "Poisson": 0.19959,
+      "Binomial negativa": 0.19971,
+      "Binomial negativa casa/fuera": 0.20268
+     },
+     "dif_mejor_vs_actual": [
+      -0.01813,
+      -0.02448,
+      -0.01153
+     ]
+    },
+    "tot>24.5": {
+     "n": 1352,
+     "tasa_real": 0.433,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.22699,
+      "Frecuencia Bayes": 0.21808,
+      "Frecuencia casa/fuera": 0.21854,
+      "Base de la liga": 0.22489,
+      "Poisson": 0.2153,
+      "Binomial negativa": 0.21461,
+      "Binomial negativa casa/fuera": 0.21629
+     },
+     "dif_mejor_vs_actual": [
+      -0.01238,
+      -0.01889,
+      -0.00567
+     ]
+    },
+    "vis>10.5": {
+     "n": 1352,
+     "tasa_real": 0.644,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.23349,
+      "Frecuencia Bayes": 0.21599,
+      "Frecuencia casa/fuera": 0.21469,
+      "Base de la liga": 0.22496,
+      "Poisson": 0.2117,
+      "Binomial negativa": 0.21149,
+      "Binomial negativa casa/fuera": 0.21177
+     },
+     "dif_mejor_vs_actual": [
+      -0.022,
+      -0.02884,
+      -0.01497
+     ]
+    },
+    "vis>11.5": {
+     "n": 1352,
+     "tasa_real": 0.536,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.24494,
+      "Frecuencia Bayes": 0.23221,
+      "Frecuencia casa/fuera": 0.23054,
+      "Base de la liga": 0.24133,
+      "Poisson": 0.22424,
+      "Binomial negativa": 0.22372,
+      "Binomial negativa casa/fuera": 0.22578
+     },
+     "dif_mejor_vs_actual": [
+      -0.02122,
+      -0.02834,
+      -0.01429
+     ]
+    },
+    "vis_mas": {
+     "n": 1352,
+     "tasa_real": 0.478,
+     "mejor": "Binomial negativa",
+     "brier": {
+      "Actual (frecuencia, peor lado)": 0.24448,
+      "Frecuencia Bayes": 0.23407,
+      "Frecuencia casa/fuera": 0.23463,
+      "Base de la liga": 0.25095,
+      "Poisson": 0.22699,
+      "Binomial negativa": 0.22682,
+      "Binomial negativa casa/fuera": 0.2303
+     },
+     "dif_mejor_vs_actual": [
+      -0.01766,
+      -0.02535,
+      -0.01055
+     ]
+    }
+   },
+   "calibracion": {
+    "Binomial negativa": {
+     "0.0-0.1": {
+      "n": 27,
+      "estimado": 0.083,
+      "real": 0.222
+     },
+     "0.1-0.2": {
+      "n": 293,
+      "estimado": 0.164,
+      "real": 0.164
+     },
+     "0.2-0.3": {
+      "n": 858,
+      "estimado": 0.257,
+      "real": 0.247
+     },
+     "0.3-0.4": {
+      "n": 1620,
+      "estimado": 0.354,
+      "real": 0.368
+     },
+     "0.4-0.5": {
+      "n": 2149,
+      "estimado": 0.451,
+      "real": 0.463
+     },
+     "0.5-0.6": {
+      "n": 2220,
+      "estimado": 0.549,
+      "real": 0.582
+     },
+     "0.6-0.7": {
+      "n": 1748,
+      "estimado": 0.648,
+      "real": 0.661
+     },
+     "0.7-0.8": {
+      "n": 1197,
+      "estimado": 0.746,
+      "real": 0.749
+     },
+     "0.8-0.9": {
+      "n": 580,
+      "estimado": 0.843,
+      "real": 0.867
+     },
+     "0.9-1.0": {
+      "n": 124,
+      "estimado": 0.922,
+      "real": 0.944
+     }
+    },
+    "Actual (frecuencia, peor lado)": {
+     "0.1-0.2": {
+      "n": 789,
+      "estimado": 0.172,
+      "real": 0.313
+     },
+     "0.2-0.3": {
+      "n": 1453,
+      "estimado": 0.268,
+      "real": 0.352
+     },
+     "0.3-0.4": {
+      "n": 1990,
+      "estimado": 0.356,
+      "real": 0.453
+     },
+     "0.4-0.5": {
+      "n": 2194,
+      "estimado": 0.445,
+      "real": 0.515
+     },
+     "0.5-0.6": {
+      "n": 1866,
+      "estimado": 0.536,
+      "real": 0.611
+     },
+     "0.6-0.7": {
+      "n": 1766,
+      "estimado": 0.642,
+      "real": 0.714
+     },
+     "0.7-0.8": {
+      "n": 511,
+      "estimado": 0.756,
+      "real": 0.812
+     },
+     "0.8-0.9": {
+      "n": 205,
+      "estimado": 0.842,
+      "real": 0.854
+     },
+     "0.9-1.0": {
+      "n": 42,
+      "estimado": 0.931,
+      "real": 0.881
+     }
+    }
+   }
+  }
+ }
+}

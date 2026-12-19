@@ -1,0 +1,78 @@
+{
+ "n": 398,
+ "acierto_real": 0.606,
+ "probabilidades": {
+  "1/cuota bet365": {
+   "brier": 0.2379,
+   "media": 0.662
+  },
+  "frecuencia (bot)": {
+   "brier": 0.2664,
+   "media": 0.79
+  },
+  "modelo walk-forward": {
+   "brier": 0.2383,
+   "media": 0.679
+  },
+  "prob_aprendida (bot)": {
+   "brier": 0.2442,
+   "n": 323
+  }
+ },
+ "estrategias": {
+  "todos los candidatos": {
+   "n": 398,
+   "acierto": 0.606,
+   "roi": -0.0812,
+   "ic95": [
+    -0.1593,
+    -0.0094
+   ]
+  },
+  "bot: frecuencia > 1/cuota": {
+   "n": 398,
+   "acierto": 0.606,
+   "roi": -0.0812,
+   "ic95": [
+    -0.1593,
+    -0.0094
+   ]
+  },
+  "modelo: EV > 0": {
+   "n": 243,
+   "acierto": 0.613,
+   "roi": -0.0462,
+   "ic95": [
+    -0.1414,
+    0.0485
+   ]
+  },
+  "modelo: EV > +5 %": {
+   "n": 155,
+   "acierto": 0.594,
+   "roi": -0.0363,
+   "ic95": [
+    -0.1694,
+    0.0926
+   ]
+  },
+  "modelo: EV ≤ 0 (los que descartaría)": {
+   "n": 155,
+   "acierto": 0.594,
+   "roi": -0.1359,
+   "ic95": [
+    -0.2581,
+    -0.0238
+   ]
+  },
+  "modelo: EV > 0 y cuota 1,40-1,90": {
+   "n": 166,
+   "acierto": 0.596,
+   "roi": -0.0345,
+   "ic95": [
+    -0.1559,
+    0.0905
+   ]
+  }
+ }
+}
