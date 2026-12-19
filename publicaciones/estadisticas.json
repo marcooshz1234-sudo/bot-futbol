@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 21:59",
+ "actualizado": "2026-12-19 22:09",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4598,
-   "hoy": 33,
+   "seguidores": 4599,
+   "hoy": 34,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4598
+    4599
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5244,
- "total_hoy": 38,
+ "total": 5245,
+ "total_hoy": 39,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "22:00",
+  "hora": "22:30",
   "dia": "2026-12-19",
-  "titulo": "Picks de combilocas | domingo"
+  "titulo": "Combi x33,83"
  },
  "ayer": {
   "aciertos": 0,
@@ -413,7 +413,7 @@
   },
   "2026-12-19": {
    "instagram": 66,
-   "threads": 4598,
+   "threads": 4599,
    "telegram": 580
   }
  },
