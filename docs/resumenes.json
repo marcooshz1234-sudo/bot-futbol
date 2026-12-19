@@ -5849,14 +5849,14 @@
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 12,
+    "total": 13,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 12,
+      "pendiente": 13,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -5930,6 +5930,12 @@
         "titulo": "💶 RETO: DE 1€ A 153€ 💶",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-19-loca-th-1000-escudos",
+        "titulo": "⚡ COMBI SEVILLA – RACING SANTANDER ⚡",
+        "estado": "pendiente",
+        "cuota": 3.06
       }
     ],
     "picks": {
@@ -5937,6 +5943,6 @@
       "rojo": 0,
       "total": 58
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · pendiente\n⏳ 💶 RETO: DE 1€ A 153€ 💶 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · pendiente\n⏳ 💶 RETO: DE 1€ A 153€ 💶 · pendiente\n⏳ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
   }
 }
