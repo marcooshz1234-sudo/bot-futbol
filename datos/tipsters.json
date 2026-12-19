@@ -11875,5 +11875,45 @@
    "cuota_bet365": 3.6,
    "prob_cuota": 0.602
   }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45447",
+  "dia": "2026-12-19",
+  "local": "Valencia",
+  "visitante": "Espanyol",
+  "partido_id": 1570502,
+  "texto": "Valencia o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.35,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.28,
+   "prob_cuota": 0.741
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45447",
+  "dia": "2026-12-19",
+  "local": "Almeria",
+  "visitante": "Valladolid",
+  "partido_id": 1570070,
+  "texto": "Almeria o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.22,
+   "prob_cuota": 0.833
+  }
  }
 ]

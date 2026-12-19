@@ -27,6 +27,15 @@
    "resueltos_con_cuota": 17,
    "prob_cuota": 11.795
   },
+  "INSIDER": {
+   "n": 35,
+   "verdes": 23,
+   "rojos": 5,
+   "nulos": 0,
+   "unidades": 1.21,
+   "resueltos_con_cuota": 19,
+   "prob_cuota": 14.411
+  },
   "OC TIPSTER": {
    "n": 34,
    "verdes": 6,
@@ -35,15 +44,6 @@
    "unidades": 5.25,
    "resueltos_con_cuota": 8,
    "prob_cuota": 3.852
-  },
-  "INSIDER": {
-   "n": 33,
-   "verdes": 23,
-   "rojos": 5,
-   "nulos": 0,
-   "unidades": 1.21,
-   "resueltos_con_cuota": 19,
-   "prob_cuota": 14.411
   },
   "MERIDIANPICKS 🌐": {
    "n": 27,
@@ -303,7 +303,7 @@
    "prob_cuota": 13.682
   },
   "Double Chance Home/Draw": {
-   "n": 23,
+   "n": 25,
    "verdes": 18,
    "rojos": 5,
    "nulos": 0,
@@ -1674,7 +1674,7 @@
    "prob_cuota": 54.936
   },
   "Almeria": {
-   "n": 9,
+   "n": 10,
    "verdes": 6,
    "rojos": 3,
    "nulos": 0,
@@ -2443,11 +2443,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Valencia": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 266,
+   "n": 268,
    "verdes": 118,
    "rojos": 54,
    "nulos": 0,
@@ -2539,7 +2546,7 @@
    "prob_cuota": 8.554
   },
   "<1,50": {
-   "n": 77,
+   "n": 79,
    "verdes": 38,
    "rojos": 14,
    "nulos": 0,
@@ -2584,7 +2591,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 56,
+   "n": 57,
    "verdes": 20,
    "rojos": 7,
    "nulos": 0,
@@ -2647,7 +2654,7 @@
    "prob_cuota": 5.929
   },
   "Segunda División": {
-   "n": 11,
+   "n": 12,
    "verdes": 8,
    "rojos": 3,
    "nulos": 0,
@@ -2773,7 +2780,7 @@
    "prob_cuota": 42.451
   },
   "local": {
-   "n": 115,
+   "n": 117,
    "verdes": 74,
    "rojos": 32,
    "nulos": 0,
@@ -2793,7 +2800,7 @@
  },
  "por_que": {
   "—": {
-   "n": 367,
+   "n": 369,
    "verdes": 121,
    "rojos": 67,
    "nulos": 0,
@@ -2867,7 +2874,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 425,
+   "n": 427,
    "verdes": 154,
    "rojos": 74,
    "nulos": 0,
