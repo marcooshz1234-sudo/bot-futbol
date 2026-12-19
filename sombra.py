@@ -1,4 +1,4 @@
-"""20/12 (Marcos: «vale» al modo sombra). MODO SOMBRA del modelo nuevo: NO decide nada ni toca la publicación.
+"""20/12 (Marcos: «vale» al modo sombra; nombre: «EL BECARIO»). MODO SOMBRA del modelo nuevo: NO decide nada ni toca la publicación.
 
 Cada 10 min, para los partidos próximos (datos/proximos) y sus cuotas de bet365, apunta en datos/sombra/AAAA-MM.json:
   - p_modelo: probabilidad del modelo ganador del backtest (Poisson goles+xG para goles/resultado, binomial negativa
@@ -241,7 +241,7 @@ def main():
     if "--informe" in sys.argv:
         informe()
         return
-    print(f"Sombra: {anotar()} cuotas apuntadas con el modelo nuevo (no decide nada)")
+    print(f"El Becario (sombra): {anotar()} cuotas apuntadas con el modelo nuevo (no decide nada)")
 
 
 if __name__ == "__main__":
