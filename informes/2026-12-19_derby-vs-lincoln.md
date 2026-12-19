@@ -1,10 +1,10 @@
 # Derby – Lincoln
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Pride Park Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:35_
+_Actualizadas: 19/12 12:24_
 
 - **1X2:** 1 **2.40**  ·  X **3.25**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.53**

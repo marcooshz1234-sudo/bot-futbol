@@ -1,10 +1,42 @@
 # Castanet – Marseille
 **Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stadium de Toulouse
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 19/12 12:25_
+
+- **1X2:** 1 **21.00**  ·  X **9.00**  ·  2 **1.09**
+- **Doble oportunidad:** 1X **8.00**  ·  12 **1.07**  ·  X2 **1.01**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
+- **Goles más/menos:**
+    - 1,5: más **1.06** · menos **10.00**
+    - 2,5: más **1.25** · menos **4.00**
+    - 3,5: más **1.62** · menos **2.20**
+    - 4,5: más **2.38** · menos **1.53**
+    - 5,5: más **3.75** · menos **1.25**
+    - 6,5: más **7.00** · menos **1.10**
+    - 7,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **2.00** · menos **1.80**
+- **1X2 descanso:** 1 **15.00**  ·  X **3.75**  ·  2 **1.33**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
+- **To Win Either Half:** 1 **8.00**  ·  2 **1.05**
+- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.40**
+- **Win Both Halves:** 1 **101.00**  ·  2 **1.73**
+- **Results/Both Teams Score:** Home/Yes **34.00**  ·  Draw/Yes **11.00**  ·  Away/Yes **2.50**  ·  Home/No **41.00**  ·  Draw/No **29.00**  ·  Away/No **1.80**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
 
 ## Estadísticas de equipo
 | | Castanet (total) | Castanet en casa | Marseille (total) | Marseille fuera |

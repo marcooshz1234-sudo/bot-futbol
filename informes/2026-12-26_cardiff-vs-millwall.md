@@ -1,7 +1,7 @@
 # Cardiff – Millwall
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -61,7 +61,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Cardiff:** C. Chambers (baja, Jumpers Knee)
-**Millwall:** M. Luongo (baja, Jumpers Knee)
+**Millwall:** M. Luongo (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-01-21 · Championship: Millwall 2-2 Cardiff

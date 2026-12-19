@@ -1,7 +1,7 @@
 # Newcastle – Manchester City
 **Premier League** · Regular Season - 17 · 26/12/2026 21:00 (hora España) · St. James' Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
 _Actualizadas: 18/12 22:56_

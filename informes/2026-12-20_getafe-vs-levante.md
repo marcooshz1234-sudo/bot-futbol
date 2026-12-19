@@ -1,10 +1,10 @@
 # Getafe – Levante
 **LaLiga** · Regular Season - 17 · 20/12/2026 18:30 (hora España) · Coliseum Alfonso Pérez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:25_
 
 - **1X2:** 1 **2.45**  ·  X **3.10**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.36**  ·  X2 **1.53**
@@ -39,7 +39,7 @@ _Actualizadas: 19/12 05:36_
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **1.80**  ·  2 **2.00**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.50**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **5.00**
 - **Win Both Halves:** 1 **9.00**  ·  2 **11.00**
 - **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **6.50**  ·  Home/No **4.00**  ·  Draw/No **8.00**  ·  Away/No **5.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **12.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.10**
@@ -47,14 +47,14 @@ _Actualizadas: 19/12 05:36_
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.82**  ·  Menos de 4 **1.98**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
 - **Total ShotOnGoal:**
     - 8,5: más **2.00** · menos **1.73**
 - **ShotOnTarget 1x2:** 1 **1.91**  ·  X **7.00**  ·  2 **2.25**
 - **Total Shots:**
     - 25,5: más **1.83** · menos **1.83**
     - 26,5: más **1.91** · menos **1.80**
-- **Shots.1x2:** 1 **1.62**  ·  X **15.00**  ·  2 **2.30**
+- **Shots.1x2:** 1 **1.53**  ·  X **15.00**  ·  2 **2.60**
 - **Away Player Shots On Target Total:** Zaid Romero **19.00**  ·  Ivan Azon **10.00**  ·  Francho Serrano **17.00**  ·  Victor Garcia **34.00**  ·  Andres Garcia **34.00**  ·  Ivan Romero **17.00**  ·  Jorge Cabello **51.00**  ·  Oriol Rey **51.00**  ·  Roger Brugue **21.00**  ·  Adrian De la Fuente **12.00**  ·  Sebastian Boselli **23.00**  ·  Aissa Mandi **26.00**  ·  Ifeanyi Ndukwe **34.00**  ·  Nacho Perez **81.00**  ·  Paco Cortes **41.00**  ·  Mancha Davinchi **41.00**  ·  Jean Valou **29.00**  ·  Martin Satriano **8.50**  ·  Thiago Fernandez **41.00**  ·  Petar Ratkov **15.00**  ·  Jeremy Toljan **81.00**  ·  Enes Unal **12.00**  ·  Moya Borja Mayoral **10.00**  ·  Manuel Sanchez **126.00**  ·  Jon Ander Olasagasti **51.00**  ·  Mario Martin **19.00**  ·  Kiko Femenia **51.00**  ·  Huseini Nakoha **17.00**  ·  Ibrahima Danfakha **12.00**  ·  Yanis Musuayi **7.50**  ·  Ebrahima Drammeh **19.00**  ·  Manel Usedo **29.00**  ·  Marc Santos **81.00**  ·  Nemanja Gudelj **23.00**  ·  Jesus Martinez **67.00**  ·  Johan Mojica **81.00**  ·  Dani Carvajal **41.00**  ·  Hugo Sotelo **67.00**  ·  Mady Macalou **26.00**  ·  Bafode Gassama **19.00**  ·  Orel Mangala **81.00**  ·  Abdelkabir Abqar **13.00**  ·  Saba Sazonov **15.00**  ·  Ramon Terrats **41.00**  ·  Daniel Requena **23.00**  ·  Karl Etta **8.00**  ·  Alberto Risco **41.00**  ·  Dakonam Djene **13.00**  ·  Axel Tape **23.00**  ·  Enzo Bardeli **67.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.91** · menos **1.80**

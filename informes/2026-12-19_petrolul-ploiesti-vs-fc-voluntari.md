@@ -1,10 +1,10 @@
 # Petrolul Ploiesti – FC Voluntari
 **Liga I** · Regular Season - 20 · 19/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:35_
+_Actualizadas: 19/12 12:24_
 
 - **1X2:** 1 **1.57**  ·  X **3.60**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.25**  ·  X2 **2.20**
@@ -30,8 +30,10 @@ _Actualizadas: 19/12 05:35_
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.85** · menos **1.95**
-- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
+    - 9,5: más **1.80** · menos **1.91**
+    - 10: más **1.85** · menos **1.95**
+    - 10,5: más **2.10** · menos **1.67**
+- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.30**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -46,10 +48,10 @@ _Actualizadas: 19/12 05:35_
 - **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **9.50**  ·  Home/No **2.75**  ·  Draw/No **12.00**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.83** · menos **1.83**
+    - 5,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
+    - 3,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 
 ## Estadísticas de equipo
 | | Petrolul Ploiesti (total) | Petrolul Ploiesti en casa | FC Voluntari (total) | FC Voluntari fuera |

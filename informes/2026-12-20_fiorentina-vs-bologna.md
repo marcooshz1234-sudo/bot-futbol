@@ -1,17 +1,17 @@
 # Fiorentina – Bologna
 **Serie A** · Regular Season - 16 · 20/12/2026 12:30 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:24_
 
 - **1X2:** 1 **2.25**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.62**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.06** · menos **10.00**
-    - 1,5: más **1.30** · menos **3.50**
+    - 1,5: más **1.28** · menos **3.75**
     - 2,5: más **1.91** · menos **1.91**
     - 3,5: más **3.40** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**

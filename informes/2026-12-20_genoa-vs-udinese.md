@@ -1,10 +1,10 @@
 # Genoa – Udinese
 **Serie A** · Regular Season - 16 · 20/12/2026 18:00 (hora España) · Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:25_
 
 - **1X2:** 1 **2.30**  ·  X **3.00**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.36**  ·  X2 **1.57**
@@ -52,7 +52,7 @@ _Actualizadas: 19/12 05:36_
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
     - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 - **Home Team Total Cards:**
     - 1,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**
@@ -64,7 +64,7 @@ _Actualizadas: 19/12 05:36_
 - **Total Shots:**
     - 25,5: más **1.73** · menos **2.00**
     - 27,5: más **1.91** · menos **1.80**
-- **Shots.1x2:** 1 **1.57**  ·  X **15.00**  ·  2 **2.40**
+- **Shots.1x2:** 1 **1.57**  ·  X **15.00**  ·  2 **2.50**
 - **Away Player Shots On Target Total:** Jesper Karlstrom **67.00**  ·  Leo Ostigard **13.00**  ·  Mikael Egill Ellertsson **41.00**  ·  Mario Mitaj **34.00**  ·  Sebastian Otoa **15.00**  ·  Hamed Traore **51.00**  ·  Giorgi Chakvetadze **41.00**  ·  Milutin Osmajic **13.00**  ·  Juan David Arizala **51.00**  ·  Jakub Piotrowski **11.00**  ·  Robinho Junior **41.00**  ·  Alexsandro Amorim **51.00**  ·  Giulio Vinciati **23.00**  ·  Vakoun Bayo **21.00**  ·  Cody Drameh **41.00**  ·  Elias Havel **17.00**  ·  Mergim Vojvoda **51.00**  ·  Nicolo Bertola **13.00**  ·  Unai Gomez **41.00**  ·  Lennon Miller **81.00**  ·  Nicolo Zaniolo **11.00**  ·  Johan Vasquez **17.00**  ·  Samuel Wiafe **23.00**  ·  Mamedi Doucoure **26.00**  ·  Gael Lafont **41.00**  ·  Lazar Jovanovic **15.00**  ·  Lukas Klisys **23.00**  ·  David Puczka **51.00**  ·  Franz-Ethan Meichtry **41.00**  ·  Marcelo Vaz **51.00**  ·  Vitinha Oliveira **12.00**  ·  David Alaba **151.00**  ·  Stephan El Shaarawy **41.00**  ·  Tommaso Baldanzi **34.00**  ·  Djibril Sow **21.00**  ·  Alessandro Marcandalli **21.00**  ·  Alessandro Zanoli **81.00**  ·  Morten Frendrup **51.00**  ·  Stefano Sabelli **101.00**  ·  Junior Messias **19.00**  ·  Christian Kabasele **15.00**  ·  Enzo Ebosse **23.00**  ·  Hassane Kamara **101.00**  ·  James Abankwah **29.00**  ·  Jurgen Ekkelenkamp **29.00**  ·  Keinan Davis **13.00**  ·  Kingsley Ehizibue **67.00**  ·  Matteo Palma **23.00**  ·  Oier Zarraga **51.00**  ·  Sandi Lovric **51.00**  ·  Oumar Solet **17.00**  ·  Lorenzo Venturino **41.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.80** · menos **1.91**

@@ -1,12 +1,12 @@
 # GO Ahead Eagles – Ajax
 **Eredivisie** · Regular Season - 17 · 20/12/2026 16:45 (hora España) · De Adelaarshorst
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:25_
 
-- **1X2:** 1 **4.75**  ·  X **4.50**  ·  2 **1.62**
+- **1X2:** 1 **4.50**  ·  X **4.60**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.18**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**

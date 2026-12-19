@@ -1,10 +1,10 @@
 # Uta Arad – Universitatea Cluj
 **Liga I** · Regular Season - 20 · 20/12/2026 16:00 (hora España) · Arena Francisc Neuman
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:25_
 
 - **1X2:** 1 **2.50**  ·  X **3.20**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
@@ -29,7 +29,7 @@ _Actualizadas: 19/12 05:36_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **1.91**
+    - 9,5: más **1.82** · menos **1.98**
     - 10: más **1.85** · menos **1.95**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.30**

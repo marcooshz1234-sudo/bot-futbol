@@ -19683,16 +19683,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Cordoba",
-  "cuota": 2.2,
+  "cuota": 2.25,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.013,
-  "movimiento": -0.022,
-  "ventaja": 0.195,
-  "prob_aprendida": 0.513,
+  "valor_mercado": 0.009,
+  "movimiento": 0.0,
+  "ventaja": 0.206,
+  "prob_aprendida": 0.512,
   "acierto": null
  },
  "1575577|Home Player Shots|Miguel Baeza - 1": {
@@ -19978,10 +19978,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.036,
+  "valor_mercado": -0.011,
   "movimiento": 0.068,
   "ventaja": 0.172,
-  "prob_aprendida": 0.616,
+  "prob_aprendida": 0.637,
   "acierto": null
  },
  "1570497|Total - Home|Over 0.5": {
@@ -20000,7 +20000,7 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.018,
+  "valor_mercado": 0.006,
   "movimiento": 0.092,
   "ventaja": 0.151,
   "prob_aprendida": 0.627,
@@ -20066,10 +20066,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.006,
+  "valor_mercado": -0.056,
   "movimiento": 0.031,
   "ventaja": 0.201,
-  "prob_aprendida": 0.605,
+  "prob_aprendida": 0.611,
   "acierto": null
  }
 }

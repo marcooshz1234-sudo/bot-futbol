@@ -1,0 +1,134 @@
+# Chaves – Torreense
+**Segunda Liga** · Regular Season - 16 · 27/12/2026 12:00 (hora España) · Estadio Municipal de Chaves
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Chaves (total) | Chaves en casa | Torreense (total) | Torreense fuera |
+|---|---|---|---|---|
+| Partidos analizados | 17 | 8 | 20 | 10 |
+| Forma (últimos 5) | DVEED | DEDVV | EDEED | EDEED |
+| Balance | 5V 4E 8D | 3V 2E 3D | 4V 7E 9D | 2V 4E 4D |
+| Goles a favor / partido | 1,24 | 1,38 | 1,20 | 1,10 |
+| Goles en contra / partido | 1,76 | 1,62 | 1,65 | 1,40 |
+| Goles a favor 1ª parte | 0,59 | 0,50 | 0,55 | 0,50 |
+| Goles a favor 2ª parte | 0,65 | 0,88 | 0,65 | 0,60 |
+| Goles en contra 1ª parte | 0,59 | 0,62 | 0,55 | 0,30 |
+| Goles en contra 2ª parte | 1,18 | 1,00 | 1,10 | 1,10 |
+| Más de 1,5 goles | 76% | 75% | 75% | 70% |
+| Más de 2,5 goles | 59% | 62% | 65% | 50% |
+| Más de 3,5 goles | 41% | 38% | 40% | 30% |
+| Ambos marcan | 65% | 75% | 65% | 60% |
+| Portería a cero | 12% | 12% | 25% | 30% |
+| Se queda sin marcar | 29% | 12% | 25% | 30% |
+| xG a favor | – | – | 0,84 | 0,83 |
+| xG en contra | – | – | 1,99 | 2,48 |
+| Tiros / partido | 9,1 | 10,3 | 9,9 | 9,9 |
+| Tiros a puerta / partido | 4,0 | 4,7 | 3,4 | 3,3 |
+| Tiros recibidos | 13,4 | 9,3 | 17,8 | 19,4 |
+| Tiros a puerta recibidos | 5,0 | 3,0 | 5,5 | 4,9 |
+| Posesión media % | 46 | 51 | 44 | 43 |
+| Córners a favor | 2,4 | 3,0 | 2,9 | 2,6 |
+| Córners en contra | 3,2 | 1,7 | 5,1 | 5,3 |
+| Córners a favor 1ª parte | 1,1 | 1,2 | 1,2 | 1,3 |
+| Córners a favor 2ª parte | 1,3 | 1,8 | 1,8 | 1,2 |
+| Córners totales del partido | 5,6 | 4,7 | 8,1 | 7,9 |
+| Córners totales 1ª parte | 2,6 | 1,8 | 3,6 | 3,8 |
+| Córners totales 2ª parte | 3,0 | 2,8 | 4,5 | 4,1 |
+| Más de 8,5 córners | 46% | 33% | 56% | 56% |
+| Más de 9,5 córners | 38% | 33% | 56% | 56% |
+| Más de 10,5 córners | 8% | 0% | 39% | 44% |
+| Faltas cometidas | 15,0 | – | 13,0 | 12,2 |
+| Faltas recibidas | 11,0 | – | 14,5 | 14,8 |
+| Amarillas propias | 2,4 | 2,2 | 2,3 | 2,1 |
+| Amarillas del rival | 1,8 | 2,0 | 2,7 | 2,8 |
+| Rojas / partido | 0,08 | 0,00 | 0,33 | 0,56 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Chaves | Recibe Chaves | Tarjetas Chaves | Goles Torreense | Recibe Torreense | Tarjetas Torreense |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 4 | 2 | 3 | 2 | 0 |
+| 16-30' | 1 | 2 | 6 | 5 | 5 | 7 |
+| 31-45' | 5 | 4 | 13 | 3 | 4 | 12 |
+| 46-60' | 0 | 6 | 4 | 4 | 7 | 10 |
+| 61-75' | 3 | 4 | 7 | 2 | 6 | 13 |
+| 76-90' | 8 | 10 | 16 | 7 | 9 | 16 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-04-11 · Segunda Liga: Chaves 2-0 Torreense
+- 2025-11-30 · Segunda Liga: Torreense 0-2 Chaves
+- 2025-02-23 · Segunda Liga: Torreense 1-2 Chaves
+- 2024-09-28 · Segunda Liga: Chaves 2-1 Torreense
+- 2016-12-14 · Taça de Portugal: Torreense 2-3 Chaves
+
+## Últimos partidos de Chaves
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-15 | Segunda Liga | Chaves 0-1 FC Porto B | casa | 7-3 | 13 (5) - 5 (2) | 2-1 |
+| 2026-12-07 | Segunda Liga | União de Leiria 2-4 Chaves | fuera | 5-6 | 11 (6) - 9 (4) | 0-3 |
+| 2026-11-28 | Segunda Liga | Chaves 1-1 Tondela | casa | 3-5 | 7 (4) - 12 (3) | 4-4 |
+| 2026-11-21 | Taça de Portugal | Maritimo 0-0 Chaves | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-15 | Segunda Liga | Leixoes 2-0 Chaves | fuera | 2-7 | 3 (2) - 20 (6) | 5-1 |
+| 2026-11-07 | Segunda Liga | Chaves 2-3 Penafiel | casa | 8-2 | 11 (5) - 11 (4) | 1-1 |
+
+## Jugadores de Chaves
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| João Valido | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
+| Léo Alaba | D | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 2,0 | 0 | 0 |
+| Tiago Simões | D | 1 | 90 | 0 | 0 | 2 | 2,0 | 1 | 1,0 | 1 | 0 | 0,0 | 1 | 0 |
+| Ricardo Alves | D | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 2,0 | 0 | 0 |
+| Aílson Tavares | M | 1 | 90 | 0 | 0 | 1 | 1,0 | 0 | 0,0 | 2 | 1 | 1,0 | 0 | 0 |
+| Gilberto García | M | 1 | 90 | 0 | 0 | 1 | 1,0 | 1 | 1,0 | 1 | 0 | 0,0 | 0 | 0 |
+| Robyn Esajas | F | 1 | 80 | 0 | 0 | 3 | 3,0 | 1 | 1,0 | 0 | 1 | 1,0 | 0 | 0 |
+| Néstor Araujo | D | 1 | 70 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| André Rodrigues | M | 1 | 69 | 1 | 0 | 1 | 1,0 | 1 | 1,0 | 1 | 2 | 2,0 | 0 | 0 |
+| Wilson Tavares | F | 1 | 69 | 0 | 0 | 1 | 1,0 | 0 | 0,0 | 0 | 1 | 1,0 | 0 | 0 |
+| Costinha | F | 1 | 60 | 0 | 1 | 1 | 1,0 | 1 | 1,0 | 0 | 2 | 2,0 | 0 | 0 |
+| Marcos Andre | F | 1 | 30 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| Pedro Pelágio | M | 1 | 21 | 0 | 0 | 1 | 1,0 | 1 | 1,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Gabriel Souza | F | 1 | 21 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| Mamadou Tounkara | D | 1 | 20 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Kiko Pereira | D | 1 | 10 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
+
+## Últimos partidos de Torreense
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-14 | Segunda Liga | Felgueiras 1932 1-1 Torreense | fuera | 1-0 | 6 (2) - 12 (5) | 2-1 |
+| 2026-12-10 | Europa League | Real Sociedad 3-2 Torreense | fuera | 2-11 | 9 (4) - 27 (7) | 3-2 |
+| 2026-12-06 | Segunda Liga | Torreense 2-2 Sporting CP B | casa | 6-7 | 19 (6) - 11 (3) | 5-2 |
+| 2026-11-30 | Segunda Liga | Academica 0-0 Torreense | fuera | 8-7 | 16 (7) - 22 (5) | 1-7 |
+| 2026-11-26 | Europa League | Torreense 1-2 Celtic | casa | 3-7 | 11 (3) - 14 (6) | 3-1 |
+| 2026-11-22 | Taça de Portugal | Torreense 1-3 Benfica | casa | 1-6 | 11 (3) - 24 (8) | 6-2 |
+
+## Jugadores de Torreense
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Volnei Feltes | D | 8 | 720 | 1 | 0 | 5 | 0,6 | 2 | 0,2 | 7 | 2 | 0,2 | 2 | 0 |
+| Javi Vázquez | D | 8 | 717 | 1 | 3 | 6 | 0,8 | 3 | 0,4 | 3 | 12 | 1,5 | 1 | 0 |
+| Alejandro Alfaro | M | 8 | 677 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 12 | 8 | 1,0 | 3 | 0 |
+| M. Diadie | D | 7 | 614 | 0 | 0 | 4 | 0,6 | 0 | 0,0 | 6 | 4 | 0,6 | 1 | 1 |
+| João Marques | M | 8 | 552 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 10 | 19 | 2,4 | 2 | 0 |
+| D. Jean | M | 8 | 504 | 1 | 1 | 6 | 0,8 | 1 | 0,1 | 6 | 8 | 1,0 | 3 | 0 |
+| A. Oudrhiri | M | 7 | 478 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 6 | 6 | 0,9 | 1 | 0 |
+| Manu Pozo | M | 7 | 427 | 2 | 0 | 8 | 1,1 | 5 | 0,7 | 4 | 7 | 1,0 | 1 | 0 |
+| David Bruno | D | 7 | 416 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 6 | 4 | 0,6 | 1 | 0 |
+| Lucas Paes | G | 5 | 388 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,4 | 0 | 0 |
+| M. Drammeh | F | 8 | 340 | 2 | 0 | 11 | 1,4 | 5 | 0,6 | 8 | 10 | 1,2 | 1 | 0 |
+| J. Mutombo | D | 5 | 321 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 8 | 6 | 1,2 | 3 | 0 |
+| M. Abubakari | F | 5 | 287 | 1 | 0 | 10 | 2,0 | 3 | 0,6 | 3 | 6 | 1,2 | 1 | 0 |
+| Adriel | G | 3 | 236 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,3 | 0 | 1 |
+| Stopira | D | 5 | 198 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,2 | 1 | 0 |
+| L. Quintero | F | 6 | 178 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 2 | 0 | 0,0 | 0 | 0 |
+| K. Zoabi | F | 4 | 177 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 2 | 0,5 | 0 | 0 |
+| André Simões | M | 6 | 96 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 3 | 0,5 | 0 | 0 |
+| Jorge Aguirre | F | 3 | 92 | 2 | 0 | 2 | 0,7 | 2 | 0,7 | 2 | 1 | 0,3 | 0 | 1 |
+| Lisandru Olmeta | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

@@ -1,12 +1,12 @@
 # Middlesbrough – Portsmouth
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Riverside Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:35_
+_Actualizadas: 19/12 12:24_
 
-- **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **7.50**
+- **1X2:** 1 **1.44**  ·  X **4.50**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
@@ -30,7 +30,7 @@ _Actualizadas: 19/12 05:35_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **5.00** · menos **1.17**
 - **Córners más/menos:**
-    - 10,5: más **1.95** · menos **1.85**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.33**  ·  X **9.50**  ·  2 **3.75**
 - **Tarjetas más/menos:**
     - 3,5: más **1.83** · menos **1.83**
@@ -45,18 +45,18 @@ _Actualizadas: 19/12 05:35_
 - **To Win Either Half:** 1 **1.25**  ·  2 **3.50**
 - **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **8.00**
 - **Win Both Halves:** 1 **3.50**  ·  2 **29.00**
-- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **6.00**  ·  Away/Yes **15.00**  ·  Home/No **2.25**  ·  Draw/No **12.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.50**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **6.00**  ·  Away/Yes **13.00**  ·  Home/No **2.25**  ·  Draw/No **12.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
     - 6,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 3,5: más **1.80** · menos **1.91**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.10**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.00**  ·  Menos de 5 **1.80**
 - **Home Team Total Cards:**
-    - 1,5: más **1.80** · menos **1.91**
+    - 1,5: más **1.91** · menos **1.80**
 - **Away Team Total Cards:**
     - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.20** · menos **1.62**
+    - 2,5: más **2.50** · menos **1.50**
 - **Total ShotOnGoal:**
     - 8,5: más **1.83** · menos **1.83**
 - **ShotOnTarget 1x2:** 1 **1.22**  ·  X **9.00**  ·  2 **5.50**

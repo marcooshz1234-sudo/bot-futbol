@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19 06:05",
+ "generado": "2026-12-19 12:26",
  "picks_usados": 847,
  "aciertos": 525,
  "prometido_medio": 0.706,
@@ -2201,11 +2201,6 @@
    "n": 2,
    "aciertos": 1
   },
-  "equipo|Lecce|Corners Over/Under|Over 2.5": {
-   "ajuste": 0.0419,
-   "n": 1,
-   "aciertos": 1
-  },
   "equipo|Corvinul Hunedoara|Double Chance|o empate": {
    "ajuste": 0.0384,
    "n": 1,
@@ -2213,6 +2208,11 @@
   },
   "jugador|Mattia Zaccagni|tiros": {
    "ajuste": 0.0313,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Lecce|Corners Over/Under|Over 2.5": {
+   "ajuste": 0.0419,
    "n": 1,
    "aciertos": 1
   },

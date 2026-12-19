@@ -1,10 +1,58 @@
 # Union Cosnoise – Auxerre
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 19/12 12:24_
+
+- **1X2:** 1 **26.00**  ·  X **15.00**  ·  2 **1.05**
+- **Doble oportunidad:** 1X **11.00**  ·  12 **1.03**  ·  X2 **1.01**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 2,5: más **1.11** · menos **6.50**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.67** · menos **2.10**
+    - 5,5: más **2.38** · menos **1.53**
+    - 6,5: más **3.75** · menos **1.25**
+    - 7,5: más **6.50** · menos **1.11**
+    - 8,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.38** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.18**
+    - 4,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.80** · menos **1.91**
+    - 1,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 1,5: más **1.05** · menos **11.00**
+    - 2,5: más **1.20** · menos **4.33**
+    - 3,5: más **1.53** · menos **2.38**
+    - 4,5: más **2.20** · menos **1.62**
+    - 5,5: más **3.50** · menos **1.28**
+    - 6,5: más **6.00** · menos **1.12**
+    - 7,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 10: más **1.88** · menos **1.92**
+    - 10,5: más **2.10** · menos **1.67**
+- **1X2 descanso:** 1 **15.00**  ·  X **4.75**  ·  2 **1.22**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **1.91**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **8.00**  ·  2 **1.02**
+- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.25**
+- **Win Both Halves:** 1 **101.00**  ·  2 **1.53**
+- **Results/Both Teams Score:** Home/Yes **34.00**  ·  Draw/Yes **15.00**  ·  Away/Yes **2.05**  ·  Home/No **51.00**  ·  Draw/No **34.00**  ·  Away/No **1.91**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **2.30**  ·  u/yes 2.5 **34.00**  ·  u/no 2.5 **7.50**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.05**  ·  Menos de 5 **1.75**
 
 ## Estadísticas de equipo
 | | Union Cosnoise (total) | Union Cosnoise en casa | Auxerre (total) | Auxerre fuera |

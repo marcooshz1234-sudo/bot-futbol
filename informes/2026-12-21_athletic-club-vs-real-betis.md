@@ -1,18 +1,18 @@
 # Athletic Club – Real Betis
 **LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:37_
+_Actualizadas: 19/12 12:26_
 
-- **1X2:** 1 **1.91**  ·  X **3.80**  ·  2 **3.70**
+- **1X2:** 1 **1.90**  ·  X **3.80**  ·  2 **3.80**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.25**  ·  X2 **1.83**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.67** · menos **2.20**
+    - 2,5: más **1.73** · menos **2.10**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
@@ -44,7 +44,7 @@ _Actualizadas: 19/12 05:37_
 - **To Win Either Half:** 1 **1.50**  ·  2 **2.20**
 - **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **4.33**
 - **Win Both Halves:** 1 **5.50**  ·  2 **15.00**
-- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.75**  ·  Draw/No **13.00**  ·  Away/No **7.00**
+- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.50**  ·  Draw/No **13.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**

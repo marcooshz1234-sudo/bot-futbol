@@ -1,51 +1,50 @@
 # Leeds – Fulham
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Elland Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:35_
+_Actualizadas: 19/12 12:24_
 
-- **1X2:** 1 **1.80**  ·  X **3.70**  ·  2 **4.33**
-- **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **1.95**
-- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
+- **1X2:** 1 **1.85**  ·  X **3.50**  ·  2 **4.10**
+- **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
-    - 1,5: más **1.33** · menos **3.40**
-    - 2,5: más **2.00** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.30**
-    - 4,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.10** · menos **1.73**
+    - 3,5: más **3.75** · menos **1.28**
+    - 4,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
-    - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **10.00** · menos **1.06**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
     - 0,5: más **1.53** · menos **2.38**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
     - 9,5: más **1.85** · menos **1.95**
-- **Córners 1X2:** 1 **1.57**  ·  X **8.50**  ·  2 **2.75**
+- **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.75**
 - **Tarjetas más/menos:**
     - 3,5: más **1.80** · menos **1.91**
-- **1X2 descanso:** 1 **2.40**  ·  X **2.20**  ·  2 **4.75**
+- **1X2 descanso:** 1 **2.50**  ·  X **2.20**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 2,5: más **5.50** · menos **1.14**
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.62**
-- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **6.00**
-- **Win Both Halves:** 1 **5.50**  ·  2 **19.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **10.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.25**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.50**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **6.00**
+- **Win Both Halves:** 1 **6.00**  ·  2 **17.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **9.00**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
 - **Home Corners Over/Under:**
     - 5,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
@@ -67,9 +66,9 @@ _Actualizadas: 19/12 05:35_
 - **Home Player Shots:** Melvin Bard - 1 **2.20**  ·  Melvin Bard - 2 **7.00**  ·  Melvin Bard - 3 **21.00**  ·  Melvin Bard - 4 **21.00**  ·  Lukas Nmecha - 1 **1.03**  ·  Dominic Calvert-Lewin - 1 **1.03**  ·  Daniel James - 1 **1.05**  ·  Harry Wilson - 1 **1.10**  ·  Anton Stach - 1 **1.08**  ·  Ao Tanaka - 1 **1.22**  ·  Sean Longstaff - 1 **1.25**  ·  Jaka Bijol - 1 **1.53**  ·  Jayden Bogle - 1 **1.28**  ·  James Justin - 1 **1.33**  ·  Alfie Cresswell - 1 **1.53**  ·  Tarik Muharemovic - 1 **1.83**  ·  Ethan Ampadu - 1 **1.83**  ·  Nico Elvedi - 1 **1.83**  ·  Joe Rodon - 1 **2.00**  ·  Lukas Nmecha - 2 **1.20**  ·  Dominic Calvert-Lewin - 2 **1.18**  ·  Daniel James - 2 **1.25**  ·  Harry Wilson - 2 **1.50**  ·  Anton Stach - 2 **1.44**  ·  Ao Tanaka - 2 **2.00**  ·  Sean Longstaff - 2 **2.10**  ·  Jaka Bijol - 2 **3.40**  ·  Jayden Bogle - 2 **2.20**  ·  James Justin - 2 **2.50**  ·  Alfie Cresswell - 2 **3.40**  ·  Tarik Muharemovic - 2 **5.00**  ·  Ethan Ampadu - 2 **5.00**  ·  Nico Elvedi - 2 **5.00**  ·  Joe Rodon - 2 **6.00**  ·  Lukas Nmecha - 3 **1.62**  ·  Dominic Calvert-Lewin - 3 **1.53**  ·  Daniel James - 3 **1.73**  ·  Harry Wilson - 3 **2.50**  ·  Anton Stach - 3 **2.20**  ·  Ao Tanaka - 3 **3.75**  ·  Sean Longstaff - 3 **4.00**  ·  Jaka Bijol - 3 **9.00**  ·  Jayden Bogle - 3 **4.50**  ·  James Justin - 3 **5.50**  ·  Alfie Cresswell - 3 **9.00**  ·  Tarik Muharemovic - 3 **15.00**  ·  Ethan Ampadu - 3 **15.00**  ·  Nico Elvedi - 3 **15.00**  ·  Joe Rodon - 3 **19.00**  ·  Lukas Nmecha - 4 **2.50**  ·  Dominic Calvert-Lewin - 4 **2.25**  ·  Daniel James - 4 **2.75**  ·  Harry Wilson - 4 **4.50**  ·  Anton Stach - 4 **4.00**  ·  Ao Tanaka - 4 **9.00**  ·  Sean Longstaff - 4 **10.00**  ·  Jaka Bijol - 4 **21.00**  ·  Jayden Bogle - 4 **11.00**  ·  James Justin - 4 **13.00**  ·  Alfie Cresswell - 4 **21.00**  ·  Lukas Nmecha - 5 **4.00**  ·  Dominic Calvert-Lewin - 5 **3.75**  ·  Daniel James - 5 **5.00**  ·  Harry Wilson - 5 **10.00**  ·  Anton Stach - 5 **8.00**  ·  Lukas Nmecha - 6 **8.00**  ·  Dominic Calvert-Lewin - 6 **7.00**  ·  Daniel James - 6 **10.00**  ·  Harry Wilson - 6 **19.00**  ·  Anton Stach - 6 **17.00**  ·  Lukas Nmecha - 7 **15.00**  ·  Dominic Calvert-Lewin - 7 **13.00**  ·  Daniel James - 7 **19.00**  ·  Lukas Nmecha - 8 **21.00**  ·  Dominic Calvert-Lewin - 8 **21.00**  ·  Jean-Matteo Bahoya - 1 **1.14**  ·  Jean-Matteo Bahoya - 2 **1.67**  ·  Jean-Matteo Bahoya - 3 **3.00**  ·  Jean-Matteo Bahoya - 4 **6.00**  ·  Jean-Matteo Bahoya - 5 **13.00**  ·  Jean-Matteo Bahoya - 6 **21.00**  ·  Tarik Muharemovic - 4 **21.00**  ·  Gabriel Gudmundsson - 1 **1.73**  ·  Gabriel Gudmundsson - 2 **4.33**  ·  Gabriel Gudmundsson - 3 **13.00**  ·  Gabriel Gudmundsson - 4 **21.00**  ·  Sean Longstaff - 5 **21.00**  ·  Ao Tanaka - 5 **19.00**  ·  Jayden Bogle - 5 **21.00**  ·  Ilia Gruev - 1 **1.83**  ·  Ilia Gruev - 2 **5.00**  ·  Ilia Gruev - 3 **15.00**  ·  Harry Wilson - 7 **21.00**  ·  Lukas Nmecha - 9 **21.00**  ·  Dominic Calvert-Lewin - 9 **21.00**
 - **Away Player Shots:** Manuel Angel - 1 **1.80**  ·  Manuel Angel - 2 **4.50**  ·  Manuel Angel - 3 **13.00**  ·  Rodrigo Muniz - 1 **1.06**  ·  Gonzalo Garcia - 1 **1.10**  ·  Cesar Palacios - 1 **1.22**  ·  Kevin Macedo - 1 **1.17**  ·  Alex Iwobi - 1 **1.25**  ·  Shea Charles - 1 **1.50**  ·  Timothy Castagne - 1 **1.73**  ·  Harrison Reed - 1 **2.10**  ·  Antonee Robinson - 1 **3.00**  ·  Kenny Tete - 1 **2.00**  ·  Sander Berge - 1 **1.67**  ·  Jorge Cuenca - 1 **6.00**  ·  Calvin Bassey - 1 **3.00**  ·  Joachim Andersen - 1 **2.62**  ·  Rodrigo Muniz - 2 **1.30**  ·  Gonzalo Garcia - 2 **1.50**  ·  Cesar Palacios - 2 **2.00**  ·  Kevin Macedo - 2 **1.73**  ·  Alex Iwobi - 2 **2.00**  ·  Shea Charles - 2 **3.25**  ·  Timothy Castagne - 2 **4.33**  ·  Harrison Reed - 2 **6.50**  ·  Antonee Robinson - 2 **11.00**  ·  Kenny Tete - 2 **5.50**  ·  Sander Berge - 2 **4.00**  ·  Jorge Cuenca - 2 **8.00**  ·  Calvin Bassey - 2 **11.00**  ·  Joachim Andersen - 2 **10.00**  ·  Rodrigo Muniz - 3 **1.83**  ·  Gonzalo Garcia - 3 **2.38**  ·  Cesar Palacios - 3 **4.00**  ·  Kevin Macedo - 3 **3.00**  ·  Alex Iwobi - 3 **4.00**  ·  Shea Charles - 3 **8.00**  ·  Timothy Castagne - 3 **13.00**  ·  Harrison Reed - 3 **19.00**  ·  Antonee Robinson - 3 **21.00**  ·  Kenny Tete - 3 **17.00**  ·  Sander Berge - 3 **11.00**  ·  Jorge Cuenca - 3 **21.00**  ·  Rodrigo Muniz - 4 **3.25**  ·  Gonzalo Garcia - 4 **4.33**  ·  Cesar Palacios - 4 **10.00**  ·  Kevin Macedo - 4 **6.00**  ·  Alex Iwobi - 4 **10.00**  ·  Shea Charles - 4 **21.00**  ·  Timothy Castagne - 4 **21.00**  ·  Rodrigo Muniz - 5 **6.00**  ·  Gonzalo Garcia - 5 **10.00**  ·  Cesar Palacios - 5 **21.00**  ·  Kevin Macedo - 5 **13.00**  ·  Alex Iwobi - 5 **21.00**  ·  Rodrigo Muniz - 6 **11.00**  ·  Gonzalo Garcia - 6 **19.00**  ·  Rodrigo Muniz - 7 **21.00**  ·  Kevin Macedo - 6 **21.00**  ·  David Affengruber - 1 **2.62**  ·  David Affengruber - 2 **10.00**  ·  David Affengruber - 3 **21.00**  ·  Tom Cairney - 1 **1.67**  ·  Tom Cairney - 2 **3.75**  ·  Tom Cairney - 3 **11.00**  ·  Tom Cairney - 4 **21.00**
 - **Player Fouls Committed:** 1 **1.91**  ·  2 **6.00**  ·  3 **19.00**  ·  4 **26.00**  ·  5 **26.00**  ·  Melvin Bard - 1 **1.67**  ·  Melvin Bard - 2 **4.33**  ·  Melvin Bard - 3 **13.00**  ·  Lukas Nmecha - 1 **1.62**  ·  Dominic Calvert-Lewin - 1 **1.30**  ·  Daniel James - 1 **1.83**  ·  Harry Wilson - 1 **1.73**  ·  Anton Stach - 1 **1.33**  ·  Ao Tanaka - 1 **1.25**  ·  Sean Longstaff - 1 **1.44**  ·  Jaka Bijol - 1 **1.73**  ·  Jayden Bogle - 1 **1.22**  ·  James Justin - 1 **1.62**  ·  Alfie Cresswell - 1 **1.53**  ·  Tarik Muharemovic - 1 **1.62**  ·  Ethan Ampadu - 1 **1.28**  ·  Nico Elvedi - 1 **1.53**  ·  Joe Rodon - 1 **1.83**  ·  Lukas Nmecha - 2 **4.00**  ·  Dominic Calvert-Lewin - 2 **2.38**  ·  Daniel James - 2 **5.50**  ·  Harry Wilson - 2 **4.50**  ·  Anton Stach - 2 **2.50**  ·  Ao Tanaka - 2 **2.10**  ·  Sean Longstaff - 2 **3.25**  ·  Jaka Bijol - 2 **4.50**  ·  Jayden Bogle - 2 **2.00**  ·  James Justin - 2 **3.75**  ·  Alfie Cresswell - 2 **3.50**  ·  Tarik Muharemovic - 2 **4.00**  ·  Ethan Ampadu - 2 **2.25**  ·  Nico Elvedi - 2 **3.50**  ·  Joe Rodon - 2 **5.50**  ·  Lukas Nmecha - 3 **11.00**  ·  Dominic Calvert-Lewin - 3 **5.50**  ·  Daniel James - 3 **19.00**  ·  Harry Wilson - 3 **15.00**  ·  Anton Stach - 3 **6.00**  ·  Ao Tanaka - 3 **4.33**  ·  Sean Longstaff - 3 **8.00**  ·  Jaka Bijol - 3 **15.00**  ·  Jayden Bogle - 3 **4.00**  ·  James Justin - 3 **11.00**  ·  Alfie Cresswell - 3 **10.00**  ·  Tarik Muharemovic - 3 **11.00**  ·  Ethan Ampadu - 3 **5.00**  ·  Nico Elvedi - 3 **10.00**  ·  Joe Rodon - 3 **17.00**  ·  Dominic Calvert-Lewin - 4 **15.00**  ·  Anton Stach - 4 **15.00**  ·  Ao Tanaka - 4 **11.00**  ·  Sean Longstaff - 4 **21.00**  ·  Jayden Bogle - 4 **10.00**  ·  Alfie Cresswell - 4 **26.00**  ·  Jean-Matteo Bahoya - 1 **1.53**  ·  Jean-Matteo Bahoya - 2 **3.50**  ·  Jean-Matteo Bahoya - 3 **10.00**  ·  Jean-Matteo Bahoya - 4 **26.00**  ·  Manuel Angel - 1 **1.28**  ·  Manuel Angel - 2 **2.20**  ·  Manuel Angel - 3 **5.00**  ·  Manuel Angel - 4 **13.00**  ·  Rodrigo Muniz - 1 **1.30**  ·  Gonzalo Garcia - 1 **1.53**  ·  Cesar Palacios - 1 **1.22**  ·  Kevin Macedo - 1 **1.28**  ·  Alex Iwobi - 1 **1.91**  ·  Shea Charles - 1 **1.22**  ·  Timothy Castagne - 1 **1.22**  ·  Harrison Reed - 1 **1.33**  ·  Antonee Robinson - 1 **1.44**  ·  Kenny Tete - 1 **1.28**  ·  Sander Berge - 1 **1.30**  ·  Jorge Cuenca - 1 **1.44**  ·  Calvin Bassey - 1 **1.44**  ·  Joachim Andersen - 1 **1.53**  ·  Rodrigo Muniz - 2 **2.38**  ·  Gonzalo Garcia - 2 **3.50**  ·  Cesar Palacios - 2 **1.91**  ·  Kevin Macedo - 2 **2.25**  ·  Alex Iwobi - 2 **6.00**  ·  Shea Charles - 2 **2.00**  ·  Timothy Castagne - 2 **2.00**  ·  Harrison Reed - 2 **2.50**  ·  Antonee Robinson - 2 **3.00**  ·  Kenny Tete - 2 **2.20**  ·  Sander Berge - 2 **2.38**  ·  Jorge Cuenca - 2 **3.00**  ·  Calvin Bassey - 2 **3.00**  ·  Joachim Andersen - 2 **3.50**  ·  Rodrigo Muniz - 3 **5.50**  ·  Gonzalo Garcia - 3 **10.00**  ·  Cesar Palacios - 3 **4.00**  ·  Kevin Macedo - 3 **5.00**  ·  Alex Iwobi - 3 **19.00**  ·  Shea Charles - 3 **4.33**  ·  Timothy Castagne - 3 **4.33**  ·  Harrison Reed - 3 **6.00**  ·  Antonee Robinson - 3 **8.00**  ·  Kenny Tete - 3 **5.00**  ·  Sander Berge - 3 **5.50**  ·  Jorge Cuenca - 3 **8.00**  ·  Calvin Bassey - 3 **8.00**  ·  Rodrigo Muniz - 4 **15.00**  ·  Gonzalo Garcia - 4 **26.00**  ·  Cesar Palacios - 4 **10.00**  ·  Kevin Macedo - 4 **13.00**  ·  Shea Charles - 4 **11.00**  ·  Timothy Castagne - 4 **11.00**  ·  Cesar Palacios - 5 **21.00**  ·  Joachim Andersen - 3 **10.00**  ·  Sander Berge - 4 **15.00**  ·  Harrison Reed - 4 **17.00**  ·  Kenny Tete - 4 **13.00**  ·  Jorge Cuenca - 4 **21.00**  ·  Joachim Andersen - 4 **26.00**  ·  Shea Charles - 5 **23.00**  ·  Ethan Ampadu - 4 **13.00**  ·  Nico Elvedi - 4 **26.00**  ·  David Affengruber - 1 **1.28**  ·  Gabriel Gudmundsson - 1 **1.33**  ·  Gabriel Gudmundsson - 2 **2.50**  ·  Gabriel Gudmundsson - 3 **6.00**  ·  David Affengruber - 2 **2.25**  ·  David Affengruber - 3 **5.00**  ·  Antonee Robinson - 4 **21.00**  ·  Calvin Bassey - 4 **21.00**  ·  Timothy Castagne - 5 **23.00**  ·  Gabriel Gudmundsson - 4 **15.00**  ·  Ao Tanaka - 5 **26.00**  ·  Jayden Bogle - 5 **23.00**  ·  David Affengruber - 4 **13.00**  ·  Ilia Gruev - 1 **1.44**  ·  Ilia Gruev - 2 **3.25**  ·  Ilia Gruev - 3 **8.00**  ·  Ilia Gruev - 4 **21.00**  ·  Tom Cairney - 1 **1.36**  ·  Tom Cairney - 2 **2.62**  ·  Tom Cairney - 3 **6.50**  ·  Tom Cairney - 4 **17.00**
-- **Goalkeeper Saves:** James Trafford - 2 **1.25**  ·  James Trafford - 3 **1.80**  ·  James Trafford - 4 **3.00**  ·  James Trafford - 5 **6.00**  ·  Bernd Leno - 3 **1.40**  ·  Bernd Leno - 4 **2.00**  ·  Bernd Leno - 5 **3.40**  ·  Bernd Leno - 6 **6.00**  ·  Bernd Leno - 2 **1.12**  ·  Bernd Leno **6.00**
+- **Goalkeeper Saves:** James Trafford - 2 **1.25**  ·  James Trafford - 3 **1.80**  ·  James Trafford - 4 **3.00**  ·  James Trafford - 5 **5.50**  ·  Bernd Leno - 3 **1.40**  ·  Bernd Leno - 4 **2.00**  ·  Bernd Leno - 5 **3.25**  ·  Bernd Leno - 6 **6.00**  ·  Bernd Leno - 7 **11.00**  ·  Bernd Leno - 2 **1.11**  ·  Bernd Leno **11.00**
 - **Anytime Goal Scorer:** Gabriel Gudmundsson **10.00**  ·  David Affengruber **13.00**  ·  Nico Elvedi **10.00**  ·  Joe Rodon **11.00**  ·  Shea Charles **10.00**  ·  Ao Tanaka **4.75**  ·  Kevin Macedo **6.00**  ·  Daniel James **3.75**  ·  Jayden Bogle **7.00**  ·  Melvin Bard **11.00**  ·  Tarik Muharemovic **10.00**  ·  Jean-Matteo Bahoya **4.50**  ·  Dan Casey **7.00**  ·  Cesar Palacios **6.00**  ·  Manuel Angel **10.00**  ·  Alfie Cresswell **8.50**  ·  Macauley Zepa **6.00**  ·  Alex Iwobi **7.00**  ·  Antonee Robinson **19.00**  ·  Calvin Bassey **19.00**  ·  Joachim Andersen **23.00**  ·  Kenny Tete **19.00**  ·  Sander Berge **15.00**  ·  Dominic Calvert-Lewin **1.95**  ·  James Justin **10.00**  ·  Anton Stach **5.50**  ·  Sean Longstaff **5.50**  ·  Harrison Reed **13.00**  ·  Harry Wilson **3.20**  ·  Jorge Cuenca **15.00**  ·  Timothy Castagne **13.00**  ·  Tom Cairney **8.50**  ·  Rodrigo Muniz **3.60**  ·  Jaka Bijol **8.50**  ·  Lukas Nmecha **2.62**  ·  Gonzalo Garcia **4.50**  ·  Ethan Ampadu **11.00**  ·  Ilia Gruev **10.00**
-- **Player to Score or Assist:** Gabriel Gudmundsson **5.00**  ·  David Affengruber **11.00**  ·  Nico Elvedi **6.50**  ·  Joe Rodon **8.50**  ·  Shea Charles **6.50**  ·  Ao Tanaka **3.00**  ·  Kevin Macedo **3.75**  ·  Daniel James **2.50**  ·  Jayden Bogle **4.00**  ·  Melvin Bard **5.00**  ·  Tarik Muharemovic **6.00**  ·  Jean-Matteo Bahoya **2.75**  ·  Dan Casey **3.75**  ·  Cesar Palacios **3.60**  ·  Manuel Angel **6.00**  ·  Alfie Cresswell **5.00**  ·  Macauley Zepa **4.50**  ·  Alex Iwobi **3.75**  ·  Antonee Robinson **7.50**  ·  Calvin Bassey **15.00**  ·  Joachim Andersen **13.00**  ·  Kenny Tete **10.00**  ·  Sander Berge **8.00**  ·  Dominic Calvert-Lewin **1.73**  ·  James Justin **5.00**  ·  Anton Stach **3.00**  ·  Sean Longstaff **2.62**  ·  Harrison Reed **7.00**  ·  Harry Wilson **2.20**  ·  Jorge Cuenca **10.00**  ·  Timothy Castagne **8.00**  ·  Tom Cairney **4.33**  ·  Rodrigo Muniz **2.88**  ·  Jaka Bijol **6.00**  ·  Lukas Nmecha **2.10**  ·  Gonzalo Garcia **3.40**  ·  Ethan Ampadu **7.00**  ·  Ilia Gruev **4.75**
+- **Player to Score or Assist:** Gabriel Gudmundsson **5.00**  ·  David Affengruber **11.00**  ·  Nico Elvedi **6.50**  ·  Joe Rodon **8.50**  ·  Shea Charles **6.50**  ·  Ao Tanaka **3.00**  ·  Kevin Macedo **3.75**  ·  Daniel James **2.50**  ·  Jayden Bogle **4.00**  ·  Melvin Bard **5.00**  ·  Tarik Muharemovic **6.00**  ·  Jean-Matteo Bahoya **2.75**  ·  Dan Casey **3.75**  ·  Cesar Palacios **3.75**  ·  Manuel Angel **5.50**  ·  Alfie Cresswell **5.00**  ·  Macauley Zepa **4.50**  ·  Alex Iwobi **3.75**  ·  Antonee Robinson **7.50**  ·  Calvin Bassey **15.00**  ·  Joachim Andersen **13.00**  ·  Kenny Tete **10.00**  ·  Sander Berge **8.00**  ·  Dominic Calvert-Lewin **1.83**  ·  James Justin **5.00**  ·  Anton Stach **3.00**  ·  Sean Longstaff **2.88**  ·  Harrison Reed **7.00**  ·  Harry Wilson **2.25**  ·  Jorge Cuenca **10.00**  ·  Timothy Castagne **8.00**  ·  Tom Cairney **4.33**  ·  Rodrigo Muniz **2.88**  ·  Jaka Bijol **6.00**  ·  Lukas Nmecha **2.10**  ·  Gonzalo Garcia **3.40**  ·  Ethan Ampadu **7.00**  ·  Ilia Gruev **4.75**
 
 ## Estadísticas de equipo
 | | Leeds (total) | Leeds en casa | Fulham (total) | Fulham fuera |

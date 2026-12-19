@@ -1,10 +1,10 @@
 # Brighton – Ipswich
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · American Express Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:25_
 
 - **1X2:** 1 **1.30**  ·  X **5.75**  ·  2 **9.00**
 - **Doble oportunidad:** 1X **1.07**  ·  12 **1.14**  ·  X2 **3.40**
@@ -12,9 +12,9 @@ _Actualizadas: 19/12 05:36_
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.53** · menos **2.50**
-    - 3,5: más **2.30** · menos **1.62**
+    - 3,5: más **2.38** · menos **1.57**
     - 4,5: más **4.00** · menos **1.25**
-    - 5,5: más **7.00** · menos **1.10**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**

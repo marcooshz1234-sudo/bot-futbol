@@ -1,10 +1,10 @@
 # FC Schalke 04 – Borussia Mönchengladbach
 **Bundesliga** · Regular Season - 14 · 20/12/2026 19:30 (hora España) · VELTINS-Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:36_
+_Actualizadas: 19/12 12:25_
 
 - **1X2:** 1 **2.15**  ·  X **3.75**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.25**  ·  X2 **1.67**
@@ -51,7 +51,7 @@ _Actualizadas: 19/12 05:36_
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 - **Home Team Total Cards:**
     - 1,5: más **1.62** · menos **2.20**
 - **Away Team Total Cards:**
@@ -126,7 +126,7 @@ _Actualizadas: 19/12 05:36_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**FC Schalke 04:** J. Dina Ebimbe (baja, Thigh Injury); B. Lasme (baja, Thigh Injury); R. Schallenberg (baja, Leg Injury); L. Vozar (baja, Thigh Injury); M. Wober (baja, Muscle Injury)
+**FC Schalke 04:** J. Dina Ebimbe (baja, Thigh Injury); B. Lasme (baja, Thigh Injury); R. Schallenberg (baja, Leg Injury); M. Wober (baja, Muscle Injury)
 **Borussia Mönchengladbach:** D. Hashioka (baja, Muscle Injury); E. Leopold (baja, Knee Injury - ACL); L. Ullrich (baja, Broken Collarbone)
 
 ## Enfrentamientos directos recientes

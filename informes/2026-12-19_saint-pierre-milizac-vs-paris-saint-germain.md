@@ -1,13 +1,13 @@
 # Saint-Pierre Milizac – Paris Saint Germain
 **Coupe de France** · Round of 64 · 19/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 05:35_
+_Actualizadas: 19/12 12:24_
 
 - **1X2:** 1 **51.00**  ·  X **29.00**  ·  2 **1.01**
-- **Doble oportunidad:** 1X **21.00**  ·  12 **1.01**  ·  X2 **1.00**
+- **Doble oportunidad:** 1X **23.00**  ·  12 **1.01**  ·  X2 **1.00**
 - **Ambos marcan:** Sí **3.50**  ·  No **1.28**
 - **Goles más/menos:**
     - 2,5: más **1.08** · menos **8.00**
@@ -24,18 +24,17 @@ _Actualizadas: 19/12 05:35_
     - 3,5: más **4.00** · menos **1.22**
     - 4,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **41.00**  ·  X **7.00**  ·  2 **1.10**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.73** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **13.00** · menos **1.04**
-- **To Win Either Half:** 1 **21.00**  ·  2 **1.00**
-- **To Score In Both Halves By Teams:** 1 **29.00**  ·  2 **1.17**
-- **Win Both Halves:** 2 **1.25**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **11.00** · menos **1.05**
+- **To Win Either Half:** 1 **23.00**  ·  2 **1.00**
+- **To Score In Both Halves By Teams:** 1 **29.00**  ·  2 **1.14**
+- **Win Both Halves:** 2 **1.22**
 - **Results/Both Teams Score:** Home/Yes **67.00**  ·  Draw/Yes **41.00**  ·  Away/Yes **3.50**  ·  Home/No **101.00**  ·  Draw/No **34.00**  ·  Away/No **1.30**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 

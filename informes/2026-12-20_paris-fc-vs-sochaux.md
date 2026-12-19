@@ -1,10 +1,40 @@
 # Paris FC – Sochaux
 **Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stade Jean Bouin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 19/12 12:25_
+
+- **1X2:** 1 **1.18**  ·  X **5.50**  ·  2 **12.00**
+- **Doble oportunidad:** 1X **1.04**  ·  12 **1.12**  ·  X2 **4.33**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.48** · menos **2.60**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 9,5: más **1.95** · menos **1.85**
+- **1X2 descanso:** 1 **1.53**  ·  X **3.00**  ·  2 **10.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **To Win Either Half:** 1 **1.11**  ·  2 **5.50**
+- **To Score In Both Halves By Teams:** 1 **1.67**  ·  2 **10.00**
+- **Win Both Halves:** 1 **2.25**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **7.50**  ·  Away/Yes **21.00**  ·  Home/No **2.00**  ·  Draw/No **19.00**  ·  Away/No **23.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **3.25**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **3.25**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 
 ## Estadísticas de equipo
 | | Paris FC (total) | Paris FC en casa | Sochaux (total) | Sochaux fuera |

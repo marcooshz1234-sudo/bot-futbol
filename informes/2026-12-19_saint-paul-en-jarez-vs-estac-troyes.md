@@ -1,10 +1,45 @@
 # Saint Paul en Jarez – Estac Troyes
 **Coupe de France** · Round of 64 · 19/12/2026 18:00 (hora España) · Stade Geoffroy-Guichard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 06:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 12:26._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 19/12 12:24_
+
+- **1X2:** 1 **41.00**  ·  X **34.00**  ·  2 **1.01**
+- **Doble oportunidad:** 1X **23.00**  ·  12 **1.00**  ·  X2 **1.00**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Goles más/menos:**
+    - 3,5: más **1.11** · menos **6.50**
+    - 4,5: más **1.28** · menos **3.50**
+    - 5,5: más **1.62** · menos **2.20**
+    - 6,5: más **2.10** · menos **1.67**
+    - 7,5: más **3.25** · menos **1.33**
+    - 8,5: más **5.00** · menos **1.17**
+    - 9,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.73** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9: más **1.80** · menos **2.00**
+    - 9,5: más **1.82** · menos **1.98**
+- **1X2 descanso:** 1 **29.00**  ·  X **8.00**  ·  2 **1.08**
+- **Goals Over/Under - Second Half:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.62**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
+- **To Win Either Half:** 1 **17.00**  ·  2 **1.00**
+- **To Score In Both Halves By Teams:** 1 **13.00**  ·  2 **1.10**
+- **Win Both Halves:** 2 **1.22**
+- **Results/Both Teams Score:** Home/Yes **41.00**  ·  Draw/Yes **41.00**  ·  Away/Yes **2.20**  ·  Home/No **101.00**  ·  Draw/No **34.00**  ·  Away/No **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
 
 ## Estadísticas de equipo
 | | Saint Paul en Jarez (total) | Saint Paul en Jarez en casa | Estac Troyes (total) | Estac Troyes fuera |
