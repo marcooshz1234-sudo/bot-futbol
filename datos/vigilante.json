@@ -366,24 +366,12 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1140-escudos, loca-th-1520-hora)"
   },
   {
-   "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100)"
-  },
-  {
-   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
+   "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1300-picks)"
   },
   {
    "clave": "repe-2026-12-19-1557522|Total - Away|Over 0.5",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1220-escudos, loca-th-1300-picks)"
-  },
-  {
-   "clave": "repe-2026-12-19-1575259|Away Player Shots|Ansgar Knauff - 2",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1300-picks)"
   },
   {
    "clave": "repe-2026-12-19-1575261|Home Player Shots|Anton Kade - 3",
@@ -394,6 +382,18 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0400-hora, loca-th-1120-escudos)"
   },
   {
+   "clave": "repe-2026-12-19-1557523|Away Player Shots|James Maddison - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-x500, loca-th-1300-picks)"
+  },
+  {
+   "clave": "repe-2026-12-19-1575258|Away Player Shots|Felix Nmecha - 2",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1300-picks, loca-th-1440-x100)"
+  },
+  {
+   "clave": "repe-2026-12-19-1570501|Total - Away|Over 0.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-1000-escudos, loca-th-1300-picks)"
+  },
+  {
    "clave": "repe-2026-12-19-1550238|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1600-tapados)"
   },
@@ -402,12 +402,12 @@
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-1600-tapados, loca-th-1640-x100)"
   },
   {
-   "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1620-x500, loca-th-1640-x100)"
-  },
-  {
    "clave": "repe-2026-12-19-1557523|Double Chance|Draw/Away",
    "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1440-x100, loca-th-1600-tapados)"
+  },
+  {
+   "clave": "repe-2026-12-19-1550238|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 19/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1620-x500, loca-th-1640-x100)"
   },
   {
    "clave": "repe-2026-12-19-1570499|Goals Over/Under - Second Half|Over 1.5",
@@ -450,7 +450,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-19T06:27",
+ "revisado": "2026-12-19T06:37",
  "historial": [
   {
    "hora": "2026-12-19T06:21",
