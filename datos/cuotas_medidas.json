@@ -12001,5 +12001,205 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-20-loca-th-0940-tiros",
+  "fecha": "2026-12-20T09:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570498|Home Player Shots|Andres Garcia - 1",
+   "1570498|Away Player Shots|Jon Ander Olasagasti - 1",
+   "1570498|Home Player Shots|Ivan Azon - 3"
+  ],
+  "cuotas": [
+   1.4,
+   1.4,
+   1.91
+  ],
+  "real": 3.77,
+  "multiplicando": 3.744,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-20-loca-th-1000-escudos",
+  "fecha": "2026-12-20T10:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550246|Player Fouls Committed|Akor Adams - 1",
+   "1550246|To Win Either Half|Away",
+   "1550246|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.4,
+   2.0,
+   2.0
+  ],
+  "real": 6.12,
+  "multiplicando": 5.6,
+  "aj": 0.9902260049813623,
+  "parejas": [
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-20-loca-th-1200-escudos",
+  "fecha": "2026-12-20T12:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575260|Away Player Shots|Chris Fuhrich - 2",
+   "1575260|Total - Home|Over 1.5",
+   "1575260|Goals Over/Under - Second Half|Over 1.5",
+   "1575260|Match Winner|Home"
+  ],
+  "cuotas": [
+   1.62,
+   1.73,
+   1.73,
+   2.0
+  ],
+  "real": 6.18,
+  "multiplicando": 9.697,
+  "aj": 0.481940947103042,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-20-loca-th-1300-escudos",
+  "fecha": "2026-12-20T13:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575262|Away Player Shots|Fisnik Asllani - 3",
+   "1575262|Away Player Shots|Adam Hlozek - 3",
+   "1575262|Double Chance|Home/Draw"
+  ],
+  "cuotas": [
+   1.5,
+   1.53,
+   1.95
+  ],
+  "real": 4.87,
+  "multiplicando": 4.475,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-20-loca-th-1400-escudos",
+  "fecha": "2026-12-20T14:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550242|Home Player Shots|Johan Vasquez - 1",
+   "1550242|Away Player Shots|Hassane Kamara - 1",
+   "1550242|Goals Over/Under|Over 1.5",
+   "1550242|Total - Away|Over 0.5"
+  ],
+  "cuotas": [
+   1.57,
+   1.57,
+   1.44,
+   1.5
+  ],
+  "real": 4.94,
+  "multiplicando": 5.324,
+  "aj": 0.7888900169424856,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-20-loca-th-1520-escudos",
+  "fecha": "2026-12-20T15:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575263|Away Player Shots|Wael Mohya - 2",
+   "1575263|Player Fouls Committed|Mertcan Ayhan - 1",
+   "1575263|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.73,
+   1.5,
+   1.67
+  ],
+  "real": 4.83,
+  "multiplicando": 4.334,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ]
+  ]
  }
 ]
