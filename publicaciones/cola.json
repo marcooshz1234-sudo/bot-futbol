@@ -12318,5 +12318,19 @@
       "threads": "18083082887758815",
       "threads_enlace": "17902773735405076"
     }
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-sassuolo-corners",
+    "fecha": "2026-12-19T17:17",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Sassuolo saca más córners\n\n📈 Cuota @1,50",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-pick-claude-sassuolo-corners.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-19-pick-claude-sassuolo-corners",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
