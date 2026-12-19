@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 14:58",
+ "actualizado": "2026-12-19 15:09",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -40,8 +40,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 577,
-   "hoy": 1,
+   "seguidores": 578,
+   "hoy": 2,
    "serie": [
     570,
     572,
@@ -49,17 +49,17 @@
     577,
     576,
     576,
-    577
+    578
    ]
   }
  },
- "total": 5214,
- "total_hoy": 8,
+ "total": 5215,
+ "total_hoy": 9,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "15:00",
+  "hora": "15:20",
   "dia": "2026-12-19",
-  "titulo": "Pick de laliga"
+  "titulo": "Pick de jugador"
  },
  "ayer": {
   "aciertos": 0,
@@ -414,7 +414,7 @@
   "2026-12-19": {
    "instagram": 66,
    "threads": 4571,
-   "telegram": 577
+   "telegram": 578
   }
  },
  "tipos_instagram": {
