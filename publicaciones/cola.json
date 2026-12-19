@@ -12272,5 +12272,21 @@
       "threads": "18243040987319909",
       "threads_enlace": "18123043024971890"
     }
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-espanyol-marca",
+    "fecha": "2026-12-19T16:51",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Marca el Espanyol\n\n📈 Cuota @1,44\n\nA cobrar señores 🤑",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-pick-claude-espanyol-marca.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-19-pick-claude-espanyol-marca",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-19T16:51",
+    "mensaje_id": 939
   }
 ]
