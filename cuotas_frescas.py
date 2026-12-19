@@ -37,6 +37,46 @@ def cuotas_partido(api, pid, cache, ahora):
     cache[str(pid)] = {"hora": ahora.isoformat(), "cuotas": cuotas}
     return cuotas
 
+COLA = RAIZ / "publicaciones" / "cola.json"
+
+
+def refrescar_cola(api, clave, cache, ahora, obtener=None):
+    """19/12 (Marcos: «el mercado puede cambiar mañana… pero tú no, el bot, para eso está»): los picks de la cola
+    (los de Claude y los de Marcos) también se revisan con la cuota de bet365 antes de salir. Si ha cambiado, se
+    corrige la cuota y el «@x,xx» del texto; si se sale del rango, la revisión de siempre (comprobar_post) lo para.
+    La escalera no se toca (su apuesta se fija al publicarla)."""
+    if not COLA.exists():
+        return api
+    cola = json.loads(COLA.read_text(encoding="utf-8"))
+    hubo_alguno = False
+    for p in cola:
+        if p.get("mensaje_id") or p.get("caducada") or "escalera" in p.get("id", "") or p.get("verde_de") \
+                or len(p.get("sel") or []) != 1 or len(p.get("cuotas") or []) != 1 or not p.get("texto"):
+            continue
+        try:
+            cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)
+        except Exception:
+            continue
+        if not (ahora - timedelta(minutes=30) <= cuando <= ahora + VENTANA):
+            continue
+        pid, mercado, opcion = p["sel"][0].split("|", 2)
+        if obtener is None:
+            api = api or API(clave)
+            nueva = cuotas_partido(api, pid, cache, ahora).get(mercado, {}).get(opcion)
+        else:
+            nueva = obtener(pid, mercado, opcion)
+        vieja = p["cuotas"][0]
+        if not nueva or not vieja or abs(nueva - vieja) < CAMBIO_MIN:
+            continue
+        p["cuotas"][0] = nueva
+        p["texto"] = re.sub(r"^(🍀 [^\n]*@)\d+,\d\d(?! \(aprox)", lambda m: m.group(1) + num(nueva), p["texto"], flags=re.M)
+        p["cuotas_revisadas"] = ahora.strftime("%Y-%m-%dT%H:%M")
+        hubo_alguno = True
+        print(f"Cuota corregida en {p['id']} (cola): {opcion} {vieja} → {nueva}")
+    if hubo_alguno:
+        COLA.write_text(json.dumps(cola, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return api
+
 
 def main():
     clave = os.environ.get("API_FOOTBALL_KEY")
@@ -106,6 +146,7 @@ def main():
         texto = re.sub(r"💶 10€ → \d+,\d\d€", f"💶 10€ → {num(total * 10)}€", texto)
         p["texto"], p["cuotas_revisadas"] = texto, ahora.strftime("%Y-%m-%dT%H:%M")
         cambiados.append(p)
+    api = refrescar_cola(api, clave, cache, ahora)
     CACHE.write_text(json.dumps({k: v for k, v in cache.items()
                                  if datetime.fromisoformat(v["hora"]) > ahora - timedelta(hours=6)}), encoding="utf-8")
     if not cambiados:
