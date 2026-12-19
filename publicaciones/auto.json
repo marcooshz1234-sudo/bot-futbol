@@ -40611,7 +40611,7 @@
       "1570497|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.62,
+      1.67,
       1.5,
       1.5,
       1.4,
@@ -40635,7 +40635,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-19T20:31"
   },
   {
     "id": "2026-12-20-loca-th-noche-2230-x50",
