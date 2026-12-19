@@ -12531,5 +12531,39 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-escalera-r1",
+    "fecha": "2026-12-19T20:46",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 9,5 córners en RB Leipzig–Borussia Dortmund\n\n📈 Cuota @1,85\n💶 20,00€ → 36,60€\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-escalera-r1.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-19-escalera-r1",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-combi-tres",
+    "fecha": "2026-12-19T20:42",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Hull City hace más de 2,5 córners\n✅ RB Leipzig hace más córners\n\n📈 Cuota @3,11\n\n¿Quién la llevaba? 👇💚",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-combi-tres.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-19-combi-tres",
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18152221747601019",
+      "threads_enlace": "18122836807819559"
+    }
   }
 ]
