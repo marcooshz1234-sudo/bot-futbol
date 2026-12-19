@@ -30463,12 +30463,6 @@
     "jugador": "T. Pobega",
     "tipo": "Missing Fixture",
     "motivo": "Yellow Cards"
-   },
-   {
-    "equipo": 500,
-    "jugador": "F. Bernardeschi",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
    }
   ],
   "1608413": [],
@@ -31673,7 +31667,7 @@
   "1653669": [],
   "1575579": []
  },
- "ultima": "2026-12-19T18:27:03.025715+01:00",
+ "ultima": "2026-12-19T19:00:02.401788+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
