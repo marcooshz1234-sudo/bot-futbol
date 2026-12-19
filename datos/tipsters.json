@@ -11903,7 +11903,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.658
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "TipsAnalistas",
@@ -12022,7 +12027,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.28,
    "prob_cuota": 0.741
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -12082,6 +12092,31 @@
    "liga": "Serie A",
    "cuota_bet365": 1.4,
    "prob_cuota": 0.513
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   1
+  ]
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7430",
+  "dia": "2026-12-19",
+  "local": "AS Roma",
+  "visitante": "Juventus",
+  "partido_id": 1550238,
+  "texto": "Gana el AS Roma",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.01,
+  "stake": 1,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 2.0,
+   "prob_cuota": 0.498
   }
  }
 ]
