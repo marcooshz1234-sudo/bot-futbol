@@ -5849,14 +5849,14 @@
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 26,
+    "total": 27,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 26,
+      "pendiente": 27,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 26
+      "sin_resolver": 27
     },
     "combis": [
       {
@@ -6014,13 +6014,19 @@
         "titulo": "Combi de 2 picks",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-19-pick-claude-mainz-btts",
+        "titulo": "Ambos marcan",
+        "estado": "pendiente",
+        "cuota": 1.5
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 89
+      "total": 91
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · pendiente\n⏳ 💶 RETO: DE 1€ A 153€ 💶 · pendiente\n⏳ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06 · pendiente\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · pendiente\n⏳ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65 · pendiente\n⏳ Vamos con la combi del día familia 🔥 · pendiente\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI LEEDS – FULHAM 💥 · 4,57 · pendiente\n⏳ Hull City saca 3 o más córners · 1,73 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs NEWCASTLE 🎯 · 6,05 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Pick de Serie A 🇮🇹 · 1,50 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ Combi de 2 picks · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 26 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · pendiente\n⏳ 💶 RETO: DE 1€ A 153€ 💶 · pendiente\n⏳ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06 · pendiente\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · pendiente\n⏳ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65 · pendiente\n⏳ Vamos con la combi del día familia 🔥 · pendiente\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI LEEDS – FULHAM 💥 · 4,57 · pendiente\n⏳ Hull City saca 3 o más córners · 1,73 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs NEWCASTLE 🎯 · 6,05 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Pick de Serie A 🇮🇹 · 1,50 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ Combi de 2 picks · pendiente\n⏳ Ambos marcan · 1,50 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 27 sin resolver"
   }
 }

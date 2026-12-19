@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19 13:52",
+ "actualizado": "2026-12-19 14:02",
  "redes": {
   "instagram": {
-   "seguidores": 65,
-   "hoy": 0,
+   "seguidores": 66,
+   "hoy": 1,
    "serie": [
     61,
     61,
@@ -11,7 +11,7 @@
     63,
     64,
     65,
-    65
+    66
    ]
   },
   "threads": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5216,
- "total_hoy": 9,
+ "total": 5217,
+ "total_hoy": 10,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:00",
+  "hora": "14:15",
   "dia": "2026-12-19",
-  "titulo": "Arrancamos el sábado"
+  "titulo": "Otro pick para la tarde"
  },
  "ayer": {
   "aciertos": 0,
@@ -413,7 +413,7 @@
    "telegram": 576
   },
   "2026-12-19": {
-   "instagram": 65,
+   "instagram": 66,
    "threads": 4572,
    "facebook": 1,
    "telegram": 578
