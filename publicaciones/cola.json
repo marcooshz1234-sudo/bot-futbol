@@ -12173,5 +12173,48 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-19-combi-partido-1575261",
+    "fecha": "2026-12-19T15:06",
+    "texto": "Os dejo la combi del FC Augsburg – SC Paderborn 07 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Anton Kade: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 FC Augsburg marca 2 o más\n🍀 Gana el FC Augsburg\n\n📈 Cuota @3,27 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575261|Home Player Shots|Anton Kade - 3",
+      "1575261|Goals Over/Under - Second Half|Over 1.5",
+      "1575261|Total - Home|Over 1.5",
+      "1575261|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.4,
+      1.53,
+      1.36,
+      1.55
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "FC Augsburg",
+      "visitante": "SC Paderborn 07",
+      "id_l": 170,
+      "id_v": 185,
+      "logo_l": "https://media.api-sports.io/football/teams/170.png",
+      "logo_v": "https://media.api-sports.io/football/teams/185.png",
+      "fecha": "2026-12-19T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.27,
+    "cuota_calculada": true,
+    "rehecho_bajas": true,
+    "forzar": false,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "18199284157396106"
+    }
   }
 ]
