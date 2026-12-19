@@ -11938,5 +11938,62 @@
     "prob_estimada": 0.65,
     "ok_marcos": true,
     "cuota_bet365": 1.85
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "19/12 11:32 Marcos: imagen «Picks del sábado» + «hazlo» (cuotas de su imagen, bet365 verificadas)",
+    "id": "2026-12-19-pick-claude-sassuolo-corners",
+    "fecha": "2026-12-19T13:30",
+    "sel": [
+      "1550244|Corners 1x2|Home"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "texto": "Pick de Serie A 🇮🇹\n\n🇮🇹 Sassuolo – Parma · 15:00 (Serie A)\n\n🍀 El Sassuolo saca más córners @1,50\n\n🔎 Por qué:\n• El Parma ha perdido la batalla de los córners en sus 7 salidas.\n• El Sassuolo, en casa, lleva el peso del partido.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "19/12 11:32 Marcos: imagen «Picks del sábado» + «hazlo» (cuotas de su imagen, bet365 verificadas)",
+    "id": "2026-12-19-pick-claude-elversberg-tiros",
+    "fecha": "2026-12-19T14:15",
+    "sel": [
+      "1575264|Shots.1x2|Home"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Otro pick para la tarde 👇\n\n🇩🇪 Elversberg – Hamburgo · 15:30 (Bundesliga)\n\n🍀 El Elversberg hace más tiros @1,44\n\n🔎 Por qué:\n• El Hamburgo ha tirado menos que su rival en sus 8 salidas.\n• El Elversberg en casa sale a por el partido.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "19/12 11:32 Marcos: imagen «Picks del sábado» + «hazlo» (cuotas de su imagen, bet365 verificadas)",
+    "id": "2026-12-19-pick-claude-bassey-falta",
+    "fecha": "2026-12-19T14:55",
+    "sel": [
+      "1557522|Player Fouls Committed|Calvin Bassey - 1"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Pick de jugador 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Leeds – Fulham · 16:00 (Premier League)\n\n🍀 Calvin Bassey (Fulham) hace 1+ falta @1,44\n\n🔎 Por qué:\n• Ha cometido falta en 9 de sus 10 últimos partidos completos.\n• El Leeds en casa ataca mucho por su lado.\n\n🧠 Stake 3/10"
   }
 ]
