@@ -29215,7 +29215,13 @@
     "equipo": 48,
     "jugador": "K. Lamadrid",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee"
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 48,
+    "jugador": "E. Austbö",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
    },
    {
     "equipo": 54,
@@ -31052,9 +31058,71 @@
     "motivo": "Calf Injury"
    }
   ],
-  "1570079": []
+  "1570079": [],
+  "1552264": [
+   {
+    "equipo": 410,
+    "jugador": "P. Saathof",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 410,
+    "jugador": "D. James",
+    "tipo": "Questionable",
+    "motivo": "Knock"
+   },
+   {
+    "equipo": 410,
+    "jugador": "R. Margaret",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 410,
+    "jugador": "M. Meulensteen",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 194,
+    "jugador": "D. Blind",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 194,
+    "jugador": "K. Dolberg",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 194,
+    "jugador": "O. Edvardsen",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 194,
+    "jugador": "J. Mokio",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 194,
+    "jugador": "O. Wijndal",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 194,
+    "jugador": "M. Verkuijl",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   }
+  ]
  },
- "ultima": "2026-12-19T10:41:33.151319+01:00",
+ "ultima": "2026-12-19T11:16:25.636312+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
