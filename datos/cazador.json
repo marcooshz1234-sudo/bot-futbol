@@ -95,7 +95,7 @@
    "justa": 1.55,
    "ev": 0.011,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.7
   },
   {
    "local": "Desenzano Calvina",
@@ -106,7 +106,7 @@
    "justa": 1.84,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.7
   },
   {
    "local": "Union Brescia",
@@ -117,18 +117,7 @@
    "justa": 1.75,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Santa Clara",
-   "visitante": "Vitória SC",
-   "inicio": "2026-12-20T21:30",
-   "texto": "Ambos marcan en Santa Clara–Vitória SC",
-   "cuota": 1.91,
-   "justa": 1.95,
-   "ev": -0.019,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.7
   },
   {
    "local": "Treviso",
@@ -139,11 +128,22 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.7
+  },
+  {
+   "local": "Santa Clara",
+   "visitante": "Vitória SC",
+   "inicio": "2026-12-20T21:30",
+   "texto": "Ambos marcan en Santa Clara–Vitória SC",
+   "cuota": 1.91,
+   "justa": 1.95,
+   "ev": -0.019,
+   "fuente": "las otras casas",
+   "edad_h": 0.7
   }
  ],
  "ultima": {
-  "hora": "2026-12-19T22:31",
+  "hora": "2026-12-19T22:57",
   "revisadas": 0,
   "mejor": null
  },
