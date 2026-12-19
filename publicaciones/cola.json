@@ -11374,26 +11374,6 @@
     "texto": "Pick para el viernes de Bundesliga ⚽\n\n🇩🇪 Bayern – Werder Bremen · 20:30 (Bundesliga)\n\n🍀 2 o más goles en la 2ª parte @1,50\n\n🔎 Por qué:\n• En 8 de los 10 últimos partidos del Bayern en casa hubo 2+ goles tras el descanso.\n• El Bayern mete 2,3 goles de media solo en las segundas partes en casa.\n\n🧠 Stake 4/10"
   },
   {
-    "id": "2026-12-19-escalera-r1",
-    "fecha": "2026-12-19T11:00",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "requiere_ok": true,
-    "aviso": "🪜 Escalera del sábado. Sale solo con ✅; revisa el día y la apuesta según cómo vaya el reto.",
-    "sel": [
-      "1575258|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.83
-    ],
-    "prob_estimada": 0.68,
-    "texto": "🪜 Reto escalera\n\n🇩🇪 RB Leipzig – Borussia Dortmund · 18:30 (Bundesliga)\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Leipzig ha tenido 10 o más córners en 6 de sus 9 últimos en casa y el Dortmund en 7 de sus 10 últimos fuera.\n\n📈 Cuota @1,83\n\n🔔 Activad las notificaciones 👀",
-    "nota": "Preparada por Claude el 17/12."
-  },
-  {
     "id": "2026-12-19-pick-claude-mainz-btts",
     "fecha": "2026-12-19T14:00",
     "origen": "claude",
@@ -11935,5 +11915,27 @@
     "ok_marcos": true,
     "nota": "18/12 23:07 Marcos: «ha fallado tmb, sube el resumen» (tarjetas Lecce–Inter en rojo a mano: el bot no tenía las tarjetas)",
     "caducada": true
+  },
+  {
+    "id": "2026-12-19-escalera-r1",
+    "fecha": "2026-12-19T11:00",
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🇩🇪 RB Leipzig – Borussia Dortmund · 18:30 (Bundesliga)\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Leipzig ha tenido 10 o más córners en 6 de sus 10 últimos partidos en casa y el Dortmund en 7 de sus 10 últimos fuera. De media, 11 por partido en los dos casos.\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1575258|Corners Over Under|Over 9.5"
+    ],
+    "cuotas": [
+      1.83
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "proponer_escalera.py 19/12 09:40",
+    "prob_estimada": 0.65
   }
 ]

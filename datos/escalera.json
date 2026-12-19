@@ -73671,29 +73671,25 @@
   "dia": "2026-12-19",
   "escalon": 1,
   "stake": 20.0,
-  "cuota": 2.1,
+  "cuota": 1.83,
+  "hora": "11:00",
+  "manual": true,
   "picks": [
    {
-    "partido_id": 1570495,
-    "fecha": "2026-12-19T21:00",
-    "liga_id": 140,
-    "competicion": "La Liga",
-    "local": "Barcelona",
-    "visitante": "Real Sociedad",
-    "por_datos": true,
-    "mercado": "Away Corners Over/Under",
-    "opcion": "Over 3.5",
-    "cuota": 2.1,
-    "texto": "Real Sociedad saca 4 o más córners",
-    "tipo": "equipo",
-    "detalle": "Real Sociedad 9/10 · Barcelona 7/10",
-    "frecuencia": 0.8,
-    "minimo": 0.7,
-    "fuerza": 0.692,
-    "prob_aprendida": 0.692
+    "partido_id": 1575258,
+    "fecha": "2026-12-19T18:30",
+    "liga_id": 78,
+    "competicion": "Bundesliga",
+    "local": "RB Leipzig",
+    "visitante": "Borussia Dortmund",
+    "mercado": "Corners Over Under",
+    "opcion": "Over 9.5",
+    "cuota": 1.83,
+    "texto": "Más de 9,5 córners en el partido",
+    "detalle": "el Leipzig ha tenido 10 o más córners en 6 de sus 10 últimos partidos en casa y el Dortmund en 7 de sus 10 últimos fuera. De media, 11 por partido en los dos casos.",
+    "manual": true
    }
   ],
-  "hora": null,
   "anterior": {
    "dia": "2026-12-18",
    "escalon": 2,
@@ -76176,7 +76172,8 @@
    "aciertos": [
     false
    ]
-  }
+  },
+  "nota": "propuesta de Claude (proponer_escalera.py), en espera de OK"
  },
  "correccion_manual": {
   "fecha": "2026-10-25",
