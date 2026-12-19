@@ -12384,5 +12384,45 @@
     ],
     "texto": "Esta es más difícil, pero nos gusta mucho 😏\n\n🇮🇹 Milan – Como · 18:00 (Serie A)\n\n🍀 El Como saca más córners @1,95\n\n🔎 Por qué:\n• El Milan apenas saca córners: 2 o menos en 4 de sus 7 últimos.\n• El Como los acumula: 11, 11 y 7 en sus últimos partidos.\n\n🧠 Stake 2/10",
     "caducada": "pata de más de 1,80 (@1,95)"
+  },
+  {
+    "id": "2026-12-19-estrella-1550237",
+    "fecha": "2026-12-19T17:30",
+    "texto": "Hoy hay partidazo: AC Milan 🆚 Como 🇮🇹⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:00) 🔥\n\n🍀 Goncalo Ramos comete 1+ faltas\n🍀 Diego Moreira: 2+ tiros\n🍀 Como hace más tiros\n🍀 AC Milan o empate\n\n📈 Cuota @6,71 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550237|Player Fouls Committed|Goncalo Ramos - 1",
+      "1550237|Home Player Shots|Diego Moreira - 2",
+      "1550237|Shots.1x2|Away",
+      "1550237|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.33,
+      1.73,
+      1.83,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "AC Milan",
+      "visitante": "Como",
+      "id_l": 489,
+      "id_v": 895,
+      "logo_l": "https://media.api-sports.io/football/teams/489.png",
+      "logo_v": "https://media.api-sports.io/football/teams/895.png",
+      "fecha": "2026-12-19T18:00",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.36,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-19T16:00",
+    "alineacion_ok": true,
+    "redes": {
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
