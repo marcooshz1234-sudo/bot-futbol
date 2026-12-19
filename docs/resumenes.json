@@ -5939,14 +5939,14 @@
   },
   "2026-12-20": {
     "dia": "2026-12-20",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5954,13 +5954,19 @@
         "titulo": "🤑💸 LA CENTENARIA x26,90 🤑💸",
         "estado": "pendiente",
         "cuota": 26.9
+      },
+      {
+        "id": "2026-12-20-loca-th-0040-ganaambos",
+        "titulo": "💥🏆 GANA Y AMBOS MARCAN 💥🏆",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 6
+      "total": 10
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
