@@ -12103,5 +12103,24 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-19-combi-tip-1",
+    "fecha": "2026-12-19T13:50",
+    "texto": "Combinada para hoy, con cabeza ⚽\n\n🍀 Valencia o empate @1,28\n🍀 Almeria o empate @1,20\n\n📈 Cuota @1,54",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1570502|Double Chance|Home/Draw",
+      "1570070|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.28,
+      1.2
+    ],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

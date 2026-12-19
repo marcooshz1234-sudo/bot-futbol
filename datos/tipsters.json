@@ -11893,7 +11893,12 @@
    "El Espanyol encadena empates y le cuesta ganar, con bajas en defensa",
    "Sin empate: si acaban igualados se recupera lo jugado"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570502,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.658
+  }
  },
  {
   "tipster": "TipsAnalistas",
@@ -11912,7 +11917,12 @@
    "Osasuna llega tocado tras una goleada encajada y la eliminación copera",
    "Históricamente al Villarreal se le da bien este cruce"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570499,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.658
+  }
  },
  {
   "tipster": "Tipster Pérez",
@@ -11930,7 +11940,12 @@
    "El Barça defiende muy adelantado y deja espacios para que el rival dispare",
    "La Real tiene jugadores que prueban mucho desde fuera del área"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570495,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -11948,7 +11963,12 @@
    "Dos equipos con mucho gol que suelen dejar marcar al rival",
    "Schick es la referencia del Leverkusen y concentra los disparos en el área"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1575259,
+  "analisis": {
+   "liga": "Bundesliga",
+   "prob_cuota": 0.435
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -11967,6 +11987,51 @@
    "Ninguna de las dos defensas da garantías, así que el gol de ambos es probable",
    "La Real suele ver más amarillas que el Barça en este duelo y sus atacantes rematan casi siempre"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570495,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.095
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45447",
+  "dia": "2026-12-19",
+  "local": "Valencia",
+  "visitante": "Espanyol",
+  "partido_id": 1570502,
+  "texto": "Valencia o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.35,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.28,
+   "prob_cuota": 0.741
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45447",
+  "dia": "2026-12-19",
+  "local": "Almeria",
+  "visitante": "Valladolid",
+  "partido_id": 1570070,
+  "texto": "Almeria o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.22,
+   "prob_cuota": 0.833
+  }
  }
 ]
