@@ -12657,6 +12657,13 @@
     ],
     "de_telegram": "2026-12-19-pick-claude-rsociedad-tiros",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18125143321979676"
+    }
   }
 ]
