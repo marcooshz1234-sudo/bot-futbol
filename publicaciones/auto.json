@@ -39598,14 +39598,14 @@
     ],
     "cuotas": [
       1.8,
-      2.0,
       1.91,
       1.91,
       2.2,
-      1.83,
       2.25,
+      1.83,
+      2.1,
       1.95,
-      1.91
+      1.95
     ],
     "solo_en": [
       "threads"
@@ -39616,7 +39616,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-19T14:51"
   },
   {
     "id": "2026-12-19-pick-seguro-6",
