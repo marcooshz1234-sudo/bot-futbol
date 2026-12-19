@@ -30460,9 +30460,224 @@
    }
   ],
   "1608413": [],
-  "1608414": []
+  "1608414": [],
+  "1608416": [],
+  "1608418": [],
+  "1552261": [
+   {
+    "equipo": 420,
+    "jugador": "J. Amofa",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 420,
+    "jugador": "I. Baouf",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 420,
+    "jugador": "S. Vink",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 420,
+    "jugador": "I. Hamache",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "T. Hernes",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "R. Janse",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 202,
+    "jugador": "M. Jeng",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "D. van der Werff",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "N. Brandis",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 202,
+    "jugador": "J. Mosselaar",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   }
+  ],
+  "1552263": [
+   {
+    "equipo": 209,
+    "jugador": "T. Beelen",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 209,
+    "jugador": "J. Bos",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "B. Nieuwkoop",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "J. St. Juste",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "T. Wessels",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "A. Adelgaard",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "M. Bruns",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "R. Nijstad",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "L. Unnerstall",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "T. van den Belt",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "B. van Rooij",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 415,
+    "jugador": "W. Weghorst",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1608415": [],
+  "1570500": [
+   {
+    "equipo": 728,
+    "jugador": "A. Batalla",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Fibula"
+   },
+   {
+    "equipo": 728,
+    "jugador": "P. Diaz",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 728,
+    "jugador": "Luiz Felipe",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 728,
+    "jugador": "Alemao",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 728,
+    "jugador": "J. Vertrouwd",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "C. Dotor",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "R. Garrido",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "J. Lobete",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 535,
+    "jugador": "A. Ochoa",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "C. Puga",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 535,
+    "jugador": "D. Lorenzo",
+    "tipo": "Questionable",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "J. Salinas",
+    "tipo": "Questionable",
+    "motivo": "Broken Nose"
+   }
+  ],
+  "1608412": [],
+  "1570069": []
  },
- "ultima": "2026-12-19T07:56:33.764258+01:00",
+ "ultima": "2026-12-19T08:31:30.923510+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
