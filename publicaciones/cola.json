@@ -12459,7 +12459,14 @@
       "telegram"
     ],
     "enviado": "2026-12-19T17:42",
-    "mensaje_id": 941
+    "mensaje_id": 941,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-elversberg-tiros-th",
@@ -12474,6 +12481,13 @@
     ],
     "de_telegram": "2026-12-19-pick-claude-elversberg-tiros",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18178991980455248"
+    }
   }
 ]
