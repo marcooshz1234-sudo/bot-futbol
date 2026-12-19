@@ -1,9 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-09-combi-partido-1635687|1635687|Home Player Shots|Virgil van Dijk - 1|D. Szoboszlai",
-  "clave|2026-12-09-combi-partido-1635732|1635732|Total - Home|Over 0.5|Cristian Jesús Martínez",
-  "clave|2026-12-09-combi-partido-1635732|1635732|Total - Home|Over 0.5|Tigran Barseghyan",
-  "clave|2026-12-09-estrella-1635610|1635610|Home Player Shots|Declan Rice - 1|E. Eze",
   "clave|2026-12-09-estrella-1635610|1635610|Home Player Shots|Declan Rice - 1|K. Havertz",
   "clave|2026-12-09-estrella-1635650|1635650|Away Player Shots|Nicolo Barella - 1|F. Esposito",
   "clave|2026-12-09-ganadores-champions|1635610|Match Winner|Home|E. Eze",
@@ -457,6 +453,8 @@
   "clave|2026-12-18-loca-th-1730-x100|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
   "clave|2026-12-18-loca-th-1800-x50|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
   "clave|2026-12-18-loca-th-noche-2100-x100|1550243|Away Player Shots|Lautaro Martinez - 4|M. Thuram",
+  "clave|2026-12-19-estrella-1550237|1550237|Home Player Shots|Diego Moreira - 2|A. Jashari",
+  "clave|2026-12-19-estrella-1550237|1550237|Home Player Shots|Diego Moreira - 2|O. Hutchinson",
   "clave|2026-12-19-ganadores-resto|1575265|Match Winner|Home|R. Königsdörffer",
   "clave|2026-12-19-loca-th-0020-x100|1557524|Total - Away|Over 0.5|O. McBurnie",
   "clave|2026-12-19-loca-th-0100-picks|1557519|Away Player Shots|Dan Burn - 1|A. Elanga",
@@ -483,6 +481,8 @@
   "clave|2026-12-19-loca-th-1300-picks|1575259|Away Player Shots|Ansgar Knauff - 2|Y. Ebnoutalib",
   "clave|2026-12-19-loca-th-1300-picks|1575265|Away Player Shots|Mikey Moore - 2|M. Bülter",
   "clave|2026-12-19-loca-th-1400-duelo|1575259|Away Player Shots|Fares Chaibi - 3|Y. Ebnoutalib",
+  "clave|2026-12-19-loca-th-1640-x100|1550237|Match Winner|Home|A. Jashari",
+  "clave|2026-12-19-loca-th-1640-x100|1550237|Match Winner|Home|O. Hutchinson",
   "clave|2026-12-19-loca-th-noche-2100-x100|1557518|Total - Away|Over 0.5|Y. Gboho",
   "clave|2026-12-19-loca-th-noche-2100-x100|1557519|Away Player Shots|Dan Burn - 1|A. Elanga",
   "clave|2026-12-19-pick-tip-1|1575265|Match Winner|Away|M. Bülter",
@@ -6395,37 +6395,179 @@
    }
   },
   "1550237": {
-   "hora": "2026-12-19T17:29:01.062990+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-19T17:41:39.058879+01:00",
+   "xi": [
+    "M. Maignan",
+    "Mario Gila",
+    "K. De Winter",
+    "S. Pavlović",
+    "Diego Moreira",
+    "L. Modrić",
+    "Y. Musah",
+    "D. Bartesaghi",
+    "C. Pulišić",
+    "A. Cissè",
+    "Gonçalo Ramos",
+    "J. Butez",
+    "T. Chalobah",
+    "Jacobo Ramón Naveros",
+    "M. Kempf",
+    "Álex Valle",
+    "M. Perrone",
+    "L. da Cunha",
+    "Assane Diao",
+    "N. Paz",
+    "M. Caqueret",
+    "T. Douvikas"
+   ],
+   "banquillo": [
+    "R. Loftus-Cheek",
+    "O. Hutchinson",
+    "F. Camarda",
+    "A. Jashari",
+    "L. Ossola",
+    "M. Pittarella",
+    "F. Terracciano",
+    "S. Bocoum",
+    "F. Tomori",
+    "C. Comotto",
+    "L. Torriani",
+    "V. Vladimirov",
+    "E. Borsani",
+    "R. Cassano",
+    "Yan Couto",
+    "A. Dossena",
+    "Kaiki",
+    "Willy Kambwala Ndengushi",
+    "A. Lahdo",
+    "M. Liberali",
+    "S. Ricci",
+    "I. Smolčić",
+    "M. Vigorito",
+    "M. Baturina",
+    "Luis Milla"
+   ],
+   "equipos": {
+    "489": [
+     {
+      "n": "M. Maignan",
+      "pos": "G"
+     },
+     {
+      "n": "Mario Gila",
+      "pos": "D"
+     },
+     {
+      "n": "K. De Winter",
+      "pos": "D"
+     },
+     {
+      "n": "S. Pavlović",
+      "pos": "D"
+     },
+     {
+      "n": "Diego Moreira",
+      "pos": "M"
+     },
+     {
+      "n": "L. Modrić",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Musah",
+      "pos": "M"
+     },
+     {
+      "n": "D. Bartesaghi",
+      "pos": "M"
+     },
+     {
+      "n": "C. Pulišić",
+      "pos": "M"
+     },
+     {
+      "n": "A. Cissè",
+      "pos": "M"
+     },
+     {
+      "n": "Gonçalo Ramos",
+      "pos": "F"
+     }
+    ],
+    "895": [
+     {
+      "n": "J. Butez",
+      "pos": "G"
+     },
+     {
+      "n": "T. Chalobah",
+      "pos": "D"
+     },
+     {
+      "n": "Jacobo Ramón Naveros",
+      "pos": "D"
+     },
+     {
+      "n": "M. Kempf",
+      "pos": "D"
+     },
+     {
+      "n": "Álex Valle",
+      "pos": "D"
+     },
+     {
+      "n": "M. Perrone",
+      "pos": "M"
+     },
+     {
+      "n": "L. da Cunha",
+      "pos": "M"
+     },
+     {
+      "n": "Assane Diao",
+      "pos": "M"
+     },
+     {
+      "n": "N. Paz",
+      "pos": "M"
+     },
+     {
+      "n": "M. Caqueret",
+      "pos": "M"
+     },
+     {
+      "n": "T. Douvikas",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557523": {
-   "hora": "2026-12-19T17:29:01.062990+01:00",
+   "hora": "2026-12-19T17:41:39.058879+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575258": {
-   "hora": "2026-12-19T17:29:01.062990+01:00",
+   "hora": "2026-12-19T17:41:39.058879+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570499": {
-   "hora": "2026-12-19T17:29:01.062990+01:00",
+   "hora": "2026-12-19T17:41:39.058879+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570077": {
-   "hora": "2026-12-19T17:29:01.062990+01:00",
+   "hora": "2026-12-19T17:41:39.058879+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552267": {
-   "hora": "2026-12-19T17:29:01.062990+01:00",
+   "hora": "2026-12-19T17:41:39.058879+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}

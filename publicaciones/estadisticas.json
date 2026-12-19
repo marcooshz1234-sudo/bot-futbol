@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 17:31",
+ "actualizado": "2026-12-19 17:42",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4577,
-   "hoy": 12,
+   "seguidores": 4578,
+   "hoy": 13,
    "serie": [
     4487,
     4500,
@@ -24,7 +24,7 @@
     4531,
     4539,
     4565,
-    4577
+    4578
    ]
   },
   "facebook": {
@@ -53,13 +53,13 @@
    ]
   }
  },
- "total": 5221,
- "total_hoy": 15,
+ "total": 5222,
+ "total_hoy": 16,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "17:40",
+  "hora": "17:55",
   "dia": "2026-12-19",
-  "titulo": "Picks de combilocas | sábado"
+  "titulo": "Hoy hay partidazo rb leipzig borussia "
  },
  "ayer": {
   "aciertos": 0,
@@ -413,7 +413,7 @@
   },
   "2026-12-19": {
    "instagram": 66,
-   "threads": 4577,
+   "threads": 4578,
    "telegram": 578
   }
  },

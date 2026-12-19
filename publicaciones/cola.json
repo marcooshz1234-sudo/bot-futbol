@@ -12444,5 +12444,21 @@
       "threads": "18141756004658671",
       "threads_enlace": "18122690737821060"
     }
+  },
+  {
+    "id": "2026-12-19-verde-auto-2026-12-19-pick-claude-elversberg-tiros",
+    "fecha": "2026-12-19T17:42",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Elversberg hace más tiros\n\n📈 Cuota @1,44",
+    "foto": "publicaciones/media/2026-12-19-verde-auto-2026-12-19-pick-claude-elversberg-tiros.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-19-pick-claude-elversberg-tiros",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-19T17:42",
+    "mensaje_id": 941
   }
 ]
