@@ -5849,14 +5849,14 @@
   },
   "2026-12-19": {
     "dia": "2026-12-19",
-    "total": 15,
+    "total": 17,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 15,
+      "pendiente": 17,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 15
+      "sin_resolver": 17
     },
     "combis": [
       {
@@ -5948,13 +5948,25 @@
         "titulo": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-19-loca-th-1120-escudos",
+        "titulo": "⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡",
+        "estado": "pendiente",
+        "cuota": 6.47
+      },
+      {
+        "id": "2026-12-19-loca-th-1140-escudos",
+        "titulo": "🚨 COMBI BOURNEMOUTH – COVENTRY 🚨",
+        "estado": "pendiente",
+        "cuota": 5.65
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 64
+      "total": 66
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · pendiente\n⏳ 💶 RETO: DE 1€ A 153€ 💶 · pendiente\n⏳ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06 · pendiente\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 15 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x48,18 🤑 · 48,18 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 63,03 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ ⏰ TODO A LAS 15:30 ⏰ · 5,37 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,67 · pendiente\n⏳ 🤑 LA LOCURA DE x131 🤑 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 54,83 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💥 COMBI FSV MAINZ 05 – 1. FC KÖLN 💥 · 8,56 · pendiente\n⏳ 💶 RETO: DE 1€ A 153€ 💶 · pendiente\n⏳ ⚡ COMBI SEVILLA – RACING SANTANDER ⚡ · 3,06 · pendiente\n⏳ Mikel Oyarzabal: 2+ tiros · 1,73 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ ⚡ COMBI SV ELVERSBERG – HAMBURGER SV ⚡ · 6,47 · pendiente\n⏳ 🚨 COMBI BOURNEMOUTH – COVENTRY 🚨 · 5,65 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 17 sin resolver"
   }
 }
