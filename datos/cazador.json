@@ -95,29 +95,7 @@
    "justa": 1.84,
    "ev": 0.039,
    "fuente": "las otras casas",
-   "edad_h": 1.9
-  },
-  {
-   "local": "Union Cosnoise",
-   "visitante": "Auxerre",
-   "inicio": "2026-12-19T18:00",
-   "texto": "Auxerre marca 5 o más",
-   "cuota": 2.2,
-   "justa": 2.15,
-   "ev": 0.023,
-   "fuente": "las otras casas",
-   "edad_h": 1.9
-  },
-  {
-   "local": "RB Leipzig",
-   "visitante": "Borussia Dortmund",
-   "inicio": "2026-12-19T18:30",
-   "texto": "RB Leipzig marca 2 o más",
-   "cuota": 1.44,
-   "justa": 1.42,
-   "ev": 0.015,
-   "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.2
   },
   {
    "local": "Arouca",
@@ -128,7 +106,7 @@
    "justa": 1.55,
    "ev": 0.013,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.2
   },
   {
    "local": "Union Cosnoise",
@@ -139,13 +117,24 @@
    "justa": 1.78,
    "ev": 0.009,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 0.0
   },
   {
    "local": "Petrolul Ploiesti",
    "visitante": "FC Voluntari",
    "inicio": "2026-12-19T15:00",
    "texto": "FC Voluntari o empate",
+   "cuota": 2.2,
+   "justa": 2.18,
+   "ev": 0.007,
+   "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Union Cosnoise",
+   "visitante": "Auxerre",
+   "inicio": "2026-12-19T18:00",
+   "texto": "Auxerre marca 5 o más",
    "cuota": 2.2,
    "justa": 2.18,
    "ev": 0.007,
@@ -161,7 +150,7 @@
    "justa": 2.09,
    "ev": 0.006,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.2
   },
   {
    "local": "Treviso",
@@ -172,11 +161,22 @@
    "justa": 1.53,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.2
+  },
+  {
+   "local": "Saint-Pierre Milizac",
+   "visitante": "Paris Saint Germain",
+   "inicio": "2026-12-19T21:00",
+   "texto": "Más de 2,5 goles en la 2ª parte del Saint-Pierre Milizac–Paris Saint Germain",
+   "cuota": 1.67,
+   "justa": 1.68,
+   "ev": -0.005,
+   "fuente": "las otras casas",
+   "edad_h": 2.2
   }
  ],
  "ultima": {
-  "hora": "2026-12-19T14:18",
+  "hora": "2026-12-19T14:39",
   "revisadas": 0,
   "mejor": null
  },
