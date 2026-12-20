@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 14:34",
+ "actualizado": "2026-12-20 14:44",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -39,8 +39,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 582,
-   "hoy": 1,
+   "seguidores": 583,
+   "hoy": 2,
    "serie": [
     572,
     573,
@@ -48,17 +48,17 @@
     576,
     576,
     581,
-    582
+    583
    ]
   }
  },
- "total": 5255,
- "total_hoy": 5,
+ "total": 5256,
+ "total_hoy": 6,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "14:40",
+  "hora": "15:00",
   "dia": "2026-12-20",
-  "titulo": "Todo a las 1500"
+  "titulo": "La de x26,72"
  },
  "ayer": {
   "aciertos": 5,
@@ -418,7 +418,7 @@
   "2026-12-20": {
    "instagram": 66,
    "threads": 4607,
-   "telegram": 582
+   "telegram": 583
   }
  },
  "tipos_instagram": {
