@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-10-ganadores-europa|1636237|Match Winner|Home|Evanilson",
-  "clave|2026-12-10-ganadores-europa|1636237|Match Winner|Home|J. Kluivert",
-  "clave|2026-12-10-ganadores-europa|1636237|Match Winner|Home|M. Tavernier",
-  "clave|2026-12-10-ganadores-europa|1636240|Match Winner|Away|S. Hezze",
-  "clave|2026-12-10-ganadores-europa|1636263|Match Winner|Away|T. Koopmeiners",
   "clave|2026-12-10-ganadores-europa|1636271|Match Winner|Away|J. Mateta",
   "clave|2026-12-10-ganadores-europa|1636322|Match Winner|Home|L. Sučić",
   "clave|2026-12-10-ganadores-resto|1636209|Match Winner|Home|A. Rabiot",
@@ -476,11 +471,16 @@
   "clave|2026-12-20-ganadores-premier|1557526|Match Winner|Home|W. Isidor",
   "clave|2026-12-20-ganadores-resto|1550240|Match Winner|Home|A. Njie",
   "clave|2026-12-20-ganadores-resto|1550246|Match Winner|Home|Kike Pérez",
+  "clave|2026-12-20-ganadores-resto|1575260|Match Winner|Home|I. Matanović",
+  "clave|2026-12-20-loca-th-0020-x100|1575260|Total - Home|Over 1.5|I. Matanović",
   "clave|2026-12-20-loca-th-0100-picks|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
   "clave|2026-12-20-loca-th-0300-hora|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
   "clave|2026-12-20-loca-th-0500-x500|1557526|To Win Either Half|Away|Q. Timber",
+  "clave|2026-12-20-loca-th-0500-x500|1575260|Match Winner|Home|I. Matanović",
   "clave|2026-12-20-loca-th-0920-reto|1550240|To Win Either Half|Away|F. Bernardeschi",
   "clave|2026-12-20-loca-th-0920-reto|1550240|To Win Either Half|Away|L. Ferguson",
+  "clave|2026-12-20-loca-th-1200-escudos|1575260|Match Winner|Home|I. Matanović",
+  "clave|2026-12-20-loca-th-1200-escudos|1575260|Total - Home|Over 1.5|I. Matanović",
   "clave|2026-12-20-loca-th-1440-hora|1557520|Total - Away|Over 0.5|E. Palacios",
   "clave|2026-12-20-loca-th-1440-hora|1557526|To Win Either Half|Away|Q. Timber",
   "clave|2026-12-20-loca-th-noche-2200-picks|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
@@ -5820,13 +5820,148 @@
    }
   },
   "1575260": {
-   "hora": "2026-12-20T14:52:15.672524+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T15:05:22.365795+01:00",
+   "xi": [
+    "M. Backhaus",
+    "L. Kübler",
+    "M. Ginter",
+    "P. Lienhart",
+    "P. Treu",
+    "M. Eggestein",
+    "Y. Engelhardt",
+    "J. Beste",
+    "Y. Suzuki",
+    "V. Grifo",
+    "L. Höler",
+    "D. Seimen",
+    "L. Assignon",
+    "Finn Jeltsch",
+    "L. Jaquez",
+    "M. Mittelstädt",
+    "A. Karazor",
+    "A. Stiller",
+    "Tiago Tomás",
+    "B. El Khannouss",
+    "C. Führich",
+    "E. Demirović"
+   ],
+   "banquillo": [
+    "K. Goto",
+    "C. Günter",
+    "Cyriaque Kalou Irié",
+    "J. Makengo",
+    "I. Matanović",
+    "F. Müller",
+    "M. Rosenfelder",
+    "R. Yamamoto",
+    "Berkay Yilmaz",
+    "L. Sauer",
+    "L. Stergiou",
+    "D. Undav",
+    "J. Vagnoman",
+    "D. Zagadou",
+    "G. Prömel",
+    "D. Pejčinović",
+    "J. Leweling",
+    "F. Bredlow"
+   ],
+   "equipos": {
+    "160": [
+     {
+      "n": "M. Backhaus",
+      "pos": "G"
+     },
+     {
+      "n": "L. Kübler",
+      "pos": "D"
+     },
+     {
+      "n": "M. Ginter",
+      "pos": "D"
+     },
+     {
+      "n": "P. Lienhart",
+      "pos": "D"
+     },
+     {
+      "n": "P. Treu",
+      "pos": "D"
+     },
+     {
+      "n": "M. Eggestein",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Engelhardt",
+      "pos": "M"
+     },
+     {
+      "n": "J. Beste",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Suzuki",
+      "pos": "M"
+     },
+     {
+      "n": "V. Grifo",
+      "pos": "M"
+     },
+     {
+      "n": "L. Höler",
+      "pos": "F"
+     }
+    ],
+    "172": [
+     {
+      "n": "D. Seimen",
+      "pos": "G"
+     },
+     {
+      "n": "L. Assignon",
+      "pos": "D"
+     },
+     {
+      "n": "Finn Jeltsch",
+      "pos": "D"
+     },
+     {
+      "n": "L. Jaquez",
+      "pos": "D"
+     },
+     {
+      "n": "M. Mittelstädt",
+      "pos": "D"
+     },
+     {
+      "n": "A. Karazor",
+      "pos": "M"
+     },
+     {
+      "n": "A. Stiller",
+      "pos": "M"
+     },
+     {
+      "n": "Tiago Tomás",
+      "pos": "M"
+     },
+     {
+      "n": "B. El Khannouss",
+      "pos": "M"
+     },
+     {
+      "n": "C. Führich",
+      "pos": "M"
+     },
+     {
+      "n": "E. Demirović",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570496": {
-   "hora": "2026-12-20T14:52:15.672524+01:00",
+   "hora": "2026-12-20T15:05:22.365795+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
