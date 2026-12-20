@@ -12972,21 +12972,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17082",
-   "fecha": "2026-12-12T00:01",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-12T00:05",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17082.jpg"
-  },
-  {
-   "id": "-1001393609245/17083",
-   "fecha": "2026-12-12T00:02",
-   "texto": "ESTE TIPO NACIO PARA NOCHES COMO LA DE HOY",
-   "foto": false,
-   "visto": "2026-12-12T00:05"
-  },
-  {
    "id": "-1001393609245/17084",
    "fecha": "2026-12-12T00:08",
    "texto": "",
@@ -14453,6 +14438,20 @@
    "foto": true,
    "visto": "2026-12-20T16:59",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17290.jpg"
+  },
+  {
+   "id": "-1001393609245/17292",
+   "fecha": "2026-12-20T16:59",
+   "texto": "APUESTA GRATUITA DE HOY 🤝",
+   "foto": false,
+   "visto": "2026-12-20T17:09"
+  },
+  {
+   "id": "-1001393609245/17291",
+   "fecha": "2026-12-20T16:59",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-20T17:09"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
