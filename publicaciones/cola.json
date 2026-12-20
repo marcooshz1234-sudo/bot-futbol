@@ -13000,5 +13000,24 @@
       "threads": "18121466843148510",
       "threads_enlace": "17918943447287911"
     }
+  },
+  {
+    "id": "2026-12-20-pick-tip-1",
+    "fecha": "2026-12-20T19:04",
+    "texto": "Vamos con otro pick, familia 👇\n🧠 Esta va con cabeza: analizada\n\n🍀 Gana el Castellón @1,68\n\n⚽ Castellón – Granada CF · hoy 21:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1570073|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.68
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
   }
 ]

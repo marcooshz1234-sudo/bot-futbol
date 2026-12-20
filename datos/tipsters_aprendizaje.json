@@ -1,7 +1,7 @@
 {
  "tipster": {
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 48,
+   "n": 49,
    "verdes": 22,
    "rojos": 8,
    "nulos": 0,
@@ -37,7 +37,7 @@
    "prob_cuota": 15.985
   },
   "OC TIPSTER": {
-   "n": 35,
+   "n": 36,
    "verdes": 6,
    "rojos": 5,
    "nulos": 0,
@@ -276,7 +276,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 75,
+   "n": 76,
    "verdes": 48,
    "rojos": 21,
    "nulos": 0,
@@ -312,7 +312,7 @@
    "prob_cuota": 14.634
   },
   "Goals Over/Under Over 1.5": {
-   "n": 16,
+   "n": 17,
    "verdes": 13,
    "rojos": 1,
    "nulos": 0,
@@ -1700,7 +1700,7 @@
  },
  "equipo": {
   "—": {
-   "n": 288,
+   "n": 289,
    "verdes": 71,
    "rojos": 33,
    "nulos": 0,
@@ -1984,6 +1984,15 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Castellón": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.83,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.546
   },
   "Ajax": {
    "n": 2,
@@ -2431,15 +2440,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.452
   },
-  "Castellón": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.83,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.546
-  },
   "SC Braga": {
    "n": 1,
    "verdes": 1,
@@ -2509,7 +2509,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 275,
+   "n": 277,
    "verdes": 121,
    "rojos": 59,
    "nulos": 0,
@@ -2583,7 +2583,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 165,
+   "n": 167,
    "verdes": 57,
    "rojos": 32,
    "nulos": 0,
@@ -2637,7 +2637,7 @@
    "prob_cuota": 12.624
   },
   "La Liga": {
-   "n": 62,
+   "n": 63,
    "verdes": 21,
    "rojos": 8,
    "nulos": 0,
@@ -2709,7 +2709,7 @@
    "prob_cuota": 5.929
   },
   "Segunda División": {
-   "n": 13,
+   "n": 14,
    "verdes": 8,
    "rojos": 5,
    "nulos": 0,
@@ -2826,7 +2826,7 @@
  },
  "lado": {
   "partido": {
-   "n": 266,
+   "n": 267,
    "verdes": 55,
    "rojos": 26,
    "nulos": 0,
@@ -2835,7 +2835,7 @@
    "prob_cuota": 42.451
   },
   "local": {
-   "n": 122,
+   "n": 123,
    "verdes": 76,
    "rojos": 36,
    "nulos": 0,
@@ -2855,7 +2855,7 @@
  },
  "por_que": {
   "—": {
-   "n": 380,
+   "n": 382,
    "verdes": 124,
    "rojos": 72,
    "nulos": 0,
@@ -2929,7 +2929,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 438,
+   "n": 440,
    "verdes": 157,
    "rojos": 79,
    "nulos": 0,

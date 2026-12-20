@@ -12218,5 +12218,45 @@
    "cuota_bet365": 1.36,
    "prob_cuota": 0.513
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102755",
+  "dia": "2026-12-20",
+  "local": "Castellón",
+  "visitante": "Granada CF",
+  "partido_id": 1570073,
+  "texto": "Gana el Castellón",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.68,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.42,
+   "prob_cuota": 0.595
+  }
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5499",
+  "dia": "2026-12-20",
+  "local": "Deportivo La Coruna",
+  "visitante": "Real Madrid",
+  "partido_id": 1570497,
+  "texto": "Más de 1,5 goles en Deportivo La Coruna–Real Madrid",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.52,
+  "stake": 1,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.1,
+   "prob_cuota": 0.658
+  }
  }
 ]
