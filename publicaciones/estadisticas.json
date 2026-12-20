@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 12:55",
+ "actualizado": "2026-12-20 13:06",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4608,
-   "hoy": 5,
+   "seguidores": 4609,
+   "hoy": 6,
    "serie": [
     4500,
     4532,
@@ -24,7 +24,7 @@
     4539,
     4565,
     4603,
-    4608
+    4609
    ]
   },
   "facebook": {
@@ -52,13 +52,13 @@
    ]
   }
  },
- "total": 5256,
- "total_hoy": 6,
+ "total": 5257,
+ "total_hoy": 7,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "13:00",
+  "hora": "13:30",
   "dia": "2026-12-20",
-  "titulo": "Combi union berlin – 1899 hoffenheim"
+  "titulo": "Empezamos el domingo"
  },
  "ayer": {
   "aciertos": 5,
@@ -417,7 +417,7 @@
   },
   "2026-12-20": {
    "instagram": 66,
-   "threads": 4608,
+   "threads": 4609,
    "telegram": 582
   }
  },

@@ -87,6 +87,50 @@
  },
  "top": [
   {
+   "local": "FC Andorra",
+   "visitante": "Cadiz",
+   "inicio": "2026-12-20T18:30",
+   "texto": "Más de 1,5 goles en la 2ª parte del FC Andorra–Cadiz",
+   "cuota": 2.0,
+   "justa": 1.95,
+   "ev": 0.027,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "FC Andorra",
+   "visitante": "Cadiz",
+   "inicio": "2026-12-20T18:30",
+   "texto": "Ambos marcan en FC Andorra–Cadiz",
+   "cuota": 1.8,
+   "justa": 1.76,
+   "ev": 0.024,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "FC Andorra",
+   "visitante": "Cadiz",
+   "inicio": "2026-12-20T18:30",
+   "texto": "Cadiz marca",
+   "cuota": 1.57,
+   "justa": 1.55,
+   "ev": 0.015,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Venezia",
+   "visitante": "Monza",
+   "inicio": "2026-12-20T15:00",
+   "texto": "Venezia marca 2 o más",
+   "cuota": 2.2,
+   "justa": 2.19,
+   "ev": 0.003,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
    "local": "Lyon",
    "visitante": "Nancy",
    "inicio": "2026-12-20T14:45",
@@ -95,22 +139,44 @@
    "justa": 2.1,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
-   "local": "Feyenoord",
-   "visitante": "Twente",
-   "inicio": "2026-12-20T14:30",
-   "texto": "Feyenoord marca 2 o más",
-   "cuota": 1.62,
-   "justa": 1.64,
+   "local": "FC Andorra",
+   "visitante": "Cadiz",
+   "inicio": "2026-12-20T18:30",
+   "texto": "FC Andorra marca 2 o más",
+   "cuota": 1.67,
+   "justa": 1.67,
+   "ev": 0.001,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Getafe",
+   "visitante": "Levante",
+   "inicio": "2026-12-20T18:30",
+   "texto": "Levante marca",
+   "cuota": 1.44,
+   "justa": 1.45,
+   "ev": -0.009,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Deportivo La Coruna",
+   "visitante": "Real Madrid",
+   "inicio": "2026-12-20T21:00",
+   "texto": "Ambos marcan en Deportivo La Coruna–Real Madrid",
+   "cuota": 1.91,
+   "justa": 1.93,
    "ev": -0.012,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "fuente": "las otras casas",
+   "edad_h": 0.6
   }
  ],
  "ultima": {
-  "hora": "2026-12-20T12:46",
+  "hora": "2026-12-20T13:07",
   "revisadas": 0,
   "mejor": null
  },
