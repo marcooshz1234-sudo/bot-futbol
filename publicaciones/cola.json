@@ -13047,5 +13047,18 @@
     "verde_de": "2026-12-20-pick-seguro-2",
     "enviado": "2026-12-20T23:01",
     "mensaje_id": 953
+  },
+  {
+    "id": "2026-12-20-balance-auto",
+    "fecha": "2026-12-20T23:15",
+    "texto": "📊 RESUMEN DEL DOMINGO 🍀\n\n✅ 2 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Ambos marcan en Genoa–Udinese @1,95\nAcabó Genoa 0-2 Udinese.\n🔸 Ambos marcan en Deportivo La Coruna–Real Madrid @1,80\nAcabó Deportivo La Coruna 0-3 Real Madrid.\n🔸 Elche hace más de 3,5 córners @1,73\nCórners: 6 del Alavés y 1 del Elche. Alavés 2-0 Elche.\n🔸 Celta Vigo o empate @1,80\nAcabó Celta Vigo 0-2 Atlético Madrid.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-20-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
