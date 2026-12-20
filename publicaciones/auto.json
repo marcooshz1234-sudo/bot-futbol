@@ -41233,9 +41233,9 @@
     "cuotas": [
       1.73,
       2.5,
-      3.5,
-      2.38,
-      2.25,
+      3.4,
+      2.2,
+      2.2,
       1.73
     ],
     "solo_en": [
@@ -41247,7 +41247,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-20T15:56"
   },
   {
     "id": "2026-12-20-loca-th-1740-x50",
