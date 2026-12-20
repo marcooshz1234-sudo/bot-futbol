@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 11:50",
+ "actualizado": "2026-12-20 12:00",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4607,
-   "hoy": 4,
+   "seguidores": 4608,
+   "hoy": 5,
    "serie": [
     4500,
     4532,
@@ -24,7 +24,7 @@
     4539,
     4565,
     4603,
-    4607
+    4608
    ]
   },
   "facebook": {
@@ -39,8 +39,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 583,
-   "hoy": 2,
+   "seguidores": 582,
+   "hoy": 1,
    "serie": [
     572,
     573,
@@ -48,7 +48,7 @@
     576,
     576,
     581,
-    583
+    582
    ]
   }
  },
@@ -56,9 +56,9 @@
  "total_hoy": 6,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "12:00",
+  "hora": "12:20",
   "dia": "2026-12-20",
-  "titulo": "Combi sc freiburg – vfb stuttgart"
+  "titulo": "Picks de combilocas | domingo"
  },
  "ayer": {
   "aciertos": 5,
@@ -417,8 +417,8 @@
   },
   "2026-12-20": {
    "instagram": 66,
-   "threads": 4607,
-   "telegram": 583
+   "threads": 4608,
+   "telegram": 582
   }
  },
  "tipos_instagram": {
