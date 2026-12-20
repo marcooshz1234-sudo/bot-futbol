@@ -41265,7 +41265,7 @@
       3.2,
       2.75,
       1.5,
-      3.5,
+      3.4,
       1.73
     ],
     "solo_en": [
@@ -41278,7 +41278,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-20T16:12"
+    "cuotas_revisadas": "2026-12-20T16:33"
   },
   {
     "id": "2026-12-20-combi-partido-1570498",
@@ -41318,7 +41318,7 @@
   {
     "id": "2026-12-20-pick-seguro-2",
     "fecha": "2026-12-20T18:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Atalanta – Napoli · 20:45\n\n🍀 Atalanta o empate @1,50\n🧠 Stake 4/10\n\n👨‍💻 El Atalanta no ha perdido en 9 de sus últimos 10.\n👨‍💻 La cuota de que gane Atalanta ha bajado de 3,0 a 2,45: el mercado lo ve más claro\n👨‍💻 El Atalanta ha ganado 4 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Atalanta – Napoli · 20:45\n\n🍀 Atalanta o empate @1,44\n🧠 Stake 4/10\n\n👨‍💻 El Atalanta no ha perdido en 9 de sus últimos 10.\n👨‍💻 La cuota de que gane Atalanta ha bajado de 3,0 a 2,45: el mercado lo ve más claro\n👨‍💻 El Atalanta ha ganado 4 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -41326,8 +41326,9 @@
       "1550239|Double Chance|Home/Draw"
     ],
     "cuotas": [
-      1.5
-    ]
+      1.44
+    ],
+    "cuotas_revisadas": "2026-12-20T16:33"
   },
   {
     "id": "2026-12-20-loca-th-1820-x100",
