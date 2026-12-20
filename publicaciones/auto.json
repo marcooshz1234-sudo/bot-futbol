@@ -40987,7 +40987,7 @@
     "cuotas": [
       1.73,
       1.5,
-      1.67
+      1.62
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -41006,7 +41006,8 @@
     "cuota_bet365": 4.83,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-20T13:52"
   },
   {
     "id": "2026-12-20-loca-th-1540-tapados",
