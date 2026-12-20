@@ -1490,20 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48155",
-   "fecha": "2026-12-15T10:29",
-   "texto": "¿Listos para un maravilloso día? 🎅\n\n✅️Estamos en un gran mes por el FREE y ÉLITE PÉREZ , gran mes y a día 15 del mes estamos 7.322,70€ cumplimos el objetivo en 15 días. \n\n✅ FREE : +1.198,40€ \n✅ ÉLITE PÉREZ: +6.124,30€ \n\n¿Que nos queda esta semana por delante?\n\n🇪🇸 Copa del Rey \n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EFL CUP \n🇪🇺 Ligas Europeas",
-   "foto": false,
-   "visto": "2026-12-15T10:36"
-  },
-  {
-   "id": "-1001468963672/48156",
-   "fecha": "2026-12-15T12:08",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-15T12:16"
-  },
-  {
    "id": "-1001468963672/48157",
    "fecha": "2026-12-15T12:09",
    "texto": "👨🏼‍💻 PROGRAMACIÓN DEL MARTES\n\n🔘 APUESTA GRATIS || 14:00h\n🔘 ÉLITE PÉREZ || 13ª EDICIÓN || 17:00h\n🔘 POSIBLES LIVES || A todas horas  \n\n⏰ En 🇨🇱🇦🇷🇧🇷 son 4 horas menos \n⏰ En 🇨🇴🇵🇪🇪🇨🇲🇽 son 6 horas menos",
@@ -2975,6 +2961,21 @@
    "texto": "⏰… ¡Empieza en 15 minutos, nuestra apuesta!",
    "foto": false,
    "visto": "2026-12-20T18:18"
+  },
+  {
+   "id": "-1001468963672/48370",
+   "fecha": "2026-12-20T19:27",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-20T19:29",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48370.jpg"
+  },
+  {
+   "id": "-1001468963672/48371",
+   "fecha": "2026-12-20T19:28",
+   "texto": "3 Tarjetas al descanso, nos quedan 2 en la segunda mitad y verde otra vez.",
+   "foto": false,
+   "visto": "2026-12-20T19:29"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -13027,27 +13028,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17085",
-   "fecha": "2026-12-12T00:09",
-   "texto": "APUESTA FINAL NBA CUP 🏀🏀",
-   "foto": false,
-   "visto": "2026-12-12T00:16"
-  },
-  {
-   "id": "-1001393609245/17086",
-   "fecha": "2026-12-12T01:44",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-12T01:57"
-  },
-  {
-   "id": "-1001393609245/17087",
-   "fecha": "2026-12-12T01:45",
-   "texto": "YA EN DIRECTO EN TIKTOK 🎶\n\nhttps://www.tiktok.com/@pabloanalista_?_r=1&_t=ZS-9C9MmWlQ3am",
-   "foto": false,
-   "visto": "2026-12-12T01:57"
-  },
-  {
    "id": "-1001393609245/17088",
    "fecha": "2026-12-12T04:23",
    "texto": "✅🏀✅🏀✅🏀✅🏀✅🏀✅",
@@ -14508,6 +14488,29 @@
    "foto": true,
    "visto": "2026-12-20T17:54",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17293.jpg"
+  },
+  {
+   "id": "-1001393609245/17296",
+   "fecha": "2026-12-20T19:25",
+   "texto": "25/26 EDICIONES DICIEMBRE ✅",
+   "foto": false,
+   "visto": "2026-12-20T19:29"
+  },
+  {
+   "id": "-1001393609245/17295",
+   "fecha": "2026-12-20T19:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-20T19:29",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17295.jpg"
+  },
+  {
+   "id": "-1001393609245/17294",
+   "fecha": "2026-12-20T19:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-20T19:29",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17294.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
