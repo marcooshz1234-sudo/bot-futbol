@@ -41115,8 +41115,8 @@
       1.83,
       2.2,
       2.0,
-      2.0,
-      2.25,
+      1.91,
+      2.2,
       2.2,
       1.8
     ],
@@ -41130,7 +41130,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-20T14:51"
+    "cuotas_revisadas": "2026-12-20T15:11"
   },
   {
     "id": "2026-12-20-pick-seguro-6",
@@ -41162,13 +41162,13 @@
     ],
     "cuotas": [
       2.25,
-      2.38,
       2.3,
+      2.2,
       2.5,
       2.0,
-      2.0,
-      2.38,
-      2.25
+      1.91,
+      2.2,
+      2.2
     ],
     "solo_en": [
       "threads"
@@ -41179,7 +41179,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-20T15:11"
   },
   {
     "id": "2026-12-20-estrella-1557517",
