@@ -502,147 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1575257": {
-   "hora": "2026-12-18T20:14:41.328705+01:00",
-   "xi": [
-    "J. Urbig",
-    "J. Stanišić",
-    "D. Upamecano",
-    "Kim Min-Jae",
-    "A. Davies",
-    "T. Bischof",
-    "N. Brown",
-    "M. Olise",
-    "L. Karl",
-    "L. Díaz",
-    "S. Gnabry",
-    "K. Hein",
-    "Arthur",
-    "O. Wójcik",
-    "A. Pieper",
-    "Mick Schmetgens",
-    "L. Reis",
-    "S. Lynen",
-    "J. Njinmah",
-    "E. Dinkçi",
-    "M. Grüll",
-    "N. Füllkrug"
-   ],
-   "banquillo": [
-    "S. Boey",
-    "M. Cardozo",
-    "N. Codjo-Evora",
-    "David Daiber",
-    "T. Binder",
-    "H. Ito",
-    "Bara Ndiaye",
-    "J. Tah",
-    "S. Ulreich",
-    "F. Agu",
-    "Chuky San José",
-    "P. Erevbenagie",
-    "C. Itten",
-    "A. Schlager",
-    "D. Soylu",
-    "Dariusz Stalmach",
-    "N. Stark",
-    "Mats Ole Heitmann"
-   ],
-   "equipos": {
-    "157": [
-     {
-      "n": "J. Urbig",
-      "pos": "G"
-     },
-     {
-      "n": "J. Stanišić",
-      "pos": "D"
-     },
-     {
-      "n": "D. Upamecano",
-      "pos": "D"
-     },
-     {
-      "n": "Kim Min-Jae",
-      "pos": "D"
-     },
-     {
-      "n": "A. Davies",
-      "pos": "D"
-     },
-     {
-      "n": "T. Bischof",
-      "pos": "M"
-     },
-     {
-      "n": "N. Brown",
-      "pos": "M"
-     },
-     {
-      "n": "M. Olise",
-      "pos": "M"
-     },
-     {
-      "n": "L. Karl",
-      "pos": "M"
-     },
-     {
-      "n": "L. Díaz",
-      "pos": "M"
-     },
-     {
-      "n": "S. Gnabry",
-      "pos": "F"
-     }
-    ],
-    "162": [
-     {
-      "n": "K. Hein",
-      "pos": "G"
-     },
-     {
-      "n": "Arthur",
-      "pos": "D"
-     },
-     {
-      "n": "O. Wójcik",
-      "pos": "D"
-     },
-     {
-      "n": "A. Pieper",
-      "pos": "D"
-     },
-     {
-      "n": "Mick Schmetgens",
-      "pos": "D"
-     },
-     {
-      "n": "L. Reis",
-      "pos": "M"
-     },
-     {
-      "n": "S. Lynen",
-      "pos": "M"
-     },
-     {
-      "n": "J. Njinmah",
-      "pos": "M"
-     },
-     {
-      "n": "E. Dinkçi",
-      "pos": "M"
-     },
-     {
-      "n": "M. Grüll",
-      "pos": "M"
-     },
-     {
-      "n": "N. Füllkrug",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1550243": {
    "hora": "2026-12-18T20:20:20.924699+01:00",
    "xi": [
@@ -6540,13 +6399,13 @@
    "equipos": {}
   },
   "1570497": {
-   "hora": "2026-12-20T20:09:06.257544+01:00",
+   "hora": "2026-12-20T20:18:39.510515+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570073": {
-   "hora": "2026-12-20T20:09:06.257544+01:00",
+   "hora": "2026-12-20T20:18:39.510515+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
