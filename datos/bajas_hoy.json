@@ -30430,6 +30430,12 @@
    },
    {
     "equipo": 500,
+    "jugador": "R. Alhassane",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 500,
     "jugador": "A. Dovbyk",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -31673,7 +31679,7 @@
   "1653669": [],
   "1575579": []
  },
- "ultima": "2026-12-20T06:13:09.630607+01:00",
+ "ultima": "2026-12-20T06:43:32.846467+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
