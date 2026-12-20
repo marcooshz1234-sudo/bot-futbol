@@ -1,14 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37098",
-   "fecha": "2026-11-14T12:21",
-   "texto": "",
-   "foto": true,
-   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37098.jpg",
-   "visto": "2026-11-14T13:36"
-  },
-  {
    "id": "Tipsanalistas/37099",
    "fecha": "2026-11-14T12:21",
    "texto": "😳😳BOMBAZO PARA HOY 😳😳\n\nOportunidad ÚNICA, Error de cuota \n\n🤑CUOTA 2,45! VOY CON 3000€\n\n•Hay un equipo con bajas importantes porque sus jugadores están con su selección \n\n•El otro equipo tiene una motivación muy importante para este partido.\n\n👉Click aquí para adquirirla\n\nSi la vendo es por algo ya lo sabéis",
@@ -1486,6 +1478,14 @@
    "foto": true,
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37309.jpg",
    "visto": "2026-12-20T14:06"
+  },
+  {
+   "id": "Tipsanalistas/37310",
+   "fecha": "2026-12-20T13:07",
+   "texto": "Minuto 3 y para dentro 😂😂\n\nVamosss a cobrar!!!✅✅\n\nÚltimas 200 plazas del reto 👆🏽",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37310.jpg",
+   "visto": "2026-12-20T14:17"
   }
  ],
  "Tipster Pérez": [
@@ -8439,6 +8439,37 @@
    "foto": true,
    "visto": "2026-12-20T10:37",
    "foto_ruta": "datos/tipsters_fotos/MisterBasquet__6990.jpg"
+  },
+  {
+   "id": "-1002329712307/6995",
+   "fecha": "2026-12-20T14:06",
+   "texto": "🥇 APUESTA FREE | L. Endesa 🇪🇸",
+   "foto": true,
+   "visto": "2026-12-20T14:17",
+   "foto_ruta": "datos/tipsters_fotos/MisterBasquet__6995.jpg"
+  },
+  {
+   "id": "-1002329712307/6994",
+   "fecha": "2026-12-20T14:06",
+   "texto": "🎢 ¿Vamos a por la última apuesta gratuita de la semana? \n\nGran valor en el Barcelona que ha recuperado de las lesiones a su mejor jugador Punter y a Brizuela. \n\nSi quiere seguir en el banquillo Sekulic necesita esta victoria, es su última bala.",
+   "foto": false,
+   "visto": "2026-12-20T14:17"
+  },
+  {
+   "id": "-1002329712307/6993",
+   "fecha": "2026-12-20T14:06",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-20T14:17",
+   "foto_ruta": "datos/tipsters_fotos/MisterBasquet__6993.jpg"
+  },
+  {
+   "id": "-1002329712307/6992",
+   "fecha": "2026-12-20T14:06",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-20T14:17",
+   "foto_ruta": "datos/tipsters_fotos/MisterBasquet__6992.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️": [
