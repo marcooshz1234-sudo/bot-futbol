@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 14:24",
+ "actualizado": "2026-12-20 14:34",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4610,
-   "hoy": 7,
+   "seguidores": 4607,
+   "hoy": 4,
    "serie": [
     4500,
     4532,
@@ -24,7 +24,7 @@
     4539,
     4565,
     4603,
-    4610
+    4607
    ]
   },
   "facebook": {
@@ -52,13 +52,13 @@
    ]
   }
  },
- "total": 5258,
- "total_hoy": 8,
+ "total": 5255,
+ "total_hoy": 5,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "14:25",
+  "hora": "14:40",
   "dia": "2026-12-20",
-  "titulo": "Hoy hay partidazo nottingham forest ev"
+  "titulo": "Todo a las 1500"
  },
  "ayer": {
   "aciertos": 5,
@@ -417,18 +417,23 @@
   },
   "2026-12-20": {
    "instagram": 66,
-   "threads": 4610,
+   "threads": 4607,
    "telegram": 582
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 1,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 48,
    "likes_media": 0.3,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.2,
    "comentarios_media": 0.0
   },
