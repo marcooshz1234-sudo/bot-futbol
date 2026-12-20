@@ -41725,5 +41725,104 @@
     "cuotas": [
       1.62
     ]
+  },
+  {
+    "id": "2026-12-21-loca-th-noche-2100-x50",
+    "fecha": "2026-12-20T21:00",
+    "texto": "💰🚀 LA DE x59,55 💰🚀\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n✅ +1,5 goles en la 2ª parte\n✅ Alvaro Marin marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n✅ Joao Gomes: 1+ tiros\n✅ Aston Villa o empate\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n✅ Nelson Deossa: 2+ tiros\n✅ Real Betis o empate\n\n💰 CUOTA 59,55 aprox. · 10€ → 596€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570074|Goals Over/Under - Second Half|Over 1.5",
+      "1570074|Anytime Goal Scorer|Alvaro Marin",
+      "1557521|Away Player Shots|Joao Gomes - 1",
+      "1557521|Double Chance|Draw/Away",
+      "1570494|Away Player Shots|Nelson Deossa - 2",
+      "1570494|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.0,
+      2.75,
+      1.83,
+      1.8,
+      1.57,
+      1.91
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 59.55,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-21-loca-th-noche-2130-x500",
+    "fecha": "2026-12-20T21:30",
+    "texto": "🤑💸 LA LOCURA DE x267 🤑💸\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n➡️ +1,5 goles en la 2ª parte\n➡️ Gana el Eldense\n➡️ Alvaro Marin marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n➡️ Joao Gomes: 1+ tiros\n➡️ Aston Villa o empate\n➡️ +10,5 córners\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n➡️ +1,5 goles en la 2ª parte\n➡️ Real Betis o empate\n\n💰 CUOTA 267 aprox. · 10€ → 2.670€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1570074|Goals Over/Under - Second Half|Over 1.5",
+      "1570074|Match Winner|Away",
+      "1570074|Anytime Goal Scorer|Alvaro Marin",
+      "1557521|Away Player Shots|Joao Gomes - 1",
+      "1557521|Double Chance|Draw/Away",
+      "1557521|Corners Over Under|Over 10.5",
+      "1570494|Goals Over/Under - Second Half|Over 1.5",
+      "1570494|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.0,
+      2.7,
+      2.75,
+      1.83,
+      1.8,
+      2.0,
+      1.83,
+      1.91
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 267.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-21-loca-th-noche-2330-escudos",
+    "fecha": "2026-12-20T23:30",
+    "texto": "🔥 COMBI ATHLETIC CLUB – REAL BETIS 🔥\n\n⭐ Athletic Club vs Real Betis · 21:00\n\n✅ 🔫 Nelson Deossa: 2+ tiros\n✅ ⏱️ +1,5 goles en la 2ª parte del Athletic Club–Real Betis\n✅ ⚖️ Real Betis o empate\n\n🎯 CUOTA 6,48 aprox. 💎 10€ → 64,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570494|Away Player Shots|Nelson Deossa - 2",
+      "1570494|Goals Over/Under - Second Half|Over 1.5",
+      "1570494|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.57,
+      1.83,
+      1.91
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 6.48,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_redes": true,
+    "tarjeta": {
+      "local": "Athletic Club",
+      "visitante": "Real Betis",
+      "id_l": 531,
+      "id_v": 543,
+      "logo_l": "https://media.api-sports.io/football/teams/531.png",
+      "logo_v": "https://media.api-sports.io/football/teams/543.png",
+      "fecha": "2026-12-21T21:00",
+      "liga": "La Liga"
+    },
+    "cuota_total": 6.48,
+    "cuota_calculada": true
   }
 ]

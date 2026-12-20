@@ -12243,5 +12243,33 @@
     0.9
    ]
   ]
+ },
+ {
+  "id": "2026-12-21-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-20T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570494|Away Player Shots|Nelson Deossa - 2",
+   "1570494|Goals Over/Under - Second Half|Over 1.5",
+   "1570494|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.57,
+   1.83,
+   1.91
+  ],
+  "real": 6.48,
+  "multiplicando": 5.488,
+  "aj": 1.1112556148093111,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
  }
 ]
