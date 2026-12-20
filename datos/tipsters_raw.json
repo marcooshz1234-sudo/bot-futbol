@@ -17324,13 +17324,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13556",
-   "fecha": "2026-12-13T12:59",
-   "texto": "🇪🇸 HOY TENEMOS ESTE PARTIDO 🇪🇸\n\nLlevo desde ayer por la noche analizando este partido como un completo enfermo para asegurarme de que hoy, tanto yo como mi comunidad tengamos la mejor apuesta posible. 💯",
-   "foto": false,
-   "visto": "2026-12-13T13:06"
-  },
-  {
    "id": "-1001938149766/13555",
    "fecha": "2026-12-13T12:59",
    "texto": "",
@@ -18809,17 +18802,16 @@
    "texto": "STAKAZO 10 EXPRÉS ⏰\n\nPocas plazas y poco tiempo. El que se lo piense mucho se queda fuera del Stake 10, que empieza en nada 🔝\n\n~ Si vas a entrar, que sea ya 👇🏻\n\n🛒 https://jbapuestas.tipsterpage.com/sXhYmCnN",
    "foto": false,
    "visto": "2026-12-20T01:49"
+  },
+  {
+   "id": "-1001938149766/13772",
+   "fecha": "2026-12-20T01:54",
+   "texto": "👆 ÚLTIMA PLAZA CON OFERTA A 7€, ÚLTIMA PLAZA 👆",
+   "foto": false,
+   "visto": "2026-12-20T01:59"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
-  {
-   "id": "-1002819019921/7234",
-   "fecha": "2026-12-11T23:56",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-12T00:05",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7234.jpg"
-  },
   {
    "id": "-1002819019921/7237",
    "fecha": "2026-12-12T00:03",
@@ -20296,6 +20288,14 @@
    "foto": true,
    "visto": "2026-12-20T01:14",
    "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7445.jpg"
+  },
+  {
+   "id": "-1002819019921/7448",
+   "fecha": "2026-12-20T01:54",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-20T01:59",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7448.jpg"
   }
  ],
  "Rayan Stakes Daily": [
