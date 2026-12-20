@@ -1,10 +1,10 @@
 # Treviso – Athletic Carpi
 **Serie C** · Girone A - 19 · 20/12/2026 17:30 (hora España) · Stadio Omobono Tenni
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:45_
 
 - **1X2:** 1 **1.90**  ·  X **3.20**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.80**
@@ -29,7 +29,7 @@ _Actualizadas: 19/12 22:14_
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **8.00** · menos **1.06**
 - **Córners más/menos:**
-    - 8,5: más **1.80** · menos **1.91**
+    - 8,5: más **1.80** · menos **2.00**
 - **1X2 descanso:** 1 **2.50**  ·  X **2.10**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -43,6 +43,7 @@ _Actualizadas: 19/12 22:14_
 - **Win Both Halves:** 1 **6.00**  ·  2 **15.00**
 - **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.50**  ·  Home/No **3.40**  ·  Draw/No **9.50**  ·  Away/No **6.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.30**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.92**  ·  Menos de 4 **1.88**
 
 ## Estadísticas de equipo
 | | Treviso (total) | Treviso en casa | Athletic Carpi (total) | Athletic Carpi fuera |

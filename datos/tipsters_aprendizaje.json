@@ -30,11 +30,11 @@
   "INSIDER": {
    "n": 36,
    "verdes": 23,
-   "rojos": 6,
+   "rojos": 8,
    "nulos": 0,
-   "unidades": 0.21,
-   "resueltos_con_cuota": 20,
-   "prob_cuota": 15.152
+   "unidades": -0.79,
+   "resueltos_con_cuota": 21,
+   "prob_cuota": 15.985
   },
   "OC TIPSTER": {
    "n": 35,
@@ -120,11 +120,11 @@
   "ENZO TIPSTER🇦🇷": {
    "n": 13,
    "verdes": 4,
-   "rojos": 4,
+   "rojos": 5,
    "nulos": 0,
-   "unidades": -0.7,
-   "resueltos_con_cuota": 8,
-   "prob_cuota": 4.643
+   "unidades": -1.7,
+   "resueltos_con_cuota": 9,
+   "prob_cuota": 5.141
   },
   "STAKE REAL | JB APUESTAS": {
    "n": 12,
@@ -278,11 +278,11 @@
   "Match Winner Home": {
    "n": 73,
    "verdes": 47,
-   "rojos": 19,
+   "rojos": 21,
    "nulos": 0,
-   "unidades": 12.61,
-   "resueltos_con_cuota": 58,
-   "prob_cuota": 34.702
+   "unidades": 11.61,
+   "resueltos_con_cuota": 59,
+   "prob_cuota": 35.2
   },
   "Goals Over/Under Over 2.5": {
    "n": 38,
@@ -305,11 +305,11 @@
   "Double Chance Home/Draw": {
    "n": 26,
    "verdes": 19,
-   "rojos": 6,
+   "rojos": 7,
    "nulos": 0,
-   "unidades": 13.47,
-   "resueltos_con_cuota": 22,
-   "prob_cuota": 13.801
+   "unidades": 12.47,
+   "resueltos_con_cuota": 23,
+   "prob_cuota": 14.634
   },
   "Goals Over/Under Over 1.5": {
    "n": 16,
@@ -1711,11 +1711,11 @@
   "Almeria": {
    "n": 11,
    "verdes": 6,
-   "rojos": 3,
+   "rojos": 5,
    "nulos": 0,
-   "unidades": -0.22,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 4.372
+   "unidades": -1.22,
+   "resueltos_con_cuota": 8,
+   "prob_cuota": 5.205
   },
   "Bayern München": {
    "n": 9,
@@ -1954,11 +1954,11 @@
   "AS Roma": {
    "n": 2,
    "verdes": 0,
-   "rojos": 1,
+   "rojos": 2,
    "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.658
+   "unidades": -2.0,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.156
   },
   "Real Sociedad": {
    "n": 2,
@@ -2495,11 +2495,11 @@
   "sin razón": {
    "n": 272,
    "verdes": 119,
-   "rojos": 56,
+   "rojos": 59,
    "nulos": 0,
-   "unidades": 35.32,
-   "resueltos_con_cuota": 144,
-   "prob_cuota": 83.231
+   "unidades": 33.32,
+   "resueltos_con_cuota": 146,
+   "prob_cuota": 84.562
   },
   "goles": {
    "n": 113,
@@ -2587,25 +2587,25 @@
   "<1,50": {
    "n": 79,
    "verdes": 38,
-   "rojos": 15,
+   "rojos": 16,
    "nulos": 0,
-   "unidades": -5.43,
-   "resueltos_con_cuota": 53,
-   "prob_cuota": 42.125
+   "unidades": -6.43,
+   "resueltos_con_cuota": 54,
+   "prob_cuota": 42.958
   },
   "1,80-2,20": {
    "n": 69,
    "verdes": 37,
-   "rojos": 13,
+   "rojos": 14,
    "nulos": 0,
-   "unidades": 20.34,
-   "resueltos_con_cuota": 50,
-   "prob_cuota": 26.207
+   "unidades": 19.34,
+   "resueltos_con_cuota": 51,
+   "prob_cuota": 26.705
   },
   "?": {
    "n": 45,
    "verdes": 26,
-   "rojos": 9,
+   "rojos": 10,
    "nulos": 0,
    "unidades": 0.0
   }
@@ -2659,11 +2659,11 @@
   "Serie A": {
    "n": 38,
    "verdes": 11,
-   "rojos": 4,
+   "rojos": 5,
    "nulos": 0,
-   "unidades": 4.73,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 5.985
+   "unidades": 3.73,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 6.483
   },
   "Premier League": {
    "n": 28,
@@ -2695,11 +2695,11 @@
   "Segunda División": {
    "n": 13,
    "verdes": 8,
-   "rojos": 3,
+   "rojos": 5,
    "nulos": 0,
-   "unidades": 2.65,
-   "resueltos_con_cuota": 10,
-   "prob_cuota": 5.654
+   "unidades": 1.65,
+   "resueltos_con_cuota": 11,
+   "prob_cuota": 6.487
   },
   "UEFA Champions League Women": {
    "n": 10,
@@ -2821,11 +2821,11 @@
   "local": {
    "n": 120,
    "verdes": 75,
-   "rojos": 33,
+   "rojos": 36,
    "nulos": 0,
-   "unidades": 26.32,
-   "resueltos_con_cuota": 92,
-   "prob_cuota": 56.044
+   "unidades": 24.32,
+   "resueltos_con_cuota": 94,
+   "prob_cuota": 57.375
   },
   "visitante": {
    "n": 71,
@@ -2841,11 +2841,11 @@
   "—": {
    "n": 377,
    "verdes": 122,
-   "rojos": 69,
+   "rojos": 72,
    "nulos": 0,
-   "unidades": 28.2,
-   "resueltos_con_cuota": 168,
-   "prob_cuota": 98.888
+   "unidades": 26.2,
+   "resueltos_con_cuota": 170,
+   "prob_cuota": 100.219
   },
   "goles": {
    "n": 43,
@@ -2915,11 +2915,11 @@
   "?": {
    "n": 435,
    "verdes": 155,
-   "rojos": 76,
+   "rojos": 79,
    "nulos": 0,
-   "unidades": 30.16,
-   "resueltos_con_cuota": 198,
-   "prob_cuota": 121.483
+   "unidades": 28.16,
+   "resueltos_con_cuota": 200,
+   "prob_cuota": 122.814
   },
   "sin valor": {
    "n": 13,

@@ -1,10 +1,10 @@
 # Lecco – Renate
 **Serie C** · Girone A - 19 · 20/12/2026 17:30 (hora España) · Stadio Rigamonti Ceppi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:45_
 
 - **1X2:** 1 **2.20**  ·  X **3.20**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.55**
@@ -30,7 +30,7 @@ _Actualizadas: 19/12 22:14_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.00** · menos **1.11**
 - **Córners más/menos:**
-    - 8,5: más **1.80** · menos **1.91**
+    - 8,5: más **1.80** · menos **2.00**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.20**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -44,6 +44,7 @@ _Actualizadas: 19/12 22:14_
 - **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
 - **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **11.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.92**  ·  Menos de 4 **1.88**
 
 ## Estadísticas de equipo
 | | Lecco (total) | Lecco en casa | Renate (total) | Renate fuera |

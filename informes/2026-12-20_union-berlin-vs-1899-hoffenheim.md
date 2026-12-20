@@ -1,10 +1,10 @@
 # Union Berlin – 1899 Hoffenheim
 **Bundesliga** · Regular Season - 14 · 20/12/2026 17:30 (hora España) · An der Alten Försterei
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:45_
 
 - **1X2:** 1 **3.80**  ·  X **4.20**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.22**  ·  X2 **1.25**
@@ -31,10 +31,10 @@ _Actualizadas: 19/12 22:14_
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **2.00**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **3.00**  ·  X **8.50**  ·  2 **1.50**
 - **Tarjetas más/menos:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **4.00**  ·  X **2.60**  ·  2 **2.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -54,17 +54,19 @@ _Actualizadas: 19/12 22:14_
     - 5,5: más **1.83** · menos **1.83**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 - **Home Team Total Cards:**
-    - 2,5: más **2.10** · menos **1.67**
+    - 2,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**
+    - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.38** · menos **1.53**
 - **Total ShotOnGoal:**
     - 10,5: más **1.83** · menos **1.83**
-- **ShotOnTarget 1x2:** 1 **3.40**  ·  X **8.50**  ·  2 **1.40**
+- **ShotOnTarget 1x2:** 1 **3.40**  ·  X **8.50**  ·  2 **1.44**
 - **Total Shots:**
     - 28,5: más **1.91** · menos **1.80**
     - 29,5: más **1.83** · menos **1.83**
-- **Shots.1x2:** 1 **3.50**  ·  X **17.00**  ·  2 **1.30**
-- **Away Player Shots On Target Total:** Kastriot Imeri **41.00**  ·  Adam Daghim **34.00**  ·  Vladimir Coufal **51.00**  ·  Fisnik Asllani **11.00**  ·  Andras Schafer **67.00**  ·  Koki Machida **15.00**  ·  Cajetan Lenz **19.00**  ·  Leon Avdullahu **51.00**  ·  Robin Hranac **11.00**  ·  Emmanuel Latte Lath **9.00**  ·  Wouter Burger **19.00**  ·  Marin Ljubicic **17.00**  ·  Zeno Van Den Bosch **19.00**  ·  Josip Juranovic **101.00**  ·  Nathan De Cat **51.00**  ·  Woo-yeong Jeong **34.00**  ·  Marvin Friedrich **17.00**  ·  Tim Lemperle **9.00**  ·  Klaus Gjasula **17.00**  ·  Mats Rots **67.00**  ·  Bambase Conte **29.00**  ·  Derrick Kohn **101.00**  ·  Ohis Uduokhai **17.00**  ·  Livan Burcu **34.00**  ·  Valentin Lassig **23.00**  ·  Linus Guther **41.00**  ·  Albian Hajdari **13.00**  ·  Natnael Abraha **29.00**  ·  Mekhi Gray **10.00**  ·  Jykese Fields **7.50**  ·  Yasin Zor **34.00**  ·  Oskar Hencke **23.00**  ·  Lion Wagenbach **29.00**  ·  Tiago Poller **26.00**  ·  Adam Hlozek **21.00**  ·  Alexander Prass **29.00**  ·  Andrej Kramaric **21.00**  ·  Max Moerstedt **13.00**  ·  Valentin Gendrey **34.00**  ·  Michel Aebischer **41.00**  ·  Patrick Wimmer **34.00**  ·  Oliver Burke **26.00**  ·  Aljoscha Kemlein **81.00**  ·  Andrej Ilic **10.00**  ·  Christopher Trimmel **81.00**  ·  Janik Haberer **41.00**  ·  Leopold Querfeld **13.00**  ·  Rani Khedira **67.00**  ·  Robert Skov **51.00**  ·  Tim Skarke **41.00**  ·  Tom Rothe **41.00**  ·  Ozan Kabak **8.00**  ·  Bernardo Junior **12.00**
+    - 30,5: más **1.83** · menos **1.83**
+- **Shots.1x2:** 1 **3.10**  ·  X **17.00**  ·  2 **1.36**
+- **Away Player Shots On Target Total:** Kastriot Imeri **41.00**  ·  Adam Daghim **34.00**  ·  Vladimir Coufal **51.00**  ·  Fisnik Asllani **11.00**  ·  Andras Schafer **67.00**  ·  Koki Machida **15.00**  ·  Cajetan Lenz **19.00**  ·  Leon Avdullahu **51.00**  ·  Robin Hranac **11.00**  ·  Emmanuel Latte Lath **9.00**  ·  Wouter Burger **19.00**  ·  Marin Ljubicic **17.00**  ·  Zeno Van Den Bosch **19.00**  ·  Josip Juranovic **101.00**  ·  Nathan De Cat **51.00**  ·  Woo-yeong Jeong **34.00**  ·  Marvin Friedrich **17.00**  ·  Tim Lemperle **9.00**  ·  Klaus Gjasula **17.00**  ·  Mats Rots **67.00**  ·  Bambase Conte **29.00**  ·  Derrick Kohn **126.00**  ·  Ohis Uduokhai **17.00**  ·  Livan Burcu **34.00**  ·  Valentin Lassig **23.00**  ·  Linus Guther **41.00**  ·  Albian Hajdari **13.00**  ·  Natnael Abraha **29.00**  ·  Mekhi Gray **10.00**  ·  Jykese Fields **7.50**  ·  Yasin Zor **34.00**  ·  Oskar Hencke **23.00**  ·  Lion Wagenbach **29.00**  ·  Tiago Poller **26.00**  ·  Adam Hlozek **21.00**  ·  Alexander Prass **29.00**  ·  Andrej Kramaric **21.00**  ·  Max Moerstedt **13.00**  ·  Valentin Gendrey **34.00**  ·  Michel Aebischer **41.00**  ·  Patrick Wimmer **34.00**  ·  Oliver Burke **26.00**  ·  Aljoscha Kemlein **81.00**  ·  Andrej Ilic **10.00**  ·  Christopher Trimmel **81.00**  ·  Janik Haberer **41.00**  ·  Leopold Querfeld **13.00**  ·  Rani Khedira **67.00**  ·  Robert Skov **51.00**  ·  Tim Skarke **41.00**  ·  Tom Rothe **41.00**  ·  Ozan Kabak **8.00**  ·  Bernardo Junior **12.00**
 - **Away Player Shots Total:**
     - 16,5: más **1.73** · menos **2.00**
     - 17,5: más **2.00** · menos **1.73**

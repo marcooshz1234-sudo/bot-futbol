@@ -1,10 +1,50 @@
 # QPR – Bristol City
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Loftus Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 20/12 04:46_
+
+- **1X2:** 1 **1.62**  ·  X **3.80**  ·  2 **4.75**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.25**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.33**
+    - 2,5: más **1.73** · menos **2.10**
+    - 3,5: más **2.75** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **2.20**  ·  X **2.38**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.36**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **5.50**
+- **Win Both Halves:** 1 **4.33**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.50**  ·  Home/No **3.00**  ·  Draw/No **13.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.62**
+- **Away Player Shots On Target Total:** Justin Obikwu **15.00**  ·  Tomi Horvat **41.00**  ·  Jason Knight **41.00**  ·  Glen Kamara **81.00**  ·  Paul Smyth **26.00**  ·  Kwame Poku **23.00**  ·  Richard Kone **8.00**  ·  Lorent Tolaj **23.00**  ·  Rio Cardines **101.00**  ·  Gibson Yah **19.00**  ·  Lisav Eissat **17.00**  ·  Elijah Adebayo **9.00**  ·  Jed Wallace **67.00**  ·  Ilias Chair **81.00**  ·  Rayan Kolli **21.00**  ·  Karamoko Dembele **29.00**  ·  Koki Saito **41.00**  ·  Sam Bell **34.00**  ·  Scott Twine **41.00**  ·  Yu Hirakawa **41.00**  ·  Joe Williams **101.00**  ·  Luke McNally **19.00**  ·  Rob Dickie **26.00**  ·  Cameron Pring **34.00**  ·  Robert Atkinson **19.00**  ·  George Tanner **151.00**  ·  Nicolas Madsen **41.00**  ·  Alfie Lloyd **23.00**  ·  Jimmy Dunne **12.00**  ·  Jake Clarke-Salter **13.00**  ·  Liam Morrison **23.00**  ·  Adam Randell **101.00**  ·  Dennis Cirkin **29.00**  ·  Dominic Ballard **15.00**  ·  Rumarn Burrell **11.00**  ·  Brian De Keersmaecker **51.00**  ·  Boy Kemper **13.00**  ·  Noah Eile **23.00**  ·  Kealey Adamson **34.00**  ·  Sam Greenwood **34.00**  ·  Elijah Morrison **81.00**  ·  Jonathan Varane **41.00**  ·  Tariq Lamptey **67.00**  ·  Ronnie Edwards **23.00**  ·  Harvey Vale **19.00**  ·  Isak Alemayehu **34.00**
+- **Anytime Goal Scorer:** Justin Obikwu **2.50**  ·  Tomi Horvat **4.75**  ·  Jason Knight **9.50**  ·  Glen Kamara **8.50**  ·  Paul Smyth **3.00**  ·  Kwame Poku **2.50**  ·  Richard Kone **2.50**  ·  Lorent Tolaj **3.50**  ·  Rio Cardines **12.00**  ·  Gibson Yah **9.50**  ·  Lisav Eissat **12.00**  ·  Elijah Adebayo **3.60**  ·  Jed Wallace **7.50**  ·  Ilias Chair **2.75**  ·  Rayan Kolli **2.30**  ·  Karamoko Dembele **3.25**  ·  Koki Saito **4.50**  ·  Sam Bell **4.50**  ·  Scott Twine **4.50**  ·  Yu Hirakawa **4.75**  ·  Joe Williams **12.00**  ·  Luke McNally **15.00**  ·  Rob Dickie **15.00**  ·  Cameron Pring **15.00**  ·  Robert Atkinson **15.00**  ·  George Tanner **19.00**  ·  Nicolas Madsen **4.50**  ·  Alfie Lloyd **2.50**  ·  Jimmy Dunne **9.50**  ·  Jake Clarke-Salter **10.00**  ·  Liam Morrison **10.00**  ·  Adam Randell **12.00**  ·  Dennis Cirkin **9.50**  ·  Dominic Ballard **3.10**  ·  Rumarn Burrell **2.30**  ·  Brian De Keersmaecker **7.50**  ·  Boy Kemper **7.50**  ·  Noah Eile **19.00**  ·  Kealey Adamson **7.50**  ·  Sam Greenwood **4.00**  ·  Leon Scarlett **3.00**  ·  Elijah Morrison **15.00**  ·  Jonathan Varane **7.50**  ·  Cory Adjetey-Brew **7.50**  ·  Tariq Lamptey **7.50**  ·  Ronnie Edwards **10.00**  ·  Harvey Vale **3.75**  ·  Isak Alemayehu **4.50**
+- **Player to Score or Assist:** Justin Obikwu **2.00**  ·  Tomi Horvat **3.00**  ·  Jason Knight **5.50**  ·  Glen Kamara **4.33**  ·  Paul Smyth **2.10**  ·  Kwame Poku **1.80**  ·  Richard Kone **2.00**  ·  Lorent Tolaj **2.50**  ·  Rio Cardines **4.00**  ·  Gibson Yah **5.50**  ·  Lisav Eissat **7.50**  ·  Elijah Adebayo **3.00**  ·  Jed Wallace **3.75**  ·  Ilias Chair **1.83**  ·  Rayan Kolli **1.67**  ·  Karamoko Dembele **2.10**  ·  Koki Saito **2.20**  ·  Sam Bell **3.10**  ·  Scott Twine **2.75**  ·  Yu Hirakawa **3.10**  ·  Joe Williams **4.75**  ·  Luke McNally **9.00**  ·  Rob Dickie **10.00**  ·  Cameron Pring **5.50**  ·  Robert Atkinson **10.00**  ·  George Tanner **10.00**  ·  Nicolas Madsen **2.50**  ·  Alfie Lloyd **1.95**  ·  Jimmy Dunne **3.75**  ·  Jake Clarke-Salter **4.50**  ·  Liam Morrison **5.50**  ·  Adam Randell **6.00**  ·  Dennis Cirkin **4.50**  ·  Dominic Ballard **2.62**  ·  Rumarn Burrell **1.80**  ·  Brian De Keersmaecker **3.75**  ·  Boy Kemper **3.50**  ·  Noah Eile **9.50**  ·  Kealey Adamson **4.75**  ·  Sam Greenwood **2.75**  ·  Leon Scarlett **1.91**  ·  Elijah Morrison **7.50**  ·  Jonathan Varane **4.75**  ·  Cory Adjetey-Brew **4.00**  ·  Tariq Lamptey **4.00**  ·  Ronnie Edwards **7.50**  ·  Harvey Vale **2.20**  ·  Isak Alemayehu **2.40**
 
 ## Estadísticas de equipo
 | | QPR (total) | QPR en casa | Bristol City (total) | Bristol City fuera |

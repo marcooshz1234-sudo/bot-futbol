@@ -1,12 +1,12 @@
 # Athletic Club – Real Betis
-**LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España)
+**LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España) · San Mamés Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:46_
 
-- **1X2:** 1 **1.90**  ·  X **3.80**  ·  2 **3.80**
+- **1X2:** 1 **1.90**  ·  X **3.80**  ·  2 **3.75**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**

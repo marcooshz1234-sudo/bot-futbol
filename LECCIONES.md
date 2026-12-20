@@ -1,5 +1,44 @@
 # Lecciones del bot
 
+## 2026-12-19
+
+```
+🧠 LECCIONES DEL 19/12
+Picks del bot: 5 ✅ · 6 ❌
+
+❌ Lo que falló en lo publicado:
+• Almeria o empate → Marcador: 1–3
+• Ambos marcan en AS Roma–Juventus → 1 de 2 equipos que marcan
+• Ambos marcan en Barcelona–Real Sociedad → 1 de 2 equipos que marcan
+• Ambos marcan en Leeds–Fulham → 1 de 2 equipos que marcan
+• Ambos marcan en Sevilla–Racing Santander → 1 de 2 equipos que marcan
+• Birmingham gana alguna de las dos partes → Marcador: 0–2
+• Borussia Dortmund gana alguna de las dos partes → Marcador: 2–0
+• Borussia Dortmund marca 2 o más → 0 de 2 goles
+• Borussia Dortmund o empate → Marcador: 2–0
+• Calvin Bassey comete 1+ faltas → 0 de 1 falta
+• Como hace más tiros → Tiros: 17 – 13
+• Empate en Brentford–Newcastle → Marcador: 1–4
+• Empate en Leeds–Fulham → Marcador: 3–0
+• Empate en Liverpool–Tottenham → Marcador: 2–1
+• Felix Correia: 2+ tiros → 0 de 2 tiros
+
+❌ Fallos de los picks del bot y por qué:
+• Más de 9,5 córners en Osasuna–Villarreal — no llegó a la línea (1-3)
+• Gana el Cordoba — resultado 2-2
+• Amarante hace más de 4,5 córners — no llegó a la línea (0-2)
+• Más de 8,5 córners en Burgos–Girona — no llegó a la línea (3-1)
+• Fortuna Sittard o empate — resultado 1-2
+• Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen — partido cerrado (0-0): faltó 2 goles en la 2ª parte
+
+📐 Modelo: 530/858 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.30 (antes 0.31)
+Ajustes nuevos:
+⬇️ castigo liga Eredivisie: 24/40 (-5 pts)
+⬆️ premio mercado Goals Over/Under - Second Half|Over 1.5: 14/21 (+4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-18
 
 ```

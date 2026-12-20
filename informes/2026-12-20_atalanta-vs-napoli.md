@@ -1,10 +1,10 @@
 # Atalanta – Napoli
 **Serie A** · Regular Season - 16 · 20/12/2026 20:45 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:46_
 
 - **1X2:** 1 **2.50**  ·  X **3.75**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.25**  ·  X2 **1.50**
@@ -37,7 +37,7 @@ _Actualizadas: 19/12 22:14_
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
 - **Tarjetas más/menos:**
-    - 3,5: más **1.83** · menos **1.83**
+    - 3,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.50**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -55,12 +55,12 @@ _Actualizadas: 19/12 22:14_
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
-    - 5,5: más **2.10** · menos **1.67**
+    - 5,5: más **2.20** · menos **1.62**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 - **Home Team Total Cards:**
-    - 1,5: más **1.62** · menos **2.20**
-- **Away Team Total Cards:**
     - 1,5: más **1.73** · menos **2.00**
+- **Away Team Total Cards:**
+    - 1,5: más **1.83** · menos **1.83**
 - **Total ShotOnGoal:**
     - 10,5: más **1.91** · menos **1.80**
 - **ShotOnTarget 1x2:** 1 **2.10**  ·  X **7.50**  ·  2 **1.95**

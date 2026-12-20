@@ -1,13 +1,13 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 857 · aciertos: 530 (62%) · beneficio a 1 € por pick: -76.96 €
+Picks ya jugados: 858 · aciertos: 530 (62%) · beneficio a 1 € por pick: -77.96 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | jugador | 165 | 257 | 64% | -29.42 € |
-| goles | 172 | 271 | 63% | -23.84 € |
+| goles | 172 | 272 | 63% | -24.84 € |
 | corners | 45 | 74 | 61% | +0.25 € |
 | resultado | 101 | 170 | 59% | -13.27 € |
 | tarjetas | 33 | 56 | 59% | -3.60 € |
@@ -31,9 +31,9 @@ Picks ya jugados: 857 · aciertos: 530 (62%) · beneficio a 1 € por pick: -76.
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Double Chance · Home/Draw | 17 | 24 | 71% |
 | Away Corners Over/Under · Over 3.5 | 12 | 17 | 71% |
-| Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
 | Home Team Total Cards · Over 1.5 | 25 | 37 | 68% |
+| Goals Over/Under - Second Half · Over 1.5 | 14 | 21 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Dominic Calvert-Lewin - 1 | 2 | 3 | 67% |
@@ -66,7 +66,7 @@ Picks ya jugados: 857 · aciertos: 530 (62%) · beneficio a 1 € por pick: -76.
 
 ## Últimos días
 
-### 2026-12-19 · 5/10
+### 2026-12-19 · 5/11
 - ✅ Edo Kayembe: 1+ tiros · 1.25 (3-2)
 - ❌ Amarante hace más de 4,5 córners · 1.67 (0-2)
 - ✅ Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt · 1.75 (4-1)
@@ -77,6 +77,7 @@ Picks ya jugados: 857 · aciertos: 530 (62%) · beneficio a 1 € por pick: -76.
 - ❌ Gana el Cordoba · 2.25 (2-2)
 - ❌ Más de 8,5 córners en Burgos–Girona · 1.73 (3-1)
 - ❌ Fortuna Sittard o empate · 1.50 (1-2)
+- ❌ Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen · 1.67 (0-0)
 
 ### 2026-12-18 · 0/2
 - ❌ Más de 10 córners en Frosinone–Lazio · 1.78 (2-6)

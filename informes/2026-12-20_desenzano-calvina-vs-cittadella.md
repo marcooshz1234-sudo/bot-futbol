@@ -1,10 +1,10 @@
 # Desenzano Calvina – Cittadella
 **Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Stadio Tre Stelle-Francesco Ghizzi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:13_
+_Actualizadas: 20/12 04:45_
 
 - **1X2:** 1 **4.20**  ·  X **3.50**  ·  2 **1.73**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.17**
@@ -29,6 +29,8 @@ _Actualizadas: 19/12 22:13_
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **7.50** · menos **1.07**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **4.75**  ·  X **2.20**  ·  2 **2.30**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -42,6 +44,7 @@ _Actualizadas: 19/12 22:13_
 - **Win Both Halves:** 1 **19.00**  ·  2 **5.00**
 - **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.75**  ·  Home/No **8.00**  ·  Draw/No **10.00**  ·  Away/No **3.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
 
 ## Estadísticas de equipo
 | | Desenzano Calvina (total) | Desenzano Calvina en casa | Cittadella (total) | Cittadella fuera |

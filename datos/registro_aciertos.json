@@ -19403,7 +19403,7 @@
   "valor_mercado": 0.012,
   "movimiento": -0.018,
   "ventaja": 0.151,
-  "prob_aprendida": 0.605,
+  "prob_aprendida": 0.602,
   "acierto": null
  },
  "1638336|Total - Home|Over 0.5": {
@@ -19739,10 +19739,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.029,
+  "valor_mercado": 0.023,
   "movimiento": 0.078,
   "ventaja": 0.244,
-  "prob_aprendida": 0.572,
+  "prob_aprendida": 0.56,
   "acierto": null
  },
  "1573635|Match Winner|Home": {
@@ -19981,16 +19981,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Tenerife gana alguna de las dos partes",
-  "cuota": 1.73,
+  "cuota": 1.8,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.011,
-  "movimiento": 0.068,
-  "ventaja": 0.172,
-  "prob_aprendida": 0.634,
+  "valor_mercado": -0.027,
+  "movimiento": 0.111,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.625,
   "acierto": null
  },
  "1570497|Total - Home|Over 0.5": {
@@ -20080,7 +20080,8 @@
   "movimiento": 0.031,
   "ventaja": 0.201,
   "prob_aprendida": 0.611,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-0"
  },
  "1557529|Total - Home|Over 0.5": {
   "partido_id": 1557529,
@@ -20101,7 +20102,7 @@
   "valor_mercado": 0.045,
   "movimiento": null,
   "ventaja": 0.283,
-  "prob_aprendida": 0.637,
+  "prob_aprendida": 0.635,
   "acierto": null
  },
  "1557529|Both Teams Score|Yes": {
@@ -20123,7 +20124,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.294,
-  "prob_aprendida": 0.578,
+  "prob_aprendida": 0.574,
   "acierto": null
  }
 }

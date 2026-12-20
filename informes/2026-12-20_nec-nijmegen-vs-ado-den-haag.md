@@ -1,10 +1,10 @@
 # NEC Nijmegen – ADO Den Haag
 **Eredivisie** · Regular Season - 17 · 20/12/2026 12:15 (hora España) · Stadion de Goffert
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:13_
+_Actualizadas: 20/12 04:45_
 
 - **1X2:** 1 **1.45**  ·  X **5.00**  ·  2 **6.00**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.17**  ·  X2 **2.62**
@@ -47,7 +47,7 @@ _Actualizadas: 19/12 22:13_
 - **To Score In Both Halves By Teams:** 1 **1.83**  ·  2 **4.50**
 - **Win Both Halves:** 1 **3.40**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.50**  ·  Home/No **3.25**  ·  Draw/No **23.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.75**
 - **Home Corners Over/Under:**
     - 6,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**

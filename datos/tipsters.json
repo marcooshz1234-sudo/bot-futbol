@@ -11960,7 +11960,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.602
-  }
+  },
+  "estado": null,
+  "marcador": [
+   3,
+   0
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -12012,7 +12017,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.095
-  }
+  },
+  "estado": null,
+  "marcador": [
+   3,
+   0
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -12057,7 +12067,12 @@
    "liga": "Segunda División",
    "cuota_bet365": 1.22,
    "prob_cuota": 0.833
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   3
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -12077,7 +12092,12 @@
    "liga": "Segunda División",
    "cuota_bet365": 1.75,
    "prob_cuota": 0.571
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   3
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -12122,6 +12142,11 @@
    "liga": "Serie A",
    "cuota_bet365": 2.0,
    "prob_cuota": 0.498
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   3
+  ]
  }
 ]

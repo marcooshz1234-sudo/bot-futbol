@@ -1,10 +1,10 @@
 # Celta de Vigo II – Eldense
-**Segunda División** · Regular Season - 19 · 21/12/2026 20:30 (hora España) · Municipal de Barreiro
+**Segunda División** · Regular Season - 19 · 21/12/2026 20:30 (hora España) · Municipal de Balaídos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:46_
 
 - **1X2:** 1 **2.70**  ·  X **3.10**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.36**  ·  X2 **1.44**
@@ -29,7 +29,7 @@ _Actualizadas: 19/12 22:14_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **2.20**  ·  X **8.00**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.20**  ·  X **2.20**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**

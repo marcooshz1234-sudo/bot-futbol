@@ -1,10 +1,49 @@
 # Charlton – Southampton
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · The Valley
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 20/12 04:46_
+
+- **1X2:** 1 **3.60**  ·  X **3.60**  ·  2 **1.95**
+- **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.25**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **Goles más/menos:**
+    - 1,5: más **1.20** · menos **4.50**
+    - 2,5: más **1.67** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **4.33**  ·  X **2.38**  ·  2 **2.38**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **2.25**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.62**
+- **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
+- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.40**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **3.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.88**
+- **Away Player Shots On Target Total:** Finn Azaz **23.00**  ·  Cameron Bragg **51.00**  ·  Harvey Knibbs **26.00**  ·  Tyler Bindon **23.00**  ·  Charlie Kelman **11.00**  ·  Timothy Ouma **34.00**  ·  Junior Nkeng **51.00**  ·  Princewill Ehibhatiomhan **10.00**  ·  Lewis Dobbin **21.00**  ·  Karlan Ahearne-Grant **23.00**  ·  Tom Fellows **34.00**  ·  Millenic Alli **26.00**  ·  Joe Rankin-Costello **26.00**  ·  Danny McNamara **126.00**  ·  Nathaniel Chalobah **34.00**  ·  Amari'i Bell **101.00**  ·  Matt Godden **17.00**  ·  Miles Leaburn **12.00**  ·  Sonny Carey **19.00**  ·  Tyreece Campbell **21.00**  ·  Conor Coventry **126.00**  ·  Josh Edwards **29.00**  ·  Lloyd Jones **13.00**  ·  Kayne Ramsay **67.00**  ·  Samuel Edozie **34.00**  ·  Keven Schlotterbeck **11.00**  ·  Ivan Mesik **15.00**  ·  Billy Koumetio **11.00**  ·  Caspar Jander **67.00**  ·  Kuryu Matsuki **34.00**  ·  Micah Mbick **23.00**  ·  James Ward-Prowse **23.00**  ·  Cyle Larin **7.50**  ·  Joshua Hebert **34.00**  ·  Flynn Downes **41.00**  ·  Jack Stephens **17.00**  ·  Oliver Skipp **81.00**  ·  Zach Abbott **19.00**  ·  Leo Scienza **21.00**  ·  Mads Roerslev **51.00**  ·  James Bree **51.00**  ·  Ryan Manning **34.00**  ·  Nathan Wood-Gordon **13.00**  ·  Divin Mubama **7.50**  ·  Welington **81.00**
+- **Anytime Goal Scorer:** Finn Azaz **3.75**  ·  Cameron Bragg **8.00**  ·  Harvey Knibbs **4.33**  ·  Tyler Bindon **12.00**  ·  Charlie Kelman **3.20**  ·  Timothy Ouma **10.00**  ·  Junior Nkeng **6.50**  ·  Princewill Ehibhatiomhan **3.20**  ·  Alan Mwamba **8.00**  ·  Lewis Dobbin **2.60**  ·  Karlan Ahearne-Grant **3.20**  ·  Tom Fellows **5.50**  ·  Millenic Alli **4.33**  ·  Joe Rankin-Costello **5.50**  ·  Danny McNamara **15.00**  ·  Nathaniel Chalobah **12.00**  ·  Amari'i Bell **15.00**  ·  Matt Godden **3.40**  ·  Miles Leaburn **3.75**  ·  Sonny Carey **4.00**  ·  Tyreece Campbell **3.40**  ·  Conor Coventry **12.00**  ·  Josh Edwards **12.00**  ·  Lloyd Jones **7.50**  ·  Kayne Ramsay **12.00**  ·  Samuel Edozie **4.00**  ·  Keven Schlotterbeck **7.50**  ·  Ivan Mesik **10.00**  ·  Billy Koumetio **8.00**  ·  Caspar Jander **7.50**  ·  Kuryu Matsuki **4.00**  ·  Barnaby Williams **6.00**  ·  Micah Mbick **4.75**  ·  James Ward-Prowse **4.33**  ·  Cyle Larin **2.25**  ·  Joshua Hebert **5.50**  ·  Flynn Downes **7.50**  ·  Jack Stephens **10.00**  ·  Oliver Skipp **9.00**  ·  Zach Abbott **10.00**  ·  Leo Scienza **3.20**  ·  Mads Roerslev **8.00**  ·  James Bree **8.00**  ·  Ryan Manning **5.50**  ·  Nathan Wood-Gordon **10.00**  ·  Divin Mubama **2.40**  ·  Welington **10.00**
+- **Player to Score or Assist:** Finn Azaz **2.10**  ·  Cameron Bragg **4.00**  ·  Harvey Knibbs **2.88**  ·  Tyler Bindon **8.50**  ·  Charlie Kelman **2.40**  ·  Timothy Ouma **5.00**  ·  Junior Nkeng **3.75**  ·  Princewill Ehibhatiomhan **2.40**  ·  Alan Mwamba **4.50**  ·  Lewis Dobbin **1.73**  ·  Karlan Ahearne-Grant **2.30**  ·  Tom Fellows **2.50**  ·  Millenic Alli **2.88**  ·  Joe Rankin-Costello **3.40**  ·  Danny McNamara **6.00**  ·  Nathaniel Chalobah **6.50**  ·  Amari'i Bell **8.50**  ·  Matt Godden **2.75**  ·  Miles Leaburn **2.62**  ·  Sonny Carey **3.00**  ·  Tyreece Campbell **2.30**  ·  Conor Coventry **4.75**  ·  Josh Edwards **4.33**  ·  Lloyd Jones **5.50**  ·  Kayne Ramsay **7.00**  ·  Samuel Edozie **2.50**  ·  Keven Schlotterbeck **4.00**  ·  Ivan Mesik **5.00**  ·  Billy Koumetio **4.75**  ·  Caspar Jander **4.00**  ·  Kuryu Matsuki **2.60**  ·  Barnaby Williams **2.88**  ·  Micah Mbick **3.25**  ·  James Ward-Prowse **2.38**  ·  Cyle Larin **1.80**  ·  Joshua Hebert **2.88**  ·  Flynn Downes **4.33**  ·  Jack Stephens **6.50**  ·  Oliver Skipp **4.75**  ·  Zach Abbott **5.50**  ·  Leo Scienza **2.00**  ·  Mads Roerslev **4.00**  ·  James Bree **3.75**  ·  Ryan Manning **3.00**  ·  Nathan Wood-Gordon **6.00**  ·  Divin Mubama **2.00**  ·  Welington **4.75**
 
 ## Estadísticas de equipo
 | | Charlton (total) | Charlton en casa | Southampton (total) | Southampton fuera |

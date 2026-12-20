@@ -1,10 +1,10 @@
 # Valenciennes – Lille
 **Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stade du Hainaut
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:45_
 
 - **1X2:** 1 **7.50**  ·  X **5.00**  ·  2 **1.30**
 - **Doble oportunidad:** 1X **3.25**  ·  12 **1.14**  ·  X2 **1.08**

@@ -1,39 +1,39 @@
 # Universitatea Craiova – Oţelul
 **Liga I** · Regular Season - 20 · 21/12/2026 19:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 19/12 22:15._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
 
 ## Cuotas Bet365
-_Actualizadas: 19/12 22:14_
+_Actualizadas: 20/12 04:46_
 
 - **1X2:** 1 **1.33**  ·  X **4.20**  ·  2 **8.00**
-- **Doble oportunidad:** 1X **1.08**  ·  12 **1.20**  ·  X2 **2.75**
+- **Doble oportunidad:** 1X **1.07**  ·  12 **1.20**  ·  X2 **3.00**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.25** · menos **3.75**
+    - 1,5: más **1.22** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.36**
+    - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **13.00** · menos **1.04**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **7.00** · menos **1.10**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.53** · menos **2.38**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.17**
     - 4,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
     - 0,5: más **1.83** · menos **1.83**
-    - 1,5: más **5.50** · menos **1.14**
+    - 1,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 8,5: más **1.67** · menos **2.10**
     - 9: más **1.92** · menos **1.88**
 - **Córners 1X2:** 1 **1.18**  ·  X **11.00**  ·  2 **5.50**
-- **1X2 descanso:** 1 **1.91**  ·  X **2.40**  ·  2 **7.50**
+- **1X2 descanso:** 1 **1.83**  ·  X **2.50**  ·  2 **8.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.73**
@@ -41,16 +41,16 @@ _Actualizadas: 19/12 22:14_
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
-- **To Win Either Half:** 1 **1.25**  ·  2 **3.75**
-- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **10.00**
-- **Win Both Halves:** 1 **3.40**  ·  2 **34.00**
-- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **6.00**  ·  Away/Yes **17.00**  ·  Home/No **2.10**  ·  Draw/No **11.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.38**
+- **To Win Either Half:** 1 **1.22**  ·  2 **4.00**
+- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **10.00**
+- **Win Both Halves:** 1 **3.25**  ·  2 **34.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **6.00**  ·  Away/Yes **17.00**  ·  Home/No **2.10**  ·  Draw/No **12.00**  ·  Away/No **15.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **4.75**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**
     - 6,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 2,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 
 ## Estadísticas de equipo
 | | Universitatea Craiova (total) | Universitatea Craiova en casa | Oţelul (total) | Oţelul fuera |
