@@ -41020,8 +41020,8 @@
     ],
     "cuotas": [
       3.0,
-      1.95,
-      2.0
+      2.0,
+      1.95
     ],
     "solo_en": [
       "threads"
@@ -41062,7 +41062,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-20T14:13"
   },
   {
     "id": "2026-12-20-loca-th-1600-lista-corners",
