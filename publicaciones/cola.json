@@ -12689,7 +12689,8 @@
     ],
     "nota": "20/12 00:39 Marcos: cambiar «Marca el Depor» por ambos marcan («el Madrid va a marcar clarísimamente… se paga más») y «súbelo antes». bet365 @1,80 a las 22:14 del 19/12",
     "texto": "Pick del domingo 🔥\n\n🇪🇸 Deportivo – Real Madrid · 21:00 (LaLiga)\n\n🍀 Ambos marcan @1,91\n\n🔎 Por qué:\n• El Madrid ha marcado en sus 8 últimos partidos.\n• El Depor ha marcado en 7 de sus 8 últimos, y al Madrid le han marcado en 6 de 8.\n\n🧠 Stake 4/10",
-    "cuotas_revisadas": "2026-12-20T11:27"
+    "cuotas_revisadas": "2026-12-20T11:27",
+    "caducada": "pata de más de 1,80 (@1,91)"
   },
   {
     "origen": "claude",
@@ -12732,6 +12733,32 @@
       "facebook": null,
       "threads": "18105581933559524",
       "instagram": "18135434456490380"
+    }
+  },
+  {
+    "id": "2026-12-20-combi-larga-b",
+    "fecha": "2026-12-20T12:31",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇪🇸 Albacete — X1\n➡️ 🇳🇱 Cambuur — Over 2.5\n➡️ 🇮🇹 Giana Erminio — BTTS\n➡️ 🇮🇹 Union Brescia — Win\n➡️ 🇫🇷 Lille — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland — BTTS\n➡️ 🇮🇹 Venezia — Over 1.5\n➡️ 🇩🇪 SC Freiburg — BTTS\n➡️ 🇪🇸 Atlético — X2\n➡️ 🇵🇹 Nacional — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal — Win\n\n📈 Cuota @75,70 aprox.\n💶 10€ → 757€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇪🇸 Albacete — X1\n➡️ 🇳🇱 Cambuur — Over 2.5\n➡️ 🇮🇹 Giana Erminio — BTTS\n➡️ 🇮🇹 Union Brescia — Win\n➡️ 🇫🇷 Lille — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland — BTTS\n➡️ 🇮🇹 Venezia — Over 1.5\n➡️ 🇩🇪 SC Freiburg — BTTS\n➡️ 🇪🇸 Atlético — X2\n➡️ 🇵🇹 Nacional — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal — Win\n\n📈 Cuota @75,70 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1570069|Double Chance|Home/Draw · 1552261|Goals Over/Under|Over 2.5 · 1608416|Both Teams Score|Yes · 1608412|Match Winner|Home · 1653679|Match Winner|Away · 1557520|Ambos tarjeta|Sí · 1557526|Both Teams Score|Yes · 1550246|Goals Over/Under|Over 1.5 · 1575260|Both Teams Score|Yes · 1570496|Double Chance|Draw/Away · 1575577|Double Chance|Home/Draw · 1557517|Match Winner|Home",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "errores_redes": {
+      "threads": "400: An unknown error occurred",
+      "instagram": "contenedor ERROR: ERROR"
     }
   }
 ]
