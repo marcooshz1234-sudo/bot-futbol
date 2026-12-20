@@ -5941,12 +5941,12 @@
     "dia": "2026-12-20",
     "total": 45,
     "cuentas": {
-      "verde": 0,
-      "rojo": 15,
-      "pendiente": 21,
-      "sin_datos": 9,
+      "verde": 1,
+      "rojo": 19,
+      "pendiente": 24,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 30
+      "sin_resolver": 25
     },
     "combis": [
       {
@@ -6078,7 +6078,7 @@
       {
         "id": "2026-12-20-loca-th-1300-escudos",
         "titulo": "💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 4.87
       },
       {
@@ -6114,7 +6114,7 @@
       {
         "id": "2026-12-20-loca-th-1500-x50",
         "titulo": "🤑 LA DE x26,72 🤑",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 26.72
       },
       {
@@ -6132,19 +6132,19 @@
       {
         "id": "2026-12-20-loca-th-1540-tapados",
         "titulo": "🃏 LA DE LOS TAPADOS 🃏",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 11.7
       },
       {
         "id": "2026-12-20-loca-th-1600-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-20-loca-th-1620-x500",
         "titulo": "🤑💸 COMBI x401 🤑💸",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -6156,19 +6156,19 @@
       {
         "id": "2026-12-20-loca-th-1640-x1000",
         "titulo": "🤑💸 LA MILLONARIA x391 🤑💸",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
         "id": "2026-12-20-pick-claude-united-marca",
         "titulo": "Pick de la Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.57
       },
       {
         "id": "2026-12-20-estrella-1557517",
         "titulo": "Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -6221,10 +6221,10 @@
       }
     ],
     "picks": {
-      "verde": 28,
-      "rojo": 18,
+      "verde": 40,
+      "rojo": 23,
       "total": 118
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 15 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆\n❌ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n❌ 🕘 TODO A LAS 15:00 🕘 · 7,08\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 11,07\n❌ 🧨 LA LOCURA DE x149 🧨\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n⏳ 🏆 DOMINGO | LALIGA - GANADORES ⚽ · pendiente\n❌ 💶 RETO: DE 1€ A 261€ 💶\n⏳ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · pendiente\n❌ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12\n⏳ Bologna marca · 1,36 · pendiente\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · pendiente\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n❔ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87 · faltan datos\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n⏳ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · pendiente\n❔ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n⏳ Pick del domingo 🔥 · 1,80 · pendiente\n❔ 🤑 LA DE x26,72 🤑 · 26,72 · faltan datos\n❌ Pick de última hora ⚡ · 1,80\n⏳ ⚡ COMBI FC SCHALKE 04 – BORUSSIA MÖNCHENGLADBACH ⚡ · 4,83 · pendiente\n❔ 🃏 LA DE LOS TAPADOS 🃏 · 11,70 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 🤑💸 COMBI x401 🤑💸 · faltan datos\n⏳ Más de 9,5 córners en Deportivo La Coruna–Real Madrid · 1,73 · pendiente\n❔ 🤑💸 LA MILLONARIA x391 🤑💸 · faltan datos\n❔ Pick de la Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,57 · faltan datos\n❔ Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n⏳ Pick de córners 🚩 · 1,73 · pendiente\n⏳ 🧨 LA CENTENARIA x139 🧨 · pendiente\n⏳ 🤑💸 LA DE x46,78 🤑💸 · 46,78 · pendiente\n⏳ Combi de 4 picks · pendiente\n⏳ Atalanta o empate · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x87,67 🤑💸 · 87,67 · pendiente\n⏳ 🤑 LA DE x32,26 🤑 · 32,26 · pendiente\n⏳ 🤑💸 LA LOCURA DE x180 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 15 falladas · ⏳ 30 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 1 DE 20 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆\n❌ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n❌ 🕘 TODO A LAS 15:00 🕘 · 7,08\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 11,07\n❌ 🧨 LA LOCURA DE x149 🧨\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n⏳ 🏆 DOMINGO | LALIGA - GANADORES ⚽ · pendiente\n❌ 💶 RETO: DE 1€ A 261€ 💶\n⏳ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · pendiente\n❌ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12\n⏳ Bologna marca · 1,36 · pendiente\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · pendiente\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n❌ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n⏳ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · pendiente\n❔ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n⏳ Pick del domingo 🔥 · 1,80 · pendiente\n⏳ 🤑 LA DE x26,72 🤑 · 26,72 · pendiente\n❌ Pick de última hora ⚡ · 1,80\n⏳ ⚡ COMBI FC SCHALKE 04 – BORUSSIA MÖNCHENGLADBACH ⚡ · 4,83 · pendiente\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 11,70\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n⏳ 🤑💸 COMBI x401 🤑💸 · pendiente\n⏳ Más de 9,5 córners en Deportivo La Coruna–Real Madrid · 1,73 · pendiente\n⏳ 🤑💸 LA MILLONARIA x391 🤑💸 · pendiente\n✅ Pick de la Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,57\n❌ Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n⏳ Pick de córners 🚩 · 1,73 · pendiente\n⏳ 🧨 LA CENTENARIA x139 🧨 · pendiente\n⏳ 🤑💸 LA DE x46,78 🤑💸 · 46,78 · pendiente\n⏳ Combi de 4 picks · pendiente\n⏳ Atalanta o empate · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x87,67 🤑💸 · 87,67 · pendiente\n⏳ 🤑 LA DE x32,26 🤑 · 32,26 · pendiente\n⏳ 🤑💸 LA LOCURA DE x180 🤑💸 · pendiente\n\n✅ 1 acertadas · ❌ 19 falladas · ⏳ 25 sin resolver"
   }
 }
