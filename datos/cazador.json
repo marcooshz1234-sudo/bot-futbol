@@ -85,43 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Riviera",
-   "visitante": "Monaco",
-   "inicio": "2026-12-20T17:30",
-   "texto": "Más de 2,5 goles en la 2ª parte del Riviera–Monaco",
-   "cuota": 1.8,
-   "justa": 1.82,
-   "ev": -0.011,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Deportivo La Coruna",
-   "visitante": "Real Madrid",
-   "inicio": "2026-12-20T21:00",
-   "texto": "Ambos marcan en Deportivo La Coruna–Real Madrid",
-   "cuota": 1.91,
-   "justa": 1.93,
-   "ev": -0.012,
-   "fuente": "las otras casas",
-   "edad_h": 4.5
-  },
-  {
-   "local": "Atalanta",
-   "visitante": "Napoli",
-   "inicio": "2026-12-20T20:45",
-   "texto": "Atalanta marca 2 o más",
-   "cuota": 1.83,
-   "justa": 1.86,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 4.5
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-20T16:59",
+  "hora": "2026-12-20T17:20",
   "revisadas": 0,
   "mejor": null
  },
