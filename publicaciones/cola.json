@@ -12714,7 +12714,14 @@
     "texto": "Pick de córners 🚩\n\n🇪🇸 Alavés – Elche · 18:30 (LaLiga)\n\n🍀 El Elche saca 4 o más córners @1,73\n\n🔎 Por qué:\n• El Elche ha sacado 4 o más córners en 6 de sus 7 últimos partidos.\n• Fuera de casa: 11 en Osasuna y 8 en Cartagena.\n\n🧠 Stake 4/10",
     "foto_tg": "publicaciones/media/2026-12-20-pick-claude-elche-corners.tg.jpg",
     "enviado": "2026-12-20T17:00",
-    "mensaje_id": 950
+    "mensaje_id": 950,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-20-combi-larga-a",
@@ -12862,6 +12869,48 @@
       "instagram_reel": null,
       "instagram_story": null,
       "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-20-estrella-1557517",
+    "fecha": "2026-12-20T17:05",
+    "texto": "Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (17:30) 🔥\n\n🍀 Bruno Guimaraes comete 1+ faltas\n🍀 Bruno Fernandes comete 1+ faltas\n🍀 Bryan Mbeumo: 2+ tiros\n🍀 Declan Rice: 1+ tiros\n🍀 Gana el Arsenal\n\n📈 Cuota @5,80 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557517|Player Fouls Committed|Bruno Guimaraes - 1",
+      "1557517|Player Fouls Committed|Bruno Fernandes - 1",
+      "1557517|Away Player Shots|Bryan Mbeumo - 2",
+      "1557517|Home Player Shots|Declan Rice - 1",
+      "1557517|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.25,
+      1.4,
+      1.62,
+      1.33,
+      1.38
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Arsenal",
+      "visitante": "Manchester United",
+      "id_l": 42,
+      "id_v": 33,
+      "logo_l": "https://media.api-sports.io/football/teams/42.png",
+      "logo_v": "https://media.api-sports.io/football/teams/33.png",
+      "fecha": "2026-12-20T17:30",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.8,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
     }
   }
 ]

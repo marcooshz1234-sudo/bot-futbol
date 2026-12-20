@@ -85,7 +85,7 @@
   "1550237": "2026-12-19T17:30:45.683961+01:00",
   "1575258": "2026-12-19T18:07:03.403154+01:00",
   "1557525": "2026-12-20T14:38:48.935644+01:00",
-  "1557517": "2026-12-20T17:00:20.250365+01:00"
+  "1557517": "2026-12-20T17:05:55.958568+01:00"
  },
  "xi": {
   "1528984": {
@@ -4439,6 +4439,74 @@
     "R. Yates",
     "S. Benda",
     "T. King"
+   ]
+  },
+  "1557517": {
+   "xi": [
+    "David Raya",
+    "B. White",
+    "E. Konsa",
+    "Gabriel Magalhães",
+    "P. Hincapié",
+    "D. Rice",
+    "Bruno Guimarães",
+    "N. Madueke",
+    "M. Ødegaard",
+    "C. Tzolis",
+    "K. Havertz",
+    "S. Lammens",
+    "Diogo Dalot",
+    "H. Maguire",
+    "N. Mazraoui",
+    "L. Shaw",
+    "Andrey Santos",
+    "K. Mainoo",
+    "B. Mbeumo",
+    "Bruno Fernandes",
+    "M. Mount",
+    "M. Rashford"
+   ],
+   "no_titulares": [
+    "A. Diallo",
+    "A. Heaven",
+    "Cristhian Mosquera",
+    "Daniel Armer",
+    "E. Eze",
+    "Eberechi Eze",
+    "H. Amass",
+    "I. Meslier",
+    "Illan Meslier",
+    "J. Fletcher",
+    "J. Thwaites",
+    "J. Timber",
+    "J. Zirkzee",
+    "Jack Porter",
+    "Jurriën Timber",
+    "K. Darlow",
+    "Kepa",
+    "Kepa Arrizabalaga",
+    "L. Yoro",
+    "Lisandro Martínez",
+    "M. Dowman",
+    "M. Lewis-Skelly",
+    "M. de Ligt",
+    "Martín Zubimendi",
+    "Matheus Cunha",
+    "Max Dowman",
+    "Mikel Merino",
+    "Myles Lewis-Skelly",
+    "P. Dorgu",
+    "R. Calafiori",
+    "R. Munro",
+    "Riccardo Calafiori",
+    "S. Lacey",
+    "T. Fletcher",
+    "T. Heaton",
+    "V. Gyökeres",
+    "Viktor Gyökeres",
+    "W. Saliba",
+    "William Saliba",
+    "Y. Tielemans"
    ]
   }
  }
