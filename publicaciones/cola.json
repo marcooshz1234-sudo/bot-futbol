@@ -12802,5 +12802,24 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "20/12 15:13 Marcos: «Sube ya al canal Celta o empate. Está a cuota 1,80, súbelo ya de ya» (feed bet365 @1,73 a las 12:31)",
+    "id": "2026-12-20-pick-claude-celta-o-empate",
+    "fecha": "2026-12-20T15:15",
+    "sel": [
+      "1570496|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.8
+    ],
+    "texto": "Pick de última hora ⚡\n\n🇪🇸 Celta – Atlético de Madrid · 16:15 (LaLiga)\n\n🍀 Celta o empate @1,80\n\n🔎 Por qué:\n• El Atlético no ha ganado 4 de sus 8 últimos partidos.\n• Fuera de casa, 2 de sus 5 últimos sin ganar.\n\n🧠 Stake 4/10"
   }
 ]
