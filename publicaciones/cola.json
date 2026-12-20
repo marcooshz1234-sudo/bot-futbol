@@ -12969,7 +12969,14 @@
       "telegram"
     ],
     "enviado": "2026-12-20T18:42",
-    "mensaje_id": 952
+    "mensaje_id": 952,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-20-verde-auto-2026-12-20-pick-claude-united-marca-th",
@@ -12984,6 +12991,13 @@
     ],
     "de_telegram": "2026-12-20-pick-claude-united-marca",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18121466843148510"
+    }
   }
 ]
