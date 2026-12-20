@@ -55,7 +55,7 @@
    "prob_cuota": 11.348
   },
   "TipsAnalistas": {
-   "n": 24,
+   "n": 25,
    "verdes": 13,
    "rojos": 6,
    "nulos": 0,
@@ -566,6 +566,15 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Goals Over/Under Over 0.5": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.75,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.364
   },
   "Asian Handicap Home -0.25": {
    "n": 1,
@@ -1504,15 +1513,6 @@
    "nulos": 0,
    "unidades": 0.0
   },
-  "Goals Over/Under Over 0.5": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.75,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.364
-  },
   "Crear apuesta Over 0.5 1ª mitad + Over 2.5 goles": {
    "n": 1,
    "verdes": 0,
@@ -1700,7 +1700,7 @@
  },
  "equipo": {
   "—": {
-   "n": 287,
+   "n": 288,
    "verdes": 70,
    "rojos": 33,
    "nulos": 0,
@@ -2493,7 +2493,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 272,
+   "n": 273,
    "verdes": 119,
    "rojos": 59,
    "nulos": 0,
@@ -2603,7 +2603,7 @@
    "prob_cuota": 26.705
   },
   "?": {
-   "n": 45,
+   "n": 46,
    "verdes": 26,
    "rojos": 10,
    "nulos": 0,
@@ -2621,7 +2621,7 @@
    "prob_cuota": 12.624
   },
   "La Liga": {
-   "n": 61,
+   "n": 62,
    "verdes": 20,
    "rojos": 8,
    "nulos": 0,
@@ -2810,7 +2810,7 @@
  },
  "lado": {
   "partido": {
-   "n": 265,
+   "n": 266,
    "verdes": 54,
    "rojos": 26,
    "nulos": 0,
@@ -2839,7 +2839,7 @@
  },
  "por_que": {
   "—": {
-   "n": 377,
+   "n": 378,
    "verdes": 122,
    "rojos": 72,
    "nulos": 0,
@@ -2913,7 +2913,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 435,
+   "n": 436,
    "verdes": 155,
    "rojos": 79,
    "nulos": 0,

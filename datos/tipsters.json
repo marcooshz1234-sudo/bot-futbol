@@ -12148,5 +12148,25 @@
    0,
    3
   ]
+ },
+ {
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37308",
+  "dia": "2026-12-20",
+  "local": "Rayo Vallecano",
+  "visitante": "Malaga",
+  "partido_id": 1570500,
+  "texto": "Más de 0,5 goles en Rayo Vallecano–Malaga",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 0.5",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.03,
+   "prob_cuota": 0.971
+  }
  }
 ]

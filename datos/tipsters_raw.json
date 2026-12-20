@@ -1,14 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37096",
-   "fecha": "2026-11-14T11:14",
-   "texto": "",
-   "foto": true,
-   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37096.jpg",
-   "visto": "2026-11-14T12:34"
-  },
-  {
    "id": "Tipsanalistas/37097",
    "fecha": "2026-11-14T11:14",
    "texto": "Vamos a por el ⚽️ Almeria vs Andorra \n\n🍀Almería gana · Cuota 1,83\n\nVamos con un Almería que llega líder y ha sumado cinco victorias y un empate en sus seis partidos en casa. El Andorra visita un campo muy exigente con seis bajas, entre ellas Akman y Lautaro por sanción, además de Owono y Martí Vilà. Aunque el Almería también tiene ausencias, su fortaleza como local y las menores alternativas del rival son los principales argumentos para buscar el 1. 💪🏼",
@@ -1485,6 +1477,14 @@
    "texto": "HOY EMPEZAMOS 🔥🔥\n\nA por el extra de Navidad 💸\n\nLa CASA ES NUEVA 🆕 \n\nInformación 👉🏽 Aquí",
    "foto": false,
    "visto": "2026-12-20T11:46"
+  },
+  {
+   "id": "Tipsanalistas/37308",
+   "fecha": "2026-12-20T11:18",
+   "texto": "👉🏽Vamos con la 1ª de hoy \n\n🍀Malaga mas de 0,5 goles",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37308.jpg",
+   "visto": "2026-12-20T12:20"
   }
  ],
  "Tipster Pérez": [
@@ -5700,14 +5700,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102526",
-   "fecha": "2026-12-16T21:51",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-17T01:05",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102526.jpg"
-  },
-  {
    "id": "-1001550157115/102527",
    "fecha": "2026-12-16T21:52",
    "texto": "⚡️🔥 Venga Bournemouth vamos hostia, mete gol y vamos a por el pleno joder!!",
@@ -7181,6 +7173,13 @@
    "foto": true,
    "visto": "2026-12-20T11:56",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102724.jpg"
+  },
+  {
+   "id": "-1001550157115/102727",
+   "fecha": "2026-12-20T12:08",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-20T12:20"
   }
  ],
  "MisterBasquet 🏀": [
