@@ -85,21 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Santa Clara",
-   "visitante": "Vitória SC",
-   "inicio": "2026-12-20T21:30",
-   "texto": "Ambos marcan en Santa Clara–Vitória SC",
-   "cuota": 1.95,
-   "justa": 1.99,
-   "ev": -0.02,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-20T20:57",
+  "hora": "2026-12-20T21:25",
   "revisadas": 0,
   "mejor": null
  },
