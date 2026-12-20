@@ -1229,7 +1229,8 @@
     "El Celta Vigo ha marcado en 8 de sus últimos 10.",
     "El Atletico Madrid ha encajado en 7 de sus últimos 10.",
     "Los partidos del Celta Vigo llevan 3,0 goles de media (últimos 8).",
-    "El árbitro (Juan Martinez Munuera) saca 4,5 tarjetas por partido"
+    "El árbitro (Juan Martinez Munuera) saca 4,5 tarjetas por partido",
+    "Eduardo Coudet, nuevo entrenador del Elche hasta 2028 (KarloBag.eu)"
    ],
    "picks": [
     {
@@ -1425,10 +1426,10 @@
    "liga": "Premier",
    "datos": [
     "El árbitro (Jarred Gillett) saca 5,2 tarjetas por partido",
+    "Nick Cushing, nuevo entrenador del Arsenal femenino (Las Futbolistas)",
     "El Arsenal ha marcado 2 o más en 5 de sus últimos 10.",
     "El Manchester United ha encajado 2 o más en 8 de sus últimos 10.",
-    "Los partidos del Arsenal llevan 3,2 goles de media (últimos 8).",
-    "El Arsenal ha ganado 4 de sus últimos 10."
+    "Los partidos del Arsenal llevan 3,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -1535,11 +1536,11 @@
    "visitante": "Elche",
    "liga": "LaLiga",
    "datos": [
+    "Eduardo Coudet, nuevo entrenador del Elche, hasta junio de 2028 (kirolakeitb.eus)",
+    "El Elche cierra a Coudet como nuevo entrenador hasta 2028 (La Nueva España)",
     "El Alaves ha marcado 2 o más en 7 de sus últimos 10.",
     "El Elche ha encajado 2 o más en 4 de sus últimos 10.",
-    "Los partidos del Alaves llevan 3,6 goles de media (últimos 8).",
-    "El Elche ha marcado en 5 de sus últimos 10.",
-    "El Alaves ha encajado en 7 de sus últimos 10."
+    "Los partidos del Alaves llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -1653,11 +1654,11 @@
    "visitante": "Cadiz",
    "liga": "Segunda",
    "datos": [
+    "Albert Celades, nuevo entrenador del Cádiz (Cádiz Club de Fútbol)",
     "El FC Andorra ha ganado 3 de sus últimos 5 partidos.",
     "El Cadiz no ha ganado ninguno de sus últimos 5.",
     "El FC Andorra ha marcado 2 o más en 3 de sus últimos 10.",
-    "El Cadiz ha encajado 2 o más en 5 de sus últimos 10.",
-    "Los partidos del FC Andorra llevan 2,4 goles de media (últimos 8)."
+    "El Cadiz ha encajado 2 o más en 5 de sus últimos 10."
    ],
    "picks": [
     {
@@ -1927,7 +1928,9 @@
    "local": "Castellón",
    "visitante": "Granada CF",
    "liga": "Segunda",
-   "datos": [],
+   "datos": [
+    "La borrasca Diane aplaza el partido del Granada CF Femenino en la Copa de la Reina (Ideal)"
+   ],
    "picks": [
     {
      "sel": "1570073|Away Team Total Cards|Over 2.5",

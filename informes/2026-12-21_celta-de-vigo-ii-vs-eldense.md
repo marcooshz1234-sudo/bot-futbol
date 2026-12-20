@@ -1,7 +1,7 @@
 # Celta de Vigo II – Eldense
 **Segunda División** · Regular Season - 19 · 21/12/2026 20:30 (hora España) · Municipal de Balaídos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 13:05._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 12:32_

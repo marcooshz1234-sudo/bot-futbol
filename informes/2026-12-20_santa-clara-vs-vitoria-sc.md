@@ -1,7 +1,7 @@
 # Santa Clara – Vitória SC
 **Primeira Liga** · Regular Season - 15 · 20/12/2026 21:30 (hora España) · Estádio de São Miguel
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 13:05._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 12:32_

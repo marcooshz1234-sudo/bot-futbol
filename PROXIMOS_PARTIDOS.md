@@ -1,12 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 20/12/2026 12:32 (hora España). Partidos guardados en la base de datos: 3485._
+_Actualizado el 20/12/2026 13:05 (hora España). Partidos guardados en la base de datos: 3485._
 
 
 ## Domingo 20/12
-- 12:30 · Serie A · [Fiorentina – Bologna](informes/2026-12-20_fiorentina-vs-bologna.md) · 1X2: 2.15 / 3.40 / 3.30
-- 12:30 · Serie C · [Desenzano Calvina – Cittadella](informes/2026-12-20_desenzano-calvina-vs-cittadella.md) · 1X2: 4.20 / 3.50 / 1.73
-- 12:30 · Serie C · [Dolomiti Bellunesi – Pergolettese](informes/2026-12-20_dolomiti-bellunesi-vs-pergolettese.md) · 1X2: 2.60 / 3.00 / 2.50
 - 14:00 · LaLiga · [Rayo Vallecano – Malaga](informes/2026-12-20_rayo-vallecano-vs-malaga.md) · 1X2: 1.50 / 4.33 / 6.00
 - 14:00 · Segunda División · [Albacete – Mallorca](informes/2026-12-20_albacete-vs-mallorca.md) · 1X2: 2.55 / 3.20 / 2.75
 - 14:30 · Eredivisie · [Feyenoord – Twente](informes/2026-12-20_feyenoord-vs-twente.md) · 1X2: 2.00 / 4.00 / 3.30
