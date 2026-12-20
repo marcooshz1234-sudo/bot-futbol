@@ -12192,7 +12192,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.28,
    "prob_cuota": 0.513
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   4,
+   0
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",

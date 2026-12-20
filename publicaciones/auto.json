@@ -40791,20 +40791,6 @@
     "cuotas_revisadas": "2026-12-20T11:37"
   },
   {
-    "id": "2026-12-20-pick-seguro-4",
-    "fecha": "2026-12-20T13:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Manchester United · 17:30\n\n🍀 Bruno Fernandes: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557517|Away Player Shots|Bruno Fernandes - 2"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
     "id": "2026-12-20-combi-tres",
     "fecha": "2026-12-20T13:30",
     "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton ve más de 1,5 tarjetas\n🇪🇸 Celta Vigo marca\n🇪🇸 Getafe hace más tiros\n\n📈 Cuota @3,72",
@@ -40925,21 +40911,6 @@
     "directo": true,
     "enlace_telegram": false,
     "cuotas_revisadas": "2026-12-20T13:13"
-  },
-  {
-    "id": "2026-12-20-pick-seguro-5",
-    "fecha": "2026-12-20T15:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Union Berlin – 1899 Hoffenheim · 17:30\n\n🍀 Union Berlin marca menos de 1,5 @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575262|Total - Home|Under 1.5"
-    ],
-    "cuotas": [
-      1.57
-    ],
-    "cuotas_revisadas": "2026-12-20T13:35"
   },
   {
     "id": "2026-12-20-loca-th-1500-x50",
@@ -41133,20 +41104,6 @@
     "cuotas_revisadas": "2026-12-20T15:11"
   },
   {
-    "id": "2026-12-20-pick-seguro-6",
-    "fecha": "2026-12-20T16:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n⚽ Deportivo La Coruna – Real Madrid · 21:00\n\n🍀 Más de 9,5 córners en Deportivo La Coruna–Real Madrid @1,73\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570497|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.73
-    ]
-  },
-  {
     "id": "2026-12-20-loca-th-1640-x1000",
     "fecha": "2026-12-20T16:40",
     "texto": "🤑💸 LA MILLONARIA x391 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – MAN. UNITED · 17:30\n➡️ Bruno Fernandes: 3+ tiros\n\n🇩🇪 UNIÓN BERLÍN – 1899 HOFFENHEIM · 17:30\n➡️ Adam Hlozek marca\n\n🇮🇹 GENOA – UDINESE · 18:00\n➡️ Gana el Genoa\n➡️ Genoa marca 2+\n\n🇪🇸 ALAVES – ELCHE · 18:30\n➡️ +1,5 goles en la 2ª parte\n\n🇪🇸 GETAFE – LEVANTE · 18:30\n➡️ Levante gana una parte\n➡️ +1,5 goles en la 2ª parte\n\n🇩🇪 FC SCHALKE 04 – BORUSSIA · 19:30\n➡️ Borussia marca 2+\n\n💰 CUOTA 391 aprox. · 10€ → 3.906€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
@@ -41329,36 +41286,6 @@
       1.44
     ],
     "cuotas_revisadas": "2026-12-20T16:33"
-  },
-  {
-    "id": "2026-12-20-loca-th-1820-x100",
-    "fecha": "2026-12-20T18:20",
-    "texto": "🤑💸 LA CENTENARIA x87,67 🤑💸\n\n🇩🇪 FC SCHALKE 04 – BORUSSIA · 19:30\n✅ Gana el Borussia\n✅ Borussia marca en las dos partes\n\n🇮🇹 ATALANTA – NAPOLI · 20:45\n✅ +9,5 córners\n\n🇪🇸 DEPORTIVO – REAL MADRID · 21:00\n✅ +10 córners\n✅ Deportivo gana una parte\n\n💰 CUOTA 87,67 aprox. · 10€ → 877€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1575263|Match Winner|Away",
-      "1575263|To Score In Both Halves By Teams|Away",
-      "1550239|Corners Over Under|Over 9.5",
-      "1570497|Corners Over Under|Over 10",
-      "1570497|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      2.88,
-      3.4,
-      1.73,
-      1.98,
-      5.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 87.67,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-20T16:53"
   },
   {
     "id": "2026-12-20-loca-th-1840-x50",
@@ -41691,7 +41618,7 @@
     ],
     "cuotas": [
       1.67,
-      2.1,
+      2.05,
       1.42
     ],
     "ganadores_img": {
@@ -41741,17 +41668,31 @@
     ]
   },
   {
-    "id": "2026-12-27-pick-seguro-3",
-    "fecha": "2026-12-27T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Kobbie Mainoo: 1+ tiro @1,62\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "id": "2026-12-27-escalera",
+    "fecha": "2026-12-27T11:00",
+    "texto": "🪜 Reto escalera · Día 3/7\n\n✅ Día 2 superado: 36,60€ → 76,86€\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Crystal Palace–Arsenal\n\n📈 Cuota @1,80\n💶 76,86€ → 138,35€",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557534|Home Player Shots|Kobbie Mainoo - 1"
+      "1557529|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.62
+      1.8
+    ]
+  },
+  {
+    "id": "2026-12-27-pick-seguro-3",
+    "fecha": "2026-12-27T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 James McAtee: 1+ tiro @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557534|Away Player Shots|James McAtee - 1"
+    ],
+    "cuotas": [
+      1.4
     ]
   },
   {
@@ -41774,15 +41715,15 @@
   {
     "id": "2026-12-27-pick-seguro-2",
     "fecha": "2026-12-27T18:00",
-    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00\n\n🍀 Ambos marcan en Crystal Palace–Arsenal @1,80\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Crystal Palace llevan 3,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Arsenal llevan 3,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00\n\n🍀 Crystal Palace marca @1,62\n🧠 Stake 4/10\n\n👨‍💻 El Crystal Palace ha marcado en sus 10 últimos.\n👨‍💻 El Arsenal ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557529|Both Teams Score|Yes"
+      "1557529|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.8
+      1.62
     ]
   }
 ]

@@ -1,7 +1,7 @@
 # Ipswich – Brentford
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Portman Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 13:05._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 18:17._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 22:15_
@@ -50,53 +50,53 @@ _Actualizadas: 19/12 22:15_
 ## Estadísticas de equipo
 | | Ipswich (total) | Ipswich en casa | Brentford (total) | Brentford fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 19 | 10 |
-| Forma (últimos 5) | DDDED | DEDEV | DVEEV | VVDDE |
-| Balance | 4V 3E 10D | 3V 2E 4D | 8V 7E 4D | 4V 4E 2D |
-| Goles a favor / partido | 1,35 | 1,44 | 2,05 | 2,20 |
-| Goles en contra / partido | 2,12 | 1,89 | 1,16 | 1,30 |
-| Goles a favor 1ª parte | 0,47 | 0,33 | 1,05 | 1,30 |
-| Goles a favor 2ª parte | 0,88 | 1,11 | 1,00 | 0,90 |
-| Goles en contra 1ª parte | 1,18 | 1,33 | 0,63 | 0,90 |
-| Goles en contra 2ª parte | 0,94 | 0,56 | 0,53 | 0,40 |
+| Partidos analizados | 18 | 9 | 19 | 10 |
+| Forma (últimos 5) | DDDDE | DEDEV | DVEEV | VVDDE |
+| Balance | 4V 3E 11D | 3V 2E 4D | 8V 7E 4D | 4V 4E 2D |
+| Goles a favor / partido | 1,28 | 1,44 | 2,05 | 2,20 |
+| Goles en contra / partido | 2,22 | 1,89 | 1,16 | 1,30 |
+| Goles a favor 1ª parte | 0,44 | 0,33 | 1,05 | 1,30 |
+| Goles a favor 2ª parte | 0,83 | 1,11 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 1,17 | 1,33 | 0,63 | 0,90 |
+| Goles en contra 2ª parte | 1,06 | 0,56 | 0,53 | 0,40 |
 | Más de 1,5 goles | 94% | 100% | 100% | 100% |
-| Más de 2,5 goles | 71% | 78% | 58% | 60% |
-| Más de 3,5 goles | 41% | 33% | 37% | 50% |
-| Ambos marcan | 71% | 78% | 63% | 70% |
+| Más de 2,5 goles | 72% | 78% | 58% | 60% |
+| Más de 3,5 goles | 44% | 33% | 37% | 50% |
+| Ambos marcan | 67% | 78% | 63% | 70% |
 | Portería a cero | 0% | 0% | 32% | 20% |
-| Se queda sin marcar | 29% | 22% | 5% | 10% |
+| Se queda sin marcar | 33% | 22% | 5% | 10% |
 | xG a favor | 1,16 | 1,05 | 1,78 | 1,66 |
-| xG en contra | 1,93 | 1,58 | 1,66 | 1,93 |
-| Tiros / partido | 11,1 | 11,3 | 14,6 | 14,6 |
+| xG en contra | 2,03 | 1,58 | 1,66 | 1,93 |
+| Tiros / partido | 10,8 | 11,3 | 14,6 | 14,6 |
 | Tiros a puerta / partido | 3,8 | 4,1 | 4,5 | 4,8 |
-| Tiros recibidos | 16,2 | 14,8 | 15,4 | 16,4 |
-| Tiros a puerta recibidos | 5,7 | 5,7 | 4,9 | 5,1 |
+| Tiros recibidos | 16,7 | 14,8 | 15,4 | 16,4 |
+| Tiros a puerta recibidos | 5,9 | 5,7 | 4,9 | 5,1 |
 | Posesión media % | 45 | 45 | 49 | 51 |
-| Córners a favor | 3,5 | 3,1 | 4,4 | 4,4 |
-| Córners en contra | 4,8 | 4,6 | 4,8 | 4,3 |
-| Córners a favor 1ª parte | 1,5 | 1,6 | 2,1 | 1,8 |
-| Córners a favor 2ª parte | 2,1 | 1,6 | 2,4 | 2,6 |
-| Córners totales del partido | 8,4 | 7,7 | 9,3 | 8,7 |
-| Córners totales 1ª parte | 4,1 | 3,9 | 4,1 | 3,5 |
-| Córners totales 2ª parte | 4,2 | 3,8 | 5,2 | 5,2 |
-| Más de 8,5 córners | 47% | 33% | 68% | 70% |
-| Más de 9,5 córners | 24% | 11% | 63% | 70% |
-| Más de 10,5 córners | 24% | 11% | 42% | 40% |
-| Faltas cometidas | 11,8 | 10,1 | 12,4 | 13,3 |
-| Faltas recibidas | 11,5 | 12,9 | 10,1 | 8,9 |
+| Córners a favor | 3,4 | 3,1 | 4,4 | 4,4 |
+| Córners en contra | 5,2 | 4,6 | 4,8 | 4,3 |
+| Córners a favor 1ª parte | 1,4 | 1,6 | 2,1 | 1,8 |
+| Córners a favor 2ª parte | 2,0 | 1,6 | 2,4 | 2,6 |
+| Córners totales del partido | 8,6 | 7,7 | 9,3 | 8,7 |
+| Córners totales 1ª parte | 4,2 | 3,9 | 4,1 | 3,5 |
+| Córners totales 2ª parte | 4,4 | 3,8 | 5,2 | 5,2 |
+| Más de 8,5 córners | 50% | 33% | 68% | 70% |
+| Más de 9,5 córners | 28% | 11% | 63% | 70% |
+| Más de 10,5 córners | 28% | 11% | 42% | 40% |
+| Faltas cometidas | 11,5 | 10,1 | 12,4 | 13,3 |
+| Faltas recibidas | 11,1 | 12,9 | 10,1 | 8,9 |
 | Amarillas propias | 2,2 | 1,9 | 1,7 | 1,9 |
-| Amarillas del rival | 2,2 | 2,6 | 1,9 | 2,0 |
+| Amarillas del rival | 2,1 | 2,6 | 1,9 | 2,0 |
 | Rojas / partido | 0,06 | 0,00 | 0,21 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Ipswich | Recibe Ipswich | Tarjetas Ipswich | Goles Brentford | Recibe Brentford | Tarjetas Brentford |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 12 | 1 | 7 | 2 | 1 |
+| 1-15' | 0 | 12 | 2 | 7 | 2 | 1 |
 | 16-30' | 6 | 4 | 2 | 4 | 5 | 5 |
-| 31-45' | 2 | 4 | 10 | 9 | 6 | 4 |
-| 46-60' | 1 | 7 | 8 | 3 | 4 | 2 |
-| 61-75' | 6 | 6 | 7 | 5 | 3 | 9 |
-| 76-90' | 8 | 3 | 11 | 11 | 3 | 15 |
+| 31-45' | 2 | 5 | 10 | 9 | 6 | 4 |
+| 46-60' | 1 | 8 | 8 | 3 | 4 | 2 |
+| 61-75' | 6 | 7 | 7 | 5 | 3 | 9 |
+| 76-90' | 8 | 4 | 12 | 11 | 3 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -114,36 +114,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Ipswich
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | Premier League | Brighton 4-0 Ipswich | fuera | 1-12 | 6 (4) - 26 (9) | 2-1 |
 | 2026-12-12 | Premier League | Ipswich 0-3 Newcastle | casa | 5-4 | 13 (2) - 12 (3) | 4-2 |
 | 2026-12-05 | Premier League | Leeds 2-1 Ipswich | fuera | 2-3 | 6 (1) - 10 (3) | 3-2 |
 | 2026-12-01 | Premier League | Coventry 2-0 Ipswich | fuera | 7-4 | 13 (2) - 21 (8) | 2-0 |
 | 2026-11-28 | Premier League | Ipswich 2-2 Aston Villa | casa | 4-7 | 14 (5) - 21 (8) | 2-5 |
 | 2026-11-21 | Premier League | Tottenham 2-0 Ipswich | fuera | 6-8 | 11 (3) - 18 (9) | 1-4 |
-| 2026-11-08 | Premier League | Ipswich 1-2 Bournemouth | casa | 2-7 | 10 (2) - 15 (4) | 2-3 |
 
 ## Jugadores de Ipswich
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| D. O&apos;Shea | D | 16 | 1440 | 1 | 0 | 7 | 0,4 | 3 | 0,2 | 11 | 10 | 0,6 | 0 | 0 |
-| L. Davis | M | 17 | 1392 | 3 | 2 | 13 | 0,8 | 4 | 0,2 | 11 | 17 | 1,0 | 2 | 0 |
-| I. Diop | D | 15 | 1305 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 16 | 3 | 0,2 | 4 | 0 |
-| J. Enciso | M | 15 | 1242 | 2 | 3 | 42 | 2,8 | 13 | 0,9 | 9 | 26 | 1,7 | 4 | 0 |
-| C. Walton | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 2 | 0 |
-| A. Ouattara | M | 17 | 1127 | 1 | 2 | 5 | 0,3 | 3 | 0,2 | 12 | 4 | 0,2 | 3 | 0 |
+| D. O&apos;Shea | D | 17 | 1530 | 1 | 0 | 7 | 0,4 | 3 | 0,2 | 11 | 10 | 0,6 | 0 | 0 |
+| L. Davis | M | 18 | 1412 | 3 | 2 | 13 | 0,7 | 4 | 0,2 | 11 | 17 | 0,9 | 2 | 0 |
+| I. Diop | D | 16 | 1395 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 3 | 0,2 | 4 | 0 |
+| J. Enciso | M | 16 | 1322 | 2 | 3 | 42 | 2,6 | 13 | 0,8 | 9 | 26 | 1,6 | 4 | 0 |
+| C. Walton | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,4 | 3 | 0 |
+| A. Ouattara | M | 18 | 1217 | 1 | 2 | 6 | 0,3 | 3 | 0,2 | 12 | 5 | 0,3 | 3 | 0 |
+| A. Fatawu | F | 15 | 982 | 0 | 1 | 17 | 1,1 | 2 | 0,1 | 22 | 15 | 1,0 | 5 | 1 |
 | Emersonn | F | 15 | 942 | 3 | 1 | 21 | 1,4 | 5 | 0,3 | 14 | 16 | 1,1 | 1 | 0 |
-| A. Fatawu | M | 14 | 912 | 0 | 1 | 16 | 1,1 | 1 | 0,1 | 20 | 15 | 1,1 | 5 | 1 |
 | S. Lukić | M | 12 | 888 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 21 | 8 | 0,7 | 4 | 0 |
 | E. Palacios | M | 12 | 873 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 13 | 1,1 | 1 | 0 |
-| J. Greaves | D | 9 | 724 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 6 | 10 | 1,1 | 1 | 0 |
-| Florentino | M | 13 | 724 | 2 | 0 | 5 | 0,4 | 4 | 0,3 | 8 | 3 | 0,2 | 0 | 0 |
-| D. Maeda | F | 13 | 607 | 1 | 0 | 7 | 0,5 | 3 | 0,2 | 11 | 6 | 0,5 | 0 | 0 |
-| J. Clarke | F | 16 | 589 | 2 | 4 | 9 | 0,6 | 4 | 0,2 | 9 | 11 | 0,7 | 3 | 0 |
+| J. Greaves | D | 10 | 814 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 11 | 1,1 | 2 | 0 |
+| Florentino | M | 14 | 804 | 2 | 0 | 5 | 0,4 | 4 | 0,3 | 8 | 3 | 0,2 | 0 | 0 |
+| D. Maeda | M | 14 | 669 | 1 | 0 | 8 | 0,6 | 4 | 0,3 | 11 | 7 | 0,5 | 0 | 0 |
+| J. Clarke | F | 17 | 617 | 2 | 4 | 9 | 0,5 | 4 | 0,2 | 9 | 11 | 0,6 | 3 | 0 |
+| Z. Flemming | F | 15 | 463 | 2 | 0 | 16 | 1,1 | 8 | 0,5 | 14 | 15 | 1,0 | 2 | 0 |
 | J. Philogene | M | 9 | 435 | 0 | 0 | 5 | 0,6 | 4 | 0,4 | 6 | 7 | 0,8 | 0 | 0 |
-| Z. Flemming | F | 14 | 400 | 2 | 0 | 16 | 1,1 | 8 | 0,6 | 12 | 15 | 1,1 | 2 | 0 |
 | Kjell Scherpen | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
-| M. Núñez | M | 5 | 323 | 2 | 0 | 3 | 0,6 | 2 | 0,4 | 4 | 0 | 0,0 | 1 | 0 |
+| M. Núñez | M | 6 | 333 | 2 | 0 | 3 | 0,5 | 2 | 0,3 | 4 | 0 | 0,0 | 1 | 0 |
 | D. Furlong | D | 4 | 287 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
-| C. Akpom | F | 11 | 243 | 2 | 1 | 5 | 0,5 | 4 | 0,4 | 2 | 9 | 0,8 | 0 | 0 |
+| C. Akpom | F | 12 | 270 | 2 | 1 | 6 | 0,5 | 5 | 0,4 | 3 | 9 | 0,8 | 0 | 0 |
 
 ## Últimos partidos de Brentford
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

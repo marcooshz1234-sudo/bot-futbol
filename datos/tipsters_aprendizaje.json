@@ -74,12 +74,12 @@
   },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
    "n": 22,
-   "verdes": 15,
+   "verdes": 16,
    "rojos": 5,
    "nulos": 0,
-   "unidades": 7.84,
-   "resueltos_con_cuota": 19,
-   "prob_cuota": 9.965
+   "unidades": 8.79,
+   "resueltos_con_cuota": 20,
+   "prob_cuota": 10.478
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -277,12 +277,12 @@
  "mercado": {
   "Match Winner Home": {
    "n": 75,
-   "verdes": 47,
+   "verdes": 48,
    "rojos": 21,
    "nulos": 0,
-   "unidades": 11.61,
-   "resueltos_con_cuota": 59,
-   "prob_cuota": 35.2
+   "unidades": 12.56,
+   "resueltos_con_cuota": 60,
+   "prob_cuota": 35.713
   },
   "Goals Over/Under Over 2.5": {
    "n": 38,
@@ -2492,10 +2492,12 @@
   },
   "Brighton": {
    "n": 1,
-   "verdes": 0,
+   "verdes": 1,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 0.0
+   "unidades": 0.95,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.513
   },
   "Arsenal": {
    "n": 1,
@@ -2508,12 +2510,12 @@
  "razon": {
   "sin razón": {
    "n": 275,
-   "verdes": 120,
+   "verdes": 121,
    "rojos": 59,
    "nulos": 0,
-   "unidades": 33.32,
-   "resueltos_con_cuota": 146,
-   "prob_cuota": 84.562
+   "unidades": 34.27,
+   "resueltos_con_cuota": 147,
+   "prob_cuota": 85.075
   },
   "goles": {
    "n": 113,
@@ -2609,12 +2611,12 @@
   },
   "1,80-2,20": {
    "n": 71,
-   "verdes": 37,
+   "verdes": 38,
    "rojos": 14,
    "nulos": 0,
-   "unidades": 19.34,
-   "resueltos_con_cuota": 51,
-   "prob_cuota": 26.705
+   "unidades": 20.29,
+   "resueltos_con_cuota": 52,
+   "prob_cuota": 27.218
   },
   "?": {
    "n": 46,
@@ -2681,12 +2683,12 @@
   },
   "Premier League": {
    "n": 30,
-   "verdes": 5,
+   "verdes": 6,
    "rojos": 1,
    "nulos": 0,
-   "unidades": 1.27,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 4.044
+   "unidades": 2.22,
+   "resueltos_con_cuota": 7,
+   "prob_cuota": 4.557
   },
   "Bundesliga": {
    "n": 27,
@@ -2834,12 +2836,12 @@
   },
   "local": {
    "n": 122,
-   "verdes": 75,
+   "verdes": 76,
    "rojos": 36,
    "nulos": 0,
-   "unidades": 24.32,
-   "resueltos_con_cuota": 94,
-   "prob_cuota": 57.375
+   "unidades": 25.27,
+   "resueltos_con_cuota": 95,
+   "prob_cuota": 57.888
   },
   "visitante": {
    "n": 71,
@@ -2854,12 +2856,12 @@
  "por_que": {
   "—": {
    "n": 380,
-   "verdes": 123,
+   "verdes": 124,
    "rojos": 72,
    "nulos": 0,
-   "unidades": 26.2,
-   "resueltos_con_cuota": 170,
-   "prob_cuota": 100.219
+   "unidades": 27.15,
+   "resueltos_con_cuota": 171,
+   "prob_cuota": 100.732
   },
   "goles": {
    "n": 43,
@@ -2928,12 +2930,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 438,
-   "verdes": 156,
+   "verdes": 157,
    "rojos": 79,
    "nulos": 0,
-   "unidades": 28.16,
-   "resueltos_con_cuota": 200,
-   "prob_cuota": 122.814
+   "unidades": 29.11,
+   "resueltos_con_cuota": 201,
+   "prob_cuota": 123.327
   },
   "sin valor": {
    "n": 13,

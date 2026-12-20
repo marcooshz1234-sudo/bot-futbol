@@ -19271,7 +19271,8 @@
   "movimiento": null,
   "ventaja": 0.162,
   "prob_aprendida": 0.592,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-3"
  },
  "1550242|Match Winner|Home": {
   "partido_id": 1550242,
@@ -19315,7 +19316,8 @@
   "movimiento": 0.0,
   "ventaja": 0.194,
   "prob_aprendida": 0.609,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-2"
  },
  "1552261|Double Chance|Home/Draw": {
   "partido_id": 1552261,
@@ -19337,7 +19339,8 @@
   "movimiento": -0.025,
   "ventaja": 0.096,
   "prob_aprendida": 0.655,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-2"
  },
  "1570066|Total - Away|Over 0.5": {
   "partido_id": 1570066,
@@ -19517,7 +19520,7 @@
   "valor_mercado": 0.068,
   "movimiento": -0.028,
   "ventaja": 0.222,
-  "prob_aprendida": 0.585,
+  "prob_aprendida": 0.578,
   "acierto": null
  },
  "1636427|Total - Home|Over 0.5": {
@@ -19632,7 +19635,8 @@
   "movimiento": null,
   "ventaja": 0.166,
   "prob_aprendida": 0.662,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-0"
  },
  "1570497|Away Player Shots|Jude Bellingham - 2": {
   "partido_id": 1570497,
@@ -19742,7 +19746,7 @@
   "valor_mercado": 0.104,
   "movimiento": 0.078,
   "ventaja": 0.244,
-  "prob_aprendida": 0.56,
+  "prob_aprendida": 0.562,
   "acierto": null
  },
  "1573635|Match Winner|Home": {
@@ -19902,7 +19906,8 @@
   "movimiento": null,
   "ventaja": 0.113,
   "prob_aprendida": 0.641,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-0"
  },
  "1570079|Away Player Shots|Mikel Goti - 1": {
   "partido_id": 1570079,
@@ -19924,7 +19929,8 @@
   "movimiento": null,
   "ventaja": 0.131,
   "prob_aprendida": 0.656,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-0"
  },
  "1570497|Corners Over Under|Over 9.5": {
   "partido_id": 1570497,
@@ -19991,7 +19997,8 @@
   "movimiento": 0.111,
   "ventaja": 0.194,
   "prob_aprendida": 0.623,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-0"
  },
  "1570497|Total - Home|Over 0.5": {
   "partido_id": 1570497,
@@ -20102,7 +20109,7 @@
   "valor_mercado": 0.045,
   "movimiento": null,
   "ventaja": 0.283,
-  "prob_aprendida": 0.635,
+  "prob_aprendida": 0.633,
   "acierto": null
  },
  "1557529|Both Teams Score|Yes": {
@@ -20124,7 +20131,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.294,
-  "prob_aprendida": 0.574,
+  "prob_aprendida": 0.573,
   "acierto": null
  }
 }

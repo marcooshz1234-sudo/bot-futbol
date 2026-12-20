@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20 13:08",
+ "generado": "2026-12-20 18:20",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -10,32 +10,32 @@
   "2026-12-20": {
    "picks": [
     {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.059,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.8,
-     "arbitro": "Joey Kooij",
-     "arbitro_tarjetas": 4.4,
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Atalanta 7/10 · Napoli 9/10",
+     "valor_mercado": 0.068,
+     "movimiento": -0.028,
+     "cuota_inicial": 1.78,
+     "arbitro": "Maurizio Mariani",
+     "arbitro_tarjetas": 4.0,
      "posiciones": [
-      12,
-      8,
-      18
+      9,
+      10,
+      20
      ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.609
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.578
     },
     {
      "partido_id": 1570071,
@@ -65,65 +65,37 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.56
-    },
-    {
-     "partido_id": 1570079,
-     "fecha": "2026-12-20T16:15",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Tenerife",
-     "visitante": "Oviedo",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Tenerife gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Tenerife 7/10 · Oviedo 8/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.111,
-     "cuota_inicial": 1.62,
-     "arbitro": "Gonzalo Romero Freixas",
-     "arbitro_tarjetas": 5.1,
-     "posiciones": [
-      14,
-      12,
-      22
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.623
+     "prob_aprendida": 0.562
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.059,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.8,
-     "arbitro": "Joey Kooij",
-     "arbitro_tarjetas": 4.4,
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Atalanta–Napoli",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Atalanta 7/10 · Napoli 9/10",
+     "valor_mercado": 0.068,
+     "movimiento": -0.028,
+     "cuota_inicial": 1.78,
+     "arbitro": "Maurizio Mariani",
+     "arbitro_tarjetas": 4.0,
      "posiciones": [
-      12,
-      8,
-      18
+      9,
+      10,
+      20
      ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.609
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.578
     },
     {
      "partido_id": 1570071,
@@ -153,35 +125,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.56
-    },
-    {
-     "partido_id": 1570079,
-     "fecha": "2026-12-20T16:15",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Tenerife",
-     "visitante": "Oviedo",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Tenerife gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Tenerife 7/10 · Oviedo 8/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.111,
-     "cuota_inicial": 1.62,
-     "arbitro": "Gonzalo Romero Freixas",
-     "arbitro_tarjetas": 5.1,
-     "posiciones": [
-      14,
-      12,
-      22
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.623
+     "prob_aprendida": 0.562
     }
    ],
    "combis": {
@@ -191,59 +135,55 @@
     "doble": null
    },
    "estilos": {
-    "liga": {
+    "atreve": {
      "picks": [
       {
-       "partido_id": 1570079,
-       "fecha": "2026-12-20T16:15",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Tenerife",
-       "visitante": "Oviedo",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
-       "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Tenerife–Oviedo",
-       "cuota": 2.05,
-       "frecuencia": 0.706,
-       "ventaja": 0.218,
-       "detalle": "Tenerife 5/8 · Oviedo 7/9",
-       "valor_mercado": 0.235,
-       "arbitro": "Gonzalo Romero Freixas",
-       "arbitro_tarjetas": 5.1,
-       "posiciones": [
-        14,
-        12,
-        22
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.587
-      },
-      {
-       "partido_id": 1570069,
-       "fecha": "2026-12-20T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Albacete",
-       "visitante": "Mallorca",
-       "mercado": "Total Corners (1st Half)",
+       "partido_id": 1550239,
+       "fecha": "2026-12-20T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Atalanta",
+       "visitante": "Napoli",
+       "mercado": "Home Corners Over/Under",
        "opcion": "Over 4.5",
        "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Albacete–Mallorca",
-       "cuota": 1.78,
-       "frecuencia": 0.688,
-       "ventaja": 0.126,
-       "detalle": "Albacete 6/8 · Mallorca 5/8",
-       "valor_mercado": 0.047,
-       "arbitro": "Ojaos Valera",
-       "arbitro_tarjetas": null,
+       "texto": "Atalanta hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.7,
+       "ventaja": 0.122,
+       "detalle": "Atalanta 7/10 · Napoli (en contra) 7/10",
+       "valor_mercado": 0.055,
+       "movimiento": -0.055,
+       "cuota_inicial": 1.83,
+       "arbitro": "Maurizio Mariani",
+       "arbitro_tarjetas": 4.0,
        "posiciones": [
-        18,
-        7,
-        22
+        9,
+        10,
+        20
        ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.577
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.624
+      },
+      {
+       "partido_id": 1565336,
+       "fecha": "2026-12-20T19:00",
+       "competicion": "Liga I",
+       "liga_id": 283,
+       "local": "Dinamo Bucuresti",
+       "visitante": "Rapid",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Dinamo Bucuresti–Rapid",
+       "cuota": 2.2,
+       "frecuencia": 0.65,
+       "ventaja": 0.195,
+       "detalle": "Dinamo Bucuresti 6/10 · Rapid 7/10",
+       "valor_mercado": 0.009,
+       "movimiento": 0.048,
+       "cuota_inicial": 2.1,
+       "prob_aprendida": 0.567
       },
       {
        "partido_id": 1570071,
@@ -273,91 +213,10 @@
         22
        ],
        "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.56
+       "prob_aprendida": 0.562
       }
      ],
-     "cuota": 6.57,
-     "titulo": "🇪🇸 COMBI SEGUNDA",
-     "liga": "Segunda"
-    },
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1550239,
-       "fecha": "2026-12-20T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Atalanta",
-       "visitante": "Napoli",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Atalanta hace más de 4,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.7,
-       "ventaja": 0.122,
-       "detalle": "Atalanta 7/10 · Napoli (en contra) 7/10",
-       "valor_mercado": 0.055,
-       "movimiento": -0.055,
-       "cuota_inicial": 1.83,
-       "arbitro": "Maurizio Mariani",
-       "arbitro_tarjetas": 4.0,
-       "posiciones": [
-        9,
-        10,
-        20
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.622
-      },
-      {
-       "partido_id": 1565342,
-       "fecha": "2026-12-20T16:00",
-       "competicion": "Liga I",
-       "liga_id": 283,
-       "local": "Uta Arad",
-       "visitante": "Universitatea Cluj",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
-       "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Uta Arad–Universitatea Cluj",
-       "cuota": 1.95,
-       "frecuencia": 0.75,
-       "ventaja": 0.237,
-       "detalle": "Uta Arad 8/10 · Universitatea Cluj 7/10",
-       "valor_mercado": 0.168,
-       "prob_aprendida": 0.59
-      },
-      {
-       "partido_id": 1552261,
-       "fecha": "2026-12-20T14:30",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "Cambuur",
-       "visitante": "Groningen",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Cambuur gana alguna de las dos partes",
-       "cuota": 1.8,
-       "frecuencia": 0.75,
-       "ventaja": 0.194,
-       "detalle": "Cambuur 7/10 · Groningen 8/10",
-       "valor_mercado": 0.059,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.8,
-       "arbitro": "Joey Kooij",
-       "arbitro_tarjetas": 4.4,
-       "posiciones": [
-        12,
-        8,
-        18
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.609
-      }
-     ],
-     "cuota": 6.07
+     "cuota": 6.85
     }
    },
    "combis_partido": []
@@ -380,15 +239,15 @@
      "ventaja": 0.283,
      "detalle": "Crystal Palace 10/10 · Arsenal (en contra) 8/10",
      "valor_mercado": 0.045,
-     "prob_xg": 0.778,
-     "xg_esperado": 3.41,
+     "prob_xg": 0.765,
+     "xg_esperado": 3.29,
      "posiciones": [
-      20,
+      18,
       1,
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.635
+     "prob_aprendida": 0.633
     },
     {
      "partido_id": 1557529,
@@ -406,15 +265,15 @@
      "ventaja": 0.294,
      "detalle": "Crystal Palace 9/10 · Arsenal 8/10",
      "valor_mercado": 0.029,
-     "prob_xg": 0.663,
-     "xg_esperado": 3.41,
+     "prob_xg": 0.644,
+     "xg_esperado": 3.29,
      "posiciones": [
-      20,
+      18,
       1,
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.574
+     "prob_aprendida": 0.573
     }
    ],
    "mejores_por_partido": [
@@ -434,15 +293,15 @@
      "ventaja": 0.283,
      "detalle": "Crystal Palace 10/10 · Arsenal (en contra) 8/10",
      "valor_mercado": 0.045,
-     "prob_xg": 0.778,
-     "xg_esperado": 3.41,
+     "prob_xg": 0.765,
+     "xg_esperado": 3.29,
      "posiciones": [
-      20,
+      18,
       1,
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.635
+     "prob_aprendida": 0.633
     }
    ],
    "combis": {
