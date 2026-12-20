@@ -87,6 +87,17 @@
  },
  "top": [
   {
+   "local": "Vizela",
+   "visitante": "Penafiel",
+   "inicio": "2026-12-20T12:00",
+   "texto": "Vizela o empate",
+   "cuota": 1.44,
+   "justa": 1.4,
+   "ev": 0.027,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Tenerife",
    "visitante": "Oviedo",
    "inicio": "2026-12-20T16:15",
@@ -95,18 +106,7 @@
    "justa": 1.55,
    "ev": 0.011,
    "fuente": "las otras casas",
-   "edad_h": 3.8
-  },
-  {
-   "local": "Union Brescia",
-   "visitante": "Lumezzane",
-   "inicio": "2026-12-20T14:30",
-   "texto": "Lumezzane marca",
-   "cuota": 1.73,
-   "justa": 1.75,
-   "ev": -0.009,
-   "fuente": "las otras casas",
-   "edad_h": 3.8
+   "edad_h": 4.3
   },
   {
    "local": "Desenzano Calvina",
@@ -117,7 +117,7 @@
    "justa": 1.86,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Santa Clara",
@@ -128,7 +128,7 @@
    "justa": 1.95,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 3.8
+   "edad_h": 4.3
   },
   {
    "local": "Treviso",
@@ -139,11 +139,11 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 3.8
+   "edad_h": 4.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-20T02:04",
+  "hora": "2026-12-20T02:32",
   "revisadas": 0,
   "mejor": null
  },
