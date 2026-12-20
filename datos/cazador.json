@@ -95,33 +95,11 @@
    "justa": 1.82,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Deportivo La Coruna",
-   "visitante": "Real Madrid",
-   "inicio": "2026-12-20T21:00",
-   "texto": "Ambos marcan en Deportivo La Coruna–Real Madrid",
-   "cuota": 1.91,
-   "justa": 1.93,
-   "ev": -0.012,
-   "fuente": "las otras casas",
-   "edad_h": 3.6
-  },
-  {
-   "local": "Atalanta",
-   "visitante": "Napoli",
-   "inicio": "2026-12-20T20:45",
-   "texto": "Atalanta marca 2 o más",
-   "cuota": 1.83,
-   "justa": 1.86,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 3.6
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-20T16:09",
+  "hora": "2026-12-20T16:31",
   "revisadas": 0,
   "mejor": null
  },
