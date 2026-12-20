@@ -5939,14 +5939,14 @@
   },
   "2026-12-20": {
     "dia": "2026-12-20",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5978,13 +5978,19 @@
         "titulo": "🕘 TODO A LAS 15:00 🕘",
         "estado": "pendiente",
         "cuota": 7.08
+      },
+      {
+        "id": "2026-12-20-loca-th-0400-tapados",
+        "titulo": "🐶 LA DE LOS TAPADOS 🐶",
+        "estado": "pendiente",
+        "cuota": 11.07
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 32
+      "total": 35
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n⏳ 🕘 TODO A LAS 15:00 🕘 · 7,08 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n⏳ 🕘 TODO A LAS 15:00 🕘 · 7,08 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,07 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
