@@ -40777,10 +40777,10 @@
     ],
     "cuotas": [
       1.73,
-      1.91,
+      2.0,
       1.73,
       1.73,
-      1.67,
+      1.62,
       1.73
     ],
     "solo_en": [
@@ -40792,7 +40792,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-20T11:11"
   },
   {
     "id": "2026-12-20-loca-th-1300-escudos",
