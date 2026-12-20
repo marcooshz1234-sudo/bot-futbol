@@ -40728,7 +40728,7 @@
       "1570497|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.4,
+      1.44,
       1.5,
       1.44,
       1.53,
@@ -40747,7 +40747,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-20T10:53"
+    "cuotas_revisadas": "2026-12-20T11:27"
   },
   {
     "id": "2026-12-20-pick-seguro-3",
