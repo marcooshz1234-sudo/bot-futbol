@@ -19294,7 +19294,8 @@
   "movimiento": null,
   "ventaja": 0.135,
   "prob_aprendida": 0.601,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-2"
  },
  "1552261|To Win Either Half|Home": {
   "partido_id": 1552261,
@@ -19407,7 +19408,8 @@
   "movimiento": -0.018,
   "ventaja": 0.151,
   "prob_aprendida": 0.602,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-2"
  },
  "1638336|Total - Home|Over 0.5": {
   "partido_id": 1638336,
@@ -19747,7 +19749,8 @@
   "movimiento": 0.078,
   "ventaja": 0.244,
   "prob_aprendida": 0.562,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-0"
  },
  "1573635|Match Winner|Home": {
   "partido_id": 1573635,

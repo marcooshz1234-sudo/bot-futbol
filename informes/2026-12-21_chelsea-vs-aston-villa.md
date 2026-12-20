@@ -1,10 +1,10 @@
 # Chelsea – Aston Villa
 **Premier League** · Regular Season - 16 · 21/12/2026 21:00 (hora España) · Stamford Bridge
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 18:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 12:32_
+_Actualizadas: 20/12 22:32_
 
 - **1X2:** 1 **2.00**  ·  X **3.80**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.25**  ·  X2 **1.80**

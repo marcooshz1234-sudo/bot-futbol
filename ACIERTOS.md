@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 865 · aciertos: 534 (62%) · beneficio a 1 € por pick: -78.72 €
+Picks ya jugados: 868 · aciertos: 535 (62%) · beneficio a 1 € por pick: -80.05 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | jugador | 166 | 258 | 64% | -29.12 € |
-| goles | 174 | 274 | 64% | -23.57 € |
+| goles | 175 | 276 | 63% | -23.90 € |
 | corners | 46 | 75 | 61% | +0.92 € |
 | tarjetas | 33 | 56 | 59% | -3.60 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
-| resultado | 101 | 173 | 58% | -16.27 € |
+| resultado | 101 | 174 | 58% | -17.27 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
 | tiros a puerta | 1 | 3 | 33% | -1.70 € |
 
@@ -44,10 +44,10 @@ Picks ya jugados: 865 · aciertos: 534 (62%) · beneficio a 1 € por pick: -78.
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Total - Home · Over 0.5 | 17 | 29 | 59% |
-| Match Winner · Home | 21 | 37 | 57% |
 | Total - Away · Over 0.5 | 31 | 55 | 56% |
+| Match Winner · Home | 21 | 38 | 55% |
 | Match Winner · Away | 13 | 25 | 52% |
-| Both Teams Score · Yes | 16 | 32 | 50% |
+| Both Teams Score · Yes | 17 | 34 | 50% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | Corners Over Under · Over 9.5 | 4 | 8 | 50% |
@@ -66,7 +66,7 @@ Picks ya jugados: 865 · aciertos: 534 (62%) · beneficio a 1 € por pick: -78.
 
 ## Últimos días
 
-### 2026-12-20 · 4/7
+### 2026-12-20 · 5/10
 - ✅ Ambos marcan en Fiorentina–Bologna · 1.70 (1-3)
 - ❌ Cambuur gana alguna de las dos partes · 1.80 (1-2)
 - ❌ Cambuur o empate · 1.53 (1-2)
@@ -74,6 +74,9 @@ Picks ya jugados: 865 · aciertos: 534 (62%) · beneficio a 1 € por pick: -78.
 - ✅ Tenerife hace más de 4,5 córners · 1.67 (0-0)
 - ✅ Mikel Goti: 1+ tiros · 1.30 (0-0)
 - ❌ Tenerife gana alguna de las dos partes · 1.80 (0-0)
+- ✅ Ambos marcan en Arsenal–Manchester United · 1.67 (3-2)
+- ❌ Gana el Genoa · 2.15 (0-2)
+- ❌ Ambos marcan en FC Andorra–Cadiz · 1.80 (1-0)
 
 ### 2026-12-19 · 5/11
 - ✅ Edo Kayembe: 1+ tiros · 1.25 (3-2)

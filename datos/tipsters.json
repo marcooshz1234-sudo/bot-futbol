@@ -12217,7 +12217,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.36,
    "prob_cuota": 0.513
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   2
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",

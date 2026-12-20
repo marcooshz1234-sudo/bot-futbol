@@ -1,10 +1,10 @@
 # Rio Ave – Benfica
 **Primeira Liga** · Regular Season - 15 · 21/12/2026 19:45 (hora España) · Estádio dos Arcos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 18:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 12:32_
+_Actualizadas: 20/12 22:32_
 
 - **1X2:** 1 **19.00**  ·  X **8.50**  ·  2 **1.12**
 - **Doble oportunidad:** 1X **6.00**  ·  12 **1.08**  ·  X2 **1.02**

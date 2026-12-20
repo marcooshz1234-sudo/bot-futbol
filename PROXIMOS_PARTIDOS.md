@@ -1,26 +1,10 @@
 # Próximos partidos
 
-_Actualizado el 20/12/2026 18:17 (hora España). Partidos guardados en la base de datos: 3513._
+_Actualizado el 20/12/2026 22:33 (hora España). Partidos guardados en la base de datos: 3530._
 
-
-## Domingo 20/12
-- 18:30 · LaLiga · [Alaves – Elche](informes/2026-12-20_alaves-vs-elche.md) · 1X2: 1.80 / 3.60 / 4.50
-- 18:30 · LaLiga · [Getafe – Levante](informes/2026-12-20_getafe-vs-levante.md) · 1X2: 2.55 / 3.25 / 2.90
-- 18:30 · Segunda División · [Sporting Gijon – Leganes](informes/2026-12-20_sporting-gijon-vs-leganes.md) · 1X2: 1.95 / 3.30 / 3.90
-- 18:30 · Segunda División · [FC Andorra – Cadiz](informes/2026-12-20_fc-andorra-vs-cadiz.md) · 1X2: 1.62 / 3.90 / 5.25
-- 19:00 · Primeira Liga · [Estrela – Maritimo](informes/2026-12-20_estrela-vs-maritimo.md) · 1X2: 2.10 / 3.40 / 3.60
-- 19:00 · Segunda Liga · [Torreense – Feirense](informes/2026-12-20_torreense-vs-feirense.md) · 1X2: 1.67 / 3.50 / 5.00
-- 19:00 · Liga I · [Dinamo Bucuresti – Rapid](informes/2026-12-20_dinamo-bucuresti-vs-rapid.md) · 1X2: 1.91 / 3.50 / 3.30
-- 19:30 · Bundesliga · [FC Schalke 04 – Borussia Mönchengladbach](informes/2026-12-20_fc-schalke-04-vs-borussia-monchengladbach.md) · 1X2: 2.25 / 3.70 / 3.00
-- 20:00 · Eredivisie · [PSV Eindhoven – PEC Zwolle](informes/2026-12-20_psv-eindhoven-vs-pec-zwolle.md) · 1X2: 1.12 / 9.00 / 19.00
-- 20:45 · Serie A · [Atalanta – Napoli](informes/2026-12-20_atalanta-vs-napoli.md) · 1X2: 2.45 / 3.80 / 2.62
-- 21:00 · LaLiga · [Deportivo La Coruna – Real Madrid](informes/2026-12-20_deportivo-la-coruna-vs-real-madrid.md) · 1X2: 11.00 / 7.50 / 1.18
-- 21:00 · Segunda División · [Castellón – Granada CF](informes/2026-12-20_castellon-vs-granada-cf.md) · 1X2: 1.42 / 4.50 / 7.50
-- 21:00 · Coupe de France · [Lens – Reipertswiller](informes/2026-12-20_lens-vs-reipertswiller.md)
-- 21:30 · Primeira Liga · [Santa Clara – Vitória SC](informes/2026-12-20_santa-clara-vs-vitoria-sc.md) · 1X2: 2.45 / 3.30 / 2.80
 
 ## Lunes 21/12
-- 19:00 · Liga I · [Universitatea Craiova – Oţelul](informes/2026-12-21_universitatea-craiova-vs-otelul.md) · 1X2: 1.33 / 4.20 / 8.00
+- 19:00 · Liga I · [Universitatea Craiova – Oţelul](informes/2026-12-21_universitatea-craiova-vs-otelul.md) · 1X2: 1.25 / 4.75 / 9.50
 - 19:45 · Primeira Liga · [Rio Ave – Benfica](informes/2026-12-21_rio-ave-vs-benfica.md) · 1X2: 19.00 / 8.50 / 1.12
 - 20:30 · Segunda División · [Celta de Vigo II – Eldense](informes/2026-12-21_celta-de-vigo-ii-vs-eldense.md) · 1X2: 2.70 / 3.10 / 2.70
 - 21:00 · LaLiga · [Athletic Club – Real Betis](informes/2026-12-21_athletic-club-vs-real-betis.md) · 1X2: 1.90 / 3.80 / 3.75
@@ -30,7 +14,7 @@ _Actualizado el 20/12/2026 18:17 (hora España). Partidos guardados en la base d
 ## Martes 22/12
 - 19:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-22_fc-porto-b-vs-sporting-cp-b.md) · 1X2: 3.70 / 3.50 / 1.80
 - 19:00 · Segunda Liga · [União de Leiria – Felgueiras 1932](informes/2026-12-22_uniao-de-leiria-vs-felgueiras-1932.md) · 1X2: 2.00 / 3.20 / 3.30
-- 19:45 · Primeira Liga · [SC Braga – Academico Viseu](informes/2026-12-22_sc-braga-vs-academico-viseu.md) · 1X2: 1.42 / 4.33 / 7.00
+- 19:45 · Primeira Liga · [SC Braga – Academico Viseu](informes/2026-12-22_sc-braga-vs-academico-viseu.md) · 1X2: 1.42 / 4.50 / 7.50
 - 21:45 · Primeira Liga · [Sporting CP – Estoril](informes/2026-12-22_sporting-cp-vs-estoril.md) · 1X2: 1.20 / 7.00 / 12.00
 
 ## Miércoles 23/12
@@ -41,10 +25,10 @@ _Actualizado el 20/12/2026 18:17 (hora España). Partidos guardados en la base d
 - 13:30 · Premier League · [Aston Villa – Leeds](informes/2026-12-26_aston-villa-vs-leeds.md) · 1X2: 2.25 / 3.40 / 3.00
 - 13:30 · Championship · [Sheffield Utd – Middlesbrough](informes/2026-12-26_sheffield-utd-vs-middlesbrough.md) · 1X2: 3.20 / 3.40 / 2.10
 - 13:30 · Championship · [Bolton – Burnley](informes/2026-12-26_bolton-vs-burnley.md)
-- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.25 / 3.40 / 2.10
+- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.40 / 3.50 / 2.00
 - 16:00 · Premier League · [Everton – Sunderland](informes/2026-12-26_everton-vs-sunderland.md) · 1X2: 1.80 / 3.50 / 4.50
-- 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 2.10 / 3.40 / 3.10
-- 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.10 / 3.80 / 1.73
+- 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 2.05 / 3.50 / 3.30
+- 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.00 / 3.80 / 1.73
 - 16:00 · Championship · [Wolves – Swansea](informes/2026-12-26_wolves-vs-swansea.md) · 1X2: 1.53 / 4.00 / 5.75
 - 16:00 · Championship · [Cardiff – Millwall](informes/2026-12-26_cardiff-vs-millwall.md) · 1X2: 1.90 / 3.80 / 3.50
 - 16:00 · Championship · [West Ham – Norwich](informes/2026-12-26_west-ham-vs-norwich.md) · 1X2: 1.73 / 3.75 / 4.20
@@ -65,5 +49,10 @@ _Actualizado el 20/12/2026 18:17 (hora España). Partidos guardados en la base d
 - 16:30 · Primeira Liga · [Santa Clara – Estrela](informes/2026-12-27_santa-clara-vs-estrela.md)
 - 17:30 · Premier League · [Manchester United – Nottingham Forest](informes/2026-12-27_manchester-united-vs-nottingham-forest.md) · 1X2: 2.05 / 3.60 / 3.20
 - 19:00 · Segunda Liga · [Felgueiras 1932 – Academica](informes/2026-12-27_felgueiras-1932-vs-academica.md)
-- 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 7.00 / 4.20 / 1.42
+- 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 6.25 / 4.33 / 1.45
 - 21:30 · Segunda Liga · [Farense – Portimonense](informes/2026-12-27_farense-vs-portimonense.md)
+
+## Lunes 28/12
+- 19:00 · Primeira Liga · [Maritimo – SC Braga](informes/2026-12-28_maritimo-vs-sc-braga.md)
+- 19:45 · Primeira Liga · [GIL Vicente – Arouca](informes/2026-12-28_gil-vicente-vs-arouca.md)
+- 21:45 · Primeira Liga · [FC Porto – Nacional](informes/2026-12-28_fc-porto-vs-nacional.md)

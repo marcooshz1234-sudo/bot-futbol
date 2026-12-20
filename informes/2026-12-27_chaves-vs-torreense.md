@@ -1,7 +1,7 @@
 # Chaves – Torreense
 **Segunda Liga** · Regular Season - 16 · 27/12/2026 12:00 (hora España) · Estadio Municipal de Chaves
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 18:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Chaves (total) | Chaves en casa | Torreense (total) | Torreense fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 20 | 10 |
-| Forma (últimos 5) | VDVEE | DEDVV | EDEED | EDEED |
-| Balance | 6V 4E 8D | 3V 2E 3D | 4V 7E 9D | 2V 4E 4D |
-| Goles a favor / partido | 1,28 | 1,38 | 1,20 | 1,10 |
-| Goles en contra / partido | 1,67 | 1,62 | 1,65 | 1,40 |
-| Goles a favor 1ª parte | 0,61 | 0,50 | 0,55 | 0,50 |
-| Goles a favor 2ª parte | 0,67 | 0,88 | 0,65 | 0,60 |
-| Goles en contra 1ª parte | 0,56 | 0,62 | 0,55 | 0,30 |
+| Partidos analizados | 18 | 8 | 21 | 10 |
+| Forma (últimos 5) | VDVEE | DEDVV | EEDEE | EDEED |
+| Balance | 6V 4E 8D | 3V 2E 3D | 4V 8E 9D | 2V 4E 4D |
+| Goles a favor / partido | 1,28 | 1,38 | 1,19 | 1,10 |
+| Goles en contra / partido | 1,67 | 1,62 | 1,62 | 1,40 |
+| Goles a favor 1ª parte | 0,61 | 0,50 | 0,52 | 0,50 |
+| Goles a favor 2ª parte | 0,67 | 0,88 | 0,67 | 0,60 |
+| Goles en contra 1ª parte | 0,56 | 0,62 | 0,52 | 0,30 |
 | Goles en contra 2ª parte | 1,11 | 1,00 | 1,10 | 1,10 |
-| Más de 1,5 goles | 78% | 75% | 75% | 70% |
-| Más de 2,5 goles | 56% | 62% | 65% | 50% |
-| Más de 3,5 goles | 39% | 38% | 40% | 30% |
-| Ambos marcan | 61% | 75% | 65% | 60% |
-| Portería a cero | 17% | 12% | 25% | 30% |
-| Se queda sin marcar | 28% | 12% | 25% | 30% |
+| Más de 1,5 goles | 78% | 75% | 76% | 70% |
+| Más de 2,5 goles | 56% | 62% | 62% | 50% |
+| Más de 3,5 goles | 39% | 38% | 38% | 30% |
+| Ambos marcan | 61% | 75% | 67% | 60% |
+| Portería a cero | 17% | 12% | 24% | 30% |
+| Se queda sin marcar | 28% | 12% | 24% | 30% |
 | xG a favor | – | – | 0,84 | 0,83 |
 | xG en contra | – | – | 1,99 | 2,48 |
-| Tiros / partido | 9,2 | 10,3 | 9,9 | 9,9 |
-| Tiros a puerta / partido | 4,0 | 4,7 | 3,4 | 3,3 |
-| Tiros recibidos | 13,8 | 9,3 | 17,8 | 19,4 |
-| Tiros a puerta recibidos | 5,0 | 3,0 | 5,5 | 4,9 |
-| Posesión media % | 44 | 51 | 44 | 43 |
-| Córners a favor | 2,4 | 3,0 | 2,9 | 2,6 |
-| Córners en contra | 3,3 | 1,7 | 5,1 | 5,3 |
+| Tiros / partido | 9,2 | 10,3 | 10,5 | 9,9 |
+| Tiros a puerta / partido | 4,0 | 4,7 | 3,5 | 3,3 |
+| Tiros recibidos | 13,8 | 9,3 | 17,0 | 19,4 |
+| Tiros a puerta recibidos | 5,0 | 3,0 | 5,2 | 4,9 |
+| Posesión media % | 44 | 51 | 46 | 43 |
+| Córners a favor | 2,4 | 3,0 | 3,1 | 2,6 |
+| Córners en contra | 3,3 | 1,7 | 4,9 | 5,3 |
 | Córners a favor 1ª parte | 1,2 | 1,2 | 1,2 | 1,3 |
 | Córners a favor 2ª parte | 1,2 | 1,8 | 1,8 | 1,2 |
-| Córners totales del partido | 5,7 | 4,7 | 8,1 | 7,9 |
-| Córners totales 1ª parte | 2,7 | 1,8 | 3,6 | 3,8 |
-| Córners totales 2ª parte | 3,0 | 2,8 | 4,5 | 4,1 |
-| Más de 8,5 córners | 43% | 33% | 56% | 56% |
-| Más de 9,5 córners | 36% | 33% | 56% | 56% |
-| Más de 10,5 córners | 7% | 0% | 39% | 44% |
+| Córners totales del partido | 5,7 | 4,7 | 7,9 | 7,9 |
+| Córners totales 1ª parte | 2,7 | 1,8 | 3,5 | 3,8 |
+| Córners totales 2ª parte | 3,0 | 2,8 | 4,4 | 4,1 |
+| Más de 8,5 córners | 43% | 33% | 53% | 56% |
+| Más de 9,5 córners | 36% | 33% | 53% | 56% |
+| Más de 10,5 córners | 7% | 0% | 37% | 44% |
 | Faltas cometidas | 15,0 | – | 13,0 | 12,2 |
 | Faltas recibidas | 11,0 | – | 14,5 | 14,8 |
-| Amarillas propias | 2,4 | 2,2 | 2,3 | 2,1 |
-| Amarillas del rival | 1,9 | 2,0 | 2,7 | 2,8 |
-| Rojas / partido | 0,07 | 0,00 | 0,33 | 0,56 |
+| Amarillas propias | 2,4 | 2,2 | 2,4 | 2,1 |
+| Amarillas del rival | 1,9 | 2,0 | 2,8 | 2,8 |
+| Rojas / partido | 0,07 | 0,00 | 0,32 | 0,56 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Chaves | Recibe Chaves | Tarjetas Chaves | Goles Torreense | Recibe Torreense | Tarjetas Torreense |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 4 | 2 | 3 | 2 | 0 |
 | 16-30' | 1 | 2 | 6 | 5 | 5 | 7 |
-| 31-45' | 6 | 4 | 14 | 3 | 4 | 12 |
-| 46-60' | 0 | 6 | 4 | 4 | 7 | 10 |
+| 31-45' | 6 | 4 | 14 | 3 | 4 | 13 |
+| 46-60' | 0 | 6 | 4 | 4 | 7 | 11 |
 | 61-75' | 3 | 4 | 9 | 2 | 6 | 13 |
-| 76-90' | 9 | 10 | 16 | 7 | 9 | 16 |
+| 76-90' | 9 | 10 | 16 | 8 | 10 | 17 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -102,12 +102,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Torreense
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | Segunda Liga | Torreense 1-1 Feirense | casa | 5-1 | 19 (5) - 5 (2) | 3-5 |
 | 2026-12-14 | Segunda Liga | Felgueiras 1932 1-1 Torreense | fuera | 1-0 | 6 (2) - 12 (5) | 2-1 |
 | 2026-12-10 | Europa League | Real Sociedad 3-2 Torreense | fuera | 2-11 | 9 (4) - 27 (7) | 3-2 |
 | 2026-12-06 | Segunda Liga | Torreense 2-2 Sporting CP B | casa | 6-7 | 19 (6) - 11 (3) | 5-2 |
 | 2026-11-30 | Segunda Liga | Academica 0-0 Torreense | fuera | 8-7 | 16 (7) - 22 (5) | 1-7 |
 | 2026-11-26 | Europa League | Torreense 1-2 Celtic | casa | 3-7 | 11 (3) - 14 (6) | 3-1 |
-| 2026-11-22 | Taça de Portugal | Torreense 1-3 Benfica | casa | 1-6 | 11 (3) - 24 (8) | 6-2 |
 
 ## Jugadores de Torreense
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

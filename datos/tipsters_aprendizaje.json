@@ -47,12 +47,12 @@
   },
   "MERIDIANPICKS 🌐": {
    "n": 29,
-   "verdes": 15,
+   "verdes": 16,
    "rojos": 13,
    "nulos": 0,
-   "unidades": 2.62,
-   "resueltos_con_cuota": 24,
-   "prob_cuota": 11.348
+   "unidades": 3.57,
+   "resueltos_con_cuota": 25,
+   "prob_cuota": 11.861
   },
   "TipsAnalistas": {
    "n": 25,
@@ -277,12 +277,12 @@
  "mercado": {
   "Match Winner Home": {
    "n": 76,
-   "verdes": 48,
+   "verdes": 49,
    "rojos": 21,
    "nulos": 0,
-   "unidades": 12.56,
-   "resueltos_con_cuota": 60,
-   "prob_cuota": 35.713
+   "unidades": 13.51,
+   "resueltos_con_cuota": 61,
+   "prob_cuota": 36.226
   },
   "Goals Over/Under Over 2.5": {
    "n": 38,
@@ -2501,21 +2501,23 @@
   },
   "Arsenal": {
    "n": 1,
-   "verdes": 0,
+   "verdes": 1,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 0.0
+   "unidades": 0.95,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.513
   }
  },
  "razon": {
   "sin razón": {
    "n": 277,
-   "verdes": 121,
+   "verdes": 122,
    "rojos": 59,
    "nulos": 0,
-   "unidades": 34.27,
-   "resueltos_con_cuota": 147,
-   "prob_cuota": 85.075
+   "unidades": 35.22,
+   "resueltos_con_cuota": 148,
+   "prob_cuota": 85.588
   },
   "goles": {
    "n": 113,
@@ -2611,12 +2613,12 @@
   },
   "1,80-2,20": {
    "n": 71,
-   "verdes": 38,
+   "verdes": 39,
    "rojos": 14,
    "nulos": 0,
-   "unidades": 20.29,
-   "resueltos_con_cuota": 52,
-   "prob_cuota": 27.218
+   "unidades": 21.24,
+   "resueltos_con_cuota": 53,
+   "prob_cuota": 27.731
   },
   "?": {
    "n": 46,
@@ -2683,12 +2685,12 @@
   },
   "Premier League": {
    "n": 30,
-   "verdes": 6,
+   "verdes": 7,
    "rojos": 1,
    "nulos": 0,
-   "unidades": 2.22,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 4.557
+   "unidades": 3.17,
+   "resueltos_con_cuota": 8,
+   "prob_cuota": 5.07
   },
   "Bundesliga": {
    "n": 27,
@@ -2836,12 +2838,12 @@
   },
   "local": {
    "n": 123,
-   "verdes": 76,
+   "verdes": 77,
    "rojos": 36,
    "nulos": 0,
-   "unidades": 25.27,
-   "resueltos_con_cuota": 95,
-   "prob_cuota": 57.888
+   "unidades": 26.22,
+   "resueltos_con_cuota": 96,
+   "prob_cuota": 58.401
   },
   "visitante": {
    "n": 71,
@@ -2856,12 +2858,12 @@
  "por_que": {
   "—": {
    "n": 382,
-   "verdes": 124,
+   "verdes": 125,
    "rojos": 72,
    "nulos": 0,
-   "unidades": 27.15,
-   "resueltos_con_cuota": 171,
-   "prob_cuota": 100.732
+   "unidades": 28.1,
+   "resueltos_con_cuota": 172,
+   "prob_cuota": 101.245
   },
   "goles": {
    "n": 43,
@@ -2930,12 +2932,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 440,
-   "verdes": 157,
+   "verdes": 158,
    "rojos": 79,
    "nulos": 0,
-   "unidades": 29.11,
-   "resueltos_con_cuota": 201,
-   "prob_cuota": 123.327
+   "unidades": 30.06,
+   "resueltos_con_cuota": 202,
+   "prob_cuota": 123.84
   },
   "sin valor": {
    "n": 13,

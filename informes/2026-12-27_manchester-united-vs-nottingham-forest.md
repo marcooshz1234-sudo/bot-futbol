@@ -1,7 +1,7 @@
 # Manchester United – Nottingham Forest
 **Premier League** · Regular Season - 17 · 27/12/2026 17:30 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 18:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 18:17_
@@ -51,53 +51,53 @@ _Actualizadas: 20/12 18:17_
 ## Estadísticas de equipo
 | | Manchester United (total) | Manchester United en casa | Nottingham Forest (total) | Nottingham Forest fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 11 | 17 | 8 |
-| Forma (últimos 5) | DEVDD | EVDEV | VEEEV | EEDDE |
-| Balance | 4V 7E 11D | 4V 3E 4D | 4V 6E 7D | 1V 4E 3D |
-| Goles a favor / partido | 1,45 | 2,09 | 1,00 | 1,12 |
-| Goles en contra / partido | 2,09 | 2,00 | 1,35 | 1,75 |
-| Goles a favor 1ª parte | 0,59 | 1,09 | 0,53 | 0,62 |
-| Goles a favor 2ª parte | 0,86 | 1,00 | 0,47 | 0,50 |
-| Goles en contra 1ª parte | 0,86 | 0,91 | 0,47 | 1,00 |
-| Goles en contra 2ª parte | 1,23 | 1,09 | 0,88 | 0,75 |
-| Más de 1,5 goles | 95% | 91% | 71% | 100% |
-| Más de 2,5 goles | 64% | 73% | 41% | 50% |
-| Más de 3,5 goles | 50% | 64% | 29% | 38% |
-| Ambos marcan | 64% | 64% | 53% | 75% |
-| Portería a cero | 5% | 9% | 12% | 0% |
-| Se queda sin marcar | 32% | 27% | 47% | 25% |
-| xG a favor | 1,80 | 2,35 | 1,63 | 2,02 |
-| xG en contra | 1,94 | 1,84 | 1,46 | 1,64 |
+| Partidos analizados | 23 | 11 | 17 | 8 |
+| Forma (últimos 5) | DDEVD | EVDEV | VEEEV | EEDDE |
+| Balance | 4V 7E 12D | 4V 3E 4D | 4V 6E 7D | 1V 4E 3D |
+| Goles a favor / partido | 1,48 | 2,09 | 1,00 | 1,12 |
+| Goles en contra / partido | 2,13 | 2,00 | 1,35 | 1,75 |
+| Goles a favor 1ª parte | 0,61 | 1,09 | 0,53 | 0,62 |
+| Goles a favor 2ª parte | 0,87 | 1,00 | 0,47 | 0,50 |
+| Goles en contra 1ª parte | 0,91 | 0,91 | 0,47 | 1,00 |
+| Goles en contra 2ª parte | 1,22 | 1,09 | 0,88 | 0,75 |
+| Más de 1,5 goles | 96% | 91% | 71% | 100% |
+| Más de 2,5 goles | 65% | 73% | 41% | 50% |
+| Más de 3,5 goles | 52% | 64% | 29% | 38% |
+| Ambos marcan | 65% | 64% | 53% | 75% |
+| Portería a cero | 4% | 9% | 12% | 0% |
+| Se queda sin marcar | 30% | 27% | 47% | 25% |
+| xG a favor | 1,84 | 2,35 | 1,63 | 2,02 |
+| xG en contra | 1,91 | 1,84 | 1,46 | 1,64 |
 | Tiros / partido | 17,0 | 19,0 | 15,1 | 16,6 |
 | Tiros a puerta / partido | 5,5 | 6,8 | 3,7 | 4,0 |
-| Tiros recibidos | 13,0 | 12,3 | 11,5 | 12,0 |
+| Tiros recibidos | 12,9 | 12,3 | 11,5 | 12,0 |
 | Tiros a puerta recibidos | 5,2 | 4,2 | 3,5 | 4,5 |
 | Posesión media % | 53 | 54 | 46 | 52 |
 | Córners a favor | 5,3 | 5,1 | 3,9 | 3,9 |
 | Córners en contra | 3,8 | 3,7 | 4,2 | 4,2 |
 | Córners a favor 1ª parte | 1,9 | 2,0 | 1,9 | 2,0 |
-| Córners a favor 2ª parte | 3,4 | 3,1 | 1,9 | 1,9 |
-| Córners totales del partido | 9,1 | 8,8 | 8,1 | 8,1 |
+| Córners a favor 2ª parte | 3,5 | 3,1 | 1,9 | 1,9 |
+| Córners totales del partido | 9,2 | 8,8 | 8,1 | 8,1 |
 | Córners totales 1ª parte | 3,7 | 4,1 | 4,2 | 4,8 |
 | Córners totales 2ª parte | 5,5 | 4,7 | 3,9 | 3,4 |
-| Más de 8,5 córners | 50% | 64% | 41% | 38% |
-| Más de 9,5 córners | 32% | 27% | 35% | 38% |
-| Más de 10,5 córners | 23% | 18% | 18% | 12% |
+| Más de 8,5 córners | 52% | 64% | 41% | 38% |
+| Más de 9,5 córners | 35% | 27% | 35% | 38% |
+| Más de 10,5 córners | 22% | 18% | 18% | 12% |
 | Faltas cometidas | 11,5 | 12,4 | 14,2 | 13,9 |
-| Faltas recibidas | 12,6 | 13,5 | 10,8 | 10,8 |
-| Amarillas propias | 1,9 | 1,9 | 2,4 | 2,5 |
+| Faltas recibidas | 12,5 | 13,5 | 10,8 | 10,8 |
+| Amarillas propias | 2,0 | 1,9 | 2,4 | 2,5 |
 | Amarillas del rival | 2,0 | 2,2 | 1,8 | 2,0 |
-| Rojas / partido | 0,23 | 0,09 | 0,00 | 0,00 |
+| Rojas / partido | 0,22 | 0,09 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Manchester United | Recibe Manchester United | Tarjetas Manchester United | Goles Nottingham Forest | Recibe Nottingham Forest | Tarjetas Nottingham Forest |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 7 | 1 | 4 | 1 | 0 |
+| 1-15' | 4 | 8 | 1 | 4 | 1 | 0 |
 | 16-30' | 3 | 5 | 4 | 2 | 2 | 2 |
-| 31-45' | 6 | 7 | 7 | 3 | 5 | 6 |
-| 46-60' | 5 | 9 | 8 | 4 | 6 | 8 |
-| 61-75' | 4 | 7 | 9 | 3 | 4 | 8 |
-| 76-90' | 10 | 11 | 20 | 1 | 5 | 16 |
+| 31-45' | 7 | 8 | 8 | 3 | 5 | 6 |
+| 46-60' | 6 | 10 | 8 | 4 | 6 | 8 |
+| 61-75' | 4 | 7 | 11 | 3 | 4 | 8 |
+| 76-90' | 10 | 11 | 21 | 1 | 5 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,35 +115,35 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Manchester United
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | Premier League | Arsenal 3-2 Manchester United | fuera | 6-4 | 16 (6) - 11 (6) | 4-2 |
 | 2026-12-13 | Premier League | Crystal Palace 2-1 Manchester United | fuera | 10-0 | 25 (8) - 9 (4) | 1-2 |
 | 2026-12-08 | Champions League | Manchester United 1-1 RB Leipzig | casa | 2-5 | 8 (5) - 28 (7) | 2-3 |
 | 2026-12-05 | Premier League | Manchester United 3-1 Coventry | casa | 4-5 | 24 (10) - 10 (6) | 1-2 |
 | 2026-12-02 | Premier League | Newcastle 2-1 Manchester United | fuera | 3-4 | 13 (3) - 12 (5) | 3-3 |
 | 2026-11-28 | Premier League | Manchester United 0-4 Brentford | casa | 5-5 | 25 (8) - 12 (4) | 3-1 |
-| 2026-11-25 | Champions League | Sporting CP 2-2 Manchester United | fuera | 2-3 | 7 (2) - 11 (4) | 3-2 |
 
 ## Jugadores de Manchester United
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S. Lammens | G | 21 | 1890 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 1 | 0 |
-| Bruno Fernandes | M | 21 | 1781 | 9 | 4 | 56 | 2,7 | 21 | 1,0 | 17 | 20 | 1,0 | 4 | 0 |
-| B. Mbeumo | M | 22 | 1712 | 5 | 2 | 39 | 1,8 | 20 | 0,9 | 17 | 21 | 1,0 | 3 | 0 |
-| Diogo Dalot | D | 21 | 1510 | 0 | 1 | 15 | 0,7 | 2 | 0,1 | 21 | 4 | 0,2 | 2 | 0 |
-| H. Maguire | D | 19 | 1472 | 0 | 0 | 23 | 1,2 | 7 | 0,4 | 14 | 15 | 0,8 | 6 | 0 |
-| Y. Tielemans | M | 20 | 1454 | 1 | 3 | 17 | 0,8 | 6 | 0,3 | 16 | 34 | 1,7 | 1 | 1 |
-| Matheus Cunha | M | 20 | 1196 | 6 | 2 | 31 | 1,6 | 18 | 0,9 | 21 | 29 | 1,4 | 0 | 1 |
-| K. Mainoo | M | 16 | 1131 | 0 | 1 | 7 | 0,4 | 2 | 0,1 | 10 | 12 | 0,8 | 1 | 0 |
+| S. Lammens | G | 22 | 1980 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 1 | 0 |
+| Bruno Fernandes | M | 22 | 1871 | 11 | 4 | 61 | 2,8 | 25 | 1,1 | 18 | 21 | 1,0 | 4 | 0 |
+| B. Mbeumo | M | 23 | 1790 | 5 | 2 | 39 | 1,7 | 20 | 0,9 | 18 | 22 | 1,0 | 3 | 0 |
+| Diogo Dalot | D | 22 | 1600 | 0 | 1 | 16 | 0,7 | 2 | 0,1 | 22 | 4 | 0,2 | 2 | 0 |
+| H. Maguire | D | 20 | 1562 | 0 | 0 | 23 | 1,1 | 7 | 0,3 | 14 | 17 | 0,8 | 6 | 0 |
+| Y. Tielemans | M | 21 | 1478 | 1 | 3 | 17 | 0,8 | 6 | 0,3 | 16 | 34 | 1,6 | 1 | 1 |
+| K. Mainoo | M | 17 | 1210 | 0 | 1 | 9 | 0,5 | 2 | 0,1 | 10 | 12 | 0,7 | 1 | 0 |
+| Matheus Cunha | F | 21 | 1207 | 6 | 2 | 31 | 1,5 | 18 | 0,9 | 21 | 30 | 1,4 | 0 | 1 |
 | Lisandro Martínez | D | 15 | 1078 | 1 | 0 | 8 | 0,5 | 4 | 0,3 | 15 | 4 | 0,3 | 2 | 1 |
 | L. Yoro | D | 16 | 1074 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 13 | 5 | 0,3 | 1 | 2 |
-| Andrey Santos | M | 16 | 834 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 12 | 20 | 1,2 | 4 | 0 |
-| L. Shaw | D | 10 | 748 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 7 | 1 | 0,1 | 3 | 0 |
+| Andrey Santos | M | 17 | 900 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 14 | 21 | 1,2 | 5 | 0 |
+| L. Shaw | D | 11 | 838 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 8 | 1 | 0,1 | 3 | 0 |
+| N. Mazraoui | D | 13 | 770 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 12 | 7 | 0,5 | 2 | 0 |
+| M. Mount | M | 17 | 743 | 2 | 0 | 19 | 1,1 | 7 | 0,4 | 12 | 16 | 0,9 | 1 | 0 |
 | A. Diallo | F | 12 | 700 | 0 | 2 | 19 | 1,6 | 7 | 0,6 | 4 | 11 | 0,9 | 0 | 0 |
-| M. Mount | M | 16 | 698 | 2 | 0 | 18 | 1,1 | 6 | 0,4 | 11 | 16 | 1,0 | 0 | 0 |
-| N. Mazraoui | D | 12 | 681 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 11 | 6 | 0,5 | 1 | 0 |
 | A. Heaven | D | 12 | 677 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 10 | 15 | 1,2 | 3 | 0 |
-| J. Zirkzee | F | 17 | 566 | 2 | 1 | 20 | 1,2 | 7 | 0,4 | 12 | 8 | 0,5 | 1 | 0 |
-| P. Dorgu | D | 14 | 562 | 1 | 3 | 11 | 0,8 | 4 | 0,3 | 17 | 15 | 1,1 | 3 | 0 |
-| M. Rashford | F | 9 | 547 | 0 | 1 | 14 | 1,6 | 6 | 0,7 | 5 | 9 | 1,0 | 1 | 0 |
+| M. Rashford | F | 10 | 637 | 0 | 2 | 15 | 1,5 | 7 | 0,7 | 7 | 10 | 1,0 | 2 | 0 |
+| P. Dorgu | D | 15 | 607 | 1 | 3 | 11 | 0,7 | 4 | 0,3 | 18 | 16 | 1,1 | 3 | 0 |
+| J. Zirkzee | F | 18 | 567 | 2 | 1 | 20 | 1,1 | 7 | 0,4 | 13 | 8 | 0,4 | 1 | 0 |
 | M. de Ligt | D | 6 | 428 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 3 | 0,5 | 1 | 0 |
 
 ## Últimos partidos de Nottingham Forest
