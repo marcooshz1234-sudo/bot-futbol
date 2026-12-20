@@ -12168,5 +12168,25 @@
    "cuota_bet365": 1.03,
    "prob_cuota": 0.971
   }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11744",
+  "dia": "2026-12-20",
+  "local": "Brighton",
+  "visitante": "Ipswich",
+  "partido_id": 1557520,
+  "texto": "Gana el Brighton",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.95,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.28,
+   "prob_cuota": 0.513
+  }
  }
 ]
