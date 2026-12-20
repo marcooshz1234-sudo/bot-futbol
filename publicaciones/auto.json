@@ -41372,9 +41372,9 @@
     ],
     "cuotas": [
       1.5,
-      3.1,
+      2.88,
       1.73,
-      4.0
+      4.33
     ],
     "solo_en": [
       "threads"
@@ -41385,7 +41385,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-20T17:12"
   },
   {
     "id": "2026-12-20-loca-th-1900-x500",
