@@ -30770,6 +30770,18 @@
     "motivo": "Inactive"
    },
    {
+    "equipo": 503,
+    "jugador": "D. Zapata",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 490,
+    "jugador": "K. Carlos",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
     "equipo": 490,
     "jugador": "M. Felici",
     "tipo": "Missing Fixture",
@@ -30817,6 +30829,12 @@
    {
     "equipo": 1579,
     "jugador": "P. Ciurria",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 1579,
+    "jugador": "M. Folorunsho",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
@@ -31026,6 +31044,12 @@
     "jugador": "A. Febas",
     "tipo": "Missing Fixture",
     "motivo": "Red Card"
+   },
+   {
+    "equipo": 538,
+    "jugador": "B. Iglesias",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
    },
    {
     "equipo": 538,
@@ -31554,15 +31578,9 @@
    },
    {
     "equipo": 544,
-    "jugador": "Z. Eddahchouri",
+    "jugador": "P. Aubameyang",
     "tipo": "Questionable",
-    "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 544,
-    "jugador": "Y. Hernandez",
-    "tipo": "Questionable",
-    "motivo": "Knock"
+    "motivo": "Injury"
    },
    {
     "equipo": 541,
@@ -31581,12 +31599,6 @@
     "jugador": "Rodrygo",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 544,
-    "jugador": "P. Aubameyang",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1570073": [],
@@ -31661,7 +31673,7 @@
   "1653669": [],
   "1575579": []
  },
- "ultima": "2026-12-20T02:49:06.614681+01:00",
+ "ultima": "2026-12-20T03:23:33.171839+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
