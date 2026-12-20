@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 08:54",
+ "actualizado": "2026-12-20 09:02",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -56,9 +56,9 @@
  "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:00",
+  "hora": "09:20",
   "dia": "2026-12-20",
-  "titulo": "Domingo | laliga - ganadores"
+  "titulo": "Reto de 1 a 261"
  },
  "ayer": {
   "aciertos": 5,
@@ -423,7 +423,7 @@
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 45,
+   "posts": 46,
    "likes_media": 0.3,
    "comentarios_media": 0.0
   },
@@ -453,11 +453,6 @@
    "comentarios_media": 0.0
   },
   "Escalera": {
-   "posts": 1,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros": {
    "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
