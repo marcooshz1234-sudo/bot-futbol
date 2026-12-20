@@ -1,14 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-10-loca-th-0920-x100|1636209|Total - Home|Over 1.5|Diego Moreira",
-  "clave|2026-12-10-loca-th-1140-x50|1636209|Away Player Shots|Trai Hume - 1|E. Le Fée",
-  "clave|2026-12-10-loca-th-1140-x50|1636209|Total - Away|Over 0.5|E. Le Fée",
-  "clave|2026-12-10-loca-th-1140-x50|1636284|Away Player Shots|Gustav Nyheim - 2|Vá",
-  "clave|2026-12-10-loca-th-1140-x50|1636331|To Win Either Half|Home|A. Barry",
-  "clave|2026-12-10-loca-th-1400-x100|1636209|Away Player Shots|Jules Ahoka - 1|E. Le Fée",
-  "clave|2026-12-10-loca-th-1400-x100|1636209|Total - Home|Over 1.5|A. Rabiot",
-  "clave|2026-12-10-loca-th-1400-x100|1636209|Total - Home|Over 1.5|C. Pulišić",
-  "clave|2026-12-10-loca-th-1400-x100|1636209|Total - Home|Over 1.5|Diego Moreira",
   "clave|2026-12-10-loca-th-1400-x100|1636297|To Win Either Half|Home|P. Højbjerg",
   "clave|2026-12-10-loca-th-1400-x100|1636331|To Win Either Half|Away|J. Alcócer",
   "clave|2026-12-10-loca-th-1540-x50|1636209|Away Player Shots|Trai Hume - 1|E. Le Fée",
@@ -452,10 +443,13 @@
   "clave|2026-12-20-ganadores-resto|1575260|Match Winner|Home|I. Matanović",
   "clave|2026-12-20-ganadores-resto|1575262|Match Winner|Away|A. Prass",
   "clave|2026-12-20-loca-th-0020-x100|1575260|Total - Home|Over 1.5|I. Matanović",
+  "clave|2026-12-20-loca-th-0100-picks|1550242|Away Player Shots|Hassane Kamara - 1|M. Vojvoda",
   "clave|2026-12-20-loca-th-0100-picks|1557517|Away Player Shots|Bruno Fernandes - 2|Y. Tielemans",
   "clave|2026-12-20-loca-th-0100-picks|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
   "clave|2026-12-20-loca-th-0100-picks|1570496|Total - Home|Over 0.5|Javi Galán",
   "clave|2026-12-20-loca-th-0100-picks|1575262|Away Player Shots|Fisnik Asllani - 3|A. Prass",
+  "clave|2026-12-20-loca-th-0200-x50|1550242|Away Player Shots|Hassane Kamara - 1|M. Vojvoda",
+  "clave|2026-12-20-loca-th-0200-x50|1550242|Total - Away|Over 0.5|M. Vojvoda",
   "clave|2026-12-20-loca-th-0300-hora|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
   "clave|2026-12-20-loca-th-0500-x500|1557517|Away Player Shots|Bruno Fernandes - 3|Y. Tielemans",
   "clave|2026-12-20-loca-th-0500-x500|1557526|To Win Either Half|Away|Q. Timber",
@@ -464,6 +458,8 @@
   "clave|2026-12-20-loca-th-0920-reto|1550240|To Win Either Half|Away|L. Ferguson",
   "clave|2026-12-20-loca-th-0920-reto|1557517|Away Player Shots|Bruno Fernandes - 3|Y. Tielemans",
   "clave|2026-12-20-loca-th-0920-reto|1575262|Away Player Shots|Fisnik Asllani - 4|A. Prass",
+  "clave|2026-12-20-loca-th-1100-escudos|1550242|Away Player Shots|Hassane Kamara - 1|M. Vojvoda",
+  "clave|2026-12-20-loca-th-1100-escudos|1550242|Total - Away|Over 0.5|M. Vojvoda",
   "clave|2026-12-20-loca-th-1200-escudos|1575260|Match Winner|Home|I. Matanović",
   "clave|2026-12-20-loca-th-1200-escudos|1575260|Total - Home|Over 1.5|I. Matanović",
   "clave|2026-12-20-loca-th-1220-picks|1557517|Away Player Shots|Bruno Fernandes - 2|Y. Tielemans",
@@ -471,9 +467,12 @@
   "clave|2026-12-20-loca-th-1220-picks|1575262|Away Player Shots|Adam Hlozek - 3|A. Prass",
   "clave|2026-12-20-loca-th-1300-escudos|1575262|Away Player Shots|Adam Hlozek - 3|A. Prass",
   "clave|2026-12-20-loca-th-1300-escudos|1575262|Away Player Shots|Fisnik Asllani - 3|A. Prass",
+  "clave|2026-12-20-loca-th-1400-escudos|1550242|Away Player Shots|Hassane Kamara - 1|M. Vojvoda",
+  "clave|2026-12-20-loca-th-1400-escudos|1550242|Total - Away|Over 0.5|M. Vojvoda",
   "clave|2026-12-20-loca-th-1440-hora|1557520|Total - Away|Over 0.5|E. Palacios",
   "clave|2026-12-20-loca-th-1440-hora|1557526|To Win Either Half|Away|Q. Timber",
   "clave|2026-12-20-loca-th-1500-x50|1557517|Total - Away|Over 0.5|Y. Tielemans",
+  "clave|2026-12-20-loca-th-1620-x500|1550242|Away Player Shots|Jurgen Ekkelenkamp - 2|M. Vojvoda",
   "clave|2026-12-20-loca-th-1620-x500|1575262|Anytime Goal Scorer|Adam Hlozek|A. Prass",
   "clave|2026-12-20-loca-th-1640-x1000|1557517|Away Player Shots|Bruno Fernandes - 3|Y. Tielemans",
   "clave|2026-12-20-loca-th-1640-x1000|1575262|Anytime Goal Scorer|Adam Hlozek|A. Prass",
@@ -481,6 +480,7 @@
   "clave|2026-12-20-loca-th-noche-2200-picks|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
   "clave|2026-12-20-loca-th-noche-2200-picks|1570496|Total - Home|Over 0.5|Javi Galán",
   "clave|2026-12-20-loca-th-noche-2200-picks|1575262|Away Player Shots|Fisnik Asllani - 3|A. Prass",
+  "clave|2026-12-20-loca-th-noche-2230-x50|1550242|Total - Away|Over 0.5|M. Vojvoda",
   "clave|2026-12-20-loca-th-noche-2230-x50|1557517|Total - Away|Over 0.5|Y. Tielemans",
   "clave|2026-12-20-pick-claude-united-marca|1557517|Total - Away|Over 0.5|Y. Tielemans",
   "clave|2026-12-20-pick-seguro-4|1557517|Away Player Shots|Bruno Fernandes - 2|Y. Tielemans",
@@ -6388,19 +6388,166 @@
    }
   },
   "1550242": {
-   "hora": "2026-12-20T17:23:10.321767+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T17:33:43.066046+01:00",
+   "xi": [
+    "J. Bijlow",
+    "K. Ehizibue",
+    "A. Marcandalli",
+    "J. Vásquez",
+    "M. Ellertsson",
+    "M. Frendrup",
+    "D. Sow",
+    "M. Mitaj",
+    "Junior Messias",
+    "M. Osmajić",
+    "H. Traorè",
+    "M. Okoye",
+    "M. Palma",
+    "C. Kabasele",
+    "O. Solet",
+    "J. Abankwah",
+    "S. Lovrić",
+    "J. Karlström",
+    "J. Ekkelenkamp",
+    "H. Kamara",
+    "N. Zaniolo",
+    "V. Bayo"
+   ],
+   "banquillo": [
+    "C. Drameh",
+    "T. Baldanzi",
+    "S. El Shaarawy",
+    "Alexsandro Amorim",
+    "S. Wiafe",
+    "E. Havel",
+    "E. Meichtry",
+    "L. Østigård",
+    "S. Otoa",
+    "D. Puczka",
+    "S. Sabelli",
+    "D. Sommariva",
+    "F. Stolz",
+    "L. Venturino",
+    "Vítinha",
+    "G. Chakvetadze",
+    "E. Ebosse",
+    "Unai Gómez",
+    "I. Gueye",
+    "L. JovanoviÄ",
+    "L. Miller",
+    "B. Mrozek",
+    "D. Padelli",
+    "J. Piotrowski",
+    "G. Vinciati",
+    "M. Vojvoda",
+    "Oier Zarraga",
+    "J. Arizala",
+    "D. Alaba",
+    "N. Bertola"
+   ],
+   "equipos": {
+    "495": [
+     {
+      "n": "J. Bijlow",
+      "pos": "G"
+     },
+     {
+      "n": "K. Ehizibue",
+      "pos": "D"
+     },
+     {
+      "n": "A. Marcandalli",
+      "pos": "D"
+     },
+     {
+      "n": "J. Vásquez",
+      "pos": "D"
+     },
+     {
+      "n": "M. Ellertsson",
+      "pos": "M"
+     },
+     {
+      "n": "M. Frendrup",
+      "pos": "M"
+     },
+     {
+      "n": "D. Sow",
+      "pos": "M"
+     },
+     {
+      "n": "M. Mitaj",
+      "pos": "M"
+     },
+     {
+      "n": "Junior Messias",
+      "pos": "M"
+     },
+     {
+      "n": "M. Osmajić",
+      "pos": "M"
+     },
+     {
+      "n": "H. Traorè",
+      "pos": "F"
+     }
+    ],
+    "494": [
+     {
+      "n": "M. Okoye",
+      "pos": "G"
+     },
+     {
+      "n": "M. Palma",
+      "pos": "D"
+     },
+     {
+      "n": "C. Kabasele",
+      "pos": "D"
+     },
+     {
+      "n": "O. Solet",
+      "pos": "D"
+     },
+     {
+      "n": "J. Abankwah",
+      "pos": "M"
+     },
+     {
+      "n": "S. Lovrić",
+      "pos": "M"
+     },
+     {
+      "n": "J. Karlström",
+      "pos": "M"
+     },
+     {
+      "n": "J. Ekkelenkamp",
+      "pos": "M"
+     },
+     {
+      "n": "H. Kamara",
+      "pos": "M"
+     },
+     {
+      "n": "N. Zaniolo",
+      "pos": "F"
+     },
+     {
+      "n": "V. Bayo",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570498": {
-   "hora": "2026-12-20T17:23:10.321767+01:00",
+   "hora": "2026-12-20T17:33:43.066046+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570493": {
-   "hora": "2026-12-20T17:23:10.321767+01:00",
+   "hora": "2026-12-20T17:33:43.066046+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
