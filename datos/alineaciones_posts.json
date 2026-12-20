@@ -1,9 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-10-ganadores-europa|1636271|Match Winner|Away|J. Mateta",
-  "clave|2026-12-10-ganadores-europa|1636322|Match Winner|Home|L. Sučić",
-  "clave|2026-12-10-ganadores-resto|1636209|Match Winner|Home|A. Rabiot",
-  "clave|2026-12-10-ganadores-resto|1636209|Match Winner|Home|C. Pulišić",
   "clave|2026-12-10-ganadores-resto|1636209|Match Winner|Home|Diego Moreira",
   "clave|2026-12-10-ganadores-resto|1636297|Match Winner|Home|P. Højbjerg",
   "clave|2026-12-10-ganadores-resto|1636313|Match Winner|Away|M. Baur",
@@ -465,6 +461,7 @@
   "clave|2026-12-19-loca-th-noche-2100-x100|1557518|Total - Away|Over 0.5|Y. Gboho",
   "clave|2026-12-19-loca-th-noche-2100-x100|1557519|Away Player Shots|Dan Burn - 1|A. Elanga",
   "clave|2026-12-19-pick-tip-1|1575265|Match Winner|Away|M. Bülter",
+  "clave|2026-12-20-combi-tres|1570496|Total - Home|Over 0.5|Javi Galán",
   "clave|2026-12-20-escalera|1550240|To Win Either Half|Away|F. Bernardeschi",
   "clave|2026-12-20-escalera|1550240|To Win Either Half|Away|L. Ferguson",
   "clave|2026-12-20-ganadores-premier|1557520|Match Winner|Home|Y. Ayari",
@@ -474,6 +471,7 @@
   "clave|2026-12-20-ganadores-resto|1575260|Match Winner|Home|I. Matanović",
   "clave|2026-12-20-loca-th-0020-x100|1575260|Total - Home|Over 1.5|I. Matanović",
   "clave|2026-12-20-loca-th-0100-picks|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
+  "clave|2026-12-20-loca-th-0100-picks|1570496|Total - Home|Over 0.5|Javi Galán",
   "clave|2026-12-20-loca-th-0300-hora|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
   "clave|2026-12-20-loca-th-0500-x500|1557526|To Win Either Half|Away|Q. Timber",
   "clave|2026-12-20-loca-th-0500-x500|1575260|Match Winner|Home|I. Matanović",
@@ -481,9 +479,11 @@
   "clave|2026-12-20-loca-th-0920-reto|1550240|To Win Either Half|Away|L. Ferguson",
   "clave|2026-12-20-loca-th-1200-escudos|1575260|Match Winner|Home|I. Matanović",
   "clave|2026-12-20-loca-th-1200-escudos|1575260|Total - Home|Over 1.5|I. Matanović",
+  "clave|2026-12-20-loca-th-1220-picks|1570496|Total - Home|Over 0.5|Javi Galán",
   "clave|2026-12-20-loca-th-1440-hora|1557520|Total - Away|Over 0.5|E. Palacios",
   "clave|2026-12-20-loca-th-1440-hora|1557526|To Win Either Half|Away|Q. Timber",
   "clave|2026-12-20-loca-th-noche-2200-picks|1557520|Away Player Shots|Julio Enciso - 2|E. Palacios",
+  "clave|2026-12-20-loca-th-noche-2200-picks|1570496|Total - Home|Over 0.5|Javi Galán",
   "clave|2026-12-20-pick-seguro|1550240|Total - Away|Over 0.5|F. Bernardeschi",
   "clave|2026-12-20-pick-seguro|1550240|Total - Away|Over 0.5|L. Ferguson",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
@@ -5961,10 +5961,149 @@
    }
   },
   "1570496": {
-   "hora": "2026-12-20T15:38:55.230260+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T15:49:55.852342+01:00",
+   "xi": [
+    "I. Radu",
+    "Javi Rodríguez",
+    "C. Starfelt",
+    "Yoel Lago",
+    "Javi Rueda",
+    "Hugo Burcio",
+    "I. Moriba",
+    "Sergio Carreira",
+    "Hugo Álvarez",
+    "Pablo Durán",
+    "Ángel Arcos",
+    "J. Oblak",
+    "Marcos Llorente",
+    "C. Romero",
+    "D. Hancko",
+    "Álex Grimaldo",
+    "G. Simeone",
+    "J. Cardoso",
+    "Koke",
+    "Pablo Barrios",
+    "Arnau Ortiz",
+    "Lee Kang-In"
+   ],
+   "banquillo": [
+    "A. Bayındır",
+    "Andrés Antañón",
+    "C. Driouech",
+    "J. El Abdellaoui",
+    "A. Faye",
+    "Javi Galán",
+    "Hugo González",
+    "Ferran Jutglà",
+    "A. Kibet",
+    "Miguel Román",
+    "W. Swedberg",
+    "Marcos Alonso",
+    "O. Vargas",
+    "Marc Pubill",
+    "J. Musso",
+    "Rodrigo Mendoza",
+    "Dani MartÃ­nez",
+    "Robin Le Normand",
+    "R. Hueso",
+    "Salvador Esquivel",
+    "J. David",
+    "J. Castillo"
+   ],
+   "equipos": {
+    "538": [
+     {
+      "n": "I. Radu",
+      "pos": "G"
+     },
+     {
+      "n": "Javi Rodríguez",
+      "pos": "D"
+     },
+     {
+      "n": "C. Starfelt",
+      "pos": "D"
+     },
+     {
+      "n": "Yoel Lago",
+      "pos": "D"
+     },
+     {
+      "n": "Javi Rueda",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Burcio",
+      "pos": "M"
+     },
+     {
+      "n": "I. Moriba",
+      "pos": "M"
+     },
+     {
+      "n": "Sergio Carreira",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Álvarez",
+      "pos": "F"
+     },
+     {
+      "n": "Pablo Durán",
+      "pos": "F"
+     },
+     {
+      "n": "Ángel Arcos",
+      "pos": "F"
+     }
+    ],
+    "530": [
+     {
+      "n": "J. Oblak",
+      "pos": "G"
+     },
+     {
+      "n": "Marcos Llorente",
+      "pos": "D"
+     },
+     {
+      "n": "C. Romero",
+      "pos": "D"
+     },
+     {
+      "n": "D. Hancko",
+      "pos": "D"
+     },
+     {
+      "n": "Álex Grimaldo",
+      "pos": "D"
+     },
+     {
+      "n": "G. Simeone",
+      "pos": "M"
+     },
+     {
+      "n": "J. Cardoso",
+      "pos": "M"
+     },
+     {
+      "n": "Koke",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Barrios",
+      "pos": "M"
+     },
+     {
+      "n": "Arnau Ortiz",
+      "pos": "F"
+     },
+     {
+      "n": "Lee Kang-In",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
