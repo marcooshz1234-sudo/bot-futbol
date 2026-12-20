@@ -12167,7 +12167,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.03,
    "prob_cuota": 0.971
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   2
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -12186,6 +12191,26 @@
   "analisis": {
    "liga": "Premier League",
    "cuota_bet365": 1.28,
+   "prob_cuota": 0.513
+  }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/334",
+  "dia": "2026-12-20",
+  "local": "Arsenal",
+  "visitante": "Manchester United",
+  "partido_id": 1557517,
+  "texto": "Gana el Arsenal",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.95,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.36,
    "prob_cuota": 0.513
   }
  }

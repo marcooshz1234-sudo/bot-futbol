@@ -46,7 +46,7 @@
    "prob_cuota": 3.852
   },
   "MERIDIANPICKS 🌐": {
-   "n": 28,
+   "n": 29,
    "verdes": 15,
    "rojos": 13,
    "nulos": 0,
@@ -56,7 +56,7 @@
   },
   "TipsAnalistas": {
    "n": 25,
-   "verdes": 13,
+   "verdes": 14,
    "rojos": 6,
    "nulos": 0,
    "unidades": 1.93,
@@ -276,7 +276,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 74,
+   "n": 75,
    "verdes": 47,
    "rojos": 21,
    "nulos": 0,
@@ -569,7 +569,7 @@
   },
   "Goals Over/Under Over 0.5": {
    "n": 2,
-   "verdes": 1,
+   "verdes": 2,
    "rojos": 0,
    "nulos": 0,
    "unidades": 1.75,
@@ -1701,7 +1701,7 @@
  "equipo": {
   "—": {
    "n": 288,
-   "verdes": 70,
+   "verdes": 71,
    "rojos": 33,
    "nulos": 0,
    "unidades": 12.37,
@@ -2496,12 +2496,19 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Arsenal": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 274,
-   "verdes": 119,
+   "n": 275,
+   "verdes": 120,
    "rojos": 59,
    "nulos": 0,
    "unidades": 33.32,
@@ -2601,7 +2608,7 @@
    "prob_cuota": 42.958
   },
   "1,80-2,20": {
-   "n": 70,
+   "n": 71,
    "verdes": 37,
    "rojos": 14,
    "nulos": 0,
@@ -2611,7 +2618,7 @@
   },
   "?": {
    "n": 46,
-   "verdes": 26,
+   "verdes": 27,
    "rojos": 10,
    "nulos": 0,
    "unidades": 0.0
@@ -2629,7 +2636,7 @@
   },
   "La Liga": {
    "n": 62,
-   "verdes": 20,
+   "verdes": 21,
    "rojos": 8,
    "nulos": 0,
    "unidades": 14.12,
@@ -2673,7 +2680,7 @@
    "prob_cuota": 6.483
   },
   "Premier League": {
-   "n": 29,
+   "n": 30,
    "verdes": 5,
    "rojos": 1,
    "nulos": 0,
@@ -2818,7 +2825,7 @@
  "lado": {
   "partido": {
    "n": 266,
-   "verdes": 54,
+   "verdes": 55,
    "rojos": 26,
    "nulos": 0,
    "unidades": 9.72,
@@ -2826,7 +2833,7 @@
    "prob_cuota": 42.451
   },
   "local": {
-   "n": 121,
+   "n": 122,
    "verdes": 75,
    "rojos": 36,
    "nulos": 0,
@@ -2846,8 +2853,8 @@
  },
  "por_que": {
   "—": {
-   "n": 379,
-   "verdes": 122,
+   "n": 380,
+   "verdes": 123,
    "rojos": 72,
    "nulos": 0,
    "unidades": 26.2,
@@ -2920,8 +2927,8 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 437,
-   "verdes": 155,
+   "n": 438,
+   "verdes": 156,
    "rojos": 79,
    "nulos": 0,
    "unidades": 28.16,
