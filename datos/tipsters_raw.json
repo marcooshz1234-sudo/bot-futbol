@@ -1490,14 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48154",
-   "fecha": "2026-12-15T10:25",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-15T10:25",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48154.jpg"
-  },
-  {
    "id": "-1001468963672/48155",
    "fecha": "2026-12-15T10:29",
    "texto": "¿Listos para un maravilloso día? 🎅\n\n✅️Estamos en un gran mes por el FREE y ÉLITE PÉREZ , gran mes y a día 15 del mes estamos 7.322,70€ cumplimos el objetivo en 15 días. \n\n✅ FREE : +1.198,40€ \n✅ ÉLITE PÉREZ: +6.124,30€ \n\n¿Que nos queda esta semana por delante?\n\n🇪🇸 Copa del Rey \n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EFL CUP \n🇪🇺 Ligas Europeas",
@@ -2976,6 +2968,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-20T12:33"
+  },
+  {
+   "id": "-1001468963672/48369",
+   "fecha": "2026-12-20T18:12",
+   "texto": "⏰… ¡Empieza en 15 minutos, nuestra apuesta!",
+   "foto": false,
+   "visto": "2026-12-20T18:16"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5780,6 +5779,13 @@
    "texto": "‼️ Últimas plazas disponibles",
    "foto": false,
    "visto": "2026-12-20T18:05"
+  },
+  {
+   "id": "-1001061550504/36280",
+   "fecha": "2026-12-20T18:09",
+   "texto": "Cortamos en 10 minutos",
+   "foto": false,
+   "visto": "2026-12-20T18:16"
   }
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
@@ -11534,14 +11540,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45244",
-   "fecha": "2026-12-04T22:52",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T22:58",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45244.jpg"
-  },
-  {
    "id": "-1001299202120/45249",
    "fecha": "2026-12-05T11:41",
    "texto": "",
@@ -13019,6 +13017,13 @@
    "foto": true,
    "visto": "2026-12-20T15:15",
    "foto_ruta": "datos/tipsters_fotos/INSIDER_45464.jpg"
+  },
+  {
+   "id": "-1001299202120/45466",
+   "fecha": "2026-12-20T18:13",
+   "texto": "FINAL : 0-2\n🥲ATLETI GANA CON LO JUSTO\n🔥 STAKAZO VIP SE GANÓ SOBRADO\n⚽️ Falta Madrid que gane para ganar la que tenemos con el Racing Ferrol",
+   "foto": false,
+   "visto": "2026-12-20T18:16"
   }
  ],
  "PABLO ANALISTA": [
