@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 14:44",
+ "actualizado": "2026-12-20 14:54",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -39,8 +39,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 583,
-   "hoy": 2,
+   "seguidores": 584,
+   "hoy": 3,
    "serie": [
     572,
     573,
@@ -48,17 +48,17 @@
     576,
     576,
     581,
-    583
+    584
    ]
   }
  },
- "total": 5256,
- "total_hoy": 6,
+ "total": 5257,
+ "total_hoy": 7,
  "likes_hoy": 1,
  "proximo": {
   "hora": "15:00",
   "dia": "2026-12-20",
-  "titulo": "La de x26,72"
+  "titulo": "Pick del domingo"
  },
  "ayer": {
   "aciertos": 5,
@@ -418,7 +418,7 @@
   "2026-12-20": {
    "instagram": 66,
    "threads": 4607,
-   "telegram": 583
+   "telegram": 584
   }
  },
  "tipos_instagram": {
