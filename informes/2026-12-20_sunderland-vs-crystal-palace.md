@@ -1,7 +1,7 @@
 # Sunderland – Crystal Palace
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:45_

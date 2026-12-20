@@ -1,7 +1,7 @@
 # West Ham – Norwich
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · London Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:46_

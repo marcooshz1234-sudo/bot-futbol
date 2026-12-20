@@ -1,7 +1,7 @@
 # SC Braga – Academico Viseu
 **Primeira Liga** · Regular Season - 15 · 22/12/2026 19:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:46_

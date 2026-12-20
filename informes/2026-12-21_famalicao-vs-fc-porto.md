@@ -1,7 +1,7 @@
 # Famalicao – FC Porto
 **Primeira Liga** · Regular Season - 15 · 21/12/2026 21:45 (hora España) · Estadio Municipal 22 de Junho
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:46_

@@ -1,7 +1,7 @@
 # Nacional – Moreirense
 **Primeira Liga** · Regular Season - 15 · 20/12/2026 16:30 (hora España) · Estádio da Madeira
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 04:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:45_
