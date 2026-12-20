@@ -41773,5 +41773,40 @@
     "cuotas": [
       1.8
     ]
+  },
+  {
+    "id": "2026-12-20-loca-th-1100-escudos",
+    "fecha": "2026-12-20T11:00",
+    "texto": "🚨 COMBI GENOA – UDINESE 🚨\n\n⭐ Genoa vs Udinese · 18:00\n\n✅ 🎳 Johan Vasquez: 1+ tiros\n✅ 🎳 Hassane Kamara: 1+ tiros\n✅ 🔥 +1,5 goles\n✅ ☄️ Udinese marca\n\n🎯 CUOTA 4,94 aprox. 💎 10€ → 49,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550242|Home Player Shots|Johan Vasquez - 1",
+      "1550242|Away Player Shots|Hassane Kamara - 1",
+      "1550242|Goals Over/Under|Over 1.5",
+      "1550242|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.57,
+      1.57,
+      1.44,
+      1.5
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Genoa",
+      "visitante": "Udinese",
+      "id_l": 495,
+      "id_v": 494,
+      "logo_l": "https://media.api-sports.io/football/teams/495.png",
+      "logo_v": "https://media.api-sports.io/football/teams/494.png",
+      "fecha": "2026-12-20T18:00",
+      "liga": "Serie A"
+    },
+    "cuota_total": 4.94,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.94,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]

@@ -12201,5 +12201,47 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-20-loca-th-1100-escudos",
+  "fecha": "2026-12-20T11:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550242|Home Player Shots|Johan Vasquez - 1",
+   "1550242|Away Player Shots|Hassane Kamara - 1",
+   "1550242|Goals Over/Under|Over 1.5",
+   "1550242|Total - Away|Over 0.5"
+  ],
+  "cuotas": [
+   1.57,
+   1.57,
+   1.44,
+   1.5
+  ],
+  "real": 4.94,
+  "multiplicando": 5.324,
+  "aj": 0.7888900169424856,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ]
+  ]
  }
 ]
