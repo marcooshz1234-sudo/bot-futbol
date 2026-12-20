@@ -6393,10 +6393,145 @@
    }
   },
   "1575263": {
-   "hora": "2026-12-20T19:04:50.332170+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T19:15:49.754536+01:00",
+   "xi": [
+    "L. Karius",
+    "M. Ayhan",
+    "N. Katić",
+    "H. Kuruçay",
+    "A. Gantenbein",
+    "S. El-Faouzi",
+    "S. Tanaka",
+    "D. Ljubičić",
+    "K. Karaman",
+    "Hwang Hee-Chan",
+    "M. Sylla",
+    "D. Batz",
+    "K. Diks",
+    "F. Chiarodia",
+    "K. Itakura",
+    "J. Scally",
+    "Z. Uno",
+    "F. Neuhaus",
+    "J. Castrop",
+    "F. Honorat",
+    "W. Mohya",
+    "T. Kleindienst"
+   ],
+   "banquillo": [
+    "R. Schallenberg",
+    "L. Vozar",
+    "J. Adamu",
+    "A. Aouchiche",
+    "J. Bachmann",
+    "T. Becker",
+    "E. Džeko",
+    "K. Müller",
+    "F. Porath",
+    "R. Hack",
+    "D. Herold",
+    "J. Leszczyński",
+    "I. Lidberg",
+    "S. Machino",
+    "M. Nguefack",
+    "M. Nicolas",
+    "K. Stöger",
+    "H. Bolin"
+   ],
+   "equipos": {
+    "174": [
+     {
+      "n": "L. Karius",
+      "pos": "G"
+     },
+     {
+      "n": "M. Ayhan",
+      "pos": "D"
+     },
+     {
+      "n": "N. Katić",
+      "pos": "D"
+     },
+     {
+      "n": "H. Kuruçay",
+      "pos": "D"
+     },
+     {
+      "n": "A. Gantenbein",
+      "pos": "M"
+     },
+     {
+      "n": "S. El-Faouzi",
+      "pos": "M"
+     },
+     {
+      "n": "S. Tanaka",
+      "pos": "M"
+     },
+     {
+      "n": "D. Ljubičić",
+      "pos": "M"
+     },
+     {
+      "n": "K. Karaman",
+      "pos": "M"
+     },
+     {
+      "n": "Hwang Hee-Chan",
+      "pos": "M"
+     },
+     {
+      "n": "M. Sylla",
+      "pos": "F"
+     }
+    ],
+    "163": [
+     {
+      "n": "D. Batz",
+      "pos": "G"
+     },
+     {
+      "n": "K. Diks",
+      "pos": "D"
+     },
+     {
+      "n": "F. Chiarodia",
+      "pos": "D"
+     },
+     {
+      "n": "K. Itakura",
+      "pos": "D"
+     },
+     {
+      "n": "J. Scally",
+      "pos": "M"
+     },
+     {
+      "n": "Z. Uno",
+      "pos": "M"
+     },
+     {
+      "n": "F. Neuhaus",
+      "pos": "M"
+     },
+     {
+      "n": "J. Castrop",
+      "pos": "M"
+     },
+     {
+      "n": "F. Honorat",
+      "pos": "M"
+     },
+     {
+      "n": "W. Mohya",
+      "pos": "M"
+     },
+     {
+      "n": "T. Kleindienst",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550239": {
    "hora": "2026-12-20T19:10:15.354403+01:00",
