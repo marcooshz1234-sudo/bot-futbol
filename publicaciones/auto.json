@@ -40911,7 +40911,7 @@
       1.4,
       1.73,
       1.62,
-      1.91
+      2.0
     ],
     "solo_en": [
       "threads"
@@ -40922,7 +40922,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-20T13:13"
   },
   {
     "id": "2026-12-20-pick-seguro-5",
