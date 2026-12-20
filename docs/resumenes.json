@@ -5939,14 +5939,14 @@
   },
   "2026-12-20": {
     "dia": "2026-12-20",
-    "total": 28,
+    "total": 29,
     "cuentas": {
       "verde": 0,
       "rojo": 2,
-      "pendiente": 26,
+      "pendiente": 27,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 26
+      "sin_resolver": 27
     },
     "combis": [
       {
@@ -6116,13 +6116,19 @@
         "titulo": "🤑 LA DE x26,72 🤑",
         "estado": "pendiente",
         "cuota": 26.72
+      },
+      {
+        "id": "2026-12-20-pick-claude-celta-o-empate",
+        "titulo": "Pick de última hora ⚡",
+        "estado": "pendiente",
+        "cuota": 1.8
       }
     ],
     "picks": {
       "verde": 5,
       "rojo": 2,
-      "total": 86
+      "total": 87
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 2 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n⏳ 🕘 TODO A LAS 15:00 🕘 · 7,08 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,07 · pendiente\n⏳ 🧨 LA LOCURA DE x149 🧨 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n⏳ 🏆 DOMINGO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · pendiente\n⏳ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12 · pendiente\n⏳ Bologna marca · 1,36 · pendiente\n⏳ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · pendiente\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n⏳ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18 · pendiente\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n⏳ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87 · pendiente\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · pendiente\n⏳ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n⏳ Pick del domingo 🔥 · 1,80 · pendiente\n⏳ 🤑 LA DE x26,72 🤑 · 26,72 · pendiente\n\n✅ 0 acertadas · ❌ 2 falladas · ⏳ 26 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 2 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n⏳ 🕘 TODO A LAS 15:00 🕘 · 7,08 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,07 · pendiente\n⏳ 🧨 LA LOCURA DE x149 🧨 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n⏳ 🏆 DOMINGO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · pendiente\n⏳ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12 · pendiente\n⏳ Bologna marca · 1,36 · pendiente\n⏳ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · pendiente\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n⏳ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18 · pendiente\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n⏳ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87 · pendiente\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · pendiente\n⏳ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n⏳ Pick del domingo 🔥 · 1,80 · pendiente\n⏳ 🤑 LA DE x26,72 🤑 · 26,72 · pendiente\n⏳ Pick de última hora ⚡ · 1,80 · pendiente\n\n✅ 0 acertadas · ❌ 2 falladas · ⏳ 27 sin resolver"
   }
 }
