@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 12:32",
+ "actualizado": "2026-12-20 12:45",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -56,9 +56,9 @@
  "total_hoy": 5,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "12:40",
+  "hora": "13:00",
   "dia": "2026-12-20",
-  "titulo": "La centenaria x28,57"
+  "titulo": "Combi union berlin – 1899 hoffenheim"
  },
  "ayer": {
   "aciertos": 5,
@@ -423,7 +423,7 @@
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 47,
+   "posts": 48,
    "likes_media": 0.3,
    "comentarios_media": 0.0
   },
@@ -443,8 +443,8 @@
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 3,
-   "likes_media": 0.7,
+   "posts": 2,
+   "likes_media": 1.0,
    "comentarios_media": 0.0
   },
   "Picks": {
