@@ -107,6 +107,14 @@ def cuota_de_verde(p, texto):
     return float(m.group(1).replace(",", ".")) if m else None
 
 
+def solo_cuota_fuera(motivo, p):
+    """20/12: el pick del Depor (ambos marcan, aprobado a @1,80) se tiró para siempre porque bet365 lo subió un rato a
+    @1,91 («pata de más de 1,80»); a las 14:40 volvía a estar a @1,80. Si lo ÚNICO que falla es la cuota (alta o baja),
+    el post espera y se vuelve a mirar en la siguiente vuelta (cuotas_frescas la refresca), sin caducar."""
+    partes = [m.strip() for m in str(motivo).split(";") if m.strip()]
+    return bool(partes) and all(re.match(r"(pata de más de|una pata a|cuota \d)", m) for m in partes)
+
+
 def pausa_contenido(p, control):
     """16/12 13:00 (Marcos: «páralo todo y vamos a revisarlo con lo nuevo»). control.json «pausa_telegram»: true para
     el contenido NUEVO de Telegram (picks, escalera, combis, copias, buenos días…) pero no los verdes, rojos, resúmenes
@@ -562,6 +570,9 @@ def main(objetivo=None):
             continue
         motivo = combi_no_pedida(p) or partido_caido(p) or cuota_baja(p, control.get("textos", {}).get(p["id"])) \
             or mercado_prohibido(p) or bloquea(p, control.get("textos", {}).get(p["id"]), red="telegram")
+        if motivo and solo_cuota_fuera(motivo, p):   # 20/12: la cuota se mueve; espera (no se tira) por si vuelve
+            print(f"Cuota fuera de rango, espera {p['id']}: {motivo}")
+            continue
         if motivo:   # 07/11: combi con un partido aplazado o ya jugado: no se publica (12/11: ni con cuota < 1,35)
             p["caducada"] = motivo
             cambios += 1
