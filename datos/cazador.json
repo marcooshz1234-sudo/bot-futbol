@@ -95,7 +95,7 @@
    "justa": 1.4,
    "ev": 0.027,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Tenerife",
@@ -106,7 +106,7 @@
    "justa": 1.55,
    "ev": 0.011,
    "fuente": "las otras casas",
-   "edad_h": 5.4
+   "edad_h": 5.9
   },
   {
    "local": "Desenzano Calvina",
@@ -117,7 +117,7 @@
    "justa": 1.86,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Treviso",
@@ -128,7 +128,7 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 5.4
+   "edad_h": 5.9
   },
   {
    "local": "Santa Clara",
@@ -139,11 +139,11 @@
    "justa": 1.95,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 5.4
+   "edad_h": 5.8
   }
  ],
  "ultima": {
-  "hora": "2026-12-20T03:36",
+  "hora": "2026-12-20T04:05",
   "revisadas": 0,
   "mejor": null
  },
