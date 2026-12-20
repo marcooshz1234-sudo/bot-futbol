@@ -41714,7 +41714,7 @@
       "1570494|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      2.0,
+      1.91,
       2.7,
       1.83,
       1.73,
@@ -41730,7 +41730,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-21T00:14"
   },
   {
     "id": "2026-12-21-loca-th-0100-x50",
@@ -41744,7 +41745,7 @@
       "1570494|Corners Over Under|Over 10.5"
     ],
     "cuotas": [
-      1.91,
+      2.0,
       2.7,
       1.73,
       1.8,
@@ -41759,6 +41760,7 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-21T00:14"
   }
 ]
