@@ -1,7 +1,7 @@
 # Coventry – Chelsea
 **Premier League** · Regular Season - 17 · 27/12/2026 15:00 (hora España) · Coventry Building Society Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
 _Actualizadas: 19/12 17:59_

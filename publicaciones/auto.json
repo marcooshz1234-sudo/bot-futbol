@@ -40496,20 +40496,6 @@
     "cuotas_revisadas": "2026-12-20T08:30"
   },
   {
-    "id": "2026-12-20-pick-seguro",
-    "fecha": "2026-12-20T10:30",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Fiorentina – Bologna · 12:30\n\n🍀 Bologna marca @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Bologna ha marcado en 9 de sus últimos 10.\n👨‍💻 El Fiorentina ha encajado en sus 10 últimos.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550240|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
     "id": "2026-12-20-ganadores-premier",
     "fecha": "2026-12-20T10:30",
     "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Nottingham Forest - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
@@ -40571,19 +40557,40 @@
     }
   },
   {
-    "id": "2026-12-20-escalera",
+    "id": "2026-12-20-loca-th-1100-escudos",
     "fecha": "2026-12-20T11:00",
-    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 36,60€\n\n🇮🇹 Bologna gana una parte\n\n📈 Cuota @2,10\n💶 36,60€ → 76,86€\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
+    "texto": "🚨 COMBI GENOA – UDINESE 🚨\n\n⭐ Genoa vs Udinese · 18:00\n\n✅ 🎳 Johan Vasquez: 1+ tiros\n✅ 🎳 Hassane Kamara: 1+ tiros\n✅ 🔥 +1,5 goles\n✅ ☄️ Udinese marca\n\n🎯 CUOTA 4,94 aprox. 💎 10€ → 49,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
     "sel": [
-      "1550240|To Win Either Half|Away"
+      "1550242|Home Player Shots|Johan Vasquez - 1",
+      "1550242|Away Player Shots|Hassane Kamara - 1",
+      "1550242|Goals Over/Under|Over 1.5",
+      "1550242|Total - Away|Over 0.5"
     ],
     "cuotas": [
-      2.1
+      1.57,
+      1.57,
+      1.4,
+      1.5
     ],
-    "excepcion_cuota": true
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Genoa",
+      "visitante": "Udinese",
+      "id_l": 495,
+      "id_v": 494,
+      "logo_l": "https://media.api-sports.io/football/teams/495.png",
+      "logo_v": "https://media.api-sports.io/football/teams/494.png",
+      "fecha": "2026-12-20T18:00",
+      "liga": "Serie A"
+    },
+    "cuota_total": 4.94,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.94,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-20T10:08"
   },
   {
     "id": "2026-12-20-ganadores-resto",
@@ -40750,52 +40757,6 @@
     "cuotas_revisadas": "2026-12-20T11:27"
   },
   {
-    "id": "2026-12-20-pick-seguro-3",
-    "fecha": "2026-12-20T12:30",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Venezia – Monza · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550246|Player Fouls Committed|Kike Perez - 2"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-20-loca-th-1240-x100",
-    "fecha": "2026-12-20T12:40",
-    "texto": "🧨 LA CENTENARIA x28,57 🧨\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 BRIGHTON – IPSWICH · 15:00\n✅ Ipswich marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 SUNDERLAND – CRYSTAL PALACE · 15:00\n✅ Crystal Palace gana una parte\n\n🇮🇹 GENOA – UDINESE · 18:00\n✅ Genoa gana una parte\n\n🇪🇸 GETAFE – LEVANTE · 18:30\n✅ Jon Ander Olasagasti comete 2+ faltas\n\n🇩🇪 FC SCHALKE 04 – BORUSSIA · 19:30\n✅ Borussia o empate\n\n🇮🇹 ATALANTA – NAPOLI · 20:45\n✅ Atalanta gana una parte\n\n💰 CUOTA 28,57 · 10€ → 286€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557520|Total - Away|Over 0.5",
-      "1557526|To Win Either Half|Away",
-      "1550242|To Win Either Half|Home",
-      "1570498|Player Fouls Committed|Jon Ander Olasagasti - 2",
-      "1575263|Double Chance|Draw/Away",
-      "1550239|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.73,
-      2.0,
-      1.73,
-      1.73,
-      1.62,
-      1.73
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 28.57,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-20T11:11"
-  },
-  {
     "id": "2026-12-20-loca-th-1300-escudos",
     "fecha": "2026-12-20T13:00",
     "texto": "💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥\n\n⭐ Union Berlin vs 1899 Hoffenheim · 17:30\n\n🏹 Fisnik Asllani: 3+ tiros\n🏹 Adam Hlozek: 3+ tiros\n🔒 Union Berlin o empate\n\n🎯 CUOTA 4,87 aprox. 💎 10€ → 48,70€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -40846,18 +40807,18 @@
   {
     "id": "2026-12-20-combi-tres",
     "fecha": "2026-12-20T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🇮🇹 Venezia hace más tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton ve más de 1,5 tarjetas\n🇪🇸 Getafe hace más tiros\n\n📈 Cuota @3,30",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton ve más de 1,5 tarjetas\n🇪🇸 Celta Vigo marca\n🇪🇸 Getafe hace más tiros\n\n📈 Cuota @3,65",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550246|Shots.1x2|Home",
       "1557520|Home Team Total Cards|Over 1.5",
+      "1570496|Total - Home|Over 0.5",
       "1570498|Shots.1x2|Home"
     ],
     "cuotas": [
-      1.36,
       1.62,
+      1.5,
       1.5
     ],
     "solo_redes": true,
@@ -40902,7 +40863,7 @@
   {
     "id": "2026-12-20-estrella-1557525",
     "fecha": "2026-12-20T14:25",
-    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Liam Delap comete 2+ faltas\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,40 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Liam Delap comete 2+ faltas\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,43 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -40932,7 +40893,7 @@
       "liga": "Premier"
     },
     "solo_redes": true,
-    "cuota_total": 4.4,
+    "cuota_total": 4.43,
     "cuota_calculada": true
   },
   {
@@ -40963,6 +40924,20 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-20-pick-seguro-5",
+    "fecha": "2026-12-20T15:00",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Celta Vigo – Atletico Madrid · 16:15\n\n🍀 Más de 1,5 goles en Celta Vigo–Atletico Madrid @1,40\n🧠 Stake 4/10\n\n👨‍💻 Más de 1,5 goles en 8 de los últimos 10 partidos del Celta Vigo.\n👨‍💻 Y en 10 de los últimos 10 del Atletico Madrid.\n👨‍💻 Los partidos del Celta Vigo llevan 3,0 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570496|Goals Over/Under|Over 1.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
   },
   {
     "id": "2026-12-20-loca-th-1500-x50",
@@ -41152,6 +41127,20 @@
     "enlace_telegram": false
   },
   {
+    "id": "2026-12-20-pick-seguro-6",
+    "fecha": "2026-12-20T16:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Getafe – Levante · 18:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Getafe–Levante @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Getafe llevan 2,2 goles de media (últimos 8).\n👨‍💻 Los partidos del Levante llevan 2,6 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570498|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
     "id": "2026-12-20-loca-th-1640-x1000",
     "fecha": "2026-12-20T16:40",
     "texto": "🤑💸 LA MILLONARIA x391 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – MAN. UNITED · 17:30\n➡️ Bruno Fernandes: 3+ tiros\n\n🇩🇪 UNIÓN BERLÍN – 1899 HOFFENHEIM · 17:30\n➡️ Adam Hlozek marca\n\n🇮🇹 GENOA – UDINESE · 18:00\n➡️ Gana el Genoa\n➡️ Genoa marca 2+\n\n🇪🇸 ALAVES – ELCHE · 18:30\n➡️ +1,5 goles en la 2ª parte\n\n🇪🇸 GETAFE – LEVANTE · 18:30\n➡️ Levante gana una parte\n➡️ +1,5 goles en la 2ª parte\n\n🇩🇪 FC SCHALKE 04 – BORUSSIA · 19:30\n➡️ Borussia marca 2+\n\n💰 CUOTA 391 aprox. · 10€ → 3.906€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
@@ -41296,7 +41285,7 @@
       "1570498|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.53,
+      1.5,
       1.4,
       1.44,
       1.53
@@ -41319,12 +41308,12 @@
   {
     "id": "2026-12-20-pick-seguro-2",
     "fecha": "2026-12-20T18:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Atalanta – Napoli · 20:45\n\n🍀 Atalanta o empate @1,50\n🧠 Stake 4/10\n\n👨‍💻 El Atalanta no ha perdido en 9 de sus últimos 10.\n👨‍💻 La cuota de que gane Atalanta ha bajado de 3,0 a 2,5: el mercado lo ve más claro\n👨‍💻 El Atalanta ha ganado 4 de sus últimos 5 partidos.\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n\n🇩🇪 FC Schalke 04 – Borussia Mönchengladbach · 19:30\n\n🍀 Mertcan Ayhan: 1+ falta @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550239|Double Chance|Home/Draw"
+      "1575263|Player Fouls Committed|Mertcan Ayhan - 1"
     ],
     "cuotas": [
       1.5
@@ -41781,41 +41770,5 @@
     "cuotas": [
       1.8
     ]
-  },
-  {
-    "id": "2026-12-20-loca-th-1100-escudos",
-    "fecha": "2026-12-20T11:00",
-    "texto": "🚨 COMBI GENOA – UDINESE 🚨\n\n⭐ Genoa vs Udinese · 18:00\n\n✅ 🎳 Johan Vasquez: 1+ tiros\n✅ 🎳 Hassane Kamara: 1+ tiros\n✅ 🔥 +1,5 goles\n✅ ☄️ Udinese marca\n\n🎯 CUOTA 4,94 aprox. 💎 10€ → 49,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1550242|Home Player Shots|Johan Vasquez - 1",
-      "1550242|Away Player Shots|Hassane Kamara - 1",
-      "1550242|Goals Over/Under|Over 1.5",
-      "1550242|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.57,
-      1.57,
-      1.4,
-      1.5
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Genoa",
-      "visitante": "Udinese",
-      "id_l": 495,
-      "id_v": 494,
-      "logo_l": "https://media.api-sports.io/football/teams/495.png",
-      "logo_v": "https://media.api-sports.io/football/teams/494.png",
-      "fecha": "2026-12-20T18:00",
-      "liga": "Serie A"
-    },
-    "cuota_total": 4.94,
-    "cuota_calculada": true,
-    "cuota_bet365": 4.94,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-20T10:08"
   }
 ]

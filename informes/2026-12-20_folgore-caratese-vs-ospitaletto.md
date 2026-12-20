@@ -1,18 +1,18 @@
 # Folgore Caratese – Ospitaletto
-**Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Sportitalia Arena
+**Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio XXV Aprile
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:45_
+_Actualizadas: 20/12 12:31_
 
 - **1X2:** 1 **3.25**  ·  X **3.20**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **8.50**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.10** · menos **1.70**
+    - 0,5: más **1.07** · menos **7.50**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.15** · menos **1.67**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **7.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**

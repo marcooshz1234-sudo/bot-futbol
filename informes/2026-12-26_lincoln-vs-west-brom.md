@@ -1,7 +1,7 @@
 # Lincoln – West Brom
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · LNER stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:46_

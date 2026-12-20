@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20 05:57",
+ "generado": "2026-12-20 12:50",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -20,12 +20,12 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.73,
+     "cuota": 1.8,
      "frecuencia": 0.75,
-     "ventaja": 0.172,
+     "ventaja": 0.194,
      "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.018,
-     "movimiento": -0.039,
+     "valor_mercado": 0.059,
+     "movimiento": 0.0,
      "cuota_inicial": 1.8,
      "arbitro": "Joey Kooij",
      "arbitro_tarjetas": 4.4,
@@ -35,65 +35,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.626
-    },
-    {
-     "partido_id": 1557517,
-     "fecha": "2026-12-20T17:30",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Arsenal",
-     "visitante": "Manchester United",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Arsenal–Manchester United",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "Arsenal 8/10 · Manchester United 7/10",
-     "valor_mercado": 0.012,
-     "movimiento": -0.018,
-     "cuota_inicial": 1.7,
-     "arbitro": "Jarred Gillett",
-     "arbitro_tarjetas": 5.2,
-     "prob_xg": 0.728,
-     "xg_esperado": 3.92,
-     "posiciones": [
-      1,
-      19,
-      20
-     ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.602
-    },
-    {
-     "partido_id": 1570079,
-     "fecha": "2026-12-20T16:15",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Tenerife",
-     "visitante": "Oviedo",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Tenerife gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Tenerife 7/10 · Oviedo 8/10",
-     "valor_mercado": -0.027,
-     "movimiento": 0.111,
-     "cuota_inicial": 1.62,
-     "arbitro": "Gonzalo Romero Freixas",
-     "arbitro_tarjetas": 5.1,
-     "posiciones": [
-      14,
-      12,
-      22
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.625
+     "prob_aprendida": 0.609
     },
     {
      "partido_id": 1570071,
@@ -110,7 +52,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.244,
      "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-     "valor_mercado": 0.023,
+     "valor_mercado": 0.104,
      "movimiento": 0.078,
      "cuota_inicial": 1.67,
      "arbitro": "Morilla Turrion",
@@ -124,6 +66,34 @@
      ],
      "contexto": "total_lejos_abajo",
      "prob_aprendida": 0.56
+    },
+    {
+     "partido_id": 1570079,
+     "fecha": "2026-12-20T16:15",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Tenerife",
+     "visitante": "Oviedo",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Tenerife gana alguna de las dos partes",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Tenerife 7/10 · Oviedo 8/10",
+     "valor_mercado": 0.0,
+     "movimiento": 0.111,
+     "cuota_inicial": 1.62,
+     "arbitro": "Gonzalo Romero Freixas",
+     "arbitro_tarjetas": 5.1,
+     "posiciones": [
+      14,
+      12,
+      22
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.623
     }
    ],
    "mejores_por_partido": [
@@ -138,12 +108,12 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.73,
+     "cuota": 1.8,
      "frecuencia": 0.75,
-     "ventaja": 0.172,
+     "ventaja": 0.194,
      "detalle": "Cambuur 7/10 · Groningen 8/10",
-     "valor_mercado": 0.018,
-     "movimiento": -0.039,
+     "valor_mercado": 0.059,
+     "movimiento": 0.0,
      "cuota_inicial": 1.8,
      "arbitro": "Joey Kooij",
      "arbitro_tarjetas": 4.4,
@@ -153,65 +123,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.626
-    },
-    {
-     "partido_id": 1557517,
-     "fecha": "2026-12-20T17:30",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Arsenal",
-     "visitante": "Manchester United",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Arsenal–Manchester United",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "Arsenal 8/10 · Manchester United 7/10",
-     "valor_mercado": 0.012,
-     "movimiento": -0.018,
-     "cuota_inicial": 1.7,
-     "arbitro": "Jarred Gillett",
-     "arbitro_tarjetas": 5.2,
-     "prob_xg": 0.728,
-     "xg_esperado": 3.92,
-     "posiciones": [
-      1,
-      19,
-      20
-     ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.602
-    },
-    {
-     "partido_id": 1570079,
-     "fecha": "2026-12-20T16:15",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Tenerife",
-     "visitante": "Oviedo",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Tenerife gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Tenerife 7/10 · Oviedo 8/10",
-     "valor_mercado": -0.027,
-     "movimiento": 0.111,
-     "cuota_inicial": 1.62,
-     "arbitro": "Gonzalo Romero Freixas",
-     "arbitro_tarjetas": 5.1,
-     "posiciones": [
-      14,
-      12,
-      22
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.625
+     "prob_aprendida": 0.609
     },
     {
      "partido_id": 1570071,
@@ -228,7 +140,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.244,
      "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-     "valor_mercado": 0.023,
+     "valor_mercado": 0.104,
      "movimiento": 0.078,
      "cuota_inicial": 1.67,
      "arbitro": "Morilla Turrion",
@@ -242,6 +154,34 @@
      ],
      "contexto": "total_lejos_abajo",
      "prob_aprendida": 0.56
+    },
+    {
+     "partido_id": 1570079,
+     "fecha": "2026-12-20T16:15",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Tenerife",
+     "visitante": "Oviedo",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Tenerife gana alguna de las dos partes",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Tenerife 7/10 · Oviedo 8/10",
+     "valor_mercado": 0.0,
+     "movimiento": 0.111,
+     "cuota_inicial": 1.62,
+     "arbitro": "Gonzalo Romero Freixas",
+     "arbitro_tarjetas": 5.1,
+     "posiciones": [
+      14,
+      12,
+      22
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.623
     }
    ],
    "combis": {
@@ -320,7 +260,7 @@
        "frecuencia": 0.8,
        "ventaja": 0.244,
        "detalle": "FC Andorra 7/10 · Cadiz 9/10",
-       "valor_mercado": 0.023,
+       "valor_mercado": 0.104,
        "movimiento": 0.078,
        "cuota_inicial": 1.67,
        "arbitro": "Morilla Turrion",
@@ -385,7 +325,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.237,
        "detalle": "Uta Arad 8/10 · Universitatea Cluj 7/10",
-       "valor_mercado": 0.102,
+       "valor_mercado": 0.168,
        "prob_aprendida": 0.59
       },
       {
@@ -399,12 +339,12 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Cambuur gana alguna de las dos partes",
-       "cuota": 1.73,
+       "cuota": 1.8,
        "frecuencia": 0.75,
-       "ventaja": 0.172,
+       "ventaja": 0.194,
        "detalle": "Cambuur 7/10 · Groningen 8/10",
-       "valor_mercado": 0.018,
-       "movimiento": -0.039,
+       "valor_mercado": 0.059,
+       "movimiento": 0.0,
        "cuota_inicial": 1.8,
        "arbitro": "Joey Kooij",
        "arbitro_tarjetas": 4.4,
@@ -414,10 +354,10 @@
         18
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.626
+       "prob_aprendida": 0.609
       }
      ],
-     "cuota": 5.84
+     "cuota": 6.07
     }
    },
    "combis_partido": []

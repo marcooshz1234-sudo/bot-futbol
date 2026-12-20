@@ -1,10 +1,10 @@
 # Paris FC – Sochaux
-**Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stade Jean Bouin
+**Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Stade Jean-Bouin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:45_
+_Actualizadas: 20/12 12:31_
 
 - **1X2:** 1 **1.18**  ·  X **5.50**  ·  2 **12.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.12**  ·  X2 **4.33**

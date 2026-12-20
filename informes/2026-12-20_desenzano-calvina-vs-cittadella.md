@@ -1,10 +1,10 @@
 # Desenzano Calvina – Cittadella
-**Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Stadio Tre Stelle-Francesco Ghizzi
+**Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Stadio Francesco Ghizzi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:45_
+_Actualizadas: 20/12 12:31_
 
 - **1X2:** 1 **4.20**  ·  X **3.50**  ·  2 **1.73**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.17**
@@ -14,8 +14,8 @@ _Actualizadas: 20/12 04:45_
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **5.00** · menos **1.14**
-    - 5,5: más **8.50** · menos **1.05**
+    - 4,5: más **5.50** · menos **1.12**
+    - 5,5: más **9.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**

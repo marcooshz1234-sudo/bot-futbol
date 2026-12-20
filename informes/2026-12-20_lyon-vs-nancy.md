@@ -1,20 +1,20 @@
 # Lyon – Nancy
-**Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Parc Olympique Lyonnais
+**Coupe de France** · Round of 64 · 20/12/2026 14:45 (hora España) · Groupama Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:45_
+_Actualizadas: 20/12 12:31_
 
-- **1X2:** 1 **1.33**  ·  X **4.50**  ·  2 **7.50**
-- **Doble oportunidad:** 1X **1.08**  ·  12 **1.17**  ·  X2 **3.00**
-- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
+- **1X2:** 1 **1.30**  ·  X **4.75**  ·  2 **8.00**
+- **Doble oportunidad:** 1X **1.07**  ·  12 **1.17**  ·  X2 **3.25**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
-    - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.70** · menos **2.10**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.65** · menos **2.20**
     - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **11.00** · menos **1.05**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.38** · menos **1.53**
@@ -31,19 +31,19 @@ _Actualizadas: 20/12 04:45_
 - **Córners más/menos:**
     - 9,5: más **1.90** · menos **1.90**
 - **Córners 1X2:** 1 **1.17**  ·  X **11.00**  ·  2 **6.00**
-- **1X2 descanso:** 1 **1.80**  ·  X **2.50**  ·  2 **8.00**
+- **1X2 descanso:** 1 **1.73**  ·  X **2.60**  ·  2 **8.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
-- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **1.20**  ·  2 **4.00**
-- **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **10.00**
-- **Win Both Halves:** 1 **3.00**  ·  2 **34.00**
-- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **6.50**  ·  Away/Yes **13.00**  ·  Home/No **2.10**  ·  Draw/No **13.00**  ·  Away/No **15.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.60**
+- **To Win Either Half:** 1 **1.18**  ·  2 **4.00**
+- **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **10.00**
+- **Win Both Halves:** 1 **3.00**  ·  2 **41.00**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **7.00**  ·  Away/Yes **17.00**  ·  Home/No **2.10**  ·  Draw/No **13.00**  ·  Away/No **15.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **4.33**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **2.60**
 - **Home Corners Over/Under:**
     - 6,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**

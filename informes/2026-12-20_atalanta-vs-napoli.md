@@ -1,12 +1,12 @@
 # Atalanta – Napoli
 **Serie A** · Regular Season - 16 · 20/12/2026 20:45 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:46_
+_Actualizadas: 20/12 12:32_
 
-- **1X2:** 1 **2.50**  ·  X **3.75**  ·  2 **2.60**
+- **1X2:** 1 **2.45**  ·  X **3.80**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.25**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**
@@ -58,7 +58,7 @@ _Actualizadas: 20/12 04:46_
     - 5,5: más **2.20** · menos **1.62**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 - **Home Team Total Cards:**
-    - 1,5: más **1.73** · menos **2.00**
+    - 1,5: más **1.80** · menos **1.91**
 - **Away Team Total Cards:**
     - 1,5: más **1.83** · menos **1.83**
 - **Total ShotOnGoal:**

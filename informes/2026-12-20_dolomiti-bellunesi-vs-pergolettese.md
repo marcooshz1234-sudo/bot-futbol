@@ -1,13 +1,13 @@
 # Dolomiti Bellunesi – Pergolettese
-**Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Zugni Tauro
+**Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Stadio Comunale Polisportivo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 05:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:45_
+_Actualizadas: 20/12 12:31_
 
-- **1X2:** 1 **2.70**  ·  X **3.00**  ·  2 **2.45**
-- **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.36**
+- **1X2:** 1 **2.60**  ·  X **3.00**  ·  2 **2.50**
+- **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **7.50**
@@ -20,26 +20,26 @@ _Actualizadas: 20/12 04:45_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **7.50** · menos **1.07**
 - **Goles del local:**
-    - 0,5: más **1.40** · menos **2.75**
+    - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **6.50** · menos **1.10**
 - **Goles del visitante:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.00** · menos **1.11**
+    - 2,5: más **6.50** · menos **1.10**
 - **Córners más/menos:**
-    - 8,5: más **2.02** · menos **1.78**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.00**  ·  2 **3.10**
+    - 8,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.00**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **1.91**  ·  2 **1.83**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.83**
 - **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **4.33**
-- **Win Both Halves:** 1 **11.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **4.33**  ·  Draw/No **8.00**  ·  Away/No **4.00**
+- **Win Both Halves:** 1 **10.00**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **8.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.10**
 - **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.60**  ·  Menos de 4 **2.05**
 
