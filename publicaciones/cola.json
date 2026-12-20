@@ -12758,5 +12758,47 @@
       "threads": "18143264596711694",
       "instagram": "18139650733826071"
     }
+  },
+  {
+    "id": "2026-12-20-estrella-1557525",
+    "fecha": "2026-12-20T14:38",
+    "texto": "Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (15:00) 🔥\n\n🍀 Xaver Schlager comete 1+ faltas\n🍀 Morgan Gibbs-White: 2+ tiros\n🍀 Liam Delap comete 2+ faltas\n🍀 Tyler Dibling: 1+ tiros\n🍀 Everton marca\n\n📈 Cuota @4,43 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557525|Player Fouls Committed|Xaver Schlager - 1",
+      "1557525|Home Player Shots|Morgan Gibbs-White - 2",
+      "1557525|Player Fouls Committed|Liam Delap - 2",
+      "1557525|Away Player Shots|Tyler Dibling - 1",
+      "1557525|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.25,
+      1.3,
+      1.44,
+      1.33,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Nottingham Forest",
+      "visitante": "Everton",
+      "id_l": 65,
+      "id_v": 45,
+      "logo_l": "https://media.api-sports.io/football/teams/65.png",
+      "logo_v": "https://media.api-sports.io/football/teams/45.png",
+      "fecha": "2026-12-20T15:00",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.43,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
