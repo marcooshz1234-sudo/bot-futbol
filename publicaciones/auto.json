@@ -40807,7 +40807,7 @@
     "cuotas": [
       1.5,
       1.53,
-      1.95
+      2.0
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -40826,7 +40826,8 @@
     "cuota_bet365": 4.87,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-20T11:37"
   },
   {
     "id": "2026-12-20-pick-seguro-4",
