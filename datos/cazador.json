@@ -95,7 +95,7 @@
    "justa": 1.95,
    "ev": 0.027,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "FC Andorra",
@@ -106,7 +106,7 @@
    "justa": 1.76,
    "ev": 0.024,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "FC Andorra",
@@ -117,7 +117,7 @@
    "justa": 1.55,
    "ev": 0.015,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "Lyon",
@@ -125,10 +125,10 @@
    "inicio": "2026-12-20T14:45",
    "texto": "Ambos marcan en Lyon–Nancy",
    "cuota": 2.1,
-   "justa": 2.1,
-   "ev": 0.002,
+   "justa": 2.08,
+   "ev": 0.011,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "FC Andorra",
@@ -139,7 +139,7 @@
    "justa": 1.67,
    "ev": 0.001,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "Getafe",
@@ -150,7 +150,7 @@
    "justa": 1.45,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "Deportivo La Coruna",
@@ -161,22 +161,22 @@
    "justa": 1.93,
    "ev": -0.012,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
-   "local": "Feyenoord",
-   "visitante": "Twente",
-   "inicio": "2026-12-20T14:30",
-   "texto": "Feyenoord marca 2 o más",
-   "cuota": 1.62,
-   "justa": 1.64,
-   "ev": -0.012,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "local": "Atalanta",
+   "visitante": "Napoli",
+   "inicio": "2026-12-20T20:45",
+   "texto": "Atalanta marca 2 o más",
+   "cuota": 1.83,
+   "justa": 1.86,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 1.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-20T13:55",
+  "hora": "2026-12-20T14:24",
   "revisadas": 0,
   "mejor": null
  },
