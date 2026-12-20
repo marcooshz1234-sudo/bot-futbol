@@ -502,154 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1550243": {
-   "hora": "2026-12-18T20:20:20.924699+01:00",
-   "xi": [
-    "W. Falcone",
-    "Danilo Veiga",
-    "Kialonda Gaspar",
-    "J. Siebert",
-    "A. Gallo",
-    "A. Dembélé",
-    "O. Ngom",
-    "Y. Maleh",
-    "L. Coulibaly",
-    "W. Geubbels",
-    "A. Ahmed Fatah",
-    "I. Provedel",
-    "B. Pavard",
-    "M. Akanji",
-    "Y. Bisseck",
-    "D. Spence",
-    "N. Barella",
-    "A. Stanković",
-    "H. Mkhitaryan",
-    "F. Dimarco",
-    "F. Esposito",
-    "Lautaro Martínez"
-   ],
-   "banquillo": [
-    "Tiago Gabriel",
-    "A. Borbei",
-    "M. Bleve",
-    "Paco Esteban",
-    "S. Fofana",
-    "Olaf Gorter",
-    "G. Jean",
-    "M. Kaba",
-    "Joël Monteiro",
-    "C. Ndaba",
-    "K. N’Dri",
-    "E. Scott",
-    "N. Štulić",
-    "M. Thuram",
-    "P. Sučić",
-    "J. Stones",
-    "Josep Martínez",
-    "M. Marello",
-    "Luis Henrique",
-    "C. Jones",
-    "R. Di Gennaro",
-    "Leonardo Bovo",
-    "L. Bovio",
-    "A. Bonny",
-    "A. Bastoni"
-   ],
-   "equipos": {
-    "867": [
-     {
-      "n": "W. Falcone",
-      "pos": "G"
-     },
-     {
-      "n": "Danilo Veiga",
-      "pos": "D"
-     },
-     {
-      "n": "Kialonda Gaspar",
-      "pos": "D"
-     },
-     {
-      "n": "J. Siebert",
-      "pos": "D"
-     },
-     {
-      "n": "A. Gallo",
-      "pos": "D"
-     },
-     {
-      "n": "A. Dembélé",
-      "pos": "M"
-     },
-     {
-      "n": "O. Ngom",
-      "pos": "M"
-     },
-     {
-      "n": "Y. Maleh",
-      "pos": "M"
-     },
-     {
-      "n": "L. Coulibaly",
-      "pos": "F"
-     },
-     {
-      "n": "W. Geubbels",
-      "pos": "F"
-     },
-     {
-      "n": "A. Ahmed Fatah",
-      "pos": "F"
-     }
-    ],
-    "505": [
-     {
-      "n": "I. Provedel",
-      "pos": "G"
-     },
-     {
-      "n": "B. Pavard",
-      "pos": "D"
-     },
-     {
-      "n": "M. Akanji",
-      "pos": "D"
-     },
-     {
-      "n": "Y. Bisseck",
-      "pos": "D"
-     },
-     {
-      "n": "D. Spence",
-      "pos": "M"
-     },
-     {
-      "n": "N. Barella",
-      "pos": "M"
-     },
-     {
-      "n": "A. Stanković",
-      "pos": "M"
-     },
-     {
-      "n": "H. Mkhitaryan",
-      "pos": "M"
-     },
-     {
-      "n": "F. Dimarco",
-      "pos": "M"
-     },
-     {
-      "n": "F. Esposito",
-      "pos": "F"
-     },
-     {
-      "n": "Lautaro Martínez",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1557519": {
    "hora": "2026-12-19T13:11:12.903209+01:00",
    "xi": [
@@ -6393,10 +6245,148 @@
    }
   },
   "1550239": {
-   "hora": "2026-12-20T20:13:14.112879+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T20:23:49.471500+01:00",
+   "xi": [
+    "M. Sportiello",
+    "R. Bellanova",
+    "T. Kristensen",
+    "G. Scalvini",
+    "D. Zappacosta",
+    "F. Kessié",
+    "Mario Pasalic",
+    "E. Elmas",
+    "C. De Ketelaere",
+    "N. Zalewski",
+    "N. Krstović",
+    "V. Milinković-Savić",
+    "Rafa Marín",
+    "B. Badiashile",
+    "M. Olivera",
+    "G. Di Lorenzo",
+    "B. Gilmour",
+    "S. McTominay",
+    "C. Favasuli",
+    "M. Politano",
+    "N. Lang",
+    "R. Højlund"
+   ],
+   "banquillo": [
+    "P. Pardel",
+    "R. ObriÄ",
+    "O. Kossounou",
+    "S. Kolašinac",
+    "Éderson",
+    "L. Bernasconi",
+    "L. Samardžić",
+    "G. Gaetano",
+    "K. Sulemana",
+    "J. Rowe",
+    "G. Scamacca",
+    "Thomas Pompei",
+    "Alisson Santos",
+    "David Neres",
+    "L. Spinazzola",
+    "S. Lobotka",
+    "A. Zambo Anguissa",
+    "Luca Marianucci",
+    "N. Contini",
+    "Claudio Pugliese",
+    "Milton Agustín Pereyra"
+   ],
+   "equipos": {
+    "499": [
+     {
+      "n": "M. Sportiello",
+      "pos": "G"
+     },
+     {
+      "n": "R. Bellanova",
+      "pos": "D"
+     },
+     {
+      "n": "T. Kristensen",
+      "pos": "D"
+     },
+     {
+      "n": "G. Scalvini",
+      "pos": "D"
+     },
+     {
+      "n": "D. Zappacosta",
+      "pos": "D"
+     },
+     {
+      "n": "F. Kessié",
+      "pos": "M"
+     },
+     {
+      "n": "Mario Pasalic",
+      "pos": "M"
+     },
+     {
+      "n": "E. Elmas",
+      "pos": "M"
+     },
+     {
+      "n": "C. De Ketelaere",
+      "pos": "M"
+     },
+     {
+      "n": "N. Zalewski",
+      "pos": "M"
+     },
+     {
+      "n": "N. Krstović",
+      "pos": "F"
+     }
+    ],
+    "492": [
+     {
+      "n": "V. Milinković-Savić",
+      "pos": "G"
+     },
+     {
+      "n": "Rafa Marín",
+      "pos": "D"
+     },
+     {
+      "n": "B. Badiashile",
+      "pos": "D"
+     },
+     {
+      "n": "M. Olivera",
+      "pos": "D"
+     },
+     {
+      "n": "G. Di Lorenzo",
+      "pos": "M"
+     },
+     {
+      "n": "B. Gilmour",
+      "pos": "M"
+     },
+     {
+      "n": "S. McTominay",
+      "pos": "M"
+     },
+     {
+      "n": "C. Favasuli",
+      "pos": "M"
+     },
+     {
+      "n": "M. Politano",
+      "pos": "M"
+     },
+     {
+      "n": "N. Lang",
+      "pos": "M"
+     },
+     {
+      "n": "R. Højlund",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570497": {
    "hora": "2026-12-20T20:18:39.510515+01:00",
