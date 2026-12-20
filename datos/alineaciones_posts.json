@@ -4953,10 +4953,150 @@
    }
   },
   "1570500": {
-   "hora": "2026-12-20T13:22:27.098308+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T13:35:47.605722+01:00",
+   "xi": [
+    "E. Audero",
+    "A. Rațiu",
+    "P. Ciss",
+    "Mujaid Sadick",
+    "Adrià Pedrosa",
+    "Isi Palazón",
+    "Óscar Valentín",
+    "Unai López",
+    "Jorge de Frutos",
+    "Sergio Camello",
+    "Álvaro García",
+    "Alfonso Herrero",
+    "Diego Murillo",
+    "Fernando Calero",
+    "Ángel Recio",
+    "O. Gonzalez",
+    "David Larrubia",
+    "Rafa Rodríguez",
+    "Pablo Martínez",
+    "Joaquín Muñoz",
+    "Adrián Niño Heredia",
+    "Chupe"
+   ],
+   "banquillo": [
+    "Alemão",
+    "J. Vertrouwd",
+    "G. Tsitaishvili",
+    "Fran Pérez",
+    "R. Nteka",
+    "M. Kumbulla",
+    "I. Balliu",
+    "Rayane Belid",
+    "G. Bouare",
+    "Dani Cárdenas",
+    "Pelayo Fernández",
+    "Álex Pastor",
+    "Adam Aznou Ben Cheikh",
+    "Juan Berrocal",
+    "J. Cajuste",
+    "Juan Cruz",
+    "Ramón Enríquez",
+    "Einar Galilea",
+    "Eneko Jauregi",
+    "J. Fernandez",
+    "Carlos López",
+    "Izan Merino",
+    "Adrián López"
+   ],
+   "equipos": {
+    "728": [
+     {
+      "n": "E. Audero",
+      "pos": "G"
+     },
+     {
+      "n": "A. Rațiu",
+      "pos": "D"
+     },
+     {
+      "n": "P. Ciss",
+      "pos": "D"
+     },
+     {
+      "n": "Mujaid Sadick",
+      "pos": "D"
+     },
+     {
+      "n": "Adrià Pedrosa",
+      "pos": "D"
+     },
+     {
+      "n": "Isi Palazón",
+      "pos": "M"
+     },
+     {
+      "n": "Óscar Valentín",
+      "pos": "M"
+     },
+     {
+      "n": "Unai López",
+      "pos": "M"
+     },
+     {
+      "n": "Jorge de Frutos",
+      "pos": "F"
+     },
+     {
+      "n": "Sergio Camello",
+      "pos": "F"
+     },
+     {
+      "n": "Álvaro García",
+      "pos": "F"
+     }
+    ],
+    "535": [
+     {
+      "n": "Alfonso Herrero",
+      "pos": "G"
+     },
+     {
+      "n": "Diego Murillo",
+      "pos": "D"
+     },
+     {
+      "n": "Fernando Calero",
+      "pos": "D"
+     },
+     {
+      "n": "Ángel Recio",
+      "pos": "D"
+     },
+     {
+      "n": "O. Gonzalez",
+      "pos": "D"
+     },
+     {
+      "n": "David Larrubia",
+      "pos": "M"
+     },
+     {
+      "n": "Rafa Rodríguez",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Martínez",
+      "pos": "M"
+     },
+     {
+      "n": "Joaquín Muñoz",
+      "pos": "M"
+     },
+     {
+      "n": "Adrián Niño Heredia",
+      "pos": "F"
+     },
+     {
+      "n": "Chupe",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550246": {
    "hora": "2026-12-20T13:28:10.856949+01:00",

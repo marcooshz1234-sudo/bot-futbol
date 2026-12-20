@@ -40929,7 +40929,7 @@
   {
     "id": "2026-12-20-pick-seguro-5",
     "fecha": "2026-12-20T15:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Union Berlin – 1899 Hoffenheim · 17:30\n\n🍀 Union Berlin marca menos de 1,5 @1,53\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Union Berlin – 1899 Hoffenheim · 17:30\n\n🍀 Union Berlin marca menos de 1,5 @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -40937,8 +40937,9 @@
       "1575262|Total - Home|Under 1.5"
     ],
     "cuotas": [
-      1.53
-    ]
+      1.57
+    ],
+    "cuotas_revisadas": "2026-12-20T13:35"
   },
   {
     "id": "2026-12-20-loca-th-1500-x50",
@@ -40954,13 +40955,13 @@
       "1570497|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.73,
+      1.8,
       1.62,
-      1.5,
+      1.53,
       1.73,
       1.53,
-      1.57,
-      1.8
+      1.53,
+      1.91
     ],
     "solo_en": [
       "threads"
@@ -40971,7 +40972,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-20T13:35"
   },
   {
     "id": "2026-12-20-loca-th-1520-escudos",
