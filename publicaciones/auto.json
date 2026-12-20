@@ -40604,13 +40604,13 @@
       "1575263|Match Winner|Home"
     ],
     "cuotas": [
-      2.15,
+      2.1,
       2.05,
-      2.3,
+      2.38,
       2.0,
-      1.8,
+      1.75,
       2.3,
-      2.2
+      2.25
     ],
     "ganadores_img": {
       "titulo": "PARTIDOS DE HOY",
@@ -40674,7 +40674,8 @@
         }
       ],
       "lema": "¿QUIÉN SE APUNTA?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-20T10:02"
   },
   {
     "id": "2026-12-20-loca-th-1200-escudos",
