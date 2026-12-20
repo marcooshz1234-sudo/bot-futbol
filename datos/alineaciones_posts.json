@@ -6400,19 +6400,298 @@
    }
   },
   "1570498": {
-   "hora": "2026-12-20T17:55:38.351361+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T18:07:46.405149+01:00",
+   "xi": [
+    "David Soria",
+    "Dani Carvajal",
+    "S. Boselli",
+    "D. Dakonam",
+    "Z. Romero",
+    "J. Mojica",
+    "Andrés García",
+    "N. Gudelj",
+    "Mario Martín",
+    "M. Satriano",
+    "Iván Azón",
+    "M. Ryan",
+    "Nacho Pérez",
+    "Dela",
+    "A. Mandi",
+    "M. Santos",
+    "E. Bardeli",
+    "Hugo Sotelo",
+    "Jon Ander Olasagasti",
+    "Brugui",
+    "P. Ratkov",
+    "Iván Romero"
+   ],
+   "banquillo": [
+    "E. Ünal",
+    "Borja Mayoral",
+    "J. Letáček",
+    "Diego Ferrer",
+    "A. Abqar",
+    "Alberto Risco",
+    "S. Sazonov",
+    "Francho Serrano",
+    "Ramón Terrats",
+    "J. Valou",
+    "Primo",
+    "Ifeanyi Ndukwe",
+    "Yanis Musuayi",
+    "Víctor García",
+    "T. Fernández",
+    "Etta Eyong",
+    "Paco Cortés",
+    "Pablo Cuñat",
+    "A. Calatrava",
+    "Jorge Cabello",
+    "A. Tape",
+    "Pablo Rosón"
+   ],
+   "equipos": {
+    "546": [
+     {
+      "n": "David Soria",
+      "pos": "G"
+     },
+     {
+      "n": "Dani Carvajal",
+      "pos": "D"
+     },
+     {
+      "n": "S. Boselli",
+      "pos": "D"
+     },
+     {
+      "n": "D. Dakonam",
+      "pos": "D"
+     },
+     {
+      "n": "Z. Romero",
+      "pos": "D"
+     },
+     {
+      "n": "J. Mojica",
+      "pos": "D"
+     },
+     {
+      "n": "Andrés García",
+      "pos": "M"
+     },
+     {
+      "n": "N. Gudelj",
+      "pos": "M"
+     },
+     {
+      "n": "Mario Martín",
+      "pos": "M"
+     },
+     {
+      "n": "M. Satriano",
+      "pos": "M"
+     },
+     {
+      "n": "Iván Azón",
+      "pos": "F"
+     }
+    ],
+    "539": [
+     {
+      "n": "M. Ryan",
+      "pos": "G"
+     },
+     {
+      "n": "Nacho Pérez",
+      "pos": "D"
+     },
+     {
+      "n": "Dela",
+      "pos": "D"
+     },
+     {
+      "n": "A. Mandi",
+      "pos": "D"
+     },
+     {
+      "n": "M. Santos",
+      "pos": "D"
+     },
+     {
+      "n": "E. Bardeli",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Sotelo",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Ander Olasagasti",
+      "pos": "M"
+     },
+     {
+      "n": "Brugui",
+      "pos": "M"
+     },
+     {
+      "n": "P. Ratkov",
+      "pos": "F"
+     },
+     {
+      "n": "Iván Romero",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570493": {
-   "hora": "2026-12-20T17:55:38.351361+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-20T18:07:46.405149+01:00",
+   "xi": [
+    "A. Giménez",
+    "Jonny",
+    "N. Tenaglia",
+    "V. Koski",
+    "A. Rebbach",
+    "Angel Pérez",
+    "Pablo Ibáñez",
+    "Antonio Blanco",
+    "Denis Suárez",
+    "Toni Martínez",
+    "L. Boyé",
+    "M. Dituro",
+    "Buba Sangaré",
+    "Víctor Chust",
+    "Bigas",
+    "R. Revivo",
+    "J. Morcillo",
+    "Marc Aguado",
+    "Martim Neto",
+    "Tete Morente",
+    "Fer Niño",
+    "Germán Valera"
+   ],
+   "banquillo": [
+    "Carles Aleñá",
+    "C. Benavídez",
+    "Selu Diallo",
+    "M. Díaz",
+    "Yusi",
+    "Aitor Mañas",
+    "Rubén Montero",
+    "X. Olaiz",
+    "Miguel Rodríguez",
+    "N. Valentini",
+    "G. Swiderski",
+    "Adam Boayar",
+    "Bambo Diaby",
+    "G. Diangana",
+    "Josan",
+    "Ali Houary",
+    "Alejandro Iturbe",
+    "K. Lomónaco",
+    "A. Osorio",
+    "E. Ponce",
+    "Rubén Sánchez",
+    "Gonzalo Villar",
+    "Matia Barzic Gutiérrez"
+   ],
+   "equipos": {
+    "542": [
+     {
+      "n": "A. Giménez",
+      "pos": "G"
+     },
+     {
+      "n": "Jonny",
+      "pos": "D"
+     },
+     {
+      "n": "N. Tenaglia",
+      "pos": "D"
+     },
+     {
+      "n": "V. Koski",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rebbach",
+      "pos": "D"
+     },
+     {
+      "n": "Angel Pérez",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Ibáñez",
+      "pos": "M"
+     },
+     {
+      "n": "Antonio Blanco",
+      "pos": "M"
+     },
+     {
+      "n": "Denis Suárez",
+      "pos": "M"
+     },
+     {
+      "n": "Toni Martínez",
+      "pos": "F"
+     },
+     {
+      "n": "L. Boyé",
+      "pos": "F"
+     }
+    ],
+    "797": [
+     {
+      "n": "M. Dituro",
+      "pos": "G"
+     },
+     {
+      "n": "Buba Sangaré",
+      "pos": "D"
+     },
+     {
+      "n": "Víctor Chust",
+      "pos": "D"
+     },
+     {
+      "n": "Bigas",
+      "pos": "D"
+     },
+     {
+      "n": "R. Revivo",
+      "pos": "D"
+     },
+     {
+      "n": "J. Morcillo",
+      "pos": "M"
+     },
+     {
+      "n": "Marc Aguado",
+      "pos": "M"
+     },
+     {
+      "n": "Martim Neto",
+      "pos": "M"
+     },
+     {
+      "n": "Tete Morente",
+      "pos": "F"
+     },
+     {
+      "n": "Fer Niño",
+      "pos": "F"
+     },
+     {
+      "n": "Germán Valera",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575263": {
-   "hora": "2026-12-20T17:55:38.351361+01:00",
+   "hora": "2026-12-20T18:07:46.405149+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
