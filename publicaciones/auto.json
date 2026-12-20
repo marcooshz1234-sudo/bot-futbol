@@ -40346,7 +40346,7 @@
       "1570497|Match Winner|Away"
     ],
     "cuotas": [
-      1.57,
+      1.5,
       2.05,
       1.8,
       2.35,
@@ -40398,7 +40398,8 @@
         }
       ],
       "lema": "¿CUÁNTOS ACERTAMOS HOY?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-20T07:30"
   },
   {
     "id": "2026-12-20-loca-th-0920-reto",
