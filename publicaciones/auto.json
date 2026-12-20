@@ -40690,7 +40690,7 @@
     "cuotas": [
       1.62,
       1.73,
-      1.73,
+      1.8,
       2.0
     ],
     "solo_redes": true,
@@ -40710,7 +40710,8 @@
     "cuota_bet365": 6.18,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-20T11:05"
   },
   {
     "id": "2026-12-20-loca-th-1220-picks",
