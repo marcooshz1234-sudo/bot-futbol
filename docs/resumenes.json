@@ -1,216 +1,4 @@
 {
-  "2026-11-21": {
-    "dia": "2026-11-21",
-    "total": 32,
-    "cuentas": {
-      "verde": 4,
-      "rojo": 25,
-      "pendiente": 1,
-      "sin_datos": 2,
-      "no_jugo": 0,
-      "sin_resolver": 3
-    },
-    "combis": [
-      {
-        "id": "2026-11-21-ganadores-laliga",
-        "titulo": "🏆 LALIGA - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-loca-th-0020-x100",
-        "titulo": "🎰 COMBI POR 41,03 🎰",
-        "estado": "rojo",
-        "cuota": 41.03
-      },
-      {
-        "id": "2026-11-21-loca-th-0040-ganaambos",
-        "titulo": "⚽🏆 GANA Y AMBOS MARCAN ⚽🏆",
-        "estado": "rojo",
-        "cuota": 35.4
-      },
-      {
-        "id": "2026-11-21-ganadores-premier",
-        "titulo": "🏆 PREMIER LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-ganadores-seriea",
-        "titulo": "🏆 SERIE A - GANADORES",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-loca-th-0300-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-loca-th-0400-duelo",
-        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "rojo",
-        "cuota": 2.14
-      },
-      {
-        "id": "2026-11-21-loca-th-0500-x50",
-        "titulo": "🧨 LA DE x14,51 🧨",
-        "estado": "rojo",
-        "cuota": 14.51
-      },
-      {
-        "id": "2026-11-21-loca-th-0600-hora",
-        "titulo": "🕘 TODO A LAS 15:30 🕘",
-        "estado": "rojo",
-        "cuota": 8.74
-      },
-      {
-        "id": "2026-11-21-loca-th-0700-tapados",
-        "titulo": "🐶 LA DE LOS TAPADOS 🐶",
-        "estado": "rojo",
-        "cuota": 8.13
-      },
-      {
-        "id": "2026-11-21-loca-th-0800-x500",
-        "titulo": "🧨 LA LOCURA DE x40,91 🧨",
-        "estado": "rojo",
-        "cuota": 40.91
-      },
-      {
-        "id": "2026-11-21-ganadores-resto",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-loca-th-0920-escudos",
-        "titulo": "💥 COMBI MANCHESTER CITY – FULHAM 💥",
-        "estado": "rojo",
-        "cuota": 4.49
-      },
-      {
-        "id": "2026-11-21-loca-th-0940-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-loca-th-1000-escudos",
-        "titulo": "🚨 COMBI CHELSEA – LEEDS 🚨",
-        "estado": "rojo",
-        "cuota": 10.49
-      },
-      {
-        "id": "2026-11-21-pick-seguro",
-        "titulo": "Newcastle marca",
-        "estado": "verde",
-        "cuota": 1.53
-      },
-      {
-        "id": "2026-11-21-escalera",
-        "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-loca-th-1100-escudos",
-        "titulo": "🔥 COMBI TOTTENHAM – IPSWICH 🔥",
-        "estado": "rojo",
-        "cuota": 13.88
-      },
-      {
-        "id": "2026-11-21-loca-th-1120-escudos",
-        "titulo": "💥 COMBI BAYER LEVERKUSEN – SC PADERBORN 07 💥",
-        "estado": "rojo",
-        "cuota": 6.27
-      },
-      {
-        "id": "2026-11-21-loca-th-1140-escudos",
-        "titulo": "🔥 COMBI BORUSSIA MÖNCHENGLADBACH – BORUSSIA DORTMUND 🔥",
-        "estado": "rojo",
-        "cuota": 14.52
-      },
-      {
-        "id": "2026-11-21-combi-500",
-        "titulo": "Vamos con la combi del día familia 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-pick-seguro-3",
-        "titulo": "Feyenoord marca en las dos partes",
-        "estado": "verde",
-        "cuota": 1.57
-      },
-      {
-        "id": "2026-11-21-estrella-1557474",
-        "titulo": "Hoy hay partidazo: Manchester City 🆚 Fulham 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-combi-tres",
-        "titulo": "Vamos con la combi del sábado familia 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-boleto-personal",
-        "titulo": "🎯 MI COMBINADA PERSONAL DE HOY 🔥",
-        "estado": "sin_datos",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-21-boleto-personal-th",
-        "titulo": "🎯 MI COMBINADA PERSONAL · x24 🔥",
-        "estado": "sin_datos",
-        "cuota": 23.97
-      },
-      {
-        "id": "2026-11-21-loca-th-1400-escudos",
-        "titulo": "🚨 COMBI PARMA – AS ROMA 🚨",
-        "estado": "pendiente",
-        "cuota": 13.67
-      },
-      {
-        "id": "2026-11-21-loca-th-1420-escudos",
-        "titulo": "🔥 COMBI NICE – PARIS SAINT GERMAIN 🔥",
-        "estado": "rojo",
-        "cuota": 11.24
-      },
-      {
-        "id": "2026-11-21-loca-th-1520-empates",
-        "titulo": "😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨",
-        "estado": "rojo",
-        "cuota": 36.46
-      },
-      {
-        "id": "2026-11-22-loca-th-noche-2130-x100",
-        "titulo": "🤑💸 LA CENTENARIA x48,76 🤑💸",
-        "estado": "rojo",
-        "cuota": 48.76
-      },
-      {
-        "id": "2026-11-22-loca-th-noche-2200-ganaambos",
-        "titulo": "👑⚽ GANA Y AMBOS MARCAN 👑⚽",
-        "estado": "rojo",
-        "cuota": 35.12
-      },
-      {
-        "id": "2026-11-22-loca-th-noche-2330-escudos",
-        "titulo": "⚡ COMBI BARCELONA – VILLARREAL ⚡",
-        "estado": "rojo",
-        "cuota": 5.59
-      }
-    ],
-    "picks": {
-      "verde": 76,
-      "rojo": 55,
-      "total": 138
-    },
-    "texto": "📊 BALANCE DEL SÁBADO: 4 DE 29 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🎰 COMBI POR 41,03 🎰 · 41,03\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 35,40\n❌ 🏆 PREMIER LEAGUE - GANADORES\n✅ 🏆 SERIE A - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,14\n❌ 🧨 LA DE x14,51 🧨 · 14,51\n❌ 🕘 TODO A LAS 15:30 🕘 · 8,74\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 8,13\n❌ 🧨 LA LOCURA DE x40,91 🧨 · 40,91\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI MANCHESTER CITY – FULHAM 💥 · 4,49\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🚨 COMBI CHELSEA – LEEDS 🚨 · 10,49\n✅ Pick que nos gusta mucho para hoy 👀\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI TOTTENHAM – IPSWICH 🔥 · 13,88\n❌ 💥 COMBI BAYER LEVERKUSEN – SC PADERBORN 07 💥 · 6,27\n❌ 🔥 COMBI BORUSSIA MÖNCHENGLADBACH – BORUSSIA DORTMUND 🔥 · 14,52\n❌ Vamos con la combi del día familia 🔥\n✅ Este lo tenemos claro 🔥\n❌ Hoy hay partidazo: Manchester City 🆚 Fulham 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Vamos con la combi del sábado familia 🔥\n❔ 🎯 MI COMBINADA PERSONAL DE HOY 🔥 · faltan datos\n❔ 🎯 MI COMBINADA PERSONAL · x24 🔥 · 23,97 · faltan datos\n⏳ 🚨 COMBI PARMA – AS ROMA 🚨 · 13,67 · pendiente\n❌ 🔥 COMBI NICE – PARIS SAINT GERMAIN 🔥 · 11,24\n❌ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 36,46\n❌ 🤑💸 LA CENTENARIA x48,76 🤑💸 · 48,76\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 35,12\n❌ ⚡ COMBI BARCELONA – VILLARREAL ⚡ · 5,59\n\n✅ 4 acertadas · ❌ 25 falladas · ⏳ 3 sin resolver"
-  },
   "2026-11-22": {
     "dia": "2026-11-22",
     "total": 28,
@@ -6244,5 +6032,31 @@
       "total": 118
     },
     "texto": "📊 BALANCE DEL DOMINGO: 3 DE 35 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆\n❌ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n❌ 🤑 LA DE x51,06 🤑 · 51,06\n❌ 🕘 TODO A LAS 15:00 🕘 · 7,08\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 11,07\n❌ 🧨 LA LOCURA DE x149 🧨\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n✅ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ 💶 RETO: DE 1€ A 261€ 💶\n❔ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · faltan datos\n❌ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12\n⏳ Bologna marca · 1,36 · pendiente\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n❌ 🪜 Reto escalera · Día 2/7\n❔ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · faltan datos\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n❌ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n❔ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · faltan datos\n❔ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n❌ Pick del domingo 🔥 · 1,80\n❌ 🤑 LA DE x26,72 🤑 · 26,72\n❌ Pick de última hora ⚡ · 1,80\n❌ ⚡ COMBI FC SCHALKE 04 – BORUSSIA MÖNCHENGLADBACH ⚡ · 4,83\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 11,70\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🤑💸 COMBI x401 🤑💸\n⏳ Más de 9,5 córners en Deportivo La Coruna–Real Madrid · 1,73 · pendiente\n❌ 🤑💸 LA MILLONARIA x391 🤑💸\n✅ Pick de la Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,57\n❌ Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Pick de córners 🚩 · 1,73\n❌ 🧨 LA CENTENARIA x139 🧨\n❌ 🤑💸 LA DE x46,78 🤑💸 · 46,78\n❌ Combi de 4 picks\n✅ Atalanta o empate · 1,44\n⏳ 🤑💸 LA CENTENARIA x87,67 🤑💸 · 87,67 · pendiente\n❌ 🤑 LA DE x32,26 🤑 · 32,26\n❌ 🤑💸 LA LOCURA DE x180 🤑💸\n⏳ 💰🚀 LA DE x59,55 💰🚀 · 59,55 · pendiente\n⏳ 🤑💸 LA LOCURA DE x267 🤑💸 · pendiente\n⏳ 🔥 COMBI ATHLETIC CLUB – REAL BETIS 🔥 · 6,48 · pendiente\n\n✅ 3 acertadas · ❌ 32 falladas · ⏳ 13 sin resolver"
+  },
+  "2026-12-21": {
+    "dia": "2026-12-21",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-21-loca-th-0030-x100",
+        "titulo": "🤑💸 LA CENTENARIA x59,09 🤑💸",
+        "estado": "pendiente",
+        "cuota": 59.09
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 6
+    },
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
