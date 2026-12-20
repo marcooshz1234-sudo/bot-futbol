@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 15:16",
+ "actualizado": "2026-12-20 15:26",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4607,
-   "hoy": 4,
+   "seguidores": 4608,
+   "hoy": 5,
    "serie": [
     4500,
     4532,
@@ -24,7 +24,7 @@
     4539,
     4565,
     4603,
-    4607
+    4608
    ]
   },
   "facebook": {
@@ -52,13 +52,13 @@
    ]
   }
  },
- "total": 5257,
- "total_hoy": 7,
+ "total": 5258,
+ "total_hoy": 8,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "15:20",
+  "hora": "15:40",
   "dia": "2026-12-20",
-  "titulo": "Combi fc schalke 04 – borussia mönchen"
+  "titulo": "La de los tapados"
  },
  "ayer": {
   "aciertos": 5,
@@ -417,19 +417,19 @@
   },
   "2026-12-20": {
    "instagram": 66,
-   "threads": 4607,
+   "threads": 4608,
    "telegram": 584
   }
  },
  "tipos_instagram": {
-  "Combi loca (reel)": {
-   "posts": 1,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
   "Otros (reel)": {
    "posts": 48,
    "likes_media": 0.3,
+   "comentarios_media": 0.0
+  },
+  "Combi loca (reel)": {
+   "posts": 1,
+   "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
