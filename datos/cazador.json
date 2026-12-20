@@ -95,18 +95,7 @@
    "justa": 1.4,
    "ev": 0.027,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Tenerife",
-   "visitante": "Oviedo",
-   "inicio": "2026-12-20T16:15",
-   "texto": "Oviedo o empate",
-   "cuota": 1.57,
-   "justa": 1.55,
-   "ev": 0.011,
-   "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 0.3
   },
   {
    "local": "Desenzano Calvina",
@@ -117,18 +106,7 @@
    "justa": 1.86,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Santa Clara",
-   "visitante": "Vitória SC",
-   "inicio": "2026-12-20T21:30",
-   "texto": "Ambos marcan en Santa Clara–Vitória SC",
-   "cuota": 1.91,
-   "justa": 1.95,
-   "ev": -0.019,
-   "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 0.3
   },
   {
    "local": "Treviso",
@@ -139,11 +117,11 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-20T04:46",
+  "hora": "2026-12-20T05:06",
   "revisadas": 0,
   "mejor": null
  },
