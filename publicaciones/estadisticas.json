@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 17:52",
+ "actualizado": "2026-12-20 18:03",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -54,11 +54,11 @@
  },
  "total": 5258,
  "total_hoy": 8,
- "likes_hoy": 1,
+ "likes_hoy": 2,
  "proximo": {
-  "hora": "17:55",
+  "hora": "18:20",
   "dia": "2026-12-20",
-  "titulo": "Os dejo la combi del getafe – levante"
+  "titulo": "La centenaria x87,67"
  },
  "ayer": {
   "aciertos": 5,
@@ -422,14 +422,14 @@
   }
  },
  "tipos_instagram": {
-  "Combi loca (reel)": {
-   "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
   "Otros (reel)": {
    "posts": 47,
    "likes_media": 0.3,
+   "comentarios_media": 0.0
+  },
+  "Combi loca (reel)": {
+   "posts": 2,
+   "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
