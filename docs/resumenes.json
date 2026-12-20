@@ -5939,14 +5939,14 @@
   },
   "2026-12-20": {
     "dia": "2026-12-20",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -5990,13 +5990,19 @@
         "titulo": "🧨 LA LOCURA DE x149 🧨",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-20-loca-th-0600-lista-ambos",
+        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 41
+      "total": 43
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n⏳ 🕘 TODO A LAS 15:00 🕘 · 7,08 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,07 · pendiente\n⏳ 🧨 LA LOCURA DE x149 🧨 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽ · pendiente\n⏳ 🤑 LA DE x51,06 🤑 · 51,06 · pendiente\n⏳ 🕘 TODO A LAS 15:00 🕘 · 7,08 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,07 · pendiente\n⏳ 🧨 LA LOCURA DE x149 🧨 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
