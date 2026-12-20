@@ -30639,6 +30639,12 @@
    },
    {
     "equipo": 535,
+    "jugador": "H. Abaida",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 535,
     "jugador": "C. Dotor",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -30677,18 +30683,6 @@
     "equipo": 535,
     "jugador": "J. Salinas",
     "tipo": "Missing Fixture",
-    "motivo": "Broken Nose"
-   },
-   {
-    "equipo": 535,
-    "jugador": "D. Lorenzo",
-    "tipo": "Questionable",
-    "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 535,
-    "jugador": "J. Salinas",
-    "tipo": "Questionable",
     "motivo": "Broken Nose"
    }
   ],
@@ -31337,12 +31331,6 @@
    },
    {
     "equipo": 797,
-    "jugador": "A. Boayar",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 797,
     "jugador": "F. Buonanotte",
     "tipo": "Missing Fixture",
     "motivo": "Suspended"
@@ -31673,7 +31661,7 @@
   "1653669": [],
   "1575579": []
  },
- "ultima": "2026-12-20T00:34:03.955140+01:00",
+ "ultima": "2026-12-20T01:06:03.146948+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
