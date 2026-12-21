@@ -42085,5 +42085,36 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-21-loca-th-1400-x50",
+    "fecha": "2026-12-21T14:00",
+    "texto": "💰🚀 LA DE x56,43 💰🚀\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n✅ +1,5 goles en la 2ª parte\n✅ Gana el Eldense\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n✅ Joao Gomes: 1+ tiros\n✅ +1,5 goles en la 2ª parte\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n✅ +10,5 córners\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 56,43 aprox. · 10€ → 564€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1570074|Goals Over/Under - Second Half|Over 1.5",
+      "1570074|Match Winner|Away",
+      "1557521|Away Player Shots|Joao Gomes - 1",
+      "1557521|Goals Over/Under - Second Half|Over 1.5",
+      "1570494|Corners Over Under|Over 10.5",
+      "1570494|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.91,
+      2.7,
+      1.83,
+      1.73,
+      1.95,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 56.43,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
