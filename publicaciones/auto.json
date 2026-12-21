@@ -41809,7 +41809,7 @@
     ],
     "cuotas": [
       2.0,
-      2.62,
+      2.75,
       2.7,
       2.0,
       2.25,
@@ -41825,6 +41825,7 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-21T08:05"
   }
 ]
