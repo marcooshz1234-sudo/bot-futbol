@@ -13076,5 +13076,27 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-21-escalera",
+    "fecha": "2026-12-21T11:00",
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🇪🇸 Athletic Club – Real Betis · 21:00 (La Liga)\n🍀 Betis o empate\n\n🔎 Por qué: el Betis solo ha perdido 1 de sus últimos 10 partidos fuera de casa y lleva 7 seguidos sin perder como visitante. El Athletic no ha ganado 7 de sus últimos 10 en San Mamés.\n\n📈 Cuota @1,91\n💶 20,00€ → 38,20€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1570494|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "proponer_escalera.py 21/12 09:39",
+    "prob_estimada": 0.65
   }
 ]
