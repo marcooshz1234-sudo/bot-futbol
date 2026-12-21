@@ -75,6 +75,9 @@ def main():
         # da igual por qué no salió; si no salió, no hay verde
         if o_ is not None and not _ya_salio(o_):
             continue
+        # 21/12: Marcos borró del canal la escalera del Villa (msg 956); lo borrado no se celebra (ni verde ni rojo)
+        if p["id"] in borrados_ids():
+            continue
         if p.get("picks") and p["id"] not in hechos and clave(p) in celebrados and p.get("estado") == "verde":
             print("Verde repetido (misma selección ya celebrada):", p["id"])
             hechos.add(p["id"])
@@ -318,6 +321,10 @@ def gemelos_threads(cola, ahora):
 NOMBRES = [("pick-seguro-2", "Segundo pick"), ("pick-seguro-3", "Otro pick"), ("pick-seguro-4", "Otro pick"), ("pick-seguro", "Pick del día"), ("escalera", "Reto escalera"),
            ("combi-tres", "Combi del día"), ("combi-partido", "Combi del partido"), ("combi-loca", "La loca"),
            ("combi-multi", "Combi larga"), ("combi-", "Combi"), ("pick-", "Pick")]
+
+
+def borrados_ids():
+    return set(leer(RAIZ / "publicaciones" / "borrados.json", []) or [])
 
 
 def _ya_salio(p):
