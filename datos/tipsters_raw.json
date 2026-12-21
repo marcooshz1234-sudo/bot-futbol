@@ -1490,20 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48165",
-   "fecha": "2026-12-15T13:54",
-   "texto": "📍TENEMOS ESTA APUESTA PENDIENTE",
-   "foto": false,
-   "visto": "2026-12-15T13:56"
-  },
-  {
-   "id": "-1001468963672/48168",
-   "fecha": "2026-12-15T14:02",
-   "texto": "📍TENEMOS ESTA APUESTA PENDIENTE",
-   "foto": false,
-   "visto": "2026-12-15T14:09"
-  },
-  {
    "id": "-1001468963672/48167",
    "fecha": "2026-12-15T14:02",
    "texto": "",
@@ -2976,6 +2962,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-21T12:09"
+  },
+  {
+   "id": "-1001468963672/48382",
+   "fecha": "2026-12-21T12:10",
+   "texto": "🧠 STAKE 3 (Invertimos 3%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable",
+   "foto": false,
+   "visto": "2026-12-21T12:22"
+  },
+  {
+   "id": "-1001468963672/48381",
+   "fecha": "2026-12-21T12:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-21T12:22",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48381.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
