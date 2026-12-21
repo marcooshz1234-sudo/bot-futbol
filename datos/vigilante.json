@@ -310,7 +310,9 @@
   "repe-2026-12-21-1557521|To Win Either Half|Away": "2026-12-21T09:44",
   "repe-2026-12-21-1557521|Total - Away|Over 1.5": "2026-12-21T09:44",
   "bucle-avisos-2026122110": "2026-12-21T10:04",
-  "bucle-combis_semana-2026122110": "2026-12-21T10:04"
+  "bucle-combis_semana-2026122110": "2026-12-21T10:04",
+  "bucle-avisos-2026122111": "2026-12-21T11:05",
+  "bucle-combis_semana-2026122111": "2026-12-21T11:05"
  },
  "abiertos": [
   {
@@ -318,52 +320,48 @@
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 7.5): Vamos con el pick de hoy familia 🔥"
   },
   {
-   "clave": "repe-2026-12-21-1570494|Away Player Shots|Nelson Deossa - 2",
-   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2330-escudos, estrella-1570494)"
-  },
-  {
-   "clave": "repe-2026-12-21-1557521|Double Chance|Draw/Away",
-   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0100-x50)"
-  },
-  {
-   "clave": "repe-2026-12-21-1570074|Anytime Goal Scorer|Alvaro Marin",
-   "t": "🔁 21/12: el mismo pronóstico en 6 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
-  },
-  {
-   "clave": "repe-2026-12-21-1557521|Away Player Shots|Joao Gomes - 1",
-   "t": "🔁 21/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100, loca-th-0900-x50, loca-th-1000-x50, loca-th-1100-x50, loca-th-1130-x50)"
-  },
-  {
    "clave": "repe-2026-12-21-1570494|Double Chance|Draw/Away",
    "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2330-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-21-1570494|Away Player Shots|Nelson Deossa - 2",
+   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2330-escudos, estrella-1570494)"
   },
   {
    "clave": "repe-2026-12-21-1570074|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 21/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100, loca-th-0900-x50, loca-th-1000-x50, loca-th-1100-x50, loca-th-1130-x50)"
   },
   {
-   "clave": "repe-2026-12-21-1570074|Match Winner|Away",
-   "t": "🔁 21/12: el mismo pronóstico en 11 posts (loca-th-noche-2130-x500, loca-th-0030-x100, loca-th-0100-x50, loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50, loca-th-1030-x500, loca-th-1100-x50, loca-th-1230-x500, loca-th-1130-x50, loca-th-1930-x500)"
+   "clave": "repe-2026-12-21-1570074|Anytime Goal Scorer|Alvaro Marin",
+   "t": "🔁 21/12: el mismo pronóstico en 6 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
+  },
+  {
+   "clave": "repe-2026-12-21-1557521|Double Chance|Draw/Away",
+   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0100-x50)"
+  },
+  {
+   "clave": "repe-2026-12-21-1557521|Away Player Shots|Joao Gomes - 1",
+   "t": "🔁 21/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100, loca-th-0900-x50, loca-th-1000-x50, loca-th-1100-x50, loca-th-1130-x50)"
   },
   {
    "clave": "repe-2026-12-21-1570494|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 21/12: el mismo pronóstico en 7 posts (loca-th-noche-2130-x500, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-0900-x50, loca-th-1000-x50, loca-th-1100-x50, loca-th-1130-x50)"
   },
   {
-   "clave": "repe-2026-12-21-1557521|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 21/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0100-x50, loca-th-0900-x50, loca-th-1000-x50, loca-th-1100-x50, loca-th-1130-x50)"
+   "clave": "repe-2026-12-21-1570074|Match Winner|Away",
+   "t": "🔁 21/12: el mismo pronóstico en 11 posts (loca-th-noche-2130-x500, loca-th-0030-x100, loca-th-0100-x50, loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50, loca-th-1030-x500, loca-th-1100-x50, loca-th-1230-x500, loca-th-1130-x50, loca-th-1930-x500)"
   },
   {
    "clave": "repe-2026-12-21-1570494|Corners Over Under|Over 10.5",
    "t": "🔁 21/12: el mismo pronóstico en 10 posts (loca-th-0030-x100, loca-th-0100-x50, loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50, loca-th-1030-x500, loca-th-1100-x50, loca-th-1230-x500, loca-th-1130-x50, loca-th-1930-x500)"
   },
   {
-   "clave": "repe-2026-12-21-1570074|Corners Over Under|Over 9.5",
-   "t": "🔁 21/12: el mismo pronóstico en 5 posts (loca-th-0100-x50, loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
+   "clave": "repe-2026-12-21-1557521|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 21/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0100-x50, loca-th-0900-x50, loca-th-1000-x50, loca-th-1100-x50, loca-th-1130-x50)"
   },
   {
-   "clave": "repe-2026-12-21-1557521|Anytime Goal Scorer|Morgan Rogers",
-   "t": "🔁 21/12: el mismo pronóstico en 4 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
+   "clave": "repe-2026-12-21-1570074|Corners Over Under|Over 9.5",
+   "t": "🔁 21/12: el mismo pronóstico en 5 posts (loca-th-0100-x50, loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
   },
   {
    "clave": "repe-2026-12-21-1557521|Total - Away|Over 1.5",
@@ -374,11 +372,15 @@
    "t": "🔁 21/12: el mismo pronóstico en 4 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
   },
   {
-   "clave": "bucle-avisos-2026122110",
+   "clave": "repe-2026-12-21-1557521|Anytime Goal Scorer|Morgan Rogers",
+   "t": "🔁 21/12: el mismo pronóstico en 4 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1230-x500, loca-th-1930-x500)"
+  },
+  {
+   "clave": "bucle-avisos-2026122111",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122110",
+   "clave": "bucle-combis_semana-2026122111",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -386,8 +388,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-21T10:54",
+ "revisado": "2026-12-21T11:05",
  "historial": [
+  {
+   "hora": "2026-12-21T11:05",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122111"
+  },
+  {
+   "hora": "2026-12-21T11:05",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122111"
+  },
   {
    "hora": "2026-12-21T10:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -677,16 +689,6 @@
    "hora": "2026-12-20T15:16",
    "t": "⚔️ 20/12: se contradicen (pick-claude-celta-o-empate: Double Chance|Home/Draw ↔ loca-th-0920-reto: Match Winner|Away)",
    "k": "choca-2026-12-20-1570496|Double Chance|Home/Draw-1570496|Match Winner|Away"
-  },
-  {
-   "hora": "2026-12-20T15:06",
-   "t": "🔧 El paso «avisos» del bot ha fallado 10 veces en la última hora",
-   "k": "bucle-avisos-2026122015"
-  },
-  {
-   "hora": "2026-12-20T15:06",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 10 veces en la última hora",
-   "k": "bucle-combis_semana-2026122015"
   }
  ]
 }
