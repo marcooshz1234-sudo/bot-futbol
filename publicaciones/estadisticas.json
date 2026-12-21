@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 12:26",
+ "actualizado": "2026-12-21 12:36",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4608,
-   "hoy": 1,
+   "seguidores": 4609,
+   "hoy": 2,
    "serie": [
     4532,
     4531,
@@ -24,7 +24,7 @@
     4565,
     4603,
     4607,
-    4608
+    4609
    ]
   },
   "facebook": {
@@ -51,13 +51,13 @@
    ]
   }
  },
- "total": 5261,
- "total_hoy": 3,
+ "total": 5262,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "13:00",
   "dia": "2026-12-21",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Combi x56,43"
  },
  "ayer": {
   "aciertos": 8,
@@ -421,7 +421,7 @@
   },
   "2026-12-21": {
    "instagram": 66,
-   "threads": 4608,
+   "threads": 4609,
    "telegram": 587
   }
  },
