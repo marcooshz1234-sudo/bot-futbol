@@ -6035,14 +6035,14 @@
   },
   "2026-12-21": {
     "dia": "2026-12-21",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -6050,13 +6050,19 @@
         "titulo": "🤑💸 LA CENTENARIA x59,09 🤑💸",
         "estado": "pendiente",
         "cuota": 59.09
+      },
+      {
+        "id": "2026-12-21-loca-th-0100-x50",
+        "titulo": "🎰 COMBI x31,04 🎰",
+        "estado": "pendiente",
+        "cuota": 31.04
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 6
+      "total": 8
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · pendiente\n⏳ 🎰 COMBI x31,04 🎰 · 31,04 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
