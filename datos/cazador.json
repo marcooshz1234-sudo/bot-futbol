@@ -95,7 +95,7 @@
    "justa": 2.12,
    "ev": 0.039,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Rio Ave",
@@ -106,7 +106,7 @@
    "justa": 1.45,
    "ev": 0.035,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Universitatea Craiova",
@@ -117,11 +117,11 @@
    "justa": 1.46,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-21T14:29",
+  "hora": "2026-12-21T14:50",
   "revisadas": 0,
   "mejor": null
  },
