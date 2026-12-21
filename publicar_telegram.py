@@ -115,6 +115,24 @@ def solo_cuota_fuera(motivo, p):
     return bool(partes) and all(re.match(r"(pata de más de|una pata a|cuota \d)", m) for m in partes)
 
 
+def plan_b(p, cola):
+    """21/12 (Marcos: «pon 2 jugadores ordenados por prioridad; si sale titular uno, que entre ese, y si no, el otro»).
+    Un post con "solo_si_no_sale": "<id de la opción 1>" espera a que se sepa qué pasa con la opción 1: si la 1 sale,
+    este caduca; si la 1 no sale (no es titular, caducada o cancelada), este sigue su camino normal (con su propia
+    comprobación de alineación). None = no es un plan B."""
+    uno = p.get("solo_si_no_sale")
+    if not uno:
+        return None
+    o = next((x for x in cola if x.get("id") == uno), None)
+    if o is None:
+        return None
+    if o.get("mensaje_id") or o.get("enviado"):
+        return "caduca"
+    if o.get("caducada"):
+        return None
+    return "espera"
+
+
 def pausa_contenido(p, control):
     """16/12 13:00 (Marcos: «páralo todo y vamos a revisarlo con lo nuevo»). control.json «pausa_telegram»: true para
     el contenido NUEVO de Telegram (picks, escalera, combis, copias, buenos días…) pero no los verdes, rojos, resúmenes
@@ -448,6 +466,13 @@ def main(objetivo=None):
             continue
         if ambiguo(p.get("error")):
             continue
+        alt = plan_b(p, cola)
+        if alt == "caduca":
+            p["caducada"] = f"salió la opción 1 ({p['solo_si_no_sale']})"
+            cambios += 1
+            continue
+        if alt == "espera":
+            continue
         if not p.get("texto"):   # 16/12: un post sin texto (error al meterlo a mano) tumbaba TODO el bucle (KeyError)
             print(f"Sin texto, no sale: {p['id']}")
             continue
@@ -538,7 +563,8 @@ def main(objetivo=None):
             print(f"{p['id']}: no sale ({al[1]})")
             try:   # 06/12 (Marcos: «y si no sale, que salga otra cosa»)
                 import reemplazo_tg
-                reemplazo_tg.reemplazar(p, cola, ahora)
+                if not any(x.get("solo_si_no_sale") == p["id"] for x in cola):   # 21/12: si tiene plan B, sale el B
+                    reemplazo_tg.reemplazar(p, cola, ahora)
             except Exception as e:
                 print("reemplazo_tg:", e)
             continue

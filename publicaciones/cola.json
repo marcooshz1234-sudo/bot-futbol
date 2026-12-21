@@ -13176,5 +13176,101 @@
       1.53
     ],
     "texto": "Pick de jugador 🎯\n\n🇪🇸 Athletic Club – Real Betis · 21:00 (LaLiga)\n\n🍀 Nico Williams hace 1 o más faltas @1,53\n\n🔎 Por qué:\n• Titular confirmado; nuestro modelo le da un 75 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro»",
+    "id": "2026-12-21-escalera-r2",
+    "fecha": "2026-12-21T12:30",
+    "sel": [
+      "1557521|Match Winner|Home"
+    ],
+    "cuotas": [
+      2.0
+    ],
+    "texto": "🪜 Reto escalera · Día 1/7\n\nEmpezamos de nuevo 💪\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n🍀 Gana el Chelsea\n\n🔎 Por qué: en casa ha ganado 3 de sus 4 últimos partidos de liga (3-0 al Liverpool, 2-1 al Crystal Palace, 2-0 al Manchester).\n\n📈 Cuota @2,00\n💶 20,00€ → 40,00€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro»",
+    "id": "2026-12-21-pick-claude-benfica-goles",
+    "fecha": "2026-12-21T19:00",
+    "sel": [
+      "1575578|Total - Away|Over 2.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "texto": "Pick de la Liga de Portugal 🇵🇹\n\n🇵🇹 Rio Ave – Benfica · 19:45 (Primeira Liga)\n\n🍀 El Benfica marca 3 o más goles @1,50\n\n🔎 Por qué:\n• Ha marcado 3 o más en 7 de sus 8 últimos partidos.\n• El Rio Ave encaja mucho y solo marca primero en 1 de cada 4 partidos.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro»",
+    "id": "2026-12-21-pick-claude-porto-gana",
+    "fecha": "2026-12-21T21:00",
+    "sel": [
+      "1575576|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "texto": "Pick de la Liga de Portugal 🇵🇹\n\n🇵🇹 Famalicão – FC Porto · 21:45 (Primeira Liga)\n\n🍀 Gana el Porto @1,40\n\n🔎 Por qué:\n• Ha ganado 6 de sus 8 últimos partidos (2-1 en Anfield incluido).\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro»",
+    "id": "2026-12-21-pick-claude-chelsea-jugador-1",
+    "fecha": "2026-12-21T20:05",
+    "sel": [
+      "1557521|Player Fouls Committed|Jordan Henderson - 1"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "texto": "Pick de jugador 🎯\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Jordan Henderson hace 1 o más faltas @1,67\n\n🔎 Por qué:\n• Titular; nuestro modelo le da un 63 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro»",
+    "id": "2026-12-21-pick-claude-chelsea-jugador-2",
+    "fecha": "2026-12-21T20:06",
+    "solo_si_no_sale": "2026-12-21-pick-claude-chelsea-jugador-1",
+    "sel": [
+      "1557521|Player Fouls Committed|Danny Welbeck - 1"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Pick de jugador 🎯\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Danny Welbeck hace 1 o más faltas @1,44\n\n🔎 Por qué:\n• Titular; nuestro modelo le da un 70 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
   }
 ]
