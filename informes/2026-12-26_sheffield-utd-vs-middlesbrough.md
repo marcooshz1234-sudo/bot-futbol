@@ -1,7 +1,7 @@
 # Sheffield Utd – Middlesbrough
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Bramall Lane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 13:07._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 04:46_

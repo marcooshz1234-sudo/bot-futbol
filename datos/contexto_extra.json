@@ -19,9 +19,9 @@
    "de": 22
   },
   "tiempo": {
-   "lluvia_mm": 0.3,
-   "viento_kmh": 14.1,
-   "temperatura": 13.7
+   "lluvia_mm": 0.9,
+   "viento_kmh": 14.9,
+   "temperatura": 13.9
   },
   "arbitro": {
    "nombre": "Gorka Etayo Herrera",
@@ -56,8 +56,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 7.7
+   "viento_kmh": 5.2,
+   "temperatura": 8.1
   }
  },
  "1570494": {
@@ -80,14 +80,14 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 2.0,
-   "viento_kmh": 11.2,
-   "temperatura": 12.4
+   "lluvia_mm": 0.1,
+   "viento_kmh": 12.5,
+   "temperatura": 12.6
   },
   "arbitro": {
    "nombre": "Jesus Gil Manzano",
-   "partidos": 6,
-   "tarjetas": 5.0
+   "partidos": 8,
+   "tarjetas": 4.9
   }
  },
  "1557521": {
@@ -111,8 +111,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.8,
-   "temperatura": 8.6
+   "viento_kmh": 16.6,
+   "temperatura": 8.7
   }
  },
  "1576569": {
@@ -136,13 +136,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.1,
-   "temperatura": 12.7
+   "viento_kmh": 10.6,
+   "temperatura": 12.5
   },
   "arbitro": {
    "nombre": "D. Rosa",
-   "partidos": 7,
-   "tarjetas": 5.3
+   "partidos": 5,
+   "tarjetas": 5.4
   }
  },
  "1575574": {
@@ -166,8 +166,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.3,
-   "temperatura": 9.7
+   "viento_kmh": 4.0,
+   "temperatura": 9.6
   }
  },
  "1575578": {
@@ -190,9 +190,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.4,
-   "viento_kmh": 15.8,
-   "temperatura": 14.1
+   "lluvia_mm": 0.1,
+   "viento_kmh": 14.8,
+   "temperatura": 14.6
   }
  },
  "1575580": {
@@ -216,8 +216,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.8,
-   "temperatura": 12.7
+   "viento_kmh": 9.9,
+   "temperatura": 12.9
+  },
+  "arbitro": {
+   "nombre": "David Rafael Oliveira da Silva",
+   "partidos": 9,
+   "tarjetas": 6.0
   }
  },
  "1576568": {
@@ -241,8 +246,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.6,
-   "temperatura": 12.0
+   "viento_kmh": 7.3,
+   "temperatura": 12.2
+  },
+  "arbitro": {
+   "nombre": "Jose Bessa",
+   "partidos": 4,
+   "tarjetas": 6.0
   },
   "cuotas": {
    "Away": [
@@ -271,9 +281,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.3,
-   "viento_kmh": 8.7,
-   "temperatura": 12.6
+   "lluvia_mm": 0.4,
+   "viento_kmh": 11.2,
+   "temperatura": 13.1
   },
   "cuotas": {
    "Away": [

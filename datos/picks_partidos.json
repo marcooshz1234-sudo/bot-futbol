@@ -1578,19 +1578,13 @@
    "visitante": "FC Porto",
    "liga": "Primeira Liga",
    "datos": [
-    "El Famalicao ha marcado en 7 de sus últimos 10.",
-    "El FC Porto ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Famalicao llevan 3,2 goles de media (últimos 8).",
     "El FC Porto ha ganado 8 de sus últimos 10.",
-    "El Famalicao no ha ganado en 6 de sus últimos 10."
+    "El Famalicao no ha ganado en 6 de sus últimos 10.",
+    "El FC Porto no ha perdido fuera en sus últimos 6 partidos (5V 1E).",
+    "El FC Porto ha marcado 2 o más en 8 de sus últimos 10.",
+    "El Famalicao ha encajado 2 o más en 4 de sus últimos 10."
    ],
    "picks": [
-    {
-     "sel": "1575576|Total - Home|Over 0.5",
-     "texto": "Famalicao marca",
-     "cuota": 1.8,
-     "prob": 0.58
-    },
     {
      "sel": "1575576|Match Winner|Away",
      "texto": "Gana el FC Porto",
@@ -1606,7 +1600,7 @@
     {
      "sel": "1575576|Total - Away|Over 1.5",
      "texto": "FC Porto marca 2 o más",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "prob": 0.38
     }
    ]

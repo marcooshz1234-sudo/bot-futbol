@@ -1,15 +1,15 @@
 # Próximos partidos
 
-_Actualizado el 21/12/2026 06:30 (hora España). Partidos guardados en la base de datos: 3535._
+_Actualizado el 21/12/2026 13:07 (hora España). Partidos guardados en la base de datos: 3535._
 
 
 ## Lunes 21/12
 - 19:00 · Liga I · [Universitatea Craiova – Oţelul](informes/2026-12-21_universitatea-craiova-vs-otelul.md) · 1X2: 1.25 / 5.00 / 11.00
-- 19:45 · Primeira Liga · [Rio Ave – Benfica](informes/2026-12-21_rio-ave-vs-benfica.md) · 1X2: 19.00 / 8.50 / 1.12
+- 19:45 · Primeira Liga · [Rio Ave – Benfica](informes/2026-12-21_rio-ave-vs-benfica.md) · 1X2: 19.00 / 8.50 / 1.11
 - 20:30 · Segunda División · [Celta de Vigo II – Eldense](informes/2026-12-21_celta-de-vigo-ii-vs-eldense.md) · 1X2: 2.70 / 3.10 / 2.70
 - 21:00 · LaLiga · [Athletic Club – Real Betis](informes/2026-12-21_athletic-club-vs-real-betis.md) · 1X2: 1.90 / 3.80 / 3.75
 - 21:00 · Premier League · [Chelsea – Aston Villa](informes/2026-12-21_chelsea-vs-aston-villa.md) · 1X2: 2.00 / 3.80 / 3.40
-- 21:45 · Primeira Liga · [Famalicao – FC Porto](informes/2026-12-21_famalicao-vs-fc-porto.md) · 1X2: 8.00 / 4.50 / 1.40
+- 21:45 · Primeira Liga · [Famalicao – FC Porto](informes/2026-12-21_famalicao-vs-fc-porto.md) · 1X2: 8.50 / 4.50 / 1.40
 
 ## Martes 22/12
 - 19:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-22_fc-porto-b-vs-sporting-cp-b.md) · 1X2: 3.70 / 3.50 / 1.80
