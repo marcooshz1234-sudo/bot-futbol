@@ -1,7 +1,7 @@
 # Portsmouth – Watford
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Fratton Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 13:07._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 06:30_

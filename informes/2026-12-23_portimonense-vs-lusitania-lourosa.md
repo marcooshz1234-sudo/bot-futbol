@@ -1,7 +1,7 @@
 # Portimonense – Lusitânia Lourosa
 **Segunda Liga** · Regular Season - 15 · 23/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 13:07._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 13:07_
