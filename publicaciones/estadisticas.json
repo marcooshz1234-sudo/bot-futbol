@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 21:59",
+ "actualizado": "2026-12-21 22:10",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -38,8 +38,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 588,
-   "hoy": 3,
+   "seguidores": 589,
+   "hoy": 4,
    "serie": [
     573,
     577,
@@ -47,17 +47,17 @@
     576,
     581,
     585,
-    588
+    589
    ]
   }
  },
- "total": 5261,
- "total_hoy": 3,
+ "total": 5262,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "22:00",
+  "hora": "22:30",
   "dia": "2026-12-21",
-  "titulo": "Combi x378"
+  "titulo": "Córners de mañana"
  },
  "ayer": {
   "aciertos": 8,
@@ -422,7 +422,7 @@
   "2026-12-21": {
    "instagram": 66,
    "threads": 4607,
-   "telegram": 588
+   "telegram": 589
   }
  },
  "tipos_instagram": {
