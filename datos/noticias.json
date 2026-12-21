@@ -1,186 +1,72 @@
 {
- "1570074": [
+ "1576571": [],
+ "1576572": [
   {
-   "titulo": "El Eldense se aleja del descenso a costa del filial del Celta",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeHZGcnJ2VTZiZXdPa1dJRUJ3dkw5cnhaRmJYSmNrNFhGcGJFNW9kNjFGTlNhUGZFRF9HNDlkUHA5cXBuYmdVak9CRWk2NDNnN2VGRml5Snpta1VNLWdJVzNzN0E4R2V1cHRmem9yMlZjWG9aNzFOYmg4S2FpVHRTRXZvQzd5M1JLbjMyTGs0WFNjYVlOZWZ2VXhCcjZFU2t4c2FaZ2lEd1ZuWjZtSHl4cTY2MGliZENJYW5xYjZNRjUwQWxn0gHSAUFVX3lxTE4wMExfMGRmU1ZuQXJENk9IcllHaVAyVFhNd1RORXFQdllEMlFSYzBNTmxSV3ZIcFJzMWFKZ1BPTDI0eThoX3YwM2M3YnVJcUlPR0JodE1ZNGJvdnh6d1ZCTWdxZVZIeEZBQ2RvQUpTeEM0ZmliUzgzSEx0emFSeGFXSDJTa09veU5fb1V2Z3NDbXo1ZkZIV09RVnI1dGhJQ3hKZ3VxdTVpM2s3U0tjVTFWWFAtTFRZWHQ1YlUtRkg5LWhkckhfWjdMOTAyMDd5el9zQQ?oc=5",
-   "fecha": "2026-12-21T22:58",
-   "equipo": "Eldense",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "El uno a uno del Fortuna ante el Eldense: nueva lesión, remontada en contra y descenso para cerrar 2026",
-   "fuente": "Metropolitano.gal",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWtpZi1jZndYY1dnVG9nVUUyVW5MbFJFRUV6RHlRVXNJbG5wLWZFRkRBdzh5ZUZqU2pTaTFvYjRXcXBzZENWV1RZUU53NHRVQkt4THdzbWxVY1pjbmc0NHVBYmgzQ3ZhdUgwckRnUlVlZEhITklwNVNMalJQVlNGczVlbDY5VnkyTm0zNFF1M3B5Q2xHdEtQWFlvWXRIZG9VTlRJMm1PZEpPODhvUW9iS09EbUtaS2RrZ1JnbXN4RnRpSlNJaDV3ZXF1bVlkdmpjZG9ZUjVRWGM4UdIB3wFBVV95cUxPcWJNb3JZN01kek13dndVZTRvSEE0SzUyRkhQZjZpZ2dzZzFyTUVuUkdRbjgxX0dMcmhzdHJnam83RlRVdkdEOHRxS1BxaW1tNEhhSmR0X0VaMW4tUGYxb0huWGtmUEU5dklPZmFvbWtCVmNycGVXd241Ym83R2U1WFVBa05KSUpKVXlUbzdaeWMwYzhKR1VwMTZfSkNoTHMxS0duWFlQZy1xRS1YWDhSVk9Bcm9HZEkxSFluVkVIOUdlYVNqRmVibWU1WlJCTF9DTWZfbUp1dzNyYzN3VUIw?oc=5",
-   "fecha": "2026-12-21T22:56",
-   "equipo": "Eldense",
-   "tipos": [
-    "baja",
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Roberto López baila bajo la lluvia",
-   "fuente": "Diario AS",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTdBWTNEQmtNYTdnMEkydEV1VnlOWnZhWDRuYk14ZnpqN1V1S2hLeWRhbE15Q1VPR21ZeFdRRHEzMWs2X1NZMXhjWDduZkluajZLdWcteTZIbTBvOS1YZldOX1pCZWFSa25qMGpMaUw1cU5wS3E5bzdZdUJUTmotQ9IBlAFBVV95cUxQYlItSzJtX1RSblZJc0J6Vnh6M2hlbGdzRUlTaWFoVkFLcnlLcWYzUG0tNi1KZVl6WHBDT3dGZzQ1cGREMllLQnRZRXppZjFJZ0pBSTZRMHhyNDVDdzN1dTMwazhpOGJWU0d6ZnRNTmZEMHhjOU9LQTlsNjJaWXB5UHhhRmRua3hPQXRObWZiMHlnVU9U?oc=5",
-   "fecha": "2026-12-21T22:55",
-   "equipo": "Eldense",
-   "tipos": [
-    "clima"
-   ]
-  },
-  {
-   "titulo": "El CD Eldense gana en Vigo a base de golazos y despide el año con siete puntos de ventaja sobre el descenso",
-   "fuente": "Plaza Deportiva",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNT2JJWDQxRmNxSTRISVFRRWYwYlVzbEh4RmdpSFRORVFua1d1b1Vya3EtRk0ya2pPX3pHZDdtRTBBcFBGbkdKRUNDeDM1SjhmQk9zUXY3VmFxYU5SSzAtVThsUmlxZm1IajkzejZ2MFNrbTdyTzByS2l6UkZEaXR1bEo1TGhham1qaUtCTEJCVVViNGFjd1ZaRXZMc3NsSW16S1E0UUNmeV91NWJaclY5V0xjVnhUTmYwblN2VVg5TjFaUDRyZElKcFd6WUFPQlpqNjAtOW5VcHJFVUZXZjAzUGwyRUlrcERlMzFYX0RZLWh5SnhjSEpHODNOdHRxMG8?oc=5",
-   "fecha": "2026-12-21T22:54",
-   "equipo": "Eldense",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "El Eldense remonta al Celta Fortuna y se aleja de la zona baja",
-   "fuente": "Europa Press",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXo5eGJiM1Q4aEhtWVhzQ0NSaFJuT0hzZ1NlT3J6VmpBMWxoYWVuTkY4Mjg5MVJjNFJSamh6OUhFanZrMVFBb2pwbW9hamIwallZUGJ2Y0NibXRqN3BRdndPTmZtNHlaZzVzU3JsaW9wVWQ0ZzE1Tko3VzhwVEdJVW5PdUx6eVBwWTdnek5hU21LaEpmM3pDa1gtbzd4MzFrZVFYSERXUlRUUVAxTTk2VGZzSzNSSVIwcVQ5eFVpZw?oc=5",
-   "fecha": "2026-12-21T22:28",
-   "equipo": "Eldense",
+   "titulo": "Jhon Durán, otra lesión en Benfica",
+   "fuente": "AS Colombia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYlNraWZmSW02SzZFb1g5dnlJek1rVml3V3RTc1Y0LWg2RzhNWnhrVm9IYlNKRE5SM1kxbUtzb1c1cXZUWWNiUXV5TlZpbm9zdXVnZEVCV2M4YVR0NWhpbWhKUUpXRDU3NF9XajFiRVdBNUZZd05ZU1Vocmd5NmVralpaaE1vdmEyVDcwUmJNdTVEcS1kVUtRSGNTN1V6Q0ZxYkHSAbYBQVVfeXFMT19EYXZ5RHAxQU5DaWFObDdleThiT1FzbHJMSXg5QWpnd082eUQxcFJPUG1vQTdrM2pUWFl6REhFTHlIMFBfdk1leXVHRVI4bmRUS2oyU0NhNVZSbVlEVDE2aGx3dFlvTF9CTkhqWnZSMkFPbWtRdE0xbmJKVWVoaGRVZm90aGttTXl3ODRkZFAzUDhhQmFVcXFnVk1KbHhSTjZYV2ROVEszOWZGdG9wNk9uU21yd0E?oc=5",
+   "fecha": "2026-12-21T19:55",
+   "equipo": "Tondela",
    "tipos": [
     "baja"
    ]
   },
   {
-   "titulo": "Luis García, contra el VAR: «Nos estamos cargando el fútbol»",
+   "titulo": "Rafa Silva y Jhon Durán, fuera del Rio Ave-Benfica por lesión",
    "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM1hYSU5KV3VNTXhPS0NsT0NCd1EyekctVVZzM0hRZFo5OVAyemRRLTZWTl9wVjZYaVBZQUlzQXdRMExZbHFNeTIzS3NLajRhNkg0aGxjNGlzMWdENGlTRkJtb2QwTUlvWnVieUR2RTVtdVhKOThNc3FJLVo2VzR5QlQ1OUxBS0tLM3pqWGw5WThhWTBPa3BELUZiaVdlZEVmRFpj?oc=5",
-   "fecha": "2026-12-20T18:42",
-   "equipo": "Celta de Vigo II",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEVDQUR6SXpRSjA5cFN4Vk4wOXJmSnFNMnp5bVhqVlZiZnF2U0hhZ0dOSTJjMEt1a3k4TG1zS2FBOW1MTnFsNWFfQm0xRE5nalc5THV2bFRqaWxZNUI1c1dCWHlNcURZMDlwemtHLU1oekJmc1pQTmxHR3ItemVnZ3ZsU1lSdTN6X2lTTTFSUlo5RUxtTzZtdFQyTDNLd1NsMDRMNVdIR2Y?oc=5",
+   "fecha": "2026-12-21T19:31",
+   "equipo": "Tondela",
    "tipos": [
-    "arbitro"
+    "baja"
    ]
   },
   {
-   "titulo": "Resumen, goles y highlights del Celta Fortuna 1 - 3 CD Eldense de la jornada 19 de LaLiga Hypermotion",
-   "fuente": "SPORT",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbHdTRkV3OWJkd2liNlZ3Y1lsYm1RMUhNM1NmN0dpY0o3RXlSOG9iNWI2RzJaVF90bnVneGNYM0Zidll6dGQtUGo5MlVITU4yenI2ZkJSMFppRG9EU2p0RmV2TG9zNEpKaFYwenlsUnRlcXBYaWZlT2prMEtLV0Q5d3dSUEpWUmNYNkNyS0hNQmduclpfdHd1XzJkaFY0ejFSS3Q0VkpsLThhZDhzWkHSAa4BQVVfeXFMUGJZemotM3NLS3lnSnM0amx1YTdCZHV1QjZDY2RPTk9xY3ZXSWFRRjFXYTV0eF9KMWQxbmNHWU1FeVVHV3dUMVB2NWdhdGJ0bWJKdXg0eXkzZHNDLWRFdTJaQWNmWVE2TjFiMENma3U4MGZqZGZNVW1pN3NVOFBGTEtDaVFPcXJHSVZSdVQtU2xRYWVvZi1HZ01sSXJJMWQwVnJiRHdRbFYzY2VrQ3hB?oc=5",
-   "fecha": "2026-12-21T23:13",
-   "equipo": "Eldense",
+   "titulo": "futebol-formacao-benfica-b-antevisao-tondela-liga-2-15-jornada-francisco-silva",
+   "fuente": "Site Oficial do Sport Lisboa e Benfica",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDFjanJub2lSRmN0Zkg1NC1fSTZZVktiLUluRGRtUHFfa0NOSXpJYmE3YjJVSVU5YkU0UThfNDRfZzBKNGdCRUpSVkl0c1pQRUJubnBMQWstazhoTkkxT25QZE9OSF9rdzV2ZG85RWdJQk1CVjRMUnFJQTg0cmNRM3Nsa1VubktWTkZUV0JpOEZtRzVQdEJFdFB5eW4yZkl5bDFyc1JrMW9hWS1SckJGYWZfaTRzeVlyTjJGTlN3OWhJTXhkd0lpOWczNEZfaU9pcVlMTThVZDZ2QVhB?oc=5",
+   "fecha": "2026-12-21T21:44",
+   "equipo": "Tondela",
    "tipos": []
   },
   {
-   "titulo": "Celta Fortuna 1-3 Eldense: doblete de Roberto López y gol de Nieto",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFV4YkZnWmJKOV9Fak5PTHBEWElTeWs4cXlfdWtNNFJRcnpKT25wVzR1ODQtX3haQnlvLTNGR0txWkZBd002MU9GTzV6VEV1Z3Y3YXdHNGNmRDdtQXVwOTBNRURRb3VXWW5WNS1OOW1uY3piYzV6cC0xY2w1R3BtOFZ2dGp4WlY3Sm5za3VzWjNWR25udnlCMkZPSzgwd3JRQmpXY05yUWk?oc=5",
-   "fecha": "2026-12-21T23:09",
-   "equipo": "Celta de Vigo II",
+   "titulo": "Carlos Tévez se despide del fútbol",
+   "fuente": "Meridiano.net",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlNCOUtOeTBrNnN3NzZaNzF3NlVhQjRHeUlUdUVYNGxzZ3FiQ0pWR0xJamF3c09KVUxPNm1UOHMyaFN3ZTZHTXJMNjRqT21FekMtT01TVkExelpWVmZQeF82QXFNbUtWdWVDVDBmRFMteE1abzZSRmxQZTBoR0lwQWwxdw?oc=5",
+   "fecha": "2026-12-21T15:40",
+   "equipo": "Tondela",
    "tipos": []
   },
   {
-   "titulo": "Javi Calleja: \"El equipo jamás pierde la personalidad\"",
-   "fuente": "Valle de Elda",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEp5V3JmWml2Z19UZ0luUlF2aERJWTNYSWhtZS1sWWlLamNYWV82bUx1Q0pERG5OM3daYWVGUXNKT1JBR0Y5SEYzV1J1aW1tVHVhbTQzRE1lZnV4R0l0RFB6SlhmWW5vc1lTcjd3ZlpueHZfa0hEZDJwMDltamFFWjVDYjBiZnZLNDZBaUVybjdvQzhVQXZ6MDRsc2hkN3YwVkRBQzlIcWpoUWda?oc=5",
-   "fecha": "2026-12-21T23:06",
-   "equipo": "Eldense",
+   "titulo": "Así serán los primeros dias de Gustavo Álvarez como entreandor de Independiente",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXJEdmFJSElrSTB6NW9uRUt5UlhGWExYUExXbXRraWl4TWR3WTZneFk2ei0waXA1N1RmWEJtM2d3NDk3WG1DM1JOM1JwNTk5aHI4VzVJYjhzU3FHXzV4RzdVbE1XcUNnbXhadEs1bEZRcXpsTzdERUhNdGl1QzVBVENoakJYaE9WRWYwOWhPbXJXUjcxTzh4c0VnU0MtUlVwbHlIMW4tdUtnaEpYMW50V2RWZ3k0VlEwZmVxemptRHQ2WE55WTU4ZXhoUHFaX1lm0gHWAUFVX3lxTE9jWEFLVHI0blMxT2ZlWDl6eVhKS2NUMHpKTUpMUmg2VDFpZ2c1MUhUNU1uSFRfV1hjVFRyM2RVdXJVNllvRGdUbkVXQXBzemRsTVJYZTVpLWZ0bXVUTmQ4cnJIX2ZFXzljLUxwZEN2NEdTY2NsU3JmTFIySDBsRTRyZGpscGozVExRQTkzRjNXZUpSbXVabnlHdXlwLU9wWEZpekpxWDBIYUNYbjBQTHotQTJIa1dNd2Y2a04wQXNMNkxlaXZ4cTNUWXZ6dU5vVG1OU25YT0E?oc=5",
+   "fecha": "2026-12-21T14:50",
+   "equipo": "Tondela",
    "tipos": []
   },
   {
-   "titulo": "Javi Calleja, entrenador del Eldense: \"Se está construyendo un equipo que sabe perfectamente a lo que juega\"",
-   "fuente": "Cadena SER",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVnBGbFhOQW1LWHpTaW1XZmpEYjM5TEJvWWxMWHJWMEJaVHZITDY5aWNvYjFHekdmbzRnY3pKRmlPQTZQbl9tdmlyN2xuSkp4RE5jbkIwekNDSmdCZDZONnYtU0paMXlnSVAyOHpwNGtNVjU4VU1MVkE5SzNrcnltTVR6ODlqU2t4eGdUZWNRdUJ5UHpQdUJjdkJVd09LZHdiSDJQc3JsR1pxWWNRb1JYNFJzQmFzY1ZmSE40YXRZcjVfcHdoX0ZxNEwydFdvR3l3X1NWUmVsOTlQdkVBOGJFZzdQdWE3Ni1xSUFudkN3cHczdUlpTDFCVk9DdGFRdUnSAZMCQVVfeXFMTVJGRmpTRnpmWEpZQ2pySW91X3N5bURiNVdjMVhhSGxRUWRKZlh1aVd6eElNc2xmdTV1WmNWSGZwVmdLbll4SVhmYzA3bW1tQXhadmU0VGV4M1E2MXdkcGFaMjVfVUZFX0NGNG5jSF9kZTgzZEJDVmhkUjM5NENsM1NYY1Q1RW16cm11am83TTlQSlZmWjlpcTV6ZlBIUUx4OENFbkw1bGJ2dnU2NnN5ZWpoV0wzZ3N1UjFqNjFxYVhqVWJyTi1pTlJmUzBUbVZPeVNpUTd2LTczVnFfN2FkX0VoMTNubDJ5eEZqZW9CWFpsR2dJZzN3a0lYeW94MlI2UEZWc3cwMGF4cC1RaEx6Z05LamM?oc=5",
-   "fecha": "2026-12-21T23:05",
-   "equipo": "Eldense",
+   "titulo": "Arturo Vidal vivió un día especial en la despedida de Carlos Tevez en la Bombonera: \"Es un sueño para mí\"",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYkpfZndYS19rbjNIOEZBN3EwVnM5cHpTVldXWHh1RTlNUU1KY1dxcTk4Z3VXeUFEdG9yNm1rVmJEYzhaV3Rha3I4TEZ4M0c4Tlh5TTNDYWFUYjhxOWpxaDFaRGJoRG1rM0JocXNRNU5adi1EMjdzY2h1am1TRWNLb3JsUFM0QzZjcEUzZ2FPSnhqYmdPUXpTTS1nRjg5Ny04WS1iS2R4bWZoNm5JeHVMRFRPZnNkbmxLcDlFRGhzM1l2NHEyOXlYMGpFWkV0b2Y5a3JHWlhVb05ORmhWY0FqRTJjbVlOcVhkOHBGT2EyONIB9AFBVV95cUxPOGJvOXFrYVBpMzU5aVMyeXBobFNuNG9rMm41NUFmYVR1Vk00c2FFVDJidEZoSzhEbFZNUklNOWdxdmxfVGFoZ0FjcEhrTUVPSUpDanY3RDJEdklpdzNGZm83aHZDZ1JyTGRldkdJVUVzejdWeU1YdC1vTjVpVlFES0VqcTNlZjRXcjhJUGlraWVGQnY5WVRGQUtzS3BUTklGMm42V0FKMXFOV0VMM1RuQWx6RHBaVkM5N3d4eGU4bHRQdjA5V2VSWEZpLWhuNFB0bHVOSVVpLXhVZWV0ekw1cWEycW1QUUlMakNQZkpycjdpRlpt?oc=5",
+   "fecha": "2026-12-21T13:46",
+   "equipo": "Tondela",
    "tipos": []
   },
   {
-   "titulo": "Resumen y goles del Celta de Vigo B vs. Eldense, jornada 19 de LaLiga Hypermotion",
-   "fuente": "Diario AS",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEdRZERsMmRraWVoOWNDcy13MUh3QTZ5MmFSOVRHS3pkZ1JsSWZ5b1ZuZ3dVMlhTT1ZtdEZ0OVczcXhCSF9WYUxHallINlpkeVExckY1T1EwVllDOHFpZkcwSzNDZUFuWkxUZDhBZXRHTV9ZOUx3UzdNa0xCTUZ5LXFIYnRITFR5WWNPc2JWY2JacEE0Q0dDb2M0NnZsZkl6SlRJMjlEdHdhU1Z5NGY4QkdQSUtGZzlTeFBV0gHPAUFVX3lxTE5IeHRhQXFISTFpbHc3WTV3WTVfX1BoWUFscFhpdTBLZUExXzNnSVB2TmVjR3RaRXNWdW5mRi1halJlaXhEMDR5dE5mUHU5SXJDWGJqWlZCSU9zclVWRFhuWlkyeE5qMnV3U3ZiNHUzeFNlSWZaclp4dWlLX2NUMlhZZnYyLVdCZzFLTkRaTmh3RVRqTmtsSVJNSjROSG11WVc1QzhkUjRFd2dBS3FaU3NwWUpxMVRSaHFWX0FlREpDRWFFdnFPZTFlbU9RTFBiaw?oc=5",
-   "fecha": "2026-12-21T23:00",
-   "equipo": "Eldense",
+   "titulo": "Todo va bien con el tricolor (RESUMEN)",
+   "fuente": "futbolecuador.com",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYVNmYTR0cTJ6X3NFRERqbW9UWHlmQnh2UW00M3hVTmVQTzFNRmpTbHRGUXJUTnl6VURZbW5ZeTRoSHNqUHIxRU9VZFNDNGxCcU9WaGFJVm4wS1FSdFA5cHJnS0tQVjcxSXBvelNtcTQwUE1wX3RJYmJSRXRxU0Y4RTV0ME56Y0h1TERvNnhBZ1JUQ2plTkNaZk4xWUFBSmdEV0JWYUNRZFpLUzI2ZmlqbDdPVXZKZ0VBX2ZkRnpMRUM4cG5EODdmaHhRS2lMMDc5Znd2RUJCVHU0UGdRQURKcS1LUmo1NVRCd1ZLNTdvX0pVWnJUcGM2ZzA1bjhwVktFU2pZQ2h3VV9wQW04ZUZKVXBR?oc=5",
+   "fecha": "2026-12-21T13:18",
+   "equipo": "Tondela",
    "tipos": []
   },
   {
-   "titulo": "Celta Fortuna 1-3 Eldense | Resumen LaLiga Hypermotion",
-   "fuente": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ05tSy1NSnhtVWlSakJ5U1g4X3BxYU9NYzgyMUhoLVRyMkhTOFZsa1pDVDR3N1ZfdmZfUlJ6LXJ6NlcyYmlhN01fYWt6NXlTc1F3a3VVYlh5WUpGTFp4UmNvM3FwQkkzSElBV0JwTEIwYzJjN0ppTzY3Mk9hVmZicWIycU9iRi03dm5MaWh5bXRkVV9ZQ2VHNGhGOFlwZ0d6WjVOV1dkVVNYcmk4SHZUNG5QcmJCQWVMWHFhWdIBvAFBVV95cUxPb19mYUYzWWVBWEtxSnhobEpiUzdkQ2R1LWNyVEFsNjM0elFxRHI2bzV2NHVsQXZJb3JIYzVUUFVDS3pHTkZNbW5JWWJUTVZKbGNIZl9KVzVfWU5pTFQ0TDhNUUhrUEY0WHFQUXNUUGhxTzdacTFKNlpyaHp3MUc3Z285N1kyeDY3a2c2enJsQ2NOeTVqWHZXY2hoQ29BRTJpYUg2Skk2WDVMZDJZYTN5YnZDNTZMREdERy13Nw?oc=5",
-   "fecha": "2026-12-21T22:49",
-   "equipo": "Eldense",
-   "tipos": []
-  },
-  {
-   "titulo": "Remontada y partidazo del Eldense en Balaídos: el Celta Fortuna no levanta cabeza",
-   "fuente": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYlBCeXVFaThCcGVmaGNpY3Q1UTdvMFFtclQ3SHJ4ZkZoQlMxcTlBSjduV2ZHSnNHbnJrdTVBSldvQ2pydmRXQUx2bEhTb3dkYTR4bUlzbkc5aHVTNm0wdnBFemlMaTJETUZEUmk1TGZtQnFsWHJjTi0tMUxFSnFBY0NRZThkaDlFQjhsTTBaLUtncFdhazNfNUhFLU01bFdkR29DbFVIVEdIVk9leDdSVU9WSGhQU0Y4aVhBbFpwN1c1TW95YjQ1WDdMdm5Vbk1r?oc=5",
-   "fecha": "2026-12-21T22:25",
-   "equipo": "Eldense",
-   "tipos": []
-  },
-  {
-   "titulo": "El Eldense cierra el año, ante el Celta Fortuna, con victoria (1-3)",
-   "fuente": "Valle de Elda",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFNacVJDUlUzWHRhZ29FQTRCY0ZzY2JNSFNtRi1RRmJMZUg3bWlTbjBJaS1ibk5PZ1gwWXNYWW4waDlBNHBCR3JpWVhETUJzVVVRR0NxckF1US1rWjBuNlpxcmFjU1dPa2hNR01IZWZPMDZHX1doOV9EQzlKSmJpNzJWR1RmQ1FOM3R5V3FvMGxIdGczRTB4aHp4R0JNS08tMkJxM1NHYWRNSmFrM3V0T0dxYTlGU09QcUctNw?oc=5",
-   "fecha": "2026-12-21T22:13",
-   "equipo": "Eldense",
-   "tipos": []
-  },
-  {
-   "titulo": "Programación DAZN GO: precio, qué incluye, cómo y qué ver hoy y esta semana",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWXVOUER5cjJPdktYYUxtdTg2SkZqNWlteFRYeXNhaW04UW1NZUZJN1Z6aFE0XzBmMmVfeWpoM0p2aF9CeGtjM2VSSDNwUlVjVkVmRWt0a0VyYUhhZzExcFBLVzdjRlN3NFV5TGhpYURaeVBlTmJDS3ZldFpEc0U2ZTJYMFRwTWVoR2NfVk1hMlFUT2RnOV9yQWFPUXV4VTU0RXJXTDRCcEhXTEpEbUVDelk1VTJRcDlzVjk3Z0d3cnNCZzhEc1kyXzRMQWN3ZDVmOG1aRHJKZUU?oc=5",
-   "fecha": "2026-12-21T16:00",
-   "equipo": "Celta de Vigo II",
-   "tipos": []
-  },
-  {
-   "titulo": "Arnu, el triplete más rápido de la historia del Valladolid",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWm04UU1PV1lqUFBrc0ZyZW5MOEhQRkgtc2dUN1FOV0Z3ODV4d0h3M0pVMDJlUjFnSXhKOE1GWTNrRXlaQWE3ZFV0WGZ1TDZ4dExuU1ZsdnAzWTRWcUpvd2dMWllpRGxUTWFNamxkZmxWeDZOc3ZXLWhwY3BhTUxJRWZzdTJFUExQSEE0cjdmZWlCeTBDWGVpb0hEMlF2QXlOcTlCYQ?oc=5",
-   "fecha": "2026-12-20T12:41",
-   "equipo": "Celta de Vigo II",
-   "tipos": []
-  }
- ],
- "1565341": [
-  {
-   "titulo": "Alineaciones Universitatea Craiova vs Oțelul Galați, Liga Rumana Jornada 20",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3k2aG9DU192NWFOWGFNbUNZd2NoUjV2dzZ0cHhJY0RVVk5Idmk1Zi1lVnkxX0dYTENSaFRKQU5aeHE1ZllyTkxjZW1BWlRaUGZDQmVYQmwyaHMyYzhPeDA5T29YYXJOTEFvUjhJeVZTRlVRQnc2UXlyOVVsODdvRWxkelFLeHV2cWpwZQ?oc=5",
-   "fecha": "2026-12-21T19:49",
-   "equipo": "Universitatea Craiova",
-   "tipos": []
-  },
-  {
-   "titulo": "Alavés vs Elche Match Highlights | La Liga – Matchday 17",
-   "fuente": "beIN SPORTS",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQjFYNmxxLTEyRmN3S0Vvd1FGdExoZ1A0NDVzVDQ5UWR3Z2ZLY3dSNGhTVTRsQTdrOVp0TXBPMGw4N2JaWXc3LUVNbjRxZjMtb3Vva1g0Q3hmWVRsdUd6ZVVCdklyRXFwYWNjRUM4Z19CbG9mQnFvN1lEMDNEcTlDMS1HT3doYlZCNlNNWG9ZS0lXLUdqbHhKLTBRYTdVY0tuVWhpNTRoU1lBdFM0c3ZzcnNqUUg1NktwNlZEMXA1Y3JUTkpzbkhkbWJLNDRtQzdaekZkdU1pSQ?oc=5",
-   "fecha": "2026-12-20T20:29",
-   "equipo": "Universitatea Craiova",
-   "tipos": []
-  },
-  {
-   "titulo": "Celta de Vigo vs Atlético de Madrid Match Highlights | La Liga – Matchday 17",
-   "fuente": "beIN SPORTS",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMmY0aHFNQ0ZfT2t5S1poRjhkMWJGLVBFRlBUbjFzSUp2RG91RnVxUXVtaHFfZ1MtR0VEVG5sU25TU1JWenlocy1LY1JMMHBjR3MwdjI3WDNDSVNrdGRQTF8zeWg1TUk5OFBtZTR6aGZRak96dUFpMXFYU0NaR3Jxck1OMEswaHJrMVVwZFYyWlNhdFRxRGdPLWRabVpINERPYUt0YktYR01pR1dROENxakp4Zzg4dWxVWjBObExid2cydmVoOVBUc2RDeWRjUXF4eXFPOFI1d0I5REdlbDZsR3d1RlZENjV5elhPTw?oc=5",
-   "fecha": "2026-12-20T18:14",
-   "equipo": "Universitatea Craiova",
-   "tipos": []
-  },
-  {
-   "titulo": "Rayo Vallecano vs Málaga Match Highlights | La Liga – Matchday 17",
-   "fuente": "beIN SPORTS",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzNZRDB1aGZiQy13T0JZOHlxb3RMejNJQmRZTGtVNFlreUItbHFyTUxUNWVNdF9nb0ZIaUpJMm9vZ3RFelUyWWFnNWVCN1pRa0JBbjNxUll6akhJVDJMN2JIdWZjQWdaRXpScDVucWpwQUdGSjJmeXZzeWdjand1Z1hpakduTWhqbzgwSGM1Uk1PcWY1YWNTaFljRXVHWVB2VnMwTklWalo3QVpXOHg5Ym1waWwwTWpiNE5ZZ3VuLXVmaG9KUndMQ2szUGcwblpkTF9PWlZZellLQ1FxWEE?oc=5",
-   "fecha": "2026-12-20T16:02",
-   "equipo": "Universitatea Craiova",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones Universitatea Craiova vs Copenhague | Conference League 2026/2027",
-   "fuente": "EL PAÍS",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdGhqXzJjb01rLUR6SHEtOTA3dDZzOUNITFhLYjRwTm1xYTlLQkxVM2JjaWxCc0hBQzhWY0szbkRELWhOVEJIWGhSUXpWdlFEcHpmZUczNEh2dl9hR3dRMzVtT3BlUG5DNlFPOHdWWFQtaFBLNXpOazVoYkFCNURSMkV2ZzRURVFxQ3d2S21taGpSMDgyWG1pNGFuTlZsODR6UWoxUWdwb0trd0FMM1ItRjRZczV1RmlWODFiRkRxX2k?oc=5",
-   "fecha": "2026-12-20T11:51",
-   "equipo": "Universitatea Craiova",
+   "titulo": "«Totalmente centrados en el partido contra el Rio Ave»",
+   "fuente": "Site Oficial do Sport Lisboa e Benfica",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVnZkdUsxMU8zRzhNVkYyWE1LbFhiNE8wR1pUQ1E5Y2psQ1hiamluOUFmcHlPWE5vMUxNbnE5MFVTV0wxRFRxTFR5akJmMDZMTkpLZHFkeE9ZU003WWxvckZ3M3lUbjZ0dFdreXJlOUpyMXcwaDFGS1NKTlk5TTgzendabUZERVRuWGZOSnBzVFpMaTdOaEZ2ZnJDanNFNmpJMjJ6MjVoUGh1SFhQa3JCTEZ2S0wzSnQ1VHIzZWVUX0VJSi1uMWdkeFh2SQ?oc=5",
+   "fecha": "2026-12-20T14:52",
+   "equipo": "Tondela",
    "tipos": []
   }
  ],
@@ -228,6 +114,14 @@
    "tipos": []
   },
   {
+   "titulo": "OFICIAL: bicampeón con Cruz Azul cambia de equipo en la Liga BBVA MX para el Clausura 2027",
+   "fuente": "TV Azteca",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUDBSUFdmUkNHcDdOVVhvNlliNHgyXzdyZnVxa0toNTRqUDZRTzFDRVN5Xy1IbkEzWVFpa3dWYzFraDBUYVZVWDJDdU8xZnhvNVRGS2ZyZEQ4U0JodTJNdzZfU3lhY0lfNG1QSTItZXdqMUpMcl9XblJ5dmNVWk9YSDFzUTRUWjNRcU8zdVlHR1N0ODAwLU5UN01TZWh4VlRHUHV3WXllWWNqMEd6SEpuNlRVREVwdDNzc1BDaHBNN2tnLXRyUmxLeWdvVVlDMkJDMW1oLQ?oc=5",
+   "fecha": "2026-12-21T16:33",
+   "equipo": "SC Braga",
+   "tipos": []
+  },
+  {
    "titulo": "Resultados de Famalicao vs Benfica, historial de enfrentamientos (H2H) | Fútbol",
    "fuente": "Flashscore.es",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkVfbW9pU3VUWmoxakQ4WFlMYkdpVFN3Q2QwdVdNeE9tcGVXQ01OQTRPY2F5dzJPLWNOSHh1SHp5bHV5amVJTnY5endTQmhSTTZZOEVWd2tMd3NFNU5NLU4xVzZhbnY4WlQ1TmZuNUlneExHOVJwYU52c3Ezb1RlV0NZYw?oc=5",
@@ -260,6 +154,14 @@
    "tipos": []
   },
   {
+   "titulo": "Presidente de equipo arremetió contra sus futbolistas: ‘’Jugamos 9 contra 13....no se pueden cometer este tipo de errores’",
+   "fuente": "TV Azteca",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX0l1cDl6N2VpU2NJYkpyLUNqd3pMNUM3UWtOaGRpd2RFc3ZkSTJMdTc2ZUtNTjBneTV1WUJVLXliWXlyRmN3bVFQYXFSSFZFWS1UZ21FNlJ4bGFrTXdYcGwwU015WEdnUFBNbDFEQ1NSTzNwOTFoUmtnajdGZFdwUFlPbnZFUWpleWdodDJDMlg2Y2NiZEJtYUhMYjVNMHpLdkRoaU9GMVltS1BDQlBBY0Vvdm9fdkJ2V29UXzlzeEtzWjR5d3RxOC1oVUlBTDhQSUpvck9NUHRJY2VabEtVYUNoaG5IV2I5NGlZ?oc=5",
+   "fecha": "2026-12-21T01:51",
+   "equipo": "SC Braga",
+   "tipos": []
+  },
+  {
    "titulo": "ESTRELLA de la Liga MX se candidatea para la Selección Mexicana de Futbol",
    "fuente": "TV Azteca",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckx3UW9OMV9xbG9tRjhtRHowcTRLemRnTVBwQk9iUGpJN1YydG9CV3ZvLXB2MlBMM0xBLU93MXpqYk1lbE04Y0ZqRFIzVmZWSGc3M18yZ1JMVEtqSjFLcGduV3hQUDdMYWlpUDNjZlo2eUJ2M0NKMmRoSlg3WFFPbVZiWjB0Vk9kN0Q0RjIxQ0VCWHNWcXhXMG9NSUJfTHh0cWZUeExDNWw1NUtaZlBjU0dZOHo?oc=5",
@@ -274,546 +176,25 @@
    "fecha": "2026-12-20T22:35",
    "equipo": "SC Braga",
    "tipos": []
-  }
- ],
- "1575578": [
-  {
-   "titulo": "Benfica aplasta al Rio Ave y se adueña del liderato en la Liga Portugal: Pavlidis firma doblete demoledor",
-   "fuente": "Soy Futbol",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZzNISTVpal8yZF9iSGpfTzdVbWNMckFwUkdmaWFyV1BKNGh2VTV3LWdrMjN5YVVrNEdHc2dMOVpsOW5peHFrY1VSUThsRU51MFp1ZnRtS3RUMUVBWDVEc3E4aW15UjRDWHpjbWVnQy1XOWI1WV9oUEtMX1FHdURGb2VtTkNXc2YxRnpVVU9UbXQycEthd1FkcDJCZ2ZhR01EYUphdFJXd1dfQXRFa2VWXzlfOE9uN3FYdVNsM3pRM3N5RjBvYS1ycENmdmpJd3YwYkktRm54akRsemlQNjlfaE9rQmVILWlrdFNaU0E4WQ?oc=5",
-   "fecha": "2026-12-21T23:02",
-   "equipo": "Rio Ave",
-   "tipos": [
-    "motivacion"
-   ]
   },
   {
-   "titulo": "Nueva lesión de Jhon Jáder Durán en Benfica pone en duda su continuidad en el club",
-   "fuente": "Pulzo",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkNVVTg4d25yNkx0bEZBVmVfcUNVekhDbzRMQmNHQmJJWERpX3Y2OFV0QmFvajYxVGRNeGZwX3VzSkY3bEdXR2JFeWlZZmlac1JOUDBfOU1CWWJoZ1JaVnBQVEFtclU2a3d5UmM3UHVZdXpVXy1DdGVFOWsyaFRBYmdHWFdLeUxnYzd1OVFxYm1LNjVzRC1wR0FBSEJRcGdUY3AwbTdfR3BabE5tUmVld2UwY0loQdIBuwFBVV95cUxONl9jb09hZDF6ODJjMHZocWZEX0pMVXlBY05JYWNYT1FVNVFMak16RGFnUS1mVTJ2N21LSkJyY21hY3BNVmdrLVUzOUFSTjEtdkgxUDRqN3JkQkQ5OWJtaDZpdnZDc1ZwQVlTcld1UzhGWi02UnpfenFOZGhCbXJjZlA4SFBsc2JvZGF4cGx3ZHBLbzJ1MlAyblFrbFhST2V0cGZTZUh3LWZIYVZmd1pUeDlzOVg5cmQ5ajV3?oc=5",
-   "fecha": "2026-12-21T22:14",
-   "equipo": "Benfica",
-   "tipos": [
-    "baja",
-    "duda"
-   ]
-  },
-  {
-   "titulo": "Jhon Durán, otra lesión en Benfica",
-   "fuente": "AS Colombia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYlNraWZmSW02SzZFb1g5dnlJek1rVml3V3RTc1Y0LWg2RzhNWnhrVm9IYlNKRE5SM1kxbUtzb1c1cXZUWWNiUXV5TlZpbm9zdXVnZEVCV2M4YVR0NWhpbWhKUUpXRDU3NF9XajFiRVdBNUZZd05ZU1Vocmd5NmVralpaaE1vdmEyVDcwUmJNdTVEcS1kVUtRSGNTN1V6Q0ZxYkHSAbYBQVVfeXFMT19EYXZ5RHAxQU5DaWFObDdleThiT1FzbHJMSXg5QWpnd082eUQxcFJPUG1vQTdrM2pUWFl6REhFTHlIMFBfdk1leXVHRVI4bmRUS2oyU0NhNVZSbVlEVDE2aGx3dFlvTF9CTkhqWnZSMkFPbWtRdE0xbmJKVWVoaGRVZm90aGttTXl3ODRkZFAzUDhhQmFVcXFnVk1KbHhSTjZYV2ROVEszOWZGdG9wNk9uU21yd0E?oc=5",
-   "fecha": "2026-12-21T19:55",
-   "equipo": "Benfica",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Rafa Silva y Jhon Durán, fuera del Rio Ave-Benfica por lesión",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEVDQUR6SXpRSjA5cFN4Vk4wOXJmSnFNMnp5bVhqVlZiZnF2U0hhZ0dOSTJjMEt1a3k4TG1zS2FBOW1MTnFsNWFfQm0xRE5nalc5THV2bFRqaWxZNUI1c1dCWHlNcURZMDlwemtHLU1oekJmc1pQTmxHR3ItemVnZ3ZsU1lSdTN6X2lTTTFSUlo5RUxtTzZtdFQyTDNLd1NsMDRMNVdIR2Y?oc=5",
-   "fecha": "2026-12-21T19:31",
-   "equipo": "Rio Ave",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Control de pecho y toque sutil a colocar: el golazo del Diablito Echeverri en el triunfo del Benfica",
-   "fuente": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcGxqUnpucmUtVGI4bzQzWUNsQkZfOG01NUJWaXpxa0pqeHJOYk5xNzJEVlJxdVllTHR6alpCV1FFX1hqdjB2c3liN1BlVGJ2Yk56WERiU3U1OVVEUDNyc1dodEc2WUlZXzVXQTdGMGpOUWJMNmhKQVd4clo1SktpNTdlX3IxU1NnaEc3VnVZaGQ4MDNqTlhRdmhrbHFIVzlCb1BvTjdpYjNleHdVRWktaXlJOHEtc2dSV0lyN0ZYUk9DY29yQjVtbWdrcFYwWnF1SGJ1VWxpRHhBSjdF0gH3AUFVX3lxTFBjVlRyZURVbkNPeExoX0t3Ml95OGRKMDMzUnFVWGEzWFhnbWl1VlAzdjhodDRrRmR1SUs3SUZyYmUyWkRLeFVOTG9Od1BjdXBUMW5nUFJEd2hpYWV4LU56ME9SV1pQMVF4cmtZMUtqZFdPNllNQUFXb1dMNkxrMndTQk5VeXgwOXQwUmsxUGhPeE9ObXdLVzlhbWxLRnE1MDJnQUZUcWFIY0lzczlPRXhDSmZNN1FCWEZsaEdTTVdEWk1JUmFlWXFPOFhmaWt6SzFyUXl5aWppUmhkNFAyMmxObE9BV1YzclB0UVYzTk12OFZ1aWltN2s?oc=5",
-   "fecha": "2026-12-21T23:05",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Continúa encendido: el Diablito Echeverri marcó en la goleada de Benfica en la Liga de Portugal",
-   "fuente": "TyC Sports",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYkstSjZRTEZFdDA5UlpGX1F0Ykc1TGRDdTFvMTA1WmZzSHMtLW9tUVVMUmlKb2M2WE5VT3R2dVJjUWZCTWo3XzVubVdmQlVER3pGYW1ieXN1S3IyTGJJX2pLTDZETkFlU1FIV3ljX252bVBwLXZnSVRXSkd6cUZjcUdaZEE3UHJ6SDdMYWhxb2VGWU9NQzJSVkdHZ0Z4dnlMWGRMZU5mUmhEaHQwNnd2WDFwdWJ6aHBuNkdkbg?oc=5",
-   "fecha": "2026-12-21T22:58",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Rio Ave vs Benfica | Highlights | Liga Portugal",
-   "fuente": "beIN SPORTS",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0V3QzBXTWNKQ1pucjhJN2JHM3hCeEJRSXVQZERRc1Bvcmd4OTd3dHVSc1o2bnlTdFNpRDFSejRTT1Y2ZTdGVXoyZ1g5OTlHX0VWajVtSXVmOGpwbjJkRHQ1NFZwTzRhMTFxM3pOZFBHQ19QaFhMdncwa2pMX1BmRnBsdzRHWm9lYzVXcXhxY2dhSEdSTFhGZFp2OTE0SV9Oai1wLUZhQXNsS2RQRVE?oc=5",
-   "fecha": "2026-12-21T22:55",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Pavlidis Doppelpack! Benfica mit Torfest nach Rückstand | FC Rio Ave - Benfica Lissabon",
-   "fuente": "OneFootball",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMGxQcTJHWG5rZW8ySml1cVA5cUo1TGV4cWpRRndtRmVBT21XM18yRTA0NVRrUkVCU0N1Qm1aS0F4N3BFVEYwMm5GV1pMZEJYaGw4ZXFGb3BVajBpc3NRSW4wSWxJRHd2OUtfQkYta3ZVS0IwREZtQmtlMWtqZmpGRWpsUzdNLUlENlBEOFFXdFYySVcxeEFnU0FSRWpzRWdQSXJLN3RvRUJ4Q1VYX01sWU5RY3JpTWQ1TFJ2azR2NUtPb1U?oc=5",
-   "fecha": "2026-12-21T22:47",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Rio Ave vs Benfica | Resumen y goles | Liga Portugal",
-   "fuente": "beIN SPORTS",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGpRZHFHSE44S1pYSVF5aDZpNkFacmVMSTlUM25ldTEydjM0OVQ0Z3dDZnZjbS12SllyMXZEbEFfRTU0Z3ZlVWFNV3RLeXJJaFB1MFk1R0hXN2JzNGVnSmctZUR2U3ZNQ0pQN3YzcV9ST243bWdzR24tMUJidkY1WUlybmxKbWRjR3lNRWNDd3U5WEVMN1l0Qi1QZXVTS1F5TDFCRDBKLXRNWUYtRDliRGJPZGs4M0lXNnp6aUFGbkJhYkxBQlpkOG9R?oc=5",
-   "fecha": "2026-12-21T22:35",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Primeira Liga | Con un gol de Claudio Echeverri, Benfica goleó 5-2 a Rio Ave como visitante y alcanzó provisoriamente a Porto con 40 puntos",
-   "fuente": "MisionesOnline",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPckxpa2RfN1EyT01MZ1FTekMtMHlVcUJDSXh4cHpTc2dRVm5oVnpXUUhNeGdDZXBmVTg5VEkxSjRodHNoVktBbWUxcVZoNlVPRDVUUjdqZTJpUFdZc01RV053UlJUc1BhUDBXNlFFVWNkVEVhZnFqcGZ6M3JqeVB5WXd0cFhoTmJ2UGZ6Q1FyYmVqYWlxckRULVVoaFh1TWdxdDNTZmhnbVRzWmRFNmd1Tmp2V2RLSVhFVnZYU1k3WTB0QlBXZ1kzV0RwRm5EeXJSUERfSW9aSllYcGZZZkFoSVRYSGVXOGFwY3ZrMllIajlGT09kNG1Xb3U3bG4xODhGWUxRbVVn?oc=5",
-   "fecha": "2026-12-21T22:19",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "El Benfica superó al Río Ave y se mantiene cómodo en la segunda plaza",
-   "fuente": "FDP Radio",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZHdHUG9ucHV2Smw5LU9sSnlmSlhXaThxUzN3bGJpd3dyV0czOG92SlpDb0taRUFBOHUtejJOYWlBU3VZSkJ0SmZ5R3NBVzRaTDB4WFhJRGlvSWJuZ1JhVDFITVlxZ2FrRmpsMXN3dllMWnFmMHBTYnZNWW1BenVvcWRjdEtkbFJCdllxRkNadzU3U3BCbFE?oc=5",
-   "fecha": "2026-12-21T22:11",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Con un gol del Diablito Echeverri, Benfica goleó a Rio Ave y comparte la punta junto a Porto",
-   "fuente": "DSports",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaWxWazdWOVlHelpkSFlkREdRdXNWSnRvVEt1N3Fjc2ZVR2p1QnlJRnNSS0N1YjFpakpyTmxaTkd4dlktUVRXTWZyRDVURzNWdzd1ZXNCLTI5TnVKck16UWpkV0dGeXlFRlNhTUgxYUdXc0djQVNFSnliNFVpbHdiUUZTYXY2c2xIbEpCcGpyaHNKRVNGSVJMVlRseTZuMDRQUjMwVE5kUjBBRHNzV2RHVFBXVHBCQUZsM2UzQXRsTU9zQnI3NE82SWhweGpObXhDc056UGdQdzBoSVBtbmxicdIB5gFBVV95cUxPLXZ6RDM5cmtfYjN6XzhjbDV3TVhnWU5OWXNmUWpsT0hST1ZVTmxGbENzaGhObHkzM0lPcFZqYnY5eldzLVRrYk95VHRVbzl2Vk5RNGdKMU5hXzBkdXZ2OTMzM1h3NGJzNEZlMFRtTjgwS0VqYWF3N0NfX3h0TkYtY08tWnJ4b2NLbjFwTnRtai04Q2NhLVMwbVlCQzF3UmxzaE9rYTFCZTBEa0NzSl9aS1RLcS13WDRLZDVMa25ndThuTHRIYzN1Z3hQQjVZb2tyN2Y3Tk5xZkJzcUNZVUNISDlBMmlQQQ?oc=5",
-   "fecha": "2026-12-21T22:08",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Otro gol de Diablito Echeverri para Benfica, que venció a Rio Ave por 5-2 en la Liga de Portugal",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSWVRM0JwRlE0WmhiZm16VW5UcjBpVzF6ekpRNzhYX2FtOGJhSGRLckdNYWdJWHYyRHlkRVRGODA2dHhfdFg4N3oyZ3FYTlJrQm5PQnlzeG9fbWc2M0NqS05TTTU2YURnNzk4R3JCTUpGZkNlQmpBQXpWY1h5WmJ2MU1kX1pIcFY4YXk5SnRXNk9DVUZnY0RSYkhpRlJKSFVuamt6ZWozQzVoMjJPaHlFX3hjMTNGTFJ6WlMwMWRIX0RiZ2paWEowTk1NZjZQZjNmZWpSaTExNDRjQWtqYk9sd1JWUE1XbDQ?oc=5",
-   "fecha": "2026-12-21T22:03",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Resumen del partido Rio Ave - Benfica | Liga Portugal | Yalla Shoot",
-   "fuente": "YSscores",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LTnpmRWJMd21SMmZESEttclQ1U09oOXotTEtjc0ZHdHZhWTdVS2V0dFpSczN6YXliTlNUeVFSZmx2cFFMOU5VQTBXRGZ2QTZ2SFE?oc=5",
-   "fecha": "2026-12-21T22:01",
-   "equipo": "Rio Ave",
-   "tipos": []
-  },
-  {
-   "titulo": "Sigue de racha: otro gol de Diablito Echeverri para Benfica en la Primeira Liga",
-   "fuente": "Bolavip Argentina",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTdmQUI5cEpnUW5CQlZhRVowaWxFODBDOER6MWoxNFBGSFlISjhHdTNIeFMtLTE5VXdMeVlyLTZWQU0tMDFGY2dhZ2RveUYxSGt3VzhOTXlNRWYzM213aWh6WnY1ODhlbFdSUlNNTkRCTzF1VHJNZ0JIMkxUZ1o2RDZ1eHRUTmVibTBCVXF0a1Y5M29OWHNUaEstMW90TmhRSUFuMnNmLUpsOFBn0gGyAUFVX3lxTE5iMlIxLXRhRDQ4ajBOODlkSGpLblYzam1tUFd5bGdaTTE2OHlYbWdiRWM3ODJsMWdlZnp0UjdQb0taX1RoUHUtalJoMDA1Z2JLTmZ1OGRIY1NySWtZRkNhN296aWZSYnIxeE8tQXBSaFd6VTNPNnRFbG1TWVp2bGEyMS1USGFhMDE0RXFYdTFRSnNpWTFsRWpydXJoWnVNUml6Y0ZnNUNMZFk4Ty1BY3hTVEE?oc=5",
-   "fecha": "2026-12-21T21:56",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Posiciones Liga Portugal: la lucha entre Porto y Benfica",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXc3o4R0xwWXRIb3BPQVFMYzRxZFc1THBSMEllcHlza3p6aUo2Yml4RFVoYXNlc2J5M0oyWklHUU9YMHNueFdzMWxYUDFBRFItMTNXak0ycDA1alVMc2Y5UTJwbm1YYnhxM0thc2xFN1FjZjJUdWFhT2xSNDc5dw?oc=5",
-   "fecha": "2026-12-21T21:00",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Copa de Portugal: el Benfica se enfrenta al Farense o a la Académica en cuartos de final",
-   "fuente": "Site Oficial do Sport Lisboa e Benfica",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbGdFd3YwVjM5TVVlM3RvVDkxWFlxWWRQVUVUbWE0cU1PbUtxMHExY2F4MWp6dHBlQjNoSG1FRk1pLVAyVzV2aUcwOXlnU3UzVEo5d2ZWX0cydGFvcVgyR3RZLXF6UU1Xc3NWSnVhWW5sSkVvc0hENmFPcndjSUJJazJfZ04zZEVSeGxicmR0UHh2ZXFDS2tXQWRVVmQzd2JpWHJnZUVwZ29TMlA4NXBSM21YemJEc3QtNHlZUUZHdVNhZlBud0Vxb1g2ZW1DOGFEU3hsYzdvTE5TQVFOeEJrY1d5WQ?oc=5",
-   "fecha": "2026-12-21T16:08",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "El Atlético de Madrid se fija en Ryan Flamingo, el joven defensor del PSV que también es seguido por el AC Milan y el Benfica",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ01Bd21scTZfUjZkVTBxaGRTTkotR21LYl9aMFFBdEhvWWxEQjNweGFxSGNDRDhydGtYWnpIYTZua01UM3N3azhoV1ZpcTJDWGlkZElkVk9Nd3M5R3A2NjRoek1tNjFVc3NZMGxOQWZXOUVVTG1weWh1Vlo4SnVOVjA3ZXdQT21qTkhrdVg1XzdxbDZFb1M2cm1URGV4M0ktX0l1TmxmSGhCQkZsc0QyYXhvUHJNM28zVTZ6RmtIZW1oZGhpdlMxadIBzgFBVV95cUxNLURseVZfbjJILXJUYmhzVW9vNUNpMHJsUlNyZDA1ZjA5YzRSbTVySW9UVWtYTURYQmdQZ3hac2s3M1c2eWNGRGpjd0RsQ181ODlfT0MwdEhkcGdscWV4QXlBRVJFLURSQ0dZaFJic3BQTjJPTlk3WXg3dHNTcG8zRENuTmZHV0Q0dThJYVZicE9XNzVpX2FMMzNNcklId1ZZSlV6M29SeVdUX3B3TUhYcG9LNWU5RDJsVUowVmpIZW5YQVlsTjVucGJPUnlKQQ?oc=5",
-   "fecha": "2026-12-21T15:58",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Carlos Tévez se despide del fútbol",
-   "fuente": "Meridiano.net",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlNCOUtOeTBrNnN3NzZaNzF3NlVhQjRHeUlUdUVYNGxzZ3FiQ0pWR0xJamF3c09KVUxPNm1UOHMyaFN3ZTZHTXJMNjRqT21FekMtT01TVkExelpWVmZQeF82QXFNbUtWdWVDVDBmRFMteE1abzZSRmxQZTBoR0lwQWwxdw?oc=5",
-   "fecha": "2026-12-21T15:40",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Los 5 partidos de fútbol imperdibles antes de Navidad",
-   "fuente": "Vermouth Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWQzTFFJUG1ZS3k1VVYzSjZmQllFTDQteGdyTlNfeTdocnp1Qmp4R19KTFhqSFhHcGpKYWh6VzAyTVpKSlRQZk9ob1htWk5Rc1VQa29pY1ZMUlNSMXQwU0Z6Qld6c3dRU2NUSVFKNzQ0MjZ1ZkFMVHZEanBpT2dHOXRkUTRXaU1EU1c4eTA2WUpjeW9CTzdz?oc=5",
-   "fecha": "2026-12-21T13:55",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Gianluca Prestianni habló sobre sus referentes en el fútbol: \"Otamendi y Di María me ayudaron mucho\"",
-   "fuente": "Olé",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUFEzbzNhQ3c2N2EyY2VuY3B2bUc0dEFBVDJaeFc4VUhYMDV5bzlQeE15S2R5VGlDamx5M1ZQYl9KLTJXNkZGV1JsZXd6S0JPZUUzNmhtRktpbndkX0tHUWxKSUNpaVVTcl9FNVg5NkRjblZ5WWt3OVp5MXdmWkw0a2RmT3pnUG53dFlRMXR3OHdDTHFNMk9WNnpSQXUxLU1fb1Z5MFRUMUdMVHJ5SWNTMXVweEJMb21QNG9iNURXazNJUVg1bWZsU2F4UU5WV241US1pR1hsZEJqY0ppekE?oc=5",
-   "fecha": "2026-12-21T13:22",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Resultados de Famalicao vs Benfica, historial de enfrentamientos (H2H) | Fútbol",
-   "fuente": "Flashscore.es",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkVfbW9pU3VUWmoxakQ4WFlMYkdpVFN3Q2QwdVdNeE9tcGVXQ01OQTRPY2F5dzJPLWNOSHh1SHp5bHV5amVJTnY5endTQmhSTTZZOEVWd2tMd3NFNU5NLU4xVzZhbnY4WlQ1TmZuNUlneExHOVJwYU52c3Ezb1RlV0NZYw?oc=5",
-   "fecha": "2026-12-21T13:09",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Mariana Valenzuela y Benfica cerrarán el 2026 con un duelo más en la Liga de Portugal",
-   "fuente": "El Sol de México",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTk0tOTN2S3BhajlXT0d1cjEwNWQ0c0RnRXFTNmJUcThyczQ5WFkxc2Z4M2N2MUlvLXIwaTNHT3hyaTV4OWdDSU1tVVBUeVBIa2RoZDVaRUlNRDBQM25lckhLNWFzaExkM3B3M2YzQ0VEODZTVHluR244QmhfZldyRk9TTFRsd0phQ2NfYzUxNl9sZFpQRlAtMk13bzNoUEg5SU93eUM5TFZRSDdfek90RnZPVGdhS1g0T29hRVZqMTVRa0FtbzlxQUxpYlBrNzdaaEdNbg?oc=5",
-   "fecha": "2026-12-21T04:51",
-   "equipo": "Benfica",
-   "tipos": []
-  },
-  {
-   "titulo": "Benfica puede perder a Gianluca Prestianni por culpa de un gigante que abonaría 100 millones",
-   "fuente": "El Crack Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbjlvYUtQZFpnNHhMRHdJdVdkMWJJQzhPQ1BIUklrN2otdkFNb1puNmVQczNlOWdBS2J1VHpQUlIwMlB5RGhnQUpzWTMzcmE2emwwdUlqTmo5MGhDamRqakFORThNU3pfUVo5eWZLT29EVGd1MXBfaFFHbFZOQnRNSFZkYTJVcVZBYkV1VlVjb08zZ2FoV0FSWERucFZsRnBCTnZhUmI3djBBQ2drTWdxUVh0WWFhM1RvdWlLd1J5YmFRWndaUFlRVFVfMzliRG9xVGs3ZkQzWlFLTGNQaldiV3pRRHI0dVBNM28wdVI0dlJDSkJWMWc?oc=5",
-   "fecha": "2026-12-20T15:31",
-   "equipo": "Benfica",
-   "tipos": []
-  }
- ],
- "1570494": [
-  {
-   "titulo": "¿Quién es Jesús Gil Manzano? Árbitro del Athletic Club vs Real Betis de la jornada 17 de LALIGA",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQXNQYXBCcG92azZRMUFUUGhNLVlWMmMwd0JHMjdoZzN3M1hFVkZyUWZDQmZCekt0TkxaZmdYLXEtUXl1VG5DYi0zcldHLWs5NkNkUDhaZzRBbDZEd3Nyd2s1cGF0SUJqZlk2ZmVZSGRYcmc5b01iS0k5R1ZTTVdwZlVDZ2ZaMnJZbmIxTWNiT1JiRWtLQjRNdUtMU3NDTDVFTE9QcU8wdy1wMHEycjRJNHloTS1lSUd0VU1OYXhyOTA2eXdudzRXUm1nU2Q2cTd2RDBEeA?oc=5",
-   "fecha": "2026-12-21T14:02",
-   "equipo": "Athletic Club",
-   "tipos": [
-    "arbitro"
-   ]
-  },
-  {
-   "titulo": "Pellegrini recupera a Natan para visitar San Mamés",
-   "fuente": "VAVEL.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjMtNkV4NnJqanA4anNMSlFqQ3B6clZ0QnlUNmNhR2t6dzkyTVZFb3lvdGZ4eXhZbWt4dWxHSHZkWVVjX1dISlBLX3FsVkFWejBMZmN3c29jMXdhaFctbi02QmxNQWo0SjJmQ3dYYldrUUd5ZGEtcU5LZmRPSEpROFdkZS1UVnVTd2ltNnc0ZUVhWmJSQThSRDZWWGNxNVgzLUNzOGdIWk56OVhkSXQzdTJoRjU?oc=5",
-   "fecha": "2026-12-21T11:24",
-   "equipo": "Real Betis",
-   "tipos": [
-    "vuelve"
-   ]
-  },
-  {
-   "titulo": "Ultimátum de Pellegrini para renovar",
-   "fuente": "Fichajes.net",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRndiTDVDZ2ZhTzJYcWVVd1VmLUZZSWJRS1I5Um1UY3dLMlB1UHE1dm5sQ19uWU1QcmhIdEZSUy1sekJqYUxmNUNOeDZhbG1vOTY4dVBROE1vbVdEakZJUDNHVTVmQm9FZkdKUG9NMHAyUGtxeTRxOC1lR003M1Y4YTB3?oc=5",
-   "fecha": "2026-12-20T17:45",
-   "equipo": "Real Betis",
-   "tipos": [
-    "entrenador"
-   ]
-  },
-  {
-   "titulo": "Pablo Fornals deja en cinco las bajas del Betis para visitar al Athletic: lista de 22 convocados para Bilbao",
-   "fuente": "Estadio Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlAxckdRRUF3NzhXNkYweVNUeGhYYnFiMjREZ3kxUHBsQVQ0V0ZuQ3doTDhENWlxbWFSVEhYcTU3VXZyeGgzcEVXWTZveTFJSVpqbXdRTzdTc1VZSk9MYUE2X1lfWko0YWdkbTZjd3dqbDdVTzdzaWhMdmhscm4zM2pTUV9SWUtWNmdGY3dlSnNGSUFIVVp6TDVQUnVtUmlTS3pxTGJmaHlkOUdNODN6bXhNV0FMajZ3VDY3dERSOV96LWFZZmFMa0VKMlpaMktURXc3ekVB?oc=5",
-   "fecha": "2026-12-20T12:10",
-   "equipo": "Real Betis",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "El Real Betis naufraga ante el Athletic Club en San Mamés con un jugador más",
-   "fuente": "VAVEL.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUI2RVFFOC1nOG9lckpTYTQtOTFMTXN4UXA1anV2NTZTNlBUWXpTQnF3YmluZmZoZ2Z4VWVFR0w2WFVHVDN1NXQyTXp3eUxZMzd6ZzFmbGRMVi1SckRSVXZoTmJDVTVWRldaWWQzbmdfcUwxNE5RbUZHVk1YLUhrZWFveTNiV3JFUDloYS1nQXBldGhIWFh4YUY5N0l1QzllQlJUb0V2TUd6LVkteFAzUQ?oc=5",
-   "fecha": "2026-12-21T23:16",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Athletic Club 2 – 1 Real Betis: Épica, corazón y gatillazo",
-   "fuente": "Muy de Fútbol",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaWpDeUxOS21RZ0dxSnlPQ2QxYzdoNWJtYjZyRk1ZcnpSRzhNc1pVdkVFOGo2NHpjUloweVplWVJUVW5aVGM3eEhJcTlLdEhFeWdPUmhtZFB2NXhCWTZEZU0xbThsWkVnRlAybDRUZndrZmhLU3o2eWg1RDlXRHl5N284SnR2dw?oc=5",
-   "fecha": "2026-12-21T23:14",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Athletic Club - Real Betis: El Betis se marcha de vacaciones al descanso y diez leones se lo comen en San Mamés",
-   "fuente": "El MIRA",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb3pJQXBJdDB0QTNEWGoxTlJMNHRLaEJxUTd6MTF3Ykw3UFVxUzV1djYxUnV6aEpjeGFHaVhNMGJBc3VsN3AzVTlZRFczNTZ0d2JRM3dsVElYeEhWZnA1Y2Myb0pvVXBKTzZaa1NmVG9IZTd2X2tTb25HUWdxbWxjQnhlYXRnQkhfUGpiNlUwemlBWHBuV2xwYjBkTU9xZEF5aEhxUklnSG10cDFIb3oxMGhybTg0cVlGNlRLS0JSZl9pbTQ2WG1jMHdUMXNVZU50X2Q3ejA0UEJNME5ScDVZcUVzZw?oc=5",
-   "fecha": "2026-12-21T23:11",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Nelson Deossa anota, pero Athletic le remonta al Real Betis",
-   "fuente": "AS Colombia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkY5VWtRUm9uc3NOcTRUaE5kZ2dnQmcyR3VDXzFLTWtSc2VWYVFRZ3B4Nnp4OERSNXZ6Q2dJNEd5UW9mTzlsOU9EODMwSUpXYVRVSFhNc0t0QjdVcDJiMGNDMXJaWlUwS2tudjdUakMyRmpEeTlwOTNYQjhJaFNTQXVEVVVvRC1NN3dfNkgwSGNfdWdLMzhieDNwRWJYa2hEX0pNcGtBaHAybXlZRnFJMWJFUHRvaDBIRVd5ejNlQ1BZdUHSAdcBQVVfeXFMUE1oemNhX0RvX01wWERrdTNNN0ctN3RwT0ZOakc0Qm8zMU5VY2xieUhTR2lKYXZGUVd6NWR6XzZsdE1aUFVFOTBmVHJJaGV2ZmtuNUxDNVFtOHJ2dVQ3OGJSVTlJZ3ZRUDFFbTJUTmxBWEp4bV9uNEpVNW5BcG9tb181Z3dCbHF4R3UwOWN2Yko3WmdVMHlqTUR0SnB0TVVLUnM2SkZLY0hRVHB1X3hUd0VXbGREWmd5NFgtRjkxc2hoRVhSekE3eDdkZ1E5dXhQcExiY2Uyd00?oc=5",
-   "fecha": "2026-12-21T23:10",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Gol de N. Deossa (0-1) en el Athletic Club 2-1 Real Betis",
-   "fuente": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWG8zNkM2Mi0tTVo5My1SeDViWS1ncUpKTHdpVWtPQzIwOTFkQU1jSEZETVBYdkNoN2NVSlZHME9ldHhfRGdpc195cm5iaDdvQ3BTTUNLMTgtemppQnkwZVpZUEVrcDFkUDE4dDJjQ01DbFhFSXBORkd4S0IzM29PM2l3ejZYSFJmdWxBbFhuSFBrN3IwSTBiYU9QU0VodllxUWNCUlA2d0w4clQ1Y2RwNUNYMA?oc=5",
-   "fecha": "2026-12-21T23:08",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Resumen y goles del Athletic Club vs. Real Betis, jornada 17 de LaLiga EA Sports",
-   "fuente": "Diario AS",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFl5VXIwRTItY2VPQTV5LWZoUDFXMllLbk5qZlJ3SWZPUXpRVTBXWDBTMEFFbEdFODJWamdsYTAzMVB2SWpTX254VDZ5S3dkbGRuWWJDaUhMVjR5bTZzYksxdF8tdEUxZFk1N3FMRVZtbU9VX3JCbEdDN084SWpqQkYyTWVzUlUtR2d5NjEtMkx2LW1CZFVwOGNzVlI3bWxyUVJpLUgwQ3ZQNVpzdVE5S0hqaWxsemNIQ0HSAc4BQVVfeXFMTmVCaVFBbDdIMEpyNGJMdGtTN1hHdDRBMElPclU1UGptNEtxYllReWR6UnBLcVpPb0hqOXdXUm1DUnp5TTZBSDZvdmhMMEZ6OHZkSmFYV184VWoycHNMcjdzQzJWSDdraFh4R0ptS2pqdXo4aWF6N0FDQ3RIdHc5bEZ3Tk5hWnJHWEY5UHQ1bnZrb1NzNm4yN0tMS0ZTU3h1NzZBSS1hN0VFUHdyTk1QOGR3MDMydmhzWDJFQTJoSjZ6R1R1Z2RGcXpuaUxFR1E?oc=5",
-   "fecha": "2026-12-21T23:06",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Amargo fin de año para Pellegrini: Real Betis pierde terreno en La Liga pese a comenzar ganando y jugar un tiempo con un jugador más",
-   "fuente": "ADN Radio",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPc21RdW5wQXBMZVRIcTNFaFhKdDh0a3VSWmFGdlVlT0lBY3JOWnJMd0JKYWk5YlpqZTFuUWhPN0tnVnM5OWN6cGlmUmdpT2c3NjJjcE5la3p6cHo0WTlCLU0wQlJDSldLUldJRDFGVk5Vbm9CS25EUFFia2NlbjFPQzRLWU8ybU1wVG05clVqRUlrMXJsV2E1QVlJMDExLXZvWm40cUNxUV9Mb3NmSzZtbUlSaUJXR0lfc1FOT3FFZHFoS0xrVjcxeGdsSDVYMDY0Tm1Za095MDZLRE5kLWRLM0UzRFZ6ZGdiZWVsa0NmeXZEZlZKbnVqNFpHWdIBjwJBVV95cUxOR3RabURqd3lJQkJrSmxkeTlIczdLQjRleXMzLUprYWJsSnJkUTJXWVlFb2tOU2d5Q0JYM0RjaHVFWDBBbEE4dWVrQUNtVTRQNlE5VXJGWkVjaDhsWndpVTlETl9xbENKdkh5Y1NPNTk1dEg3UnpZTm50alA3X2dsWDF6WTYtdThwQVYxX2tsRlMzdm1JYW5PRWNTemgtcEdqdzNNQklwdUU5NTJOMVJ0XzVDeGlYLWZjUkhGaG9xV2lxY1pfV2E4YTB1RzFGLVd4WmhRU3FpNXF1QlQxa1h6ZmpGblhLbXBOblFnX0Yyc1ZJVU9DTkZ3QUtfTWp3OTJTZEQ0M09WckRyTXMyWEY4?oc=5",
-   "fecha": "2026-12-21T23:06",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "El uno por uno del Athletic ante el Betis: San Mamés puede con todo en una noche muy dura",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSnBiMFNhdmE5YTVWT1ktaVlBYnlub1JCdFBDS0hqME9rbW56RzdsTmVSUTZPZk54eXA2cmo0bHE0aVZfampaUVltS2Jad1FqSTBJaTE5QVI0MUJKN2tLRnJFWVBHUHFrOTh2ZUNOXzRtaFZCckxKUjZBZUEyd0I1WUZUcjZIMWRKSDB6V3NubVhkbk5WbHJUNHdtWi1wNENoQzdoQnk1VmFQYjhiUC1KQkxnemVEWlB6ajZoaXhkVTNULUJZQmktUzEzcVgxSUdWR3cxV2RSTGN6UDZi?oc=5",
-   "fecha": "2026-12-21T23:03",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Uno por uno y notas del Betis en Bilbao, ocho suspensos y tres señalados",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeF9HZlVLVGt0WjgyaTVLdjFCWmllVGhYR2xJNkpTMXh0bmN5aUNnSmhQVnBweWZQZU9kQlFpSXBZWjRVNktJRFdwY3ZITTliTGpwX3RQdXdKWUJ3RHUtQmNoUkQtVkI5U2w3TEljemRDQUZDMGlVd2RtdGNoSGkydVNkZTV6ZHBLNHZFZGpBdHdBMEFKc2cwbzNpREV4cml6LU9yTHF0MHFnRkUxVi1QSV9hQmc4Rlhna0tFWEZPdnFMLWVsWWJzOWxpNjQyQQ?oc=5",
-   "fecha": "2026-12-21T23:03",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Álvaro Fidalgo suma minutos, pero Athletic remonta con 10 y vence al Betis",
-   "fuente": "Claro Sports",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2dJd1FNSTJ0R3VjUkRXRS1XMlhqTnZ1VEZuTzFRbHJ0REw4VnhoYlpsVUVrRTJzS1BUUEltdC04MWdjQVRzNU9mNzB2SEdMaEFpVWpKWVE2R1AxMW9tTUZ0bzROckNqRE45YWoyc2JyUEhNcFVyN2lLSkxYNkwweWZBWmF3cXN6OWhRc0EzY3VOVWlodVJWQndlbGtudUNoS3hPV2hxSFNCUGdiU2NNb3FHRmhSVXVQdzAtdQ?oc=5",
-   "fecha": "2026-12-21T23:02",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Athletic Club venció 2-1 a Real Betis, por la Liga de España",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXlhdHlRUzI4VXNhcmt3NnJSQzN0RnFiOW9IYXJVUi1kZjVVaXJiUGxLVnJYMDZSeFA1cGJVdDdySFBRLVNrWU9NYU9ZY19TRmpiNHJFbXhhcUVrV25teGN4aXFwcTkxQzVLNXVOZ1lWaUpmTHA2dE5YMHA1UlNRN0RVN1A3REhvT0k2a3lFdWFtakUzQmNScXhiTGJUWWMweEdSZDh6Q2RUV0ZGcHh6NnllMFRfaElXUnZJLUhR?oc=5",
-   "fecha": "2026-12-21T23:02",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Athletic y Betis reivindican la inclusión en San Mamés",
-   "fuente": "Athletic Club Info",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0lzYlAxZVdXUmRfT29ucndDelQ4OHNEZkRKbG5GV0FZZGhTQ2F5dDBJamZWZFhPSTNoQ3RkR2o0aTdrdS1wTkY2SHgwSTlzS3M4Q0RkajNqT1VJc212Y1ExQm5SYUxBcTlmd0NJdW8wbXMxUVV4a0VrTHNXZWlDZ2NvWTRNX2c1OEZ6V0VyN01qdmZXZ0dnWndTTDVBWExxY21iX3d6cW85ZEw2YkhwQUwzbw?oc=5",
-   "fecha": "2026-12-21T21:48",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "[VIDEO] Gol de Nelson Deossa con el Betis vs Athletic Club",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pa0JWbk5Eay1wS1E2MHBQSEJfSi1xSmpCa0N1azNLM0NWay0xM09zT0JMWURRZlBFcV9BdGpwd04xWGZ0LXNiZ3gyNEtybmZra0VtMkJMazBVQmk0RUlLV24zazBRMUU3NzVtQjFKSTlFMTdGOVlGdQ?oc=5",
-   "fecha": "2026-12-21T21:30",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Así fue el golazo de Nelson Deossa en Athletic Bilbao vs Betis, por Liga de España",
-   "fuente": "Noticias Caracol",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVy14am9GUEt1SzB3UWwwZUxtczA4dlFRRFJUd3RSSlAtaUNzSnBjU2FpaWJaal9BU3hwZVhnQkZlZGZ4cFkxYm4yNEY3MWhkN1NOQXd4THF1bHpmQXVXQllrTV9BaDJmbnF6cnJJVWh4OHBKZ2VSS0R5VXFCYmlkcEhwTUhBMjR4bExRaXh2dTBXNmV2LWlnaDk2THJzc3NHMnRoa1ZQbDllbDJoTnNpRG52bld1RTk0c3hLOGNDbWRocmc5U1M5S3Z3N1BXT3plTDZ2VHR2S1F5bVNwb09JUlRGTG43QnhHUFdkY9IB-gFBVV95cUxNYlQtT2tDUVBaRnI3VDdJdENHWW01b1FEYzBYWVg4YVpYRzZxUXpmUGtQSVUtMmpnXzh5UGtLWDFsRkk5d3BrLS1STzJjM2F2Qk1uYXlZUi1Rc2VIdFlXUzNkZmV3bldfVVJ4VWZSU1gxOGJxNjhBOXh5ekNMVzRRaG5pelNhYjRYMGlEMkIwWEFENm5VYmJiUmdSNk1jVjI1c00tSHRfdFBSZ0V6WXZfNm85RHUxX0tjNGNUWWI0R1Q5Z3AwaW9NMjQ1MTA5VnlKLVZ2LXp3bmZKTHRaZVhNd2JHaExVdG1rdnBFdWhwVnZ1bFFQVDhzT05B?oc=5",
-   "fecha": "2026-12-21T21:19",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Zamora 0 - 3 Real Betis (15/12): Resumen del juego",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmdKdF9tWlh2WXl2VUpMSlJUR2gzNWFCSUZyZ21XdkNVVUU5Y01lYWFyYlI3R2pvWmdWUy1PTVNjMTdzcnpGVTZtQ2RtaXBMV1ZHajNGN1Q2cm1OX01oeGlnLTZLTDBhNDY5NjIwYUN3UDRnWFNVODgwdHR0MUpBYlhZeTVEeGRUUUdKcWVKNjN3XzVEVnFsb1lR?oc=5",
-   "fecha": "2026-12-21T21:05",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Athletic Club vs Betis: Sigue aquí ONLINE el partido de LaLiga",
-   "fuente": "TVN",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR09raGhOc0JocTAwYTdWZU1XQ2V3Nlg5ZVM2R2R3bjBIbzJ6V3RaNjJyeGNfaTF0WHVwOXY5WExyVTZELXpYVFU2SUJFOUgxNzJoRlNUaFNsdVZ3VGxIZXlVU3NLamt3MmFXQVNWMHBYWkp1N0MzRWtEaW51N0RsRjZwNkhLUlpxSXJMcTdrVU5Ya0Z3eThkY0dCVG16Zk94OEtKdGZpdlJsTVFjQ1Aw0gG0AUFVX3lxTFBNaklrSmRHajA4X2FQMHRoZnRlZmxWVGRRX0lPOWNVblBiM1VtWVRHMG1pYlRxZGRxSjV1WmtoWTlMS05adjFwZ3dxNTQyNkh6N29jUVZaZ0R3ZVBiSUxjTzJlVWZtc0t3eXJEM0taNHFzRVotWnM2aVlHd0VyNDhoUzQ3QzNzQW5hUW9FRGRTa3pKTEpraWdubWhHQ0pLU3ppMTl5RDFVcDN0UUJMU0dsZml3VA?oc=5",
-   "fecha": "2026-12-21T20:08",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones confirmadas de Athletic y Real Betis hoy, jornada 17 de LALIGA EA Sports",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdktjSnM4VHhSOS10VGVCZDRaaWVCSVNuTzBfcXdCaC1TRTd5OWxGRG9ZSGh3bFdzaDBsNURqOFJNSEF3SXhxV0VfUTFPY3JPVnVXZ2ZRNGJTM2Z5MVBuVGRKYXZPaXNCYVAyLV9EbVIzTERLLUhEUEx6WU9YRkNkTnc4UG9sLWU0ZnZfNWcyTEJsWlVlQks1SlA0aF9sSjZMWE16QlE5bVJGcGZ4YXRlZkJJRVFGM3Y4Ny0xQ2pQQVZTS21ZVm56TEUxVlpQTE1XSnVZTDducHFRTDBaNFhMZ1lqMHBzSE1nS0JMSA?oc=5",
-   "fecha": "2026-12-21T19:49",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Aitor Ruibal, de estar a punto de dejar el fútbol a convertirse en uno de los capitanes del Betis: una historia de superación",
-   "fuente": "El Pespunte",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2t0UjRjVkRlY0d4SlZSRVRYUENMLVFBZ1RWTW5fVm5HZGRnMEpSR01IcnNqc01TSHgtRTJWNG9RRWdSZ2JROEZ6TkZ4STNYOEZucm1pbW1tcmdHZVpZbHFPYWNVMzQ4NW9ENlhhU09SR01ZWGVUN3lIdWV4OFBIQ1NteVlQSlRWajBQWGhIREgtNVdBWWNJUi1jVHhMdzRGNjBnUUtYRHY1SDFuN1NhU2NNRU5kM1g4emNNRjJfM3phOXY1WFpVdGJxZnA5OHVJVVBxMWFwYXV4WXFVdjhPZUl6d1c?oc=5",
-   "fecha": "2026-12-21T18:59",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Granada CF 0 - 6 Athletic Club (17/12): Resumen del partido",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlkwSklIMTlUNGNkdmlyb0l3cnFseGx0a1Fva2J1RWRPYWRLNURENndpcURiMDJiR3NvdTB5WW51NHp3dktzN0VIMXRuZFVQMFNpSF9TNkhESk83emRRMUJGWlZoR1JvSjlrR0l4cG45eVd4MTdEQ1FFUHpYbW43Q2VEYzJTcjRNaFRJMkxGdDA1UkVwclBkOHln?oc=5",
-   "fecha": "2026-12-21T18:11",
-   "equipo": "Athletic Club",
-   "tipos": []
-  },
-  {
-   "titulo": "Mala suerte para el Betis: duelo con el Barcelona, reedición de la última final, y posible cruce con el Real Madrid",
-   "fuente": "Estadio Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWXN5d1h3cXRJNTlCQVRwTzRUM0ZFQTl3MEVQOElVSEoxTC1vWHVJZ1R6UC1XUWRqalBHTjFwbWsyWHdEQmtBNEllSkNnOV94SVNMWS15aE1XbXBHUUNBVjNPNk9iV015YjZ4Vm5hMWNIX3AyNjVDUU4zTE5mZWpEaExpM2dMNHVfQV8ybmN6RHZWeGVVeERzbE5kVDdXY2ZUZGxkRmg2em1sQ1VQQVI3V0JELVdTUmI5UTdKLWE3TDUzQ05wY0JoYXJ2UFVaVHFPenhfZEhfN2VTLTZCUENxbURlSDNsNnh6TVpTOEF4WmE1QjdrZFNRMEo0OGZVdHJqMk0wZ3NkOA?oc=5",
-   "fecha": "2026-12-21T15:07",
-   "equipo": "Real Betis",
-   "tipos": []
-  }
- ],
- "1575576": [
-  {
-   "titulo": "Primera baja para Cruz Azul: Sergio Pinto se incorpará al Puebla para el Clausura 2027",
-   "fuente": "Vamos Azul",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnNmTHVxanVFclRxTjc4TTZrd1RwWHdSODg0SG4wRTZESzVBMVc0eEx1b0otV216S0JLYTdvWjB5WGdvYl9LeGRRVldyVU5JeUpIbG5wdWZTbzBkcDVyeVJuUm9iYnVScjNxSXpKdVpiUUpudzhPdjk2ZWpfRTdXNnRMR3IyMHhEWkpGWHlybVhTRVoyRzQ4MWlNMFdqU0ptX2hFUk1IeGRTbkh4Ql9qbkpjbExkS0FjTi1DMDlwSzRaQmtRMWtv?oc=5",
-   "fecha": "2026-12-20T20:54",
-   "equipo": "FC Porto",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Primeira Liga | Con un gol de Claudio Echeverri, Benfica goleó 5-2 a Rio Ave como visitante y alcanzó provisoriamente a Porto con 40 puntos",
-   "fuente": "MisionesOnline",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPckxpa2RfN1EyT01MZ1FTekMtMHlVcUJDSXh4cHpTc2dRVm5oVnpXUUhNeGdDZXBmVTg5VEkxSjRodHNoVktBbWUxcVZoNlVPRDVUUjdqZTJpUFdZc01RV053UlJUc1BhUDBXNlFFVWNkVEVhZnFqcGZ6M3JqeVB5WXd0cFhoTmJ2UGZ6Q1FyYmVqYWlxckRULVVoaFh1TWdxdDNTZmhnbVRzWmRFNmd1Tmp2V2RLSVhFVnZYU1k3WTB0QlBXZ1kzV0RwRm5EeXJSUERfSW9aSllYcGZZZkFoSVRYSGVXOGFwY3ZrMllIajlGT09kNG1Xb3U3bG4xODhGWUxRbVVn?oc=5",
-   "fecha": "2026-12-21T22:19",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Con un gol del Diablito Echeverri, Benfica goleó a Rio Ave y comparte la punta junto a Porto",
-   "fuente": "DSports",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaWxWazdWOVlHelpkSFlkREdRdXNWSnRvVEt1N3Fjc2ZVR2p1QnlJRnNSS0N1YjFpakpyTmxaTkd4dlktUVRXTWZyRDVURzNWdzd1ZXNCLTI5TnVKck16UWpkV0dGeXlFRlNhTUgxYUdXc0djQVNFSnliNFVpbHdiUUZTYXY2c2xIbEpCcGpyaHNKRVNGSVJMVlRseTZuMDRQUjMwVE5kUjBBRHNzV2RHVFBXVHBCQUZsM2UzQXRsTU9zQnI3NE82SWhweGpObXhDc056UGdQdzBoSVBtbmxicdIB5gFBVV95cUxPLXZ6RDM5cmtfYjN6XzhjbDV3TVhnWU5OWXNmUWpsT0hST1ZVTmxGbENzaGhObHkzM0lPcFZqYnY5eldzLVRrYk95VHRVbzl2Vk5RNGdKMU5hXzBkdXZ2OTMzM1h3NGJzNEZlMFRtTjgwS0VqYWF3N0NfX3h0TkYtY08tWnJ4b2NLbjFwTnRtai04Q2NhLVMwbVlCQzF3UmxzaE9rYTFCZTBEa0NzSl9aS1RLcS13WDRLZDVMa25ndThuTHRIYzN1Z3hQQjVZb2tyN2Y3Tk5xZkJzcUNZVUNISDlBMmlQQQ?oc=5",
-   "fecha": "2026-12-21T22:08",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "FC Famalicao vs. FC Porto (21 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN Deportes",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUW5JbDJReGpONXBxVkFWcVpUVDducmw0cUVmNDNUaldmNnRfVU5fLV9QbkZtcEdvME05QVZyOVVxVGI5ck9qTTZuS0hEeFJNcFRVVDlTUmlTcXRMWHEwNmZqVUIzSEZXU2NxekJwd1djZ3g1cXhKTE1pc3dWUnc4b3lpZ2FLQUxDOVhiaWJ0aUs?oc=5",
-   "fecha": "2026-12-21T21:45",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Sergio Rochet se irá libre de Inter y su futuro aparece en el radar de dos clubes argentinos",
-   "fuente": "DSports",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGdEekZ0QWw1SndsaEoyUTNiLUZLVFlTWENzWnA2WlNlY2wzSFAxUnJHN3U2TkZNU3UxTjNXR01zeTcyTnFCSE5kUUQxS19ya0F0aGtLX0ZyY0RBbE0zMl8zSF9ZN2pKbkgtLS1rNjFKeW1HY3JoMGlWdmJGeEFDdllmWndoeFRXQlVPeDJmRHl3N3FHNVhKUl9rcjAyNjVZbFVhb3lnS1NDbDl5Q0hTYXllMGtZenRsam5pU3RZX0VJbzdMLXRpeW9FVFJzaG1nZFJFOWhaQV95SjN3ZENYN0xn0gHnAUFVX3lxTE5pX1FhZjVSQ3pkcGMtZ3o2WFhoQXA5V2pqRUhTOHBRclFldTg5X0xsemlWdWo0dzVKNjd1c01VZ1F3Q3FVT2ttQ2tySEIzSmVGQ2t6aFltOXdULXZNdEdXZWZFTGZ0S3dlbUl3bkhDeXlwM3M4VWt0MjEzS0MybXN6WDB2QTJDdDlOOUE4RnE3UzIyQUNGVVpGbzNZTnkwQ29RRGJINzNqSEtGWUJHdFM2VjZFT19EWThQOHR4cmRWS2pFVzFVRElTY0VKcFM2b0FpUENYU2c1dWlFTFpQeDFTdHkxeTh5TQ?oc=5",
-   "fecha": "2026-12-21T21:16",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Posiciones Liga Portugal: la lucha entre Porto y Benfica",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXc3o4R0xwWXRIb3BPQVFMYzRxZFc1THBSMEllcHlza3p6aUo2Yml4RFVoYXNlc2J5M0oyWklHUU9YMHNueFdzMWxYUDFBRFItMTNXak0ycDA1alVMc2Y5UTJwbm1YYnhxM0thc2xFN1FjZjJUdWFhT2xSNDc5dw?oc=5",
-   "fecha": "2026-12-21T21:00",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Santiago Giménez se queda sin regalo navideño en Porto vs Famalicao",
-   "fuente": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmxOS1ZMQlBVbzl0VFZ2Sm1uZ1hwclJYQWgyQ1lfbXFaVHhfaEx5R0UtNWo4c0lVbm9WUzZod1dLX1lvc0tiZmc5dzNDc0NfaU54M19hakJOZTd3WURyUW1OZmVGNWpaT1lVVHhtVl9xcjNQY19oR3c4RVAxRjU0MzBLT0JCY0NmQmVQMXgxdFlWVGVKdFZLY3hpZnhSR215UUZkX1VOZkh6LUJ3ZjNNbVZnUXlXa09jaXZZSzVB0gG-AUFVX3lxTE5vRktyRTVWX3FHZ1ZuM1FaT3dkS3BkbWJTeXhjSTFhdjd4ZnNsTUFFWmlSQkh1NnNNRnVMdnRxaDZxbDhadVBxb0doTF9FaDkxR0FxOV9CMlRXcUJldHVRX3h1LVg3dk1MaHVvSHlOUmFyRFlXOGs3aURVd1M2eXpfbklhZEIzQ2tkRlAxTEgxVTNRenE0Vm9jOXhZNm96aE51NnNTSlB4VzZnRmlhdlB0STByZDBTOHh5dWlqelE?oc=5",
-   "fecha": "2026-12-21T17:38",
-   "equipo": "Famalicao",
-   "tipos": []
-  },
-  {
-   "titulo": "Programación DAZN España: Guía de TV y qué ver hoy",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmRlQVdxdXlZTXM1Z0xmMVNuZXVXOUsxbjF5amRlSXBCajBFTFhtWWNXQ0VFb0dJVHNLRWNLRmR3RkVsbFQtSXBKSmQyaWFvWDRmWjJvbTVsR1g4eHl6enJfS3ZnR2lxcFFiMnNwOHJDOHNDLVNNX1VLS0h6TFdTRWxKbW9LczYxNzZnVllhZWpTZ3ZYYWQzX1VUa0JkWlZZM1hEU0ttN0oxRzhYNVNhMXZNOTZ6Q0FJUTJoMw?oc=5",
-   "fecha": "2026-12-21T15:24",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "La decisión de Inter con Sergio Rochet, quien finaliza contrato a fin de año y suena en Argentina",
-   "fuente": "El Observador",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ0VyNG5rUEtkRWdzYnRGV0xQN2pxOHVLckxjekdWcGNuSUZvN2lzM0dMbFFpVTlCMWJMSmt6OERNLVptZUVPaXhiQTk4VzRDa2J0MkxlaEhEUUplWUxyWkdyWlVmUGU0eFR2YkxTUXM1QlJ0Ri1Kb1BILVRkdmlTRzlVWDZhUW50T1hLQWhSX25CS0x3NXBla1BsQW82bXpYdENPUnIteHhnaVk5eVpFWHV0VE5aNG5jZlhvSE5VRHZoZk1GTEdPaHpENjYxZmVBa0lNUmJtVzF4b2vSAeABQVVfeXFMUEJwMHQzS2RxZjBaX0w1bHA4d0RZQVVyYzhlQnNjZk1EeERoNFQxNlhtWFNyQ3ZMUFJWWHhIdl9feVk4VldFZ1NxMlVrdDZiNTFIVjdyek9Uem1ieEo2dHc3c1JQMmdBUlhyVUVUaS1yUmxDNlctcnNqUnQ5QUU1RzNDUl9yNkNmWVNXOUowOFE4eUQ2eEowVGlOYmVNb3VWQ3psSzduR2hlNXA5STNnVjBCYW1DaWl2TkVoZENGaGhOSHlrVndLN3hmZmthUk9NNG1vNkd6bHRQVDA0NEk5UWo?oc=5",
-   "fecha": "2026-12-21T14:53",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "La incómoda situación que vive \"Tonny\" Sanabria en Inter",
-   "fuente": "VS Sports",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdkFyaWJyUjBKUWREM1kwUlFqNEdBUHFfRGNHZV9LVmJqS3FLOXFNU3VHZWN0Z29Za1YzMHJxeTZtWEdhcEROU2toNFZJMVZwSU15VXJhZUYxRzB3N1lvU0NZd0hkTG5iQ29qcHNDWENsRnlyelkyZjhZYkQ1c2NzUDFsVjBCV0NWX2QwRGNtZ3lSWmtYTzBmc29WVXVHNDVNVlE?oc=5",
-   "fecha": "2026-12-21T14:42",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Famalicão vs Porto | Fútbol de Primera",
-   "fuente": "FDP Radio",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10dkpSZ21LTC1oWDZPemhFNkdhU0JfenVaVWtDdjBLTllNd0E1c3pjdy03MzlKTi1LSmh1M0JvSXBnOWpEM2k3NmtpcWpKR0E?oc=5",
-   "fecha": "2026-12-21T14:09",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Famalicao vs. Porto hoy, por la Primeira Liga: todo lo que tenés que saber",
-   "fuente": "DSports",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY01paGVkZUtkelMtRm9NcFFPWlROX0FvcGpYTlJuOFV1aTVnODV0ZUdlcjFZeDJvY1N0RHN6Q3RyOFM4eE00Zmp0a0hyTUY5TENpUVJmYzhkdnc1VDh3c0xNejBaSVpRb0FYak9hWkMzbW5ydm9EeEhKTWVDWWh2WWxJS2QzdHA1YmNFd0lub0dCTlRkWkdhdmpVTElNOXFBR1FkMUF0RmRPQ2RESEZHNml4ZW1FYmU3OUVPQjI0NEtBeVhCUnRv?oc=5",
-   "fecha": "2026-12-21T13:24",
-   "equipo": "Famalicao",
-   "tipos": []
-  },
-  {
-   "titulo": "Resultados de Famalicao vs Benfica, historial de enfrentamientos (H2H) | Fútbol",
-   "fuente": "Flashscore.es",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkVfbW9pU3VUWmoxakQ4WFlMYkdpVFN3Q2QwdVdNeE9tcGVXQ01OQTRPY2F5dzJPLWNOSHh1SHp5bHV5amVJTnY5endTQmhSTTZZOEVWd2tMd3NFNU5NLU4xVzZhbnY4WlQ1TmZuNUlneExHOVJwYU52c3Ezb1RlV0NZYw?oc=5",
-   "fecha": "2026-12-21T13:09",
-   "equipo": "Famalicao",
-   "tipos": []
-  },
-  {
-   "titulo": "Porto vs Nacional Madeira",
+   "titulo": "Santa Clara vs Estrela Amadora",
    "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTU9aTnl3bW1fVEJiMTVhZkh5UFMxSFJTLXRBMUZXYWt5c094Z1lpVHhZcGswdkRnUXJPY0ZNUl82dDFCRGhQRVhiLTZDTXNnWGhONUd3UTJTbllYVHY4OFdvcFAtdEFNc3dHU2o4NHJRQTBza0huUnVwQlROTGc2VjdCa2NJUk1zdnpPcTV4N2V3SWJOb3BYYnFpRGI1Q21ibzU1MHhzZWtnSVdRVG1MZWZ3?oc=5",
-   "fecha": "2026-12-21T13:00",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Rio Ave vs. Benfica hoy, por la Primeira Liga: todo lo que tenés que saber",
-   "fuente": "DSports",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZV8yeW8yM2tCNTlONTI5UFBPc1k5N0I1a1FBaThkamtIRUo3S2ZVZnVDamJ6d1p2U2lJZ1lfNy14YnR5eEQtQ05kMkI5QkNZTGZ5aHF2cmItZXFVS2dhenFTUHZnZ3BNOWRCRTZFMENuNEtFLUt6WHpGVEREWHlsOXFIcEFkUFVDbU5pNTR4UVdKRnpsTWRHcEYwS0E4T1lLVjMxcnYxOHNKWmwxN3JMWUZEWHAwTEY1aEtwdkFNUmFXQ3V6TTNF0gHMAUFVX3lxTE1vZV9UeWx4Zmt3azFwZkhBQTEzSm5MVVVycERBOFNfY2c0ak5LS2dtX19WcG15WW9UYTQ4eE05dG5KWFpMbWwwZ3RQeGQ5UXZnbW90YzljRUt2N2tFWlhrakhHVXFKNmF5U0d5TnU0bnduQWhNOGxvTmJuX1NvdW1peG9qdHdsNWlXU3hDeVNQcjFjNFp5akR0amIzc3dIeThFVXp3b2dfTGxoaXd2NTNTUDhTRDNCcGhaR3R4aXdCQmVDWjlib2RWTXpEbQ?oc=5",
-   "fecha": "2026-12-21T12:42",
-   "equipo": "FC Porto",
-   "tipos": []
-  },
-  {
-   "titulo": "Famalicao: próximos partidos y resultados",
-   "fuente": "Diario Libero",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnVUFtcFRJRmVGaTlMUWhWM1lmZUREVjV6YmVuWXFxbTFkSWVYUl96UG1abkx2bnFXSnotUHQ1eF94Vkp6eVo2eHdNakF1OWNlUjhnbVJNYUpGOGtLSUZoYw?oc=5",
-   "fecha": "2026-12-21T06:14",
-   "equipo": "Famalicao",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkJ6eVJZUmhKSGhoV0VlQ2xMUEZoUmUtYVIzaXBhcGl3VkYzcnJhVm02SldPbkplYWtTal9XTEZoeTVlYzNucHlSSml3RGljVHJkZmMwVGRYVmR5ZXNjNUhaRkc1bEdRajNaV3N1TzFKRnFNQXI0WC12aWVWd2hPNGZaVldYZHVtMVdUZXlxeW1QdXVJMnZzQTRnOXZ2NGJYLUhQc19QV2VpdXpPMjRVZlk5TlB3TlZj?oc=5",
+   "fecha": "2026-12-20T13:00",
+   "equipo": "SC Braga",
    "tipos": []
   }
  ],
  "1575580": [
+  {
+   "titulo": "Sporting CP-Estoril, martes: el Sporting ganó sus últimos cinco duelos",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODRtaHdmclVYY2d1ZjNVUTBaRVRsU3p5TXJHTVlMOHpIRkt1aDZxcDhVUHp5RlJVZmhtWEp3SUI0Z3NmOE9kMlhiTU82M0Q0RGREMUlGSE1rWDc2OEsyNnFnb1RCYVVWcldtNXhLekVib2VWczlTZXgxYk1FaTlvOHd6Ym5ON1E3TmF6ZHpvR2VhRFg3N04wY3VQM2lLS2t4UVpEUzBrMVA?oc=5",
+   "fecha": "2026-12-21T23:54",
+   "equipo": "Sporting CP",
+   "tipos": []
+  },
   {
    "titulo": "Programación DAZN España: Guía de TV y qué ver hoy",
    "fuente": "DAZN",
@@ -839,6 +220,14 @@
    "tipos": []
   },
   {
+   "titulo": "Resultados de Famalicao vs Benfica, historial de enfrentamientos (H2H) | Fútbol",
+   "fuente": "Flashscore.pe",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzlxdmlXWTVlc2hTR2pMQU4yN1FkS2M2NWFSNm9CWE9xZWN6dDRONi14Z3M5dkRGR0ZtSTM2WDlJblZzYk9NanRjeXp1dWxMUmJSdEEtaVdTQTB3TnN1eTZCWlJaR0VKeWJlYXNiSWJWaVkwN09RazZiRVRoSWgxeVFkaw?oc=5",
+   "fecha": "2026-12-21T16:44",
+   "equipo": "Sporting CP",
+   "tipos": []
+  },
+  {
    "titulo": "Calendario del Barcelona tras las vacaciones: partidos de enero y Supercopa",
    "fuente": "365Scores",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTcTVHTTdqbVBtT25fNFM5cERlVFcybFhQV0VES2k5amlWRGprcHBwWkQ0M2lDSW1RTUpwdmlRUlMzVDdkai1Qai1EcG9oQ19wRU54ZDFFRXVrV2hYNVVadnBPVkhORWU1WHBscnpnX2lLdUdyNUM4NFJB?oc=5",
@@ -855,11 +244,11 @@
    "tipos": []
   },
   {
-   "titulo": "Resultados de Famalicao vs Benfica, historial de enfrentamientos (H2H) | Fútbol",
-   "fuente": "Flashscore.es",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkVfbW9pU3VUWmoxakQ4WFlMYkdpVFN3Q2QwdVdNeE9tcGVXQ01OQTRPY2F5dzJPLWNOSHh1SHp5bHV5amVJTnY5endTQmhSTTZZOEVWd2tMd3NFNU5NLU4xVzZhbnY4WlQ1TmZuNUlneExHOVJwYU52c3Ezb1RlV0NZYw?oc=5",
-   "fecha": "2026-12-21T13:09",
-   "equipo": "Sporting CP",
+   "titulo": "Athletic Club-Real Betis: cerrar el 2026 con buenas sensaciones | Zona Mixta",
+   "fuente": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3YnpTUThKN0x6TDh1WF81WExwYkg0WWZFNDJxUFJLNVYxREhfaG5WelVjTFVPNEVPYlAw?oc=5",
+   "fecha": "2026-12-21T10:27",
+   "equipo": "Estoril",
    "tipos": []
   },
   {
@@ -927,196 +316,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUDkzX1VkNnlUS2lXY0l2b2l3a1NKTWtFVFpha01ZWEVvUFNLZktHOXk1YWIwang2OXR6M3RsREFOWHJIbHF2VVZnbFBJT0ZQdUxrLUZLc2ZyUFhXaHRiWHF0VDh0Z19l?oc=5",
    "fecha": "2026-12-21T00:04",
    "equipo": "Felgueiras 1932",
-   "tipos": []
-  }
- ],
- "1557521": [
-  {
-   "titulo": "Un Emery invencible anula el ascenso de Xabi Alonso y su Chelsea",
-   "fuente": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEs1QjJfTUZHN19zaHNQUW5lVVNvZmJRbG8xbklCXzF5aTdXYTE4OUtjVVRSaXBuaThjdGtuRWRJVVBXTXJUbl9lbV8xWVpUQkdaTXl0ZFprOExBRXZnUHFIRnJDdlAzRzR5UjBlbWtUVVJ1dmRBV0dKVFFIajdkZnlNWkp0dlF4OXVBZ2pwZ2E1VmFIVGMzaVNmWG1kVlpQR0FCZkVQZkF6bDVFQXRWc2JhNHJpdDYyMkHSAboBQVVfeXFMTTBDT0NhMGFxd0JkUTFBS193cWlzdi10Szh0QUJmRU9mclk4b0Ruel85YlNjTGFIcVlZQmRDeHlrcnYxVHRNVFVGNkRjaEFDbnNGempPUnlXRnRsZHhRQmZ0RE8za2pwY3ItSWNuY3JPNmJ2LVJMaVNoOFF6c0p6bHRMbE50RTVuX3dDTHFHZVdpbHdUTGk1a1dEVV9GRkJBYnNtR0tmeHNZVVkxQ1RHNW5vMUZWX2hEcDhn?oc=5",
-   "fecha": "2026-12-21T23:00",
-   "equipo": "Chelsea",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Xabi Alonso ofrece actualización sobre las lesiones en el Chelsea de Reece James, Jamie Gittens y Jorrel Hato antes del duelo ante el Aston Villa",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTk5KRVNTcUJZYldzVF9OSTRHeGU1TWp1MkxZSFNENE51OU5fZU5ub2p4c0FfaHgway15NzF2Nnl6OGU2U0otS3ZwVmtDa2g5cnV4RWliRXFub21tVVFScDFRcV9NdHFsalZYY1FQRWpmVDFrRGtSUW14UzFTc3hQYndLU01YWkx2TU1ucGgyMmstWnNjMTFPVnRqRHBPZ1NObzRyemtPT3M2LUZqTXNNMkdVYmVVUTNwY1R1dW5DT1E3QXNSODdtWNIBzgFBVV95cUxQMU90UVdObEVHNHpYWlRUQzBOLTA3M25KLWt3Q2FFTmRyS0lSaDlBWFRpX285V0pMVGh3cUI0MTFrczlTa09vdk5BcU9xMVNJcG9uVFAtX1IxMGQxR1VLdkdXdkZRdWlLclh1ZXNlMmFhbFlPM2dlUFlTR2RSbnN3V2lzbFBXLVB6ZVl4TVpsdXFkblljX3NZQkZRaklKWUMxREJRd1NIUmZoSW5BRzhFeGdEZ0NodGxkbnJvek9kcmxNdEhSVjJSSGdreG83UQ?oc=5",
-   "fecha": "2026-12-21T10:50",
-   "equipo": "Chelsea",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Aston Villa vence 2-0 al Chelsea con doblete de Alysson",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXFuOExvU0duSWxJMVB3a0VhaE02S0N2QXlNVXo5RUtEQ2plQ1ZzYjllMVJfcVp3M284alJkQ3h3d0xDU0F5TE9YLWlsODMzYkJQOFBRNWx1a0VHclZWU2ExMF80MGF2dENFZmYxVzVQOW5vZ2xpNXFTVzNtaUM3N25Vb0NXcDR3UXg5R0VMOVRmNmZYVXFrODFPbGg3anRBUElBZHp5TllYOG5ZbmFqenBIejBZY1M1SEZj?oc=5",
-   "fecha": "2026-12-21T23:22",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Unai Emery le gana el pulso a Xabi Alonso con doblete de Alysson",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbzBsSVZMbTdkMUJSQmNQNmRWbWlCTU96QjB1cUloSXRvcGpTNWtXcVhSN0JqM19LQ1EyTmZyOXpWbzdlZWVISE1DX3BpcHl5bWlCd0VKOEFDX0hpSFBvYWQ2M1EzNHp3QXNiUGtnOU1uTzl2RVYtV1Z5d0FuUUJTb0Zn0gGPAUFVX3lxTE9ITEZJcnhhWkgzMzV6ZDMzbDFucnlQR0NCWWVhZnFqV2RJV3U3UUJqczRDazFGWXBrTndXc1lLTS12VHU4ckl2OFFkMHYyVmtxUC00QXVReTU1Q3B0WDlmUTNmQzBXSnJpWXJNUDQ1R3o1Q3BNUU5hOU92QV9KMGtJSFJjRlBzT2Q1ZmNJZGVz?oc=5",
-   "fecha": "2026-12-21T23:06",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Aston Villa sorprende al Chelsea con doblete de Alysson en Stamford Bridge",
-   "fuente": "Récord",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ2hzNFZzakh2MXByWTRnQU4tSHlCNU5sV0ZHa2UzZjBhMGpfV1dSZDN6WFYxNHltLVhmZ1BYcXhqbkdTVFViemVGQ25mbnlIeEdJdVUzZFR3ZU1ka3BSR2J0V1dWV2JEZG94eEtoYi1fbVhNNGV4VWR2Und1amtVMWVKRG4wbzJ5b2o2LTNlYWZ5MHFWWEVidXJiSFhXeFRHY3JIYkphNGM5bWJRbkZLMjRsWlBRVTZDdmphdk1mQ2pPTXdXNGJoRw?oc=5",
-   "fecha": "2026-12-21T23:05",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Aston Villa venció por 2-0 a Chelsea, por la Premier League 2026",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1FHSWlEcDVvVS1lMXE3a0dUNFdkSUFSRW8wU1FaSDljdHRnZS1SVWtOaVJ2aUd3UVJDN3RBY2RnVUN1bHdDcjVxNm5laF9hemJXdzJpVDR4dFhRTTdCcUNWN0R6dVI0RWVTWmF5ZjhfalZ1Qlp4SC1sLTVhcFRTWTNsVXQ3ZkpraFFVazdxR2lZWTNkS1lwVk50M2g4SS1DMW1LY3BBX2hIa01hVk1DMTVCRWdNME9DUkg3ZHdSNFEtQW8?oc=5",
-   "fecha": "2026-12-21T23:01",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Programación DAZN España: Guía de TV y qué ver hoy",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmRlQVdxdXlZTXM1Z0xmMVNuZXVXOUsxbjF5amRlSXBCajBFTFhtWWNXQ0VFb0dJVHNLRWNLRmR3RkVsbFQtSXBKSmQyaWFvWDRmWjJvbTVsR1g4eHl6enJfS3ZnR2lxcFFiMnNwOHJDOHNDLVNNX1VLS0h6TFdTRWxKbW9LczYxNzZnVllhZWpTZ3ZYYWQzX1VUa0JkWlZZM1hEU0ttN0oxRzhYNVNhMXZNOTZ6Q0FJUTJoMw?oc=5",
-   "fecha": "2026-12-21T21:54",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Chelsea y Aston Villa por la Premier League: formaciones confirmadas",
-   "fuente": "Bolavip México",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXZPdl9Qc2RtS1NHRDhzZ00tWW1XbExyWEh0Q1h3V2RYWk9wYnhxc3RFSDJKMXBleXhZVEtBNHNYOTZxRkhYZ3VXRHY0Ym5ZeHBxYW9mejVpd1Z0bDVNS3hwMXNhXzFZdzd1ampvaVluU3dFemEwRF81LVI2WjF0ajQzYUoxWC1Gb0tiNzRvR0tKS0dxTXBQX2pTd25MUjQwVnVtMWdQcDBodXVDMzVqTS1uMEs5aWVsd3ZEYS1CNks1eUnSAcgBQVVfeXFMTXc2c1BlQUJkNHA3WVM0a3EzTjFDSWNGMVhDc29XbkZwOHRfc05UVkhPeWdyQWpKckFCcXM1c1RnREt2TzU1OG9WT1dELWZIRm90czR0MTVwaHpTVXRtemJtTVJuaVlZdDUyT0ZJb0xrMGlMNHpxSHViZHVJNzhwMF9vcVVEck9qMTZQQnhQNWhiaU1aZVE4VkVReU9GOFBUX0RxbzBQZ3VQbFJHWkgxaWs1OHNwNGU5eDU1M2pRblJmWDBYUUNZeEU?oc=5",
-   "fecha": "2026-12-21T20:20",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Posiciones de la Premier League en el cierre de la fecha 16",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQnVJUDZQRmJPMlQtNEQtYmZvOWE2Q3lBV1ZoQ1V1MEVFdy1ZNDRUWko4cER3Skk0cEZuc0p4RVlLM0R2c3NvRjhrSGxieVV4eWltX1J4QjZzcHBSc3czZDhGa2psLWI1aGwycmJaeUdOUkp1SVhDaVNQQ2gtQVA0SkhjMVRaNzlSRUp0WGFrY2x3bDN5TlRjX1RiOFpGQ3dRM1BOVXJjWm1RdmJKdVJyVTI0M1hEdTlTOTV0MldCdHAtVDk2dTQ3bkk0dEM5V0lydGs2OU1oVEJTeldFektWdUl3dkIwNmMyMm9J?oc=5",
-   "fecha": "2026-12-21T20:00",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Chelsea definió qué hará con Garnacho y la cláusula que condiciona su futuro",
-   "fuente": "TyC Sports",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQjhhaHFqRlV5NjdJUjVJU0JmcDJiaG9SOHd6UHJkS3RYbjV5dHZFb29oZDJjQUE0cDE2QjN0N0pxMjNxOHFKTG85ODF0bEFneXplOGtIclhVWFhTeDU2T1NaZlNZVjhRdG41eGlPRHhlWWFWdG1TcUdGbnBBUWFtNWE1SFNlTzUyaF9UMjhaVnZqaF9EbllPNXFsSlBKNldkNHRDaWdKZHQ4eFVNaUZNTWpDTEhtcVNDcDlldUdUZnZjanVaMjVYRno1aURsdTJnZU5wSFBmbDc?oc=5",
-   "fecha": "2026-12-21T18:24",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Chelsea y Aston Villa por la Premier League: formaciones probables",
-   "fuente": "Bolavip Chile",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHVCMzh6TU5wNzRHVTE4LXNSb0NVMDl5Mnc1azctODhkZmxxY3pqMENrM211enZldnFVVlU3bm00RTVTcll1VXg2c3h4Y25RY1ZlazFEejY1WkJWci1PWW9mUjlwdVV5SWRBV0FiR3BWcDdqWU5CZFVsQkRTZzFqcl96cUwtRWI5cm5qRHlpSFQ3UVJ2SUY0ZW14ellkd1piaWhKaTZicUJnWUtIbjRrOVVsYl9TUTFHU3fSAb8BQVVfeXFMTVBJeEthV2NOb1NsWjA3NERyOWMxUjJGcnYwSUR5WTRRdks3a1RFZjVydXVpU0JiSmFDQWlNV3V4a3J0TDRNeGhkbUszOEZmUE15bzJvd0xKY2FWRzdhN3I4aWg1WG1WM2E0dncydW1BM0xlRFh1eDAwbUFnRm9IX3Z3QmdsaXNma0h2cUk4RVRyZXYwN1RlX0Nac3hBbVV6SVJRM0w1aTRyOFViOWFCUkg1bkgzN3NYdXpPQ0RPZE0?oc=5",
-   "fecha": "2026-12-21T16:01",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Chelsea vs. Aston Villa: alineaciones confirmadas para el partido de la Premier League",
-   "fuente": "Juanfutbol",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2t6NlotR203MXU3eVM5STJvT3VoRUlMdmd0YUNaRkZ2MHQ1dVl3Wkg1eHRSTjBjUmJndlRERHVwX0Z5OFNXXzdHY3l4elVaLWRpQWlnZ3FyMjJDdzJSSHZESHhWTGlldTdVeXVub2xqOXJWSWV3VXFFd1JBT0pRTTNzWUtfMUpDbnFNWDdhLWV1U213X3RBYl9tTHcwckU0eF9MYWR6Ykg2V2dYYTcxLW96TzRQb1U?oc=5",
-   "fecha": "2026-12-21T15:23",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Xabi Alonso explica el progreso del Chelsea en jugadas a balón parado y elogia al entrenador especialista",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOW1PYXo3SmhmZG9TTWlDaVRBR1RqX3pWWUlLN3M2c2hUS2NpaXpvV0lQbk5nX0ZsRFl0cExoWk5fazdOWDU2QnZJRjlKMkpoNENBLTlFOVk4c2c2MFBvTUxfUnZ6N05zY3U1VlR3Y1BFLU04QkpRUklTdzktVFFjckxrMWgxR3FoaERsUTUycnZnYS13ZGZFNHRtRS1hTm4ybi1QSGtXWk11bU1fWkhDcWZ2a2VLcnlYcWVTSFVjR2x0ZDNLcy03OdIBzgFBVV95cUxNbHdWN204QXNua0V6d0J3c1lJcS10NFYzSXJRT3l1WVlsdDRBLVUxWUV3RG10bkZjODZXYVhrVWVPVXdXZVJ5TE1CVXBaWnFnaEZZMElyOWNGTGZOWGt5YWVPZ3JqdDh5cTk3aEttdnc2RjlJaVFZZF9Jdllwa1FHQ1VTVmowRE9YdW01OElxV0V1OGZQc2M2RThhTU4tSEhlaDVreXg2cmMwS1JNZG54Wjk2eDZfUm55VFBySXVFc1ZpUVUzOFJRajlrZnFNQQ?oc=5",
-   "fecha": "2026-12-21T15:12",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Los 5 partidos de fútbol imperdibles antes de Navidad",
-   "fuente": "Vermouth Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWQzTFFJUG1ZS3k1VVYzSjZmQllFTDQteGdyTlNfeTdocnp1Qmp4R19KTFhqSFhHcGpKYWh6VzAyTVpKSlRQZk9ob1htWk5Rc1VQa29pY1ZMUlNSMXQwU0Z6Qld6c3dRU2NUSVFKNzQ0MjZ1ZkFMVHZEanBpT2dHOXRkUTRXaU1EU1c4eTA2WUpjeW9CTzdz?oc=5",
-   "fecha": "2026-12-21T13:55",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Agenda de TV y streaming del lunes: Chelsea - Aston Villa, la entrega de premios Olimpia y la Liga Nacional",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa2xFSmRHUEJPUXA0RVFpYjh6Tm9tbnp1V2hlQi10eU5leF9Jd1dRUjdkVUlkWWlXTUhldHdVd29WSTZwZHpJWDRUVnVYTGdUNFFFOGxtaFZqMl9IT0E5Wk9OMVVCNlRkM3JVUmRXazFfT1piaTNGVEZURWNSazZ3RlBLeGltNVNuaVhrZWdYd3U1Z08zdFU1OWtrbWZVZjRuenFkNmdtZnBaY2N0bWlhUWExTy0tTTB6TVRmRGV5VU9ncUVhbVZ0SHE3dmtzTFcyVGs0MjZoc1p1OFFYZE1yNHdVRGFsUQ?oc=5",
-   "fecha": "2026-12-21T12:34",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "El Chelsea podría convertirse en el destino preferido de Julián Álvarez si abandona el Atlético de Madrid — informes",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkFadGVNeTRJOFppblBDdTVUcGpkSVRhcWNSVFNHaGxjSW1YRE10SFA0WDc2N2ZpQTlMdWdqWUF2ZDZWUmlZaG9WRnBnMnNDSVIxSFVsQ3A4amhpLVFOTXdiNHNxTThiVDRTX0dwUXZwNkl4eHNXXzhrSkdnVUZKT0FDYVh6cmZkeG9nR29JRU8zMm9JV0wzUm9MU3lfT1Bxc2UzMl9fTDg0MUhRZFdFTEhvdnRyY3JOVktiYURyUDhzbUxSM3JJU9IBzgFBVV95cUxPMXhCQ3pIUTlMcHBtRTQwTkhpTDlRT3hRUEEwVE9zNUVKV3c5VmN2SmhsZ19uRnJPamtveU0yUjJuSUtXVjkySVN1TEh4THh6UzVlVVdFbkc4LWx6dzdnekFtenJ4WTZvRll4c3dvS1lzT3duWkFQeUxXV3R6a3JlUFdOemNsT1JrTzE2cmM0Y05hOHhCeEJYbUxta1FHYTdTUUVMUE5LMkE3VTMxTHRIUTdtcVVSVHN1N3JaenhKQkhtc1hoWUFrX253QzRjZw?oc=5",
-   "fecha": "2026-12-21T12:21",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Chelsea y Aston Villa se enfrentan este lunes con Dibu Martínez en el arco local, y hay fútbol en España, Portugal, Turquía y Arabia Saudita",
-   "fuente": "MisionesOnline",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZDFsakllc0NfUF9tbTRnR0hBMVdoVlJpWDJxdG8yS0t1VDZoUmNULVVKWWVyYVU1X0RDM3pUUDNJdTVLbXNwN0FSU2cwUDhyUHZYaGw2OWh6bzAwQV9iR2Y1LWhhS1p2UDZjRDdYY1hiUDI3RlhTNFRwRmVKenFVX3NPX2tEbVM4aDNhMmljQm10eXNIRFZ1TTZKcjJDLThWNUNJMmxxQzJiNnQ2cWV5cEpvYlV5UEQ5XzRlcEZGNy1PSXE4eHlSRG5QUElNZVIwcFppV242cmpOa2hRX1BQRTh0aHFuNUg1WGgxb2ZIaUM4TUxRTjlxUnQ3Sm5kNkJuUFZJOHVLZw?oc=5",
-   "fecha": "2026-12-21T11:04",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "El técnico del Chelsea, Xabi Alonso, siembra dudas sobre el regreso de Alejandro Garnacho tras sus dificultades en la cesión al Aston Villa",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcmkzOHYyaGV0TmRyaV9iczl3Z3MtcllLNXFjcDd2bGdubUtGa1VwNXAxY1R5TkZTclJWUDVXNHFDMGkyUjVyX0tma1Z1Z1BzYmxaZGhfUVdlZ0owMVdSM2NmVlR5YlNtY3BFVUhTeEs5ZjZMX09UOWh5MGZUeGRkdDlvNHk1ZklSX3pfWE1hS19feVdfOHZmUDF3WVhaM2N4WUh3ckI1ZjBFRFR0RFJwSTlLRmk0blJiYXlCUjBIR3paMUJwcV9jaNIBzgFBVV95cUxPQmRpb1FqUV82YVh4VEJfb09GRXpkUXBqTHNCRWMwaHdlSS0zdkEwbFFOejVCTUVjNl9IYVJySERSWjdjOGs5cHpfQnlMSUQ1UTc1QkllTUdFN0RCTThJc3VCT3kzT2MzajRNOVhIT2JpVHdvQXZMSXN1RUxIanVibFhnUHB0YVozMEc1WmwwVUZYc1Q4T2NicEFTWVBUcHFkWnlLZktwR0t5Rnh4azA2dUUtamg0OFliVjBSRnJfMm9IZkhzRnN0XzN1Q2x2Zw?oc=5",
-   "fecha": "2026-12-21T09:00",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Qué partidos de fútbol hay hoy: La agenda del lunes 21 de diciembre",
-   "fuente": "Sporting News",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc3A3N1Z2OVpXdG5lUDI0QWk2YUh2MnBOMUtEUFZ1LURvS18wbXhhVllxeDA5R2hzbEo0MU4yODVNcm92ckpMSHZtSi1XQ3N5MUw5RmJxUmR0Ymg5Zi16Tk1qYmVzd2VuY0RDV3JKMnp1VmhES0plZXIwUG1TeU0yYlVfNW50Q0tScG91QWRBd09IbXQ5QVVuZWhuNU0zbEt4TTEzSDRpUTlURGgyNDRVazQ5RXJBcS1UajZ4ZC1LUndWQTlfdmFNMDQyT0dmQWJ6aUdhUHNIWDhTTURPYkZxM2hRVlBXdjQxNzZz?oc=5",
-   "fecha": "2026-12-21T04:08",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Previa del partido: Chelsea vs Aston Villa, 3:00 AM, 22 de diciembre: Un festín de fútbol ofensivo.",
-   "fuente": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjdWb2JUY0dnX2Z0TGh2QU5IVTR5V0Zzd2czVi1CLTl5bnQyYjVsek5XTF9EWGxYaFJmblFtUjRuYWF6RDF4WUxCU2tlS1UxZ19WZ01tdTFldkUycWtZYUtJZVV4WGs1WjYteWx0cTE0S01BMEtxZkJJYmVqU3NNWXV1MmVIQmhQVmVSZXY3Q210R0JxbzhkakVyOTRfVnE2N1Bn?oc=5",
-   "fecha": "2026-12-21T02:39",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Fenerbahçe busca adelantarse a River con una oferta formal por Emiliano Buendía",
-   "fuente": "El Crack Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXlDNUFOeUlyeVkyai1IMTk1ZHh3ZU5xYnBQTTd6UVhTWlJVaGJEN29oLWpmZ0JZSndlUEpPalVXVm9QcEdJNEJBUkJxQlk4em5xY3kyNWV0VFZzNTJKTnh3akxDNmpMcnNNLUVzZGhRRjlhaVlNampBamxmbERLX0hBLWQ2UGx5WFZ0VTU0bGNRVS1MMnRVM1F1enF2ZWdlN0NkUUtvbGtlLVVmY2xjbWsweTQ5VE9qTEdfNGZYWTBtRGZjUzBnRkZscVVKOFQ2Rnc?oc=5",
-   "fecha": "2026-12-20T16:25",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Calendario Premier League 2026/27: fechas, partidos y hora en Colombia",
-   "fuente": "VAVEL.com",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TOWZSYzFoYy1QSWpBWkNiVTc2a3lnWEl2OWQ4MnJzbm9wYzllVFdySG82Z0FrU0d3d1hsejd6Y0oxSllmLVdqdXRvTXRqR2h3Ynl2R1lZMzcxeHBZVHNWdnlrU0dlcXUtZ1REN3JxZw?oc=5",
-   "fecha": "2026-12-20T13:13",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "El Levante solicitará a Unai Emery que le ceda a uno de sus futbolistas",
-   "fuente": "La Razón",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOV9KLV94OGFlbDhGTGVWV3VvOWI0d1JXdVFFdDl2NzhJTHhsa1FkdUtWUnpHR05XS3AxcWlESFNuNGVQMGtrRTlKQV9FUlZKUDBzNGF0Q2ZpVHhsQzlTVlhkYjdyRmdKSFBQZ2xfMm10Y29xekNITkV2ZzBaTUUzYTVKUjhfck1uZV8xSkl5TTlJUUlrU205elpWcUxRT3dwd01jNDhkVGlWaFR3ZFUyY2xKb2ZTWGc2cWFEMFdHTUNEUEthWjd1ekFyanNPX09UbTRUa01B0gHqAUFVX3lxTE9ZSEd6b1pfLVZfME5KSlduVGE3b2R6QUZfdVJCejhsR2dyblZHaVpUa2N6QmdYdlk4dWhUVXE5QlJiVGwtajJ0SVAtZGxKektXOVNTUHpHMGltQmhaSENfOEx6NHRDb0FhRUR1Yl9sWlhLbXFRZktMRTktMmZ4aWNOb1NSSElQTm81YUh3dHJORENiV1VyLVNrTFFUSVZNTEFaT2U3aE52ck56eVBrX2NNdVFIOWx6d3dwMnYtY1VaQkZiTXVFY0RYbmR3akRteE5ycnFFY0g5NnJDMThmckNWWDhCTF9wX29KQQ?oc=5",
-   "fecha": "2026-12-20T13:00",
-   "equipo": "Aston Villa",
    "tipos": []
   }
  ]
