@@ -13168,7 +13168,7 @@
     "sin_instagram": true,
     "ok_marcos": true,
     "directo": true,
-    "nota": "21/12 12:00 Marcos: «Vamos con lo de hoy» (plan enseñado a las 02:04; cuotas bet365 de las 11:30)",
+    "nota": "21/12 12:00 Marcos: «Vamos con lo de hoy» (plan enseñado a las 02:04; cuotas bet365 de las 11:30) · 20:15: titular confirmado en prensa (Yahoo/NBC; comuniate/oddschecker)",
     "id": "2026-12-21-pick-claude-nico-falta",
     "fecha": "2026-12-21T20:20",
     "sel": [
@@ -13177,7 +13177,8 @@
     "cuotas": [
       1.53
     ],
-    "texto": "Pick de jugador 🎯\n\n🇪🇸 Athletic Club – Real Betis · 21:00 (LaLiga)\n\n🍀 Nico Williams hace 1 o más faltas @1,53\n\n🔎 Por qué:\n• Titular confirmado; nuestro modelo le da un 75 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
+    "texto": "Pick de jugador 🎯\n\n🇪🇸 Athletic Club – Real Betis · 21:00 (LaLiga)\n\n🍀 Nico Williams hace 1 o más faltas @1,53\n\n🔎 Por qué:\n• Titular confirmado; nuestro modelo le da un 75 % de hacer al menos una falta.\n\n🧠 Stake 4/10",
+    "titulares_confirmados": true
   },
   {
     "origen": "claude",
@@ -13264,7 +13265,8 @@
     "cuotas": [
       1.67
     ],
-    "texto": "Pick de jugador 🎯\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Jordan Henderson hace 1 o más faltas @1,67\n\n🔎 Por qué:\n• Titular; nuestro modelo le da un 63 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
+    "texto": "Pick de jugador 🎯\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Jordan Henderson hace 1 o más faltas @1,67\n\n🔎 Por qué:\n• Titular; nuestro modelo le da un 63 % de hacer al menos una falta.\n\n🧠 Stake 4/10",
+    "caducada": "no es titular (Henderson en el banquillo, once confirmado en prensa 20:15)"
   },
   {
     "origen": "claude",
@@ -13274,7 +13276,7 @@
     "sin_instagram": true,
     "ok_marcos": true,
     "directo": true,
-    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro»",
+    "nota": "21/12 12:17 Marcos: «Mete la de gana el Porto y la escalera… gana el Chelsea; en el Chelsea búscate otra cosa: 2 jugadores por prioridad, si sale titular uno, ese; si no, el otro» · 20:15: titular confirmado en prensa (Yahoo/NBC; comuniate/oddschecker)",
     "id": "2026-12-21-pick-claude-chelsea-jugador-2",
     "fecha": "2026-12-21T20:06",
     "solo_si_no_sale": "2026-12-21-pick-claude-chelsea-jugador-1",
@@ -13284,6 +13286,7 @@
     "cuotas": [
       1.44
     ],
-    "texto": "Pick de jugador 🎯\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Danny Welbeck hace 1 o más faltas @1,44\n\n🔎 Por qué:\n• Titular; nuestro modelo le da un 70 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
+    "texto": "Pick de jugador 🎯\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Danny Welbeck hace 1 o más faltas @1,44\n\n🔎 Por qué:\n• Titular; nuestro modelo le da un 70 % de hacer al menos una falta.\n\n🧠 Stake 4/10",
+    "titulares_confirmados": true
   }
 ]
