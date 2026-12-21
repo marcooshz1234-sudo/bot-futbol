@@ -13181,7 +13181,14 @@
     "titulares_confirmados": true,
     "foto_tg": "publicaciones/media/2026-12-21-pick-claude-nico-falta.tg.jpg",
     "enviado": "2026-12-21T20:20",
-    "mensaje_id": 959
+    "mensaje_id": 959,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "origen": "claude",
@@ -13293,6 +13300,13 @@
     "titulares_confirmados": true,
     "foto_tg": "publicaciones/media/2026-12-21-pick-claude-chelsea-jugador-2.tg.jpg",
     "enviado": "2026-12-21T20:15",
-    "mensaje_id": 958
+    "mensaje_id": 958,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
