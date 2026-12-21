@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 22:29",
+ "actualizado": "2026-12-21 22:40",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -38,8 +38,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 589,
-   "hoy": 4,
+   "seguidores": 590,
+   "hoy": 5,
    "serie": [
     573,
     577,
@@ -47,17 +47,17 @@
     576,
     581,
     585,
-    589
+    590
    ]
   }
  },
- "total": 5262,
- "total_hoy": 4,
+ "total": 5263,
+ "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "22:30",
+  "hora": "23:00",
   "dia": "2026-12-21",
-  "titulo": "Córners de mañana"
+  "titulo": "Reto de 1 a 3.212"
  },
  "ayer": {
   "aciertos": 8,
@@ -422,7 +422,7 @@
   "2026-12-21": {
    "instagram": 66,
    "threads": 4607,
-   "telegram": 589
+   "telegram": 590
   }
  },
  "tipos_instagram": {
