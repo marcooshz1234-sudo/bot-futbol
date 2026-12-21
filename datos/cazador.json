@@ -85,32 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Rio Ave",
-   "visitante": "Benfica",
-   "inicio": "2026-12-21T19:45",
-   "texto": "Benfica marca 4 o más",
-   "cuota": 2.2,
-   "justa": 2.12,
-   "ev": 0.039,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Rio Ave",
-   "visitante": "Benfica",
-   "inicio": "2026-12-21T19:45",
-   "texto": "Benfica marca 3 o más",
-   "cuota": 1.5,
-   "justa": 1.45,
-   "ev": 0.035,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-21T18:46",
+  "hora": "2026-12-21T19:15",
   "revisadas": 0,
   "mejor": null
  },

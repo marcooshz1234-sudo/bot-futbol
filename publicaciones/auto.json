@@ -41879,8 +41879,8 @@
     ],
     "cuotas": [
       2.0,
-      2.62,
-      2.62,
+      2.75,
+      2.55,
       2.0,
       2.25,
       3.1,
@@ -41896,7 +41896,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-21T18:34"
+    "cuotas_revisadas": "2026-12-21T19:14"
   },
   {
     "id": "2026-12-21-loca-th-2000-x500",
@@ -41913,8 +41913,8 @@
     ],
     "cuotas": [
       2.0,
-      2.62,
-      2.62,
+      2.75,
+      2.55,
       2.0,
       2.25,
       3.1,
@@ -41930,7 +41930,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-21T18:34"
+    "cuotas_revisadas": "2026-12-21T19:14"
   },
   {
     "id": "2026-12-21-estrella-1570494",
