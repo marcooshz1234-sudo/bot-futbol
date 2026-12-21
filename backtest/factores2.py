@@ -72,7 +72,8 @@ def rasgos(recs, fecha, eq, jug_hoy, plant):
     k = 4
     campo = ((sum(casa) + k * 1.6) / (len(casa) + k)) - ((sum(fuera) + k * 1.1) / (len(fuera) + k))
     ult = datetime.fromisoformat(recs[0]["fecha"][:19])
-    out = {"suerte_xg": sum(x["gf"] - x["xg"] for x in conx) / (len(conx) + 3) if conx else 0.0,
+    out = {"forma5": (sum(pts[:5]) / 5 - sum(pts) / len(pts)) if len(pts) >= 8 else 0.0,
+           "suerte_xg": sum(x["gf"] - x["xg"] for x in conx) / (len(conx) + 3) if conx else 0.0,
            "forma_corta": (sum(pts[:3]) / 3 - sum(pts) / len(pts)) if len(pts) >= 6 else 0.0,
            "racha": max(min(racha, 10), -10),
            "campo": campo,
@@ -130,7 +131,7 @@ def logit(p):
     return math.log(p / (1 - p))
 
 
-def main():
+def construir_filas():
     import picks
     h = picks.historial()
     crudos = {p["id"]: p for ps in h.values() for p in ps}
@@ -167,6 +168,11 @@ def main():
             hist[m["a"]].insert(0, registro_equipo(m, p, m["a"], False))
         elo.actualizar(m["h"], m["a"], m["gh"], m["ga"])
     filas.sort(key=lambda f: f[0])
+    return filas
+
+
+def main():
+    filas = construir_filas()
     n = len(filas)
     cortes = [(0, n // 2, n // 2, 3 * n // 4), (0, 3 * n // 4, 3 * n // 4, n)]
     res = {"partidos": n, "desde": filas[0][0][:10], "hasta": filas[-1][0][:10], "objetivos": {}}
