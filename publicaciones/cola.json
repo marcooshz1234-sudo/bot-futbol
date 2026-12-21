@@ -13419,7 +13419,14 @@
       "telegram"
     ],
     "enviado": "2026-12-21T21:52",
-    "mensaje_id": 962
+    "mensaje_id": 962,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-21-verde-auto-2026-12-21-pick-claude-chelsea-jugador-2-th",
@@ -13434,6 +13441,13 @@
     ],
     "de_telegram": "2026-12-21-pick-claude-chelsea-jugador-2",
     "ok_marcos": true,
-    "foto_en_threads": true
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18104800313426927"
+    }
   }
 ]
