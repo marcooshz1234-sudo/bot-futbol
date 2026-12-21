@@ -1,0 +1,1050 @@
+{
+ "partidos": 1765,
+ "desde": "2026-08-20",
+ "hasta": "2026-12-20",
+ "objetivos": {
+  "1": {
+   "n": 1765,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      -4e-05,
+      -0.00016
+     ],
+     "media": -0.0001,
+     "ic95": [
+      -0.00042,
+      0.00019
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      0.00135,
+      0.0005
+     ],
+     "media": 0.00093,
+     "ic95": [
+      -9e-05,
+      0.00194
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      2e-05,
+      0.00033
+     ],
+     "media": 0.00018,
+     "ic95": [
+      -0.00074,
+      0.00105
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      -0.00311,
+      0.00165
+     ],
+     "media": -0.00073,
+     "ic95": [
+      -0.00319,
+      0.00189
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      0.0009,
+      0.00035
+     ],
+     "media": 0.00062,
+     "ic95": [
+      -0.00044,
+      0.00167
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      -0.00047,
+      -0.00217
+     ],
+     "media": -0.00132,
+     "ic95": [
+      -0.00358,
+      0.00103
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      0.00061,
+      -0.00187
+     ],
+     "media": -0.00063,
+     "ic95": [
+      -0.00295,
+      0.00188
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      -0.00129,
+      0.00112
+     ],
+     "media": -9e-05,
+     "ic95": [
+      -0.00199,
+      0.00192
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      -0.00166,
+      -0.00509
+     ],
+     "media": -0.00337,
+     "ic95": [
+      -0.00793,
+      0.00101
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      -0.00024,
+      -0.00087
+     ],
+     "media": -0.00055,
+     "ic95": [
+      -0.00158,
+      0.00042
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      -0.00211,
+      -0.00122
+     ],
+     "media": -0.00166,
+     "ic95": [
+      -0.00321,
+      -0.00011
+     ],
+     "ayuda": true
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      0.00019,
+      0.00021
+     ],
+     "media": 0.0002,
+     "ic95": [
+      -0.00121,
+      0.00171
+     ],
+     "ayuda": false
+    }
+   }
+  },
+  "X": {
+   "n": 1765,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      0.00086,
+      3e-05
+     ],
+     "media": 0.00044,
+     "ic95": [
+      -0.00011,
+      0.00106
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      0.00078,
+      0.00091
+     ],
+     "media": 0.00085,
+     "ic95": [
+      -0.0009,
+      0.00258
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      0.00046,
+      0.00111
+     ],
+     "media": 0.00079,
+     "ic95": [
+      -0.001,
+      0.00265
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      -0.00055,
+      -0.00012
+     ],
+     "media": -0.00033,
+     "ic95": [
+      -0.00203,
+      0.00133
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      0.00106,
+      -0.00021
+     ],
+     "media": 0.00042,
+     "ic95": [
+      -0.00016,
+      0.00096
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      -2e-05,
+      -0.0004
+     ],
+     "media": -0.00021,
+     "ic95": [
+      -0.00064,
+      0.00026
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      0.00044,
+      0.00028
+     ],
+     "media": 0.00036,
+     "ic95": [
+      -0.00022,
+      0.00097
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      0.00065,
+      9e-05
+     ],
+     "media": 0.00037,
+     "ic95": [
+      -1e-05,
+      0.00083
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      -0.00111,
+      -0.00036
+     ],
+     "media": -0.00074,
+     "ic95": [
+      -0.00222,
+      0.00103
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      0.00018,
+      0.00082
+     ],
+     "media": 0.0005,
+     "ic95": [
+      -0.00122,
+      0.00187
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      -0.00171,
+      5e-05
+     ],
+     "media": -0.00083,
+     "ic95": [
+      -0.00258,
+      0.00096
+     ],
+     "ayuda": false
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      -0.00018,
+      0.00282
+     ],
+     "media": 0.00132,
+     "ic95": [
+      -0.00076,
+      0.00342
+     ],
+     "ayuda": false
+    }
+   }
+  },
+  "2": {
+   "n": 1765,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      0.00099,
+      -0.00032
+     ],
+     "media": 0.00033,
+     "ic95": [
+      -0.00058,
+      0.00125
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      -0.00038,
+      -0.00015
+     ],
+     "media": -0.00027,
+     "ic95": [
+      -0.00118,
+      0.0006
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      0.00056,
+      0.00012
+     ],
+     "media": 0.00034,
+     "ic95": [
+      -0.00077,
+      0.00149
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      -0.00047,
+      0.00033
+     ],
+     "media": -7e-05,
+     "ic95": [
+      -0.00299,
+      0.00252
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      -0.00038,
+      -0.00026
+     ],
+     "media": -0.00032,
+     "ic95": [
+      -0.00098,
+      0.00036
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      -0.0001,
+      -0.00161
+     ],
+     "media": -0.00086,
+     "ic95": [
+      -0.00268,
+      0.00095
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      0.00168,
+      -0.00186
+     ],
+     "media": -9e-05,
+     "ic95": [
+      -0.00229,
+      0.00193
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      0.00106,
+      -0.00119
+     ],
+     "media": -6e-05,
+     "ic95": [
+      -0.00257,
+      0.00233
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      0.00148,
+      -0.00156
+     ],
+     "media": -4e-05,
+     "ic95": [
+      -0.00365,
+      0.00363
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      -0.00114,
+      -0.00052
+     ],
+     "media": -0.00083,
+     "ic95": [
+      -0.00379,
+      0.00182
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      -0.00271,
+      0.00019
+     ],
+     "media": -0.00126,
+     "ic95": [
+      -0.00304,
+      0.00087
+     ],
+     "ayuda": false
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      0.0002,
+      0.00389
+     ],
+     "media": 0.00205,
+     "ic95": [
+      -0.00025,
+      0.00458
+     ],
+     "ayuda": false
+    }
+   }
+  },
+  "tot>2.5": {
+   "n": 1765,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      0.00124,
+      0.00072
+     ],
+     "media": 0.00098,
+     "ic95": [
+      -0.00042,
+      0.00231
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      -0.00015,
+      0.001
+     ],
+     "media": 0.00043,
+     "ic95": [
+      -0.00023,
+      0.00118
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      -0.00096,
+      0.00212
+     ],
+     "media": 0.00058,
+     "ic95": [
+      -0.00216,
+      0.00375
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      -0.00015,
+      -0.00146
+     ],
+     "media": -0.0008,
+     "ic95": [
+      -0.00245,
+      0.00113
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      0.00056,
+      0.0003
+     ],
+     "media": 0.00043,
+     "ic95": [
+      -0.00119,
+      0.00212
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      -1e-05,
+      0.00022
+     ],
+     "media": 0.0001,
+     "ic95": [
+      -0.00033,
+      0.00051
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      0.00034,
+      0.00134
+     ],
+     "media": 0.00084,
+     "ic95": [
+      -0.0006,
+      0.00223
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      -0.00034,
+      -0.00052
+     ],
+     "media": -0.00043,
+     "ic95": [
+      -0.00115,
+      0.00027
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      -0.00034,
+      0.00014
+     ],
+     "media": -0.0001,
+     "ic95": [
+      -0.00284,
+      0.00275
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      0.00033,
+      -0.00069
+     ],
+     "media": -0.00018,
+     "ic95": [
+      -0.00094,
+      0.00053
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      -2e-05,
+      -0.00021
+     ],
+     "media": -0.00012,
+     "ic95": [
+      -0.00086,
+      0.00062
+     ],
+     "ayuda": false
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      0.00267,
+      0.0025
+     ],
+     "media": 0.00258,
+     "ic95": [
+      -0.00046,
+      0.00591
+     ],
+     "ayuda": false
+    }
+   }
+  },
+  "btts": {
+   "n": 1765,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      0.00026,
+      0.00075
+     ],
+     "media": 0.0005,
+     "ic95": [
+      -0.0005,
+      0.00146
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      0.00022,
+      -0.00028
+     ],
+     "media": -3e-05,
+     "ic95": [
+      -0.00105,
+      0.00099
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      0.00012,
+      -0.00016
+     ],
+     "media": -2e-05,
+     "ic95": [
+      -0.00089,
+      0.00089
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      -0.00049,
+      0.00276
+     ],
+     "media": 0.00114,
+     "ic95": [
+      -0.00083,
+      0.00318
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      -0.00038,
+      0.00115
+     ],
+     "media": 0.00039,
+     "ic95": [
+      -0.00058,
+      0.00139
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      0.00011,
+      -7e-05
+     ],
+     "media": 2e-05,
+     "ic95": [
+      -0.00076,
+      0.00073
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      -0.00016,
+      0.00025
+     ],
+     "media": 4e-05,
+     "ic95": [
+      -0.00051,
+      0.0006
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      0.00023,
+      0.00124
+     ],
+     "media": 0.00074,
+     "ic95": [
+      -0.00012,
+      0.00159
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      -7e-05,
+      0.00156
+     ],
+     "media": 0.00074,
+     "ic95": [
+      -0.00036,
+      0.00177
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      -0.00151,
+      -0.00057
+     ],
+     "media": -0.00104,
+     "ic95": [
+      -0.00275,
+      0.00066
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      -0.00036,
+      0.00038
+     ],
+     "media": 1e-05,
+     "ic95": [
+      -0.00077,
+      0.00074
+     ],
+     "ayuda": false
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      0.00042,
+      0.00174
+     ],
+     "media": 0.00108,
+     "ic95": [
+      -0.00087,
+      0.00327
+     ],
+     "ayuda": false
+    }
+   }
+  },
+  "corners>9.5": {
+   "n": 1439,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      0.00024,
+      -0.00049
+     ],
+     "media": -0.00012,
+     "ic95": [
+      -0.00113,
+      0.00085
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      0.00117,
+      0.00128
+     ],
+     "media": 0.00123,
+     "ic95": [
+      -0.00053,
+      0.00322
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      0.00124,
+      -0.00049
+     ],
+     "media": 0.00037,
+     "ic95": [
+      -0.00102,
+      0.00177
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      0.0012,
+      -8e-05
+     ],
+     "media": 0.00056,
+     "ic95": [
+      -0.00072,
+      0.00169
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      -0.00058,
+      -0.00049
+     ],
+     "media": -0.00053,
+     "ic95": [
+      -0.0014,
+      0.00041
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      0.00196,
+      -0.00284
+     ],
+     "media": -0.00044,
+     "ic95": [
+      -0.00192,
+      0.00104
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      -0.00088,
+      -0.00025
+     ],
+     "media": -0.00057,
+     "ic95": [
+      -0.00199,
+      0.00096
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      -0.00035,
+      0.00106
+     ],
+     "media": 0.00035,
+     "ic95": [
+      -0.00183,
+      0.00229
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      0.0006,
+      0.0002
+     ],
+     "media": 0.0004,
+     "ic95": [
+      -0.00025,
+      0.00108
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      8e-05,
+      0.00081
+     ],
+     "media": 0.00045,
+     "ic95": [
+      -4e-05,
+      0.00088
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      2e-05,
+      0.0007
+     ],
+     "media": 0.00036,
+     "ic95": [
+      -0.00067,
+      0.00141
+     ],
+     "ayuda": false
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      0.0007,
+      0.00209
+     ],
+     "media": 0.0014,
+     "ic95": [
+      -0.00121,
+      0.00364
+     ],
+     "ayuda": false
+    }
+   }
+  },
+  "tiros>24.5": {
+   "n": 1405,
+   "factores": {
+    "suerte_xg": {
+     "mejora_por_corte": [
+      -0.00046,
+      0.00172
+     ],
+     "media": 0.00063,
+     "ic95": [
+      -0.00028,
+      0.00155
+     ],
+     "ayuda": false
+    },
+    "forma_corta": {
+     "mejora_por_corte": [
+      2e-05,
+      0.00159
+     ],
+     "media": 0.00081,
+     "ic95": [
+      -0.00088,
+      0.00257
+     ],
+     "ayuda": false
+    },
+    "racha": {
+     "mejora_por_corte": [
+      -5e-05,
+      0.00077
+     ],
+     "media": 0.00036,
+     "ic95": [
+      -0.00128,
+      0.00189
+     ],
+     "ayuda": false
+    },
+    "elo": {
+     "mejora_por_corte": [
+      0.00262,
+      0.0013
+     ],
+     "media": 0.00196,
+     "ic95": [
+      -0.00065,
+      0.00471
+     ],
+     "ayuda": false
+    },
+    "campo": {
+     "mejora_por_corte": [
+      0.00068,
+      -0.00055
+     ],
+     "media": 6e-05,
+     "ic95": [
+      -0.0008,
+      0.0011
+     ],
+     "ayuda": false
+    },
+    "carga": {
+     "mejora_por_corte": [
+      -0.00072,
+      0.00061
+     ],
+     "media": -6e-05,
+     "ic95": [
+      -0.00174,
+      0.00148
+     ],
+     "ayuda": false
+    },
+    "descanso": {
+     "mejora_por_corte": [
+      -0.00113,
+      -0.00022
+     ],
+     "media": -0.00068,
+     "ic95": [
+      -0.00187,
+      0.00039
+     ],
+     "ayuda": false
+    },
+    "europa_7d": {
+     "mejora_por_corte": [
+      9e-05,
+      0.00115
+     ],
+     "media": 0.00062,
+     "ic95": [
+      -0.00056,
+      0.0016
+     ],
+     "ayuda": false
+    },
+    "posesion": {
+     "mejora_por_corte": [
+      0.00171,
+      0.00015
+     ],
+     "media": 0.00093,
+     "ic95": [
+      -7e-05,
+      0.00203
+     ],
+     "ayuda": false
+    },
+    "penaltis": {
+     "mejora_por_corte": [
+      -0.00163,
+      0.00431
+     ],
+     "media": 0.00135,
+     "ic95": [
+      -0.00076,
+      0.00348
+     ],
+     "ayuda": false
+    },
+    "bajas_xi": {
+     "mejora_por_corte": [
+      0.00146,
+      0.00122
+     ],
+     "media": 0.00134,
+     "ic95": [
+      0.00012,
+      0.00255
+     ],
+     "ayuda": false
+    },
+    "baja_goleador": {
+     "mejora_por_corte": [
+      -0.0013,
+      0.00399
+     ],
+     "media": 0.00135,
+     "ic95": [
+      -0.00158,
+      0.0046
+     ],
+     "ayuda": false
+    }
+   }
+  }
+ }
+}
