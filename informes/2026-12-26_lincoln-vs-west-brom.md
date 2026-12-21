@@ -1,48 +1,57 @@
 # Lincoln – West Brom
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · LNER stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:46_
+_Actualizadas: 21/12 06:30_
 
-- **1X2:** 1 **3.50**  ·  X **3.40**  ·  2 **2.00**
-- **Doble oportunidad:** 1X **1.83**  ·  12 **1.33**  ·  X2 **1.25**
-- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
+- **1X2:** 1 **3.60**  ·  X **3.40**  ·  2 **1.95**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.30**  ·  X2 **1.28**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **8.50**
-    - 1,5: más **1.40** · menos **3.00**
-    - 2,5: más **2.20** · menos **1.67**
-    - 3,5: más **4.00** · menos **1.25**
-    - 4,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.06** · menos **9.50**
+    - 1,5: más **1.33** · menos **3.40**
+    - 2,5: más **2.10** · menos **1.73**
+    - 3,5: más **3.75** · menos **1.28**
+    - 4,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
-    - 0,5: más **1.53** · menos **2.38**
-    - 1,5: más **3.75** · menos **1.25**
-    - 2,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 10: más **1.80** · menos **2.00**
+    - 10,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **3.00**  ·  X **8.50**  ·  2 **1.53**
 - **1X2 descanso:** 1 **4.50**  ·  X **2.10**  ·  2 **2.60**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **5.50** · menos **1.14**
-- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.00** · menos **1.17**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **2.50**  ·  2 **1.53**
-- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **3.40**
+- **To Win Either Half:** 1 **2.38**  ·  2 **1.53**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **3.40**
 - **Win Both Halves:** 1 **17.00**  ·  2 **6.00**
-- **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **4.50**  ·  Home/No **6.00**  ·  Draw/No **8.50**  ·  Away/No **3.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.62**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.05**
-- **Away Player Shots On Target Total:** Freddie Draper **13.00**  ·  Rob Street **19.00**  ·  Dom Jefferies **81.00**  ·  Tom Hamer **51.00**  ·  Felix Myhre **26.00**  ·  Michael Johnston **29.00**  ·  Jayson Molumby **51.00**  ·  Chris Mepham **23.00**  ·  Isaac Olaofe **19.00**  ·  Ben House **51.00**  ·  Tom Bayliss **101.00**  ·  Conor McGrandles **101.00**  ·  Tammer Bany **23.00**  ·  Mason Melia **26.00**  ·  Ivan Varfolomeyev **41.00**  ·  Andrei Coubis **41.00**  ·  Callum Styles **126.00**  ·  Ousmane Diakite **41.00**  ·  Ryley Towler **34.00**  ·  Callum Elder **101.00**  ·  Sonny Bradley **23.00**  ·  Nathaniel Phillips **12.00**  ·  Rabby Nzingoula **34.00**  ·  Reeco Hackett **41.00**  ·  Carter Pinnington **13.00**  ·  Brayann Pereira **21.00**  ·  Daniel Oyegoke **67.00**  ·  Aune Heggebo **9.50**  ·  George Campbell **17.00**  ·  Joshua Honohan **51.00**  ·  Kareem Tunde **26.00**  ·  Matthew Crowther **26.00**  ·  Alfie Maughan **41.00**  ·  Rio Parmar **23.00**  ·  Chiedozie Ogbene **21.00**  ·  Toby Collyer **51.00**  ·  Ethan Wheatley **21.00**  ·  Harry Whitwell **34.00**  ·  Conor Townsend **101.00**  ·  Yunus Emre Konak **67.00**  ·  Deji Elerewe **29.00**  ·  Barney Stewart **13.00**  ·  Jimmy-Jay Morgan **13.00**  ·  Adam Reach **126.00**
-- **Anytime Goal Scorer:** Freddie Draper **4.00**  ·  Rob Street **4.75**  ·  Dom Jefferies **8.50**  ·  Tom Hamer **17.00**  ·  Felix Myhre **5.50**  ·  Michael Johnston **4.00**  ·  Jayson Molumby **7.00**  ·  Chris Mepham **15.00**  ·  Isaac Olaofe **4.00**  ·  Ben House **5.50**  ·  Tom Bayliss **11.00**  ·  Conor McGrandles **11.00**  ·  Tammer Bany **3.75**  ·  Mason Melia **4.33**  ·  Ivan Varfolomeyev **11.00**  ·  Mikkel Ladefoged **3.60**  ·  Andrei Coubis **8.00**  ·  Callum Styles **7.00**  ·  Ousmane Diakite **8.50**  ·  Ryley Towler **21.00**  ·  Callum Elder **17.00**  ·  Sonny Bradley **17.00**  ·  Nathaniel Phillips **8.50**  ·  Rabby Nzingoula **5.50**  ·  Reeco Hackett **4.33**  ·  Carter Pinnington **11.00**  ·  Brayann Pereira **11.00**  ·  Daniel Oyegoke **8.00**  ·  Aune Heggebo **3.00**  ·  George Campbell **11.00**  ·  Joshua Honohan **12.00**  ·  Kareem Tunde **4.00**  ·  Matthew Crowther **8.50**  ·  Alfie Maughan **8.50**  ·  Rio Parmar **4.75**  ·  Chiedozie Ogbene **4.75**  ·  Toby Collyer **11.00**  ·  Ethan Wheatley **4.00**  ·  Harry Whitwell **7.00**  ·  Conor Townsend **17.00**  ·  Yunus Emre Konak **11.00**  ·  Deji Elerewe **15.00**  ·  Barney Stewart **3.00**  ·  Jimmy-Jay Morgan **2.75**  ·  Adam Reach **11.00**
-- **Player to Score or Assist:** Freddie Draper **3.00**  ·  Rob Street **3.75**  ·  Dom Jefferies **5.00**  ·  Tom Hamer **5.50**  ·  Felix Myhre **3.20**  ·  Michael Johnston **2.25**  ·  Jayson Molumby **3.25**  ·  Chris Mepham **9.00**  ·  Isaac Olaofe **3.25**  ·  Ben House **3.75**  ·  Tom Bayliss **4.75**  ·  Conor McGrandles **6.50**  ·  Tammer Bany **2.60**  ·  Mason Melia **3.25**  ·  Ivan Varfolomeyev **6.00**  ·  Mikkel Ladefoged **2.62**  ·  Andrei Coubis **4.00**  ·  Callum Styles **3.75**  ·  Ousmane Diakite **5.00**  ·  Ryley Towler **12.00**  ·  Callum Elder **5.50**  ·  Sonny Bradley **13.00**  ·  Nathaniel Phillips **6.00**  ·  Rabby Nzingoula **3.50**  ·  Reeco Hackett **2.88**  ·  Carter Pinnington **6.50**  ·  Brayann Pereira **5.50**  ·  Daniel Oyegoke **6.00**  ·  Aune Heggebo **2.25**  ·  George Campbell **5.00**  ·  Joshua Honohan **5.00**  ·  Kareem Tunde **2.38**  ·  Matthew Crowther **4.75**  ·  Alfie Maughan **3.75**  ·  Rio Parmar **2.62**  ·  Chiedozie Ogbene **3.10**  ·  Toby Collyer **4.75**  ·  Ethan Wheatley **2.88**  ·  Harry Whitwell **4.00**  ·  Conor Townsend **5.50**  ·  Yunus Emre Konak **6.00**  ·  Deji Elerewe **6.50**  ·  Barney Stewart **2.30**  ·  Jimmy-Jay Morgan **2.20**  ·  Adam Reach **4.75**
+- **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.33**  ·  Home/No **6.50**  ·  Draw/No **9.50**  ·  Away/No **3.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
+- **Home Corners Over/Under:**
+    - 4,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 5,5: más **1.73** · menos **2.00**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.78**  ·  Menos de 4.5 **2.02**
+- **Away Player Shots On Target Total:** Freddie Draper **12.00**  ·  Rob Street **17.00**  ·  Dom Jefferies **81.00**  ·  Tom Hamer **51.00**  ·  Felix Myhre **26.00**  ·  Michael Johnston **29.00**  ·  Jayson Molumby **51.00**  ·  Chris Mepham **21.00**  ·  Isaac Olaofe **17.00**  ·  Ben House **41.00**  ·  Tom Bayliss **81.00**  ·  Conor McGrandles **81.00**  ·  Tammer Bany **23.00**  ·  Mason Melia **26.00**  ·  Ivan Varfolomeyev **34.00**  ·  Andrei Coubis **41.00**  ·  Callum Styles **126.00**  ·  Ousmane Diakite **41.00**  ·  Ryley Towler **29.00**  ·  Callum Elder **101.00**  ·  Sonny Bradley **23.00**  ·  Nathaniel Phillips **12.00**  ·  Rabby Nzingoula **34.00**  ·  Reeco Hackett **34.00**  ·  Carter Pinnington **13.00**  ·  Brayann Pereira **21.00**  ·  Daniel Oyegoke **67.00**  ·  Aune Heggebo **9.00**  ·  George Campbell **17.00**  ·  Joshua Honohan **51.00**  ·  Kareem Tunde **23.00**  ·  Matthew Crowther **26.00**  ·  Alfie Maughan **41.00**  ·  Rio Parmar **21.00**  ·  Chiedozie Ogbene **21.00**  ·  Toby Collyer **51.00**  ·  Ethan Wheatley **19.00**  ·  Harry Whitwell **29.00**  ·  Conor Townsend **101.00**  ·  Yunus Emre Konak **51.00**  ·  Deji Elerewe **29.00**  ·  Barney Stewart **13.00**  ·  Jimmy-Jay Morgan **13.00**  ·  Adam Reach **101.00**
+- **Anytime Goal Scorer:** Freddie Draper **3.60**  ·  Rob Street **4.33**  ·  Dom Jefferies **8.50**  ·  Tom Hamer **17.00**  ·  Felix Myhre **5.50**  ·  Michael Johnston **4.00**  ·  Jayson Molumby **7.00**  ·  Chris Mepham **13.00**  ·  Isaac Olaofe **3.75**  ·  Ben House **5.00**  ·  Tom Bayliss **9.00**  ·  Conor McGrandles **9.00**  ·  Tammer Bany **3.60**  ·  Mason Melia **4.33**  ·  Ivan Varfolomeyev **9.00**  ·  Mikkel Ladefoged **3.50**  ·  Andrei Coubis **7.50**  ·  Callum Styles **7.00**  ·  Ousmane Diakite **8.50**  ·  Ryley Towler **17.00**  ·  Callum Elder **17.00**  ·  Sonny Bradley **17.00**  ·  Nathaniel Phillips **8.50**  ·  Rabby Nzingoula **5.50**  ·  Reeco Hackett **4.33**  ·  Carter Pinnington **10.00**  ·  Brayann Pereira **10.00**  ·  Daniel Oyegoke **7.50**  ·  Aune Heggebo **2.88**  ·  George Campbell **10.00**  ·  Joshua Honohan **12.00**  ·  Kareem Tunde **4.00**  ·  Matthew Crowther **8.50**  ·  Alfie Maughan **8.50**  ·  Rio Parmar **4.50**  ·  Chiedozie Ogbene **4.50**  ·  Toby Collyer **10.00**  ·  Ethan Wheatley **3.60**  ·  Harry Whitwell **7.00**  ·  Conor Townsend **17.00**  ·  Yunus Emre Konak **9.00**  ·  Deji Elerewe **13.00**  ·  Barney Stewart **2.88**  ·  Jimmy-Jay Morgan **2.75**  ·  Adam Reach **9.00**
+- **Player to Score or Assist:** Freddie Draper **2.75**  ·  Rob Street **3.40**  ·  Dom Jefferies **4.75**  ·  Tom Hamer **5.50**  ·  Felix Myhre **3.10**  ·  Michael Johnston **2.20**  ·  Jayson Molumby **3.20**  ·  Chris Mepham **8.50**  ·  Isaac Olaofe **3.00**  ·  Ben House **3.50**  ·  Tom Bayliss **4.33**  ·  Conor McGrandles **6.00**  ·  Tammer Bany **2.50**  ·  Mason Melia **3.20**  ·  Ivan Varfolomeyev **5.50**  ·  Mikkel Ladefoged **2.60**  ·  Andrei Coubis **3.75**  ·  Callum Styles **3.75**  ·  Ousmane Diakite **4.75**  ·  Ryley Towler **10.00**  ·  Callum Elder **5.50**  ·  Sonny Bradley **12.00**  ·  Nathaniel Phillips **6.00**  ·  Rabby Nzingoula **3.40**  ·  Reeco Hackett **2.88**  ·  Carter Pinnington **6.00**  ·  Brayann Pereira **5.50**  ·  Daniel Oyegoke **6.00**  ·  Aune Heggebo **2.20**  ·  George Campbell **5.00**  ·  Joshua Honohan **5.00**  ·  Kareem Tunde **2.30**  ·  Matthew Crowther **4.50**  ·  Alfie Maughan **3.75**  ·  Rio Parmar **2.60**  ·  Chiedozie Ogbene **3.00**  ·  Toby Collyer **4.75**  ·  Ethan Wheatley **2.62**  ·  Harry Whitwell **4.00**  ·  Conor Townsend **5.50**  ·  Yunus Emre Konak **5.50**  ·  Deji Elerewe **6.00**  ·  Barney Stewart **2.25**  ·  Jimmy-Jay Morgan **2.10**  ·  Adam Reach **4.33**
 
 ## Estadísticas de equipo
 | | Lincoln (total) | Lincoln en casa | West Brom (total) | West Brom fuera |

@@ -1,7 +1,7 @@
 # Tondela – Benfica B
 **Segunda Liga** · Regular Season - 15 · 23/12/2026 21:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 04:35_

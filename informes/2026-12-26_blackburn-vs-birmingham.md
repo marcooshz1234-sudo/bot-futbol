@@ -1,16 +1,16 @@
 # Blackburn – Birmingham
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Ewood Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:46_
+_Actualizadas: 21/12 06:30_
 
 - **1X2:** 1 **3.50**  ·  X **3.50**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.20** · menos **1.36**
@@ -29,6 +29,10 @@ _Actualizadas: 20/12 04:46_
     - 1,5: más **1.91** · menos **1.80**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
 - **1X2 descanso:** 1 **4.00**  ·  X **2.25**  ·  2 **2.60**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -42,6 +46,11 @@ _Actualizadas: 20/12 04:46_
 - **Win Both Halves:** 1 **15.00**  ·  2 **6.00**
 - **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.00**  ·  Home/No **6.50**  ·  Draw/No **12.00**  ·  Away/No **3.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.80** · menos **1.91**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 - **Away Player Shots On Target Total:** Kristi Montgomery **34.00**  ·  Andri Gudjohnsen **12.00**  ·  Jayden Fevrier **81.00**  ·  Jay Stansfield **11.00**  ·  Scott Wright **41.00**  ·  Taylor Gardner-Hickman **34.00**  ·  Tomoki Iwata **67.00**  ·  Alex Cochrane **101.00**  ·  Christoph Klarer **17.00**  ·  Ethan Laird **67.00**  ·  Jake Garrett **81.00**  ·  Mathias Jorgensen **15.00**  ·  Augustus Kargbo **34.00**  ·  Yuki Ohashi **23.00**  ·  Scott Wharton **17.00**  ·  Kristoffer Lund **101.00**  ·  Max Bird **51.00**  ·  Dael Fry **17.00**  ·  Todd Cantwell **29.00**  ·  Harry Pickering **41.00**  ·  Hayden Carter **23.00**  ·  Adam Forshaw **101.00**  ·  Patrick Roberts **51.00**  ·  Liam Millar **19.00**  ·  Sean McLoughlin **23.00**  ·  Luis Vazquez **17.00**  ·  Dion De Neve **67.00**  ·  Ryan Alebiosu **81.00**  ·  Jhon Solis **51.00**  ·  August Priske **8.00**  ·  Bright Osayi-Samuel **101.00**  ·  Phil Neumann **15.00**  ·  Demarai Gray **29.00**  ·  Ryoya Morishita **34.00**  ·  Harvey Higgins **10.00**  ·  Yuri Ribeiro **101.00**  ·  Seung-Ho Paik **51.00**  ·  Carlos Vicente **29.00**  ·  Oladapo Afolayan **19.00**  ·  Sam Morsy **51.00**  ·  Marvin Ducksch **15.00**
 - **Anytime Goal Scorer:** Kristi Montgomery **8.00**  ·  Andri Gudjohnsen **3.10**  ·  Jayden Fevrier **4.33**  ·  Jay Stansfield **2.38**  ·  Scott Wright **4.33**  ·  Taylor Gardner-Hickman **7.00**  ·  Tomoki Iwata **7.00**  ·  Alex Cochrane **13.00**  ·  Christoph Klarer **13.00**  ·  Ethan Laird **7.00**  ·  Jake Garrett **8.50**  ·  Mathias Jorgensen **4.75**  ·  Augustus Kargbo **3.75**  ·  Yuki Ohashi **3.75**  ·  Scott Wharton **13.00**  ·  Moussa Baradji **7.00**  ·  Kristoffer Lund **13.00**  ·  Max Bird **5.50**  ·  Dael Fry **13.00**  ·  Todd Cantwell **4.75**  ·  Harry Pickering **13.00**  ·  Hayden Carter **13.00**  ·  Adam Forshaw **11.00**  ·  Patrick Roberts **5.50**  ·  Liam Millar **3.10**  ·  Sean McLoughlin **13.00**  ·  Luis Vazquez **3.40**  ·  Dion De Neve **7.00**  ·  Ryan Alebiosu **9.50**  ·  Gady Beyuku **11.00**  ·  Jhon Solis **7.00**  ·  August Priske **2.88**  ·  Bright Osayi-Samuel **11.00**  ·  Phil Neumann **11.00**  ·  Demarai Gray **3.40**  ·  Ryoya Morishita **4.00**  ·  Harvey Pates **11.00**  ·  Michael Decandia **13.00**  ·  Harvey Higgins **3.25**  ·  Alfie Rice **15.00**  ·  Yuri Ribeiro **13.00**  ·  Matty Litherland **11.00**  ·  Seung-Ho Paik **5.50**  ·  Carlos Vicente **3.75**  ·  Oladapo Afolayan **3.75**  ·  Sam Morsy **6.50**  ·  Marvin Ducksch **2.75**  ·  Isaac Dunn **6.50**  ·  Tom Atcheson **15.00**
 - **Player to Score or Assist:** Kristi Montgomery **4.75**  ·  Andri Gudjohnsen **2.40**  ·  Jayden Fevrier **2.75**  ·  Jay Stansfield **1.83**  ·  Scott Wright **2.88**  ·  Taylor Gardner-Hickman **3.75**  ·  Tomoki Iwata **4.00**  ·  Alex Cochrane **4.50**  ·  Christoph Klarer **7.00**  ·  Ethan Laird **3.40**  ·  Jake Garrett **4.75**  ·  Mathias Jorgensen **3.10**  ·  Augustus Kargbo **2.60**  ·  Yuki Ohashi **2.88**  ·  Scott Wharton **9.50**  ·  Moussa Baradji **4.00**  ·  Kristoffer Lund **6.00**  ·  Max Bird **2.75**  ·  Dael Fry **7.00**  ·  Todd Cantwell **2.75**  ·  Harry Pickering **6.00**  ·  Hayden Carter **9.00**  ·  Adam Forshaw **5.50**  ·  Patrick Roberts **2.60**  ·  Liam Millar **2.20**  ·  Sean McLoughlin **9.50**  ·  Luis Vazquez **2.38**  ·  Dion De Neve **3.75**  ·  Ryan Alebiosu **5.00**  ·  Gady Beyuku **5.50**  ·  Jhon Solis **3.40**  ·  August Priske **2.30**  ·  Bright Osayi-Samuel **4.33**  ·  Phil Neumann **8.00**  ·  Demarai Gray **2.05**  ·  Ryoya Morishita **2.50**  ·  Harvey Pates **4.50**  ·  Michael Decandia **7.50**  ·  Harvey Higgins **2.40**  ·  Alfie Rice **8.50**  ·  Yuri Ribeiro **6.00**  ·  Matty Litherland **7.50**  ·  Seung-Ho Paik **3.25**  ·  Carlos Vicente **2.10**  ·  Oladapo Afolayan **2.50**  ·  Sam Morsy **3.75**  ·  Marvin Ducksch **2.10**  ·  Isaac Dunn **4.00**  ·  Tom Atcheson **8.50**

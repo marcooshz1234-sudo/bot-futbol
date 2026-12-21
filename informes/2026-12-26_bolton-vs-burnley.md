@@ -1,10 +1,58 @@
 # Bolton – Burnley
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Toughsheet Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 21/12 06:30_
+
+- **1X2:** 1 **2.20**  ·  X **3.60**  ·  2 **2.90**
+- **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.67**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 1,5: más **1.20** · menos **4.50**
+    - 2,5: más **1.67** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.20**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Córners más/menos:**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **1.91**  ·  X **8.00**  ·  2 **2.20**
+- **1X2 descanso:** 1 **2.75**  ·  X **2.38**  ·  2 **3.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.62**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.75**
+- **Win Both Halves:** 1 **7.00**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **4.33**  ·  Draw/No **15.00**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.88**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
+- **Away Player Shots On Target Total:** Dastan Satpaev **13.00**  ·  Reo Hatate **34.00**  ·  Zeki Amdouni **23.00**  ·  Josh Cullen **51.00**  ·  Connor Roberts **51.00**  ·  Josh Sheehan **41.00**  ·  Eoin Toal **17.00**  ·  Maxwell Conway **101.00**  ·  Ethan Erhahon **81.00**  ·  Oliver Sonne **29.00**  ·  George Brierley **41.00**  ·  Largie Ramazani **34.00**  ·  Ruben Rodrigues **13.00**  ·  Andreas Hountondji **21.00**  ·  Theo Bair **13.00**  ·  Anel Ahmedhodzic **17.00**  ·  Ryan Hardie **23.00**  ·  Aaron Ramsey **41.00**  ·  Josh Laurent **29.00**  ·  Bashir Humphreys **21.00**  ·  Akin Famewo **17.00**  ·  Xavier Simons **21.00**  ·  John McAtee **19.00**  ·  Lewis Brunt **26.00**  ·  Atsuki Ito **12.00**  ·  Chris Forino **15.00**  ·  Igor Julio **19.00**  ·  Sam Dalby **8.00**  ·  Luca Stephenson **15.00**  ·  Jayden Nelson **51.00**  ·  Jaydon Banel **41.00**  ·  David Watson **26.00**  ·  Marcus Edwards **34.00**  ·  Mike Ndayishimiye **34.00**  ·  Enock Agyei **23.00**  ·  Lluc Castell **41.00**  ·  Gaizka Larrazabal **51.00**  ·  Thierry Gale **29.00**  ·  Max Lott **29.00**  ·  Kyle Walker **81.00**  ·  Max Alleyne **23.00**  ·  Delfim Luwawu **29.00**  ·  Jamie Vardy **21.00**  ·  Lucas Pires **67.00**  ·  Ben Davies **21.00**  ·  Samuel Iling-Junior **29.00**  ·  Armando Broja **8.50**  ·  Hjalmar Ekdal **23.00**  ·  Kyliane Dong **23.00**  ·  Ugo Raghouber **19.00**
+- **Anytime Goal Scorer:** Dastan Satpaev **2.88**  ·  Reo Hatate **4.00**  ·  Daeshon Lawrence **4.75**  ·  Zeki Amdouni **3.10**  ·  Josh Cullen **9.00**  ·  Connor Roberts **15.00**  ·  Josh Sheehan **4.75**  ·  Eoin Toal **8.00**  ·  Maxwell Conway **12.00**  ·  Ethan Erhahon **10.00**  ·  Oliver Sonne **12.00**  ·  George Brierley **9.00**  ·  Largie Ramazani **3.50**  ·  Ruben Rodrigues **3.40**  ·  Andreas Hountondji **3.20**  ·  Theo Bair **2.88**  ·  Anel Ahmedhodzic **12.00**  ·  Ryan Hardie **2.60**  ·  Aaron Ramsey **4.75**  ·  Josh Laurent **8.00**  ·  Bashir Humphreys **15.00**  ·  Akin Famewo **9.00**  ·  Xavier Simons **4.75**  ·  John McAtee **2.88**  ·  Lewis Brunt **10.00**  ·  Atsuki Ito **4.75**  ·  Chris Forino **8.00**  ·  Igor Julio **12.00**  ·  Sam Dalby **2.88**  ·  Luca Stephenson **5.50**  ·  Jayden Nelson **3.10**  ·  Jaydon Banel **3.75**  ·  David Watson **4.75**  ·  Marcus Edwards **3.75**  ·  Mike Ndayishimiye **3.50**  ·  Enock Agyei **3.75**  ·  Lluc Castell **4.75**  ·  Gaizka Larrazabal **6.00**  ·  Thierry Gale **3.40**  ·  Max Lott **6.00**  ·  Kyle Walker **17.00**  ·  Max Alleyne **15.00**  ·  Delfim Luwawu **7.50**  ·  Jamie Vardy **3.40**  ·  Lucas Pires **8.00**  ·  Ben Davies **12.00**  ·  Samuel Iling-Junior **3.40**  ·  Armando Broja **2.75**  ·  Hjalmar Ekdal **15.00**  ·  Kyliane Dong **3.75**  ·  Ugo Raghouber **6.00**
+- **Player to Score or Assist:** Dastan Satpaev **2.20**  ·  Reo Hatate **2.60**  ·  Daeshon Lawrence **2.88**  ·  Zeki Amdouni **2.10**  ·  Josh Cullen **4.33**  ·  Connor Roberts **5.50**  ·  Josh Sheehan **2.62**  ·  Eoin Toal **6.00**  ·  Maxwell Conway **5.00**  ·  Ethan Erhahon **4.33**  ·  Oliver Sonne **6.50**  ·  George Brierley **4.33**  ·  Largie Ramazani **2.30**  ·  Ruben Rodrigues **2.05**  ·  Andreas Hountondji **2.40**  ·  Theo Bair **2.10**  ·  Anel Ahmedhodzic **7.50**  ·  Ryan Hardie **1.95**  ·  Aaron Ramsey **3.00**  ·  Josh Laurent **3.75**  ·  Bashir Humphreys **5.50**  ·  Akin Famewo **6.50**  ·  Xavier Simons **3.00**  ·  John McAtee **2.05**  ·  Lewis Brunt **7.00**  ·  Atsuki Ito **3.00**  ·  Chris Forino **5.50**  ·  Igor Julio **8.50**  ·  Sam Dalby **2.05**  ·  Luca Stephenson **3.00**  ·  Jayden Nelson **1.91**  ·  Jaydon Banel **2.62**  ·  David Watson **3.40**  ·  Marcus Edwards **2.50**  ·  Mike Ndayishimiye **2.62**  ·  Enock Agyei **2.50**  ·  Lluc Castell **2.60**  ·  Gaizka Larrazabal **2.75**  ·  Thierry Gale **2.25**  ·  Max Lott **2.75**  ·  Kyle Walker **7.00**  ·  Max Alleyne **7.50**  ·  Delfim Luwawu **4.00**  ·  Jamie Vardy **2.40**  ·  Lucas Pires **3.60**  ·  Ben Davies **7.50**  ·  Samuel Iling-Junior **2.25**  ·  Armando Broja **2.10**  ·  Hjalmar Ekdal **7.00**  ·  Kyliane Dong **2.50**  ·  Ugo Raghouber **4.00**
 
 ## Estadísticas de equipo
 | | Bolton (total) | Bolton en casa | Burnley (total) | Burnley fuera |

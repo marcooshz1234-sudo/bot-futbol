@@ -1,22 +1,22 @@
 # Stoke City – Wrexham
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:46_
+_Actualizadas: 21/12 06:30_
 
 - **1X2:** 1 **2.15**  ·  X **3.10**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.36**  ·  X2 **1.67**
-- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
     - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.50** · menos **2.62**
-    - 2,5: más **2.50** · menos **1.53**
-    - 3,5: más **5.00** · menos **1.17**
-    - 4,5: más **11.00** · menos **1.05**
+    - 1,5: más **1.44** · menos **2.75**
+    - 2,5: más **2.38** · menos **1.57**
+    - 3,5: más **4.50** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.53** · menos **2.38**
+    - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **11.00** · menos **1.05**
 - **Goles del local:**
@@ -27,21 +27,29 @@ _Actualizadas: 20/12 04:46_
     - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
-- **1X2 descanso:** 1 **3.00**  ·  X **1.95**  ·  2 **4.33**
+- **Córners más/menos:**
+    - 9,5: más **1.80** · menos **2.00**
+- **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
+- **1X2 descanso:** 1 **2.88**  ·  X **2.00**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
-- **Both Teams To Score - Second Half:** Sí **4.33**  ·  No **1.20**
-- **To Win Either Half:** 1 **1.73**  ·  2 **2.25**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **6.50**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **1.67**  ·  2 **2.25**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **6.00**
 - **Win Both Halves:** 1 **8.00**  ·  2 **15.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.25**  ·  Draw/No **7.00**  ·  Away/No **5.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.00**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **1.91**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.00**  ·  Home/No **3.40**  ·  Draw/No **7.00**  ·  Away/No **5.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.88**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **1.95**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.80** · menos **1.91**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 - **Away Player Shots On Target Total:** Robert Bozenik **9.00**  ·  Kieffer Moore **7.50**  ·  Ethan Galbraith **101.00**  ·  Bailey-Tye Cadamarteri **11.00**  ·  Luke Graham **19.00**  ·  Lewis O'Brien **51.00**  ·  Luca Bombino **81.00**  ·  Callum Doyle **26.00**  ·  Zak Vyner **34.00**  ·  Sam Gallagher **9.50**  ·  Million Manhoef **34.00**  ·  Jun-ho Bae **51.00**  ·  Ben Pearson **126.00**  ·  Eric Junior Bocat **34.00**  ·  Junior Tchamadeu **81.00**  ·  Ben Gibson **19.00**  ·  Ben Wilmot **15.00**  ·  Freddie Anderson **15.00**  ·  Dominic Hyam **23.00**  ·  Ben Sheaf **41.00**  ·  Ben Whiteman **41.00**  ·  Callum O'Hare **41.00**  ·  Joe Worrall **23.00**  ·  Josh Windass **41.00**  ·  Svante Ingelsson **67.00**  ·  Jacques Ekomie **51.00**  ·  Danny Imray **81.00**  ·  George Dobson **81.00**  ·  Oliver Rathbone **51.00**  ·  Aaron James **126.00**  ·  Max Cleworth **23.00**  ·  George Thomason **126.00**  ·  Jack McGlynn **34.00**  ·  Issa Kabore **126.00**  ·  Djibril Soumare **34.00**  ·  Matty James **126.00**  ·  Samuel Chesworth **19.00**  ·  Justin Devenny **21.00**  ·  Aaron Cresswell **126.00**  ·  Ryan Longman **101.00**  ·  Liberato Cacace **101.00**  ·  Bosun Lawal **17.00**  ·  Ben Johnson **51.00**  ·  George Hirst **12.00**  ·  Nathan Broadhead **34.00**  ·  Lamine Cisse **21.00**  ·  Maksym Talovierov **21.00**
-- **Anytime Goal Scorer:** Robert Bozenik **3.10**  ·  Tomas Rigo **5.50**  ·  Kieffer Moore **3.60**  ·  Ethan Galbraith **7.50**  ·  Bailey-Tye Cadamarteri **4.33**  ·  Luke Graham **15.00**  ·  Lewis O'Brien **7.00**  ·  Luca Bombino **13.00**  ·  Callum Doyle **15.00**  ·  Zak Vyner **15.00**  ·  Sam Gallagher **4.00**  ·  Million Manhoef **4.33**  ·  Jun-ho Bae **7.00**  ·  Ben Pearson **13.00**  ·  Eric Junior Bocat **6.00**  ·  Junior Tchamadeu **13.00**  ·  Ben Gibson **13.00**  ·  Ben Wilmot **10.00**  ·  Freddie Anderson **13.00**  ·  Dominic Hyam **17.00**  ·  Ben Sheaf **13.00**  ·  Ben Whiteman **9.50**  ·  Callum O'Hare **5.00**  ·  Joe Worrall **15.00**  ·  Josh Windass **4.33**  ·  Svante Ingelsson **7.50**  ·  Jacques Ekomie **10.00**  ·  Danny Imray **9.50**  ·  George Dobson **15.00**  ·  Oliver Rathbone **6.00**  ·  Aaron James **15.00**  ·  Max Cleworth **15.00**  ·  George Thomason **13.00**  ·  Jack McGlynn **3.60**  ·  Issa Kabore **15.00**  ·  Djibril Soumare **11.00**  ·  Matty James **13.00**  ·  Samuel Chesworth **4.00**  ·  Justin Devenny **3.60**  ·  Aaron Cresswell **13.00**  ·  Ryan Longman **11.00**  ·  Liberato Cacace **15.00**  ·  Bosun Lawal **8.50**  ·  Ben Johnson **7.00**  ·  George Hirst **3.60**  ·  Nathan Broadhead **5.50**  ·  Lamine Cisse **3.40**  ·  Maksym Talovierov **13.00**
-- **Player to Score or Assist:** Robert Bozenik **2.62**  ·  Tomas Rigo **4.00**  ·  Kieffer Moore **2.88**  ·  Ethan Galbraith **4.33**  ·  Bailey-Tye Cadamarteri **3.40**  ·  Luke Graham **8.50**  ·  Lewis O'Brien **4.00**  ·  Luca Bombino **6.00**  ·  Callum Doyle **9.00**  ·  Zak Vyner **11.00**  ·  Sam Gallagher **3.10**  ·  Million Manhoef **2.50**  ·  Jun-ho Bae **3.25**  ·  Ben Pearson **7.00**  ·  Eric Junior Bocat **3.75**  ·  Junior Tchamadeu **7.00**  ·  Ben Gibson **9.50**  ·  Ben Wilmot **6.50**  ·  Freddie Anderson **7.50**  ·  Dominic Hyam **13.00**  ·  Ben Sheaf **7.00**  ·  Ben Whiteman **4.75**  ·  Callum O'Hare **3.20**  ·  Joe Worrall **8.50**  ·  Josh Windass **2.75**  ·  Svante Ingelsson **3.60**  ·  Jacques Ekomie **5.00**  ·  Danny Imray **5.50**  ·  George Dobson **7.00**  ·  Oliver Rathbone **4.00**  ·  Aaron James **8.50**  ·  Max Cleworth **7.00**  ·  George Thomason **5.00**  ·  Jack McGlynn **2.30**  ·  Issa Kabore **6.00**  ·  Djibril Soumare **5.50**  ·  Matty James **5.50**  ·  Samuel Chesworth **2.88**  ·  Justin Devenny **2.38**  ·  Aaron Cresswell **5.00**  ·  Ryan Longman **5.50**  ·  Liberato Cacace **5.00**  ·  Bosun Lawal **6.00**  ·  Ben Johnson **3.75**  ·  George Hirst **2.75**  ·  Nathan Broadhead **3.50**  ·  Lamine Cisse **2.38**  ·  Maksym Talovierov **8.50**
+- **Anytime Goal Scorer:** Robert Bozenik **3.10**  ·  Tomas Rigo **5.50**  ·  Kieffer Moore **3.50**  ·  Ethan Galbraith **7.50**  ·  Bailey-Tye Cadamarteri **4.00**  ·  Luke Graham **15.00**  ·  Lewis O'Brien **6.50**  ·  Luca Bombino **12.00**  ·  Callum Doyle **15.00**  ·  Zak Vyner **15.00**  ·  Sam Gallagher **4.00**  ·  Million Manhoef **4.00**  ·  Jun-ho Bae **6.50**  ·  Ben Pearson **12.00**  ·  Eric Junior Bocat **6.00**  ·  Junior Tchamadeu **12.00**  ·  Ben Gibson **12.00**  ·  Ben Wilmot **10.00**  ·  Freddie Anderson **12.00**  ·  Dominic Hyam **17.00**  ·  Ben Sheaf **12.00**  ·  Ben Whiteman **9.00**  ·  Callum O'Hare **5.00**  ·  Joe Worrall **15.00**  ·  Josh Windass **4.33**  ·  Svante Ingelsson **7.50**  ·  Jacques Ekomie **10.00**  ·  Danny Imray **9.00**  ·  George Dobson **15.00**  ·  Oliver Rathbone **6.00**  ·  Aaron James **15.00**  ·  Max Cleworth **15.00**  ·  George Thomason **12.00**  ·  Jack McGlynn **3.50**  ·  Issa Kabore **15.00**  ·  Djibril Soumare **11.00**  ·  Matty James **12.00**  ·  Samuel Chesworth **3.75**  ·  Justin Devenny **3.50**  ·  Aaron Cresswell **12.00**  ·  Ryan Longman **11.00**  ·  Liberato Cacace **15.00**  ·  Bosun Lawal **8.50**  ·  Ben Johnson **6.50**  ·  George Hirst **3.50**  ·  Nathan Broadhead **5.50**  ·  Lamine Cisse **3.25**  ·  Maksym Talovierov **12.00**
+- **Player to Score or Assist:** Robert Bozenik **2.60**  ·  Tomas Rigo **3.75**  ·  Kieffer Moore **2.75**  ·  Ethan Galbraith **4.00**  ·  Bailey-Tye Cadamarteri **3.25**  ·  Luke Graham **8.50**  ·  Lewis O'Brien **4.00**  ·  Luca Bombino **6.00**  ·  Callum Doyle **8.50**  ·  Zak Vyner **10.00**  ·  Sam Gallagher **3.00**  ·  Million Manhoef **2.40**  ·  Jun-ho Bae **3.20**  ·  Ben Pearson **6.50**  ·  Eric Junior Bocat **3.75**  ·  Junior Tchamadeu **6.50**  ·  Ben Gibson **9.50**  ·  Ben Wilmot **6.50**  ·  Freddie Anderson **7.00**  ·  Dominic Hyam **13.00**  ·  Ben Sheaf **6.50**  ·  Ben Whiteman **4.50**  ·  Callum O'Hare **3.10**  ·  Joe Worrall **8.00**  ·  Josh Windass **2.75**  ·  Svante Ingelsson **3.60**  ·  Jacques Ekomie **4.75**  ·  Danny Imray **5.00**  ·  George Dobson **6.50**  ·  Oliver Rathbone **4.00**  ·  Aaron James **8.00**  ·  Max Cleworth **6.50**  ·  George Thomason **4.75**  ·  Jack McGlynn **2.30**  ·  Issa Kabore **5.50**  ·  Djibril Soumare **5.50**  ·  Matty James **5.50**  ·  Samuel Chesworth **2.75**  ·  Justin Devenny **2.30**  ·  Aaron Cresswell **5.00**  ·  Ryan Longman **5.00**  ·  Liberato Cacace **5.00**  ·  Bosun Lawal **6.00**  ·  Ben Johnson **3.75**  ·  George Hirst **2.62**  ·  Nathan Broadhead **3.40**  ·  Lamine Cisse **2.30**  ·  Maksym Talovierov **8.50**
 
 ## Estadísticas de equipo
 | | Stoke City (total) | Stoke City en casa | Wrexham (total) | Wrexham fuera |

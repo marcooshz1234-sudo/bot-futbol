@@ -1,10 +1,10 @@
 # Wolves – Swansea
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Molineux Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 06:30._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:46_
+_Actualizadas: 21/12 06:30_
 
 - **1X2:** 1 **1.53**  ·  X **4.00**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**
@@ -30,6 +30,9 @@ _Actualizadas: 20/12 04:46_
     - 0,5: más **1.53** · menos **2.38**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 10,5: más **1.90** · menos **1.90**
+- **Córners 1X2:** 1 **1.40**  ·  X **9.50**  ·  2 **3.40**
 - **1X2 descanso:** 1 **2.05**  ·  X **2.40**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -43,6 +46,11 @@ _Actualizadas: 20/12 04:46_
 - **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
 - **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **13.00**  ·  Away/No **11.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.75**
+- **Home Corners Over/Under:**
+    - 6,5: más **2.00** · menos **1.73**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.00**  ·  Menos de 5 **1.80**
 - **Away Player Shots On Target Total:** Jordan James **34.00**  ·  Hugo Bueno **34.00**  ·  Adam Idah **8.50**  ·  Nasser Djiga **13.00**  ·  Zan Vipotnik **11.00**  ·  Ben Cabango **21.00**  ·  Ladislav Krejci **7.00**  ·  Elijah Just **34.00**  ·  Melker Widell **41.00**  ·  Joseph Opoku **34.00**  ·  Jackson Tchatchoua **51.00**  ·  Filip Lissah **21.00**  ·  Jay Fulton **67.00**  ·  Josh Tymon **81.00**  ·  Josh Key **51.00**  ·  Marshall Munetsi **9.00**  ·  Tawanda Chirewa **34.00**  ·  Ji-Sung Eom **34.00**  ·  Baptista Goncalo Franco **67.00**  ·  Moussa Yeo **34.00**  ·  Jeanricner Bellegarde **15.00**  ·  Boubacar Traore **26.00**  ·  Marko Stamenic **41.00**  ·  Stephen Welsh **29.00**  ·  Bertrand Traore **34.00**  ·  Stephen Eustaquio **34.00**  ·  Carter Heywood **19.00**  ·  Yerson Mosquera **10.00**  ·  Kieran Trippier **67.00**  ·  Fernando Lopez **15.00**  ·  Tommy Doyle **51.00**  ·  Rodrigo Gomes **67.00**  ·  Toti Gomes **19.00**  ·  Adam Armstrong **17.00**  ·  Ross Stewart **15.00**  ·  Tiago Parente **67.00**  ·  Rafiki Said **13.00**  ·  Luke Rawlings **17.00**  ·  Jeremy Monga **51.00**  ·  Sean Neave **11.00**  ·  Jenson Seelt **21.00**  ·  Andre Trindade **67.00**  ·  Ghislain Konan **17.00**  ·  Ronald Martins **26.00**  ·  Mateus Mane **15.00**
 - **Anytime Goal Scorer:** Jordan James **4.00**  ·  Hugo Bueno **8.00**  ·  Adam Idah **3.50**  ·  Nasser Djiga **10.00**  ·  Zan Vipotnik **3.50**  ·  Ben Cabango **17.00**  ·  Ladislav Krejci **5.50**  ·  Tom Iorpenda **10.00**  ·  Elijah Just **4.75**  ·  Melker Widell **6.50**  ·  Joseph Opoku **4.75**  ·  Jackson Tchatchoua **7.50**  ·  Filip Lissah **15.00**  ·  Jay Fulton **15.00**  ·  Josh Tymon **15.00**  ·  Josh Key **15.00**  ·  Marshall Munetsi **4.00**  ·  Tawanda Chirewa **4.00**  ·  Ji-Sung Eom **4.75**  ·  Baptista Goncalo Franco **9.00**  ·  Moussa Yeo **5.50**  ·  Jeanricner Bellegarde **3.00**  ·  Boubacar Traore **5.50**  ·  Marko Stamenic **10.00**  ·  Stephen Welsh **21.00**  ·  Bertrand Traore **3.40**  ·  Stephen Eustaquio **8.00**  ·  Thomas Woodward **5.50**  ·  Carter Heywood **15.00**  ·  Yerson Mosquera **7.50**  ·  Kieran Trippier **7.50**  ·  Fernando Lopez **2.40**  ·  Tommy Doyle **5.50**  ·  Rodrigo Gomes **3.50**  ·  Toti Gomes **10.00**  ·  Adam Armstrong **2.10**  ·  Ross Stewart **4.33**  ·  Tiago Parente **15.00**  ·  Rafiki Said **2.88**  ·  Luke Rawlings **10.00**  ·  Jeremy Monga **6.50**  ·  Sean Neave **2.40**  ·  Jenson Seelt **15.00**  ·  Andre Trindade **7.50**  ·  Ghislain Konan **10.00**  ·  Ronald Martins **4.75**  ·  Mateus Mane **3.00**
 - **Player to Score or Assist:** Jordan James **2.20**  ·  Hugo Bueno **3.20**  ·  Adam Idah **2.75**  ·  Nasser Djiga **7.00**  ·  Zan Vipotnik **2.88**  ·  Ben Cabango **12.00**  ·  Ladislav Krejci **3.50**  ·  Tom Iorpenda **5.00**  ·  Elijah Just **2.88**  ·  Melker Widell **3.75**  ·  Joseph Opoku **3.00**  ·  Jackson Tchatchoua **3.00**  ·  Filip Lissah **10.00**  ·  Jay Fulton **7.50**  ·  Josh Tymon **4.33**  ·  Josh Key **6.50**  ·  Marshall Munetsi **2.40**  ·  Tawanda Chirewa **2.40**  ·  Ji-Sung Eom **3.25**  ·  Baptista Goncalo Franco **4.75**  ·  Moussa Yeo **3.40**  ·  Jeanricner Bellegarde **1.95**  ·  Boubacar Traore **3.25**  ·  Marko Stamenic **5.00**  ·  Stephen Welsh **13.00**  ·  Bertrand Traore **1.95**  ·  Stephen Eustaquio **4.75**  ·  Thomas Woodward **3.40**  ·  Carter Heywood **8.50**  ·  Yerson Mosquera **5.50**  ·  Kieran Trippier **2.60**  ·  Fernando Lopez **1.67**  ·  Tommy Doyle **2.75**  ·  Rodrigo Gomes **2.30**  ·  Toti Gomes **4.50**  ·  Adam Armstrong **1.62**  ·  Ross Stewart **3.40**  ·  Tiago Parente **6.50**  ·  Rafiki Said **1.91**  ·  Luke Rawlings **6.50**  ·  Jeremy Monga **3.75**  ·  Sean Neave **2.00**  ·  Jenson Seelt **10.00**  ·  Andre Trindade **3.40**  ·  Ghislain Konan **6.50**  ·  Ronald Martins **3.10**  ·  Mateus Mane **2.10**
