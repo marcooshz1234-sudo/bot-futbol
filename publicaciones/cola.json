@@ -13464,6 +13464,13 @@
       "telegram"
     ],
     "enviado": "2026-12-21T23:22",
-    "mensaje_id": 963
+    "mensaje_id": 963,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
