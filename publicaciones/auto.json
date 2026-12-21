@@ -42316,5 +42316,321 @@
     "cuotas": [
       1.4
     ]
+  },
+  {
+    "id": "2026-12-22-loca-th-0030-x100",
+    "fecha": "2026-12-22T00:30",
+    "texto": "🎰 LA CENTENARIA x113 🎰\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n✅ +9,5 córners\n✅ +1,5 goles en la 2ª parte\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n✅ Ambos marcan\n✅ Leiria más córners\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n✅ Ambos marcan\n✅ +1,5 goles en la 2ª parte\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n✅ Estoril o empate\n\n💰 CUOTA 113 aprox. · 10€ → 1.126€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1576568|Corners Over Under|Over 9.5",
+      "1576568|Goals Over/Under - Second Half|Over 1.5",
+      "1576569|Both Teams Score|Yes",
+      "1576569|Corners 1x2|Home",
+      "1575574|Both Teams Score|Yes",
+      "1575574|Goals Over/Under - Second Half|Over 1.5",
+      "1575580|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.67,
+      1.91,
+      1.73,
+      1.62,
+      1.95,
+      1.91,
+      4.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 113.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-0100-x500",
+    "fecha": "2026-12-22T01:00",
+    "texto": "🧨 COMBI x388 🧨\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n➡️ +10 córners\n➡️ Sporting CP B marca 2+\n➡️ +1,5 goles en la 2ª parte\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n➡️ +1,5 goles en la 2ª parte\n➡️ Leiria marca 2+\n➡️ Gana el Felgueiras 1932\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n➡️ +9,5 córners\n➡️ Ambos marcan\n\n💰 CUOTA 388 aprox. · 10€ → 3.876€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1576568|Corners Over Under|Over 10",
+      "1576568|Total - Away|Over 1.5",
+      "1576568|Goals Over/Under - Second Half|Over 1.5",
+      "1576569|Goals Over/Under - Second Half|Over 1.5",
+      "1576569|Total - Home|Over 1.5",
+      "1576569|Match Winner|Away",
+      "1575574|Corners Over Under|Over 9.5",
+      "1575574|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.9,
+      1.8,
+      1.91,
+      2.1,
+      2.0,
+      3.3,
+      1.88,
+      1.95
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 388.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-0200-lista-corners",
+    "fecha": "2026-12-22T02:00",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n✅ +9,5 córners @1,67\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n✅ +9,5 córners @1,80\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n✅ +8,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1576568|Corners Over Under|Over 9.5",
+      "1576569|Corners Over Under|Over 9.5",
+      "1575574|Corners Over Under|Over 8.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.8,
+      1.73
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-0300-reto",
+    "fecha": "2026-12-22T03:00",
+    "texto": "💶 RETO: DE 1€ A 206€ 💶\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n➡️ +10,5 córners\n➡️ FC Porto B gana una parte\n➡️ FC Porto B marca 2+\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n➡️ Felgueiras 1932 marca 2+\n➡️ Gana el Felgueiras 1932\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n➡️ Academico Viseu o empate\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n➡️ Estoril +2,5 córners\n\n💰 CUOTA 206 aprox. · 1€ → 206€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1576568|Corners Over Under|Over 10.5",
+      "1576568|To Win Either Half|Home",
+      "1576568|Total - Home|Over 1.5",
+      "1576569|Total - Away|Over 1.5",
+      "1576569|Match Winner|Away",
+      "1575574|Double Chance|Draw/Away",
+      "1575580|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      2.1,
+      2.25,
+      2.75,
+      3.0,
+      3.3,
+      2.75,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 206.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-22-loca-th-0400-x100",
+    "fecha": "2026-12-22T04:00",
+    "texto": "🤑💸 COMBI POR 66,54 🤑💸\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n✅ Sporting CP B +5,5 córners\n✅ Ambos marcan\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n✅ Ambos marcan\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n✅ Academico Viseu +2,5 córners\n✅ Academico Viseu marca\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n✅ Estoril gana una parte\n\n💰 CUOTA 66,54 aprox. · 10€ → 665€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1576568|Away Corners Over/Under|Over 5.5",
+      "1576568|Both Teams Score|Yes",
+      "1576569|Both Teams Score|Yes",
+      "1575574|Away Corners Over/Under|Over 2.5",
+      "1575574|Total - Away|Over 0.5",
+      "1575580|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.83,
+      1.67,
+      1.73,
+      1.73,
+      1.67,
+      5.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 66.54,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-0500-x50",
+    "fecha": "2026-12-22T05:00",
+    "texto": "💰🚀 LA DE x124 💰🚀\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n➡️ Sporting CP B gana una parte\n➡️ Sporting CP B +5,5 córners\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n➡️ Felgueiras 1932 o empate\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n➡️ Soufiane Messeguem: 1+ tiros\n➡️ Academico Viseu o empate\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n➡️ Estoril marca 2+\n\n💰 CUOTA 124 aprox. · 10€ → 1.235€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1576568|To Win Either Half|Away",
+      "1576568|Away Corners Over/Under|Over 5.5",
+      "1576569|Double Chance|Draw/Away",
+      "1575574|Away Player Shots|Soufiane Messeguem - 1",
+      "1575574|Double Chance|Draw/Away",
+      "1575580|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.83,
+      1.67,
+      1.53,
+      2.75,
+      5.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 124.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-0600-x500",
+    "fecha": "2026-12-22T06:00",
+    "texto": "💰🚀 COMBI x180 💰🚀\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n✅ +10 córners\n✅ +1,5 goles en la 2ª parte\n✅ Sporting CP B marca 2+\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n✅ Felgueiras 1932 marca 2+\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n✅ +9 córners\n✅ Academico Viseu gana una parte\n✅ Academico Viseu marca 2+\n\n💰 CUOTA 180 aprox. · 10€ → 1.804€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1576568|Corners Over Under|Over 10",
+      "1576568|Goals Over/Under - Second Half|Over 1.5",
+      "1576568|Total - Away|Over 1.5",
+      "1576569|Total - Away|Over 1.5",
+      "1575574|Corners Over Under|Over 9",
+      "1575574|To Win Either Half|Away",
+      "1575574|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.9,
+      1.91,
+      1.8,
+      3.0,
+      1.82,
+      3.5,
+      4.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 180.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-0700-x1000",
+    "fecha": "2026-12-22T07:00",
+    "texto": "🤑💸 COMBI x659 🤑💸\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n➡️ FC Porto B gana una parte\n➡️ Sporting CP B marca en las dos partes\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n➡️ Leiria +5,5 córners\n➡️ Felgueiras 1932 marca 2+\n➡️ Gana el Felgueiras 1932\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n➡️ Academico Viseu gana una parte\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n➡️ Estoril +2,5 córners\n\n💰 CUOTA 659 aprox. · 10€ → 6.594€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1576568|To Win Either Half|Home",
+      "1576568|To Score In Both Halves By Teams|Away",
+      "1576569|Home Corners Over/Under|Over 5.5",
+      "1576569|Total - Away|Over 1.5",
+      "1576569|Match Winner|Away",
+      "1575574|To Win Either Half|Away",
+      "1575580|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      2.25,
+      2.75,
+      2.0,
+      3.0,
+      3.3,
+      3.5,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 659.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-22-loca-th-0800-x50",
+    "fecha": "2026-12-22T08:00",
+    "texto": "🧨 LA DE x39,19 🧨\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n✅ Sporting CP B gana una parte\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n✅ Ambos marcan\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n✅ Academico Viseu +2,5 córners\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n✅ Estoril +2,5 córners\n✅ Estoril o empate\n\n💰 CUOTA 39,19 aprox. · 10€ → 392€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1576568|To Win Either Half|Away",
+      "1576569|Both Teams Score|Yes",
+      "1575574|Away Corners Over/Under|Over 2.5",
+      "1575580|Away Corners Over/Under|Over 2.5",
+      "1575580|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.5,
+      1.73,
+      1.73,
+      2.0,
+      4.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 39.19,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-loca-th-1500-escudos",
+    "fecha": "2026-12-22T15:00",
+    "texto": "💥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 💥\n\n⭐ União de Leiria vs Felgueiras 1932 · 19:00\n\n🚀 Felgueiras 1932 marca\n🔥 +1,5 goles en la 2ª parte del União de Leiria–Felgueiras 1932\n💪 Felgueiras 1932 gana una parte\n\n🎯 CUOTA 4,76 aprox. 💎 10€ → 47,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1576569|Total - Away|Over 0.5",
+      "1576569|Goals Over/Under - Second Half|Over 1.5",
+      "1576569|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.4,
+      2.1,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "União de Leiria",
+      "visitante": "Felgueiras 1932",
+      "id_l": 4662,
+      "id_v": 4744,
+      "logo_l": "https://media.api-sports.io/football/teams/4662.png",
+      "logo_v": "https://media.api-sports.io/football/teams/4744.png",
+      "fecha": "2026-12-22T19:00",
+      "liga": "Segunda Liga"
+    },
+    "cuota_total": 4.76,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.76,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]

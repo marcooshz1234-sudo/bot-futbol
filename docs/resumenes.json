@@ -6037,12 +6037,12 @@
     "dia": "2026-12-21",
     "total": 24,
     "cuentas": {
-      "verde": 1,
+      "verde": 2,
       "rojo": 12,
       "pendiente": 9,
-      "sin_datos": 2,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 10
     },
     "combis": [
       {
@@ -6150,7 +6150,7 @@
       {
         "id": "2026-12-21-pick-claude-porto-gana",
         "titulo": "Pick de la Liga de Portugal 🇵🇹",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.36
       },
       {
@@ -6191,10 +6191,10 @@
       }
     ],
     "picks": {
-      "verde": 12,
+      "verde": 13,
       "rojo": 8,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL LUNES: 1 DE 13 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09\n❌ 🎰 COMBI x31,04 🎰 · 31,04\n❌ 🎰 LA DE x56,43 🎰 · 56,43\n❌ 🤑 COMBI x158 🤑\n❌ 🧨 LA DE x56,43 🧨 · 56,43\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n❌ 💰🚀 LA DE x56,43 💰🚀 · 56,43\n❌ 🤑 COMBI x56,43 🤑 · 56,43\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Athletic Club hace más tiros · 1,36 · pendiente\n❌ 💰🚀 COMBI x56,43 💰🚀 · 56,43\n❌ Vamos con la combi del lunes familia 🔥\n❌ Y para los valientes, la loca del lunes 🤪🔥\n❌ 🧨 LA LOCURA DE x158 🧨\n❌ 🧨 COMBI x158 🧨\n✅ Pick de jugador 🎯 · 1,44\n❔ Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐ · faltan datos\n❔ Pick de la Liga de Portugal 🇵🇹 · 1,36 · faltan datos\n⏳ 🤑 COMBI POR 123 🤑 · pendiente\n⏳ 🤑💸 LA DE x113 🤑💸 · pendiente\n⏳ 🎰 COMBI x378 🎰 · pendiente\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 3.212€ 💶 · 3,21 · pendiente\n⏳ 🔥 COMBI SC BRAGA – ACADEMICO VISEU 🔥 · 4,22 · pendiente\n\n✅ 1 acertadas · ❌ 12 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 2 DE 14 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09\n❌ 🎰 COMBI x31,04 🎰 · 31,04\n❌ 🎰 LA DE x56,43 🎰 · 56,43\n❌ 🤑 COMBI x158 🤑\n❌ 🧨 LA DE x56,43 🧨 · 56,43\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n❌ 💰🚀 LA DE x56,43 💰🚀 · 56,43\n❌ 🤑 COMBI x56,43 🤑 · 56,43\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Athletic Club hace más tiros · 1,36 · pendiente\n❌ 💰🚀 COMBI x56,43 💰🚀 · 56,43\n❌ Vamos con la combi del lunes familia 🔥\n❌ Y para los valientes, la loca del lunes 🤪🔥\n❌ 🧨 LA LOCURA DE x158 🧨\n❌ 🧨 COMBI x158 🧨\n✅ Pick de jugador 🎯 · 1,44\n❔ Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐ · faltan datos\n✅ Pick de la Liga de Portugal 🇵🇹 · 1,36\n⏳ 🤑 COMBI POR 123 🤑 · pendiente\n⏳ 🤑💸 LA DE x113 🤑💸 · pendiente\n⏳ 🎰 COMBI x378 🎰 · pendiente\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 3.212€ 💶 · 3,21 · pendiente\n⏳ 🔥 COMBI SC BRAGA – ACADEMICO VISEU 🔥 · 4,22 · pendiente\n\n✅ 2 acertadas · ❌ 12 falladas · ⏳ 10 sin resolver"
   }
 }
