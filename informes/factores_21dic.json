@@ -1,0 +1,672 @@
+{
+ "partidos": 1281,
+ "desde": "2026-08-23",
+ "hasta": "2026-12-20",
+ "objetivos": {
+  "gol_1a_parte": {
+   "n_prueba": 641,
+   "tasa": 0.768,
+   "brier_modelo_tal_cual": 0.17754,
+   "brier_modelo_recalibrado": 0.17934,
+   "brier_con_factores": 0.18,
+   "mejora_factores": 0.00066,
+   "ic95": [
+    -0.00049,
+    0.00191
+   ],
+   "pesos": {
+    "h_segunda_f": 0.003,
+    "a_segunda_f": 0.03,
+    "h_segunda_c": -0.091,
+    "a_segunda_c": -0.032
+   }
+  },
+  "gol_desde_76": {
+   "n_prueba": 641,
+   "tasa": 0.484,
+   "brier_modelo_tal_cual": 0.24778,
+   "brier_modelo_recalibrado": 0.25125,
+   "brier_con_factores": 0.25209,
+   "mejora_factores": 0.00084,
+   "ic95": [
+    -0.00177,
+    0.00315
+   ],
+   "pesos": {
+    "h_tardio_f": 0.036,
+    "a_tardio_f": -0.037,
+    "h_tardio_c": -0.088,
+    "a_tardio_c": 0.096
+   }
+  },
+  "mas_1.5_2a_parte": {
+   "n_prueba": 641,
+   "tasa": 0.487,
+   "brier_modelo_tal_cual": 0.24425,
+   "brier_modelo_recalibrado": 0.24522,
+   "brier_con_factores": 0.24508,
+   "mejora_factores": -0.00014,
+   "ic95": [
+    -0.00062,
+    0.00039
+   ],
+   "pesos": {
+    "h_segunda_f": 0.022,
+    "a_segunda_f": -0.01,
+    "h_segunda_c": -0.007,
+    "a_segunda_c": -0.016
+   }
+  },
+  "gana_local": {
+   "n_prueba": 641,
+   "tasa": 0.435,
+   "brier_modelo_tal_cual": 0.21857,
+   "brier_modelo_recalibrado": 0.21871,
+   "brier_con_factores": 0.22143,
+   "mejora_factores": 0.00272,
+   "ic95": [
+    -0.00124,
+    0.00674
+   ],
+   "pesos": {
+    "h_remonta": 0.01,
+    "a_remonta": 0.064,
+    "h_aguanta": 0.022,
+    "a_aguanta": -0.106,
+    "h_marca_primero": 0.15,
+    "a_marca_primero": -0.129,
+    "h_descanso": 0.017,
+    "a_descanso": 0.039,
+    "h_europa_7d": 0.081,
+    "a_europa_7d": -0.129,
+    "h_tardio_f": -0.043,
+    "a_tardio_f": 0.017
+   }
+  },
+  "empate": {
+   "n_prueba": 641,
+   "tasa": 0.262,
+   "brier_modelo_tal_cual": 0.19224,
+   "brier_modelo_recalibrado": 0.19345,
+   "brier_con_factores": 0.19563,
+   "mejora_factores": 0.00218,
+   "ic95": [
+    0.0001,
+    0.00416
+   ],
+   "pesos": {
+    "h_remonta": -0.028,
+    "a_remonta": -0.077,
+    "h_aguanta": 0.005,
+    "a_aguanta": -0.056,
+    "h_descanso": 0.167,
+    "a_descanso": -0.067,
+    "h_europa_7d": 0.121,
+    "a_europa_7d": -0.088
+   }
+  },
+  "gana_visitante": {
+   "n_prueba": 641,
+   "tasa": 0.303,
+   "brier_modelo_tal_cual": 0.19336,
+   "brier_modelo_recalibrado": 0.19267,
+   "brier_con_factores": 0.19803,
+   "mejora_factores": 0.00537,
+   "ic95": [
+    0.00043,
+    0.01051
+   ],
+   "pesos": {
+    "h_remonta": 0.0,
+    "a_remonta": 0.016,
+    "h_aguanta": -0.027,
+    "a_aguanta": 0.192,
+    "h_marca_primero": -0.224,
+    "a_marca_primero": 0.078,
+    "h_descanso": -0.178,
+    "a_descanso": 0.021,
+    "h_europa_7d": -0.206,
+    "a_europa_7d": 0.21,
+    "a_tardio_f": -0.014,
+    "h_tardio_f": 0.078
+   }
+  },
+  "mas_2.5": {
+   "n_prueba": 641,
+   "tasa": 0.552,
+   "brier_modelo_tal_cual": 0.23854,
+   "brier_modelo_recalibrado": 0.24157,
+   "brier_con_factores": 0.24209,
+   "mejora_factores": 0.00051,
+   "ic95": [
+    -0.00302,
+    0.00402
+   ],
+   "pesos": {
+    "h_descanso": 0.098,
+    "a_descanso": -0.175,
+    "h_europa_7d": -0.0,
+    "a_europa_7d": 0.003,
+    "h_rojas": -0.046,
+    "a_rojas": 0.09,
+    "h_tardio_f": -0.072,
+    "a_tardio_f": 0.069
+   }
+  },
+  "ambos_marcan": {
+   "n_prueba": 641,
+   "tasa": 0.557,
+   "brier_modelo_tal_cual": 0.24289,
+   "brier_modelo_recalibrado": 0.24574,
+   "brier_con_factores": 0.24862,
+   "mejora_factores": 0.00288,
+   "ic95": [
+    -0.00102,
+    0.00665
+   ],
+   "pesos": {
+    "h_remonta": -0.144,
+    "a_remonta": -0.011,
+    "h_descanso": 0.145,
+    "a_descanso": -0.149,
+    "h_europa_7d": 0.032,
+    "a_europa_7d": -0.01
+   }
+  }
+ },
+ "perfiles": {
+  "Chelsea": {
+   "partidos": 18,
+   "goles_favor": 39,
+   "goles_contra": 31,
+   "tramos_favor": [
+    7,
+    3,
+    3,
+    9,
+    7,
+    10
+   ],
+   "tramos_contra": [
+    1,
+    5,
+    4,
+    9,
+    5,
+    7
+   ],
+   "pct_favor_76+": 0.256,
+   "pct_contra_76+": 0.226,
+   "pct_favor_2a_parte": 0.667,
+   "marca_primero": 0.667,
+   "le_marcan_primero": 0.333,
+   "si_marca_primero_gana": 0.583,
+   "si_le_marcan_primero_puntua": 0.333,
+   "si_le_marcan_primero_gana": 0.333
+  },
+  "Aston Villa": {
+   "partidos": 20,
+   "goles_favor": 43,
+   "goles_contra": 30,
+   "tramos_favor": [
+    8,
+    5,
+    9,
+    6,
+    6,
+    9
+   ],
+   "tramos_contra": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    9
+   ],
+   "pct_favor_76+": 0.209,
+   "pct_contra_76+": 0.3,
+   "pct_favor_2a_parte": 0.488,
+   "marca_primero": 0.6,
+   "le_marcan_primero": 0.35,
+   "si_marca_primero_gana": 0.667,
+   "si_le_marcan_primero_puntua": 0.429,
+   "si_le_marcan_primero_gana": 0.143
+  },
+  "Athletic Club": {
+   "partidos": 19,
+   "goles_favor": 40,
+   "goles_contra": 17,
+   "tramos_favor": [
+    1,
+    6,
+    12,
+    5,
+    5,
+    11
+   ],
+   "tramos_contra": [
+    1,
+    4,
+    3,
+    5,
+    1,
+    3
+   ],
+   "pct_favor_76+": 0.275,
+   "pct_contra_76+": 0.176,
+   "pct_favor_2a_parte": 0.575,
+   "marca_primero": 0.579,
+   "le_marcan_primero": 0.316,
+   "si_marca_primero_gana": 0.818,
+   "si_le_marcan_primero_puntua": 0.333,
+   "si_le_marcan_primero_gana": 0.0
+  },
+  "Real Betis": {
+   "partidos": 20,
+   "goles_favor": 38,
+   "goles_contra": 25,
+   "tramos_favor": [
+    3,
+    1,
+    10,
+    9,
+    5,
+    10
+   ],
+   "tramos_contra": [
+    2,
+    3,
+    2,
+    6,
+    7,
+    5
+   ],
+   "pct_favor_76+": 0.263,
+   "pct_contra_76+": 0.2,
+   "pct_favor_2a_parte": 0.658,
+   "marca_primero": 0.6,
+   "le_marcan_primero": 0.3,
+   "si_marca_primero_gana": 0.75,
+   "si_le_marcan_primero_puntua": 0.5,
+   "si_le_marcan_primero_gana": 0.333
+  },
+  "Benfica": {
+   "partidos": 20,
+   "goles_favor": 57,
+   "goles_contra": 20,
+   "tramos_favor": [
+    8,
+    8,
+    4,
+    12,
+    11,
+    14
+   ],
+   "tramos_contra": [
+    2,
+    1,
+    5,
+    6,
+    4,
+    2
+   ],
+   "pct_favor_76+": 0.246,
+   "pct_contra_76+": 0.1,
+   "pct_favor_2a_parte": 0.649,
+   "marca_primero": 0.75,
+   "le_marcan_primero": 0.25,
+   "si_marca_primero_gana": 1.0,
+   "si_le_marcan_primero_puntua": 0.6,
+   "si_le_marcan_primero_gana": 0.6
+  },
+  "FC Porto": {
+   "partidos": 20,
+   "goles_favor": 42,
+   "goles_contra": 18,
+   "tramos_favor": [
+    5,
+    2,
+    8,
+    7,
+    9,
+    11
+   ],
+   "tramos_contra": [
+    0,
+    3,
+    2,
+    6,
+    2,
+    5
+   ],
+   "pct_favor_76+": 0.262,
+   "pct_contra_76+": 0.278,
+   "pct_favor_2a_parte": 0.643,
+   "marca_primero": 0.6,
+   "le_marcan_primero": 0.4,
+   "si_marca_primero_gana": 0.833,
+   "si_le_marcan_primero_puntua": 0.625,
+   "si_le_marcan_primero_gana": 0.625
+  },
+  "Rio Ave": {
+   "partidos": 16,
+   "goles_favor": 14,
+   "goles_contra": 28,
+   "tramos_favor": [
+    1,
+    2,
+    4,
+    2,
+    2,
+    3
+   ],
+   "tramos_contra": [
+    5,
+    3,
+    3,
+    6,
+    3,
+    8
+   ],
+   "pct_favor_76+": 0.214,
+   "pct_contra_76+": 0.286,
+   "pct_favor_2a_parte": 0.571,
+   "marca_primero": 0.25,
+   "le_marcan_primero": 0.688,
+   "si_marca_primero_gana": 0.75,
+   "si_le_marcan_primero_puntua": 0.273,
+   "si_le_marcan_primero_gana": 0.091
+  },
+  "Famalicao": {
+   "partidos": 15,
+   "goles_favor": 20,
+   "goles_contra": 22,
+   "tramos_favor": [
+    5,
+    0,
+    4,
+    2,
+    2,
+    7
+   ],
+   "tramos_contra": [
+    3,
+    2,
+    2,
+    3,
+    5,
+    7
+   ],
+   "pct_favor_76+": 0.35,
+   "pct_contra_76+": 0.318,
+   "pct_favor_2a_parte": 0.6,
+   "marca_primero": 0.467,
+   "le_marcan_primero": 0.467,
+   "si_marca_primero_gana": 0.571,
+   "si_le_marcan_primero_puntua": 0.286,
+   "si_le_marcan_primero_gana": 0.0
+  },
+  "Real Madrid": {
+   "partidos": 20,
+   "goles_favor": 59,
+   "goles_contra": 22,
+   "tramos_favor": [
+    6,
+    9,
+    9,
+    6,
+    11,
+    18
+   ],
+   "tramos_contra": [
+    3,
+    2,
+    2,
+    6,
+    4,
+    5
+   ],
+   "pct_favor_76+": 0.305,
+   "pct_contra_76+": 0.227,
+   "pct_favor_2a_parte": 0.61,
+   "marca_primero": 0.65,
+   "le_marcan_primero": 0.35,
+   "si_marca_primero_gana": 1.0,
+   "si_le_marcan_primero_puntua": 0.714,
+   "si_le_marcan_primero_gana": 0.571
+  },
+  "Barcelona": {
+   "partidos": 20,
+   "goles_favor": 72,
+   "goles_contra": 23,
+   "tramos_favor": [
+    12,
+    7,
+    13,
+    15,
+    12,
+    13
+   ],
+   "tramos_contra": [
+    4,
+    4,
+    2,
+    1,
+    4,
+    8
+   ],
+   "pct_favor_76+": 0.181,
+   "pct_contra_76+": 0.348,
+   "pct_favor_2a_parte": 0.583,
+   "marca_primero": 0.7,
+   "le_marcan_primero": 0.3,
+   "si_marca_primero_gana": 1.0,
+   "si_le_marcan_primero_puntua": 0.667,
+   "si_le_marcan_primero_gana": 0.667
+  },
+  "Atletico Madrid": {
+   "partidos": 20,
+   "goles_favor": 43,
+   "goles_contra": 20,
+   "tramos_favor": [
+    7,
+    6,
+    6,
+    7,
+    5,
+    12
+   ],
+   "tramos_contra": [
+    0,
+    3,
+    5,
+    6,
+    2,
+    4
+   ],
+   "pct_favor_76+": 0.279,
+   "pct_contra_76+": 0.2,
+   "pct_favor_2a_parte": 0.581,
+   "marca_primero": 0.85,
+   "le_marcan_primero": 0.15,
+   "si_marca_primero_gana": 0.765,
+   "si_le_marcan_primero_puntua": 0.333,
+   "si_le_marcan_primero_gana": 0.0
+  },
+  "Arsenal": {
+   "partidos": 20,
+   "goles_favor": 37,
+   "goles_contra": 24,
+   "tramos_favor": [
+    7,
+    4,
+    5,
+    7,
+    9,
+    5
+   ],
+   "tramos_contra": [
+    2,
+    2,
+    8,
+    6,
+    3,
+    3
+   ],
+   "pct_favor_76+": 0.135,
+   "pct_contra_76+": 0.125,
+   "pct_favor_2a_parte": 0.568,
+   "marca_primero": 0.7,
+   "le_marcan_primero": 0.3,
+   "si_marca_primero_gana": 0.714,
+   "si_le_marcan_primero_puntua": 0.667,
+   "si_le_marcan_primero_gana": 0.167
+  },
+  "Manchester City": {
+   "partidos": 20,
+   "goles_favor": 49,
+   "goles_contra": 32,
+   "tramos_favor": [
+    3,
+    4,
+    11,
+    14,
+    9,
+    8
+   ],
+   "tramos_contra": [
+    6,
+    5,
+    4,
+    6,
+    4,
+    7
+   ],
+   "pct_favor_76+": 0.163,
+   "pct_contra_76+": 0.219,
+   "pct_favor_2a_parte": 0.633,
+   "marca_primero": 0.55,
+   "le_marcan_primero": 0.45,
+   "si_marca_primero_gana": 0.818,
+   "si_le_marcan_primero_puntua": 0.444,
+   "si_le_marcan_primero_gana": 0.0
+  },
+  "Liverpool": {
+   "partidos": 20,
+   "goles_favor": 42,
+   "goles_contra": 27,
+   "tramos_favor": [
+    5,
+    6,
+    9,
+    7,
+    8,
+    7
+   ],
+   "tramos_contra": [
+    1,
+    5,
+    3,
+    1,
+    8,
+    9
+   ],
+   "pct_favor_76+": 0.167,
+   "pct_contra_76+": 0.333,
+   "pct_favor_2a_parte": 0.548,
+   "marca_primero": 0.7,
+   "le_marcan_primero": 0.25,
+   "si_marca_primero_gana": 0.786,
+   "si_le_marcan_primero_puntua": 0.4,
+   "si_le_marcan_primero_gana": 0.2
+  },
+  "Inter": {
+   "partidos": 20,
+   "goles_favor": 52,
+   "goles_contra": 30,
+   "tramos_favor": [
+    6,
+    7,
+    11,
+    7,
+    5,
+    16
+   ],
+   "tramos_contra": [
+    8,
+    6,
+    4,
+    2,
+    5,
+    5
+   ],
+   "pct_favor_76+": 0.308,
+   "pct_contra_76+": 0.167,
+   "pct_favor_2a_parte": 0.558,
+   "marca_primero": 0.55,
+   "le_marcan_primero": 0.45,
+   "si_marca_primero_gana": 0.818,
+   "si_le_marcan_primero_puntua": 0.667,
+   "si_le_marcan_primero_gana": 0.333
+  },
+  "Napoli": {
+   "partidos": 20,
+   "goles_favor": 28,
+   "goles_contra": 29,
+   "tramos_favor": [
+    4,
+    3,
+    3,
+    7,
+    6,
+    5
+   ],
+   "tramos_contra": [
+    2,
+    5,
+    2,
+    4,
+    7,
+    9
+   ],
+   "pct_favor_76+": 0.179,
+   "pct_contra_76+": 0.31,
+   "pct_favor_2a_parte": 0.643,
+   "marca_primero": 0.55,
+   "le_marcan_primero": 0.4,
+   "si_marca_primero_gana": 0.545,
+   "si_le_marcan_primero_puntua": 0.375,
+   "si_le_marcan_primero_gana": 0.0
+  },
+  "Bayern München": {
+   "partidos": 20,
+   "goles_favor": 57,
+   "goles_contra": 26,
+   "tramos_favor": [
+    9,
+    7,
+    7,
+    11,
+    13,
+    10
+   ],
+   "tramos_contra": [
+    4,
+    3,
+    4,
+    1,
+    6,
+    8
+   ],
+   "pct_favor_76+": 0.175,
+   "pct_contra_76+": 0.308,
+   "pct_favor_2a_parte": 0.596,
+   "marca_primero": 0.7,
+   "le_marcan_primero": 0.25,
+   "si_marca_primero_gana": 0.786,
+   "si_le_marcan_primero_puntua": 0.8,
+   "si_le_marcan_primero_gana": 0.0
+  }
+ }
+}
