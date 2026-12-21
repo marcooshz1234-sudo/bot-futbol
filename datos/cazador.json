@@ -113,15 +113,15 @@
    "visitante": "Oţelul",
    "inicio": "2026-12-21T19:00",
    "texto": "Universitatea Craiova marca 2 o más",
-   "cuota": 1.44,
-   "justa": 1.46,
-   "ev": -0.016,
+   "cuota": 1.4,
+   "justa": 1.42,
+   "ev": -0.014,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-21T15:31",
+  "hora": "2026-12-21T16:02",
   "revisadas": 0,
   "mejor": null
  },
