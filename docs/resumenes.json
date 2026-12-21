@@ -6035,14 +6035,14 @@
   },
   "2026-12-21": {
     "dia": "2026-12-21",
-    "total": 21,
+    "total": 22,
     "cuentas": {
       "verde": 1,
       "rojo": 0,
-      "pendiente": 8,
+      "pendiente": 9,
       "sin_datos": 12,
       "no_jugo": 0,
-      "sin_resolver": 20
+      "sin_resolver": 21
     },
     "combis": [
       {
@@ -6170,6 +6170,12 @@
         "titulo": "🎰 COMBI x378 🎰",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-22-loca-th-noche-2230-lista-corners",
+        "titulo": "🚩 CÓRNERS DE MAÑANA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -6177,6 +6183,6 @@
       "rojo": 0,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n❔ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · faltan datos\n❔ 🎰 COMBI x31,04 🎰 · 31,04 · faltan datos\n❔ 🎰 LA DE x56,43 🎰 · 56,43 · faltan datos\n❔ 🤑 COMBI x158 🤑 · faltan datos\n❔ 🧨 LA DE x56,43 🧨 · 56,43 · faltan datos\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n❔ 💰🚀 LA DE x56,43 💰🚀 · 56,43 · faltan datos\n❔ 🤑 COMBI x56,43 🤑 · 56,43 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Athletic Club hace más tiros · 1,36 · pendiente\n❔ 💰🚀 COMBI x56,43 💰🚀 · 56,43 · faltan datos\n❔ Vamos con la combi del lunes familia 🔥 · faltan datos\n❔ Y para los valientes, la loca del lunes 🤪🔥 · faltan datos\n❔ 🧨 LA LOCURA DE x158 🧨 · faltan datos\n❔ 🧨 COMBI x158 🧨 · faltan datos\n✅ Pick de jugador 🎯 · 1,44\n⏳ Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐ · pendiente\n⏳ Pick de la Liga de Portugal 🇵🇹 · 1,36 · pendiente\n⏳ 🤑 COMBI POR 123 🤑 · pendiente\n⏳ 🤑💸 LA DE x113 🤑💸 · pendiente\n⏳ 🎰 COMBI x378 🎰 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n❔ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · faltan datos\n❔ 🎰 COMBI x31,04 🎰 · 31,04 · faltan datos\n❔ 🎰 LA DE x56,43 🎰 · 56,43 · faltan datos\n❔ 🤑 COMBI x158 🤑 · faltan datos\n❔ 🧨 LA DE x56,43 🧨 · 56,43 · faltan datos\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n❔ 💰🚀 LA DE x56,43 💰🚀 · 56,43 · faltan datos\n❔ 🤑 COMBI x56,43 🤑 · 56,43 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Athletic Club hace más tiros · 1,36 · pendiente\n❔ 💰🚀 COMBI x56,43 💰🚀 · 56,43 · faltan datos\n❔ Vamos con la combi del lunes familia 🔥 · faltan datos\n❔ Y para los valientes, la loca del lunes 🤪🔥 · faltan datos\n❔ 🧨 LA LOCURA DE x158 🧨 · faltan datos\n❔ 🧨 COMBI x158 🧨 · faltan datos\n✅ Pick de jugador 🎯 · 1,44\n⏳ Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐ · pendiente\n⏳ Pick de la Liga de Portugal 🇵🇹 · 1,36 · pendiente\n⏳ 🤑 COMBI POR 123 🤑 · pendiente\n⏳ 🤑💸 LA DE x113 🤑💸 · pendiente\n⏳ 🎰 COMBI x378 🎰 · pendiente\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 21 sin resolver"
   }
 }
