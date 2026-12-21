@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 16:00",
+ "actualizado": "2026-12-21 16:11",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -55,9 +55,9 @@
  "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "18:00",
+  "hora": "16:15",
   "dia": "2026-12-21",
-  "titulo": "Pick de hoy, con datos detrás"
+  "titulo": "Reto escalera · día 1/7"
  },
  "ayer": {
   "aciertos": 8,
@@ -426,18 +426,18 @@
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 3,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 47,
    "likes_media": 0.3,
    "comentarios_media": 0.0
   },
-  "Combi loca (reel)": {
-   "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
   "Combi de partido (reel)": {
-   "posts": 5,
+   "posts": 4,
    "likes_media": 0.2,
    "comentarios_media": 0.0
   },
