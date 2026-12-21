@@ -1490,14 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48173",
-   "fecha": "2026-12-15T15:28",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-15T15:28",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48173.jpg"
-  },
-  {
    "id": "-1001468963672/48172",
    "fecha": "2026-12-15T15:28",
    "texto": "",
@@ -2976,6 +2968,14 @@
    "texto": "⏰… ¡En una hora comienza nuestra apuesta!",
    "foto": false,
    "visto": "2026-12-21T20:02"
+  },
+  {
+   "id": "-1001468963672/48387",
+   "fecha": "2026-12-21T21:12",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-21T21:24",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48387.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5833,6 +5833,13 @@
    "foto": true,
    "visto": "2026-12-21T12:56",
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36286.jpg"
+  },
+  {
+   "id": "-1001061550504/36288",
+   "fecha": "2026-12-21T21:23",
+   "texto": "¿Estamos? 😏 \nCompartimos en breve ⏱️ \n🏠 CASA USADA 👈🏾",
+   "foto": false,
+   "visto": "2026-12-21T21:24"
   }
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
@@ -13177,13 +13184,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17109",
-   "fecha": "2026-12-12T21:56",
-   "texto": "ÚLTIMOS DE RIVER PLATE 8/10 🇦🇷",
-   "foto": false,
-   "visto": "2026-12-12T21:57"
-  },
-  {
    "id": "-1001393609245/17108",
    "fecha": "2026-12-12T21:56",
    "texto": "",
@@ -14660,6 +14660,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-21T03:13"
+  },
+  {
+   "id": "-1001393609245/17312",
+   "fecha": "2026-12-21T21:12",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-21T21:24",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17312.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
