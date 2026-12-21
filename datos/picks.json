@@ -1,10 +1,73 @@
 {
- "generado": "2026-12-21 16:05",
+ "generado": "2026-12-21 22:31",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
   "frecuencia_equipo_min": 0.7,
   "ultimos_partidos": 10
  },
- "dias": {}
+ "dias": {
+  "2026-12-29": {
+   "picks": [
+    {
+     "partido_id": 1557540,
+     "fecha": "2026-12-29T21:15",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Everton",
+     "visitante": "Manchester City",
+     "mercado": "Goals Over/Under - Second Half",
+     "opcion": "Over 1.5",
+     "tipo": "goles",
+     "texto": "Más de 1,5 goles en la 2ª parte del Everton–Manchester City",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Everton 8/10 · Manchester City 7/10",
+     "valor_mercado": -0.032,
+     "posiciones": [
+      14,
+      2,
+      20
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.577
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1557540,
+     "fecha": "2026-12-29T21:15",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Everton",
+     "visitante": "Manchester City",
+     "mercado": "Goals Over/Under - Second Half",
+     "opcion": "Over 1.5",
+     "tipo": "goles",
+     "texto": "Más de 1,5 goles en la 2ª parte del Everton–Manchester City",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Everton 8/10 · Manchester City 7/10",
+     "valor_mercado": -0.032,
+     "posiciones": [
+      14,
+      2,
+      20
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.577
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {},
+   "combis_partido": []
+  }
+ }
 }

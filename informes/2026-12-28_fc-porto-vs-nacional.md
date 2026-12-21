@@ -1,10 +1,59 @@
 # FC Porto – Nacional
 **Primeira Liga** · Regular Season - 16 · 28/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 21/12 22:29_
+
+- **1X2:** 1 **1.10**  ·  X **9.00**  ·  2 **19.00**
+- **Doble oportunidad:** 1X **1.02**  ·  12 **1.07**  ·  X2 **7.00**
+- **Ambos marcan:** Sí **2.62**  ·  No **1.44**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.70**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **2.50** · menos **1.50**
+    - 1,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 10,5: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **1.07**  ·  X **15.00**  ·  2 **9.00**
+- **1X2 descanso:** 1 **1.40**  ·  X **3.25**  ·  2 **17.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Both Teams Score - First Half:** Sí **7.00**  ·  No **1.10**
+- **Both Teams To Score - Second Half:** Sí **4.50**  ·  No **1.18**
+- **To Win Either Half:** 1 **1.07**  ·  2 **8.00**
+- **To Score In Both Halves By Teams:** 1 **1.57**  ·  2 **19.00**
+- **Win Both Halves:** 1 **1.83**  ·  2 **101.00**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **12.00**  ·  Away/Yes **34.00**  ·  Home/No **1.57**  ·  Draw/No **19.00**  ·  Away/No **26.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.00**  ·  o/no 2.5 **2.50**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **3.00**
+- **Home Corners Over/Under:**
+    - 7,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 2,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.20**  ·  Menos de 5 **2.20**
+- **Away Player Shots On Target Total:** Pablo Ruan **67.00**  ·  Ze Vitor Cardoso **29.00**  ·  Joao Victor Souza **23.00**  ·  Gabriel Mec **13.00**  ·  Victor Froholdt **13.00**  ·  Seko Fofana **10.00**  ·  Joao Teixeira **23.00**  ·  Stavros Gavriel **81.00**  ·  Markus Jensen **151.00**  ·  Dominik Prpic **17.00**  ·  Martim Watts **151.00**  ·  Josue Souza **101.00**  ·  Mateus Iseppe **51.00**  ·  Borja Sainz **17.00**  ·  Pablo Rosario **8.50**  ·  Daniel de la Cruz **41.00**  ·  In-Beom Hwang **34.00**  ·  Gabriel Veiga **21.00**  ·  Brito Deivison **51.00**  ·  Chris Smalling **12.00**  ·  Alan Varela **41.00**  ·  Eduardo Pepê **21.00**  ·  Francisco Moura **12.00**  ·  Martim Fernandes **29.00**  ·  Zaidu Sanusi **9.00**  ·  Nehuen Perez **12.00**  ·  Joel Silva **101.00**  ·  Miguel Baeza **101.00**  ·  Jose Gomes **34.00**  ·  Filipe Soares **101.00**  ·  Motez Nourani **81.00**  ·  Oskar Pietuszewski **15.00**  ·  Duarte Cunha **29.00**  ·  Danel Dongmo **67.00**  ·  Domingos Luis Gomes **11.00**  ·  Matheus Dias **67.00**  ·  Chiheb Labidi **67.00**  ·  Abdel Njoya **23.00**  ·  Samuel Aghehowa **5.50**  ·  Jan Bednarek **9.50**  ·  Wesley Gasolina **201.00**  ·  Liziero **51.00**  ·  Daniel Junior **51.00**  ·  Alberto Costa **17.00**  ·  Leo Santos **29.00**  ·  Tiago Silva **21.00**  ·  Miguel Andre Silva **6.00**  ·  Jakub Kiwior **11.00**  ·  Santiago Gimenez **4.00**  ·  Francisco Goncalves **41.00**  ·  Ivanildo Fernandes **151.00**  ·  William Carvalho **19.00**
+- **Anytime Goal Scorer:** Pablo Ruan **8.00**  ·  Ze Vitor Cardoso **21.00**  ·  Fernando Nava **13.00**  ·  Joao Victor Souza **4.75**  ·  Gabriel Mec **2.20**  ·  Victor Froholdt **3.40**  ·  Seko Fofana **3.60**  ·  Joao Teixeira **3.40**  ·  Pedro Silva **21.00**  ·  Stavros Gavriel **9.00**  ·  Markus Jensen **15.00**  ·  Dominik Prpic **7.50**  ·  Martim Watts **15.00**  ·  Josue Souza **23.00**  ·  Mateus Iseppe **11.00**  ·  Borja Sainz **2.05**  ·  Pablo Rosario **4.33**  ·  Allen Obando **7.50**  ·  Daniel de la Cruz **29.00**  ·  In-Beom Hwang **3.60**  ·  Matchoi Djalo **13.00**  ·  Gabriel Veiga **2.38**  ·  Brito Deivison **13.00**  ·  Chris Smalling **6.50**  ·  Min-Kyu Song **13.00**  ·  Alan Varela **4.33**  ·  Eduardo Pepê **2.38**  ·  Francisco Moura **4.33**  ·  Martim Fernandes **6.50**  ·  Zaidu Sanusi **5.50**  ·  Nehuen Perez **9.00**  ·  Joel Silva **21.00**  ·  Miguel Baeza **13.00**  ·  Jose Gomes **21.00**  ·  Filipe Soares **13.00**  ·  Motez Nourani **9.00**  ·  Oskar Pietuszewski **2.50**  ·  Duarte Cunha **3.10**  ·  Danel Dongmo **15.00**  ·  Domingos Luis Gomes **6.50**  ·  Matheus Dias **21.00**  ·  Chiheb Labidi **15.00**  ·  Abdel Njoya **7.50**  ·  Samuel Aghehowa **1.57**  ·  Jan Bednarek **6.50**  ·  Wesley Gasolina **21.00**  ·  Liziero **21.00**  ·  Daniel Junior **11.00**  ·  Alberto Costa **5.50**  ·  Leo Santos **23.00**  ·  Tiago Silva **4.33**  ·  Miguel Andre Silva **1.67**  ·  Jakub Kiwior **7.50**  ·  Santiago Gimenez **1.73**  ·  Francisco Goncalves **29.00**  ·  Williams Kokolo **29.00**  ·  Ivanildo Fernandes **41.00**  ·  William Carvalho **2.05**
+- **Player to Score or Assist:** Pablo Ruan **6.00**  ·  Ze Vitor Cardoso **15.00**  ·  Fernando Nava **7.00**  ·  Joao Victor Souza **2.20**  ·  Gabriel Mec **1.57**  ·  Victor Froholdt **2.00**  ·  Seko Fofana **2.25**  ·  Joao Teixeira **1.95**  ·  Pedro Silva **15.00**  ·  Stavros Gavriel **6.50**  ·  Markus Jensen **7.00**  ·  Dominik Prpic **4.33**  ·  Martim Watts **8.50**  ·  Josue Souza **13.00**  ·  Mateus Iseppe **6.00**  ·  Borja Sainz **1.53**  ·  Pablo Rosario **2.75**  ·  Allen Obando **5.00**  ·  Daniel de la Cruz **19.00**  ·  In-Beom Hwang **1.83**  ·  Matchoi Djalo **8.00**  ·  Gabriel Veiga **1.50**  ·  Brito Deivison **7.00**  ·  Chris Smalling **4.00**  ·  Min-Kyu Song **7.50**  ·  Alan Varela **2.40**  ·  Eduardo Pepê **1.50**  ·  Francisco Moura **1.95**  ·  Martim Fernandes **2.10**  ·  Zaidu Sanusi **2.62**  ·  Nehuen Perez **6.00**  ·  Joel Silva **15.00**  ·  Miguel Baeza **8.00**  ·  Jose Gomes **9.00**  ·  Filipe Soares **8.00**  ·  Motez Nourani **6.50**  ·  Oskar Pietuszewski **1.67**  ·  Duarte Cunha **1.67**  ·  Danel Dongmo **11.00**  ·  Domingos Luis Gomes **4.33**  ·  Matheus Dias **11.00**  ·  Chiheb Labidi **8.50**  ·  Abdel Njoya **4.75**  ·  Samuel Aghehowa **1.33**  ·  Jan Bednarek **4.33**  ·  Wesley Gasolina **13.00**  ·  Liziero **9.50**  ·  Daniel Junior **6.00**  ·  Alberto Costa **2.30**  ·  Leo Santos **19.00**  ·  Tiago Silva **2.30**  ·  Miguel Andre Silva **1.36**  ·  Jakub Kiwior **3.50**  ·  Santiago Gimenez **1.40**  ·  Francisco Goncalves **21.00**  ·  Williams Kokolo **11.00**  ·  Ivanildo Fernandes **26.00**  ·  William Carvalho **1.50**
 
 ## Estadísticas de equipo
 | | FC Porto (total) | FC Porto en casa | Nacional (total) | Nacional fuera |

@@ -1,10 +1,10 @@
 # União de Leiria – Felgueiras 1932
 **Segunda Liga** · Regular Season - 15 · 22/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 13:07_
+_Actualizadas: 21/12 22:29_
 
 - **1X2:** 1 **2.00**  ·  X **3.20**  ·  2 **3.30**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.33**  ·  X2 **1.67**

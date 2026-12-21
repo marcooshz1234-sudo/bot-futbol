@@ -1,20 +1,20 @@
 # Tondela – Benfica B
 **Segunda Liga** · Regular Season - 15 · 23/12/2026 21:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 13:07_
+_Actualizadas: 21/12 22:29_
 
 - **1X2:** 1 **1.85**  ·  X **3.30**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.30**  ·  X2 **1.80**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.85** · menos **1.95**
+    - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **6.00** · menos **1.12**
+    - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
@@ -50,7 +50,7 @@ _Actualizadas: 21/12 13:07_
     - 4,5: más **1.62** · menos **2.20**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 
 ## Estadísticas de equipo
 | | Tondela (total) | Tondela en casa | Benfica B (total) | Benfica B fuera |

@@ -1410,14 +1410,14 @@
    "datos": [
     "El Universitatea Craiova ha marcado 2 o más en 6 de sus últimos 10.",
     "El Oţelul ha encajado 2 o más en 4 de sus últimos 10.",
-    "Los partidos del Universitatea Craiova llevan 3,1 goles de media (últimos 8)."
+    "Los partidos del Universitatea Craiova llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1565341|Total - Home|Over 1.5",
      "texto": "Universitatea Craiova marca 2 o más",
      "cuota": 1.44,
-     "prob": 0.52
+     "prob": 0.53
     }
    ]
   },
@@ -1428,21 +1428,15 @@
    "visitante": "Benfica",
    "liga": "Primeira Liga",
    "datos": [
-    "Los partidos del Rio Ave llevan 2,1 goles de media (últimos 8).",
-    "Los partidos del Benfica llevan 4,6 goles de media (últimos 8)."
+    "Los partidos del Rio Ave llevan 2,9 goles de media (últimos 8).",
+    "Los partidos del Benfica llevan 4,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1575578|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Rio Ave–Benfica",
      "cuota": 1.44,
-     "prob": 0.52
-    },
-    {
-     "sel": "1575578|Both Teams Cards|Yes",
-     "texto": "Ambos ven tarjeta en Rio Ave–Benfica",
-     "cuota": 1.37,
-     "prob": 0.46
+     "prob": 0.54
     }
    ]
   },
@@ -1453,24 +1447,26 @@
    "visitante": "Eldense",
    "liga": "Segunda",
    "datos": [
-    "El árbitro (Gorka Etayo Herrera) saca 5,0 tarjetas por partido",
-    "El Celta de Vigo II no ha perdido en 6 de sus últimos 10.",
-    "El Eldense solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Celta de Vigo II llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Eldense llevan 2,6 goles de media (últimos 8)."
+    "El Celta de Vigo II no ha perdido en 5 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1570074|Home Team Total Cards|Over 2.5",
-     "texto": "Celta de Vigo II ve más de 2,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.58
+     "sel": "1570074|Away Player Shots|Roberto Lopez - 3",
+     "texto": "Roberto Lopez: 3+ tiros",
+     "cuota": 1.44,
+     "prob": 0.59
     },
     {
      "sel": "1570074|Double Chance|Home/Draw",
      "texto": "Celta de Vigo II o empate",
      "cuota": 1.44,
-     "prob": 0.58
+     "prob": 0.57
+    },
+    {
+     "sel": "1570074|Home Team Total Cards|Over 2.5",
+     "texto": "Celta de Vigo II ve más de 2,5 tarjetas",
+     "cuota": 1.62,
+     "prob": 0.57
     },
     {
      "sel": "1570074|Shots. Home Total|Over 7.5",
@@ -1608,6 +1604,46 @@
  ],
  "2026-12-22": [
   {
+   "partido_id": 1576569,
+   "fecha": "2026-12-22T19:00",
+   "local": "União de Leiria",
+   "visitante": "Felgueiras 1932",
+   "liga": "Segunda Liga",
+   "datos": [
+    "El Felgueiras 1932 solo ha ganado 1 de sus últimos 5.",
+    "El Felgueiras 1932 ha marcado en 8 de sus últimos 10.",
+    "El União de Leiria ha encajado en 9 de sus últimos 10.",
+    "Los partidos del União de Leiria llevan 2,9 goles de media (últimos 8).",
+    "Los partidos del Felgueiras 1932 llevan 3,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1576569|Corners 1x2|Home",
+     "texto": "União de Leiria hace más córners",
+     "cuota": 1.62,
+     "prob": 0.61
+    },
+    {
+     "sel": "1576569|Total - Away|Over 0.5",
+     "texto": "Felgueiras 1932 marca",
+     "cuota": 1.4,
+     "prob": 0.51
+    },
+    {
+     "sel": "1576569|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en União de Leiria–Felgueiras 1932",
+     "cuota": 1.8,
+     "prob": 0.47
+    },
+    {
+     "sel": "1576569|Both Teams Score|Yes",
+     "texto": "Ambos marcan en União de Leiria–Felgueiras 1932",
+     "cuota": 1.73,
+     "prob": 0.43
+    }
+   ]
+  },
+  {
    "partido_id": 1576568,
    "fecha": "2026-12-22T19:00",
    "local": "FC Porto B",
@@ -1650,46 +1686,6 @@
      "texto": "Sporting CP B marca 2 o más",
      "cuota": 1.8,
      "prob": 0.37
-    }
-   ]
-  },
-  {
-   "partido_id": 1576569,
-   "fecha": "2026-12-22T19:00",
-   "local": "União de Leiria",
-   "visitante": "Felgueiras 1932",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Felgueiras 1932 solo ha ganado 1 de sus últimos 5.",
-    "El Felgueiras 1932 ha marcado en 8 de sus últimos 10.",
-    "El União de Leiria ha encajado en 9 de sus últimos 10.",
-    "Los partidos del União de Leiria llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Felgueiras 1932 llevan 3,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576569|Corners 1x2|Home",
-     "texto": "União de Leiria hace más córners",
-     "cuota": 1.62,
-     "prob": 0.61
-    },
-    {
-     "sel": "1576569|Total - Away|Over 0.5",
-     "texto": "Felgueiras 1932 marca",
-     "cuota": 1.4,
-     "prob": 0.51
-    },
-    {
-     "sel": "1576569|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en União de Leiria–Felgueiras 1932",
-     "cuota": 1.8,
-     "prob": 0.47
-    },
-    {
-     "sel": "1576569|Both Teams Score|Yes",
-     "texto": "Ambos marcan en União de Leiria–Felgueiras 1932",
-     "cuota": 1.73,
-     "prob": 0.43
     }
    ]
   },
@@ -1756,7 +1752,7 @@
      "sel": "1575580|Total - Away|Over 0.5",
      "texto": "Estoril marca",
      "cuota": 1.8,
-     "prob": 0.44
+     "prob": 0.43
     }
    ]
   }
@@ -2003,7 +1999,7 @@
      "sel": "1576572|Both Teams Score|Yes",
      "texto": "Ambos marcan en Tondela–Benfica B",
      "cuota": 1.73,
-     "prob": 0.44
+     "prob": 0.45
     }
    ]
   }
@@ -2113,6 +2109,147 @@
      "texto": "Arsenal marca 2 o más",
      "cuota": 1.5,
      "prob": 0.38
+    }
+   ]
+  }
+ ],
+ "2026-12-29": [
+  {
+   "partido_id": 1575582,
+   "fecha": "2026-12-29T19:45",
+   "local": "Casa Pia",
+   "visitante": "Famalicao",
+   "liga": "Primeira Liga",
+   "datos": [
+    "El Casa Pia ha marcado en 6 de sus últimos 10.",
+    "El Famalicao ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Casa Pia llevan 2,0 goles de media (últimos 8).",
+    "El Casa Pia no ha ganado en casa en sus últimos 6 partidos.",
+    "El Casa Pia no ha ganado ninguno de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1575582|Total - Home|Over 0.5",
+     "texto": "Casa Pia marca",
+     "cuota": 1.44,
+     "prob": 0.61
+    },
+    {
+     "sel": "1575582|Corners 1x2|Away",
+     "texto": "Famalicao hace más córners",
+     "cuota": 1.5,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1557546,
+   "fecha": "2026-12-29T20:30",
+   "local": "Tottenham",
+   "visitante": "Brighton",
+   "liga": "Premier",
+   "datos": [
+    "El Tottenham no ha perdido en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1557546|Double Chance|Home/Draw",
+     "texto": "Tottenham o empate",
+     "cuota": 1.44,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1557542,
+   "fecha": "2026-12-29T20:30",
+   "local": "Hull City",
+   "visitante": "Leeds",
+   "liga": "Premier",
+   "datos": [
+    "El Hull City ha marcado en 8 de sus últimos 10.",
+    "El Leeds ha encajado en 5 de sus últimos 10.",
+    "Los partidos del Hull City llevan 2,6 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1557542|Total - Home|Over 0.5",
+     "texto": "Hull City marca",
+     "cuota": 1.62,
+     "prob": 0.59
+    }
+   ]
+  },
+  {
+   "partido_id": 1557540,
+   "fecha": "2026-12-29T21:15",
+   "local": "Everton",
+   "visitante": "Manchester City",
+   "liga": "Premier",
+   "datos": [
+    "El Everton ha marcado en 9 de sus últimos 10.",
+    "El Manchester City ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Everton llevan 3,4 goles de media (últimos 8).",
+    "Los partidos del Manchester City llevan 3,6 goles de media (últimos 8).",
+    "El Everton solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1557540|Total - Home|Over 0.5",
+     "texto": "Everton marca",
+     "cuota": 1.4,
+     "prob": 0.64
+    },
+    {
+     "sel": "1557540|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Everton–Manchester City",
+     "cuota": 1.8,
+     "prob": 0.53
+    },
+    {
+     "sel": "1557540|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Everton–Manchester City",
+     "cuota": 1.62,
+     "prob": 0.47
+    },
+    {
+     "sel": "1557540|To Win Either Half|Away",
+     "texto": "Manchester City gana alguna de las dos partes",
+     "cuota": 1.36,
+     "prob": 0.43
+    },
+    {
+     "sel": "1557540|Total - Away|Over 1.5",
+     "texto": "Manchester City marca 2 o más",
+     "cuota": 1.57,
+     "prob": 0.37
+    }
+   ]
+  },
+  {
+   "partido_id": 1575581,
+   "fecha": "2026-12-29T21:45",
+   "local": "Benfica",
+   "visitante": "Sporting CP",
+   "liga": "Primeira Liga",
+   "datos": [
+    "Los partidos del Benfica llevan 4,9 goles de media (últimos 8).",
+    "Los partidos del Sporting CP llevan 3,5 goles de media (últimos 8).",
+    "El Sporting CP ha marcado en 8 de sus últimos 10.",
+    "El Benfica ha encajado en 8 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1575581|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Benfica–Sporting CP",
+     "cuota": 1.8,
+     "prob": 0.52
+    },
+    {
+     "sel": "1575581|Total - Away|Over 0.5",
+     "texto": "Sporting CP marca",
+     "cuota": 1.44,
+     "prob": 0.52
     }
    ]
   }

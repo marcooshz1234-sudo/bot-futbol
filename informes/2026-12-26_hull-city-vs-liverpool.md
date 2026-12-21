@@ -1,7 +1,7 @@
 # Hull City – Liverpool
 **Premier League** · Regular Season - 17 · 26/12/2026 18:30 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
 
 ## Cuotas Bet365
 _Actualizadas: 20/12 22:32_

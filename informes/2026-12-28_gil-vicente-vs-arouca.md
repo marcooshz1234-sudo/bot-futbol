@@ -1,10 +1,58 @@
 # GIL Vicente – Arouca
 **Primeira Liga** · Regular Season - 16 · 28/12/2026 19:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 16:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 21/12 22:29_
+
+- **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.40**
+- **Doble oportunidad:** 1X **1.30**  ·  12 **1.33**  ·  X2 **1.70**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **9.50**
+    - 1,5: más **1.30** · menos **3.40**
+    - 2,5: más **2.05** · menos **1.75**
+    - 3,5: más **3.50** · menos **1.28**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.53**  ·  X **8.00**  ·  2 **3.00**
+- **1X2 descanso:** 1 **2.75**  ·  X **2.10**  ·  2 **4.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.62**  ·  2 **2.20**
+- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **5.00**
+- **Win Both Halves:** 1 **7.00**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **9.50**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.62** · menos **2.20**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.88**  ·  Menos de 4 **1.92**
+- **Away Player Shots On Target Total:** Weverson Costa **51.00**  ·  Leo Shahar **41.00**  ·  Sergio Bermejo **34.00**  ·  Ivan MartInez Gonzalvez **11.00**  ·  David Moreira **29.00**  ·  Andreas Lausen **15.00**  ·  Nais Djouahra **41.00**  ·  Agustin Moreira **51.00**  ·  Gabrijel Rukavina **29.00**  ·  Diogo Monteiro **26.00**  ·  Goncalo Maia **23.00**  ·  Costa Murilo Souza **17.00**  ·  Arthur Tchaptchet **12.00**  ·  Fally Mayulu **34.00**  ·  Martin Fernandez **29.00**  ·  Espen van Ee **67.00**  ·  Joelson Fernandes **26.00**  ·  Walace Franca **17.00**  ·  Gil Martins **23.00**  ·  Alfonso Trezza **51.00**  ·  Pablo Gozalbez **51.00**  ·  Carvalho Pedro Santos **41.00**  ·  Miguel Puche **41.00**  ·  Taichi Fukui **34.00**  ·  Jose Fontan **21.00**  ·  Boris Popovic **26.00**  ·  Alexandre Tiago Esgaio **19.00**  ·  Tidjany Toure **51.00**  ·  Santiago Garcia **41.00**  ·  Jonathan Buatu-Mananga **17.00**  ·  Ricardo Esgaio **81.00**  ·  Diogo Prioste **34.00**  ·  Si-hoo Park **51.00**  ·  Manu Teixeira **23.00**  ·  Mohamed Bamba **29.00**  ·  Hyun-ju Lee **23.00**  ·  Mateo Flores **23.00**  ·  Antonio Espigares **17.00**  ·  Javier Sanchez **19.00**  ·  Guilherme Gomes **17.00**  ·  Hector Hernandez **9.00**  ·  Dylan Nandin **17.00**  ·  Mario Climent **126.00**  ·  Brian Mansilla **41.00**  ·  Borges Parente Carlos Eduardo **13.00**  ·  Jose Silva **101.00**
+- **Anytime Goal Scorer:** Weverson Costa **11.00**  ·  Leo Shahar **13.00**  ·  Sergio Bermejo **4.33**  ·  Ivan MartInez Gonzalvez **3.40**  ·  Orest Lebedenko **10.00**  ·  David Moreira **11.00**  ·  Andreas Lausen **3.25**  ·  Nais Djouahra **5.00**  ·  Agustin Moreira **5.50**  ·  Gabrijel Rukavina **6.00**  ·  Figueiredo Gui Beleza **7.50**  ·  Jose Natario Ze Carlos **7.50**  ·  Diogo Monteiro **13.00**  ·  Goncalo Maia **5.00**  ·  Costa Murilo Souza **3.40**  ·  Arthur Tchaptchet **8.50**  ·  Fally Mayulu **3.60**  ·  Martin Fernandez **7.00**  ·  Espen van Ee **7.50**  ·  Joelson Fernandes **2.88**  ·  Walace Franca **3.40**  ·  Gil Martins **5.00**  ·  Alfonso Trezza **5.00**  ·  Pablo Gozalbez **5.00**  ·  Carvalho Pedro Santos **7.50**  ·  Miguel Puche **7.50**  ·  Taichi Fukui **7.50**  ·  Jose Fontan **11.00**  ·  Boris Popovic **13.00**  ·  Alexandre Tiago Esgaio **11.00**  ·  Tidjany Toure **3.25**  ·  Santiago Garcia **5.00**  ·  Jonathan Buatu-Mananga **11.00**  ·  Ricardo Esgaio **9.00**  ·  Diogo Prioste **5.50**  ·  Si-hoo Park **6.00**  ·  da Costa Francisco Pereira **3.40**  ·  Mamadu Balde **3.25**  ·  Manu Teixeira **10.00**  ·  Marvin Elimbi Gilbert **10.00**  ·  Malick Gning **9.00**  ·  Mohamed Bamba **6.00**  ·  Hyun-ju Lee **5.50**  ·  Mateo Flores **5.00**  ·  Antonio Espigares **10.00**  ·  Javier Sanchez **11.00**  ·  Guilherme Gomes **4.33**  ·  Mohamed Kaba **3.00**  ·  Hector Hernandez **2.88**  ·  Dylan Nandin **3.60**  ·  Mario Climent **13.00**  ·  Brian Mansilla **5.00**  ·  Borges Parente Carlos Eduardo **2.88**  ·  Jose Silva **11.00**
+- **Player to Score or Assist:** Weverson Costa **4.75**  ·  Leo Shahar **8.00**  ·  Sergio Bermejo **2.75**  ·  Ivan MartInez Gonzalvez **2.50**  ·  Orest Lebedenko **6.50**  ·  David Moreira **5.50**  ·  Andreas Lausen **2.50**  ·  Nais Djouahra **2.75**  ·  Agustin Moreira **3.25**  ·  Gabrijel Rukavina **3.10**  ·  Figueiredo Gui Beleza **4.00**  ·  Jose Natario Ze Carlos **4.00**  ·  Diogo Monteiro **8.50**  ·  Goncalo Maia **2.88**  ·  Costa Murilo Souza **2.20**  ·  Arthur Tchaptchet **5.00**  ·  Fally Mayulu **2.88**  ·  Martin Fernandez **5.00**  ·  Espen van Ee **4.33**  ·  Joelson Fernandes **2.05**  ·  Walace Franca **2.40**  ·  Gil Martins **2.60**  ·  Alfonso Trezza **3.25**  ·  Pablo Gozalbez **3.25**  ·  Carvalho Pedro Santos **5.50**  ·  Miguel Puche **3.75**  ·  Taichi Fukui **4.75**  ·  Jose Fontan **9.00**  ·  Boris Popovic **8.50**  ·  Alexandre Tiago Esgaio **5.50**  ·  Tidjany Toure **2.50**  ·  Santiago Garcia **2.75**  ·  Jonathan Buatu-Mananga **8.00**  ·  Ricardo Esgaio **4.50**  ·  Diogo Prioste **3.25**  ·  Si-hoo Park **4.00**  ·  da Costa Francisco Pereira **2.40**  ·  Mamadu Balde **2.40**  ·  Manu Teixeira **4.00**  ·  Marvin Elimbi Gilbert **6.00**  ·  Malick Gning **3.75**  ·  Mohamed Bamba **3.75**  ·  Hyun-ju Lee **3.25**  ·  Mateo Flores **3.50**  ·  Antonio Espigares **6.00**  ·  Javier Sanchez **7.00**  ·  Guilherme Gomes **2.50**  ·  Mohamed Kaba **2.20**  ·  Hector Hernandez **2.38**  ·  Dylan Nandin **2.75**  ·  Mario Climent **3.25**  ·  Brian Mansilla **3.10**  ·  Borges Parente Carlos Eduardo **2.30**  ·  Jose Silva **6.50**
 
 ## Estadísticas de equipo
 | | GIL Vicente (total) | GIL Vicente en casa | Arouca (total) | Arouca fuera |

@@ -1,0 +1,184 @@
+# Casa Pia – Famalicao
+**Primeira Liga** · Regular Season - 16 · 29/12/2026 19:45 (hora España)
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
+
+## Cuotas Bet365
+_Actualizadas: 21/12 22:29_
+
+- **1X2:** 1 **3.40**  ·  X **3.30**  ·  2 **2.10**
+- **Doble oportunidad:** 1X **1.70**  ·  12 **1.33**  ·  X2 **1.30**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.10** · menos **1.70**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+- **Córners más/menos:**
+    - 9,5: más **1.83** · menos **1.83**
+- **Córners 1X2:** 1 **3.10**  ·  X **8.50**  ·  2 **1.50**
+- **1X2 descanso:** 1 **4.00**  ·  X **2.10**  ·  2 **2.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **2.20**  ·  2 **1.62**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **3.50**
+- **Win Both Halves:** 1 **15.00**  ·  2 **7.00**
+- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.75**  ·  Home/No **5.50**  ·  Draw/No **9.00**  ·  Away/No **3.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 5,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
+- **Away Player Shots On Target Total:** Domingos Kaly **19.00**  ·  Sorriso **41.00**  ·  Marcos Pena **29.00**  ·  Alassana Jatta **9.00**  ·  Claudio Mendes **19.00**  ·  Romeo Beney **41.00**  ·  Umar Abubakar **15.00**  ·  Pedro Bondo **81.00**  ·  Finn van Breemen **21.00**  ·  Lima Kaique Rocha **19.00**  ·  Albino Sousa **17.00**  ·  Matheus Mattara **15.00**  ·  Mathis Jangeal **23.00**  ·  Georgios Koutsias **15.00**  ·  Tamas Szucs **21.00**  ·  Abdu Conte **101.00**  ·  Pedro Rosas **101.00**  ·  Rudi Almeida **15.00**  ·  Vojin Serafimovic **15.00**  ·  Henrique Araujo **17.00**  ·  Pedro Santos **21.00**  ·  Lawrence Ofori **81.00**  ·  Sebastian Perez **51.00**  ·  Diogo Rochinha **41.00**  ·  Oscar Aranda **19.00**  ·  Gil Dias **21.00**  ·  Mathias De Amorim **34.00**  ·  Tommie Van de Looi **51.00**  ·  Rodrigo Pinheiro **51.00**  ·  Paulo Moreira **41.00**  ·  Jeremy Livolant **34.00**  ·  Gustavo Garcia **81.00**  ·  Barros Andre Geraldes **81.00**  ·  Joao Goulart **21.00**  ·  Felipe Silva **21.00**  ·  Leny Meyer **101.00**  ·  Augusto Junvenal Correia **29.00**  ·  Leonardo Realpe **67.00**  ·  Gonzalo Pastor **23.00**  ·  Selvi Clua **51.00**  ·  Kevin Prieto **51.00**  ·  Korede Osundina **51.00**  ·  Cassiano Dias **29.00**
+- **Anytime Goal Scorer:** Domingos Kaly **13.00**  ·  Sorriso **4.33**  ·  Marcos Pena **6.00**  ·  Alassana Jatta **3.25**  ·  Claudio Mendes **4.00**  ·  Romeo Beney **4.33**  ·  Umar Abubakar **2.88**  ·  Pedro Bondo **9.50**  ·  Evans Maurin **4.00**  ·  Benjamin Pauwels **4.33**  ·  Finn van Breemen **12.00**  ·  Lima Kaique Rocha **12.00**  ·  Albino Sousa **12.00**  ·  Matheus Mattara **9.50**  ·  Mathis Jangeal **4.00**  ·  Victor Rofino **8.00**  ·  Patricio Salas **2.75**  ·  Georgios Koutsias **2.88**  ·  Tamas Szucs **3.50**  ·  Joao Rego **5.50**  ·  Abdu Conte **12.00**  ·  Pedro Rosas **12.00**  ·  Rudi Almeida **2.88**  ·  Vojin Serafimovic **9.50**  ·  Abdu Dafe **6.00**  ·  Henrique Araujo **3.75**  ·  Pedro Santos **3.50**  ·  Lawrence Ofori **9.50**  ·  Sebastian Perez **12.00**  ·  Diogo Rochinha **5.00**  ·  Oscar Aranda **3.50**  ·  Gil Dias **3.25**  ·  Mathias De Amorim **6.00**  ·  Tommie Van de Looi **8.50**  ·  Rodrigo Pinheiro **9.50**  ·  Paulo Moreira **8.00**  ·  Jeremy Livolant **5.50**  ·  Gustavo Garcia **9.50**  ·  Barros Andre Geraldes **13.00**  ·  Joao Goulart **13.00**  ·  Felipe Silva **13.00**  ·  Leny Meyer **12.00**  ·  Salah El Boukammiri **4.33**  ·  Aymen Zouin **4.33**  ·  Augusto Junvenal Correia **9.50**  ·  Leonardo Realpe **12.00**  ·  Gonzalo Pastor **5.00**  ·  Selvi Clua **11.00**  ·  Kevin Prieto **5.50**  ·  Korede Osundina **5.50**  ·  Cassiano Dias **3.25**  ·  JP Morais **9.50**
+- **Player to Score or Assist:** Domingos Kaly **9.50**  ·  Sorriso **2.40**  ·  Marcos Pena **4.00**  ·  Alassana Jatta **2.50**  ·  Claudio Mendes **3.00**  ·  Romeo Beney **2.88**  ·  Umar Abubakar **2.10**  ·  Pedro Bondo **4.50**  ·  Evans Maurin **3.25**  ·  Benjamin Pauwels **2.75**  ·  Finn van Breemen **6.50**  ·  Lima Kaique Rocha **7.50**  ·  Albino Sousa **8.50**  ·  Matheus Mattara **6.00**  ·  Mathis Jangeal **2.40**  ·  Victor Rofino **4.50**  ·  Patricio Salas **2.00**  ·  Georgios Koutsias **2.10**  ·  Tamas Szucs **2.62**  ·  Joao Rego **3.20**  ·  Abdu Conte **5.00**  ·  Pedro Rosas **5.50**  ·  Rudi Almeida **2.10**  ·  Vojin Serafimovic **6.00**  ·  Abdu Dafe **3.40**  ·  Henrique Araujo **2.75**  ·  Pedro Santos **2.38**  ·  Lawrence Ofori **5.00**  ·  Sebastian Perez **8.50**  ·  Diogo Rochinha **3.00**  ·  Oscar Aranda **2.62**  ·  Gil Dias **2.25**  ·  Mathias De Amorim **3.40**  ·  Tommie Van de Looi **4.75**  ·  Rodrigo Pinheiro **5.00**  ·  Paulo Moreira **4.50**  ·  Jeremy Livolant **2.88**  ·  Gustavo Garcia **3.40**  ·  Barros Andre Geraldes **6.50**  ·  Joao Goulart **8.00**  ·  Felipe Silva **8.00**  ·  Leny Meyer **5.00**  ·  Salah El Boukammiri **2.75**  ·  Gabi Pereira **3.75**  ·  Aymen Zouin **2.75**  ·  Augusto Junvenal Correia **4.00**  ·  Leonardo Realpe **7.50**  ·  Gonzalo Pastor **2.88**  ·  Selvi Clua **7.00**  ·  Kevin Prieto **3.00**  ·  Korede Osundina **3.10**  ·  Cassiano Dias **2.62**  ·  JP Morais **4.00**
+
+## Estadísticas de equipo
+| | Casa Pia (total) | Casa Pia en casa | Famalicao (total) | Famalicao fuera |
+|---|---|---|---|---|
+| Partidos analizados | 17 | 7 | 15 | 9 |
+| Forma (últimos 5) | EDEED | DEDDD | EVDVD | EDDVD |
+| Balance | 3V 5E 9D | 0V 1E 6D | 4V 5E 6D | 2V 3E 4D |
+| Goles a favor / partido | 0,65 | 0,29 | 1,33 | 1,44 |
+| Goles en contra / partido | 1,53 | 2,43 | 1,47 | 1,56 |
+| Goles a favor 1ª parte | 0,35 | 0,29 | 0,60 | 0,67 |
+| Goles a favor 2ª parte | 0,29 | 0,00 | 0,73 | 0,78 |
+| Goles en contra 1ª parte | 0,71 | 0,86 | 0,47 | 0,56 |
+| Goles en contra 2ª parte | 0,82 | 1,57 | 1,00 | 1,00 |
+| Más de 1,5 goles | 59% | 57% | 73% | 78% |
+| Más de 2,5 goles | 24% | 29% | 60% | 67% |
+| Más de 3,5 goles | 18% | 29% | 47% | 56% |
+| Ambos marcan | 35% | 29% | 47% | 33% |
+| Portería a cero | 18% | 0% | 27% | 22% |
+| Se queda sin marcar | 53% | 71% | 33% | 44% |
+| xG a favor | 1,01 | 0,80 | 1,07 | 1,24 |
+| xG en contra | 1,58 | 1,70 | 1,44 | 1,42 |
+| Tiros / partido | 10,5 | 10,0 | 9,9 | 9,0 |
+| Tiros a puerta / partido | 3,1 | 2,4 | 3,4 | 3,4 |
+| Tiros recibidos | 16,0 | 15,4 | 12,1 | 13,0 |
+| Tiros a puerta recibidos | 5,2 | 5,1 | 3,5 | 3,5 |
+| Posesión media % | 43 | 45 | 51 | 48 |
+| Córners a favor | 3,8 | 3,6 | 5,1 | 4,4 |
+| Córners en contra | 6,4 | 6,0 | 4,3 | 5,6 |
+| Córners a favor 1ª parte | 1,3 | 1,1 | 2,6 | 1,9 |
+| Córners a favor 2ª parte | 2,5 | 2,4 | 2,5 | 2,5 |
+| Córners totales del partido | 10,2 | 9,6 | 9,4 | 10,0 |
+| Córners totales 1ª parte | 4,5 | 3,9 | 4,9 | 5,1 |
+| Córners totales 2ª parte | 5,7 | 5,7 | 4,5 | 4,9 |
+| Más de 8,5 córners | 60% | 57% | 64% | 75% |
+| Más de 9,5 córners | 60% | 57% | 57% | 75% |
+| Más de 10,5 córners | 53% | 43% | 36% | 38% |
+| Faltas cometidas | 12,3 | 12,6 | 11,5 | 11,9 |
+| Faltas recibidas | 14,8 | 14,9 | 15,8 | 14,9 |
+| Amarillas propias | 2,1 | 2,3 | 2,0 | 2,1 |
+| Amarillas del rival | 1,9 | 2,1 | 2,8 | 2,6 |
+| Rojas / partido | 0,20 | 0,43 | 0,14 | 0,12 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Casa Pia | Recibe Casa Pia | Tarjetas Casa Pia | Goles Famalicao | Recibe Famalicao | Tarjetas Famalicao |
+|---|---|---|---|---|---|---|
+| 1-15' | 2 | 4 | 2 | 5 | 3 | 2 |
+| 16-30' | 0 | 4 | 4 | 0 | 2 | 2 |
+| 31-45' | 4 | 4 | 5 | 4 | 2 | 4 |
+| 46-60' | 0 | 5 | 4 | 2 | 3 | 6 |
+| 61-75' | 2 | 5 | 9 | 2 | 5 | 8 |
+| 76-90' | 3 | 4 | 13 | 7 | 7 | 13 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-02-23 · Primeira Liga: Famalicao 2-0 Casa Pia
+- 2025-09-21 · Primeira Liga: Casa Pia 1-1 Famalicao
+- 2025-05-16 · Primeira Liga: Famalicao 2-1 Casa Pia
+- 2025-01-05 · Primeira Liga: Casa Pia 1-1 Famalicao
+- 2024-07-27 · Friendlies Clubs: Famalicao 2-0 Casa Pia
+- 2024-05-17 · Primeira Liga: Famalicao 1-2 Casa Pia
+
+## Últimos partidos de Casa Pia
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-19 | Primeira Liga | Arouca 1-1 Casa Pia | fuera | 3-9 | 13 (5) - 23 (4) | 3-0 |
+| 2026-12-13 | Primeira Liga | Casa Pia 0-1 Nacional | casa | 6-5 | 11 (2) - 6 (2) | 2-4 |
+| 2026-12-06 | Primeira Liga | Rio Ave 2-2 Casa Pia | fuera | 4-0 | 14 (4) - 9 (5) | 2-2 |
+| 2026-11-30 | Primeira Liga | Casa Pia 1-1 SC Braga | casa | 2-12 | 10 (4) - 22 (4) | 1-0 |
+| 2026-11-21 | Taça de Portugal | Atlético CP 1-0 Casa Pia | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-07 | Primeira Liga | Alverca 1-1 Casa Pia | fuera | 2-9 | 11 (4) - 15 (5) | 1-3 |
+
+## Jugadores de Casa Pia
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Geraldes | D | 15 | 1341 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 7 | 0,5 | 4 | 0 |
+| David Sousa | D | 14 | 1217 | 1 | 0 | 11 | 0,8 | 4 | 0,3 | 23 | 7 | 0,5 | 6 | 1 |
+| Pedro Rosas | D | 15 | 1076 | 0 | 0 | 8 | 0,5 | 2 | 0,1 | 23 | 4 | 0,3 | 4 | 0 |
+| João Pedro Seno Luís Rêgo | M | 12 | 1051 | 1 | 0 | 20 | 1,7 | 5 | 0,4 | 18 | 55 | 4,6 | 1 | 0 |
+| Silvi | M | 14 | 986 | 2 | 0 | 13 | 0,9 | 5 | 0,4 | 17 | 12 | 0,9 | 1 | 0 |
+| L. Ofori | M | 14 | 971 | 1 | 1 | 6 | 0,4 | 2 | 0,1 | 7 | 13 | 0,9 | 0 | 0 |
+| Henrique Araújo | F | 15 | 878 | 1 | 2 | 21 | 1,4 | 4 | 0,3 | 6 | 19 | 1,3 | 1 | 0 |
+| Kaly | D | 12 | 871 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 13 | 13 | 1,1 | 4 | 2 |
+| S. Pérez | M | 11 | 756 | 1 | 1 | 7 | 0,6 | 2 | 0,2 | 11 | 14 | 1,3 | 1 | 0 |
+| M. El Boukammiri | M | 11 | 669 | 1 | 1 | 13 | 1,2 | 4 | 0,4 | 7 | 5 | 0,5 | 0 | 0 |
+| P. Sequeira | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,7 | 1 | 0 |
+| João Goulart | D | 10 | 599 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 3 | 0,3 | 0 | 0 |
+| B. Pauwels | F | 11 | 541 | 1 | 0 | 6 | 0,5 | 4 | 0,4 | 3 | 8 | 0,7 | 0 | 0 |
+| J. Livolant | M | 7 | 457 | 1 | 2 | 6 | 0,9 | 4 | 0,6 | 4 | 6 | 0,9 | 0 | 0 |
+| André Gomes | G | 5 | 389 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Rochinha | F | 7 | 345 | 0 | 0 | 8 | 1,1 | 2 | 0,3 | 7 | 13 | 1,9 | 0 | 0 |
+| Ivan Mandić | G | 4 | 331 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,5 | 2 | 0 |
+| A. Jatta | F | 7 | 297 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 0 | 0,0 | 2 | 0 |
+| Cassiano | F | 9 | 254 | 0 | 0 | 5 | 0,6 | 4 | 0,4 | 2 | 3 | 0,3 | 0 | 0 |
+| Abdu Conté | D | 3 | 233 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 1 | 5 | 1,7 | 0 | 0 |
+
+## Últimos partidos de Famalicao
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-13 | Primeira Liga | Moreirense 2-2 Famalicao | fuera | 6-5 | 9 (3) - 6 (2) | 2-5 |
+| 2026-12-06 | Primeira Liga | Famalicao 3-1 Academico Viseu | casa | 4-2 | 14 (7) - 13 (3) | 1-3 |
+| 2026-11-30 | Primeira Liga | Benfica 4-0 Famalicao | fuera | 3-9 | 6 (1) - 24 (8) | 2-0 |
+| 2026-11-06 | Primeira Liga | Famalicao 1-0 Arouca | casa | 9-2 | 14 (5) - 7 (3) | 2-3 |
+| 2026-11-01 | Primeira Liga | SC Braga 3-0 Famalicao | fuera | 1-7 | 4 (1) - 15 (4) | 3-5 |
+| 2026-10-25 | Primeira Liga | Rio Ave 0-4 Famalicao | fuera | 2-4 | 12 (5) - 7 (2) | 0-3 |
+
+## Jugadores de Famalicao
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| L. Carević | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Rodrigo Pinheiro | D | 13 | 1143 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 18 | 19 | 1,5 | 3 | 1 |
+| G. Koutsias | F | 14 | 1088 | 8 | 0 | 20 | 1,4 | 13 | 0,9 | 8 | 12 | 0,9 | 0 | 0 |
+| Mathias De Amorim | M | 12 | 1063 | 0 | 3 | 6 | 0,5 | 0 | 0,0 | 22 | 35 | 2,9 | 3 | 0 |
+| Pedro Francisco | D | 13 | 988 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 7 | 15 | 1,2 | 2 | 0 |
+| Sorriso | F | 14 | 988 | 2 | 2 | 16 | 1,1 | 9 | 0,6 | 9 | 30 | 2,1 | 2 | 0 |
+| F. van Breemen | D | 11 | 899 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 11 | 10 | 0,9 | 3 | 0 |
+| T. van de Looi | M | 10 | 828 | 0 | 0 | 6 | 0,6 | 1 | 0,1 | 10 | 3 | 0,3 | 0 | 0 |
+| Víctor Rofino | D | 9 | 810 | 2 | 0 | 5 | 0,6 | 2 | 0,2 | 7 | 3 | 0,3 | 3 | 0 |
+| L. Realpe | D | 10 | 782 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 4 | 0,4 | 2 | 0 |
+| Gil Dias | M | 13 | 655 | 0 | 3 | 5 | 0,4 | 1 | 0,1 | 7 | 7 | 0,5 | 1 | 0 |
+| Pedro Santos | M | 12 | 620 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 14 | 18 | 1,5 | 2 | 0 |
+| R. Beney | F | 12 | 528 | 1 | 0 | 8 | 0,7 | 5 | 0,4 | 11 | 13 | 1,1 | 1 | 1 |
+| Paulo Moreira | M | 8 | 431 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 11 | 1,4 | 1 | 0 |
+| Marcos Peña | M | 7 | 416 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 3 | 2 | 0,3 | 1 | 0 |
+| Tamás Szücs | M | 9 | 412 | 1 | 0 | 5 | 0,6 | 1 | 0,1 | 2 | 5 | 0,6 | 0 | 0 |
+| Óscar Aranda | M | 13 | 354 | 2 | 1 | 15 | 1,2 | 7 | 0,5 | 3 | 13 | 1,0 | 2 | 0 |
+| Gustavo Garcia | D | 4 | 252 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 0 |
+| U. Abubakar | F | 9 | 124 | 0 | 1 | 8 | 0,9 | 2 | 0,2 | 5 | 5 | 0,6 | 0 | 0 |
+| P. Salas | F | 5 | 92 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 4 | 3 | 0,6 | 0 | 0 |
