@@ -133,6 +133,12 @@ def plan_b(p, cola):
     return "espera"
 
 
+def ok_de_marcos(p, control):
+    """21/12: «Gana el Porto» (aprobado por Marcos) se tiró por «fuera de las 5 grandes». Si Marcos lo aprobó a mano
+    (ok_marcos o control.aprobados), su OK manda sobre la regla de ligas del día."""
+    return bool(p.get("ok_marcos") or (control.get("aprobados") or {}).get(p.get("id")))
+
+
 def pausa_contenido(p, control):
     """16/12 13:00 (Marcos: «páralo todo y vamos a revisarlo con lo nuevo»). control.json «pausa_telegram»: true para
     el contenido NUEVO de Telegram (picks, escalera, combis, copias, buenos días…) pero no los verdes, rojos, resúmenes
@@ -480,7 +486,7 @@ def main(objetivo=None):
             continue
         try:   # 21/11 (Marcos): los días de las 5 grandes, en Telegram solo picks de ellas (nada de Eredivisie…)
             import grandes_ligas
-            if grandes_ligas.fuera_de_grandes(p, p["fecha"][:10]):
+            if grandes_ligas.fuera_de_grandes(p, p["fecha"][:10]) and not ok_de_marcos(p, control):
                 p["caducada"] = "fuera de las 5 grandes"
                 cambios += 1
                 print(f"{p['id']}: no sale en Telegram (día de las 5 grandes y lleva otra liga)")
