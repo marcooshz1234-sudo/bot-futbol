@@ -5731,8 +5731,8 @@
     "cuentas": {
       "verde": 3,
       "rojo": 32,
-      "pendiente": 9,
-      "sin_datos": 4,
+      "pendiente": 7,
+      "sin_datos": 6,
       "no_jugo": 0,
       "sin_resolver": 13
     },
@@ -6010,13 +6010,13 @@
       {
         "id": "2026-12-21-loca-th-noche-2100-x50",
         "titulo": "💰🚀 LA DE x59,55 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 59.55
       },
       {
         "id": "2026-12-21-loca-th-noche-2130-x500",
         "titulo": "🤑💸 LA LOCURA DE x267 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -6031,7 +6031,7 @@
       "rojo": 54,
       "total": 118
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 35 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆\n❌ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n❌ 🤑 LA DE x51,06 🤑 · 51,06\n❌ 🕘 TODO A LAS 15:00 🕘 · 7,08\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 11,07\n❌ 🧨 LA LOCURA DE x149 🧨\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n✅ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ 💶 RETO: DE 1€ A 261€ 💶\n❔ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · faltan datos\n❌ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12\n⏳ Bologna marca · 1,36 · pendiente\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n❌ 🪜 Reto escalera · Día 2/7\n❔ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · faltan datos\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n❌ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n❔ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · faltan datos\n❔ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n❌ Pick del domingo 🔥 · 1,80\n❌ 🤑 LA DE x26,72 🤑 · 26,72\n❌ Pick de última hora ⚡ · 1,80\n❌ ⚡ COMBI FC SCHALKE 04 – BORUSSIA MÖNCHENGLADBACH ⚡ · 4,83\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 11,70\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🤑💸 COMBI x401 🤑💸\n⏳ Más de 9,5 córners en Deportivo La Coruna–Real Madrid · 1,73 · pendiente\n❌ 🤑💸 LA MILLONARIA x391 🤑💸\n✅ Pick de la Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,57\n❌ Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Pick de córners 🚩 · 1,73\n❌ 🧨 LA CENTENARIA x139 🧨\n❌ 🤑💸 LA DE x46,78 🤑💸 · 46,78\n❌ Combi de 4 picks\n✅ Atalanta o empate · 1,44\n⏳ 🤑💸 LA CENTENARIA x87,67 🤑💸 · 87,67 · pendiente\n❌ 🤑 LA DE x32,26 🤑 · 32,26\n❌ 🤑💸 LA LOCURA DE x180 🤑💸\n⏳ 💰🚀 LA DE x59,55 💰🚀 · 59,55 · pendiente\n⏳ 🤑💸 LA LOCURA DE x267 🤑💸 · pendiente\n⏳ 🔥 COMBI ATHLETIC CLUB – REAL BETIS 🔥 · 6,48 · pendiente\n\n✅ 3 acertadas · ❌ 32 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 35 EN VERDE 📊\n\n❌ 🤑💸 LA CENTENARIA x26,90 🤑💸 · 26,90\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆\n❌ 🔥 PICKS DE COMBILOCAS | DOMINGO ⚽\n❌ 🤑 LA DE x51,06 🤑 · 51,06\n❌ 🕘 TODO A LAS 15:00 🕘 · 7,08\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 11,07\n❌ 🧨 LA LOCURA DE x149 🧨\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 40,29\n✅ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ 💶 RETO: DE 1€ A 261€ 💶\n❔ 🎯 COMBI DE TIROS · GETAFE vs LEVANTE 🎯 · 3,77 · faltan datos\n❌ 🚨 COMBI VENEZIA – MONZA 🚨 · 6,12\n⏳ Bologna marca · 1,36 · pendiente\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n❌ 🪜 Reto escalera · Día 2/7\n❔ 🚨 COMBI GENOA – UDINESE 🚨 · 4,94 · faltan datos\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ ⚡ COMBI SC FREIBURG – VFB STUTTGART ⚡ · 6,18\n⏳ Kike Perez: 2+ faltas · 1,67 · pendiente\n⏳ 🧨 LA CENTENARIA x28,57 🧨 · 28,57 · pendiente\n❌ 💥 COMBI UNION BERLIN – 1899 HOFFENHEIM 💥 · 4,87\n⏳ Bruno Fernandes: 2+ tiros · 1,44 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n❔ ⚡ COMBI GENOA – UDINESE ⚡ · 4,94 · faltan datos\n❔ Hoy hay partidazo: Nottingham Forest 🆚 Everton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n❌ Pick del domingo 🔥 · 1,80\n❌ 🤑 LA DE x26,72 🤑 · 26,72\n❌ Pick de última hora ⚡ · 1,80\n❌ ⚡ COMBI FC SCHALKE 04 – BORUSSIA MÖNCHENGLADBACH ⚡ · 4,83\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 11,70\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🤑💸 COMBI x401 🤑💸\n⏳ Más de 9,5 córners en Deportivo La Coruna–Real Madrid · 1,73 · pendiente\n❌ 🤑💸 LA MILLONARIA x391 🤑💸\n✅ Pick de la Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,57\n❌ Hoy hay partidazo: Arsenal 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Pick de córners 🚩 · 1,73\n❌ 🧨 LA CENTENARIA x139 🧨\n❌ 🤑💸 LA DE x46,78 🤑💸 · 46,78\n❌ Combi de 4 picks\n✅ Atalanta o empate · 1,44\n⏳ 🤑💸 LA CENTENARIA x87,67 🤑💸 · 87,67 · pendiente\n❌ 🤑 LA DE x32,26 🤑 · 32,26\n❌ 🤑💸 LA LOCURA DE x180 🤑💸\n❔ 💰🚀 LA DE x59,55 💰🚀 · 59,55 · faltan datos\n❔ 🤑💸 LA LOCURA DE x267 🤑💸 · faltan datos\n⏳ 🔥 COMBI ATHLETIC CLUB – REAL BETIS 🔥 · 6,48 · pendiente\n\n✅ 3 acertadas · ❌ 32 falladas · ⏳ 13 sin resolver"
   },
   "2026-12-21": {
     "dia": "2026-12-21",
@@ -6039,8 +6039,8 @@
     "cuentas": {
       "verde": 1,
       "rojo": 0,
-      "pendiente": 20,
-      "sin_datos": 0,
+      "pendiente": 8,
+      "sin_datos": 12,
       "no_jugo": 0,
       "sin_resolver": 20
     },
@@ -6048,31 +6048,31 @@
       {
         "id": "2026-12-21-loca-th-0030-x100",
         "titulo": "🤑💸 LA CENTENARIA x59,09 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 59.09
       },
       {
         "id": "2026-12-21-loca-th-0100-x50",
         "titulo": "🎰 COMBI x31,04 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 31.04
       },
       {
         "id": "2026-12-21-loca-th-0900-x50",
         "titulo": "🎰 LA DE x56,43 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 56.43
       },
       {
         "id": "2026-12-21-loca-th-0930-x500",
         "titulo": "🤑 COMBI x158 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-21-loca-th-1000-x50",
         "titulo": "🧨 LA DE x56,43 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 56.43
       },
       {
@@ -6084,13 +6084,13 @@
       {
         "id": "2026-12-21-loca-th-1100-x50",
         "titulo": "💰🚀 LA DE x56,43 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 56.43
       },
       {
         "id": "2026-12-21-loca-th-1130-x50",
         "titulo": "🤑 COMBI x56,43 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 56.43
       },
       {
@@ -6108,31 +6108,31 @@
       {
         "id": "2026-12-21-loca-th-1300-x50",
         "titulo": "💰🚀 COMBI x56,43 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 56.43
       },
       {
         "id": "2026-12-21-combi-tres",
         "titulo": "Vamos con la combi del lunes familia 🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-21-combi-loca",
         "titulo": "Y para los valientes, la loca del lunes 🤪🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-21-loca-th-1930-x500",
         "titulo": "🧨 LA LOCURA DE x158 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-21-loca-th-2000-x500",
         "titulo": "🧨 COMBI x158 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -6173,10 +6173,10 @@
       }
     ],
     "picks": {
-      "verde": 7,
+      "verde": 6,
       "rojo": 0,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · pendiente\n⏳ 🎰 COMBI x31,04 🎰 · 31,04 · pendiente\n⏳ 🎰 LA DE x56,43 🎰 · 56,43 · pendiente\n⏳ 🤑 COMBI x158 🤑 · pendiente\n⏳ 🧨 LA DE x56,43 🧨 · 56,43 · pendiente\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n⏳ 💰🚀 LA DE x56,43 💰🚀 · 56,43 · pendiente\n⏳ 🤑 COMBI x56,43 🤑 · 56,43 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Athletic Club hace más tiros · 1,36 · pendiente\n⏳ 💰🚀 COMBI x56,43 💰🚀 · 56,43 · pendiente\n⏳ Vamos con la combi del lunes familia 🔥 · pendiente\n⏳ Y para los valientes, la loca del lunes 🤪🔥 · pendiente\n⏳ 🧨 LA LOCURA DE x158 🧨 · pendiente\n⏳ 🧨 COMBI x158 🧨 · pendiente\n✅ Pick de jugador 🎯 · 1,44\n⏳ Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐ · pendiente\n⏳ Pick de la Liga de Portugal 🇵🇹 · 1,36 · pendiente\n⏳ 🤑 COMBI POR 123 🤑 · pendiente\n⏳ 🤑💸 LA DE x113 🤑💸 · pendiente\n⏳ 🎰 COMBI x378 🎰 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n❔ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · faltan datos\n❔ 🎰 COMBI x31,04 🎰 · 31,04 · faltan datos\n❔ 🎰 LA DE x56,43 🎰 · 56,43 · faltan datos\n❔ 🤑 COMBI x158 🤑 · faltan datos\n❔ 🧨 LA DE x56,43 🧨 · 56,43 · faltan datos\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n❔ 💰🚀 LA DE x56,43 💰🚀 · 56,43 · faltan datos\n❔ 🤑 COMBI x56,43 🤑 · 56,43 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Athletic Club hace más tiros · 1,36 · pendiente\n❔ 💰🚀 COMBI x56,43 💰🚀 · 56,43 · faltan datos\n❔ Vamos con la combi del lunes familia 🔥 · faltan datos\n❔ Y para los valientes, la loca del lunes 🤪🔥 · faltan datos\n❔ 🧨 LA LOCURA DE x158 🧨 · faltan datos\n❔ 🧨 COMBI x158 🧨 · faltan datos\n✅ Pick de jugador 🎯 · 1,44\n⏳ Hoy hay partidazo: Athletic Club 🆚 Real Betis 🇪🇸⭐ · pendiente\n⏳ Pick de la Liga de Portugal 🇵🇹 · 1,36 · pendiente\n⏳ 🤑 COMBI POR 123 🤑 · pendiente\n⏳ 🤑💸 LA DE x113 🤑💸 · pendiente\n⏳ 🎰 COMBI x378 🎰 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
   }
 }
