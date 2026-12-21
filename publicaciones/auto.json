@@ -41447,6 +41447,68 @@
     "cuota_calculada": true
   },
   {
+    "id": "2026-12-21-loca-th-0030-x100",
+    "fecha": "2026-12-21T00:30",
+    "texto": "🤑💸 LA CENTENARIA x59,09 🤑💸\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n✅ +1,5 goles en la 2ª parte\n✅ Gana el Eldense\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n✅ Joao Gomes: 1+ tiros\n✅ +1,5 goles en la 2ª parte\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n✅ +10,5 córners\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 59,09 aprox. · 10€ → 591€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570074|Goals Over/Under - Second Half|Over 1.5",
+      "1570074|Match Winner|Away",
+      "1557521|Away Player Shots|Joao Gomes - 1",
+      "1557521|Goals Over/Under - Second Half|Over 1.5",
+      "1570494|Corners Over Under|Over 10.5",
+      "1570494|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.91,
+      2.7,
+      1.83,
+      1.73,
+      1.95,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 59.09,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-21T00:14"
+  },
+  {
+    "id": "2026-12-21-loca-th-0100-x50",
+    "fecha": "2026-12-21T01:00",
+    "texto": "🎰 COMBI x31,04 🎰\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n➡️ +9,5 córners\n➡️ Gana el Eldense\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n➡️ +1,5 goles en la 2ª parte\n➡️ Aston Villa o empate\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n➡️ +10,5 córners\n\n💰 CUOTA 31,04 aprox. · 10€ → 310€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1570074|Corners Over Under|Over 9.5",
+      "1570074|Match Winner|Away",
+      "1557521|Goals Over/Under - Second Half|Over 1.5",
+      "1557521|Double Chance|Draw/Away",
+      "1570494|Corners Over Under|Over 10.5"
+    ],
+    "cuotas": [
+      2.0,
+      2.7,
+      1.73,
+      1.8,
+      1.95
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 31.04,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-21T00:14"
+  },
+  {
     "id": "2026-12-21-pick-seguro",
     "fecha": "2026-12-21T10:30",
     "texto": "Pick de hoy, con datos detrás 📊\n\n⚽ Athletic Club – Real Betis · 21:00\n\n🍀 Nico Williams: 3+ tiros @1,73\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
@@ -41491,16 +41553,16 @@
   {
     "id": "2026-12-21-combi-tres",
     "fecha": "2026-12-21T13:30",
-    "texto": "Vamos con la combi del lunes familia 🔥\n\n🇪🇸 Athletic Club hace más tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 4,5 córners en la 1ª parte en Chelsea–Aston Villa\n\n📈 Cuota @2,42\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del lunes familia 🔥\n\n🇪🇸 Celta de Vigo II ve más de 2,5 tarjetas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 4,5 córners en la 1ª parte en Chelsea–Aston Villa\n\n📈 Cuota @2,88\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570494|Shots.1x2|Home",
+      "1570074|Home Team Total Cards|Over 2.5",
       "1557521|Total Corners (1st Half)|Over 4.5"
     ],
     "cuotas": [
-      1.36,
+      1.62,
       1.78
     ],
     "solo_redes": true
@@ -41700,67 +41762,5 @@
     "cuotas": [
       1.36
     ]
-  },
-  {
-    "id": "2026-12-21-loca-th-0030-x100",
-    "fecha": "2026-12-21T00:30",
-    "texto": "🤑💸 LA CENTENARIA x59,09 🤑💸\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n✅ +1,5 goles en la 2ª parte\n✅ Gana el Eldense\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n✅ Joao Gomes: 1+ tiros\n✅ +1,5 goles en la 2ª parte\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n✅ +10,5 córners\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 59,09 aprox. · 10€ → 591€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570074|Goals Over/Under - Second Half|Over 1.5",
-      "1570074|Match Winner|Away",
-      "1557521|Away Player Shots|Joao Gomes - 1",
-      "1557521|Goals Over/Under - Second Half|Over 1.5",
-      "1570494|Corners Over Under|Over 10.5",
-      "1570494|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.91,
-      2.7,
-      1.83,
-      1.73,
-      1.95,
-      1.83
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 59.09,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-21T00:14"
-  },
-  {
-    "id": "2026-12-21-loca-th-0100-x50",
-    "fecha": "2026-12-21T01:00",
-    "texto": "🎰 COMBI x31,04 🎰\n\n🇪🇸 CELTA DE VIGO II – ELDENSE · 20:30\n➡️ +9,5 córners\n➡️ Gana el Eldense\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CHELSEA – ASTON VILLA · 21:00\n➡️ +1,5 goles en la 2ª parte\n➡️ Aston Villa o empate\n\n🇪🇸 ATHLETIC – REAL BETIS · 21:00\n➡️ +10,5 córners\n\n💰 CUOTA 31,04 aprox. · 10€ → 310€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1570074|Corners Over Under|Over 9.5",
-      "1570074|Match Winner|Away",
-      "1557521|Goals Over/Under - Second Half|Over 1.5",
-      "1557521|Double Chance|Draw/Away",
-      "1570494|Corners Over Under|Over 10.5"
-    ],
-    "cuotas": [
-      2.0,
-      2.7,
-      1.73,
-      1.8,
-      1.95
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 31.04,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-21T00:14"
   }
 ]

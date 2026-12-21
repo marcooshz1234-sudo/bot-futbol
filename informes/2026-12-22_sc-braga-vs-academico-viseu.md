@@ -1,10 +1,10 @@
 # SC Braga – Academico Viseu
-**Primeira Liga** · Regular Season - 15 · 22/12/2026 19:45 (hora España)
+**Primeira Liga** · Regular Season - 15 · 22/12/2026 19:45 (hora España) · Estádio Municipal de Braga
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 22:32_
+_Actualizadas: 21/12 04:35_
 
 - **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**

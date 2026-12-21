@@ -12242,7 +12242,12 @@
    "liga": "Segunda División",
    "cuota_bet365": 1.42,
    "prob_cuota": 0.595
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   0
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -12262,6 +12267,11 @@
    "liga": "La Liga",
    "cuota_bet365": 1.1,
    "prob_cuota": 0.658
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   3
+  ]
  }
 ]

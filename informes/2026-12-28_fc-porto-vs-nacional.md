@@ -1,7 +1,7 @@
 # FC Porto – Nacional
 **Primeira Liga** · Regular Season - 16 · 28/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

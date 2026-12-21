@@ -1,538 +1,4 @@
 {
- "2026-12-19": [
-  {
-   "partido_id": 1552262,
-   "fecha": "2026-12-19T16:30",
-   "local": "Excelsior",
-   "visitante": "AZ Alkmaar",
-   "liga": "Eredivisie",
-   "datos": [
-    "El Excelsior ha marcado en 6 de sus últimos 10.",
-    "El AZ Alkmaar ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Excelsior llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del AZ Alkmaar llevan 3,4 goles de media (últimos 8).",
-    "El AZ Alkmaar ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1552262|Total - Home|Over 0.5",
-     "texto": "Excelsior marca",
-     "cuota": 1.36,
-     "prob": 0.67
-    },
-    {
-     "sel": "1552262|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Excelsior–AZ Alkmaar",
-     "cuota": 1.8,
-     "prob": 0.52
-    },
-    {
-     "sel": "1552262|Corners 1x2|Away",
-     "texto": "AZ Alkmaar hace más córners",
-     "cuota": 1.4,
-     "prob": 0.46
-    },
-    {
-     "sel": "1552262|Match Winner|Away",
-     "texto": "Gana el AZ Alkmaar",
-     "cuota": 1.75,
-     "prob": 0.4
-    }
-   ]
-  },
-  {
-   "partido_id": 1550237,
-   "fecha": "2026-12-19T18:00",
-   "local": "AC Milan",
-   "visitante": "Como",
-   "liga": "Serie A",
-   "datos": [
-    "Eduardo Berizzo vuelve al fútbol argentino y será el nuevo entrenador de Newell's (Diario Núcleo)",
-    "Eduardo Berizzo sería anunciado este viernes como nuevo técnico de Newell’s: su trayectoria como DT (Cadena 3 Argentina)",
-    "El AC Milan no ha perdido en 9 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1550237|Home Team Total Cards|Over 1.5",
-     "texto": "AC Milan ve más de 1,5 tarjetas",
-     "cuota": 1.8,
-     "prob": 0.54
-    },
-    {
-     "sel": "1550237|Shots.1x2|Away",
-     "texto": "Como hace más tiros",
-     "cuota": 1.73,
-     "prob": 0.54
-    },
-    {
-     "sel": "1550237|Double Chance|Home/Draw",
-     "texto": "AC Milan o empate",
-     "cuota": 1.4,
-     "prob": 0.51
-    },
-    {
-     "sel": "1550237|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en AC Milan–Como",
-     "cuota": 1.8,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1565338,
-   "fecha": "2026-12-19T18:00",
-   "local": "FC Botosani",
-   "visitante": "FCSB",
-   "liga": "Liga I",
-   "datos": [
-    "El FC Botosani ha marcado en 7 de sus últimos 10.",
-    "El FCSB ha encajado en 4 de sus últimos 10.",
-    "Los partidos del FC Botosani llevan 3,5 goles de media (últimos 8).",
-    "El FC Botosani no ha ganado ninguno de sus últimos 5.",
-    "El FCSB ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1565338|Total - Home|Over 0.5",
-     "texto": "FC Botosani marca",
-     "cuota": 1.4,
-     "prob": 0.62
-    },
-    {
-     "sel": "1565338|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en FC Botosani–FCSB",
-     "cuota": 1.73,
-     "prob": 0.48
-    },
-    {
-     "sel": "1565338|Corners 1x2|Away",
-     "texto": "FCSB hace más córners",
-     "cuota": 1.57,
-     "prob": 0.47
-    },
-    {
-     "sel": "1565338|Match Winner|Away",
-     "texto": "Gana el FCSB",
-     "cuota": 1.67,
-     "prob": 0.41
-    },
-    {
-     "sel": "1565338|Total - Away|Over 1.5",
-     "texto": "FCSB marca 2 o más",
-     "cuota": 1.62,
-     "prob": 0.37
-    }
-   ]
-  },
-  {
-   "partido_id": 1570499,
-   "fecha": "2026-12-19T18:30",
-   "local": "Osasuna",
-   "visitante": "Villarreal",
-   "liga": "LaLiga",
-   "datos": [
-    "Los partidos del Osasuna llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Villarreal llevan 3,1 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1570499|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Osasuna–Villarreal",
-     "cuota": 1.57,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1575258,
-   "fecha": "2026-12-19T18:30",
-   "local": "RB Leipzig",
-   "visitante": "Borussia Dortmund",
-   "liga": "Bundesliga",
-   "datos": [],
-   "picks": [
-    {
-     "sel": "1575258|Shots.1x2|Home",
-     "texto": "RB Leipzig hace más tiros",
-     "cuota": 1.44,
-     "prob": 0.66
-    },
-    {
-     "sel": "1575258|Corners 1x2|Home",
-     "texto": "RB Leipzig hace más córners",
-     "cuota": 1.8,
-     "prob": 0.55
-    },
-    {
-     "sel": "1575258|Player Fouls Committed|Brajan Gruda - 1",
-     "texto": "Brajan Gruda comete 1+ faltas",
-     "cuota": 1.36,
-     "prob": 0.55
-    },
-    {
-     "sel": "1575258|ShotOnTarget 1x2|Home",
-     "texto": "RB Leipzig hace más tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.54
-    },
-    {
-     "sel": "1575258|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del RB Leipzig–Borussia Dortmund",
-     "cuota": 1.5,
-     "prob": 0.53
-    }
-   ]
-  },
-  {
-   "partido_id": 1557523,
-   "fecha": "2026-12-19T18:30",
-   "local": "Liverpool",
-   "visitante": "Tottenham",
-   "liga": "Premier",
-   "datos": [
-    "Los partidos del Liverpool llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Tottenham llevan 2,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1557523|Home Player Shots|Florian Wirtz - 2",
-     "texto": "Florian Wirtz: 2+ tiros",
-     "cuota": 1.44,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557523|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Liverpool–Tottenham",
-     "cuota": 1.5,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1570072,
-   "fecha": "2026-12-19T18:30",
-   "local": "Burgos",
-   "visitante": "Girona",
-   "liga": "Segunda",
-   "datos": [
-    "Un virus en la plantilla de Unionistas B obliga a aplazar su partido en Burgos (La Gaceta de Salamanca)",
-    "El Burgos no ha perdido en 6 de sus últimos 10.",
-    "El Burgos no ha perdido en casa en sus últimos 6 partidos (5V 1E)."
-   ],
-   "picks": [
-    {
-     "sel": "1570072|Home Team Total Cards|Over 2.5",
-     "texto": "Burgos ve más de 2,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.59
-    },
-    {
-     "sel": "1570072|Double Chance|Home/Draw",
-     "texto": "Burgos o empate",
-     "cuota": 1.5,
-     "prob": 0.58
-    },
-    {
-     "sel": "1570072|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Burgos–Girona",
-     "cuota": 1.73,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1570077,
-   "fecha": "2026-12-19T18:30",
-   "local": "Real Sociedad II",
-   "visitante": "Cordoba",
-   "liga": "Segunda",
-   "datos": [
-    "Los partidos del Real Sociedad II llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Cordoba llevan 4,2 goles de media (últimos 8).",
-    "El Real Sociedad II solo ha ganado 1 de sus últimos 5.",
-    "El Cordoba ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1570077|Home Team Total Cards|Over 2.5",
-     "texto": "Real Sociedad II ve más de 2,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.58
-    },
-    {
-     "sel": "1570077|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Real Sociedad II–Cordoba",
-     "cuota": 1.67,
-     "prob": 0.53
-    },
-    {
-     "sel": "1570077|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Real Sociedad II–Cordoba",
-     "cuota": 1.44,
-     "prob": 0.48
-    },
-    {
-     "sel": "1570077|Corners 1x2|Away",
-     "texto": "Cordoba hace más córners",
-     "cuota": 1.73,
-     "prob": 0.47
-    },
-    {
-     "sel": "1570077|Double Chance|Home/Draw",
-     "texto": "Real Sociedad II o empate",
-     "cuota": 1.67,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1552267,
-   "fecha": "2026-12-19T18:45",
-   "local": "Fortuna Sittard",
-   "visitante": "Sparta Rotterdam",
-   "liga": "Eredivisie",
-   "datos": [
-    "Los partidos del Fortuna Sittard llevan 1,9 goles de media (últimos 8).",
-    "Los partidos del Sparta Rotterdam llevan 4,0 goles de media (últimos 8).",
-    "El Fortuna Sittard no ha perdido en 7 de sus últimos 10.",
-    "El Sparta Rotterdam solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1552267|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Fortuna Sittard–Sparta Rotterdam",
-     "cuota": 1.8,
-     "prob": 0.52
-    },
-    {
-     "sel": "1552267|Double Chance|Home/Draw",
-     "texto": "Fortuna Sittard o empate",
-     "cuota": 1.5,
-     "prob": 0.51
-    },
-    {
-     "sel": "1552267|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Fortuna Sittard–Sparta Rotterdam",
-     "cuota": 1.5,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1575572,
-   "fecha": "2026-12-19T19:00",
-   "local": "Alverca",
-   "visitante": "GIL Vicente",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El GIL Vicente ha marcado en 6 de sus últimos 10.",
-    "El Alverca ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Alverca llevan 2,4 goles de media (últimos 8).",
-    "El GIL Vicente no ha perdido en 7 de sus últimos 10.",
-    "El GIL Vicente ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1575572|Total - Away|Over 0.5",
-     "texto": "GIL Vicente marca",
-     "cuota": 1.4,
-     "prob": 0.52
-    },
-    {
-     "sel": "1575572|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Alverca–GIL Vicente",
-     "cuota": 1.67,
-     "prob": 0.48
-    },
-    {
-     "sel": "1575572|Double Chance|Draw/Away",
-     "texto": "GIL Vicente o empate",
-     "cuota": 1.53,
-     "prob": 0.4
-    }
-   ]
-  },
-  {
-   "partido_id": 1550238,
-   "fecha": "2026-12-19T20:45",
-   "local": "AS Roma",
-   "visitante": "Juventus",
-   "liga": "Serie A",
-   "datos": [
-    "El AS Roma no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Juventus ha marcado en 9 de sus últimos 10.",
-    "El AS Roma ha encajado en 7 de sus últimos 10.",
-    "Los partidos del AS Roma llevan 3,2 goles de media (últimos 8).",
-    "Los partidos del Juventus llevan 4,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1550238|Shots.1x2|Home",
-     "texto": "AS Roma hace más tiros",
-     "cuota": 1.36,
-     "prob": 0.65
-    },
-    {
-     "sel": "1550238|Corners 1x2|Home",
-     "texto": "AS Roma hace más córners",
-     "cuota": 1.73,
-     "prob": 0.55
-    },
-    {
-     "sel": "1550238|Total - Away|Over 0.5",
-     "texto": "Juventus marca",
-     "cuota": 1.36,
-     "prob": 0.52
-    },
-    {
-     "sel": "1550238|Both Teams Score|Yes",
-     "texto": "Ambos marcan en AS Roma–Juventus",
-     "cuota": 1.57,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1570495,
-   "fecha": "2026-12-19T21:00",
-   "local": "Barcelona",
-   "visitante": "Real Sociedad",
-   "liga": "LaLiga",
-   "datos": [
-    "El Barcelona ha marcado 3 o más en 7 de sus últimos 10.",
-    "El Real Sociedad ha encajado 3 o más en 4 de sus últimos 10.",
-    "Los partidos del Barcelona llevan 4,5 goles de media (últimos 8).",
-    "El Real Sociedad ha marcado en 9 de sus últimos 10.",
-    "El Barcelona ha encajado en 7 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1570495|Total - Home|Over 2.5",
-     "texto": "Barcelona marca 3 o más",
-     "cuota": 1.4,
-     "prob": 0.53
-    },
-    {
-     "sel": "1570495|Total Corners (1st Half)|Over 5",
-     "texto": "Más de 5 córners en la 1ª parte en Barcelona–Real Sociedad",
-     "cuota": 1.75,
-     "prob": 0.5
-    },
-    {
-     "sel": "1570495|Total - Away|Over 0.5",
-     "texto": "Real Sociedad marca",
-     "cuota": 1.5,
-     "prob": 0.48
-    },
-    {
-     "sel": "1570495|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Barcelona–Real Sociedad",
-     "cuota": 1.57,
-     "prob": 0.48
-    },
-    {
-     "sel": "1570495|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners en Barcelona–Real Sociedad",
-     "cuota": 1.73,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1552269,
-   "fecha": "2026-12-19T21:00",
-   "local": "Utrecht",
-   "visitante": "Heerenveen",
-   "liga": "Eredivisie",
-   "datos": [
-    "Los partidos del Utrecht llevan 4,5 goles de media (últimos 8).",
-    "Los partidos del Heerenveen llevan 3,4 goles de media (últimos 8).",
-    "El Heerenveen no ha perdido en sus 10 últimos.",
-    "El Heerenveen ha ganado 5 de sus últimos 5 partidos.",
-    "El Heerenveen ha marcado 2 o más en 9 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1552269|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Utrecht–Heerenveen",
-     "cuota": 1.67,
-     "prob": 0.56
-    },
-    {
-     "sel": "1552269|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Utrecht–Heerenveen",
-     "cuota": 1.5,
-     "prob": 0.48
-    },
-    {
-     "sel": "1552269|Double Chance|Draw/Away",
-     "texto": "Heerenveen o empate",
-     "cuota": 1.4,
-     "prob": 0.42
-    },
-    {
-     "sel": "1552269|Total - Away|Over 1.5",
-     "texto": "Heerenveen marca 2 o más",
-     "cuota": 1.73,
-     "prob": 0.39
-    }
-   ]
-  },
-  {
-   "partido_id": 1570070,
-   "fecha": "2026-12-19T21:00",
-   "local": "Almeria",
-   "visitante": "Valladolid",
-   "liga": "Segunda",
-   "datos": [
-    "El Almeria ha ganado 4 de sus últimos 10.",
-    "El Valladolid no ha ganado en 5 de sus últimos 10.",
-    "El Valladolid ha marcado en 7 de sus últimos 10.",
-    "El Almeria ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Almeria llevan 2,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1570070|Match Winner|Home",
-     "texto": "Gana el Almeria",
-     "cuota": 1.75,
-     "prob": 0.55
-    },
-    {
-     "sel": "1570070|Total - Away|Over 0.5",
-     "texto": "Valladolid marca",
-     "cuota": 1.4,
-     "prob": 0.49
-    },
-    {
-     "sel": "1570070|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Almeria–Valladolid",
-     "cuota": 1.67,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1575573,
-   "fecha": "2026-12-19T21:30",
-   "local": "Arouca",
-   "visitante": "Casa Pia",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El Casa Pia ha marcado en 6 de sus últimos 10.",
-    "El Arouca ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Arouca llevan 2,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1575573|Total - Away|Over 0.5",
-     "texto": "Casa Pia marca",
-     "cuota": 1.57,
-     "prob": 0.47
-    }
-   ]
-  }
- ],
  "2026-12-20": [
   {
    "partido_id": 1550240,
@@ -1951,7 +1417,7 @@
      "sel": "1565341|Total - Home|Over 1.5",
      "texto": "Universitatea Craiova marca 2 o más",
      "cuota": 1.44,
-     "prob": 0.54
+     "prob": 0.52
     }
    ]
   },
@@ -1987,6 +1453,7 @@
    "visitante": "Eldense",
    "liga": "Segunda",
    "datos": [
+    "El árbitro (Gorka Etayo Herrera) saca 5,0 tarjetas por partido",
     "El Celta de Vigo II no ha perdido en 6 de sus últimos 10.",
     "El Eldense solo ha ganado 1 de sus últimos 5.",
     "Los partidos del Celta de Vigo II llevan 2,9 goles de media (últimos 8).",
@@ -1994,22 +1461,28 @@
    ],
    "picks": [
     {
+     "sel": "1570074|Home Team Total Cards|Over 2.5",
+     "texto": "Celta de Vigo II ve más de 2,5 tarjetas",
+     "cuota": 1.62,
+     "prob": 0.58
+    },
+    {
+     "sel": "1570074|Double Chance|Home/Draw",
+     "texto": "Celta de Vigo II o empate",
+     "cuota": 1.44,
+     "prob": 0.58
+    },
+    {
      "sel": "1570074|Shots. Home Total|Over 7.5",
      "texto": "Celta de Vigo II hace 8+ tiros",
      "cuota": 1.37,
      "prob": 0.56
     },
     {
-     "sel": "1570074|Double Chance|Home/Draw",
-     "texto": "Celta de Vigo II o empate",
-     "cuota": 1.44,
-     "prob": 0.48
-    },
-    {
      "sel": "1570074|Both Teams Score|Yes",
      "texto": "Ambos marcan en Celta de Vigo II–Eldense",
-     "cuota": 1.67,
-     "prob": 0.45
+     "cuota": 1.62,
+     "prob": 0.53
     }
    ]
   },
@@ -2031,7 +1504,7 @@
      "sel": "1570494|Shots.1x2|Home",
      "texto": "Athletic Club hace más tiros",
      "cuota": 1.36,
-     "prob": 0.65
+     "prob": 0.64
     },
     {
      "sel": "1570494|Corners 1x2|Home",
@@ -2067,16 +1540,16 @@
    ],
    "picks": [
     {
-     "sel": "1557521|Total - Home|Over 1.5",
-     "texto": "Chelsea marca 2 o más",
-     "cuota": 1.67,
-     "prob": 0.53
-    },
-    {
      "sel": "1557521|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Chelsea–Aston Villa",
      "cuota": 1.78,
      "prob": 0.53
+    },
+    {
+     "sel": "1557521|Total - Home|Over 1.5",
+     "texto": "Chelsea marca 2 o más",
+     "cuota": 1.67,
+     "prob": 0.52
     },
     {
      "sel": "1557521|Goals Over/Under - Second Half|Over 1.5",
@@ -2093,8 +1566,8 @@
     {
      "sel": "1557521|Away Team Total Cards|Over 2.5",
      "texto": "Aston Villa ve más de 2,5 tarjetas",
-     "cuota": 1.53,
-     "prob": 0.44
+     "cuota": 1.62,
+     "prob": 0.43
     }
    ]
   },
@@ -2115,20 +1588,20 @@
     {
      "sel": "1575576|Total - Home|Over 0.5",
      "texto": "Famalicao marca",
-     "cuota": 1.73,
-     "prob": 0.61
+     "cuota": 1.8,
+     "prob": 0.58
+    },
+    {
+     "sel": "1575576|Match Winner|Away",
+     "texto": "Gana el FC Porto",
+     "cuota": 1.4,
+     "prob": 0.57
     },
     {
      "sel": "1575576|Corners Over Under|Over 9",
      "texto": "Más de 9 córners en Famalicao–FC Porto",
      "cuota": 1.78,
      "prob": 0.47
-    },
-    {
-     "sel": "1575576|Match Winner|Away",
-     "texto": "Gana el FC Porto",
-     "cuota": 1.44,
-     "prob": 0.42
     },
     {
      "sel": "1575576|Total - Away|Over 1.5",
@@ -2158,7 +1631,7 @@
      "sel": "1576568|Total - Home|Over 0.5",
      "texto": "FC Porto B marca",
      "cuota": 1.4,
-     "prob": 0.63
+     "prob": 0.62
     },
     {
      "sel": "1576568|Corners Over Under|Over 9.5",
@@ -2247,15 +1720,15 @@
      "prob": 0.56
     },
     {
-     "sel": "1575574|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en SC Braga–Academico Viseu",
-     "cuota": 1.73,
-     "prob": 0.49
-    },
-    {
      "sel": "1575574|Match Winner|Home",
      "texto": "Gana el SC Braga",
      "cuota": 1.42,
+     "prob": 0.49
+    },
+    {
+     "sel": "1575574|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en SC Braga–Academico Viseu",
+     "cuota": 1.73,
      "prob": 0.49
     },
     {

@@ -19386,7 +19386,8 @@
   "movimiento": -0.06,
   "ventaja": 0.213,
   "prob_aprendida": 0.651,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1557517|Both Teams Score|Yes": {
   "partido_id": 1557517,
@@ -19523,7 +19524,8 @@
   "movimiento": -0.028,
   "ventaja": 0.222,
   "prob_aprendida": 0.578,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1636427|Total - Home|Over 0.5": {
   "partido_id": 1636427,
@@ -19660,7 +19662,8 @@
   "movimiento": null,
   "ventaja": 0.131,
   "prob_aprendida": 0.65,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-3"
  },
  "1550240|Away Player Shots|Tommaso Pobega - 1": {
   "partido_id": 1550240,
@@ -19955,7 +19958,8 @@
   "movimiento": null,
   "ventaja": 0.211,
   "prob_aprendida": 0.579,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-3"
  },
  "1563337|Away Player Shots|Ethan Galbraith - 1": {
   "partido_id": 1563337,
@@ -20023,7 +20027,8 @@
   "movimiento": 0.092,
   "ventaja": 0.151,
   "prob_aprendida": 0.621,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-3"
  },
  "1557531|Home Player Shots|Rodrigo Muniz - 2": {
   "partido_id": 1557531,

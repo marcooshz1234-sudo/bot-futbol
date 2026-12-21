@@ -19,9 +19,14 @@
    "de": 22
   },
   "tiempo": {
-   "lluvia_mm": 0.8,
-   "viento_kmh": 13.8,
-   "temperatura": 13.9
+   "lluvia_mm": 0.7,
+   "viento_kmh": 14.2,
+   "temperatura": 13.8
+  },
+  "arbitro": {
+   "nombre": "Gorka Etayo Herrera",
+   "partidos": 10,
+   "tarjetas": 5.0
   },
   "cuotas": {
    "Away": [
@@ -51,8 +56,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.3,
-   "temperatura": 8.3
+   "viento_kmh": 5.0,
+   "temperatura": 7.9
+  }
+ },
+ "1575574": {
+  "local": {
+   "nombre": "SC Braga",
+   "dias_desde": 4,
+   "ultimo_europa": "Conference League",
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 8,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Academico Viseu",
+   "dias_desde": 10,
+   "ultimo_europa": null,
+   "dias_hasta": 11,
+   "siguiente_europa": null,
+   "puesto": 7,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.2,
+   "temperatura": 10.3
   }
  },
  "1575578": {
@@ -75,9 +105,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 12.8,
-   "temperatura": 14.8
+   "lluvia_mm": 0.2,
+   "viento_kmh": 14.3,
+   "temperatura": 14.7
   }
  },
  "1570494": {
@@ -100,9 +130,14 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 1.0,
-   "viento_kmh": 12.7,
-   "temperatura": 12.2
+   "lluvia_mm": 2.0,
+   "viento_kmh": 11.2,
+   "temperatura": 12.4
+  },
+  "arbitro": {
+   "nombre": "Jesus Gil Manzano",
+   "partidos": 6,
+   "tarjetas": 5.0
   }
  },
  "1575576": {
@@ -125,9 +160,101 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 8.0,
-   "temperatura": 13.3
+   "lluvia_mm": 1.0,
+   "viento_kmh": 8.4,
+   "temperatura": 12.9
+  },
+  "cuotas": {
+   "Away": [
+    1.55,
+    1.4
+   ]
+  }
+ },
+ "1575580": {
+  "local": {
+   "nombre": "Sporting CP",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Estoril",
+   "dias_desde": 10,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 8.2,
+   "temperatura": 12.9
+  }
+ },
+ "1576568": {
+  "local": {
+   "nombre": "FC Porto B",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Sporting CP B",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.9,
+   "temperatura": 12.5
+  },
+  "cuotas": {
+   "Away": [
+    2.05,
+    1.8
+   ]
+  }
+ },
+ "1576569": {
+  "local": {
+   "nombre": "União de Leiria",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Felgueiras 1932",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 16,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 10.0,
+   "temperatura": 13.4
+  },
+  "arbitro": {
+   "nombre": "D. Rosa",
+   "partidos": 7,
+   "tarjetas": 5.3
   }
  },
  "1557521": {
@@ -151,8 +278,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.0,
-   "temperatura": 8.7
+   "viento_kmh": 14.4,
+   "temperatura": 8.5
   }
  }
 }

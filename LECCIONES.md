@@ -1,5 +1,44 @@
 # Lecciones del bot
 
+## 2026-12-20
+
+```
+🧠 LECCIONES DEL 20/12
+Picks del bot: 8 ✅ · 7 ❌ · 3 sin resultado
+
+❌ Lo que falló en lo publicado:
+• 1899 Hoffenheim hace más córners → Córners: 5 – 4
+• Ambos marcan en Celta Vigo–Atletico Madrid → 1 de 2 equipos que marcan
+• Ambos marcan en Deportivo La Coruna–Real Madrid → 1 de 2 equipos que marcan
+• Ambos marcan en Genoa–Udinese → 1 de 2 equipos que marcan
+• Ambos marcan en Torino–Cagliari → 1 de 2 equipos que marcan
+• Atalanta hace más de 4,5 córners → 1 de 5 córners
+• Borussia Mönchengladbach marca 2 o más → 1 de 2 goles
+• Borussia Mönchengladbach marca en las dos partes → Marcador: 2–1
+• Borussia Mönchengladbach o empate → Marcador: 2–1
+• Brighton ve más de 1,5 tarjetas → 1 de 2 tarjetas
+• Bruno Guimaraes comete 1+ faltas → 0 de 1 falta
+• Bryan Mbeumo: 2+ tiros → 0 de 2 tiros
+• Celta Vigo marca → 0 de 1 gol
+• Celta Vigo o empate → Marcador: 0–2
+• Chris Fuhrich: 2+ tiros → 0 de 2 tiros
+
+❌ Fallos de los picks del bot y por qué:
+• Gana el Genoa — resultado 0-2
+• Cambuur gana alguna de las dos partes — no llegó a la línea (1-2)
+• Cambuur o empate — resultado 1-2
+• Más de 9,5 córners en Atalanta–Napoli — no llegó a la línea (2-2)
+• Ambos marcan en FC Andorra–Cadiz — solo marcó un equipo o ninguno (1-0)
+• Tenerife gana alguna de las dos partes — no llegó a la línea (0-0)
+• Deportivo La Coruna marca — Deportivo La Coruna no marcó lo esperado (0-3)
+
+⚠️ Partidos donde cayeron varios picks a la vez (van ligados, no conviene meter dos del mismo partido en distintas combis): Cambuur–Groningen
+
+📐 Modelo: 538/873 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 68% de la cuota.
+Peso de la estadística frente a la cuota: 0.27 (antes 0.27)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-19
 
 ```

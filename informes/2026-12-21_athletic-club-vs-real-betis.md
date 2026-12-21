@@ -1,10 +1,10 @@
 # Athletic Club – Real Betis
 **LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España) · San Mamés Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 20/12 22:33._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 04:36._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 22:32_
+_Actualizadas: 21/12 04:35_
 
 - **1X2:** 1 **1.90**  ·  X **3.80**  ·  2 **3.75**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.91**
@@ -34,7 +34,7 @@ _Actualizadas: 20/12 22:32_
     - 10,5: más **1.95** · menos **1.85**
 - **Córners 1X2:** 1 **1.53**  ·  X **8.50**  ·  2 **2.88**
 - **Tarjetas más/menos:**
-    - 4,5: más **1.80** · menos **1.91**
+    - 4,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **2.50**  ·  X **2.38**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -52,7 +52,7 @@ _Actualizadas: 20/12 22:32_
     - 5,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.40**  ·  Menos de 5 **2.05**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.05**  ·  Menos de 5 **1.75**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
 - **Home Team Total Cards:**
     - 2,5: más **2.38** · menos **1.53**
 - **Away Team Total Cards:**
