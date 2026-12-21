@@ -1,14 +1,77 @@
 {
  "dia": "2026-12-21",
- "generado": "2026-12-21T22:32+01:00",
+ "generado": "2026-12-21T23:03+01:00",
  "rango": [
   "2026-12-21",
   "2026-12-24"
  ],
  "combis": [],
- "equipos": [],
+ "equipos": [
+  {
+   "equipo": "SC Braga",
+   "liga": "Primeira Liga",
+   "partido": "SC Braga–Academico Viseu",
+   "hora": "2026-12-22T19:45",
+   "logo": "https://media.api-sports.io/football/teams/217.png",
+   "patas": [
+    {
+     "sel": "1575574|Home Player Shots|Sergio Barcia - 1",
+     "texto": "Sergio Barcia: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (2-0-1-1-1-4)",
+     "nota": 0.864,
+     "equipo": "SC Braga",
+     "lado": "L",
+     "partido": "SC Braga–Academico Viseu",
+     "hora": "2026-12-22T19:45"
+    },
+    {
+     "sel": "1575574|Match Winner|Home",
+     "texto": "Gana SC Braga",
+     "cuota": 1.42,
+     "p": 0.775,
+     "dato": "SC Braga: VVVVV en sus últimos 5",
+     "nota": 0.8090984453220822,
+     "partido": "SC Braga–Academico Viseu",
+     "hora": "2026-12-22T19:45"
+    }
+   ],
+   "cuota": 2.04
+  },
+  {
+   "equipo": "Lusitânia Lourosa",
+   "liga": "Segunda Liga",
+   "partido": "Portimonense–Lusitânia Lourosa",
+   "hora": "2026-12-23T19:00",
+   "logo": "https://media.api-sports.io/football/teams/6358.png",
+   "patas": [
+    {
+     "sel": "1576571|Double Chance|Draw/Away",
+     "texto": "Lusitânia Lourosa o empate",
+     "cuota": 1.57,
+     "p": 0.754,
+     "dato": "Lusitânia Lourosa: DEVVD en sus últimos 5",
+     "nota": 0.8310299874859497,
+     "partido": "Portimonense–Lusitânia Lourosa",
+     "hora": "2026-12-23T19:00"
+    },
+    {
+     "sel": "1576571|Total - Away|Over 0.5",
+     "texto": "Lusitânia Lourosa marca",
+     "cuota": 1.4,
+     "p": 0.789,
+     "dato": "marca 1,6 por partido y el rival encaja 0,7",
+     "nota": 0.8217911968657673,
+     "partido": "Portimonense–Lusitânia Lourosa",
+     "hora": "2026-12-23T19:00"
+    }
+   ],
+   "cuota": 2.2
+  }
+ ],
  "destacadas": [],
- "otras_ligas": false,
+ "otras_ligas": true,
  "subidas": [],
  "n_subidas": 0
 }
