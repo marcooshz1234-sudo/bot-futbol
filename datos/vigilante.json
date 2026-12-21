@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-20",
  "vistos": {
-  "prensa-1550237-4ab5282a": "2026-12-18T05:31",
   "bucle-avisos-2026121806": "2026-12-18T06:02",
   "bucle-combis_semana-2026121806": "2026-12-18T06:02",
   "prensa-1550241-RobertoFernández": "2026-12-18T06:32",
@@ -335,14 +334,6 @@
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 7.5): Vamos con el pick de hoy familia 🔥"
   },
   {
-   "clave": "repe-2026-12-21-1557521|Away Player Shots|Joao Gomes - 1",
-   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-21-1570494|Away Player Shots|Nelson Deossa - 2",
-   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2330-escudos, estrella-1570494)"
-  },
-  {
    "clave": "repe-2026-12-21-1557521|Double Chance|Draw/Away",
    "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0100-x50)"
   },
@@ -351,8 +342,16 @@
    "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100)"
   },
   {
+   "clave": "repe-2026-12-21-1570494|Away Player Shots|Nelson Deossa - 2",
+   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2330-escudos, estrella-1570494)"
+  },
+  {
    "clave": "repe-2026-12-21-1570494|Double Chance|Draw/Away",
    "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2330-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-21-1557521|Away Player Shots|Joao Gomes - 1",
+   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-21-1570074|Match Winner|Away",
@@ -375,7 +374,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-21T05:28",
+ "revisado": "2026-12-21T05:38",
  "historial": [
   {
    "hora": "2026-12-21T05:08",
