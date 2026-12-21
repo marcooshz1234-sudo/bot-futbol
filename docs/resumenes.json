@@ -6035,14 +6035,14 @@
   },
   "2026-12-21": {
     "dia": "2026-12-21",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -6086,6 +6086,12 @@
         "titulo": "💰🚀 LA DE x56,43 💰🚀",
         "estado": "pendiente",
         "cuota": 56.43
+      },
+      {
+        "id": "2026-12-21-loca-th-1130-x50",
+        "titulo": "🤑 COMBI x56,43 🤑",
+        "estado": "pendiente",
+        "cuota": 56.43
       }
     ],
     "picks": {
@@ -6093,6 +6099,6 @@
       "rojo": 0,
       "total": 13
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · pendiente\n⏳ 🎰 COMBI x31,04 🎰 · 31,04 · pendiente\n⏳ 🎰 LA DE x56,43 🎰 · 56,43 · pendiente\n⏳ 🤑 COMBI x158 🤑 · pendiente\n⏳ 🧨 LA DE x56,43 🧨 · 56,43 · pendiente\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n⏳ 💰🚀 LA DE x56,43 💰🚀 · 56,43 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 LA CENTENARIA x59,09 🤑💸 · 59,09 · pendiente\n⏳ 🎰 COMBI x31,04 🎰 · 31,04 · pendiente\n⏳ 🎰 LA DE x56,43 🎰 · 56,43 · pendiente\n⏳ 🤑 COMBI x158 🤑 · pendiente\n⏳ 🧨 LA DE x56,43 🧨 · 56,43 · pendiente\n⏳ Nico Williams: 3+ tiros · 1,73 · pendiente\n⏳ 💰🚀 LA DE x56,43 💰🚀 · 56,43 · pendiente\n⏳ 🤑 COMBI x56,43 🤑 · 56,43 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
