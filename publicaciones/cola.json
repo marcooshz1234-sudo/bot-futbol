@@ -13098,5 +13098,81 @@
     "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
     "nota": "proponer_escalera.py 21/12 09:39",
     "prob_estimada": 0.65
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:00 Marcos: «Vamos con lo de hoy» (plan enseñado a las 02:04; cuotas bet365 de las 11:30)",
+    "id": "2026-12-21-escalera-r1",
+    "fecha": "2026-12-21T12:10",
+    "sel": [
+      "1557521|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.8
+    ],
+    "texto": "🪜 Reto escalera · Día 1/7\n\nEmpezamos de nuevo 💪\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n🍀 Aston Villa o empate\n\n🔎 Por qué: el Villa solo ha perdido 1 de sus 8 últimos partidos; el Chelsea ha perdido 3 de sus 8 últimos (1-4 en casa con el Leeds).\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:00 Marcos: «Vamos con lo de hoy» (plan enseñado a las 02:04; cuotas bet365 de las 11:30)",
+    "id": "2026-12-21-pick-claude-chelsea-villa-goles",
+    "fecha": "2026-12-21T19:30",
+    "sel": [
+      "1557521|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "texto": "Pick de la Premier 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Aston Villa · 21:00 (Premier League)\n\n🍀 Más de 2,5 goles @1,53\n\n🔎 Por qué:\n• Han pasado de 2,5 goles 5 de los 8 últimos partidos del Chelsea.\n• Y 5 de los 8 últimos del Villa (6-0, 3-3, 4-4…).\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:00 Marcos: «Vamos con lo de hoy» (plan enseñado a las 02:04; cuotas bet365 de las 11:30)",
+    "id": "2026-12-21-pick-claude-athletic-tiros-puerta",
+    "fecha": "2026-12-21T19:45",
+    "sel": [
+      "1570494|ShotOnTarget 1x2|Home"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "texto": "Pick de LaLiga 🔥\n\n🇪🇸 Athletic Club – Real Betis · 21:00 (LaLiga)\n\n🍀 El Athletic hace más tiros a puerta @1,62\n\n🔎 Por qué:\n• El Athletic ha tirado más a puerta que su rival en 6 de sus 8 últimos partidos.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "directo": true,
+    "nota": "21/12 12:00 Marcos: «Vamos con lo de hoy» (plan enseñado a las 02:04; cuotas bet365 de las 11:30)",
+    "id": "2026-12-21-pick-claude-nico-falta",
+    "fecha": "2026-12-21T20:20",
+    "sel": [
+      "1570494|Player Fouls Committed|Nico Williams - 1"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "texto": "Pick de jugador 🎯\n\n🇪🇸 Athletic Club – Real Betis · 21:00 (LaLiga)\n\n🍀 Nico Williams hace 1 o más faltas @1,53\n\n🔎 Por qué:\n• Titular confirmado; nuestro modelo le da un 75 % de hacer al menos una falta.\n\n🧠 Stake 4/10"
   }
 ]
