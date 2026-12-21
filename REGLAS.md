@@ -16,7 +16,7 @@
 ### 🔄 REAJUSTE 11/12 21:42 (Marcos: «sí») — manda sobre lo de debajo
 | Regla | Ahora |
 |---|---|
-| Picks al día | **4-5** (mínimo 4, máximo 5; los manuales cuentan) |
+| Picks al día | **3-5** (mínimo 3, máximo 5; los manuales cuentan). 21/12, Marcos: «sí» a «mejor 3 picks buenos que 5 forzados» tras dos días regulares; solo picks donde coinciden datos del equipo, cuota de bet365 y modelo; plan cerrado la noche antes y sin cambios de última hora salvo alineación |
 | Variedad | **como mucho 2 del mismo tipo** al día: resultado · goles · córners · faltas · tiros |
 | Listón equipo | 75 % y ventaja ≥ 5 puntos sobre 1/cuota |
 | Listón jugador (y +2,5 goles) | **78 %** (antes 82) y ventaja ≥ 8; castigo de muestra solo con < 6 partidos (−5) |

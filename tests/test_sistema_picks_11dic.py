@@ -60,9 +60,9 @@ class MinimoDiario(unittest.TestCase):
         return {"id": f"2026-12-14-pick-seguro-{i}", "_auto": True, "sel": [sel], "cuotas": [cuota], "prob_estimada": prob}
 
     def test_minimos(self):
-        self.assertEqual(SP.minimo_dia("2026-12-14"), 4)   # lunes
-        self.assertEqual(SP.minimo_dia("2026-12-12"), 4)   # sábado
-        self.assertEqual(SP.minimo_dia("2026-12-13"), 4)   # domingo
+        self.assertEqual(SP.minimo_dia("2026-12-14"), 3)   # lunes (21/12: 3-5 al día)
+        self.assertEqual(SP.minimo_dia("2026-12-12"), 3)   # sábado
+        self.assertEqual(SP.minimo_dia("2026-12-13"), 3)   # domingo
 
     def test_completa_hasta_el_minimo(self):
         posts = [self.post(1, "1|Total - Home|Over 0.5", 1.40, 0.82),      # pasa
@@ -74,7 +74,7 @@ class MinimoDiario(unittest.TestCase):
         self.assertEqual(plan["2026-12-14-pick-seguro-1"][0], "sale")
         self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "no")      # 21:42: ya hay 2 de goles
         self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "menor")
-        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "menor")
+        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "no")       # 21/12: mínimo 3 (ya hay 3)
         self.assertEqual(plan["2026-12-14-pick-seguro-5"][0], "sale")    # 21:42: ambos marcan sí vuelve
 
     def test_los_manuales_cuentan(self):

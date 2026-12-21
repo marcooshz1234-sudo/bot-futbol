@@ -205,7 +205,7 @@ def apuntar(p, ahora=None):
 # Mínimo de picks sueltos en Telegram (los del bot + los puestos a mano; la escalera no cuenta): entre semana 3, sábado
 # y domingo 5. Primero salen los que pasan el listón; si no llegan, se completa con los siguientes mejores (nunca
 # prohibidos, con cuota 1,35-1,80 y sin chocar por partido), marcados como «menor confianza».
-MINIMO = {"semana": 4, "finde": 4}   # 11/12 21:42: 4-5 al día
+MINIMO = {"semana": 3, "finde": 3}   # 11/12 21:42: 4-5 al día; 21/12 13:42 (Marcos «sí»): 3-5 al día, mejor 3 buenos que 5 forzados
 ETIQUETA = "🟡 Pick de menor confianza"
 
 
