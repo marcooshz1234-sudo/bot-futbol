@@ -41811,7 +41811,7 @@
     ],
     "cuotas": [
       1.91,
-      2.7,
+      2.62,
       1.83,
       1.73,
       1.95,
@@ -41826,7 +41826,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-21T13:12"
   },
   {
     "id": "2026-12-21-combi-loca",
