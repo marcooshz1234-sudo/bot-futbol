@@ -1,18 +1,6 @@
 {
  "informe": "2026-12-20",
  "vistos": {
-  "prensa-1570501-344695d2": "2026-12-18T01:04",
-  "prensa-1570502-IñigoVicente": "2026-12-18T01:04",
-  "prensa-1570495-4abf89ae": "2026-12-18T01:04",
-  "prensa-1570495-78c91b2a": "2026-12-18T01:04",
-  "prensa-1557524-0d8c99ea": "2026-12-18T01:04",
-  "prensa-1557524-OMcBurnie": "2026-12-18T01:04",
-  "prensa-1557523-ee7d29ba": "2026-12-18T01:04",
-  "prensa-1575261-RobertoFernández": "2026-12-18T01:04",
-  "prensa-1550244-RobertoFernández": "2026-12-18T01:04",
-  "prensa-1550238-e7d5b0ec": "2026-12-18T01:04",
-  "bucle-avisos-2026121801": "2026-12-18T01:04",
-  "bucle-combis_semana-2026121801": "2026-12-18T01:04",
   "prensa-1570077-3b313ceb": "2026-12-18T01:57",
   "bucle-avisos-2026121802": "2026-12-18T02:06",
   "bucle-combis_semana-2026121802": "2026-12-18T02:06",
@@ -349,6 +337,14 @@
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 7.5): Vamos con el pick de hoy familia 🔥"
   },
   {
+   "clave": "repe-2026-12-21-1570494|Double Chance|Draw/Away",
+   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2330-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-21-1570074|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100)"
+  },
+  {
    "clave": "repe-2026-12-21-1570494|Away Player Shots|Nelson Deossa - 2",
    "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2330-escudos, estrella-1570494)"
   },
@@ -359,14 +355,6 @@
   {
    "clave": "repe-2026-12-21-1557521|Double Chance|Draw/Away",
    "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0100-x50)"
-  },
-  {
-   "clave": "repe-2026-12-21-1570494|Double Chance|Draw/Away",
-   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2330-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-21-1570074|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 21/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-21-1570494|Goals Over/Under - Second Half|Over 1.5",
@@ -393,7 +381,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-21T01:01",
+ "revisado": "2026-12-21T01:11",
  "historial": [
   {
    "hora": "2026-12-21T01:01",
