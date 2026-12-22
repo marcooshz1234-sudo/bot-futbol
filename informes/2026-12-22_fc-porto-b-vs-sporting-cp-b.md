@@ -1,20 +1,20 @@
 # FC Porto B – Sporting CP B
 **Segunda Liga** · Regular Season - 15 · 22/12/2026 19:00 (hora España) · Estadio Dr. Jorge Sampaio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 14:41._
 
 ## Cuotas Bet365
-_Actualizadas: 22/12 07:51_
+_Actualizadas: 22/12 14:40_
 
-- **1X2:** 1 **3.70**  ·  X **3.50**  ·  2 **1.80**
+- **1X2:** 1 **3.60**  ·  X **3.50**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.83**  ·  12 **1.25**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.73** · menos **2.08**
-    - 3,5: más **2.75** · menos **1.40**
-    - 4,5: más **5.50** · menos **1.14**
+    - 2,5: más **1.70** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
@@ -42,8 +42,8 @@ _Actualizadas: 22/12 07:51_
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **2.25**  ·  2 **1.50**
-- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.75**
+- **To Win Either Half:** 1 **2.25**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.62**
 - **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
 - **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.60**  ·  Home/No **7.00**  ·  Draw/No **13.00**  ·  Away/No **3.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**

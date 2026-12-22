@@ -1,7 +1,7 @@
 # Fulham – Brighton
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 14:41._
 
 ## Cuotas Bet365
 _Actualizadas: 22/12 01:29_

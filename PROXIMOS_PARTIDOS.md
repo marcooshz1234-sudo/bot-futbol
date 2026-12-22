@@ -1,12 +1,12 @@
 # Próximos partidos
 
-_Actualizado el 22/12/2026 07:52 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 22/12/2026 14:41 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 22/12
-- 19:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-22_fc-porto-b-vs-sporting-cp-b.md) · 1X2: 3.70 / 3.50 / 1.80
-- 19:45 · Primeira Liga · [SC Braga – Academico Viseu](informes/2026-12-22_sc-braga-vs-academico-viseu.md) · 1X2: 1.42 / 4.50 / 7.50
-- 21:45 · Primeira Liga · [Sporting CP – Estoril](informes/2026-12-22_sporting-cp-vs-estoril.md) · 1X2: 1.18 / 7.00 / 13.00
+- 19:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-22_fc-porto-b-vs-sporting-cp-b.md) · 1X2: 3.60 / 3.50 / 1.80
+- 19:45 · Primeira Liga · [SC Braga – Academico Viseu](informes/2026-12-22_sc-braga-vs-academico-viseu.md) · 1X2: 1.45 / 4.50 / 6.25
+- 21:45 · Primeira Liga · [Sporting CP – Estoril](informes/2026-12-22_sporting-cp-vs-estoril.md) · 1X2: 1.18 / 7.50 / 13.00
 
 ## Miércoles 23/12
 - 19:00 · Segunda Liga · [Portimonense – Lusitânia Lourosa](informes/2026-12-23_portimonense-vs-lusitania-lourosa.md) · 1X2: 2.20 / 2.90 / 3.10

@@ -20,13 +20,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.9,
-   "temperatura": 14.7
+   "viento_kmh": 4.5,
+   "temperatura": 14.4
   },
   "arbitro": {
    "nombre": "Carlos Macedo",
-   "partidos": 6,
-   "tarjetas": 4.0
+   "partidos": 7,
+   "tarjetas": 4.3
   }
  },
  "1576572": {
@@ -50,8 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.0,
-   "temperatura": 10.8
+   "viento_kmh": 8.4,
+   "temperatura": 11.0
   }
  },
  "1575574": {
@@ -75,8 +75,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.9,
-   "temperatura": 9.7
+   "viento_kmh": 4.0,
+   "temperatura": 9.9
   }
  },
  "1575580": {
@@ -100,12 +100,12 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.3,
+   "viento_kmh": 6.4,
    "temperatura": 12.2
   },
   "arbitro": {
    "nombre": "David Rafael Oliveira da Silva",
-   "partidos": 9,
+   "partidos": 10,
    "tarjetas": 6.0
   }
  },
@@ -130,8 +130,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.1,
-   "temperatura": 11.6
+   "viento_kmh": 9.3,
+   "temperatura": 12.4
   },
   "arbitro": {
    "nombre": "Jose Bessa",
@@ -166,7 +166,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.0,
+   "viento_kmh": 8.1,
    "temperatura": 12.3
   },
   "arbitro": {

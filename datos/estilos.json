@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22 07:52",
+ "generado": "2026-12-22 14:41",
  "estilos": {
   "datos-rachas": {
    "nota": 1.011,
@@ -464,7 +464,7 @@
    "verdes": 0
   },
   "pick-seguro-2": {
-   "nota": 3.391,
+   "nota": 3.141,
    "posts_threads": 3,
    "resultados": 1,
    "verdes": 1
@@ -572,9 +572,9 @@
    "verdes": 0
   },
   "loca-th-noche-2100-x100": {
-   "nota": 0.541,
+   "nota": 0.666,
    "posts_threads": 26,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "loca-th-noche-2130-ganaambos": {
@@ -2096,9 +2096,9 @@
    "verdes": 0
   },
   "loca-th-noche-2130-picks": {
-   "nota": 0.75,
+   "nota": 0.875,
    "posts_threads": 1,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "loca-th-0400-picks": {
