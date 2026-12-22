@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.5,
-   "temperatura": 14.4
+   "viento_kmh": 2.5,
+   "temperatura": 14.2
   },
   "arbitro": {
    "nombre": "Carlos Macedo",
@@ -50,33 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.4,
-   "temperatura": 11.0
-  }
- },
- "1575574": {
-  "local": {
-   "nombre": "SC Braga",
-   "dias_desde": 4,
-   "ultimo_europa": "Conference League",
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 8,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "Academico Viseu",
-   "dias_desde": 10,
-   "ultimo_europa": null,
-   "dias_hasta": 11,
-   "siguiente_europa": null,
-   "puesto": 7,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 9.9
+   "viento_kmh": 5.4,
+   "temperatura": 9.6
   }
  },
  "1575580": {
@@ -100,79 +75,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.4,
-   "temperatura": 12.2
+   "viento_kmh": 6.6,
+   "temperatura": 12.4
   },
   "arbitro": {
    "nombre": "David Rafael Oliveira da Silva",
    "partidos": 10,
    "tarjetas": 6.0
-  }
- },
- "1576568": {
-  "local": {
-   "nombre": "FC Porto B",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 17,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "Sporting CP B",
-   "dias_desde": 9,
-   "ultimo_europa": null,
-   "dias_hasta": 8,
-   "siguiente_europa": null,
-   "puesto": 3,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 9.3,
-   "temperatura": 12.4
-  },
-  "arbitro": {
-   "nombre": "Jose Bessa",
-   "partidos": 4,
-   "tarjetas": 6.0
-  },
-  "cuotas": {
-   "Away": [
-    2.05,
-    1.8
-   ]
-  }
- },
- "1576569": {
-  "local": {
-   "nombre": "União de Leiria",
-   "dias_desde": 4,
-   "ultimo_europa": null,
-   "dias_hasta": 8,
-   "siguiente_europa": null,
-   "puesto": 10,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "Felgueiras 1932",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 16,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 8.1,
-   "temperatura": 12.3
-  },
-  "arbitro": {
-   "nombre": "D. Rosa",
-   "partidos": 5,
-   "tarjetas": 5.4
   }
  }
 }

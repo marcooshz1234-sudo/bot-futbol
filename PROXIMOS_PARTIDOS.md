@@ -1,11 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 22/12/2026 14:55 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 22/12/2026 21:30 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 22/12
-- 19:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-22_fc-porto-b-vs-sporting-cp-b.md) · 1X2: 3.60 / 3.50 / 1.80
-- 19:45 · Primeira Liga · [SC Braga – Academico Viseu](informes/2026-12-22_sc-braga-vs-academico-viseu.md) · 1X2: 1.45 / 4.50 / 6.25
 - 21:45 · Primeira Liga · [Sporting CP – Estoril](informes/2026-12-22_sporting-cp-vs-estoril.md) · 1X2: 1.18 / 7.50 / 13.00
 
 ## Miércoles 23/12
@@ -67,3 +65,16 @@ _Actualizado el 22/12/2026 14:55 (hora España). Partidos guardados en la base d
 - 21:15 · Premier League · [Everton – Manchester City](informes/2026-12-29_everton-vs-manchester-city.md) · 1X2: 4.50 / 4.00 / 1.65
 - 21:15 · Championship · [Southampton – West Ham](informes/2026-12-29_southampton-vs-west-ham.md)
 - 21:45 · Primeira Liga · [Benfica – Sporting CP](informes/2026-12-29_benfica-vs-sporting-cp.md) · 1X2: 1.70 / 3.90 / 4.33
+
+## Miércoles 30/12
+- 19:00 · Segunda Liga · [Feirense – Tondela](informes/2026-12-30_feirense-vs-tondela.md)
+- 19:00 · Segunda Liga · [Benfica B – Sporting CP B](informes/2026-12-30_benfica-b-vs-sporting-cp-b.md)
+- 20:30 · Premier League · [Manchester United – Sunderland](informes/2026-12-30_manchester-united-vs-sunderland.md)
+- 20:30 · Premier League · [Newcastle – Nottingham Forest](informes/2026-12-30_newcastle-vs-nottingham-forest.md)
+- 20:30 · Premier League · [Fulham – Arsenal](informes/2026-12-30_fulham-vs-arsenal.md)
+- 20:30 · Premier League · [Crystal Palace – Bournemouth](informes/2026-12-30_crystal-palace-vs-bournemouth.md)
+- 20:30 · Premier League · [Coventry – Brentford](informes/2026-12-30_coventry-vs-brentford.md)
+- 21:15 · Premier League · [Ipswich – Chelsea](informes/2026-12-30_ipswich-vs-chelsea.md)
+- 21:15 · Premier League · [Aston Villa – Liverpool](informes/2026-12-30_aston-villa-vs-liverpool.md)
+- 21:15 · Primeira Liga · [Estoril – Alverca](informes/2026-12-30_estoril-vs-alverca.md)
+- 21:15 · Segunda Liga · [Lusitânia Lourosa – União de Leiria](informes/2026-12-30_lusitania-lourosa-vs-uniao-de-leiria.md)
