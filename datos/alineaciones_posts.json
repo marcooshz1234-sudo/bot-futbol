@@ -1658,19 +1658,160 @@
    }
   },
   "1576568": {
-   "hora": "2026-12-22T18:33:30.034688+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-22T18:43:35.808823+01:00",
+   "xi": [
+    "Andorinha",
+    "Dinis",
+    "António Ribeiro",
+    "Luís Gomes",
+    "Martim Cunha",
+    "João Pedro Moreira Teixeira",
+    "Kauê",
+    "Gabriel Veron",
+    "Mateus Mide",
+    "André Miranda",
+    "E. Ferreira",
+    "Francisco Silva",
+    "Bruno Ramos",
+    "Rafael Mota",
+    "Lucas Taibo",
+    "Paulo Cardoso",
+    "M. Tanlongo",
+    "Samuel Justo",
+    "M. Zekri",
+    "Rodrigo Rodrigues",
+    "Rafael Ferreira Nel",
+    "Mauro Couto"
+   ],
+   "banquillo": [
+    "Duarte Cunha",
+    "Bernardo Lima",
+    "B. Caicedo",
+    "Goncalo Fontes",
+    "G. Silva",
+    "Y. Pereira",
+    "Gonçalo Ribeiro",
+    "T. Melnichenko",
+    "T. Silva",
+    "M. Alassane Niang",
+    "salvador gomes",
+    "Cardoso Varela",
+    "L. Petric",
+    "Gabriel Silva",
+    "Z. Bafdili",
+    "I. da Silva Mendes",
+    "D. Coxi",
+    "Kauã Oliveira",
+    "Rodrigo Dias",
+    "Guilherme Meireles Pires",
+    "M. Sanha",
+    "Rayhan Momade",
+    "C. Pascoal",
+    "Rafael Camacho"
+   ],
+   "equipos": {
+    "243": [
+     {
+      "n": "Andorinha",
+      "pos": "G"
+     },
+     {
+      "n": "Dinis",
+      "pos": "D"
+     },
+     {
+      "n": "António Ribeiro",
+      "pos": "D"
+     },
+     {
+      "n": "Luís Gomes",
+      "pos": "D"
+     },
+     {
+      "n": "Martim Cunha",
+      "pos": "D"
+     },
+     {
+      "n": "João Pedro Moreira Teixeira",
+      "pos": "M"
+     },
+     {
+      "n": "Kauê",
+      "pos": "M"
+     },
+     {
+      "n": "Gabriel Veron",
+      "pos": "F"
+     },
+     {
+      "n": "Mateus Mide",
+      "pos": "F"
+     },
+     {
+      "n": "André Miranda",
+      "pos": "F"
+     },
+     {
+      "n": "E. Ferreira",
+      "pos": "F"
+     }
+    ],
+    "761": [
+     {
+      "n": "Francisco Silva",
+      "pos": "G"
+     },
+     {
+      "n": "Bruno Ramos",
+      "pos": "D"
+     },
+     {
+      "n": "Rafael Mota",
+      "pos": "D"
+     },
+     {
+      "n": "Lucas Taibo",
+      "pos": "D"
+     },
+     {
+      "n": "Paulo Cardoso",
+      "pos": "M"
+     },
+     {
+      "n": "M. Tanlongo",
+      "pos": "M"
+     },
+     {
+      "n": "Samuel Justo",
+      "pos": "M"
+     },
+     {
+      "n": "M. Zekri",
+      "pos": "D"
+     },
+     {
+      "n": "Rodrigo Rodrigues",
+      "pos": "M"
+     },
+     {
+      "n": "Rafael Ferreira Nel",
+      "pos": "F"
+     },
+     {
+      "n": "Mauro Couto",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1576569": {
-   "hora": "2026-12-22T18:33:30.034688+01:00",
+   "hora": "2026-12-22T18:43:35.808823+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575574": {
-   "hora": "2026-12-22T18:33:30.034688+01:00",
+   "hora": "2026-12-22T18:43:35.808823+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
