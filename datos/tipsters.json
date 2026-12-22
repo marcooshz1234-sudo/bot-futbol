@@ -12298,5 +12298,27 @@
    2,
    1
   ]
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11802",
+  "dia": "2026-12-22",
+  "local": "SC Braga",
+  "visitante": "Academico Viseu",
+  "partido_id": 1575574,
+  "texto": "Gana el SC Braga",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.42,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Primeira Liga",
+   "cuota_bet365": 1.45,
+   "prob_cuota": 0.704,
+   "prob_pinnacle": 0.686,
+   "valor_pinnacle": -0.026
+  }
  }
 ]

@@ -63,6 +63,15 @@
    "resueltos_con_cuota": 14,
    "prob_cuota": 8.034
   },
+  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
+   "n": 23,
+   "verdes": 16,
+   "rojos": 5,
+   "nulos": 0,
+   "unidades": 8.79,
+   "resueltos_con_cuota": 20,
+   "prob_cuota": 10.478
+  },
   "TipsPro🤙": {
    "n": 22,
    "verdes": 12,
@@ -71,15 +80,6 @@
    "unidades": 2.22,
    "resueltos_con_cuota": 12,
    "prob_cuota": 8.568
-  },
-  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 22,
-   "verdes": 16,
-   "rojos": 5,
-   "nulos": 0,
-   "unidades": 8.79,
-   "resueltos_con_cuota": 20,
-   "prob_cuota": 10.478
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -276,7 +276,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 76,
+   "n": 77,
    "verdes": 50,
    "rojos": 21,
    "nulos": 0,
@@ -2003,6 +2003,13 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.885
   },
+  "SC Braga": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Valencia": {
    "n": 2,
    "verdes": 0,
@@ -2440,13 +2447,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.452
   },
-  "SC Braga": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "CS Corvinul Hunedoara": {
    "n": 1,
    "verdes": 1,
@@ -2511,7 +2511,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 278,
+   "n": 279,
    "verdes": 124,
    "rojos": 60,
    "nulos": 0,
@@ -2603,7 +2603,7 @@
    "prob_cuota": 8.821
   },
   "<1,50": {
-   "n": 79,
+   "n": 80,
    "verdes": 38,
    "rojos": 16,
    "nulos": 0,
@@ -2782,6 +2782,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.456
   },
+  "Primeira Liga": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.61,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.621
+  },
   "Liga I": {
    "n": 2,
    "verdes": 2,
@@ -2815,15 +2824,6 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
-  },
-  "Primeira Liga": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.61,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.621
   }
  },
  "lado": {
@@ -2837,7 +2837,7 @@
    "prob_cuota": 43.109
   },
   "local": {
-   "n": 123,
+   "n": 124,
    "verdes": 78,
    "rojos": 36,
    "nulos": 0,
@@ -2857,7 +2857,7 @@
  },
  "por_que": {
   "—": {
-   "n": 383,
+   "n": 384,
    "verdes": 127,
    "rojos": 73,
    "nulos": 0,
@@ -2940,7 +2940,7 @@
    "prob_cuota": 125.36
   },
   "sin valor": {
-   "n": 13,
+   "n": 14,
    "verdes": 10,
    "rojos": 3,
    "nulos": 0,
