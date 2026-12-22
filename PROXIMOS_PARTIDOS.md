@@ -1,10 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 22/12/2026 21:30 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 23/12/2026 00:00 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Martes 22/12
-- 21:45 · Primeira Liga · [Sporting CP – Estoril](informes/2026-12-22_sporting-cp-vs-estoril.md) · 1X2: 1.18 / 7.50 / 13.00
 
 ## Miércoles 23/12
 - 19:00 · Segunda Liga · [Portimonense – Lusitânia Lourosa](informes/2026-12-23_portimonense-vs-lusitania-lourosa.md) · 1X2: 2.20 / 2.90 / 3.10

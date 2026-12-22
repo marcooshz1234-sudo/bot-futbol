@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.5,
-   "temperatura": 14.2
+   "viento_kmh": 4.0,
+   "temperatura": 14.5
   },
   "arbitro": {
    "nombre": "Carlos Macedo",
@@ -50,38 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
+   "viento_kmh": 5.8,
    "temperatura": 9.6
-  }
- },
- "1575580": {
-  "local": {
-   "nombre": "Sporting CP",
-   "dias_desde": 6,
-   "ultimo_europa": null,
-   "dias_hasta": 7,
-   "siguiente_europa": null,
-   "puesto": 3,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "Estoril",
-   "dias_desde": 10,
-   "ultimo_europa": null,
-   "dias_hasta": 7,
-   "siguiente_europa": null,
-   "puesto": 18,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 6.6,
-   "temperatura": 12.4
-  },
-  "arbitro": {
-   "nombre": "David Rafael Oliveira da Silva",
-   "partidos": 10,
-   "tarjetas": 6.0
   }
  }
 }

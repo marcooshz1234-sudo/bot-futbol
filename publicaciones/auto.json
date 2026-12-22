@@ -43291,6 +43291,116 @@
     ]
   },
   {
+    "id": "2026-12-27-ganadores-premier",
+    "fecha": "2026-12-27T09:00",
+    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man United - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n\n🍀 ¿QUIÉN SE APUNTA? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1557528|Match Winner|Away",
+      "1557534|Match Winner|Home",
+      "1557529|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.62,
+      2.05,
+      1.42
+    ],
+    "ganadores_img": {
+      "titulo": "PREMIER LEAGUE",
+      "liga": 39,
+      "filas": [
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/49.png",
+          "nombre": "Chelsea",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/33.png",
+          "nombre": "Man United",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
+          "nombre": "Arsenal",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
+  },
+  {
+    "id": "2026-12-27-pick-seguro",
+    "fecha": "2026-12-27T10:30",
+    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00\n\n🍀 Ambos marcan en Crystal Palace–Arsenal @1,75\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Crystal Palace llevan 3,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557529|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.75
+    ]
+  },
+  {
+    "id": "2026-12-27-pick-seguro-3",
+    "fecha": "2026-12-27T12:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Brandon Thomas-Asante: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557528|Home Player Shots|Brandon Thomas-Asante - 2"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-27-pick-seguro-4",
+    "fecha": "2026-12-27T13:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 James McAtee: 1+ tiro @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557534|Away Player Shots|James McAtee - 1"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-27-combi-tres",
+    "fecha": "2026-12-27T13:30",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace marca\n\n📈 Cuota @2,14\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557528|Total - Home|Over 0.5",
+      "1557529|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.53
+    ],
+    "solo_redes": true
+  },
+  {
     "id": "2026-12-29-pick-seguro",
     "fecha": "2026-12-29T10:30",
     "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Tottenham–Brighton @1,50\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Brighton llevan 2,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza",

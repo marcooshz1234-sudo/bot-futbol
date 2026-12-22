@@ -1,7 +1,7 @@
 # Chaves – Torreense
 **Segunda Liga** · Regular Season - 16 · 27/12/2026 12:00 (hora España) · Estadio Municipal de Chaves
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

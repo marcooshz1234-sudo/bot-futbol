@@ -1,7 +1,7 @@
 # Wrexham – Blackburn
 **Championship** · Regular Season - 24 · 29/12/2026 19:00 (hora España) · Racecourse Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
