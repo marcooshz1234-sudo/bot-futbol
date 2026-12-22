@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48203",
-   "fecha": "2026-12-16T12:49",
-   "texto": "🧠 STAKE 3 (Invertimos 3%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable",
-   "foto": false,
-   "visto": "2026-12-16T12:52"
-  },
-  {
    "id": "-1001468963672/48202",
    "fecha": "2026-12-16T12:49",
    "texto": "",
@@ -2972,6 +2965,13 @@
    "texto": "¡RECLAMARLA QUE ES VERDE!",
    "foto": false,
    "visto": "2026-12-22T23:16"
+  },
+  {
+   "id": "-1001468963672/48416",
+   "fecha": "2026-12-22T23:17",
+   "texto": "Tenéis que reclamarla en el chat",
+   "foto": false,
+   "visto": "2026-12-22T23:27"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -21028,20 +21028,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/161",
-   "fecha": "2026-12-04T11:01",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-04T11:12"
-  },
-  {
-   "id": "-1003548284566/162",
-   "fecha": "2026-12-04T11:03",
-   "texto": "Buenos días familia ☀️\n\nAyer día bastante bueno donde acertamos 1/1 en fútbol ✅ y 2/3 en NBA y 3/3 en fijas de Threads ✅✅✅\n\nHoy tenemos fútbol y poco NBA 🫡\n\nVAMOS A POR EL DÍA DE HOY 💪🏻💪🏻💪🏻",
-   "foto": false,
-   "visto": "2026-12-04T11:12"
-  },
-  {
    "id": "-1003548284566/163",
    "fecha": "2026-12-04T18:43",
    "texto": "BAYERN VS PADERBORN (BUNDESLIGA)\n\n➡️ Gana Bayern ✅\n\n➡️ Ambos reciben tarjeta 🪓\n\n📊 CUOTA 2.00\n\n🔞 JUEGO RESPONSABLE",
@@ -22540,6 +22526,22 @@
    "texto": "Nada gente mala suerte, vamos con lo importante la NBA 💪🏻💪🏻💪🏻",
    "foto": false,
    "visto": "2026-12-22T23:16"
+  },
+  {
+   "id": "-1003548284566/364",
+   "fecha": "2026-12-22T23:18",
+   "texto": "RAPTORS VS WIZARDS (NBA)\n\n➡️ Anthony Davis 20+ puntos 🏀\n\n➡️ Trae Young 2+ triples 3️⃣\n\n📊 CUOTA 1.95\n\n🔞 JUEGO RESPONSABLE",
+   "foto": true,
+   "visto": "2026-12-22T23:27",
+   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__364.jpg"
+  },
+  {
+   "id": "-1003548284566/365",
+   "fecha": "2026-12-22T23:27",
+   "texto": "PISTONS VS THUNDER (NBA)\n\n➡️Duncan Robinson 10+ puntos 🏀\n\n➡️ Isaiah Joe 3+ triples 3️⃣\n\n📊 CUOTA 1.90\n\n🔞 JUEGO RESPONSABLE",
+   "foto": true,
+   "visto": "2026-12-22T23:27",
+   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__365.jpg"
   }
  ],
  "OC TIPSTER": [
