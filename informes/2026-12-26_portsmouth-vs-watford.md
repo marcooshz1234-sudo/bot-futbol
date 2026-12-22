@@ -1,34 +1,37 @@
 # Portsmouth – Watford
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Fratton Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 06:30_
+_Actualizadas: 22/12 07:51_
 
-- **1X2:** 1 **1.85**  ·  X **3.50**  ·  2 **4.00**
-- **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
+- **1X2:** 1 **1.95**  ·  X **3.40**  ·  2 **3.70**
+- **Doble oportunidad:** 1X **1.28**  ·  12 **1.30**  ·  X2 **1.80**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
-    - 1,5: más **1.33** · menos **3.40**
-    - 2,5: más **2.00** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.30**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.10** · menos **1.73**
+    - 3,5: más **3.75** · menos **1.28**
     - 4,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
-    - 0,5: más **1.20** · menos **4.33**
+    - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.00** · menos **1.22**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.50** · menos **2.50**
-    - 1,5: más **3.50** · menos **1.28**
-    - 2,5: más **11.00** · menos **1.05**
-- **1X2 descanso:** 1 **2.50**  ·  X **2.20**  ·  2 **4.50**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 9,5: más **1.91** · menos **1.80**
+- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.20**
+- **1X2 descanso:** 1 **2.60**  ·  X **2.20**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
@@ -36,14 +39,19 @@ _Actualizadas: 21/12 06:30_
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **1.50**  ·  2 **2.50**
-- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **6.00**
-- **Win Both Halves:** 1 **5.50**  ·  2 **17.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.00**  ·  Home/No **3.00**  ·  Draw/No **9.50**  ·  Away/No **7.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.25**
-- **Away Player Shots On Target Total:** Travis Akomeah **26.00**  ·  Rocco Robert Shein **41.00**  ·  Hector Kyprianou **41.00**  ·  Odin Bailey **51.00**  ·  Keshi Anderson **21.00**  ·  James Clarridge **21.00**  ·  John Swift **41.00**  ·  Krepin Diatta **126.00**  ·  Harvey Blair **41.00**  ·  Josh Murphy **34.00**  ·  Terry Devlin **41.00**  ·  Marlon Pack **34.00**  ·  Regan Poole **29.00**  ·  Conor Shaughnessy **21.00**  ·  Zak Swanson **17.00**  ·  Ebou Adams **23.00**  ·  Kwadwo Baah **29.00**  ·  Edo Kayembe **67.00**  ·  Rocco Vata **23.00**  ·  Jeremy Ngakia **101.00**  ·  Matthew Pollock **21.00**  ·  Abu Kamara **29.00**  ·  Othmane Maamma **34.00**  ·  Soumaila Coulibaly **26.00**  ·  Ryan Kavuma-McQueen **26.00**  ·  Martin Payero **29.00**  ·  Madiodio Dia **23.00**  ·  Jack Grieves **34.00**  ·  Omar Traore **101.00**  ·  Marc Bola **126.00**  ·  Tyrese Shade **26.00**  ·  Ashton Sizer **19.00**  ·  Thomas Waddingham **13.00**  ·  Eoin Kenny **15.00**  ·  Branimar Mlacic **26.00**  ·  Adrian Segecic **17.00**  ·  Luca Kjerrumgaard **17.00**  ·  Mamadou Doumbia **21.00**  ·  Brandon Downey **19.00**  ·  Kevin Keben **26.00**  ·  Stephy Mavididi **21.00**  ·  Edoardo Bove **81.00**  ·  Colby Bishop **8.00**  ·  Myron Boadu **19.00**  ·  Iker Bravo **34.00**  ·  Jordan Zemura **126.00**  ·  Franco Umeh **21.00**  ·  Amin Nabizada **17.00**  ·  Iyad Mohamed **29.00**
-- **Anytime Goal Scorer:** Travis Akomeah **17.00**  ·  Rocco Robert Shein **7.50**  ·  Hector Kyprianou **13.00**  ·  Odin Bailey **6.00**  ·  Keshi Anderson **4.50**  ·  James Clarridge **17.00**  ·  John Swift **4.50**  ·  Krepin Diatta **13.00**  ·  Harvey Blair **4.50**  ·  Josh Murphy **3.20**  ·  Terry Devlin **7.00**  ·  Marlon Pack **7.50**  ·  Regan Poole **13.00**  ·  Conor Shaughnessy **9.00**  ·  Zak Swanson **7.00**  ·  Ebou Adams **6.00**  ·  Kwadwo Baah **5.50**  ·  Edo Kayembe **7.50**  ·  Rocco Vata **5.00**  ·  Jeremy Ngakia **11.00**  ·  Matthew Pollock **17.00**  ·  Abu Kamara **5.00**  ·  Othmane Maamma **5.50**  ·  Soumaila Coulibaly **17.00**  ·  Ryan Kavuma-McQueen **3.00**  ·  Martin Payero **5.50**  ·  Madiodio Dia **10.00**  ·  Jack Grieves **5.50**  ·  Omar Traore **11.00**  ·  Marc Bola **13.00**  ·  Tyrese Shade **3.60**  ·  Ashton Sizer **8.50**  ·  Thomas Waddingham **2.88**  ·  Eoin Kenny **3.00**  ·  Albert Eames **17.00**  ·  Branimar Mlacic **19.00**  ·  Adrian Segecic **3.60**  ·  Luca Kjerrumgaard **4.50**  ·  Mamadou Doumbia **4.50**  ·  Brandon Downey **3.75**  ·  Kevin Keben **19.00**  ·  Stephy Mavididi **4.00**  ·  Edoardo Bove **10.00**  ·  Colby Bishop **2.88**  ·  Myron Boadu **3.75**  ·  Iker Bravo **4.50**  ·  Jordan Zemura **13.00**  ·  Franco Umeh **3.75**  ·  Amin Nabizada **4.50**  ·  Iyad Mohamed **6.00**
-- **Player to Score or Assist:** Travis Akomeah **9.00**  ·  Rocco Robert Shein **3.10**  ·  Hector Kyprianou **7.50**  ·  Odin Bailey **3.20**  ·  Keshi Anderson **2.40**  ·  James Clarridge **11.00**  ·  John Swift **2.75**  ·  Krepin Diatta **5.50**  ·  Harvey Blair **2.62**  ·  Josh Murphy **2.05**  ·  Terry Devlin **3.50**  ·  Marlon Pack **3.10**  ·  Regan Poole **8.50**  ·  Conor Shaughnessy **5.50**  ·  Zak Swanson **3.50**  ·  Ebou Adams **4.75**  ·  Kwadwo Baah **3.25**  ·  Edo Kayembe **4.50**  ·  Rocco Vata **3.10**  ·  Jeremy Ngakia **4.75**  ·  Matthew Pollock **8.50**  ·  Abu Kamara **2.40**  ·  Othmane Maamma **3.40**  ·  Soumaila Coulibaly **9.00**  ·  Ryan Kavuma-McQueen **2.05**  ·  Martin Payero **3.25**  ·  Madiodio Dia **6.00**  ·  Jack Grieves **3.75**  ·  Omar Traore **6.50**  ·  Marc Bola **6.00**  ·  Tyrese Shade **2.30**  ·  Ashton Sizer **5.50**  ·  Thomas Waddingham **2.10**  ·  Eoin Kenny **2.30**  ·  Albert Eames **6.00**  ·  Branimar Mlacic **11.00**  ·  Adrian Segecic **2.30**  ·  Luca Kjerrumgaard **3.40**  ·  Mamadou Doumbia **3.10**  ·  Brandon Downey **2.20**  ·  Kevin Keben **10.00**  ·  Stephy Mavididi **3.00**  ·  Edoardo Bove **4.50**  ·  Colby Bishop **2.05**  ·  Myron Boadu **2.88**  ·  Iker Bravo **2.88**  ·  Jordan Zemura **5.50**  ·  Franco Umeh **2.38**  ·  Amin Nabizada **3.10**  ·  Iyad Mohamed **4.33**
+- **To Win Either Half:** 1 **1.53**  ·  2 **2.25**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **5.50**
+- **Win Both Halves:** 1 **6.00**  ·  2 **15.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.50**  ·  Home/No **3.40**  ·  Draw/No **9.50**  ·  Away/No **6.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+- **Away Player Shots On Target Total:** Travis Akomeah **29.00**  ·  Rocco Robert Shein **41.00**  ·  Hector Kyprianou **41.00**  ·  Odin Bailey **51.00**  ·  Keshi Anderson **21.00**  ·  James Clarridge **23.00**  ·  John Swift **41.00**  ·  Krepin Diatta **126.00**  ·  Harvey Blair **41.00**  ·  Josh Murphy **34.00**  ·  Terry Devlin **41.00**  ·  Marlon Pack **34.00**  ·  Regan Poole **29.00**  ·  Conor Shaughnessy **21.00**  ·  Zak Swanson **17.00**  ·  Ebou Adams **23.00**  ·  Kwadwo Baah **29.00**  ·  Edo Kayembe **67.00**  ·  Rocco Vata **23.00**  ·  Jeremy Ngakia **101.00**  ·  Matthew Pollock **21.00**  ·  Abu Kamara **34.00**  ·  Othmane Maamma **29.00**  ·  Soumaila Coulibaly **29.00**  ·  Ryan Kavuma-McQueen **29.00**  ·  Martin Payero **29.00**  ·  Madiodio Dia **23.00**  ·  Jack Grieves **34.00**  ·  Omar Traore **101.00**  ·  Marc Bola **126.00**  ·  Tyrese Shade **29.00**  ·  Ashton Sizer **19.00**  ·  Thomas Waddingham **15.00**  ·  Eoin Kenny **15.00**  ·  Branimar Mlacic **23.00**  ·  Adrian Segecic **17.00**  ·  Luca Kjerrumgaard **19.00**  ·  Mamadou Doumbia **21.00**  ·  Brandon Downey **19.00**  ·  Kevin Keben **23.00**  ·  Stephy Mavididi **21.00**  ·  Edoardo Bove **81.00**  ·  Colby Bishop **8.50**  ·  Myron Boadu **17.00**  ·  Iker Bravo **34.00**  ·  Jordan Zemura **126.00**  ·  Franco Umeh **21.00**  ·  Amin Nabizada **19.00**  ·  Iyad Mohamed **29.00**
+- **Anytime Goal Scorer:** Travis Akomeah **17.00**  ·  Rocco Robert Shein **7.50**  ·  Hector Kyprianou **13.00**  ·  Odin Bailey **6.00**  ·  Keshi Anderson **4.75**  ·  James Clarridge **17.00**  ·  John Swift **4.75**  ·  Krepin Diatta **13.00**  ·  Harvey Blair **4.75**  ·  Josh Murphy **3.25**  ·  Terry Devlin **7.00**  ·  Marlon Pack **7.50**  ·  Regan Poole **13.00**  ·  Conor Shaughnessy **9.50**  ·  Zak Swanson **7.00**  ·  Ebou Adams **6.00**  ·  Kwadwo Baah **5.00**  ·  Edo Kayembe **7.50**  ·  Rocco Vata **5.00**  ·  Jeremy Ngakia **12.00**  ·  Matthew Pollock **17.00**  ·  Abu Kamara **5.50**  ·  Othmane Maamma **5.00**  ·  Soumaila Coulibaly **17.00**  ·  Ryan Kavuma-McQueen **3.10**  ·  Martin Payero **5.50**  ·  Madiodio Dia **10.00**  ·  Jack Grieves **5.50**  ·  Omar Traore **12.00**  ·  Marc Bola **13.00**  ·  Tyrese Shade **3.60**  ·  Ashton Sizer **8.50**  ·  Thomas Waddingham **3.10**  ·  Eoin Kenny **3.10**  ·  Albert Eames **17.00**  ·  Branimar Mlacic **17.00**  ·  Adrian Segecic **3.60**  ·  Luca Kjerrumgaard **4.75**  ·  Mamadou Doumbia **4.75**  ·  Brandon Downey **4.00**  ·  Kevin Keben **17.00**  ·  Stephy Mavididi **4.33**  ·  Edoardo Bove **9.50**  ·  Colby Bishop **3.10**  ·  Myron Boadu **3.60**  ·  Iker Bravo **4.75**  ·  Jordan Zemura **13.00**  ·  Franco Umeh **4.00**  ·  Amin Nabizada **4.75**  ·  Iyad Mohamed **6.00**
+- **Player to Score or Assist:** Travis Akomeah **9.00**  ·  Rocco Robert Shein **3.25**  ·  Hector Kyprianou **7.50**  ·  Odin Bailey **3.25**  ·  Keshi Anderson **2.50**  ·  James Clarridge **11.00**  ·  John Swift **2.88**  ·  Krepin Diatta **5.50**  ·  Harvey Blair **2.75**  ·  Josh Murphy **2.10**  ·  Terry Devlin **3.60**  ·  Marlon Pack **3.25**  ·  Regan Poole **8.50**  ·  Conor Shaughnessy **5.50**  ·  Zak Swanson **3.60**  ·  Ebou Adams **5.00**  ·  Kwadwo Baah **3.20**  ·  Edo Kayembe **4.50**  ·  Rocco Vata **3.20**  ·  Jeremy Ngakia **4.75**  ·  Matthew Pollock **8.50**  ·  Abu Kamara **2.60**  ·  Othmane Maamma **3.25**  ·  Soumaila Coulibaly **9.00**  ·  Ryan Kavuma-McQueen **2.10**  ·  Martin Payero **3.25**  ·  Madiodio Dia **6.00**  ·  Jack Grieves **3.75**  ·  Omar Traore **6.50**  ·  Marc Bola **6.00**  ·  Tyrese Shade **2.38**  ·  Ashton Sizer **5.50**  ·  Thomas Waddingham **2.25**  ·  Eoin Kenny **2.38**  ·  Albert Eames **6.00**  ·  Branimar Mlacic **10.00**  ·  Adrian Segecic **2.38**  ·  Luca Kjerrumgaard **3.40**  ·  Mamadou Doumbia **3.10**  ·  Brandon Downey **2.30**  ·  Kevin Keben **9.00**  ·  Stephy Mavididi **3.10**  ·  Edoardo Bove **4.33**  ·  Colby Bishop **2.20**  ·  Myron Boadu **2.75**  ·  Iker Bravo **2.88**  ·  Jordan Zemura **5.50**  ·  Franco Umeh **2.50**  ·  Amin Nabizada **3.10**  ·  Iyad Mohamed **4.33**
 
 ## Estadísticas de equipo
 | | Portsmouth (total) | Portsmouth en casa | Watford (total) | Watford fuera |

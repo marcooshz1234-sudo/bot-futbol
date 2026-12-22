@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 22/12/2026 01:29 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 22/12/2026 07:52 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 22/12
@@ -21,14 +21,14 @@ _Actualizado el 22/12/2026 01:29 (hora España). Partidos guardados en la base d
 - 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 2.10 / 3.50 / 3.20
 - 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.33 / 3.90 / 1.70
 - 16:00 · Championship · [Wolves – Swansea](informes/2026-12-26_wolves-vs-swansea.md) · 1X2: 1.53 / 4.00 / 5.75
-- 16:00 · Championship · [Cardiff – Millwall](informes/2026-12-26_cardiff-vs-millwall.md) · 1X2: 1.95 / 3.80 / 3.30
-- 16:00 · Championship · [West Ham – Norwich](informes/2026-12-26_west-ham-vs-norwich.md) · 1X2: 1.73 / 3.75 / 4.20
-- 16:00 · Championship · [Preston – Derby](informes/2026-12-26_preston-vs-derby.md) · 1X2: 2.40 / 3.40 / 2.70
+- 16:00 · Championship · [Cardiff – Millwall](informes/2026-12-26_cardiff-vs-millwall.md) · 1X2: 2.05 / 3.75 / 3.10
+- 16:00 · Championship · [West Ham – Norwich](informes/2026-12-26_west-ham-vs-norwich.md) · 1X2: 1.67 / 3.80 / 4.50
+- 16:00 · Championship · [Preston – Derby](informes/2026-12-26_preston-vs-derby.md) · 1X2: 2.38 / 3.40 / 2.80
 - 16:00 · Championship · [Blackburn – Birmingham](informes/2026-12-26_blackburn-vs-birmingham.md) · 1X2: 3.50 / 3.50 / 1.95
 - 16:00 · Championship · [QPR – Bristol City](informes/2026-12-26_qpr-vs-bristol-city.md) · 1X2: 1.62 / 3.80 / 4.75
 - 16:00 · Championship · [Stoke City – Wrexham](informes/2026-12-26_stoke-city-vs-wrexham.md) · 1X2: 2.15 / 3.10 / 3.40
-- 16:00 · Championship · [Charlton – Southampton](informes/2026-12-26_charlton-vs-southampton.md) · 1X2: 3.60 / 3.60 / 1.95
-- 16:00 · Championship · [Portsmouth – Watford](informes/2026-12-26_portsmouth-vs-watford.md) · 1X2: 1.85 / 3.50 / 4.00
+- 16:00 · Championship · [Charlton – Southampton](informes/2026-12-26_charlton-vs-southampton.md) · 1X2: 3.70 / 3.60 / 1.90
+- 16:00 · Championship · [Portsmouth – Watford](informes/2026-12-26_portsmouth-vs-watford.md) · 1X2: 1.95 / 3.40 / 3.70
 - 16:00 · Championship · [Lincoln – West Brom](informes/2026-12-26_lincoln-vs-west-brom.md) · 1X2: 3.60 / 3.40 / 1.95
 - 18:30 · Premier League · [Hull City – Liverpool](informes/2026-12-26_hull-city-vs-liverpool.md) · 1X2: 5.25 / 4.33 / 1.53
 - 21:00 · Premier League · [Newcastle – Manchester City](informes/2026-12-26_newcastle-vs-manchester-city.md) · 1X2: 3.70 / 3.90 / 1.85
@@ -37,7 +37,7 @@ _Actualizado el 22/12/2026 01:29 (hora España). Partidos guardados en la base d
 - 12:00 · Segunda Liga · [Chaves – Torreense](informes/2026-12-27_chaves-vs-torreense.md)
 - 15:00 · Premier League · [Coventry – Chelsea](informes/2026-12-27_coventry-vs-chelsea.md) · 1X2: 4.75 / 4.20 / 1.62
 - 15:00 · Segunda Liga · [AVS – FC Porto B](informes/2026-12-27_avs-vs-fc-porto-b.md)
-- 16:30 · Primeira Liga · [Santa Clara – Estrela](informes/2026-12-27_santa-clara-vs-estrela.md)
+- 16:30 · Primeira Liga · [Santa Clara – Estrela](informes/2026-12-27_santa-clara-vs-estrela.md) · 1X2: 2.00 / 3.40 / 3.60
 - 17:30 · Premier League · [Manchester United – Nottingham Forest](informes/2026-12-27_manchester-united-vs-nottingham-forest.md) · 1X2: 2.05 / 3.60 / 3.20
 - 19:00 · Segunda Liga · [Felgueiras 1932 – Academica](informes/2026-12-27_felgueiras-1932-vs-academica.md)
 - 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 6.50 / 4.33 / 1.42

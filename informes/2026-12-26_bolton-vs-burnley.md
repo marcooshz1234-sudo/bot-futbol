@@ -1,20 +1,21 @@
 # Bolton – Burnley
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Toughsheet Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 06:30_
+_Actualizadas: 22/12 07:51_
 
 - **1X2:** 1 **2.20**  ·  X **3.60**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.67**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.20** · menos **4.50**
     - 2,5: más **1.67** · menos **2.20**
     - 3,5: más **2.62** · menos **1.50**
     - 4,5: más **4.50** · menos **1.20**
-    - 5,5: más **10.00** · menos **1.06**
+    - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**

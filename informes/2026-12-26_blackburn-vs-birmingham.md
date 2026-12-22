@@ -1,10 +1,10 @@
 # Blackburn – Birmingham
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Ewood Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 06:30_
+_Actualizadas: 22/12 07:51_
 
 - **1X2:** 1 **3.50**  ·  X **3.50**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
@@ -13,7 +13,7 @@ _Actualizadas: 21/12 06:30_
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **3.20** · menos **1.36**
+    - 3,5: más **3.00** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**

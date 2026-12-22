@@ -20,7 +20,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.0,
+   "viento_kmh": 1.9,
    "temperatura": 14.7
   },
   "arbitro": {
@@ -50,8 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 13.5,
-   "temperatura": 11.4
+   "viento_kmh": 11.0,
+   "temperatura": 10.8
   }
  },
  "1575574": {
@@ -75,8 +75,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.8,
-   "temperatura": 10.1
+   "viento_kmh": 3.9,
+   "temperatura": 9.7
   }
  },
  "1575580": {
@@ -100,8 +100,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.1,
-   "temperatura": 12.4
+   "viento_kmh": 7.3,
+   "temperatura": 12.2
   },
   "arbitro": {
    "nombre": "David Rafael Oliveira da Silva",
@@ -130,8 +130,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.7,
-   "temperatura": 12.3
+   "viento_kmh": 9.1,
+   "temperatura": 11.6
   },
   "arbitro": {
    "nombre": "Jose Bessa",
@@ -166,7 +166,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.4,
+   "viento_kmh": 11.0,
    "temperatura": 12.3
   },
   "arbitro": {

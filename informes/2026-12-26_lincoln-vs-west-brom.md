@@ -1,20 +1,20 @@
 # Lincoln – West Brom
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · LNER stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 06:30_
+_Actualizadas: 22/12 07:51_
 
 - **1X2:** 1 **3.60**  ·  X **3.40**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.30**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
-    - 1,5: más **1.33** · menos **3.40**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.20**
     - 2,5: más **2.10** · menos **1.73**
     - 3,5: más **3.75** · menos **1.28**
-    - 4,5: más **7.00** · menos **1.10**
+    - 4,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22 01:31",
+ "generado": "2026-12-22 07:53",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -77,34 +77,8 @@
     "doble": null
    },
    "estilos": {
-    "atreve": {
+    "liga": {
      "picks": [
-      {
-       "partido_id": 1557535,
-       "fecha": "2026-12-26T21:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Newcastle",
-       "visitante": "Manchester City",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Newcastle o empate",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Newcastle 7/10 · Manchester City 7/10",
-       "valor_mercado": -0.03,
-       "movimiento": -0.068,
-       "cuota_inicial": 2.05,
-       "posiciones": [
-        8,
-        2,
-        20
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.607
-      },
       {
        "partido_id": 1563351,
        "fecha": "2026-12-26T16:00",
@@ -128,6 +102,30 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.598
+      },
+      {
+       "partido_id": 1563350,
+       "fecha": "2026-12-26T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Charlton",
+       "visitante": "Southampton",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Charlton–Southampton",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Charlton 6/10 · Southampton 9/10",
+       "valor_mercado": -0.023,
+       "posiciones": [
+        17,
+        5,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.614
       },
       {
        "partido_id": 1563358,
@@ -156,7 +154,9 @@
        "prob_aprendida": 0.582
       }
      ],
-     "cuota": 6.61
+     "cuota": 5.78,
+     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
+     "liga": "Championship"
     }
    },
    "combis_partido": []

@@ -1,7 +1,7 @@
 # Everton – Sunderland
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Hill Dickinson Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
 _Actualizadas: 22/12 01:29_

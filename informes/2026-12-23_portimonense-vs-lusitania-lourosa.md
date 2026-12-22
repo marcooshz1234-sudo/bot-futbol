@@ -1,10 +1,10 @@
 # Portimonense – Lusitânia Lourosa
 **Segunda Liga** · Regular Season - 15 · 23/12/2026 19:00 (hora España) · Estádio Municipal de Portimão
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 22:29_
+_Actualizadas: 22/12 07:51_
 
 - **1X2:** 1 **2.20**  ·  X **2.90**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.36**  ·  X2 **1.57**

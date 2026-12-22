@@ -1,34 +1,38 @@
 # Sheffield Utd – Middlesbrough
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Bramall Lane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 07:52._
 
 ## Cuotas Bet365
-_Actualizadas: 20/12 04:46_
+_Actualizadas: 22/12 07:51_
 
 - **1X2:** 1 **3.20**  ·  X **3.40**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.70**  ·  12 **1.30**  ·  X2 **1.36**
-- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
-    - 1,5: más **1.25** · menos **4.00**
-    - 2,5: más **1.80** · menos **2.00**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.28** · menos **3.75**
+    - 2,5: más **1.91** · menos **1.91**
     - 3,5: más **3.20** · menos **1.36**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
     - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.62** · menos **1.44**
+    - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 9,5: más **1.67** · menos **2.10**
+    - 10: más **1.90** · menos **1.90**
+- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.73**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.25**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -37,14 +41,19 @@ _Actualizadas: 20/12 04:46_
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **2.00**  ·  2 **1.62**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.62**
 - **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.25**
-- **Win Both Halves:** 1 **11.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **12.00**  ·  Away/No **3.75**
+- **Win Both Halves:** 1 **13.00**  ·  2 **7.00**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **11.00**  ·  Away/No **3.75**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
-- **Away Player Shots On Target Total:** David Strelec **19.00**  ·  Max Arfsten **51.00**  ·  Mark McGuinness **13.00**  ·  Rhys Norrington-Davies **81.00**  ·  Jeremy Sarmiento **21.00**  ·  Leo Castledine **19.00**  ·  Sebastian Berhalter **51.00**  ·  Riley McGree **41.00**  ·  Ben Brereton Diaz **17.00**  ·  Aidan Morris **41.00**  ·  Patrick Bamford **15.00**  ·  Tommy Conway **9.50**  ·  Luke Ayling **26.00**  ·  Neto Borges **101.00**  ·  Ashley Phillips **13.00**  ·  Amario Cozier-Duberry **29.00**  ·  Callum Brittain **101.00**  ·  Liam Kitching **17.00**  ·  Tyrese Campbell **29.00**  ·  Oliver Arblaster **67.00**  ·  Sydie Peck **29.00**  ·  Harrison Burrows **101.00**  ·  Jamie Shackleton **81.00**  ·  Sam McCallum **51.00**  ·  Joe Rothwell **81.00**  ·  Sam Byram **41.00**  ·  Japhet Tanganga **11.00**  ·  Tahith Chong **51.00**  ·  Alfie Jones **34.00**  ·  Kyle Joseph **17.00**  ·  Jairo Riedewald **81.00**  ·  Romelle Donovan **34.00**  ·  Adilson Malanda **15.00**  ·  Cruz Ibeh **15.00**  ·  Ryan One **21.00**  ·  Alfie Hough **23.00**  ·  Kalvin Phillips **67.00**  ·  Jordan Ayew **21.00**  ·  Hamza Choudhury **101.00**  ·  Matt Doherty **34.00**  ·  Thomas Cannon **21.00**  ·  George Edmundson **29.00**  ·  Jamal Baptiste **21.00**
-- **Anytime Goal Scorer:** David Strelec **3.60**  ·  Max Arfsten **6.50**  ·  Mark McGuinness **11.00**  ·  Rhys Norrington-Davies **13.00**  ·  Jeremy Sarmiento **4.00**  ·  Leo Castledine **4.75**  ·  Sebastian Berhalter **5.50**  ·  Riley McGree **4.75**  ·  Ben Brereton Diaz **4.33**  ·  Aidan Morris **5.50**  ·  Patrick Bamford **3.20**  ·  Tommy Conway **4.00**  ·  Luke Ayling **8.50**  ·  Neto Borges **13.00**  ·  Ashley Phillips **11.00**  ·  Amario Cozier-Duberry **3.20**  ·  Callum Brittain **11.00**  ·  Liam Kitching **8.50**  ·  Tyrese Campbell **3.20**  ·  Oliver Arblaster **7.00**  ·  Sydie Peck **5.50**  ·  Harrison Burrows **8.50**  ·  Jamie Shackleton **9.50**  ·  Sam McCallum **7.00**  ·  Joe Rothwell **8.50**  ·  Sam Byram **13.00**  ·  Japhet Tanganga **8.50**  ·  Tahith Chong **6.50**  ·  Alfie Jones **13.00**  ·  Kyle Joseph **3.20**  ·  Jairo Riedewald **9.50**  ·  Romelle Donovan **4.00**  ·  Adilson Malanda **11.00**  ·  Cruz Ibeh **3.10**  ·  Ryan One **4.33**  ·  Lamine Sidibe **5.50**  ·  Harry McGlinchey **13.00**  ·  Alfie Hough **15.00**  ·  Kalvin Phillips **8.00**  ·  Jordan Ayew **3.40**  ·  Hamza Choudhury **13.00**  ·  Matt Doherty **13.00**  ·  Myles Peart-Harris **4.33**  ·  Thomas Cannon **3.40**  ·  George Edmundson **13.00**  ·  Jamal Baptiste **15.00**  ·  Josh Dede **8.00**  ·  Isaac Greenup **5.50**
-- **Player to Score or Assist:** David Strelec **2.60**  ·  Max Arfsten **2.88**  ·  Mark McGuinness **6.50**  ·  Rhys Norrington-Davies **6.00**  ·  Jeremy Sarmiento **2.60**  ·  Leo Castledine **2.75**  ·  Sebastian Berhalter **2.75**  ·  Riley McGree **2.60**  ·  Ben Brereton Diaz **2.75**  ·  Aidan Morris **3.25**  ·  Patrick Bamford **2.40**  ·  Tommy Conway **2.50**  ·  Luke Ayling **4.50**  ·  Neto Borges **5.50**  ·  Ashley Phillips **7.50**  ·  Amario Cozier-Duberry **2.10**  ·  Callum Brittain **4.00**  ·  Liam Kitching **7.00**  ·  Tyrese Campbell **2.25**  ·  Oliver Arblaster **3.50**  ·  Sydie Peck **3.00**  ·  Harrison Burrows **3.75**  ·  Jamie Shackleton **6.00**  ·  Sam McCallum **3.60**  ·  Joe Rothwell **3.75**  ·  Sam Byram **6.50**  ·  Japhet Tanganga **5.50**  ·  Tahith Chong **4.00**  ·  Alfie Jones **7.50**  ·  Kyle Joseph **2.38**  ·  Jairo Riedewald **5.50**  ·  Romelle Donovan **2.75**  ·  Adilson Malanda **7.50**  ·  Cruz Ibeh **2.30**  ·  Ryan One **3.25**  ·  Lamine Sidibe **3.25**  ·  Harry McGlinchey **4.50**  ·  Alfie Hough **9.00**  ·  Kalvin Phillips **4.00**  ·  Jordan Ayew **2.40**  ·  Hamza Choudhury **6.00**  ·  Matt Doherty **5.50**  ·  Myles Peart-Harris **2.75**  ·  Thomas Cannon **2.40**  ·  George Edmundson **8.50**  ·  Jamal Baptiste **8.00**  ·  Josh Dede **3.40**  ·  Isaac Greenup **2.75**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.91** · menos **1.80**
+- **Away Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
+- **Away Player Shots On Target Total:** David Strelec **19.00**  ·  Max Arfsten **51.00**  ·  Mark McGuinness **13.00**  ·  Rhys Norrington-Davies **81.00**  ·  Jeremy Sarmiento **21.00**  ·  Leo Castledine **19.00**  ·  Sebastian Berhalter **51.00**  ·  Riley McGree **41.00**  ·  Ben Brereton Diaz **17.00**  ·  Aidan Morris **41.00**  ·  Patrick Bamford **15.00**  ·  Tommy Conway **9.50**  ·  Luke Ayling **26.00**  ·  Neto Borges **101.00**  ·  Ashley Phillips **13.00**  ·  Amario Cozier-Duberry **29.00**  ·  Callum Brittain **101.00**  ·  Liam Kitching **17.00**  ·  Tyrese Campbell **29.00**  ·  Oliver Arblaster **67.00**  ·  Sydie Peck **29.00**  ·  Harrison Burrows **101.00**  ·  Jamie Shackleton **81.00**  ·  Sam McCallum **51.00**  ·  Joe Rothwell **81.00**  ·  Sam Byram **41.00**  ·  Japhet Tanganga **11.00**  ·  Tahith Chong **51.00**  ·  Alfie Jones **34.00**  ·  Kyle Joseph **17.00**  ·  Jairo Riedewald **81.00**  ·  Romelle Donovan **41.00**  ·  Adilson Malanda **15.00**  ·  Cruz Ibeh **15.00**  ·  Ryan One **21.00**  ·  Alfie Hough **23.00**  ·  Kalvin Phillips **67.00**  ·  Jordan Ayew **23.00**  ·  Hamza Choudhury **101.00**  ·  Matt Doherty **34.00**  ·  Thomas Cannon **21.00**  ·  George Edmundson **29.00**  ·  Jamal Baptiste **21.00**
+- **Anytime Goal Scorer:** David Strelec **3.60**  ·  Max Arfsten **6.50**  ·  Mark McGuinness **11.00**  ·  Rhys Norrington-Davies **13.00**  ·  Jeremy Sarmiento **4.00**  ·  Leo Castledine **4.75**  ·  Sebastian Berhalter **6.00**  ·  Riley McGree **4.75**  ·  Ben Brereton Diaz **4.33**  ·  Aidan Morris **6.00**  ·  Patrick Bamford **3.25**  ·  Tommy Conway **4.00**  ·  Luke Ayling **8.50**  ·  Neto Borges **13.00**  ·  Ashley Phillips **11.00**  ·  Amario Cozier-Duberry **3.25**  ·  Callum Brittain **11.00**  ·  Liam Kitching **8.50**  ·  Tyrese Campbell **3.25**  ·  Oliver Arblaster **7.00**  ·  Sydie Peck **6.00**  ·  Harrison Burrows **8.50**  ·  Jamie Shackleton **9.50**  ·  Sam McCallum **7.00**  ·  Joe Rothwell **8.50**  ·  Sam Byram **13.00**  ·  Japhet Tanganga **8.50**  ·  Tahith Chong **6.50**  ·  Alfie Jones **13.00**  ·  Kyle Joseph **3.25**  ·  Jairo Riedewald **9.50**  ·  Romelle Donovan **4.00**  ·  Adilson Malanda **11.00**  ·  Cruz Ibeh **3.10**  ·  Ryan One **4.33**  ·  Lamine Sidibe **6.00**  ·  Harry McGlinchey **13.00**  ·  Alfie Hough **15.00**  ·  Kalvin Phillips **8.00**  ·  Jordan Ayew **3.60**  ·  Hamza Choudhury **13.00**  ·  Matt Doherty **13.00**  ·  Myles Peart-Harris **4.33**  ·  Thomas Cannon **3.60**  ·  George Edmundson **13.00**  ·  Jamal Baptiste **15.00**  ·  Josh Dede **8.00**  ·  Isaac Greenup **6.00**
+- **Player to Score or Assist:** David Strelec **2.60**  ·  Max Arfsten **2.88**  ·  Mark McGuinness **6.50**  ·  Rhys Norrington-Davies **6.00**  ·  Jeremy Sarmiento **2.60**  ·  Leo Castledine **2.75**  ·  Sebastian Berhalter **2.75**  ·  Riley McGree **2.60**  ·  Ben Brereton Diaz **2.75**  ·  Aidan Morris **3.25**  ·  Patrick Bamford **2.50**  ·  Tommy Conway **2.50**  ·  Luke Ayling **4.50**  ·  Neto Borges **5.50**  ·  Ashley Phillips **7.50**  ·  Amario Cozier-Duberry **2.10**  ·  Callum Brittain **4.00**  ·  Liam Kitching **7.00**  ·  Tyrese Campbell **2.38**  ·  Oliver Arblaster **3.60**  ·  Sydie Peck **3.10**  ·  Harrison Burrows **4.00**  ·  Jamie Shackleton **6.50**  ·  Sam McCallum **3.75**  ·  Joe Rothwell **3.75**  ·  Sam Byram **6.50**  ·  Japhet Tanganga **5.50**  ·  Tahith Chong **4.00**  ·  Alfie Jones **7.50**  ·  Kyle Joseph **2.38**  ·  Jairo Riedewald **5.50**  ·  Romelle Donovan **2.88**  ·  Adilson Malanda **7.50**  ·  Cruz Ibeh **2.38**  ·  Ryan One **3.40**  ·  Lamine Sidibe **3.25**  ·  Harry McGlinchey **4.75**  ·  Alfie Hough **9.00**  ·  Kalvin Phillips **4.00**  ·  Jordan Ayew **2.50**  ·  Hamza Choudhury **6.00**  ·  Matt Doherty **5.50**  ·  Myles Peart-Harris **2.75**  ·  Thomas Cannon **2.50**  ·  George Edmundson **8.50**  ·  Jamal Baptiste **8.00**  ·  Josh Dede **3.40**  ·  Isaac Greenup **2.75**
 
 ## Estadísticas de equipo
 | | Sheffield Utd (total) | Sheffield Utd en casa | Middlesbrough (total) | Middlesbrough fuera |
