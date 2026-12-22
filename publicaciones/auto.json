@@ -43170,7 +43170,7 @@
     "cuotas": [
       1.8,
       3.0,
-      1.88,
+      1.83,
       4.5,
       3.5,
       2.0
@@ -43184,7 +43184,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-22T14:05"
   },
   {
     "id": "2026-12-22-loca-th-1600-escudos",
