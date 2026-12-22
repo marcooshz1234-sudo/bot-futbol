@@ -6011,14 +6011,14 @@
   },
   "2026-12-22": {
     "dia": "2026-12-22",
-    "total": 10,
+    "total": 11,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 10,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -6080,6 +6080,12 @@
         "titulo": "🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-22-loca-th-0930-x100",
+        "titulo": "🤑 COMBI POR 97,13 🤑",
+        "estado": "pendiente",
+        "cuota": 97.13
       }
     ],
     "picks": {
@@ -6087,6 +6093,6 @@
       "rojo": 0,
       "total": 39
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 206€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · pendiente\n⏳ 💰🚀 LA DE x124 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x180 💰🚀 · pendiente\n⏳ 🤑💸 COMBI x659 🤑💸 · pendiente\n⏳ 🧨 LA DE x39,19 🧨 · 39,19 · pendiente\n⏳ 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 206€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · pendiente\n⏳ 💰🚀 LA DE x124 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x180 💰🚀 · pendiente\n⏳ 🤑💸 COMBI x659 🤑💸 · pendiente\n⏳ 🧨 LA DE x39,19 🧨 · 39,19 · pendiente\n⏳ 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 97,13 🤑 · 97,13 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
