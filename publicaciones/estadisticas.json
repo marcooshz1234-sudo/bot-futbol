@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 09:55",
+ "actualizado": "2026-12-22 10:05",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -52,11 +52,11 @@
  },
  "total": 5264,
  "total_hoy": 0,
- "likes_hoy": 0,
+ "likes_hoy": 1,
  "proximo": {
-  "hora": "10:00",
+  "hora": "10:30",
   "dia": "2026-12-22",
-  "titulo": "Parón navideño en combilocas"
+  "titulo": "Os dejo el pick, familia"
  },
  "ayer": null,
  "escalera": null,
@@ -423,7 +423,7 @@
  "tipos_instagram": {
   "Otros (reel)": {
    "posts": 48,
-   "likes_media": 0.3,
+   "likes_media": 0.4,
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
