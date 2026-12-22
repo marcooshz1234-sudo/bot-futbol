@@ -6011,14 +6011,14 @@
   },
   "2026-12-22": {
     "dia": "2026-12-22",
-    "total": 2,
+    "total": 3,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 2,
+      "pendiente": 3,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -6032,13 +6032,19 @@
         "titulo": "🧨 COMBI x388 🧨",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-22-loca-th-0200-lista-corners",
+        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 13
+      "total": 15
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
