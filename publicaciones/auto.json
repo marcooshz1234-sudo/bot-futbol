@@ -43095,8 +43095,8 @@
     ],
     "cuotas": [
       1.88,
-      3.5,
-      4.5,
+      3.25,
+      4.0,
       2.0,
       5.5
     ],
@@ -43109,7 +43109,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
     "id": "2026-12-23-pick-seguro",
