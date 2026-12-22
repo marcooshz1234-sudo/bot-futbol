@@ -13332,13 +13332,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17115",
-   "fecha": "2026-12-12T23:49",
-   "texto": "UN POQUITO DE EFECTIVIDAD Y ENTRA",
-   "foto": false,
-   "visto": "2026-12-12T23:54"
-  },
-  {
    "id": "-1001393609245/17114",
    "fecha": "2026-12-12T23:49",
    "texto": "3/16 AL DESCANSO VAAAAAAAA",
@@ -14817,6 +14810,13 @@
    "foto": true,
    "visto": "2026-12-21T23:48",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17316.jpg"
+  },
+  {
+   "id": "-1001393609245/17318",
+   "fecha": "2026-12-22T20:02",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-22T20:12"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -19282,21 +19282,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/7309",
-   "fecha": "2026-12-14T18:59",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T19:02",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7309.jpg"
-  },
-  {
-   "id": "-1002819019921/7310",
-   "fecha": "2026-12-14T19:00",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-14T19:02"
-  },
-  {
    "id": "-1002819019921/7311",
    "fecha": "2026-12-14T19:27",
    "texto": "A TODOS LOS QUE GANARON AYER LES DIGO, HOY VOLVEMOS A GANAR CON LA JUVE Y EL MONZA 🍀🍀💵💵",
@@ -20763,6 +20748,22 @@
    "texto": "🏆Supercopa Italiana🇮🇹",
    "foto": false,
    "visto": "2026-12-22T19:27"
+  },
+  {
+   "id": "-1002819019921/7526",
+   "fecha": "2026-12-22T20:06",
+   "texto": "APUESTA EN MELBET AQUÍ🇮🇹",
+   "foto": true,
+   "visto": "2026-12-22T20:12",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7526.jpg"
+  },
+  {
+   "id": "-1002819019921/7527",
+   "fecha": "2026-12-22T20:09",
+   "texto": "APUESTA EN MELBET AQUÍ🇮🇹",
+   "foto": true,
+   "visto": "2026-12-22T20:12",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7527.jpg"
   }
  ],
  "Rayan Stakes Daily": [
