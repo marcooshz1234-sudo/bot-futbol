@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-22",
  "vistos": {
-  "bucle-cuotas_frescas-2026122000": "2026-12-20T00:29",
   "directo-2026-12-20-pick-claude-depor-btts": "2026-12-20T00:40",
   "bucle-directo-2026122001": "2026-12-20T01:01",
   "bucle-avisos-2026122001": "2026-12-20T01:01",
@@ -224,10 +223,6 @@
  },
  "abiertos": [
   {
-   "clave": "publicado-2026-12-22-loca-th-0030-x100-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 LA CENTENARIA x113 🎰. Hay que avisar o borrarlo"
-  },
-  {
    "clave": "publicado-2026-12-22-loca-th-0100-x500-partido 1576569 aplazado o sus",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 COMBI x388 🧨. Hay que avisar o borrarlo"
   },
@@ -336,19 +331,19 @@
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 114 🤑💸. Hay que avisar o borrarlo"
   },
   {
-   "clave": "bucle-avisos-2026122300",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-directo-2026122300",
+   "t": "🔧 El paso «directo» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-directo-2026122300",
-   "t": "🔧 El paso «directo» del bot ha fallado 7 veces en la última hora"
+   "clave": "bucle-avisos-2026122300",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-23T00:25",
+ "revisado": "2026-12-23T00:35",
  "historial": [
   {
    "hora": "2026-12-23T00:25",
