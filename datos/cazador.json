@@ -85,32 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "SC Braga",
-   "visitante": "Academico Viseu",
-   "inicio": "2026-12-22T19:45",
-   "texto": "Academico Viseu marca",
-   "cuota": 1.73,
-   "justa": 1.65,
-   "ev": 0.049,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "SC Braga",
-   "visitante": "Academico Viseu",
-   "inicio": "2026-12-22T19:45",
-   "texto": "Gana el SC Braga",
-   "cuota": 1.45,
-   "justa": 1.46,
-   "ev": -0.006,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-22T19:17",
+  "hora": "2026-12-22T19:39",
   "revisadas": 0,
   "mejor": null
  },
