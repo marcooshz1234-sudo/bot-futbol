@@ -6011,14 +6011,14 @@
   },
   "2026-12-22": {
     "dia": "2026-12-22",
-    "total": 14,
+    "total": 15,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 14,
+      "pendiente": 15,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 14
+      "sin_resolver": 15
     },
     "combis": [
       {
@@ -6104,6 +6104,12 @@
         "titulo": "💶 RETO: DE 1€ A 2.092€ 💶",
         "estado": "pendiente",
         "cuota": 2.092
+      },
+      {
+        "id": "2026-12-22-loca-th-1130-x100",
+        "titulo": "💰🚀 LA CENTENARIA x94,65 💰🚀",
+        "estado": "pendiente",
+        "cuota": 94.65
       }
     ],
     "picks": {
@@ -6111,6 +6117,6 @@
       "rojo": 0,
       "total": 40
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 206€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · pendiente\n⏳ 💰🚀 LA DE x124 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x180 💰🚀 · pendiente\n⏳ 🤑💸 COMBI x659 🤑💸 · pendiente\n⏳ 🧨 LA DE x39,19 🧨 · 39,19 · pendiente\n⏳ 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 97,13 🤑 · 97,13 · pendiente\n⏳ 🤑💸 LA DE x51,59 🤑💸 · 51,59 · pendiente\n⏳ Sergio Barcia: 1+ tiro · 1,44 · pendiente\n⏳ 💶 RETO: DE 1€ A 2.092€ 💶 · 2,09 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 206€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · pendiente\n⏳ 💰🚀 LA DE x124 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x180 💰🚀 · pendiente\n⏳ 🤑💸 COMBI x659 🤑💸 · pendiente\n⏳ 🧨 LA DE x39,19 🧨 · 39,19 · pendiente\n⏳ 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 97,13 🤑 · 97,13 · pendiente\n⏳ 🤑💸 LA DE x51,59 🤑💸 · 51,59 · pendiente\n⏳ Sergio Barcia: 1+ tiro · 1,44 · pendiente\n⏳ 💶 RETO: DE 1€ A 2.092€ 💶 · 2,09 · pendiente\n⏳ 💰🚀 LA CENTENARIA x94,65 💰🚀 · 94,65 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 15 sin resolver"
   }
 }
