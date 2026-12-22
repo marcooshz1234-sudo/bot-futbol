@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-22",
  "vistos": {
-  "bucle-avisos-2026121919": "2026-12-19T19:03",
-  "bucle-combis_semana-2026121919": "2026-12-19T19:03",
   "repe-2026-12-20-1570497|Total - Home|Over 0.5": "2026-12-19T20:08",
   "bucle-combis_semana-2026121920": "2026-12-19T20:08",
   "bucle-avisos-2026121920": "2026-12-19T20:08",
@@ -276,7 +274,8 @@
   "publicado-2026-12-22-loca-th-1700-x50-partido 1576569 aplazado o sus": "2026-12-22T18:57",
   "publicado-2026-12-22-loca-th-1730-lista-corners-partido 1576569 aplazado o sus": "2026-12-22T18:57",
   "publicado-2026-12-22-loca-th-1800-reto-partido 1576569 aplazado o sus": "2026-12-22T18:57",
-  "publicado-2026-12-22-loca-th-1830-x100-partido 1576569 aplazado o sus": "2026-12-22T18:57"
+  "publicado-2026-12-22-loca-th-1830-x100-partido 1576569 aplazado o sus": "2026-12-22T18:57",
+  "bucle-avisos-2026122219": "2026-12-22T19:08"
  },
  "abiertos": [
   {
@@ -408,100 +407,108 @@
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 114 🤑💸. Hay que avisar o borrarlo"
   },
   {
-   "clave": "repe-2026-12-22-1575574|Corners Over Under|Over 9",
-   "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0600-x500, loca-th-1130-x100)"
-  },
-  {
-   "clave": "repe-2026-12-22-1576569|Double Chance|Draw/Away",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-0500-x50, loca-th-1000-x50, loca-th-1700-x50)"
-  },
-  {
    "clave": "repe-2026-12-22-1576568|Match Winner|Away",
    "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x500, loca-th-1300-x500)"
-  },
-  {
-   "clave": "repe-2026-12-22-1575580|Double Chance|Draw/Away",
-   "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0800-x50, loca-th-1000-x50, loca-th-1130-x100, loca-th-1630-x100, loca-th-1830-x100)"
   },
   {
    "clave": "repe-2026-12-22-1576568|Both Teams Score|Yes",
    "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-0400-x100, loca-th-0930-x100, loca-th-1830-x100)"
   },
   {
-   "clave": "repe-2026-12-22-1576569|Corners Over Under|Over 9.5",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x500, loca-th-0200-lista-corners, loca-th-1230-lista-corners, loca-th-1830-x100)"
-  },
-  {
    "clave": "repe-2026-12-22-1575574|Total - Away|Over 0.5",
    "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0400-x100, loca-th-0930-x100, loca-th-1630-x100)"
   },
   {
-   "clave": "repe-2026-12-22-1576569|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-noche-2130-x50, loca-th-0100-x500, loca-th-0930-x100, loca-th-1430-escudos, loca-th-1500-escudos, loca-th-1600-escudos, loca-th-1630-x100)"
+   "clave": "repe-2026-12-22-1576569|Corners Over Under|Over 9.5",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x500, loca-th-0200-lista-corners, loca-th-1230-lista-corners, loca-th-1830-x100)"
   },
   {
-   "clave": "repe-2026-12-22-1575574|Corners Over Under|Over 8.5",
-   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2130-x50, loca-th-0200-lista-corners, loca-th-1000-x50, loca-th-1030-lista-corners, loca-th-1730-lista-corners, loca-th-1900-x50)"
+   "clave": "repe-2026-12-22-1576569|Double Chance|Draw/Away",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-0500-x50, loca-th-1000-x50, loca-th-1700-x50)"
+  },
+  {
+   "clave": "repe-2026-12-22-1575580|Double Chance|Draw/Away",
+   "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0800-x50, loca-th-1000-x50, loca-th-1130-x100, loca-th-1630-x100, loca-th-1830-x100)"
+  },
+  {
+   "clave": "repe-2026-12-22-1575574|Corners Over Under|Over 9",
+   "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0600-x500, loca-th-1130-x100)"
   },
   {
    "clave": "repe-2026-12-22-1576568|To Win Either Half|Away",
    "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2130-x50, loca-th-0500-x50, loca-th-0800-x50, loca-th-1000-x50, loca-th-1200-x50, loca-th-1700-x50)"
   },
   {
-   "clave": "repe-2026-12-22-1575574|Away Player Shots|Soufiane Messeguem - 1",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-0500-x50, loca-th-1000-x50, loca-th-1700-x50)"
+   "clave": "repe-2026-12-22-1575574|Corners Over Under|Over 8.5",
+   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2130-x50, loca-th-0200-lista-corners, loca-th-1000-x50, loca-th-1030-lista-corners, loca-th-1730-lista-corners, loca-th-1900-x50)"
   },
   {
    "clave": "repe-2026-12-22-1575580|Total - Away|Over 1.5",
    "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2130-x50, loca-th-0500-x50, loca-th-1100-reto, loca-th-1800-reto, loca-th-1930-x500)"
   },
   {
-   "clave": "repe-2026-12-22-1576569|Total - Home|Over 1.5",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-noche-2300-reto, loca-th-0100-x500, loca-th-1100-reto, loca-th-1800-reto)"
+   "clave": "repe-2026-12-22-1576569|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-noche-2130-x50, loca-th-0100-x500, loca-th-0930-x100, loca-th-1430-escudos, loca-th-1500-escudos, loca-th-1600-escudos, loca-th-1630-x100)"
+  },
+  {
+   "clave": "repe-2026-12-22-1575574|Away Player Shots|Soufiane Messeguem - 1",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2130-x50, loca-th-noche-2330-escudos, loca-th-0500-x50, loca-th-1000-x50, loca-th-1700-x50)"
   },
   {
    "clave": "repe-2026-12-22-1575574|To Win Either Half|Away",
    "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-0600-x500, loca-th-0700-x1000, loca-th-1530-x500, loca-th-1930-x500)"
   },
   {
-   "clave": "repe-2026-12-22-1576569|To Win Either Half|Away",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-noche-2300-reto, loca-th-1430-escudos, loca-th-1500-escudos, loca-th-1600-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-22-1575574|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-1200-x50, loca-th-1900-x50)"
+   "clave": "repe-2026-12-22-1576569|Total - Home|Over 1.5",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-noche-2300-reto, loca-th-0100-x500, loca-th-1100-reto, loca-th-1800-reto)"
   },
   {
    "clave": "repe-2026-12-22-1576568|Total - Away|Over 1.5",
    "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-0100-x500, loca-th-0600-x500, loca-th-1300-x500, loca-th-1530-x500)"
   },
   {
+   "clave": "repe-2026-12-22-1575574|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-noche-2330-escudos, loca-th-0030-x100, loca-th-1200-x50, loca-th-1900-x50)"
+  },
+  {
    "clave": "repe-2026-12-22-1575574|Both Teams Score|Yes",
    "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-noche-2200-x500, loca-th-0030-x100, loca-th-0100-x500, loca-th-1130-x100, loca-th-1300-x500, loca-th-1700-x50, loca-th-1830-x100)"
+  },
+  {
+   "clave": "repe-2026-12-22-1576569|To Win Either Half|Away",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-x500, loca-th-noche-2300-reto, loca-th-1430-escudos, loca-th-1500-escudos, loca-th-1600-escudos)"
   },
   {
    "clave": "repe-2026-12-22-1576568|Corners Over Under|Over 10",
    "t": "🔁 22/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-x500, loca-th-0100-x500, loca-th-0600-x500, loca-th-1230-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-22-1576568|Corners Over Under|Over 10.5",
-   "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-reto, loca-th-1400-x1000)"
+   "clave": "repe-2026-12-22-1575580|To Win Either Half|Away",
+   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2300-reto, loca-th-0400-x100, loca-th-0930-x100, loca-th-1200-x50, loca-th-1700-x50, loca-th-1900-x50)"
   },
   {
-   "clave": "repe-2026-12-22-1575574|Double Chance|Draw/Away",
-   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2300-reto, loca-th-0300-reto, loca-th-0500-x50, loca-th-1100-reto, loca-th-1400-x1000, loca-th-1800-reto)"
+   "clave": "repe-2026-12-22-1576568|Corners Over Under|Over 10.5",
+   "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-reto, loca-th-1400-x1000)"
   },
   {
    "clave": "repe-2026-12-22-1576569|Home Corners Over/Under|Over 5.5",
    "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-noche-2300-reto, loca-th-0700-x1000, loca-th-1100-reto, loca-th-1400-x1000, loca-th-1800-reto)"
   },
   {
+   "clave": "repe-2026-12-22-1575574|Double Chance|Draw/Away",
+   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2300-reto, loca-th-0300-reto, loca-th-0500-x50, loca-th-1100-reto, loca-th-1400-x1000, loca-th-1800-reto)"
+  },
+  {
    "clave": "repe-2026-12-22-1576568|To Win Either Half|Home",
    "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2300-reto, loca-th-0300-reto, loca-th-0700-x1000, loca-th-1100-reto, loca-th-1400-x1000, loca-th-1800-reto)"
   },
   {
-   "clave": "repe-2026-12-22-1575580|To Win Either Half|Away",
-   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-noche-2300-reto, loca-th-0400-x100, loca-th-0930-x100, loca-th-1200-x50, loca-th-1700-x50, loca-th-1900-x50)"
+   "clave": "repe-2026-12-22-1576568|Corners Over Under|Over 9.5",
+   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0200-lista-corners, loca-th-0930-x100, loca-th-1030-lista-corners, loca-th-1630-x100, loca-th-1730-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-22-1576569|Corners 1x2|Home",
+   "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-lista-corners, loca-th-1730-lista-corners)"
   },
   {
    "clave": "repe-2026-12-22-1576568|Goals Over/Under - Second Half|Over 1.5",
@@ -512,20 +519,16 @@
    "t": "🔁 22/12: el mismo pronóstico en 8 posts (loca-th-0030-x100, loca-th-0400-x100, loca-th-0800-x50, loca-th-0930-x100, loca-th-1130-x100, loca-th-1200-x50, loca-th-1630-x100, loca-th-1830-x100)"
   },
   {
-   "clave": "repe-2026-12-22-1576569|Corners 1x2|Home",
-   "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-lista-corners, loca-th-1730-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-22-1576568|Corners Over Under|Over 9.5",
-   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0200-lista-corners, loca-th-0930-x100, loca-th-1030-lista-corners, loca-th-1630-x100, loca-th-1730-lista-corners)"
-  },
-  {
    "clave": "repe-2026-12-22-1576569|Match Winner|Away",
    "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-0100-x500, loca-th-0300-reto, loca-th-0700-x1000, loca-th-1100-reto, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1800-reto)"
   },
   {
    "clave": "repe-2026-12-22-1575574|Corners Over Under|Over 9.5",
    "t": "🔁 22/12: el mismo pronóstico en 4 posts (loca-th-0100-x500, loca-th-1300-x500, loca-th-1530-x500, loca-th-1930-x500)"
+  },
+  {
+   "clave": "repe-2026-12-22-1576569|Total - Away|Over 1.5",
+   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-0300-reto, loca-th-0600-x500, loca-th-0700-x1000, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1530-x500)"
   },
   {
    "clave": "repe-2026-12-22-1575580|Away Corners Over/Under|Over 2.5",
@@ -536,16 +539,12 @@
    "t": "🔁 22/12: el mismo pronóstico en 4 posts (loca-th-0300-reto, loca-th-1100-reto, loca-th-1400-x1000, loca-th-1800-reto)"
   },
   {
-   "clave": "repe-2026-12-22-1576569|Total - Away|Over 1.5",
-   "t": "🔁 22/12: el mismo pronóstico en 6 posts (loca-th-0300-reto, loca-th-0600-x500, loca-th-0700-x1000, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1530-x500)"
+   "clave": "repe-2026-12-22-1576568|Away Corners Over/Under|Over 5.5",
+   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-0400-x100, loca-th-0500-x50, loca-th-1130-x100, loca-th-1200-x50, loca-th-1700-x50)"
   },
   {
    "clave": "repe-2026-12-22-1575574|Away Corners Over/Under|Over 2.5",
    "t": "🔁 22/12: el mismo pronóstico en 7 posts (loca-th-0400-x100, loca-th-0800-x50, loca-th-0930-x100, loca-th-1200-x50, loca-th-1230-lista-corners, loca-th-1630-x100, loca-th-1830-x100)"
-  },
-  {
-   "clave": "repe-2026-12-22-1576568|Away Corners Over/Under|Over 5.5",
-   "t": "🔁 22/12: el mismo pronóstico en 5 posts (loca-th-0400-x100, loca-th-0500-x50, loca-th-1130-x100, loca-th-1200-x50, loca-th-1700-x50)"
   },
   {
    "clave": "repe-2026-12-22-1575574|Total - Away|Over 1.5",
@@ -556,7 +555,7 @@
    "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-1430-escudos, loca-th-1500-escudos, loca-th-1600-escudos)"
   },
   {
-   "clave": "bucle-avisos-2026122218",
+   "clave": "bucle-avisos-2026122219",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -568,8 +567,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-22T18:57",
+ "revisado": "2026-12-22T19:08",
  "historial": [
+  {
+   "hora": "2026-12-22T19:08",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122219"
+  },
   {
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑 COMBI POR 123 🤑. Hay que avisar o borrarlo",
@@ -864,11 +868,6 @@
    "hora": "2026-12-22T06:00",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122206"
-  },
-  {
-   "hora": "2026-12-22T05:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122205"
   }
  ]
 }
