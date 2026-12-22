@@ -43039,7 +43039,7 @@
       1.73,
       1.8,
       1.73,
-      1.95,
+      1.8,
       4.5
     ],
     "solo_en": [
@@ -43051,7 +43051,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-22T17:02"
   },
   {
     "id": "2026-12-22-loca-th-1900-x50",
