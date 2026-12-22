@@ -6011,14 +6011,14 @@
   },
   "2026-12-22": {
     "dia": "2026-12-22",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -6044,13 +6044,19 @@
         "titulo": "💶 RETO: DE 1€ A 206€ 💶",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-22-loca-th-0400-x100",
+        "titulo": "🤑💸 COMBI POR 66,54 🤑💸",
+        "estado": "pendiente",
+        "cuota": 66.54
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 21
+      "total": 26
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 206€ 💶 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x113 🎰 · pendiente\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 206€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
