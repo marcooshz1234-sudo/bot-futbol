@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 15:52",
+ "actualizado": "2026-12-22 16:03",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4605,
-   "hoy": -3,
+   "seguidores": 4604,
+   "hoy": -4,
    "serie": [
     4531,
     4539,
@@ -24,7 +24,7 @@
     4603,
     4607,
     4608,
-    4605
+    4604
    ]
   },
   "facebook": {
@@ -50,13 +50,13 @@
    ]
   }
  },
- "total": 5261,
- "total_hoy": -3,
+ "total": 5260,
+ "total_hoy": -4,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "16:00",
+  "hora": "16:30",
   "dia": "2026-12-22",
-  "titulo": "Combi união de leiria – felgueiras 193"
+  "titulo": "Combi por 99,98"
  },
  "ayer": null,
  "escalera": null,
@@ -416,7 +416,7 @@
   },
   "2026-12-22": {
    "instagram": 66,
-   "threads": 4605,
+   "threads": 4604,
    "telegram": 590
   }
  },
