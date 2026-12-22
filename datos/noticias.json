@@ -110,9 +110,9 @@
    "tipos": []
   },
   {
-   "titulo": "Benfica vs Sporting Lisboa",
+   "titulo": "Tottenham vs Brighton and Hove",
    "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTVxdWk5aVpaTDYzRkxfVW5uRWNMRkdxR2RBcWFydWR5aGZDRUlvYnA1TXBxcUtCNTJSN25Pc3lDNm9LZ2NTenlqSnVKeHJkRm40cjVCWlVKYjAxV1pHWkpFdGE0WWFZNHJkQ2tCM05fX3pCeDlCd0pUYnlJQzdSZ0E1aVVnYlg5bTczdTExeHdTVFZVWUxjb3ZJVjVwTzFENXVDR0kzVk5yeE05WW5ESEVsWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWg1ZV90R2JqNjVoOGRmQk5tTjFJR1NBTDlZVHgyNzB2c2lUc293RXBYQzBHS1dwYnkyeGFFSVpmaklELTBMaWRMcVJnWGZJdlZTVU9kTU5MbEV2SU1YOGZuRWNCLTByV1puNWlDWU54MGVFazJuZHllSjd6QjBZQWgya1Vrd0xCOS1laVlwVHpBUExRN05JSXFQYS1LMmIwUjFHa3QtVEp0ajhFV29MczJISi13QkVt?oc=5",
    "fecha": "2026-12-22T13:07",
    "equipo": "SC Braga",
    "tipos": []
@@ -248,6 +248,14 @@
    "tipos": []
   },
   {
+   "titulo": "Liga de Quito podría ganar 2,5 millones de euros si vende a Valle y Pretell a Tigres",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdWhwX3RDaHQ3cVRsMHBSMmZhVVdZVkdoU2d5OU1PbjVSeWpGNjd1MFFUbEgtZWJ1NmpNdFB4YVhuVnlkZ3dnbTZ5QmE0bXpBXzhBUThOVjlvdkZLMjJtanVMbnVSM0tkMmFiQlc1a1FkakVnck1tcjhHZXFRaVVTUXNSOGxQbFplcV9DRlB2d1RRRVNUMkpndFM5QXRqampmblJ4M0FxdFUyM1VZMHoxNngyM1N4djh3cEdIR0VqX20yNW5uY3BiVkJuOG5mLW5qMVNBMkpfZVM2S2ROdWdITnB3Zi1NODhW?oc=5",
+   "fecha": "2026-12-22T04:09",
+   "equipo": "Sporting CP",
+   "tipos": []
+  },
+  {
    "titulo": "El agente de Bryan Carabalí aclara que no firmó con IDV y que analiza varias ofertas",
    "fuente": "El Futbolero Ecuador",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd05QQ0JKekViSzBjRktaQWpBYXlUcjBCREEyMmRZS0lUTDBUVW1OclE2RW9rQXBCUUlRSFpINFRpbExIaXpKaWR1cHVGbVJlbVl0ajlYV3RMb3FpOG5KWTJKRlBIWS1tbWgtR2NZMGJNb0x4OFF6MnptOExXeXdXNzNyaHZoRVJVLTl3N1o2UWJBSzlPNmh2bm5SeDBRejdoQkxaNzNWWXdxMFlXR1ZOdW9ZeGs2NkhSM2haeGZXZFZkSE14NkEtb2VmNFdndldjX2EzNWtuSEdfbmYtNHk3ckNvM3I4bXdX?oc=5",
@@ -316,14 +324,6 @@
    "fuente": "Flashscore.pe",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzlxdmlXWTVlc2hTR2pMQU4yN1FkS2M2NWFSNm9CWE9xZWN6dDRONi14Z3M5dkRGR0ZtSTM2WDlJblZzYk9NanRjeXp1dWxMUmJSdEEtaVdTQTB3TnN1eTZCWlJaR0VKeWJlYXNiSWJWaVkwN09RazZiRVRoSWgxeVFkaw?oc=5",
    "fecha": "2026-12-21T16:44",
-   "equipo": "Sporting CP",
-   "tipos": []
-  },
-  {
-   "titulo": "El interés de Barcelona y Arsenal impulsa al Sporting de Lisboa a acelerar la renovación de Iván Fresneda",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZkp3MS1SNVpVYXVsQ000SmEtblMyV1dremp2MTBtWllqRXk3YXJuSmIxQ2FMVTEtcDd3bzBmZDNkeWN6Y3VIUFVYa2poaV9KTXpUcW5sUzZXMjVEREVrTEdNQjZUZ3NvVTRHenNyaGJUbHlQUGhfMXpxdlNnVDBEd3ItSFhrYWc1eXNnbkMtS3ZhVXFSMmVnMjJiejktUXNfOEZIRzBKM0VMMzB1SGo2dGJONjhYX0hMYTAzSl9zeGx0NDBwOWNv0gHMAUFVX3lxTFBhM1BSZnhEOGFqVDBnN05DbG5mcmlMVV9iNXZ5c2dtdThETlhZclJManZYVHgteDJCcjlnMXF1M0FTTVNtWVNGeXRPbndPS2ZZbzUzVEYwUlBIZjhnaDAwdE10ZHU0X2xOX1ZsQWNEelRRempKcHNDQUlaalNDTEw5dW1QTUlQaWRYUklSU0o0czd0WHI2eXk5MkY1Z2lPbWlSSEJQVTVTQko3UC1xMXB0ejZCRjRqX1BvemRNTUJobWYta3pVY2k1TDBwcw?oc=5",
-   "fecha": "2026-12-21T16:17",
    "equipo": "Sporting CP",
    "tipos": []
   }
