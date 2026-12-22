@@ -1,44 +1,12 @@
 {
  "dia": "2026-12-22",
- "generado": "2026-12-22T08:56+01:00",
+ "generado": "2026-12-22T09:28+01:00",
  "rango": [
   "2026-12-22",
   "2026-12-25"
  ],
  "combis": [],
  "equipos": [
-  {
-   "equipo": "SC Braga",
-   "liga": "Primeira Liga",
-   "partido": "SC Braga–Academico Viseu",
-   "hora": "2026-12-22T19:45",
-   "logo": "https://media.api-sports.io/football/teams/217.png",
-   "patas": [
-    {
-     "sel": "1575574|Home Player Shots|Sergio Barcia - 1",
-     "texto": "Sergio Barcia: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (2-0-1-1-1-4)",
-     "nota": 0.864,
-     "equipo": "SC Braga",
-     "lado": "L",
-     "partido": "SC Braga–Academico Viseu",
-     "hora": "2026-12-22T19:45"
-    },
-    {
-     "sel": "1575574|Match Winner|Home",
-     "texto": "Gana SC Braga",
-     "cuota": 1.42,
-     "p": 0.775,
-     "dato": "SC Braga: VVVVV en sus últimos 5",
-     "nota": 0.8090984453220822,
-     "partido": "SC Braga–Academico Viseu",
-     "hora": "2026-12-22T19:45"
-    }
-   ],
-   "cuota": 2.04
-  },
   {
    "equipo": "Lusitânia Lourosa",
    "liga": "Segunda Liga",
