@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 14:21",
+ "actualizado": "2026-12-22 14:32",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -54,9 +54,9 @@
  "total_hoy": -3,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "14:30",
+  "hora": "15:00",
   "dia": "2026-12-22",
-  "titulo": "Combi união de leiria – felgueiras 193"
+  "titulo": "Os dejo el pick, familia"
  },
  "ayer": null,
  "escalera": null,
@@ -422,8 +422,8 @@
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 48,
-   "likes_media": 0.4,
+   "posts": 49,
+   "likes_media": 0.3,
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
@@ -447,8 +447,8 @@
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 2,
-   "likes_media": 1.0,
+   "posts": 1,
+   "likes_media": 2.0,
    "comentarios_media": 0.0
   }
  }
