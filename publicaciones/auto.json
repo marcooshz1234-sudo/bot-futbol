@@ -42926,11 +42926,11 @@
       "1575580|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.5,
+      1.44,
       1.83,
       1.67,
       1.53,
-      1.95,
+      1.8,
       5.0
     ],
     "solo_en": [
@@ -42942,7 +42942,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-22T15:32"
   },
   {
     "id": "2026-12-22-loca-th-1730-lista-corners",
