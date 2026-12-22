@@ -143,6 +143,9 @@ def pausa_contenido(p, control):
     """16/12 13:00 (Marcos: «páralo todo y vamos a revisarlo con lo nuevo»). control.json «pausa_telegram»: true para
     el contenido NUEVO de Telegram (picks, escalera, combis, copias, buenos días…) pero no los verdes, rojos, resúmenes
     ni el directo de lo ya publicado. A diferencia de «pausa», no toca Threads/Instagram (van aparte)."""
+    if control.get("pausa_telegram_total"):   # 22/12 (Marcos: «pausa todas las publicaciones de Telegram» hasta que vuelva
+        # la liga): no sale NADA (ni verdes ni resúmenes) salvo lo que esté en «permitidos_en_pausa» (p. ej. el aviso)
+        return p.get("id") not in set(control.get("permitidos_en_pausa") or [])
     return bool(control.get("pausa_telegram")) and not ES_RESULTADO.search(p.get("id", "")) and not p.get("verde_de") \
         and not p.get("ok_marcos") \
         and not (control.get("aprobados") or {}).get(p.get("id"))   # lo que Marcos aprueba (chat o ✅) sí sale (17/12)

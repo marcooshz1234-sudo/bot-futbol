@@ -583,5 +583,7 @@
     "operaciones": -5470037840,
     "tecnico": -5453011539
   },
-  "pausa_telegram": true
+  "pausa_telegram": true,
+  "pausa_telegram_total": true,
+  "permitidos_en_pausa": []
 }
