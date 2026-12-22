@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 09:24",
+ "actualizado": "2026-12-22 09:34",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4606,
-   "hoy": -2,
+   "seguidores": 4607,
+   "hoy": -1,
    "serie": [
     4531,
     4539,
@@ -24,7 +24,7 @@
     4603,
     4607,
     4608,
-    4606
+    4607
    ]
   },
   "facebook": {
@@ -50,13 +50,13 @@
    ]
   }
  },
- "total": 5263,
- "total_hoy": -1,
+ "total": 5264,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:30",
+  "hora": "10:00",
   "dia": "2026-12-22",
-  "titulo": "Combi por 97,13"
+  "titulo": "Parón navideño en combilocas"
  },
  "ayer": null,
  "escalera": null,
@@ -416,7 +416,7 @@
   },
   "2026-12-22": {
    "instagram": 66,
-   "threads": 4606,
+   "threads": 4607,
    "telegram": 591
   }
  },
