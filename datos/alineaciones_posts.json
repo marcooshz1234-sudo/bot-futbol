@@ -502,159 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1550242": {
-   "hora": "2026-12-20T17:33:43.066046+01:00",
-   "xi": [
-    "J. Bijlow",
-    "K. Ehizibue",
-    "A. Marcandalli",
-    "J. Vásquez",
-    "M. Ellertsson",
-    "M. Frendrup",
-    "D. Sow",
-    "M. Mitaj",
-    "Junior Messias",
-    "M. Osmajić",
-    "H. Traorè",
-    "M. Okoye",
-    "M. Palma",
-    "C. Kabasele",
-    "O. Solet",
-    "J. Abankwah",
-    "S. Lovrić",
-    "J. Karlström",
-    "J. Ekkelenkamp",
-    "H. Kamara",
-    "N. Zaniolo",
-    "V. Bayo"
-   ],
-   "banquillo": [
-    "C. Drameh",
-    "T. Baldanzi",
-    "S. El Shaarawy",
-    "Alexsandro Amorim",
-    "S. Wiafe",
-    "E. Havel",
-    "E. Meichtry",
-    "L. Østigård",
-    "S. Otoa",
-    "D. Puczka",
-    "S. Sabelli",
-    "D. Sommariva",
-    "F. Stolz",
-    "L. Venturino",
-    "Vítinha",
-    "G. Chakvetadze",
-    "E. Ebosse",
-    "Unai Gómez",
-    "I. Gueye",
-    "L. JovanoviÄ",
-    "L. Miller",
-    "B. Mrozek",
-    "D. Padelli",
-    "J. Piotrowski",
-    "G. Vinciati",
-    "M. Vojvoda",
-    "Oier Zarraga",
-    "J. Arizala",
-    "D. Alaba",
-    "N. Bertola"
-   ],
-   "equipos": {
-    "495": [
-     {
-      "n": "J. Bijlow",
-      "pos": "G"
-     },
-     {
-      "n": "K. Ehizibue",
-      "pos": "D"
-     },
-     {
-      "n": "A. Marcandalli",
-      "pos": "D"
-     },
-     {
-      "n": "J. Vásquez",
-      "pos": "D"
-     },
-     {
-      "n": "M. Ellertsson",
-      "pos": "M"
-     },
-     {
-      "n": "M. Frendrup",
-      "pos": "M"
-     },
-     {
-      "n": "D. Sow",
-      "pos": "M"
-     },
-     {
-      "n": "M. Mitaj",
-      "pos": "M"
-     },
-     {
-      "n": "Junior Messias",
-      "pos": "M"
-     },
-     {
-      "n": "M. Osmajić",
-      "pos": "M"
-     },
-     {
-      "n": "H. Traorè",
-      "pos": "F"
-     }
-    ],
-    "494": [
-     {
-      "n": "M. Okoye",
-      "pos": "G"
-     },
-     {
-      "n": "M. Palma",
-      "pos": "D"
-     },
-     {
-      "n": "C. Kabasele",
-      "pos": "D"
-     },
-     {
-      "n": "O. Solet",
-      "pos": "D"
-     },
-     {
-      "n": "J. Abankwah",
-      "pos": "M"
-     },
-     {
-      "n": "S. Lovrić",
-      "pos": "M"
-     },
-     {
-      "n": "J. Karlström",
-      "pos": "M"
-     },
-     {
-      "n": "J. Ekkelenkamp",
-      "pos": "M"
-     },
-     {
-      "n": "H. Kamara",
-      "pos": "M"
-     },
-     {
-      "n": "N. Zaniolo",
-      "pos": "F"
-     },
-     {
-      "n": "V. Bayo",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1570498": {
    "hora": "2026-12-20T18:07:46.405149+01:00",
    "xi": [
@@ -2102,13 +1949,13 @@
    }
   },
   "1576568": {
-   "hora": "2026-12-22T17:25:32.698148+01:00",
+   "hora": "2026-12-22T17:37:34.354710+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1576569": {
-   "hora": "2026-12-22T17:25:32.698148+01:00",
+   "hora": "2026-12-22T17:37:34.354710+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
