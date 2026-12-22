@@ -29651,14 +29651,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11600",
-   "fecha": "2026-12-14T00:15",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T00:23",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11600.jpg"
-  },
-  {
    "id": "-1002685171001/11599",
    "fecha": "2026-12-14T00:15",
    "texto": "",
@@ -31155,6 +31147,13 @@
    "foto": true,
    "visto": "2026-12-23T00:00",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11807.jpg"
+  },
+  {
+   "id": "-1002685171001/11808",
+   "fecha": "2026-12-23T00:15",
+   "texto": "VAMOS AL LIO💪🏽⬇️",
+   "foto": false,
+   "visto": "2026-12-23T00:22"
   }
  ],
  "LOLITA BETS": [
