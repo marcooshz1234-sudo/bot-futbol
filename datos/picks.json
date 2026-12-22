@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21 22:31",
+ "generado": "2026-12-22 01:31",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,6 +7,160 @@
   "ultimos_partidos": 10
  },
  "dias": {
+  "2026-12-26": {
+   "picks": [
+    {
+     "partido_id": 1557532,
+     "fecha": "2026-12-26T18:30",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Hull City",
+     "visitante": "Liverpool",
+     "mercado": "Away Player Shots",
+     "opcion": "Alexis Mac Allister - 1",
+     "cuota": 1.25,
+     "frecuencia": 0.9,
+     "ventaja": 0.1,
+     "tipo": "jugador",
+     "jugador": "Alexis Mac Allister",
+     "equipo": "Liverpool",
+     "jugador_id": 6716,
+     "campo": "tiros",
+     "n": 1,
+     "texto": "Alexis Mac Allister: 1+ tiros",
+     "detalle": "Alexis Mac Allister 9/10",
+     "temporada": "15/18",
+     "posiciones": [
+      9,
+      4,
+      20
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.678
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1557532,
+     "fecha": "2026-12-26T18:30",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Hull City",
+     "visitante": "Liverpool",
+     "mercado": "Away Player Shots",
+     "opcion": "Alexis Mac Allister - 1",
+     "cuota": 1.25,
+     "frecuencia": 0.9,
+     "ventaja": 0.1,
+     "tipo": "jugador",
+     "jugador": "Alexis Mac Allister",
+     "equipo": "Liverpool",
+     "jugador_id": 6716,
+     "campo": "tiros",
+     "n": 1,
+     "texto": "Alexis Mac Allister: 1+ tiros",
+     "detalle": "Alexis Mac Allister 9/10",
+     "temporada": "15/18",
+     "posiciones": [
+      9,
+      4,
+      20
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.678
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1557535,
+       "fecha": "2026-12-26T21:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Newcastle",
+       "visitante": "Manchester City",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Newcastle o empate",
+       "cuota": 1.91,
+       "frecuencia": 0.7,
+       "ventaja": 0.176,
+       "detalle": "Newcastle 7/10 · Manchester City 7/10",
+       "valor_mercado": -0.03,
+       "movimiento": -0.068,
+       "cuota_inicial": 2.05,
+       "posiciones": [
+        8,
+        2,
+        20
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.607
+      },
+      {
+       "partido_id": 1563351,
+       "fecha": "2026-12-26T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Lincoln",
+       "visitante": "West Brom",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Lincoln–West Brom",
+       "cuota": 2.0,
+       "frecuencia": 0.65,
+       "ventaja": 0.15,
+       "detalle": "Lincoln 7/10 · West Brom 6/10",
+       "valor_mercado": -0.01,
+       "posiciones": [
+        19,
+        3,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.598
+      },
+      {
+       "partido_id": 1563358,
+       "fecha": "2026-12-26T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Wolves",
+       "visitante": "Swansea",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Wolves–Swansea",
+       "cuota": 1.73,
+       "frecuencia": 0.7,
+       "ventaja": 0.122,
+       "detalle": "Wolves 6/10 · Swansea 8/10",
+       "valor_mercado": -0.017,
+       "prob_xg": 0.597,
+       "xg_esperado": 3.09,
+       "posiciones": [
+        2,
+        7,
+        24
+       ],
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.582
+      }
+     ],
+     "cuota": 6.61
+    }
+   },
+   "combis_partido": []
+  },
   "2026-12-29": {
    "picks": [
     {

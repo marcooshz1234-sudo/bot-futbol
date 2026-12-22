@@ -12292,6 +12292,11 @@
    "liga": "La Liga",
    "cuota_bet365": 2.62,
    "prob_cuota": 0.267
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   1
+  ]
  }
 ]

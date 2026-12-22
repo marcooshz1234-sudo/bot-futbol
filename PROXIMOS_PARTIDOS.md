@@ -1,11 +1,10 @@
 # Próximos partidos
 
-_Actualizado el 21/12/2026 22:30 (hora España). Partidos guardados en la base de datos: 3538._
+_Actualizado el 22/12/2026 01:29 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 22/12
 - 19:00 · Segunda Liga · [FC Porto B – Sporting CP B](informes/2026-12-22_fc-porto-b-vs-sporting-cp-b.md) · 1X2: 3.70 / 3.50 / 1.80
-- 19:00 · Segunda Liga · [União de Leiria – Felgueiras 1932](informes/2026-12-22_uniao-de-leiria-vs-felgueiras-1932.md) · 1X2: 2.00 / 3.20 / 3.30
 - 19:45 · Primeira Liga · [SC Braga – Academico Viseu](informes/2026-12-22_sc-braga-vs-academico-viseu.md) · 1X2: 1.42 / 4.50 / 7.50
 - 21:45 · Primeira Liga · [Sporting CP – Estoril](informes/2026-12-22_sporting-cp-vs-estoril.md) · 1X2: 1.18 / 7.00 / 13.00
 
@@ -17,10 +16,10 @@ _Actualizado el 21/12/2026 22:30 (hora España). Partidos guardados en la base d
 - 13:30 · Premier League · [Aston Villa – Leeds](informes/2026-12-26_aston-villa-vs-leeds.md) · 1X2: 2.25 / 3.40 / 3.00
 - 13:30 · Championship · [Sheffield Utd – Middlesbrough](informes/2026-12-26_sheffield-utd-vs-middlesbrough.md) · 1X2: 3.20 / 3.40 / 2.10
 - 13:30 · Championship · [Bolton – Burnley](informes/2026-12-26_bolton-vs-burnley.md) · 1X2: 2.20 / 3.60 / 2.90
-- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.40 / 3.50 / 2.00
+- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.80 / 3.70 / 1.85
 - 16:00 · Premier League · [Everton – Sunderland](informes/2026-12-26_everton-vs-sunderland.md) · 1X2: 1.80 / 3.50 / 4.50
-- 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 2.05 / 3.50 / 3.30
-- 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.00 / 3.80 / 1.73
+- 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 2.10 / 3.50 / 3.20
+- 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.33 / 3.90 / 1.70
 - 16:00 · Championship · [Wolves – Swansea](informes/2026-12-26_wolves-vs-swansea.md) · 1X2: 1.53 / 4.00 / 5.75
 - 16:00 · Championship · [Cardiff – Millwall](informes/2026-12-26_cardiff-vs-millwall.md) · 1X2: 1.95 / 3.80 / 3.30
 - 16:00 · Championship · [West Ham – Norwich](informes/2026-12-26_west-ham-vs-norwich.md) · 1X2: 1.73 / 3.75 / 4.20
@@ -31,7 +30,7 @@ _Actualizado el 21/12/2026 22:30 (hora España). Partidos guardados en la base d
 - 16:00 · Championship · [Charlton – Southampton](informes/2026-12-26_charlton-vs-southampton.md) · 1X2: 3.60 / 3.60 / 1.95
 - 16:00 · Championship · [Portsmouth – Watford](informes/2026-12-26_portsmouth-vs-watford.md) · 1X2: 1.85 / 3.50 / 4.00
 - 16:00 · Championship · [Lincoln – West Brom](informes/2026-12-26_lincoln-vs-west-brom.md) · 1X2: 3.60 / 3.40 / 1.95
-- 18:30 · Premier League · [Hull City – Liverpool](informes/2026-12-26_hull-city-vs-liverpool.md) · 1X2: 5.00 / 4.33 / 1.55
+- 18:30 · Premier League · [Hull City – Liverpool](informes/2026-12-26_hull-city-vs-liverpool.md) · 1X2: 5.25 / 4.33 / 1.53
 - 21:00 · Premier League · [Newcastle – Manchester City](informes/2026-12-26_newcastle-vs-manchester-city.md) · 1X2: 3.70 / 3.90 / 1.85
 
 ## Domingo 27/12
@@ -41,7 +40,7 @@ _Actualizado el 21/12/2026 22:30 (hora España). Partidos guardados en la base d
 - 16:30 · Primeira Liga · [Santa Clara – Estrela](informes/2026-12-27_santa-clara-vs-estrela.md)
 - 17:30 · Premier League · [Manchester United – Nottingham Forest](informes/2026-12-27_manchester-united-vs-nottingham-forest.md) · 1X2: 2.05 / 3.60 / 3.20
 - 19:00 · Segunda Liga · [Felgueiras 1932 – Academica](informes/2026-12-27_felgueiras-1932-vs-academica.md)
-- 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 6.25 / 4.33 / 1.45
+- 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 6.50 / 4.33 / 1.42
 - 21:30 · Segunda Liga · [Farense – Portimonense](informes/2026-12-27_farense-vs-portimonense.md)
 
 ## Lunes 28/12

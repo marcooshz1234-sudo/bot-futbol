@@ -1,7 +1,7 @@
 # Stoke City – Wrexham
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 06:30_

@@ -20163,5 +20163,27 @@
   "ventaja": 0.194,
   "prob_aprendida": 0.577,
   "acierto": null
+ },
+ "1557532|Away Player Shots|Alexis Mac Allister - 1": {
+  "partido_id": 1557532,
+  "fecha": "2026-12-26T18:30",
+  "competicion": "Premier",
+  "local": "Hull City",
+  "visitante": "Liverpool",
+  "mercado": "Away Player Shots",
+  "opcion": "Alexis Mac Allister - 1",
+  "tipo": "jugador",
+  "texto": "Alexis Mac Allister: 1+ tiros",
+  "cuota": 1.25,
+  "frecuencia": 0.9,
+  "jugador_id": 6716,
+  "jugador": "Alexis Mac Allister",
+  "campo": "tiros",
+  "n": 1,
+  "valor_mercado": null,
+  "movimiento": null,
+  "ventaja": 0.1,
+  "prob_aprendida": 0.678,
+  "acierto": null
  }
 }

@@ -42111,213 +42111,6 @@
     "cuota_calculada": true
   },
   {
-    "id": "2026-12-22-ganadores-resto",
-    "fecha": "2026-12-22T09:00",
-    "texto": "🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇵🇹 Sporting CP B - Win\n2. 🇵🇹 União de Leiria - Win\n3. 🇵🇹 Braga - Win\n4. 🇵🇹 Sporting - Win\n\n🍀 ¿CUÁL FALLA? 👀💚",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1576568|Match Winner|Away",
-      "1576569|Match Winner|Home",
-      "1575574|Match Winner|Home",
-      "1575580|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.8,
-      2.0,
-      1.42,
-      1.18
-    ],
-    "ganadores_img": {
-      "titulo": "PARTIDOS DE HOY",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/761.png",
-          "nombre": "Sporting CP B",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/4662.png",
-          "nombre": "União de Leiria",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/217.png",
-          "nombre": "Braga",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/228.png",
-          "nombre": "Sporting",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿CUÁL FALLA?"
-    }
-  },
-  {
-    "id": "2026-12-22-pick-seguro",
-    "fecha": "2026-12-22T10:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇵🇹 SC Braga – Academico Viseu · 19:45\n\n🍀 Sergio Barcia: 1+ tiro @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575574|Home Player Shots|Sergio Barcia - 1"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-22-pick-seguro-3",
-    "fecha": "2026-12-22T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇵🇹 FC Porto B – Sporting CP B · 19:00\n\n🍀 Más de 9,5 córners en FC Porto B–Sporting CP B @1,67\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1576568|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-22-pick-seguro-4",
-    "fecha": "2026-12-22T13:30",
-    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n🇵🇹 União de Leiria – Felgueiras 1932 · 19:00\n\n🍀 União de Leiria hace más córners @1,62\n\n👨‍💻 El Felgueiras 1932 solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1576569|Corners 1x2|Home"
-    ],
-    "cuotas": [
-      1.62
-    ]
-  },
-  {
-    "id": "2026-12-22-combi-tres",
-    "fecha": "2026-12-22T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇵🇹 União de Leiria hace más córners\n🇵🇹 Academico Viseu hace más de 2,5 córners\n\n📈 Cuota @2,80",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1576569|Corners 1x2|Home",
-      "1575574|Away Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.62,
-      1.73
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-22-pick-seguro-2",
-    "fecha": "2026-12-22T18:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇵🇹 Sporting CP – Estoril · 21:45\n\n🍀 Sporting CP saca menos de 7,5 córners @1,73\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575580|Home Corners Over/Under|Under 7.5"
-    ],
-    "cuotas": [
-      1.73
-    ]
-  },
-  {
-    "id": "2026-12-23-pick-seguro",
-    "fecha": "2026-12-23T10:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇵🇹 Tondela – Benfica B · 21:15\n\n🍀 Gol en la 1.ª parte de Tondela–Benfica B @1,36\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1576572|Goals Over/Under First Half|Over 0.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-29-pick-seguro",
-    "fecha": "2026-12-29T10:30",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Tottenham–Brighton @1,50\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Brighton llevan 2,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557546|Goals Over/Under First Half|Under 1.5"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-29-pick-seguro-3",
-    "fecha": "2026-12-29T12:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Leeds llevan 2,4 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557542|Goals Over/Under First Half|Under 1.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-29-combi-tres",
-    "fecha": "2026-12-29T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Everton–Manchester City\n\n📈 Cuota @2,92",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557542|Total - Home|Over 0.5",
-      "1557540|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.62,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-29-pick-seguro-2",
-    "fecha": "2026-12-29T18:00",
-    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n\n🍀 Everton marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Everton ha marcado en 9 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557540|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
     "id": "2026-12-22-loca-th-0030-x100",
     "fecha": "2026-12-22T00:30",
     "texto": "🎰 LA CENTENARIA x113 🎰\n\n🇵🇹 FC PORTO B – SPORTING CP B · 19:00\n✅ +9,5 córners\n✅ +1,5 goles en la 2ª parte\n\n🇵🇹 LEIRIA – FELGUEIRAS 1932 · 19:00\n✅ Ambos marcan\n✅ Leiria más córners\n\n🇵🇹 SC BRAGA – ACADEMICO VISEU · 19:45\n✅ Ambos marcan\n✅ +1,5 goles en la 2ª parte\n\n🇵🇹 SPORTING – ESTORIL · 21:45\n✅ Estoril o empate\n\n💰 CUOTA 113 aprox. · 10€ → 1.126€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
@@ -42601,6 +42394,142 @@
     "enlace_telegram": false
   },
   {
+    "id": "2026-12-22-ganadores-resto",
+    "fecha": "2026-12-22T09:00",
+    "texto": "🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇵🇹 Sporting CP B - Win\n2. 🇵🇹 União de Leiria - Win\n3. 🇵🇹 Braga - Win\n4. 🇵🇹 Sporting - Win\n\n🍀 ¿CUÁL FALLA? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1576568|Match Winner|Away",
+      "1576569|Match Winner|Home",
+      "1575574|Match Winner|Home",
+      "1575580|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.8,
+      2.0,
+      1.42,
+      1.18
+    ],
+    "ganadores_img": {
+      "titulo": "PARTIDOS DE HOY",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/761.png",
+          "nombre": "Sporting CP B",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/4662.png",
+          "nombre": "União de Leiria",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/217.png",
+          "nombre": "Braga",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/228.png",
+          "nombre": "Sporting",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿CUÁL FALLA?"
+    }
+  },
+  {
+    "id": "2026-12-22-pick-seguro",
+    "fecha": "2026-12-22T10:30",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇵🇹 SC Braga – Academico Viseu · 19:45\n\n🍀 Sergio Barcia: 1+ tiro @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575574|Home Player Shots|Sergio Barcia - 1"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-22-pick-seguro-3",
+    "fecha": "2026-12-22T12:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇵🇹 FC Porto B – Sporting CP B · 19:00\n\n🍀 Más de 9,5 córners en FC Porto B–Sporting CP B @1,67\n🧠 Stake 3/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1576568|Corners Over Under|Over 9.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-22-pick-seguro-4",
+    "fecha": "2026-12-22T13:30",
+    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n🇵🇹 União de Leiria – Felgueiras 1932 · 19:00\n\n🍀 União de Leiria hace más córners @1,62\n\n👨‍💻 El Felgueiras 1932 solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1576569|Corners 1x2|Home"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-22-combi-tres",
+    "fecha": "2026-12-22T13:30",
+    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇵🇹 FC Porto B marca\n🇵🇹 União de Leiria hace más córners\n🇵🇹 Gana el SC Braga\n\n📈 Cuota @3,22",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1576568|Total - Home|Over 0.5",
+      "1576569|Corners 1x2|Home",
+      "1575574|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.4,
+      1.62,
+      1.42
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-22-pick-seguro-5",
+    "fecha": "2026-12-22T15:00",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇵🇹 SC Braga – Academico Viseu · 19:45\n\n🍀 Gana el SC Braga @1,42\n\n👨‍💻 El SC Braga ha ganado 6 de sus últimos 10.\n👨‍💻 El Academico Viseu no ha ganado en 5 de sus últimos 10.\n👨‍💻 El Academico Viseu solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575574|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.42
+    ]
+  },
+  {
     "id": "2026-12-22-loca-th-1500-escudos",
     "fecha": "2026-12-22T15:00",
     "texto": "💥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 💥\n\n⭐ União de Leiria vs Felgueiras 1932 · 19:00\n\n🚀 Felgueiras 1932 marca\n🔥 +1,5 goles en la 2ª parte del União de Leiria–Felgueiras 1932\n💪 Felgueiras 1932 gana una parte\n\n🎯 CUOTA 4,76 aprox. 💎 10€ → 47,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -42632,5 +42561,284 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-22-pick-seguro-2",
+    "fecha": "2026-12-22T18:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇵🇹 Sporting CP – Estoril · 21:45\n\n🍀 Sporting CP saca menos de 7,5 córners @1,73\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575580|Home Corners Over/Under|Under 7.5"
+    ],
+    "cuotas": [
+      1.73
+    ]
+  },
+  {
+    "id": "2026-12-23-pick-seguro",
+    "fecha": "2026-12-23T10:30",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇵🇹 Tondela – Benfica B · 21:15\n\n🍀 Gol en la 1.ª parte de Tondela–Benfica B @1,36\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1576572|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-26-ganadores-premier",
+    "fecha": "2026-12-26T09:00",
+    "texto": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton - Win\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham - Win\n6. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n7. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man City - Win\n\n🍀 ¿CUÁNTOS ACERTAMOS HOY? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1557527|Match Winner|Home",
+      "1557533|Match Winner|Away",
+      "1557531|Match Winner|Away",
+      "1557530|Match Winner|Home",
+      "1557536|Match Winner|Home",
+      "1557532|Match Winner|Away",
+      "1557535|Match Winner|Away"
+    ],
+    "cuotas": [
+      2.25,
+      1.7,
+      1.85,
+      1.8,
+      2.1,
+      1.53,
+      1.85
+    ],
+    "ganadores_img": {
+      "titulo": "PREMIER LEAGUE",
+      "liga": 39,
+      "filas": [
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/66.png",
+          "nombre": "Aston Villa",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/55.png",
+          "nombre": "Brentford",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
+          "nombre": "Brighton",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/45.png",
+          "nombre": "Everton",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/47.png",
+          "nombre": "Tottenham",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
+          "nombre": "Liverpool",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/50.png",
+          "nombre": "Man City",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿CUÁNTOS ACERTAMOS HOY?"
+    }
+  },
+  {
+    "id": "2026-12-26-pick-seguro",
+    "fecha": "2026-12-26T10:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham – Brighton · 16:00\n\n🍀 Diego Gomez: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557531|Away Player Shots|Diego Gomez - 2"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-26-pick-seguro-3",
+    "fecha": "2026-12-26T12:30",
+    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Sunderland · 16:00\n\n🍀 Gol en la 1.ª parte de Everton–Sunderland @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557530|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-26-pick-seguro-4",
+    "fecha": "2026-12-26T13:30",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich – Brentford · 16:00\n\n🍀 Brentford gana una parte @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Ipswich no ha ganado ninguno de sus últimos 5.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557533|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-26-combi-tres",
+    "fecha": "2026-12-26T13:30",
+    "texto": "Vamos con la combi del sábado familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 James Maddison (Tottenham): 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n\n📈 Cuota @2,50",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557536|Home Player Shots|James Maddison - 2",
+      "1557532|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.5
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-26-pick-seguro-5",
+    "fecha": "2026-12-26T15:00",
+    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Bournemouth · 16:00\n\n🍀 James Maddison: 2+ tiros @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557536|Home Player Shots|James Maddison - 2"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-26-pick-seguro-6",
+    "fecha": "2026-12-26T16:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City marca @1,50\n🧠 Stake 3/10\n\n👨‍💻 El Hull City ha marcado en 8 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557532|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.5
+    ]
+  },
+  {
+    "id": "2026-12-26-pick-seguro-2",
+    "fecha": "2026-12-26T18:00",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle – Manchester City · 21:00\n\n🍀 Manchester City marca menos de 2,5 @1,36\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557535|Total - Away|Under 2.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-29-pick-seguro",
+    "fecha": "2026-12-29T10:30",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Tottenham–Brighton @1,50\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Brighton llevan 2,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557546|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.5
+    ]
+  },
+  {
+    "id": "2026-12-29-pick-seguro-3",
+    "fecha": "2026-12-29T12:30",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Leeds llevan 2,4 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557542|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-29-combi-tres",
+    "fecha": "2026-12-29T13:30",
+    "texto": "Vamos con la combi del martes familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Everton–Manchester City\n\n📈 Cuota @2,92",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557542|Total - Home|Over 0.5",
+      "1557540|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.8
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-29-pick-seguro-2",
+    "fecha": "2026-12-29T18:00",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n\n🍀 Everton marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Everton ha marcado en 9 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557540|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
   }
 ]

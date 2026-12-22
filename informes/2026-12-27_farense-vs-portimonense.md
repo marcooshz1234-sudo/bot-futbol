@@ -1,7 +1,7 @@
 # Farense – Portimonense
 **Segunda Liga** · Regular Season - 16 · 27/12/2026 21:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

@@ -78750,61 +78750,66 @@
     false
    ],
    "nota": "la publicada de verdad (2026-12-20-escalera-r1, mensaje 946): Genoa 0-2 Udinese"
-  }
- ],
- "actual": {
-  "dia": "2026-12-21",
-  "escalon": 1,
-  "stake": 20.0,
-  "cuota": 1.91,
-  "hora": "11:00",
-  "manual": true,
-  "picks": [
-   {
-    "partido_id": 1570494,
-    "fecha": "2026-12-21T21:00",
-    "liga_id": 140,
-    "competicion": "La Liga",
-    "local": "Athletic Club",
-    "visitante": "Real Betis",
-    "mercado": "Double Chance",
-    "opcion": "Draw/Away",
-    "cuota": 1.91,
-    "texto": "Betis o empate",
-    "detalle": "el Betis solo ha perdido 1 de sus últimos 10 partidos fuera de casa y lleva 7 seguidos sin perder como visitante. El Athletic no ha ganado 7 de sus últimos 10 en San Mamés.",
-    "manual": true
-   }
-  ],
-  "anterior": {
-   "dia": "2026-12-20",
-   "escalon": 2,
-   "stake": 37.0,
-   "cuota": 1.95,
+  },
+  {
+   "dia": "2026-12-21",
+   "escalon": 1,
+   "stake": 20.0,
+   "cuota": 1.91,
    "hora": "11:00",
    "manual": true,
    "picks": [
     {
-     "partido_id": 1550242,
-     "fecha": "2026-12-20T18:00",
-     "liga_id": 135,
-     "competicion": "Serie A",
-     "local": "Genoa",
-     "visitante": "Udinese",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "cuota": 1.95,
-     "texto": "Ambos marcan",
+     "partido_id": 1570494,
+     "fecha": "2026-12-21T21:00",
+     "liga_id": 140,
+     "competicion": "La Liga",
+     "local": "Athletic Club",
+     "visitante": "Real Betis",
+     "mercado": "Double Chance",
+     "opcion": "Draw/Away",
+     "cuota": 1.91,
+     "texto": "Betis o empate",
+     "detalle": "el Betis solo ha perdido 1 de sus últimos 10 partidos fuera de casa y lleva 7 seguidos sin perder como visitante. El Athletic no ha ganado 7 de sus últimos 10 en San Mamés.",
      "manual": true
     }
    ],
+   "anterior": {
+    "dia": "2026-12-20",
+    "escalon": 2,
+    "stake": 37.0,
+    "cuota": 1.95,
+    "hora": "11:00",
+    "manual": true,
+    "picks": [
+     {
+      "partido_id": 1550242,
+      "fecha": "2026-12-20T18:00",
+      "liga_id": 135,
+      "competicion": "Serie A",
+      "local": "Genoa",
+      "visitante": "Udinese",
+      "mercado": "Both Teams Score",
+      "opcion": "Yes",
+      "cuota": 1.95,
+      "texto": "Ambos marcan",
+      "manual": true
+     }
+    ],
+    "resultado": "roja",
+    "aciertos": [
+     false
+    ],
+    "nota": "la publicada de verdad (2026-12-20-escalera-r1, mensaje 946): Genoa 0-2 Udinese"
+   },
+   "nota": "propuesta de Claude (proponer_escalera.py), en espera de OK",
    "resultado": "roja",
    "aciertos": [
     false
-   ],
-   "nota": "la publicada de verdad (2026-12-20-escalera-r1, mensaje 946): Genoa 0-2 Udinese"
-  },
-  "nota": "propuesta de Claude (proponer_escalera.py), en espera de OK"
- },
+   ]
+  }
+ ],
+ "actual": null,
  "correccion_manual": {
   "fecha": "2026-10-25",
   "motivo": "Continuar el reto manual ganado de Marcos; no reiniciar desde 20",

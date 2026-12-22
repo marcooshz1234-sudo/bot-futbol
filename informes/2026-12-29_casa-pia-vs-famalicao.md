@@ -1,7 +1,7 @@
 # Casa Pia – Famalicao
 **Primeira Liga** · Regular Season - 16 · 29/12/2026 19:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 22:29_
@@ -54,53 +54,53 @@ _Actualizadas: 21/12 22:29_
 ## Estadísticas de equipo
 | | Casa Pia (total) | Casa Pia en casa | Famalicao (total) | Famalicao fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 7 | 15 | 9 |
-| Forma (últimos 5) | EDEED | DEDDD | EVDVD | EDDVD |
-| Balance | 3V 5E 9D | 0V 1E 6D | 4V 5E 6D | 2V 3E 4D |
-| Goles a favor / partido | 0,65 | 0,29 | 1,33 | 1,44 |
-| Goles en contra / partido | 1,53 | 2,43 | 1,47 | 1,56 |
-| Goles a favor 1ª parte | 0,35 | 0,29 | 0,60 | 0,67 |
-| Goles a favor 2ª parte | 0,29 | 0,00 | 0,73 | 0,78 |
-| Goles en contra 1ª parte | 0,71 | 0,86 | 0,47 | 0,56 |
+| Partidos analizados | 17 | 7 | 16 | 9 |
+| Forma (últimos 5) | EDEED | DEDDD | DEVDV | EDDVD |
+| Balance | 3V 5E 9D | 0V 1E 6D | 4V 5E 7D | 2V 3E 4D |
+| Goles a favor / partido | 0,65 | 0,29 | 1,44 | 1,44 |
+| Goles en contra / partido | 1,53 | 2,43 | 1,62 | 1,56 |
+| Goles a favor 1ª parte | 0,35 | 0,29 | 0,62 | 0,67 |
+| Goles a favor 2ª parte | 0,29 | 0,00 | 0,81 | 0,78 |
+| Goles en contra 1ª parte | 0,71 | 0,86 | 0,62 | 0,56 |
 | Goles en contra 2ª parte | 0,82 | 1,57 | 1,00 | 1,00 |
-| Más de 1,5 goles | 59% | 57% | 73% | 78% |
-| Más de 2,5 goles | 24% | 29% | 60% | 67% |
-| Más de 3,5 goles | 18% | 29% | 47% | 56% |
-| Ambos marcan | 35% | 29% | 47% | 33% |
-| Portería a cero | 18% | 0% | 27% | 22% |
-| Se queda sin marcar | 53% | 71% | 33% | 44% |
-| xG a favor | 1,01 | 0,80 | 1,07 | 1,24 |
-| xG en contra | 1,58 | 1,70 | 1,44 | 1,42 |
-| Tiros / partido | 10,5 | 10,0 | 9,9 | 9,0 |
-| Tiros a puerta / partido | 3,1 | 2,4 | 3,4 | 3,4 |
-| Tiros recibidos | 16,0 | 15,4 | 12,1 | 13,0 |
-| Tiros a puerta recibidos | 5,2 | 5,1 | 3,5 | 3,5 |
-| Posesión media % | 43 | 45 | 51 | 48 |
-| Córners a favor | 3,8 | 3,6 | 5,1 | 4,4 |
-| Córners en contra | 6,4 | 6,0 | 4,3 | 5,6 |
-| Córners a favor 1ª parte | 1,3 | 1,1 | 2,6 | 1,9 |
-| Córners a favor 2ª parte | 2,5 | 2,4 | 2,5 | 2,5 |
-| Córners totales del partido | 10,2 | 9,6 | 9,4 | 10,0 |
-| Córners totales 1ª parte | 4,5 | 3,9 | 4,9 | 5,1 |
+| Más de 1,5 goles | 59% | 57% | 75% | 78% |
+| Más de 2,5 goles | 24% | 29% | 62% | 67% |
+| Más de 3,5 goles | 18% | 29% | 50% | 56% |
+| Ambos marcan | 35% | 29% | 50% | 33% |
+| Portería a cero | 18% | 0% | 25% | 22% |
+| Se queda sin marcar | 53% | 71% | 31% | 44% |
+| xG a favor | 1,01 | 0,80 | 1,04 | 1,24 |
+| xG en contra | 1,58 | 1,70 | 1,53 | 1,42 |
+| Tiros / partido | 10,5 | 10,0 | 9,7 | 9,0 |
+| Tiros a puerta / partido | 3,1 | 2,4 | 3,5 | 3,4 |
+| Tiros recibidos | 16,0 | 15,4 | 12,3 | 13,0 |
+| Tiros a puerta recibidos | 5,2 | 5,1 | 3,9 | 3,5 |
+| Posesión media % | 43 | 45 | 50 | 48 |
+| Córners a favor | 3,8 | 3,6 | 4,7 | 4,4 |
+| Córners en contra | 6,4 | 6,0 | 4,8 | 5,6 |
+| Córners a favor 1ª parte | 1,3 | 1,1 | 2,4 | 1,9 |
+| Córners a favor 2ª parte | 2,5 | 2,4 | 2,3 | 2,5 |
+| Córners totales del partido | 10,2 | 9,6 | 9,5 | 10,0 |
+| Córners totales 1ª parte | 4,5 | 3,9 | 5,0 | 5,1 |
 | Córners totales 2ª parte | 5,7 | 5,7 | 4,5 | 4,9 |
-| Más de 8,5 córners | 60% | 57% | 64% | 75% |
-| Más de 9,5 córners | 60% | 57% | 57% | 75% |
-| Más de 10,5 córners | 53% | 43% | 36% | 38% |
-| Faltas cometidas | 12,3 | 12,6 | 11,5 | 11,9 |
-| Faltas recibidas | 14,8 | 14,9 | 15,8 | 14,9 |
-| Amarillas propias | 2,1 | 2,3 | 2,0 | 2,1 |
-| Amarillas del rival | 1,9 | 2,1 | 2,8 | 2,6 |
-| Rojas / partido | 0,20 | 0,43 | 0,14 | 0,12 |
+| Más de 8,5 córners | 60% | 57% | 67% | 75% |
+| Más de 9,5 córners | 60% | 57% | 60% | 75% |
+| Más de 10,5 córners | 53% | 43% | 40% | 38% |
+| Faltas cometidas | 12,3 | 12,6 | 11,3 | 11,9 |
+| Faltas recibidas | 14,8 | 14,9 | 15,7 | 14,9 |
+| Amarillas propias | 2,1 | 2,3 | 2,1 | 2,1 |
+| Amarillas del rival | 1,9 | 2,1 | 3,0 | 2,6 |
+| Rojas / partido | 0,20 | 0,43 | 0,13 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Casa Pia | Recibe Casa Pia | Tarjetas Casa Pia | Goles Famalicao | Recibe Famalicao | Tarjetas Famalicao |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 4 | 2 | 5 | 3 | 2 |
-| 16-30' | 0 | 4 | 4 | 0 | 2 | 2 |
-| 31-45' | 4 | 4 | 5 | 4 | 2 | 4 |
-| 46-60' | 0 | 5 | 4 | 2 | 3 | 6 |
-| 61-75' | 2 | 5 | 9 | 2 | 5 | 8 |
-| 76-90' | 3 | 4 | 13 | 7 | 7 | 13 |
+| 1-15' | 2 | 4 | 2 | 5 | 4 | 2 |
+| 16-30' | 0 | 4 | 4 | 1 | 3 | 3 |
+| 31-45' | 4 | 4 | 5 | 4 | 3 | 4 |
+| 46-60' | 0 | 5 | 4 | 4 | 3 | 6 |
+| 61-75' | 2 | 5 | 9 | 2 | 6 | 9 |
+| 76-90' | 3 | 4 | 13 | 7 | 7 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -152,33 +152,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Famalicao
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Primeira Liga | Famalicao 3-4 FC Porto | casa | 0-12 | 7 (4) - 15 (9) | 4-6 |
 | 2026-12-13 | Primeira Liga | Moreirense 2-2 Famalicao | fuera | 6-5 | 9 (3) - 6 (2) | 2-5 |
 | 2026-12-06 | Primeira Liga | Famalicao 3-1 Academico Viseu | casa | 4-2 | 14 (7) - 13 (3) | 1-3 |
 | 2026-11-30 | Primeira Liga | Benfica 4-0 Famalicao | fuera | 3-9 | 6 (1) - 24 (8) | 2-0 |
 | 2026-11-06 | Primeira Liga | Famalicao 1-0 Arouca | casa | 9-2 | 14 (5) - 7 (3) | 2-3 |
 | 2026-11-01 | Primeira Liga | SC Braga 3-0 Famalicao | fuera | 1-7 | 4 (1) - 15 (4) | 3-5 |
-| 2026-10-25 | Primeira Liga | Rio Ave 0-4 Famalicao | fuera | 2-4 | 12 (5) - 7 (2) | 0-3 |
 
 ## Jugadores de Famalicao
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Carević | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Rodrigo Pinheiro | D | 13 | 1143 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 18 | 19 | 1,5 | 3 | 1 |
-| G. Koutsias | F | 14 | 1088 | 8 | 0 | 20 | 1,4 | 13 | 0,9 | 8 | 12 | 0,9 | 0 | 0 |
-| Mathias De Amorim | M | 12 | 1063 | 0 | 3 | 6 | 0,5 | 0 | 0,0 | 22 | 35 | 2,9 | 3 | 0 |
-| Pedro Francisco | D | 13 | 988 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 7 | 15 | 1,2 | 2 | 0 |
-| Sorriso | F | 14 | 988 | 2 | 2 | 16 | 1,1 | 9 | 0,6 | 9 | 30 | 2,1 | 2 | 0 |
+| L. Carević | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Rodrigo Pinheiro | D | 14 | 1233 | 0 | 2 | 2 | 0,1 | 0 | 0,0 | 20 | 21 | 1,5 | 3 | 1 |
+| G. Koutsias | F | 15 | 1173 | 8 | 0 | 20 | 1,3 | 13 | 0,9 | 8 | 13 | 0,9 | 0 | 0 |
+| Mathias De Amorim | M | 13 | 1148 | 0 | 4 | 6 | 0,5 | 0 | 0,0 | 23 | 35 | 2,7 | 3 | 0 |
+| Pedro Francisco | D | 14 | 1078 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 8 | 18 | 1,3 | 3 | 0 |
+| Sorriso | F | 15 | 993 | 2 | 2 | 16 | 1,1 | 9 | 0,6 | 9 | 30 | 2,0 | 2 | 0 |
+| T. van de Looi | M | 11 | 918 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 11 | 3 | 0,3 | 1 | 0 |
+| Víctor Rofino | D | 10 | 900 | 2 | 0 | 5 | 0,5 | 2 | 0,2 | 7 | 4 | 0,4 | 3 | 0 |
 | F. van Breemen | D | 11 | 899 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 11 | 10 | 0,9 | 3 | 0 |
-| T. van de Looi | M | 10 | 828 | 0 | 0 | 6 | 0,6 | 1 | 0,1 | 10 | 3 | 0,3 | 0 | 0 |
-| Víctor Rofino | D | 9 | 810 | 2 | 0 | 5 | 0,6 | 2 | 0,2 | 7 | 3 | 0,3 | 3 | 0 |
-| L. Realpe | D | 10 | 782 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 4 | 0,4 | 2 | 0 |
-| Gil Dias | M | 13 | 655 | 0 | 3 | 5 | 0,4 | 1 | 0,1 | 7 | 7 | 0,5 | 1 | 0 |
-| Pedro Santos | M | 12 | 620 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 14 | 18 | 1,5 | 2 | 0 |
-| R. Beney | F | 12 | 528 | 1 | 0 | 8 | 0,7 | 5 | 0,4 | 11 | 13 | 1,1 | 1 | 1 |
+| L. Realpe | D | 11 | 872 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 8 | 5 | 0,5 | 2 | 0 |
+| Gil Dias | M | 14 | 727 | 0 | 3 | 5 | 0,4 | 1 | 0,1 | 7 | 7 | 0,5 | 1 | 0 |
+| Pedro Santos | M | 13 | 693 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 16 | 21 | 1,6 | 3 | 0 |
+| R. Beney | F | 13 | 546 | 1 | 0 | 8 | 0,6 | 5 | 0,4 | 11 | 13 | 1,0 | 1 | 1 |
+| Óscar Aranda | M | 14 | 444 | 5 | 1 | 19 | 1,4 | 10 | 0,7 | 3 | 16 | 1,1 | 2 | 0 |
 | Paulo Moreira | M | 8 | 431 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 11 | 1,4 | 1 | 0 |
+| Tamás Szücs | M | 10 | 429 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 4 | 5 | 0,5 | 1 | 0 |
 | Marcos Peña | M | 7 | 416 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 3 | 2 | 0,3 | 1 | 0 |
-| Tamás Szücs | M | 9 | 412 | 1 | 0 | 5 | 0,6 | 1 | 0,1 | 2 | 5 | 0,6 | 0 | 0 |
-| Óscar Aranda | M | 13 | 354 | 2 | 1 | 15 | 1,2 | 7 | 0,5 | 3 | 13 | 1,0 | 2 | 0 |
 | Gustavo Garcia | D | 4 | 252 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 0 |
-| U. Abubakar | F | 9 | 124 | 0 | 1 | 8 | 0,9 | 2 | 0,2 | 5 | 5 | 0,6 | 0 | 0 |
+| U. Abubakar | F | 10 | 129 | 0 | 1 | 8 | 0,8 | 2 | 0,2 | 5 | 6 | 0,6 | 0 | 0 |
 | P. Salas | F | 5 | 92 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 4 | 3 | 0,6 | 0 | 0 |

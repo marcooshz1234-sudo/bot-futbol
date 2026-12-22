@@ -1,7 +1,7 @@
 # Aston Villa – Leeds
 **Premier League** · Regular Season - 17 · 26/12/2026 13:30 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 21/12 22:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 22/12 01:29._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 22:29_
@@ -51,52 +51,52 @@ _Actualizadas: 21/12 22:29_
 ## Estadísticas de equipo
 | | Aston Villa (total) | Aston Villa en casa | Leeds (total) | Leeds fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 11 | 18 | 10 |
-| Forma (últimos 5) | VEEVE | EEVEE | VEVDV | EDVDE |
-| Balance | 9V 8E 6D | 4V 5E 2D | 8V 6E 4D | 3V 3E 4D |
-| Goles a favor / partido | 1,87 | 1,91 | 1,50 | 1,20 |
-| Goles en contra / partido | 1,52 | 1,18 | 1,00 | 1,40 |
-| Goles a favor 1ª parte | 0,96 | 0,82 | 0,50 | 0,30 |
-| Goles a favor 2ª parte | 0,91 | 1,09 | 1,00 | 0,90 |
-| Goles en contra 1ª parte | 0,70 | 0,45 | 0,33 | 0,40 |
-| Goles en contra 2ª parte | 0,83 | 0,73 | 0,67 | 1,00 |
-| Más de 1,5 goles | 78% | 82% | 72% | 70% |
-| Más de 2,5 goles | 70% | 64% | 39% | 30% |
-| Más de 3,5 goles | 48% | 36% | 17% | 20% |
-| Ambos marcan | 57% | 73% | 44% | 40% |
-| Portería a cero | 22% | 18% | 44% | 40% |
-| Se queda sin marcar | 30% | 18% | 28% | 40% |
-| xG a favor | 1,74 | 1,67 | 1,68 | 1,34 |
-| xG en contra | 1,60 | 1,43 | 1,15 | 1,42 |
-| Tiros / partido | 14,9 | 15,8 | 13,3 | 12,6 |
-| Tiros a puerta / partido | 5,2 | 5,7 | 4,1 | 3,9 |
-| Tiros recibidos | 14,4 | 12,4 | 12,1 | 13,8 |
-| Tiros a puerta recibidos | 4,4 | 3,7 | 4,1 | 4,6 |
-| Posesión media % | 50 | 51 | 50 | 48 |
-| Córners a favor | 5,4 | 6,6 | 4,3 | 3,8 |
-| Córners en contra | 4,7 | 4,3 | 3,9 | 4,3 |
-| Córners a favor 1ª parte | 3,0 | 3,6 | 1,9 | 1,6 |
-| Córners a favor 2ª parte | 2,4 | 3,0 | 2,3 | 2,2 |
+| Partidos analizados | 24 | 11 | 18 | 10 |
+| Forma (últimos 5) | VVEEV | EEVEE | VEVDV | EDVDE |
+| Balance | 10V 8E 6D | 4V 5E 2D | 8V 6E 4D | 3V 3E 4D |
+| Goles a favor / partido | 1,88 | 1,91 | 1,50 | 1,20 |
+| Goles en contra / partido | 1,46 | 1,18 | 1,00 | 1,40 |
+| Goles a favor 1ª parte | 1,00 | 0,82 | 0,50 | 0,30 |
+| Goles a favor 2ª parte | 0,88 | 1,09 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 0,67 | 0,45 | 0,33 | 0,40 |
+| Goles en contra 2ª parte | 0,79 | 0,73 | 0,67 | 1,00 |
+| Más de 1,5 goles | 79% | 82% | 72% | 70% |
+| Más de 2,5 goles | 67% | 64% | 39% | 30% |
+| Más de 3,5 goles | 46% | 36% | 17% | 20% |
+| Ambos marcan | 54% | 73% | 44% | 40% |
+| Portería a cero | 25% | 18% | 44% | 40% |
+| Se queda sin marcar | 29% | 18% | 28% | 40% |
+| xG a favor | 1,73 | 1,67 | 1,68 | 1,34 |
+| xG en contra | 1,59 | 1,43 | 1,15 | 1,42 |
+| Tiros / partido | 14,6 | 15,8 | 13,3 | 12,6 |
+| Tiros a puerta / partido | 5,1 | 5,7 | 4,1 | 3,9 |
+| Tiros recibidos | 14,6 | 12,4 | 12,1 | 13,8 |
+| Tiros a puerta recibidos | 4,5 | 3,7 | 4,1 | 4,6 |
+| Posesión media % | 49 | 51 | 50 | 48 |
+| Córners a favor | 5,2 | 6,6 | 4,3 | 3,8 |
+| Córners en contra | 4,8 | 4,3 | 3,9 | 4,3 |
+| Córners a favor 1ª parte | 2,9 | 3,6 | 1,9 | 1,6 |
+| Córners a favor 2ª parte | 2,3 | 3,0 | 2,3 | 2,2 |
 | Córners totales del partido | 10,0 | 10,9 | 8,2 | 8,1 |
 | Córners totales 1ª parte | 5,2 | 5,5 | 3,4 | 3,1 |
-| Córners totales 2ª parte | 4,9 | 5,4 | 4,7 | 5,0 |
-| Más de 8,5 córners | 70% | 73% | 44% | 40% |
-| Más de 9,5 córners | 52% | 64% | 39% | 30% |
-| Más de 10,5 córners | 48% | 64% | 22% | 20% |
-| Faltas cometidas | 11,2 | 11,4 | 12,3 | 13,8 |
-| Faltas recibidas | 13,5 | 13,3 | 11,5 | 11,5 |
+| Córners totales 2ª parte | 4,8 | 5,4 | 4,7 | 5,0 |
+| Más de 8,5 córners | 67% | 73% | 44% | 40% |
+| Más de 9,5 córners | 50% | 64% | 39% | 30% |
+| Más de 10,5 córners | 46% | 64% | 22% | 20% |
+| Faltas cometidas | 11,7 | 11,4 | 12,3 | 13,8 |
+| Faltas recibidas | 13,4 | 13,3 | 11,5 | 11,5 |
 | Amarillas propias | 2,2 | 1,8 | 1,8 | 1,9 |
-| Amarillas del rival | 2,7 | 3,0 | 2,0 | 1,7 |
-| Rojas / partido | 0,04 | 0,00 | 0,00 | 0,00 |
+| Amarillas del rival | 2,6 | 3,0 | 2,0 | 1,7 |
+| Rojas / partido | 0,08 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Aston Villa | Recibe Aston Villa | Tarjetas Aston Villa | Goles Leeds | Recibe Leeds | Tarjetas Leeds |
 |---|---|---|---|---|---|---|
-| 1-15' | 8 | 6 | 6 | 2 | 0 | 2 |
-| 16-30' | 5 | 6 | 3 | 2 | 2 | 4 |
-| 31-45' | 9 | 4 | 11 | 5 | 4 | 9 |
-| 46-60' | 6 | 7 | 10 | 7 | 3 | 2 |
-| 61-75' | 6 | 4 | 4 | 3 | 5 | 7 |
+| 1-15' | 9 | 6 | 6 | 2 | 0 | 2 |
+| 16-30' | 5 | 6 | 4 | 2 | 2 | 4 |
+| 31-45' | 10 | 4 | 13 | 5 | 4 | 9 |
+| 46-60' | 6 | 7 | 11 | 7 | 3 | 2 |
+| 61-75' | 6 | 4 | 5 | 3 | 5 | 7 |
 | 76-90' | 9 | 9 | 20 | 8 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -115,33 +115,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Aston Villa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Premier League | Chelsea 0-2 Aston Villa | fuera | 0-8 | 8 (3) - 19 (5) | 3-2 |
 | 2026-12-13 | Premier League | Coventry 0-6 Aston Villa | fuera | 6-4 | 17 (8) - 14 (0) | 2-2 |
 | 2026-12-08 | Champions League | Aston Villa 1-1 Paris Saint Germain | casa | 7-5 | 20 (7) - 13 (1) | 2-2 |
 | 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | casa | 12-0 | 22 (7) - 5 (4) | 1-5 |
 | 2026-12-02 | Premier League | Aston Villa 2-1 Everton | casa | 9-6 | 14 (4) - 14 (3) | 3-4 |
 | 2026-11-28 | Premier League | Ipswich 2-2 Aston Villa | fuera | 7-4 | 21 (8) - 14 (5) | 5-2 |
-| 2026-11-24 | Champions League | Galatasaray 1-0 Aston Villa | fuera | 1-5 | 4 (0) - 9 (2) | 4-2 |
 
 ## Jugadores de Aston Villa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Z. Suzuki | G | 21 | 1845 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
+| Z. Suzuki | G | 22 | 1935 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 2 | 0 |
+| J.  McGinn | M | 24 | 1827 | 3 | 5 | 26 | 1,1 | 12 | 0,5 | 29 | 48 | 2,0 | 7 | 0 |
 | V. Lindelöf | D | 20 | 1767 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 9 | 1 | 0,1 | 1 | 0 |
-| J.  McGinn | M | 23 | 1739 | 3 | 5 | 25 | 1,1 | 12 | 0,5 | 27 | 46 | 2,0 | 6 | 0 |
-| N. Jackson | F | 21 | 1614 | 12 | 1 | 52 | 2,5 | 25 | 1,2 | 10 | 14 | 0,7 | 4 | 0 |
-| B. Kamara | M | 19 | 1601 | 0 | 2 | 8 | 0,4 | 1 | 0,1 | 35 | 38 | 2,0 | 2 | 0 |
-| I. Maatsen | D | 17 | 1500 | 0 | 0 | 15 | 0,9 | 3 | 0,2 | 16 | 15 | 0,9 | 5 | 0 |
-| Pau Torres | D | 17 | 1297 | 0 | 3 | 10 | 0,6 | 3 | 0,2 | 6 | 6 | 0,4 | 1 | 0 |
-| E. Buendía | M | 20 | 1158 | 3 | 2 | 36 | 1,8 | 9 | 0,5 | 22 | 25 | 1,2 | 6 | 0 |
-| J. Manzambi | M | 17 | 1111 | 4 | 6 | 32 | 1,9 | 13 | 0,8 | 4 | 35 | 2,1 | 2 | 0 |
-| João Gomes | M | 18 | 1107 | 2 | 2 | 8 | 0,4 | 4 | 0,2 | 26 | 25 | 1,4 | 7 | 1 |
-| M. Cash | D | 15 | 1048 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 21 | 15 | 1,0 | 6 | 0 |
-| T. Mings | D | 11 | 876 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
-| Alysson Edward | F | 22 | 849 | 6 | 1 | 22 | 1,0 | 9 | 0,4 | 15 | 12 | 0,5 | 3 | 0 |
-| T. Harwood-Bellis | D | 10 | 833 | 0 | 0 | 7 | 0,7 | 3 | 0,3 | 5 | 9 | 0,9 | 0 | 0 |
-| R. Barkley | M | 20 | 773 | 4 | 2 | 18 | 0,9 | 9 | 0,5 | 15 | 9 | 0,5 | 2 | 0 |
-| I. Mbaye | M | 19 | 734 | 1 | 5 | 24 | 1,3 | 10 | 0,5 | 6 | 9 | 0,5 | 0 | 0 |
-| A. Wan-Bissaka | D | 10 | 616 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 3 | 0,3 | 1 | 0 |
+| N. Jackson | F | 22 | 1702 | 12 | 1 | 54 | 2,5 | 25 | 1,1 | 14 | 16 | 0,7 | 4 | 0 |
+| B. Kamara | M | 20 | 1691 | 0 | 2 | 8 | 0,4 | 1 | 0,1 | 37 | 39 | 1,9 | 2 | 0 |
+| I. Maatsen | D | 18 | 1590 | 0 | 0 | 16 | 0,9 | 4 | 0,2 | 18 | 15 | 0,8 | 5 | 0 |
+| Pau Torres | D | 18 | 1387 | 0 | 3 | 10 | 0,6 | 3 | 0,2 | 7 | 6 | 0,3 | 1 | 0 |
+| J. Manzambi | M | 18 | 1189 | 4 | 8 | 33 | 1,8 | 13 | 0,7 | 7 | 38 | 2,1 | 2 | 0 |
+| E. Buendía | M | 21 | 1170 | 3 | 2 | 36 | 1,7 | 9 | 0,4 | 23 | 25 | 1,2 | 6 | 0 |
+| João Gomes | M | 19 | 1162 | 2 | 2 | 8 | 0,4 | 4 | 0,2 | 31 | 27 | 1,4 | 7 | 2 |
+| M. Cash | D | 16 | 1126 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 23 | 15 | 0,9 | 6 | 0 |
+| T. Harwood-Bellis | D | 11 | 923 | 0 | 0 | 7 | 0,6 | 3 | 0,3 | 5 | 9 | 0,8 | 0 | 0 |
+| Alysson Edward | M | 23 | 922 | 8 | 1 | 24 | 1,0 | 11 | 0,5 | 17 | 12 | 0,5 | 4 | 0 |
+| T. Mings | D | 12 | 888 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 4 | 0,3 | 1 | 0 |
+| R. Barkley | M | 21 | 775 | 4 | 2 | 18 | 0,9 | 9 | 0,4 | 15 | 10 | 0,5 | 2 | 0 |
+| I. Mbaye | F | 20 | 751 | 1 | 5 | 24 | 1,2 | 10 | 0,5 | 6 | 9 | 0,5 | 0 | 0 |
+| A. Wan-Bissaka | D | 11 | 618 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 3 | 0,3 | 1 | 0 |
 | George Hemmings | M | 12 | 593 | 0 | 1 | 9 | 0,8 | 2 | 0,2 | 13 | 7 | 0,6 | 0 | 0 |
 | L. Goretzka | M | 15 | 536 | 2 | 0 | 15 | 1,0 | 3 | 0,2 | 11 | 9 | 0,6 | 1 | 0 |
 | Matteo Ruggeri | D | 5 | 248 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |

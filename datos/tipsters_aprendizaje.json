@@ -93,11 +93,11 @@
   "ICARDI | PICKS": {
    "n": 16,
    "verdes": 1,
-   "rojos": 1,
+   "rojos": 2,
    "nulos": 0,
-   "unidades": 1.75,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.364
+   "unidades": 0.75,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 0.631
   },
   "TRADER FOOTBALL || FREE": {
    "n": 13,
@@ -350,11 +350,11 @@
   "Total - Away Over 1.5": {
    "n": 6,
    "verdes": 4,
-   "rojos": 1,
+   "rojos": 2,
    "nulos": 0,
-   "unidades": 0.28,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.719
+   "unidades": -0.72,
+   "resueltos_con_cuota": 6,
+   "prob_cuota": 3.986
   },
   "Goals Over/Under Over 3.0": {
    "n": 5,
@@ -1702,11 +1702,11 @@
   "—": {
    "n": 290,
    "verdes": 72,
-   "rojos": 33,
+   "rojos": 34,
    "nulos": 0,
-   "unidades": 12.89,
-   "resueltos_con_cuota": 88,
-   "prob_cuota": 55.594
+   "unidades": 11.89,
+   "resueltos_con_cuota": 89,
+   "prob_cuota": 55.861
   },
   "Almeria": {
    "n": 11,
@@ -2513,11 +2513,11 @@
   "sin razón": {
    "n": 278,
    "verdes": 124,
-   "rojos": 59,
+   "rojos": 60,
    "nulos": 0,
-   "unidades": 36.42,
-   "resueltos_con_cuota": 150,
-   "prob_cuota": 86.841
+   "unidades": 35.42,
+   "resueltos_con_cuota": 151,
+   "prob_cuota": 87.108
   },
   "goles": {
    "n": 113,
@@ -2596,11 +2596,11 @@
   ">2,20": {
    "n": 99,
    "verdes": 13,
-   "rojos": 12,
+   "rojos": 13,
    "nulos": 0,
-   "unidades": 18.16,
-   "resueltos_con_cuota": 25,
-   "prob_cuota": 8.554
+   "unidades": 17.16,
+   "resueltos_con_cuota": 26,
+   "prob_cuota": 8.821
   },
   "<1,50": {
    "n": 79,
@@ -2641,11 +2641,11 @@
   "La Liga": {
    "n": 64,
    "verdes": 22,
-   "rojos": 8,
+   "rojos": 9,
    "nulos": 0,
-   "unidades": 14.64,
-   "resueltos_con_cuota": 27,
-   "prob_cuota": 15.532
+   "unidades": 13.64,
+   "resueltos_con_cuota": 28,
+   "prob_cuota": 15.799
   },
   "UEFA Nations League": {
    "n": 59,
@@ -2848,22 +2848,22 @@
   "visitante": {
    "n": 72,
    "verdes": 42,
-   "rojos": 22,
+   "rojos": 23,
    "nulos": 0,
-   "unidades": -0.91,
-   "resueltos_con_cuota": 56,
-   "prob_cuota": 34.374
+   "unidades": -1.91,
+   "resueltos_con_cuota": 57,
+   "prob_cuota": 34.641
   }
  },
  "por_que": {
   "—": {
    "n": 383,
    "verdes": 127,
-   "rojos": 72,
+   "rojos": 73,
    "nulos": 0,
-   "unidades": 29.3,
-   "resueltos_con_cuota": 174,
-   "prob_cuota": 102.498
+   "unidades": 28.3,
+   "resueltos_con_cuota": 175,
+   "prob_cuota": 102.765
   },
   "goles": {
    "n": 43,
@@ -2933,11 +2933,11 @@
   "?": {
    "n": 441,
    "verdes": 160,
-   "rojos": 79,
+   "rojos": 80,
    "nulos": 0,
-   "unidades": 31.26,
-   "resueltos_con_cuota": 204,
-   "prob_cuota": 125.093
+   "unidades": 30.26,
+   "resueltos_con_cuota": 205,
+   "prob_cuota": 125.36
   },
   "sin valor": {
    "n": 13,
