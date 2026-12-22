@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 13:50",
+ "actualizado": "2026-12-22 14:00",
  "redes": {
   "instagram": {
    "seguidores": 66,
@@ -37,8 +37,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 591,
-   "hoy": 1,
+   "seguidores": 590,
+   "hoy": 0,
    "serie": [
     577,
     576,
@@ -46,17 +46,17 @@
     581,
     585,
     590,
-    591
+    590
    ]
   }
  },
- "total": 5263,
- "total_hoy": -1,
+ "total": 5262,
+ "total_hoy": -2,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "14:00",
+  "hora": "14:30",
   "dia": "2026-12-22",
-  "titulo": "La millonaria x190"
+  "titulo": "Combi união de leiria – felgueiras 193"
  },
  "ayer": null,
  "escalera": null,
@@ -417,7 +417,7 @@
   "2026-12-22": {
    "instagram": 66,
    "threads": 4606,
-   "telegram": 591
+   "telegram": 590
   }
  },
  "tipos_instagram": {
