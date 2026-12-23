@@ -7432,13 +7432,6 @@
  ],
  "MisterBasquet 🏀": [
   {
-   "id": "-1002329712307/6553",
-   "fecha": "2026-11-07T14:20",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-10T16:47"
-  },
-  {
    "id": "-1002329712307/6555",
    "fecha": "2026-11-07T14:24",
    "texto": "🥇 APUESTA FREE | L. Endesa\n🔞 BONO 150% NUEVO USUARIO",
@@ -8914,6 +8907,14 @@
    "foto": true,
    "visto": "2026-12-23T17:10",
    "foto_ruta": "datos/tipsters_fotos/MisterBasquet__7027.jpg"
+  },
+  {
+   "id": "-1002329712307/7029",
+   "fecha": "2026-12-23T19:58",
+   "texto": "🥇 APUESTA FREE | Euroliga 🇪🇺",
+   "foto": true,
+   "visto": "2026-12-23T20:06",
+   "foto_ruta": "datos/tipsters_fotos/MisterBasquet__7029.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️": [
@@ -17868,21 +17869,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13637",
-   "fecha": "2026-12-16T16:40",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-16T16:47",
-   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13637.jpg"
-  },
-  {
-   "id": "-1001938149766/13639",
-   "fecha": "2026-12-16T16:41",
-   "texto": "⚽️ APUESTA  ⚽️\n\n😀 ATROMITOS v  AEK ATENAS\n\n🗓 MIÉRCOLES //  18:00⏰\n\n➡️ CASA DE APUESTAS : BET365 🎰\n\n📊 CUOTA:  1.61\n\nFÚTBOL ⚽️||  STK 2",
-   "foto": false,
-   "visto": "2026-12-16T16:47"
-  },
-  {
    "id": "-1001938149766/13650",
    "fecha": "2026-12-16T21:53",
    "texto": "✅",
@@ -19348,6 +19334,22 @@
    "foto": true,
    "visto": "2026-12-23T19:09",
    "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13853.jpg"
+  },
+  {
+   "id": "-1001938149766/13854",
+   "fecha": "2026-12-23T20:00",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T20:06",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13854.jpg"
+  },
+  {
+   "id": "-1001938149766/13855",
+   "fecha": "2026-12-23T20:01",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T20:06",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13855.jpg"
   }
  ],
  "ENZO TIPSTER🇦🇷": [

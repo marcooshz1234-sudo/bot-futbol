@@ -1,10 +1,6 @@
 {
  "informe": "2026-12-23",
  "vistos": {
-  "repe-2026-12-21-1570494|Away Player Shots|Nelson Deossa - 2": "2026-12-20T20:05",
-  "repe-2026-12-21-1570494|Double Chance|Draw/Away": "2026-12-20T20:05",
-  "bucle-avisos-2026122020": "2026-12-20T20:05",
-  "bucle-combis_semana-2026122020": "2026-12-20T20:05",
   "bucle-avisos-2026122021": "2026-12-20T21:06",
   "bucle-combis_semana-2026122021": "2026-12-20T21:06",
   "prensa-1570494-a1ccde44": "2026-12-20T21:15",
@@ -204,16 +200,18 @@
   "bucle-avisos-2026122318": "2026-12-23T18:05",
   "bucle-combis_semana-2026122318": "2026-12-23T18:05",
   "bucle-avisos-2026122319": "2026-12-23T19:07",
-  "bucle-combis_semana-2026122319": "2026-12-23T19:07"
+  "bucle-combis_semana-2026122319": "2026-12-23T19:07",
+  "bucle-avisos-2026122320": "2026-12-23T20:09",
+  "bucle-combis_semana-2026122320": "2026-12-23T20:09"
  },
  "abiertos": [
   {
-   "clave": "bucle-combis_semana-2026122319",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122320",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122319",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122320",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -224,8 +222,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-23T19:59",
+ "revisado": "2026-12-23T20:09",
  "historial": [
+  {
+   "hora": "2026-12-23T20:09",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122320"
+  },
+  {
+   "hora": "2026-12-23T20:09",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122320"
+  },
   {
    "hora": "2026-12-23T19:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -515,16 +523,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 LA DE x39,19 🧨. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-0800-x50-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-ganadores-resto-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑 COMBI POR 97,13 🤑. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-0930-x100-partido 1576569 aplazado o sus"
   }
  ]
 }
