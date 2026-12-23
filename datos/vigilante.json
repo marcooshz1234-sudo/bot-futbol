@@ -201,16 +201,18 @@
   "bucle-avisos-2026122321": "2026-12-23T21:00",
   "bucle-combis_semana-2026122321": "2026-12-23T21:00",
   "bucle-avisos-2026122322": "2026-12-23T22:01",
-  "bucle-combis_semana-2026122322": "2026-12-23T22:01"
+  "bucle-combis_semana-2026122322": "2026-12-23T22:01",
+  "bucle-combis_semana-2026122323": "2026-12-23T23:01",
+  "bucle-avisos-2026122323": "2026-12-23T23:01"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122322",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122323",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122322",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-avisos-2026122323",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -221,8 +223,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-23T22:52",
+ "revisado": "2026-12-23T23:01",
  "historial": [
+  {
+   "hora": "2026-12-23T23:01",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122323"
+  },
+  {
+   "hora": "2026-12-23T23:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122323"
+  },
   {
    "hora": "2026-12-23T22:01",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
@@ -512,16 +524,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🚩 CÓRNERS DEL DÍA 🚩. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-0200-lista-corners-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💶 RETO: DE 1€ A 206€ 💶. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-0300-reto-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 66,54 🤑💸. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-0400-x100-partido 1576569 aplazado o sus"
   }
  ]
 }
