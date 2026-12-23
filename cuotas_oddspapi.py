@@ -189,7 +189,9 @@ def main(forzar=False):
     fixtures = fx if isinstance(fx, list) else (fx or {}).get("data") or []
     hechos = 0
     PROXIMOS.mkdir(parents=True, exist_ok=True)
-    for f in sorted(partidos, key=lambda f: f["fixture"]["date"]):
+    prioridad = [39, 140, 2, 3, 135, 78, 61, 143, 848]   # con pocas peticiones, primero Premier, LaLiga y Europa
+    for f in sorted(partidos, key=lambda f: (prioridad.index(f["league"]["id"]) if f["league"]["id"] in prioridad
+                                              else 99, f["fixture"]["date"])):
         if not queda():
             print("OddsPapi (cuotas): tope de peticiones alcanzado")
             break
