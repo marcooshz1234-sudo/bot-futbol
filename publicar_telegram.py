@@ -63,7 +63,31 @@ def combi_no_pedida(p):
         return "combi: en Telegram solo picks sueltos (Marcos 20/11)"
     return None
 
+ENVIOS_TG = {"sendMessage", "sendPhoto", "sendAnimation", "sendVideo", "sendDocument", "sendMediaGroup", "sendPoll",
+             "sendSticker", "sendAudio", "sendVoice", "copyMessage", "forwardMessage"}
+PERMITIR_CANAL = False   # solo lo pone a True el bucle de publicar_telegram.main (que ya filtra con pausa_contenido)
+
+
+def canal_en_pausa_total():
+    try:
+        return bool(json.loads((RAIZ / "publicaciones" / "control.json").read_text(encoding="utf-8"))
+                    .get("pausa_telegram_total"))
+    except Exception:
+        return False
+
+
+def bloqueo_canal(metodo, datos):
+    """23/12 (Marcos: «se sigue subiendo familia, buenos días… No quiero que se suba nada que no suba yo»): con la pausa
+    total, NADA llega al canal desde ningún script (marca_tg, grandes_aciertos, avisos, asistente…). Solo pasa lo
+    que publica publicar_telegram.main, que ya deja salir únicamente lo permitido."""
+    canal = os.environ.get("TELEGRAM_CANAL")
+    return bool(metodo in ENVIOS_TG and canal and str((datos or {}).get("chat_id")) in (str(canal), "@tipscombilocas")
+                and not PERMITIR_CANAL and canal_en_pausa_total())
+
+
 def api(token, metodo, datos=None, archivo=None, campo="photo", tipo="image/jpeg"):
+    if bloqueo_canal(metodo, datos):
+        raise RuntimeError("Telegram en pausa total: no se envía nada al canal (control.json)")
     url = f"https://api.telegram.org/bot{token}/{metodo}"
     if archivo:
         frontera = uuid.uuid4().hex
@@ -417,6 +441,8 @@ def main(objetivo=None):
         sys.exit("Faltan TELEGRAM_TOKEN o TELEGRAM_CANAL")
     ahora = datetime.now(MADRID)
     comprobar(token, canal, ahora)
+    global PERMITIR_CANAL
+    PERMITIR_CANAL = True   # aquí solo sale lo que pasa pausa_contenido (con pausa total: solo «permitidos_en_pausa»)
     cola = json.loads(COLA.read_text(encoding="utf-8")) if COLA.exists() else []
     auto = [p for ruta in AUTOS if ruta.exists() for p in json.loads(ruta.read_text(encoding="utf-8"))]
     enviados = json.loads(ENVIADOS.read_text(encoding="utf-8")) if ENVIADOS.exists() else {}

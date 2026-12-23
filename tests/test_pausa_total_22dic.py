@@ -16,6 +16,23 @@ class PausaTotalTelegram(unittest.TestCase):
     def test_sin_pausa_total_igual_que_antes(self):
         self.assertFalse(P.pausa_contenido({"id": "a", "ok_marcos": True}, {"pausa_telegram": True}))
 
+    def test_ningun_script_envia_al_canal(self):
+        import os
+        from unittest.mock import patch
+        with patch.dict(os.environ, {"TELEGRAM_CANAL": "-100123"}), patch.object(P, "canal_en_pausa_total", return_value=True):
+            P.PERMITIR_CANAL = False
+            self.assertTrue(P.bloqueo_canal("sendPhoto", {"chat_id": "-100123"}))   # buenos días de marca_tg
+            self.assertTrue(P.bloqueo_canal("sendMessage", {"chat_id": -100123}))
+            self.assertFalse(P.bloqueo_canal("sendMessage", {"chat_id": "555"}))     # avisos privados a Marcos sí
+            self.assertFalse(P.bloqueo_canal("editMessageText", {"chat_id": "-100123"}))
+            with self.assertRaises(RuntimeError):
+                P.api("x", "sendPhoto", {"chat_id": "-100123"})
+            P.PERMITIR_CANAL = True
+            self.assertFalse(P.bloqueo_canal("sendPhoto", {"chat_id": "-100123"}))
+            P.PERMITIR_CANAL = False
+        with patch.dict(os.environ, {"TELEGRAM_CANAL": "-100123"}), patch.object(P, "canal_en_pausa_total", return_value=False):
+            self.assertFalse(P.bloqueo_canal("sendPhoto", {"chat_id": "-100123"}))
+
 
 if __name__ == "__main__":
     unittest.main()
