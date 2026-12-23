@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23 00:01",
+ "generado": "2026-12-23 06:17",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -10,64 +10,54 @@
   "2026-12-26": {
    "picks": [
     {
-     "partido_id": 1557532,
-     "fecha": "2026-12-26T18:30",
+     "partido_id": 1557536,
+     "fecha": "2026-12-26T16:00",
      "competicion": "Premier",
      "liga_id": 39,
-     "local": "Hull City",
-     "visitante": "Liverpool",
-     "mercado": "Away Player Shots",
-     "opcion": "Alexis Mac Allister - 1",
-     "cuota": 1.25,
-     "frecuencia": 0.9,
-     "ventaja": 0.1,
-     "tipo": "jugador",
-     "jugador": "Alexis Mac Allister",
-     "equipo": "Liverpool",
-     "jugador_id": 6716,
-     "campo": "tiros",
-     "n": 1,
-     "texto": "Alexis Mac Allister: 1+ tiros",
-     "detalle": "Alexis Mac Allister 9/10",
-     "temporada": "15/18",
+     "local": "Tottenham",
+     "visitante": "Bournemouth",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Tottenham ve más de 1,5 tarjetas",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Tottenham 7/10 · Bournemouth (en contra) 8/10",
+     "valor_mercado": 0.125,
      "posiciones": [
-      9,
-      4,
+      12,
+      11,
       20
      ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.678
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.589
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1557532,
-     "fecha": "2026-12-26T18:30",
+     "partido_id": 1557536,
+     "fecha": "2026-12-26T16:00",
      "competicion": "Premier",
      "liga_id": 39,
-     "local": "Hull City",
-     "visitante": "Liverpool",
-     "mercado": "Away Player Shots",
-     "opcion": "Alexis Mac Allister - 1",
-     "cuota": 1.25,
-     "frecuencia": 0.9,
-     "ventaja": 0.1,
-     "tipo": "jugador",
-     "jugador": "Alexis Mac Allister",
-     "equipo": "Liverpool",
-     "jugador_id": 6716,
-     "campo": "tiros",
-     "n": 1,
-     "texto": "Alexis Mac Allister: 1+ tiros",
-     "detalle": "Alexis Mac Allister 9/10",
-     "temporada": "15/18",
+     "local": "Tottenham",
+     "visitante": "Bournemouth",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Tottenham ve más de 1,5 tarjetas",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Tottenham 7/10 · Bournemouth (en contra) 8/10",
+     "valor_mercado": 0.125,
      "posiciones": [
-      9,
-      4,
+      12,
+      11,
       20
      ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.678
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.589
     }
    ],
    "combis": {
@@ -157,6 +147,85 @@
      "cuota": 5.78,
      "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
      "liga": "Championship"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1557532,
+       "fecha": "2026-12-26T18:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Hull City",
+       "visitante": "Liverpool",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Hull City hace más de 3,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.7,
+       "ventaja": 0.122,
+       "detalle": "Hull City 7/10 · Liverpool (en contra) 7/10",
+       "valor_mercado": 0.068,
+       "posiciones": [
+        9,
+        4,
+        20
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.621
+      },
+      {
+       "partido_id": 1557536,
+       "fecha": "2026-12-26T16:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Tottenham",
+       "visitante": "Bournemouth",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Tottenham ve más de 1,5 tarjetas",
+       "cuota": 1.8,
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Tottenham 7/10 · Bournemouth (en contra) 8/10",
+       "valor_mercado": 0.125,
+       "posiciones": [
+        12,
+        11,
+        20
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.589
+      },
+      {
+       "partido_id": 1557535,
+       "fecha": "2026-12-26T21:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Newcastle",
+       "visitante": "Manchester City",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Newcastle o empate",
+       "cuota": 1.91,
+       "frecuencia": 0.7,
+       "ventaja": 0.176,
+       "detalle": "Newcastle 7/10 · Manchester City 7/10",
+       "valor_mercado": -0.03,
+       "movimiento": -0.068,
+       "cuota_inicial": 2.05,
+       "posiciones": [
+        8,
+        2,
+        20
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.607
+      }
+     ],
+     "cuota": 5.95
     }
    },
    "combis_partido": []
@@ -220,7 +289,63 @@
     "loca": null,
     "doble": null
    },
-   "estilos": {},
+   "estilos": {
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1557540,
+       "fecha": "2026-12-29T21:15",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Everton",
+       "visitante": "Manchester City",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Everton o empate",
+       "cuota": 2.2,
+       "frecuencia": 0.65,
+       "ventaja": 0.195,
+       "detalle": "Everton 6/10 · Manchester City 7/10",
+       "valor_mercado": -0.039,
+       "posiciones": [
+        14,
+        2,
+        20
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.586
+      },
+      {
+       "partido_id": 1575582,
+       "fecha": "2026-12-29T19:45",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Casa Pia",
+       "visitante": "Famalicao",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Casa Pia–Famalicao",
+       "cuota": 1.85,
+       "frecuencia": 0.706,
+       "ventaja": 0.165,
+       "detalle": "Casa Pia 6/8 · Famalicao 6/9",
+       "valor_mercado": -0.011,
+       "movimiento": 0.011,
+       "cuota_inicial": 1.83,
+       "posiciones": [
+        16,
+        10,
+        18
+       ],
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.594
+      }
+     ],
+     "cuota": 4.07
+    }
+   },
    "combis_partido": []
   }
  }

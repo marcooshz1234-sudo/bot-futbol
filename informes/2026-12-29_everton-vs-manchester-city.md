@@ -1,7 +1,7 @@
 # Everton – Manchester City
 **Premier League** · Regular Season - 18 · 29/12/2026 21:15 (hora España) · Hill Dickinson Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 22:30_

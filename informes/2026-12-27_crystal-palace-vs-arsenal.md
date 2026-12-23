@@ -1,18 +1,18 @@
 # Crystal Palace – Arsenal
 **Premier League** · Regular Season - 17 · 27/12/2026 20:00 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
-_Actualizadas: 22/12 01:29_
+_Actualizadas: 23/12 06:03_
 
-- **1X2:** 1 **6.50**  ·  X **4.33**  ·  2 **1.42**
-- **Doble oportunidad:** 1X **2.62**  ·  12 **1.20**  ·  X2 **1.12**
+- **1X2:** 1 **7.00**  ·  X **4.50**  ·  2 **1.45**
+- **Doble oportunidad:** 1X **2.75**  ·  12 **1.20**  ·  X2 **1.11**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.38**
-    - 3,5: más **2.50** · menos **1.53**
+    - 2,5: más **1.62** · menos **2.30**
+    - 3,5: más **2.38** · menos **1.57**
     - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
@@ -20,33 +20,65 @@ _Actualizadas: 22/12 01:29_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.53** · menos **2.38**
+    - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
-    - 2,5: más **11.00** · menos **1.05**
+    - 2,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
     - 0,5: más **1.08** · menos **8.00**
     - 1,5: más **1.44** · menos **2.62**
-    - 2,5: más **2.50** · menos **1.50**
+    - 2,5: más **2.38** · menos **1.53**
     - 3,5: más **5.00** · menos **1.17**
     - 4,5: más **11.00** · menos **1.05**
-- **1X2 descanso:** 1 **6.00**  ·  X **2.50**  ·  2 **1.91**
+- **Córners más/menos:**
+    - 9,5: más **1.82** · menos **1.98**
+- **Córners 1X2:** 1 **4.33**  ·  X **9.50**  ·  2 **1.30**
+- **Tarjetas más/menos:**
+    - 4,5: más **2.10** · menos **1.67**
+- **1X2 descanso:** 1 **6.00**  ·  X **2.60**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **3.25**  ·  2 **1.25**
+- **To Win Either Half:** 1 **3.40**  ·  2 **1.25**
 - **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.10**
 - **Win Both Halves:** 1 **26.00**  ·  2 **3.40**
-- **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **17.00**  ·  Away/No **2.62**
+- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **15.00**  ·  Away/No **2.62**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **2.88**
-- **Away Player Shots On Target Total:** Zavier Gozo **29.00**  ·  Christos Tzolis **29.00**  ·  Quinten Timber **51.00**  ·  Viktor Gyokeres **9.50**  ·  Anan Khalaili **67.00**  ·  Piero Hincapie **15.00**  ·  Dario Osorio **51.00**  ·  Evann Guessand **13.00**  ·  Oscar Mingueza **101.00**  ·  Ismaila Sarr **17.00**  ·  Max Dowman **17.00**  ·  Marli Salmon **13.00**  ·  Bruno Guimaraes **17.00**  ·  Gabriel Magalhaes **9.50**  ·  Jaydee Canvot **29.00**  ·  Cheick Doucoure **101.00**  ·  Jurrien Timber **19.00**  ·  Ceadach O'Neill **19.00**  ·  Adam Wharton **101.00**  ·  Chris Richards **19.00**  ·  Daichi Kamada **81.00**  ·  Eberechi Eze **34.00**  ·  Eddie Nketiah **19.00**  ·  Jean-Philippe Mateta **11.00**  ·  Jefferson Lerma **34.00**  ·  Tyrick Mitchell **101.00**  ·  Will Hughes **126.00**  ·  Cristhian Mosquera **13.00**  ·  Sebastian Williams **51.00**  ·  Axel Disasi **26.00**  ·  Noni Madueke **29.00**  ·  Nathanael James Kalembo **81.00**  ·  Ben White **29.00**  ·  Declan Rice **26.00**  ·  Kai Havertz **7.50**  ·  Riccardo Calafiori **11.00**  ·  William Saliba **13.00**  ·  Martin Odegaard **81.00**  ·  Ezri Konsa **19.00**  ·  Dwight McNeil **51.00**  ·  Ben Chilwell **67.00**  ·  Yeremy Pino **41.00**  ·  Honest Ahanor **29.00**  ·  Mikel Merino **9.50**  ·  Myles Lewis-Skelly **81.00**  ·  Takehiro Tomiyasu **41.00**  ·  Jorgen Larsen **13.00**
-- **Home Player Shots:** Dario Osorio - 2 **3.40**  ·  Dario Osorio - 3 **9.00**  ·  Dario Osorio - 4 **21.00**  ·  Dario Osorio - 1 **1.53**  ·  Ben Chilwell - 1 **2.00**  ·  Ben Chilwell - 2 **5.50**  ·  Ben Chilwell - 3 **19.00**  ·  Quinten Timber - 1 **1.57**  ·  Quinten Timber - 2 **3.50**  ·  Quinten Timber - 3 **10.00**  ·  Quinten Timber - 4 **21.00**  ·  Jorgen Larsen - 1 **1.11**  ·  Jean-Philippe Mateta - 1 **1.05**  ·  Eddie Nketiah - 1 **1.14**  ·  Evann Guessand - 1 **1.25**  ·  Ismaila Sarr - 1 **1.18**  ·  Yeremy Pino - 1 **1.30**  ·  Zavier Gozo - 1 **1.40**  ·  Dwight McNeil - 1 **1.57**  ·  Adam Wharton - 1 **2.00**  ·  Daichi Kamada - 1 **1.57**  ·  Cheick Doucoure - 1 **2.00**  ·  Jefferson Lerma - 1 **1.80**  ·  Anan Khalaili - 1 **1.57**  ·  Oscar Mingueza - 1 **2.25**  ·  Takehiro Tomiyasu - 1 **2.50**  ·  Will Hughes - 1 **2.25**  ·  Chris Richards - 1 **2.38**  ·  Tyrick Mitchell - 1 **2.10**  ·  Jaydee Canvot - 1 **2.50**  ·  Jorgen Larsen - 2 **1.53**  ·  Jean-Philippe Mateta - 2 **1.28**  ·  Eddie Nketiah - 2 **1.62**  ·  Evann Guessand - 2 **2.10**  ·  Ismaila Sarr - 2 **1.80**  ·  Yeremy Pino - 2 **2.25**  ·  Zavier Gozo - 2 **2.62**  ·  Dwight McNeil - 2 **3.50**  ·  Adam Wharton - 2 **6.00**  ·  Daichi Kamada - 2 **3.50**  ·  Cheick Doucoure - 2 **5.50**  ·  Jefferson Lerma - 2 **4.33**  ·  Anan Khalaili - 2 **3.50**  ·  Oscar Mingueza - 2 **8.00**  ·  Takehiro Tomiyasu - 2 **9.00**  ·  Will Hughes - 2 **8.00**  ·  Chris Richards - 2 **8.00**  ·  Tyrick Mitchell - 2 **6.50**  ·  Jaydee Canvot - 2 **9.00**  ·  Jorgen Larsen - 3 **2.50**  ·  Jean-Philippe Mateta - 3 **1.80**  ·  Eddie Nketiah - 3 **2.75**  ·  Evann Guessand - 3 **4.33**  ·  Ismaila Sarr - 3 **3.40**  ·  Yeremy Pino - 3 **5.00**  ·  Zavier Gozo - 3 **6.00**  ·  Dwight McNeil - 3 **10.00**  ·  Adam Wharton - 3 **19.00**  ·  Daichi Kamada - 3 **10.00**  ·  Cheick Doucoure - 3 **19.00**  ·  Jefferson Lerma - 3 **13.00**  ·  Anan Khalaili - 3 **10.00**  ·  Oscar Mingueza - 3 **21.00**  ·  Takehiro Tomiyasu - 3 **21.00**  ·  Will Hughes - 3 **21.00**  ·  Chris Richards - 3 **21.00**  ·  Tyrick Mitchell - 3 **19.00**  ·  Jaydee Canvot - 3 **21.00**  ·  Jorgen Larsen - 4 **4.50**  ·  Jean-Philippe Mateta - 4 **3.00**  ·  Eddie Nketiah - 4 **5.50**  ·  Evann Guessand - 4 **10.00**  ·  Ismaila Sarr - 4 **7.00**  ·  Yeremy Pino - 4 **13.00**  ·  Zavier Gozo - 4 **15.00**  ·  Dwight McNeil - 4 **21.00**  ·  Daichi Kamada - 4 **21.00**  ·  Jorgen Larsen - 5 **10.00**  ·  Jean-Philippe Mateta - 5 **5.50**  ·  Eddie Nketiah - 5 **13.00**  ·  Evann Guessand - 5 **21.00**  ·  Ismaila Sarr - 5 **15.00**  ·  Yeremy Pino - 5 **21.00**  ·  Jorgen Larsen - 6 **21.00**  ·  Jean-Philippe Mateta - 6 **11.00**  ·  Eddie Nketiah - 6 **21.00**  ·  Jean-Philippe Mateta - 7 **21.00**  ·  Anan Khalaili - 4 **21.00**  ·  Honest Ahanor - 1 **2.50**  ·  Honest Ahanor - 2 **9.00**  ·  Honest Ahanor - 3 **21.00**  ·  Axel Disasi - 1 **2.50**  ·  Axel Disasi - 2 **9.00**  ·  Axel Disasi - 3 **21.00**  ·  Sebastian Williams - 1 **1.73**  ·  Nathanael James Kalembo - 1 **2.25**  ·  Sebastian Williams - 2 **4.33**  ·  Nathanael James Kalembo - 2 **8.00**  ·  Sebastian Williams - 3 **13.00**  ·  Nathanael James Kalembo - 3 **21.00**
-- **Away Player Shots:** Viktor Gyokeres - 1 **1.01**  ·  Kai Havertz - 1 **1.02**  ·  Christos Tzolis - 1 **1.06**  ·  Noni Madueke - 1 **1.06**  ·  Eberechi Eze - 1 **1.06**  ·  Mikel Merino - 1 **1.07**  ·  Max Dowman - 1 **1.07**  ·  Gabriel Magalhaes - 1 **1.44**  ·  Martin Odegaard - 1 **1.06**  ·  Bruno Guimaraes - 1 **1.11**  ·  Riccardo Calafiori - 1 **1.67**  ·  Declan Rice - 1 **1.33**  ·  Ben White - 1 **1.80**  ·  Marli Salmon - 1 **1.57**  ·  Myles Lewis-Skelly - 1 **1.80**  ·  Piero Hincapie - 1 **1.67**  ·  Cristhian Mosquera - 1 **1.80**  ·  Ezri Konsa - 1 **2.00**  ·  Viktor Gyokeres - 2 **1.10**  ·  Kai Havertz - 2 **1.12**  ·  Christos Tzolis - 2 **1.30**  ·  Noni Madueke - 2 **1.30**  ·  Eberechi Eze - 2 **1.30**  ·  Mikel Merino - 2 **1.40**  ·  Max Dowman - 2 **1.40**  ·  Gabriel Magalhaes - 2 **3.00**  ·  Martin Odegaard - 2 **1.30**  ·  Bruno Guimaraes - 2 **1.50**  ·  Riccardo Calafiori - 2 **4.00**  ·  Declan Rice - 2 **2.38**  ·  Ben White - 2 **4.33**  ·  Marli Salmon - 2 **3.50**  ·  Myles Lewis-Skelly - 2 **4.33**  ·  Piero Hincapie - 2 **4.00**  ·  Cristhian Mosquera - 2 **4.33**  ·  Ezri Konsa - 2 **5.50**  ·  Viktor Gyokeres - 3 **1.33**  ·  Kai Havertz - 3 **1.40**  ·  Christos Tzolis - 3 **1.91**  ·  Noni Madueke - 3 **1.91**  ·  Eberechi Eze - 3 **1.83**  ·  Mikel Merino - 3 **2.10**  ·  Max Dowman - 3 **2.10**  ·  Gabriel Magalhaes - 3 **7.00**  ·  Martin Odegaard - 3 **1.83**  ·  Bruno Guimaraes - 3 **2.50**  ·  Riccardo Calafiori - 3 **11.00**  ·  Declan Rice - 3 **5.50**  ·  Ben White - 3 **13.00**  ·  Marli Salmon - 3 **10.00**  ·  Myles Lewis-Skelly - 3 **13.00**  ·  Piero Hincapie - 3 **11.00**  ·  Cristhian Mosquera - 3 **13.00**  ·  Ezri Konsa - 3 **19.00**  ·  Viktor Gyokeres - 4 **1.83**  ·  Kai Havertz - 4 **1.91**  ·  Christos Tzolis - 4 **3.25**  ·  Noni Madueke - 4 **3.25**  ·  Eberechi Eze - 4 **3.25**  ·  Mikel Merino - 4 **3.75**  ·  Max Dowman - 4 **3.75**  ·  Gabriel Magalhaes - 4 **19.00**  ·  Martin Odegaard - 4 **3.25**  ·  Bruno Guimaraes - 4 **4.50**  ·  Declan Rice - 4 **13.00**  ·  Marli Salmon - 4 **21.00**  ·  Viktor Gyokeres - 5 **2.75**  ·  Kai Havertz - 5 **3.00**  ·  Christos Tzolis - 5 **6.00**  ·  Noni Madueke - 5 **6.00**  ·  Eberechi Eze - 5 **5.50**  ·  Mikel Merino - 5 **7.00**  ·  Max Dowman - 5 **7.00**  ·  Martin Odegaard - 5 **5.50**  ·  Bruno Guimaraes - 5 **10.00**  ·  Viktor Gyokeres - 6 **4.50**  ·  Kai Havertz - 6 **5.00**  ·  Christos Tzolis - 6 **13.00**  ·  Noni Madueke - 6 **13.00**  ·  Eberechi Eze - 6 **11.00**  ·  Mikel Merino - 6 **15.00**  ·  Max Dowman - 6 **15.00**  ·  Viktor Gyokeres - 7 **8.00**  ·  Kai Havertz - 7 **10.00**  ·  Christos Tzolis - 7 **21.00**  ·  Noni Madueke - 7 **21.00**  ·  Eberechi Eze - 7 **21.00**  ·  Viktor Gyokeres - 8 **15.00**  ·  Viktor Gyokeres - 9 **21.00**  ·  Mikel Merino - 7 **21.00**  ·  Max Dowman - 7 **21.00**  ·  Martin Odegaard - 6 **11.00**  ·  Jurrien Timber - 1 **1.57**  ·  Jurrien Timber - 2 **3.50**  ·  Jurrien Timber - 3 **10.00**  ·  Jurrien Timber - 4 **21.00**  ·  Kai Havertz - 8 **17.00**  ·  Ceadach O'Neill - 1 **1.05**  ·  Ceadach O'Neill - 2 **1.28**  ·  Ceadach O'Neill - 3 **1.80**  ·  Ceadach O'Neill - 4 **3.00**  ·  Ceadach O'Neill - 5 **5.50**  ·  Bruno Guimaraes - 6 **19.00**  ·  Martin Odegaard - 7 **21.00**  ·  Ceadach O'Neill - 6 **11.00**  ·  Ceadach O'Neill - 7 **21.00**  ·  William Saliba - 1 **1.80**  ·  William Saliba - 2 **4.33**  ·  William Saliba - 3 **13.00**
-- **Anytime Goal Scorer:** Zavier Gozo **6.50**  ·  Christos Tzolis **3.10**  ·  Quinten Timber **9.50**  ·  Viktor Gyokeres **2.05**  ·  Anan Khalaili **7.00**  ·  Piero Hincapie **9.50**  ·  Dario Osorio **6.50**  ·  Evann Guessand **4.50**  ·  Oscar Mingueza **11.00**  ·  Martin Zubimendi **7.00**  ·  Ismaila Sarr **4.50**  ·  Max Dowman **3.40**  ·  Marli Salmon **8.00**  ·  Bruno Guimaraes **4.33**  ·  Gabriel Magalhaes **7.00**  ·  Jaydee Canvot **17.00**  ·  Cheick Doucoure **11.00**  ·  Jurrien Timber **9.50**  ·  Dean Benamar **11.00**  ·  George King **17.00**  ·  Ceadach O'Neill **3.00**  ·  Adam Wharton **11.00**  ·  Chris Richards **17.00**  ·  Daichi Kamada **7.00**  ·  Eberechi Eze **3.00**  ·  Eddie Nketiah **4.00**  ·  Jean-Philippe Mateta **3.10**  ·  Jefferson Lerma **9.50**  ·  Tyrick Mitchell **13.00**  ·  Will Hughes **13.00**  ·  Cristhian Mosquera **9.50**  ·  Sebastian Williams **9.50**  ·  Axel Disasi **17.00**  ·  Noni Madueke **3.10**  ·  Nathanael James Kalembo **11.00**  ·  Ben White **9.50**  ·  Declan Rice **6.00**  ·  Kai Havertz **2.38**  ·  Riccardo Calafiori **9.50**  ·  William Saliba **9.50**  ·  Charlie Walker-Smith **11.00**  ·  Martin Odegaard **3.40**  ·  Ezri Konsa **11.00**  ·  Dwight McNeil **7.00**  ·  Ben Chilwell **11.00**  ·  Yeremy Pino **6.50**  ·  Honest Ahanor **17.00**  ·  Mikel Merino **3.40**  ·  Myles Lewis-Skelly **9.50**  ·  Takehiro Tomiyasu **17.00**  ·  Jorgen Larsen **3.60**
-- **Player to Score or Assist:** Zavier Gozo **4.00**  ·  Christos Tzolis **1.83**  ·  Quinten Timber **4.50**  ·  Viktor Gyokeres **1.73**  ·  Anan Khalaili **4.50**  ·  Piero Hincapie **5.00**  ·  Dario Osorio **4.00**  ·  Evann Guessand **3.20**  ·  Oscar Mingueza **5.00**  ·  Ismaila Sarr **3.20**  ·  Max Dowman **2.20**  ·  Marli Salmon **6.00**  ·  Bruno Guimaraes **2.62**  ·  Gabriel Magalhaes **5.00**  ·  Jaydee Canvot **11.00**  ·  Cheick Doucoure **7.00**  ·  Jurrien Timber **5.00**  ·  Ceadach O'Neill **2.10**  ·  Adam Wharton **5.50**  ·  Chris Richards **11.00**  ·  Daichi Kamada **4.50**  ·  Eberechi Eze **2.00**  ·  Eddie Nketiah **3.00**  ·  Jean-Philippe Mateta **2.62**  ·  Jefferson Lerma **5.50**  ·  Tyrick Mitchell **8.00**  ·  Will Hughes **6.50**  ·  Cristhian Mosquera **6.50**  ·  Sebastian Williams **4.50**  ·  Axel Disasi **13.00**  ·  Noni Madueke **2.00**  ·  Nathanael James Kalembo **5.50**  ·  Ben White **5.50**  ·  Declan Rice **2.75**  ·  Kai Havertz **1.80**  ·  Riccardo Calafiori **5.00**  ·  William Saliba **7.00**  ·  Martin Odegaard **2.00**  ·  Ezri Konsa **7.00**  ·  Dwight McNeil **3.75**  ·  Ben Chilwell **5.00**  ·  Yeremy Pino **3.60**  ·  Honest Ahanor **10.00**  ·  Mikel Merino **2.10**  ·  Myles Lewis-Skelly **4.50**  ·  Takehiro Tomiyasu **8.00**  ·  Jorgen Larsen **2.75**
+- **Home Corners Over/Under:**
+    - 3,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 6,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
+- **Home Team Total Cards:**
+    - 2,5: más **2.10** · menos **1.67**
+- **Away Team Total Cards:**
+    - 1,5: más **1.62** · menos **2.20**
+- **Total ShotOnGoal:**
+    - 9,5: más **1.80** · menos **1.91**
+- **ShotOnTarget 1x2:** 1 **6.00**  ·  X **9.50**  ·  2 **1.20**
+- **Total Shots:**
+    - 25,5: más **1.83** · menos **1.83**
+    - 26,5: más **1.83** · menos **1.83**
+    - 27,5: más **1.91** · menos **1.80**
+- **Shots.1x2:** 1 **5.50**  ·  X **19.00**  ·  2 **1.14**
+- **Offsides Total:**
+    - 3,5: más **2.00** · menos **1.73**
+- **Offsides Home Total:**
+    - 1,5: más **2.10** · menos **1.67**
+- **Offsides Away Total:**
+    - 1,5: más **1.62** · menos **2.20**
+- **Away Player Shots On Target Total:** Zavier Gozo **29.00**  ·  Christos Tzolis **29.00**  ·  Quinten Timber **51.00**  ·  Viktor Gyokeres **9.50**  ·  Anan Khalaili **67.00**  ·  Piero Hincapie **15.00**  ·  Dario Osorio **67.00**  ·  Evann Guessand **15.00**  ·  Oscar Mingueza **101.00**  ·  Martin Zubimendi **26.00**  ·  Ismaila Sarr **17.00**  ·  Max Dowman **17.00**  ·  Marli Salmon **13.00**  ·  Bruno Guimaraes **17.00**  ·  Gabriel Magalhaes **9.50**  ·  Jaydee Canvot **29.00**  ·  Cheick Doucoure **101.00**  ·  Jurrien Timber **19.00**  ·  Dean Benamar **67.00**  ·  George King **29.00**  ·  Ceadach O'Neill **19.00**  ·  Adam Wharton **126.00**  ·  Chris Richards **19.00**  ·  Daichi Kamada **81.00**  ·  Eberechi Eze **29.00**  ·  Eddie Nketiah **21.00**  ·  Jean-Philippe Mateta **11.00**  ·  Jefferson Lerma **34.00**  ·  Tyrick Mitchell **101.00**  ·  Will Hughes **126.00**  ·  Cristhian Mosquera **13.00**  ·  Sebastian Williams **51.00**  ·  Axel Disasi **26.00**  ·  Noni Madueke **29.00**  ·  Nathanael James Kalembo **101.00**  ·  Ben White **29.00**  ·  Declan Rice **26.00**  ·  Kai Havertz **7.00**  ·  Riccardo Calafiori **11.00**  ·  William Saliba **13.00**  ·  Charlie Walker-Smith **17.00**  ·  Martin Odegaard **81.00**  ·  Ezri Konsa **19.00**  ·  Dwight McNeil **51.00**  ·  Ben Chilwell **67.00**  ·  Yeremy Pino **41.00**  ·  Honest Ahanor **29.00**  ·  Mikel Merino **9.50**  ·  Myles Lewis-Skelly **81.00**  ·  Takehiro Tomiyasu **41.00**  ·  Jorgen Larsen **13.00**
+- **Away Player Shots Total:**
+    - 15,5: más **1.73** · menos **2.00**
+    - 16,5: más **1.73** · menos **2.00**
+    - 17,5: más **2.00** · menos **1.73**
+- **Player Fouls Committed:** 1 **2.10**  ·  2 **6.50**  ·  3 **23.00**  ·  4 **26.00**  ·  5 **26.00**
+- **Goalkeeper Saves:** Dean Henderson - 3 **1.18**  ·  Dean Henderson - 4 **1.50**  ·  Dean Henderson - 5 **2.10**  ·  Dean Henderson - 6 **3.40**  ·  Dean Henderson - 7 **5.50**  ·  David Raya - 2 **1.08**  ·  David Raya - 3 **1.44**  ·  David Raya - 4 **2.25**  ·  David Raya - 5 **4.33**  ·  David Raya - 6 **10.00**  ·  Dean Henderson - 8 **11.00**  ·  David Raya - 1 **1.08**  ·  Dean Henderson - 2 **1.05**
+- **Anytime Goal Scorer:** Zavier Gozo **6.50**  ·  Christos Tzolis **3.10**  ·  Quinten Timber **9.50**  ·  Viktor Gyokeres **2.05**  ·  Anan Khalaili **8.00**  ·  Piero Hincapie **9.50**  ·  Dario Osorio **7.00**  ·  Evann Guessand **5.00**  ·  Oscar Mingueza **11.00**  ·  Martin Zubimendi **7.00**  ·  Ismaila Sarr **4.50**  ·  Max Dowman **3.40**  ·  Marli Salmon **8.00**  ·  Bruno Guimaraes **4.33**  ·  Gabriel Magalhaes **7.00**  ·  Jaydee Canvot **17.00**  ·  Cheick Doucoure **11.00**  ·  Jurrien Timber **9.50**  ·  Dean Benamar **11.00**  ·  George King **17.00**  ·  Ceadach O'Neill **3.00**  ·  Adam Wharton **11.00**  ·  Chris Richards **17.00**  ·  Daichi Kamada **8.00**  ·  Eberechi Eze **3.00**  ·  Eddie Nketiah **4.33**  ·  Jean-Philippe Mateta **3.10**  ·  Jefferson Lerma **9.50**  ·  Tyrick Mitchell **13.00**  ·  Will Hughes **13.00**  ·  Cristhian Mosquera **9.50**  ·  Sebastian Williams **9.50**  ·  Axel Disasi **17.00**  ·  Noni Madueke **3.10**  ·  Nathanael James Kalembo **11.00**  ·  Ben White **9.50**  ·  Declan Rice **6.00**  ·  Kai Havertz **2.20**  ·  Riccardo Calafiori **9.50**  ·  William Saliba **9.50**  ·  Charlie Walker-Smith **11.00**  ·  Martin Odegaard **3.40**  ·  Ezri Konsa **11.00**  ·  Dwight McNeil **8.00**  ·  Ben Chilwell **11.00**  ·  Yeremy Pino **7.00**  ·  Honest Ahanor **17.00**  ·  Mikel Merino **3.40**  ·  Myles Lewis-Skelly **9.50**  ·  Takehiro Tomiyasu **17.00**  ·  Jorgen Larsen **3.60**
+- **Player to Score or Assist:** Zavier Gozo **4.00**  ·  Christos Tzolis **1.83**  ·  Quinten Timber **4.75**  ·  Viktor Gyokeres **1.73**  ·  Anan Khalaili **4.75**  ·  Piero Hincapie **5.00**  ·  Dario Osorio **4.33**  ·  Evann Guessand **3.50**  ·  Oscar Mingueza **5.50**  ·  Martin Zubimendi **3.75**  ·  Ismaila Sarr **3.20**  ·  Max Dowman **2.20**  ·  Marli Salmon **6.00**  ·  Bruno Guimaraes **2.62**  ·  Gabriel Magalhaes **5.00**  ·  Jaydee Canvot **11.00**  ·  Cheick Doucoure **7.00**  ·  Jurrien Timber **5.00**  ·  Dean Benamar **6.00**  ·  George King **11.00**  ·  Ceadach O'Neill **2.10**  ·  Adam Wharton **5.50**  ·  Chris Richards **11.00**  ·  Daichi Kamada **4.75**  ·  Eberechi Eze **1.83**  ·  Eddie Nketiah **3.20**  ·  Jean-Philippe Mateta **2.62**  ·  Jefferson Lerma **5.50**  ·  Tyrick Mitchell **8.00**  ·  Will Hughes **7.00**  ·  Cristhian Mosquera **6.50**  ·  Sebastian Williams **4.75**  ·  Axel Disasi **13.00**  ·  Noni Madueke **2.00**  ·  Nathanael James Kalembo **5.50**  ·  Ben White **4.33**  ·  Declan Rice **2.75**  ·  Kai Havertz **1.73**  ·  Riccardo Calafiori **5.00**  ·  William Saliba **7.00**  ·  Charlie Walker-Smith **8.00**  ·  Martin Odegaard **1.91**  ·  Ezri Konsa **7.00**  ·  Dwight McNeil **4.00**  ·  Ben Chilwell **5.50**  ·  Yeremy Pino **3.75**  ·  Honest Ahanor **10.00**  ·  Mikel Merino **2.10**  ·  Myles Lewis-Skelly **4.50**  ·  Takehiro Tomiyasu **8.00**  ·  Jorgen Larsen **2.75**
 
 ## Estadísticas de equipo
 | | Crystal Palace (total) | Crystal Palace en casa | Arsenal (total) | Arsenal fuera |

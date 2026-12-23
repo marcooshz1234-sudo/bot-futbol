@@ -1,14 +1,14 @@
 # Manchester United – Nottingham Forest
 **Premier League** · Regular Season - 17 · 27/12/2026 17:30 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 22:29_
+_Actualizadas: 23/12 06:03_
 
-- **1X2:** 1 **2.05**  ·  X **3.60**  ·  2 **3.20**
+- **1X2:** 1 **2.10**  ·  X **3.70**  ·  2 **3.30**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.73**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
@@ -17,36 +17,65 @@ _Actualizadas: 21/12 22:29_
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.33** · menos **3.25**
+    - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.50** · menos **1.11**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Córners más/menos:**
+    - 9,5: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.75**
+- **Tarjetas más/menos:**
+    - 4,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.30**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **1.57**  ·  2 **2.10**
-- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **4.00**
-- **Win Both Halves:** 1 **6.50**  ·  2 **13.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **3.75**  ·  Draw/No **13.00**  ·  Away/No **6.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
-- **Away Player Shots On Target Total:** Ousmane Diomande **29.00**  ·  Jaydan Kamason **51.00**  ·  Daniel Munoz **17.00**  ·  Bruno Fernandes **34.00**  ·  Diogo Dalot **101.00**  ·  Lisandro Martinez **41.00**  ·  Tynan Thompson **41.00**  ·  Shea Lacey **23.00**  ·  Arnaud Kalimuendo **17.00**  ·  Andrey Santos **29.00**  ·  Nicolas Dominguez **41.00**  ·  Ibrahim Sangare **34.00**  ·  Matheus Cunha **21.00**  ·  Luca Netz **126.00**  ·  Xaver Schlager **101.00**  ·  Tyler Fletcher **34.00**  ·  Jack Fletcher **41.00**  ·  Daniel Armer **34.00**  ·  Callum Hudson-Odoi **34.00**  ·  Chris Wood **8.00**  ·  Morgan Gibbs-White **17.00**  ·  Neco Williams **81.00**  ·  Nikola Milenkovic **13.00**  ·  Ola Aina **41.00**  ·  Ryan Yates **23.00**  ·  Youri Tielemans **51.00**  ·  Carlos Baleba **51.00**  ·  Amad Diallo **41.00**  ·  Bryan Mbeumo **13.00**  ·  Harry Maguire **15.00**  ·  Joshua Zirkzee **17.00**  ·  Kobbie Mainoo **67.00**  ·  Luke Shaw **126.00**  ·  Marcus Rashford **34.00**  ·  Mason Mount **34.00**  ·  Matthijs de Ligt **17.00**  ·  Noussair Mazraoui **67.00**  ·  Liam Delap **7.00**  ·  Igor Jesus **9.50**  ·  Leny Yoro **26.00**  ·  Dan Ndoye **34.00**  ·  Harry Amass **81.00**  ·  James McAtee **51.00**  ·  Ayden Heaven **21.00**  ·  Patrick Dorgu **17.00**  ·  Jair Cunha **29.00**  ·  Murillo dos Santos **21.00**
-- **Home Player Shots:** Matheus Cunha - 2 **1.28**  ·  Matheus Cunha - 3 **1.80**  ·  Matheus Cunha - 4 **3.00**  ·  Matheus Cunha - 5 **5.50**  ·  Matheus Cunha - 6 **11.00**  ·  Matheus Cunha - 1 **1.05**  ·  Joshua Zirkzee - 1 **1.07**  ·  Bryan Mbeumo - 1 **1.04**  ·  Marcus Rashford - 1 **1.10**  ·  Bruno Fernandes - 1 **1.04**  ·  Patrick Dorgu - 1 **1.14**  ·  Shea Lacey - 1 **1.17**  ·  Mason Mount - 1 **1.14**  ·  Andrey Santos - 1 **1.44**  ·  Youri Tielemans - 1 **1.33**  ·  Kobbie Mainoo - 1 **1.62**  ·  Diogo Dalot - 1 **1.73**  ·  Harry Maguire - 1 **1.83**  ·  Matthijs de Ligt - 1 **1.83**  ·  Ayden Heaven - 1 **2.00**  ·  Leny Yoro - 1 **2.20**  ·  Noussair Mazraoui - 1 **2.20**  ·  Lisandro Martinez - 1 **2.38**  ·  Luke Shaw - 1 **2.38**  ·  Joshua Zirkzee - 2 **1.40**  ·  Bryan Mbeumo - 2 **1.25**  ·  Marcus Rashford - 2 **1.44**  ·  Bruno Fernandes - 2 **1.25**  ·  Patrick Dorgu - 2 **1.67**  ·  Shea Lacey - 2 **1.73**  ·  Mason Mount - 2 **1.62**  ·  Andrey Santos - 2 **3.00**  ·  Youri Tielemans - 2 **2.38**  ·  Kobbie Mainoo - 2 **3.75**  ·  Diogo Dalot - 2 **4.33**  ·  Harry Maguire - 2 **5.00**  ·  Matthijs de Ligt - 2 **5.00**  ·  Ayden Heaven - 2 **5.50**  ·  Leny Yoro - 2 **7.00**  ·  Noussair Mazraoui - 2 **7.00**  ·  Lisandro Martinez - 2 **8.00**  ·  Luke Shaw - 2 **8.00**  ·  Joshua Zirkzee - 3 **2.10**  ·  Bryan Mbeumo - 3 **1.73**  ·  Marcus Rashford - 3 **2.25**  ·  Bruno Fernandes - 3 **1.73**  ·  Patrick Dorgu - 3 **3.00**  ·  Shea Lacey - 3 **3.25**  ·  Mason Mount - 3 **2.75**  ·  Andrey Santos - 3 **7.00**  ·  Youri Tielemans - 3 **5.50**  ·  Kobbie Mainoo - 3 **11.00**  ·  Diogo Dalot - 3 **13.00**  ·  Harry Maguire - 3 **15.00**  ·  Matthijs de Ligt - 3 **15.00**  ·  Ayden Heaven - 3 **19.00**  ·  Leny Yoro - 3 **21.00**  ·  Noussair Mazraoui - 3 **21.00**  ·  Lisandro Martinez - 3 **21.00**  ·  Luke Shaw - 3 **21.00**  ·  Joshua Zirkzee - 4 **3.75**  ·  Bryan Mbeumo - 4 **2.75**  ·  Marcus Rashford - 4 **4.00**  ·  Bruno Fernandes - 4 **2.75**  ·  Patrick Dorgu - 4 **6.00**  ·  Shea Lacey - 4 **6.50**  ·  Mason Mount - 4 **5.50**  ·  Andrey Santos - 4 **19.00**  ·  Youri Tielemans - 4 **13.00**  ·  Kobbie Mainoo - 4 **21.00**  ·  Joshua Zirkzee - 5 **7.00**  ·  Bryan Mbeumo - 5 **5.00**  ·  Marcus Rashford - 5 **9.00**  ·  Bruno Fernandes - 5 **5.00**  ·  Patrick Dorgu - 5 **13.00**  ·  Shea Lacey - 5 **15.00**  ·  Mason Mount - 5 **13.00**  ·  Joshua Zirkzee - 6 **15.00**  ·  Bryan Mbeumo - 6 **10.00**  ·  Marcus Rashford - 6 **17.00**  ·  Bruno Fernandes - 6 **10.00**  ·  Patrick Dorgu - 6 **21.00**  ·  Mason Mount - 6 **21.00**  ·  Matheus Cunha - 7 **21.00**  ·  Bryan Mbeumo - 7 **19.00**  ·  Bruno Fernandes - 7 **19.00**  ·  Harry Amass - 1 **1.53**  ·  Tyler Fletcher - 1 **1.62**  ·  Tyler Fletcher - 2 **3.75**  ·  Harry Amass - 2 **3.40**  ·  Tyler Fletcher - 3 **11.00**  ·  Harry Amass - 3 **9.00**  ·  Tyler Fletcher - 4 **21.00**  ·  Harry Amass - 4 **21.00**  ·  Carlos Baleba - 1 **1.44**  ·  Carlos Baleba - 2 **3.00**  ·  Carlos Baleba - 3 **8.00**  ·  Carlos Baleba - 4 **19.00**  ·  Amad Diallo - 1 **1.12**  ·  Amad Diallo - 2 **1.57**  ·  Amad Diallo - 3 **2.62**  ·  Amad Diallo - 4 **5.00**  ·  Amad Diallo - 5 **11.00**  ·  Amad Diallo - 6 **21.00**  ·  Daniel Armer - 1 **2.00**  ·  Daniel Armer - 3 **19.00**  ·  Daniel Armer - 2 **5.50**  ·  Jaydan Kamason - 1 **1.83**  ·  Jack Fletcher - 2 **3.00**  ·  Tynan Thompson - 3 **3.75**  ·  Jack Fletcher - 1 **1.44**  ·  Tynan Thompson - 1 **1.20**  ·  Tynan Thompson - 2 **1.83**  ·  Jaydan Kamason - 2 **5.00**  ·  Jack Fletcher - 3 **7.00**  ·  Jaydan Kamason - 3 **15.00**  ·  Tynan Thompson - 4 **8.00**  ·  Jack Fletcher - 4 **19.00**  ·  Tynan Thompson - 5 **19.00**
-- **Away Player Shots:** Morgan Gibbs-White - 1 **1.04**  ·  Igor Jesus - 1 **1.02**  ·  Chris Wood - 1 **1.06**  ·  Arnaud Kalimuendo - 1 **1.07**  ·  Dan Ndoye - 1 **1.20**  ·  Callum Hudson-Odoi - 1 **1.17**  ·  James McAtee - 1 **1.40**  ·  Nicolas Dominguez - 1 **1.40**  ·  Neco Williams - 1 **1.44**  ·  Ryan Yates - 1 **1.53**  ·  Ibrahim Sangare - 1 **1.73**  ·  Jair Cunha - 1 **1.80**  ·  Xaver Schlager - 1 **1.80**  ·  Murillo dos Santos - 1 **1.83**  ·  Nikola Milenkovic - 1 **1.73**  ·  Ousmane Diomande - 1 **2.00**  ·  Ola Aina - 1 **2.20**  ·  Luca Netz - 1 **2.38**  ·  Morgan Gibbs-White - 2 **1.25**  ·  Igor Jesus - 2 **1.12**  ·  Chris Wood - 2 **1.30**  ·  Arnaud Kalimuendo - 2 **1.36**  ·  Dan Ndoye - 2 **1.83**  ·  Callum Hudson-Odoi - 2 **1.73**  ·  James McAtee - 2 **2.62**  ·  Nicolas Dominguez - 2 **2.62**  ·  Neco Williams - 2 **3.00**  ·  Ryan Yates - 2 **3.40**  ·  Ibrahim Sangare - 2 **4.33**  ·  Jair Cunha - 2 **4.33**  ·  Xaver Schlager - 2 **4.50**  ·  Murillo dos Santos - 2 **5.00**  ·  Nikola Milenkovic - 2 **4.33**  ·  Ousmane Diomande - 2 **6.00**  ·  Ola Aina - 2 **7.00**  ·  Luca Netz - 2 **8.00**  ·  Morgan Gibbs-White - 3 **1.73**  ·  Igor Jesus - 3 **1.40**  ·  Chris Wood - 3 **1.91**  ·  Arnaud Kalimuendo - 3 **2.00**  ·  Dan Ndoye - 3 **3.75**  ·  Callum Hudson-Odoi - 3 **3.25**  ·  James McAtee - 3 **6.00**  ·  Nicolas Dominguez - 3 **6.00**  ·  Neco Williams - 3 **7.00**  ·  Ryan Yates - 3 **9.00**  ·  Ibrahim Sangare - 3 **13.00**  ·  Jair Cunha - 3 **13.00**  ·  Xaver Schlager - 3 **13.00**  ·  Murillo dos Santos - 3 **15.00**  ·  Nikola Milenkovic - 3 **13.00**  ·  Ousmane Diomande - 3 **19.00**  ·  Ola Aina - 3 **21.00**  ·  Luca Netz - 3 **21.00**  ·  Morgan Gibbs-White - 4 **2.75**  ·  Igor Jesus - 4 **2.00**  ·  Chris Wood - 4 **3.25**  ·  Arnaud Kalimuendo - 4 **3.50**  ·  Dan Ndoye - 4 **8.00**  ·  Callum Hudson-Odoi - 4 **6.50**  ·  James McAtee - 4 **15.00**  ·  Nicolas Dominguez - 4 **15.00**  ·  Neco Williams - 4 **19.00**  ·  Ryan Yates - 4 **21.00**  ·  Morgan Gibbs-White - 5 **5.00**  ·  Igor Jesus - 5 **3.25**  ·  Chris Wood - 5 **6.00**  ·  Arnaud Kalimuendo - 5 **7.00**  ·  Dan Ndoye - 5 **19.00**  ·  Morgan Gibbs-White - 6 **10.00**  ·  Igor Jesus - 6 **5.50**  ·  Chris Wood - 6 **13.00**  ·  Daniel Munoz - 1 **1.44**  ·  Daniel Munoz - 2 **3.00**  ·  Daniel Munoz - 3 **7.00**  ·  Daniel Munoz - 4 **19.00**  ·  Liam Delap - 3 **2.00**  ·  Liam Delap - 2 **1.36**  ·  Liam Delap - 4 **3.50**  ·  Liam Delap - 5 **7.00**  ·  Callum Hudson-Odoi - 5 **15.00**  ·  Arnaud Kalimuendo - 6 **15.00**  ·  Liam Delap - 6 **15.00**  ·  Igor Jesus - 7 **10.00**  ·  Chris Wood - 7 **21.00**  ·  Morgan Gibbs-White - 7 **19.00**  ·  Arnaud Kalimuendo - 7 **21.00**  ·  Liam Delap - 7 **21.00**  ·  Igor Jesus - 8 **19.00**  ·  Liam Delap - 1 **1.07**
-- **Anytime Goal Scorer:** Ousmane Diomande **15.00**  ·  Jaydan Kamason **10.00**  ·  Daniel Munoz **7.00**  ·  Bruno Fernandes **3.25**  ·  Diogo Dalot **10.00**  ·  Lisandro Martinez **15.00**  ·  Tynan Thompson **4.75**  ·  Shea Lacey **4.75**  ·  Arnaud Kalimuendo **3.50**  ·  Andrey Santos **7.50**  ·  Nicolas Dominguez **7.00**  ·  Ibrahim Sangare **9.50**  ·  Matheus Cunha **3.25**  ·  Luca Netz **15.00**  ·  Xaver Schlager **12.00**  ·  Tyler Fletcher **7.50**  ·  Jack Fletcher **7.00**  ·  Daniel Armer **12.00**  ·  Callum Hudson-Odoi **4.75**  ·  Chris Wood **3.25**  ·  Morgan Gibbs-White **3.50**  ·  Neco Williams **9.50**  ·  Nikola Milenkovic **10.00**  ·  Ola Aina **15.00**  ·  Ryan Yates **9.50**  ·  Youri Tielemans **6.50**  ·  Carlos Baleba **8.50**  ·  Amad Diallo **4.33**  ·  Bryan Mbeumo **2.75**  ·  Harry Maguire **10.00**  ·  Joshua Zirkzee **3.50**  ·  Kobbie Mainoo **7.50**  ·  Luke Shaw **15.00**  ·  Marcus Rashford **3.60**  ·  Mason Mount **5.50**  ·  Matthijs de Ligt **10.00**  ·  Noussair Mazraoui **15.00**  ·  Liam Delap **3.50**  ·  Igor Jesus **3.50**  ·  Leny Yoro **15.00**  ·  Dan Ndoye **4.75**  ·  Harry Amass **8.50**  ·  James McAtee **6.50**  ·  Ayden Heaven **12.00**  ·  Patrick Dorgu **4.33**  ·  Jair Cunha **12.00**  ·  Murillo dos Santos **12.00**
-- **Player to Score or Assist:** Ousmane Diomande **9.00**  ·  Jaydan Kamason **7.50**  ·  Daniel Munoz **3.75**  ·  Bruno Fernandes **1.91**  ·  Diogo Dalot **4.75**  ·  Lisandro Martinez **11.00**  ·  Tynan Thompson **3.00**  ·  Shea Lacey **3.40**  ·  Arnaud Kalimuendo **2.62**  ·  Andrey Santos **4.33**  ·  Nicolas Dominguez **4.33**  ·  Ibrahim Sangare **5.00**  ·  Matheus Cunha **2.25**  ·  Luca Netz **5.00**  ·  Xaver Schlager **6.00**  ·  Tyler Fletcher **4.33**  ·  Jack Fletcher **4.75**  ·  Daniel Armer **7.50**  ·  Callum Hudson-Odoi **3.00**  ·  Chris Wood **2.62**  ·  Morgan Gibbs-White **2.40**  ·  Neco Williams **4.75**  ·  Nikola Milenkovic **7.50**  ·  Ola Aina **7.50**  ·  Ryan Yates **5.50**  ·  Youri Tielemans **3.50**  ·  Carlos Baleba **4.50**  ·  Amad Diallo **2.62**  ·  Bryan Mbeumo **2.10**  ·  Harry Maguire **7.50**  ·  Joshua Zirkzee **2.62**  ·  Kobbie Mainoo **4.50**  ·  Luke Shaw **7.00**  ·  Marcus Rashford **2.40**  ·  Mason Mount **3.60**  ·  Matthijs de Ligt **6.00**  ·  Noussair Mazraoui **8.00**  ·  Liam Delap **2.75**  ·  Igor Jesus **2.75**  ·  Leny Yoro **9.50**  ·  Dan Ndoye **2.88**  ·  Harry Amass **4.75**  ·  James McAtee **3.50**  ·  Ayden Heaven **8.00**  ·  Patrick Dorgu **2.62**  ·  Jair Cunha **8.50**  ·  Murillo dos Santos **7.50**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.57**  ·  2 **2.00**
+- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **4.00**
+- **Win Both Halves:** 1 **6.50**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.00**  ·  Draw/No **15.00**  ·  Away/No **6.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+- **Home Team Total Cards:**
+    - 1,5: más **1.57** · menos **2.25**
+- **Away Team Total Cards:**
+    - 2,5: más **2.10** · menos **1.67**
+- **Total ShotOnGoal:**
+    - 9,5: más **1.91** · menos **1.80**
+- **ShotOnTarget 1x2:** 1 **1.62**  ·  X **7.50**  ·  2 **2.75**
+- **Total Shots:**
+    - 27,5: más **1.73** · menos **2.00**
+    - 28,5: más **1.73** · menos **2.00**
+- **Shots.1x2:** 1 **1.36**  ·  X **17.00**  ·  2 **3.10**
+- **Offsides Total:**
+    - 2,5: más **2.00** · menos **1.73**
+- **Offsides Home Total:**
+    - 1,5: más **2.62** · menos **1.44**
+- **Offsides Away Total:**
+    - 1,5: más **2.50** · menos **1.50**
+- **Away Player Shots On Target Total:** Ousmane Diomande **26.00**  ·  Jaydan Kamason **41.00**  ·  Daniel Munoz **17.00**  ·  Grady McDonnell **34.00**  ·  Bruno Fernandes **26.00**  ·  Diogo Dalot **81.00**  ·  Reece Munro **21.00**  ·  Lisandro Martinez **34.00**  ·  Tynan Thompson **41.00**  ·  Shea Lacey **23.00**  ·  Arnaud Kalimuendo **15.00**  ·  Andrey Santos **29.00**  ·  Nicolas Dominguez **41.00**  ·  Ibrahim Sangare **34.00**  ·  Matheus Cunha **17.00**  ·  Luca Netz **126.00**  ·  Xaver Schlager **101.00**  ·  Tyler Fletcher **34.00**  ·  Jack Fletcher **41.00**  ·  Daniel Armer **34.00**  ·  Callum Hudson-Odoi **34.00**  ·  Chris Wood **7.50**  ·  Morgan Gibbs-White **15.00**  ·  Neco Williams **81.00**  ·  Nikola Milenkovic **13.00**  ·  Ola Aina **41.00**  ·  Ryan Yates **21.00**  ·  Youri Tielemans **51.00**  ·  Carlos Baleba **41.00**  ·  Amad Diallo **41.00**  ·  Bryan Mbeumo **13.00**  ·  Harry Maguire **15.00**  ·  Joshua Zirkzee **11.00**  ·  Kobbie Mainoo **67.00**  ·  Luke Shaw **126.00**  ·  Marcus Rashford **29.00**  ·  Mason Mount **26.00**  ·  Matthijs de Ligt **15.00**  ·  Noussair Mazraoui **67.00**  ·  Liam Delap **5.50**  ·  Igor Jesus **9.00**  ·  Leny Yoro **23.00**  ·  Dan Ndoye **29.00**  ·  Harry Amass **67.00**  ·  James McAtee **51.00**  ·  Ayden Heaven **19.00**  ·  Patrick Dorgu **15.00**  ·  Jair Cunha **29.00**  ·  Murillo dos Santos **19.00**
+- **Away Player Shots Total:**
+    - 12,5: más **1.91** · menos **1.80**
+- **Player Fouls Committed:** 1 **1.91**  ·  2 **6.00**  ·  3 **19.00**  ·  4 **26.00**  ·  5 **23.00**  ·  6 **26.00**
+- **Goalkeeper Saves:** Matz Sels - 3 **1.33**  ·  Matz Sels - 4 **1.83**  ·  Matz Sels - 5 **3.00**  ·  Matz Sels - 6 **5.00**  ·  Matz Sels - 7 **10.00**  ·  Matz Sels - 2 **1.10**  ·  Senne Lammens - 2 **1.22**  ·  Senne Lammens - 3 **1.73**  ·  Senne Lammens - 4 **2.75**  ·  Senne Lammens - 5 **5.50**  ·  Senne Lammens - 6 **11.00**  ·  Matz Sels **10.00**
+- **Anytime Goal Scorer:** Ousmane Diomande **15.00**  ·  Jaydan Kamason **10.00**  ·  Daniel Munoz **7.00**  ·  Grady McDonnell **8.00**  ·  Bruno Fernandes **2.75**  ·  Diogo Dalot **10.00**  ·  Reece Munro **10.00**  ·  Lisandro Martinez **15.00**  ·  Tynan Thompson **4.75**  ·  Shea Lacey **4.75**  ·  Arnaud Kalimuendo **3.25**  ·  Andrey Santos **7.50**  ·  Nicolas Dominguez **7.00**  ·  Ibrahim Sangare **9.00**  ·  Matheus Cunha **2.75**  ·  Luca Netz **15.00**  ·  Xaver Schlager **12.00**  ·  Tyler Fletcher **7.50**  ·  Jack Fletcher **7.00**  ·  Daniel Armer **12.00**  ·  Callum Hudson-Odoi **4.75**  ·  Chris Wood **3.10**  ·  Morgan Gibbs-White **3.25**  ·  Neco Williams **9.00**  ·  Nikola Milenkovic **10.00**  ·  Ola Aina **15.00**  ·  Ryan Yates **9.00**  ·  Youri Tielemans **6.00**  ·  Carlos Baleba **8.00**  ·  Amad Diallo **4.00**  ·  Bryan Mbeumo **2.75**  ·  Harry Maguire **10.00**  ·  Joshua Zirkzee **2.40**  ·  Kobbie Mainoo **7.50**  ·  Luke Shaw **15.00**  ·  Marcus Rashford **3.10**  ·  Mason Mount **4.00**  ·  Matthijs de Ligt **10.00**  ·  Noussair Mazraoui **15.00**  ·  Liam Delap **2.88**  ·  Igor Jesus **3.25**  ·  Leny Yoro **15.00**  ·  Dan Ndoye **4.00**  ·  Harry Amass **8.00**  ·  James McAtee **6.00**  ·  Ayden Heaven **12.00**  ·  Patrick Dorgu **4.00**  ·  Jair Cunha **12.00**  ·  Murillo dos Santos **12.00**
+- **Player to Score or Assist:** Ousmane Diomande **9.00**  ·  Jaydan Kamason **7.00**  ·  Daniel Munoz **3.60**  ·  Grady McDonnell **4.33**  ·  Bruno Fernandes **1.73**  ·  Diogo Dalot **4.75**  ·  Reece Munro **7.00**  ·  Lisandro Martinez **11.00**  ·  Tynan Thompson **2.88**  ·  Shea Lacey **3.25**  ·  Arnaud Kalimuendo **2.50**  ·  Andrey Santos **4.33**  ·  Nicolas Dominguez **4.00**  ·  Ibrahim Sangare **5.00**  ·  Matheus Cunha **2.00**  ·  Luca Netz **4.75**  ·  Xaver Schlager **6.00**  ·  Tyler Fletcher **4.33**  ·  Jack Fletcher **4.50**  ·  Daniel Armer **7.00**  ·  Callum Hudson-Odoi **3.00**  ·  Chris Wood **2.50**  ·  Morgan Gibbs-White **2.20**  ·  Neco Williams **4.50**  ·  Nikola Milenkovic **7.00**  ·  Ola Aina **7.00**  ·  Ryan Yates **5.50**  ·  Youri Tielemans **3.40**  ·  Carlos Baleba **4.50**  ·  Amad Diallo **2.62**  ·  Bryan Mbeumo **2.10**  ·  Harry Maguire **7.50**  ·  Joshua Zirkzee **2.05**  ·  Kobbie Mainoo **4.50**  ·  Luke Shaw **6.50**  ·  Marcus Rashford **2.10**  ·  Mason Mount **3.00**  ·  Matthijs de Ligt **6.00**  ·  Noussair Mazraoui **6.50**  ·  Liam Delap **2.38**  ·  Igor Jesus **2.60**  ·  Leny Yoro **9.50**  ·  Dan Ndoye **2.60**  ·  Harry Amass **4.75**  ·  James McAtee **3.40**  ·  Ayden Heaven **8.00**  ·  Patrick Dorgu **2.60**  ·  Jair Cunha **8.50**  ·  Murillo dos Santos **7.50**
 
 ## Estadísticas de equipo
 | | Manchester United (total) | Manchester United en casa | Nottingham Forest (total) | Nottingham Forest fuera |

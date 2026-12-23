@@ -1,12 +1,12 @@
 # Portimonense – Lusitânia Lourosa
 **Segunda Liga** · Regular Season - 15 · 23/12/2026 19:00 (hora España) · Estádio Municipal de Portimão
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
-_Actualizadas: 22/12 14:40_
+_Actualizadas: 23/12 06:00_
 
-- **1X2:** 1 **2.20**  ·  X **2.90**  ·  2 **3.10**
+- **1X2:** 1 **2.30**  ·  X **3.10**  ·  2 **2.80**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.36**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
@@ -30,7 +30,7 @@ _Actualizadas: 22/12 14:40_
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **1.91**  ·  X **8.00**  ·  2 **2.20**
+- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.50**
 - **1X2 descanso:** 1 **3.00**  ·  X **2.10**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -39,14 +39,15 @@ _Actualizadas: 22/12 14:40_
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
 - **To Win Either Half:** 1 **1.73**  ·  2 **2.00**
-- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **5.00**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.50**
 - **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **7.00**  ·  Home/No **3.75**  ·  Draw/No **8.50**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.20**
 - **Home Corners Over/Under:**
     - 4,5: más **1.67** · menos **2.10**
+    - 5,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 
 ## Estadísticas de equipo

@@ -1,18 +1,18 @@
 # Casa Pia – Famalicao
 **Primeira Liga** · Regular Season - 16 · 29/12/2026 19:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 22:29_
+_Actualizadas: 23/12 06:06_
 
-- **1X2:** 1 **3.40**  ·  X **3.30**  ·  2 **2.10**
-- **Doble oportunidad:** 1X **1.70**  ·  12 **1.33**  ·  X2 **1.30**
-- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
+- **1X2:** 1 **2.75**  ·  X **3.25**  ·  2 **2.50**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.40**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
+    - 0,5: más **1.06** · menos **9.50**
     - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.10** · menos **1.70**
+    - 2,5: más **2.05** · menos **1.75**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
@@ -20,36 +20,36 @@ _Actualizadas: 21/12 22:29_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **10.00** · menos **1.06**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Córners más/menos:**
+    - 9,5: más **1.85** · menos **1.95**
+- **Córners 1X2:** 1 **3.10**  ·  X **8.50**  ·  2 **1.50**
+- **1X2 descanso:** 1 **3.40**  ·  X **2.10**  ·  2 **3.20**
+- **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.00** · menos **1.17**
-- **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
-- **Córners 1X2:** 1 **3.10**  ·  X **8.50**  ·  2 **1.50**
-- **1X2 descanso:** 1 **4.00**  ·  X **2.10**  ·  2 **2.75**
-- **Goals Over/Under - Second Half:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **2.20**  ·  2 **1.62**
-- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **3.50**
-- **Win Both Halves:** 1 **15.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.75**  ·  Home/No **5.50**  ·  Draw/No **9.00**  ·  Away/No **3.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.91**  ·  2 **1.80**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **4.00**
+- **Win Both Halves:** 1 **10.00**  ·  2 **9.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.50**  ·  Draw/No **9.50**  ·  Away/No **4.33**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.20**
 - **Home Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
-- **Away Player Shots On Target Total:** Domingos Kaly **19.00**  ·  Sorriso **41.00**  ·  Marcos Pena **29.00**  ·  Alassana Jatta **9.00**  ·  Claudio Mendes **19.00**  ·  Romeo Beney **41.00**  ·  Umar Abubakar **15.00**  ·  Pedro Bondo **81.00**  ·  Finn van Breemen **21.00**  ·  Lima Kaique Rocha **19.00**  ·  Albino Sousa **17.00**  ·  Matheus Mattara **15.00**  ·  Mathis Jangeal **23.00**  ·  Georgios Koutsias **15.00**  ·  Tamas Szucs **21.00**  ·  Abdu Conte **101.00**  ·  Pedro Rosas **101.00**  ·  Rudi Almeida **15.00**  ·  Vojin Serafimovic **15.00**  ·  Henrique Araujo **17.00**  ·  Pedro Santos **21.00**  ·  Lawrence Ofori **81.00**  ·  Sebastian Perez **51.00**  ·  Diogo Rochinha **41.00**  ·  Oscar Aranda **19.00**  ·  Gil Dias **21.00**  ·  Mathias De Amorim **34.00**  ·  Tommie Van de Looi **51.00**  ·  Rodrigo Pinheiro **51.00**  ·  Paulo Moreira **41.00**  ·  Jeremy Livolant **34.00**  ·  Gustavo Garcia **81.00**  ·  Barros Andre Geraldes **81.00**  ·  Joao Goulart **21.00**  ·  Felipe Silva **21.00**  ·  Leny Meyer **101.00**  ·  Augusto Junvenal Correia **29.00**  ·  Leonardo Realpe **67.00**  ·  Gonzalo Pastor **23.00**  ·  Selvi Clua **51.00**  ·  Kevin Prieto **51.00**  ·  Korede Osundina **51.00**  ·  Cassiano Dias **29.00**
-- **Anytime Goal Scorer:** Domingos Kaly **13.00**  ·  Sorriso **4.33**  ·  Marcos Pena **6.00**  ·  Alassana Jatta **3.25**  ·  Claudio Mendes **4.00**  ·  Romeo Beney **4.33**  ·  Umar Abubakar **2.88**  ·  Pedro Bondo **9.50**  ·  Evans Maurin **4.00**  ·  Benjamin Pauwels **4.33**  ·  Finn van Breemen **12.00**  ·  Lima Kaique Rocha **12.00**  ·  Albino Sousa **12.00**  ·  Matheus Mattara **9.50**  ·  Mathis Jangeal **4.00**  ·  Victor Rofino **8.00**  ·  Patricio Salas **2.75**  ·  Georgios Koutsias **2.88**  ·  Tamas Szucs **3.50**  ·  Joao Rego **5.50**  ·  Abdu Conte **12.00**  ·  Pedro Rosas **12.00**  ·  Rudi Almeida **2.88**  ·  Vojin Serafimovic **9.50**  ·  Abdu Dafe **6.00**  ·  Henrique Araujo **3.75**  ·  Pedro Santos **3.50**  ·  Lawrence Ofori **9.50**  ·  Sebastian Perez **12.00**  ·  Diogo Rochinha **5.00**  ·  Oscar Aranda **3.50**  ·  Gil Dias **3.25**  ·  Mathias De Amorim **6.00**  ·  Tommie Van de Looi **8.50**  ·  Rodrigo Pinheiro **9.50**  ·  Paulo Moreira **8.00**  ·  Jeremy Livolant **5.50**  ·  Gustavo Garcia **9.50**  ·  Barros Andre Geraldes **13.00**  ·  Joao Goulart **13.00**  ·  Felipe Silva **13.00**  ·  Leny Meyer **12.00**  ·  Salah El Boukammiri **4.33**  ·  Aymen Zouin **4.33**  ·  Augusto Junvenal Correia **9.50**  ·  Leonardo Realpe **12.00**  ·  Gonzalo Pastor **5.00**  ·  Selvi Clua **11.00**  ·  Kevin Prieto **5.50**  ·  Korede Osundina **5.50**  ·  Cassiano Dias **3.25**  ·  JP Morais **9.50**
-- **Player to Score or Assist:** Domingos Kaly **9.50**  ·  Sorriso **2.40**  ·  Marcos Pena **4.00**  ·  Alassana Jatta **2.50**  ·  Claudio Mendes **3.00**  ·  Romeo Beney **2.88**  ·  Umar Abubakar **2.10**  ·  Pedro Bondo **4.50**  ·  Evans Maurin **3.25**  ·  Benjamin Pauwels **2.75**  ·  Finn van Breemen **6.50**  ·  Lima Kaique Rocha **7.50**  ·  Albino Sousa **8.50**  ·  Matheus Mattara **6.00**  ·  Mathis Jangeal **2.40**  ·  Victor Rofino **4.50**  ·  Patricio Salas **2.00**  ·  Georgios Koutsias **2.10**  ·  Tamas Szucs **2.62**  ·  Joao Rego **3.20**  ·  Abdu Conte **5.00**  ·  Pedro Rosas **5.50**  ·  Rudi Almeida **2.10**  ·  Vojin Serafimovic **6.00**  ·  Abdu Dafe **3.40**  ·  Henrique Araujo **2.75**  ·  Pedro Santos **2.38**  ·  Lawrence Ofori **5.00**  ·  Sebastian Perez **8.50**  ·  Diogo Rochinha **3.00**  ·  Oscar Aranda **2.62**  ·  Gil Dias **2.25**  ·  Mathias De Amorim **3.40**  ·  Tommie Van de Looi **4.75**  ·  Rodrigo Pinheiro **5.00**  ·  Paulo Moreira **4.50**  ·  Jeremy Livolant **2.88**  ·  Gustavo Garcia **3.40**  ·  Barros Andre Geraldes **6.50**  ·  Joao Goulart **8.00**  ·  Felipe Silva **8.00**  ·  Leny Meyer **5.00**  ·  Salah El Boukammiri **2.75**  ·  Gabi Pereira **3.75**  ·  Aymen Zouin **2.75**  ·  Augusto Junvenal Correia **4.00**  ·  Leonardo Realpe **7.50**  ·  Gonzalo Pastor **2.88**  ·  Selvi Clua **7.00**  ·  Kevin Prieto **3.00**  ·  Korede Osundina **3.10**  ·  Cassiano Dias **2.62**  ·  JP Morais **4.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
+- **Away Player Shots On Target Total:** Domingos Kaly **19.00**  ·  Sorriso **41.00**  ·  Marcos Pena **29.00**  ·  Alassana Jatta **8.00**  ·  Claudio Mendes **17.00**  ·  Romeo Beney **41.00**  ·  Umar Abubakar **15.00**  ·  Pedro Bondo **101.00**  ·  Finn van Breemen **21.00**  ·  Lima Kaique Rocha **17.00**  ·  Albino Sousa **17.00**  ·  Matheus Mattara **17.00**  ·  Mathis Jangeal **26.00**  ·  Georgios Koutsias **15.00**  ·  Tamas Szucs **23.00**  ·  Abdu Conte **101.00**  ·  Pedro Rosas **101.00**  ·  Rudi Almeida **15.00**  ·  Vojin Serafimovic **15.00**  ·  Henrique Araujo **15.00**  ·  Pedro Santos **23.00**  ·  Lawrence Ofori **81.00**  ·  Sebastian Perez **51.00**  ·  Diogo Rochinha **34.00**  ·  Oscar Aranda **21.00**  ·  Gil Dias **23.00**  ·  Mathias De Amorim **41.00**  ·  Tommie Van de Looi **51.00**  ·  Rodrigo Pinheiro **67.00**  ·  Paulo Moreira **51.00**  ·  Jeremy Livolant **29.00**  ·  Gustavo Garcia **101.00**  ·  Barros Andre Geraldes **81.00**  ·  Joao Goulart **21.00**  ·  Felipe Silva **21.00**  ·  Leny Meyer **101.00**  ·  Augusto Junvenal Correia **29.00**  ·  Leonardo Realpe **67.00**  ·  Gonzalo Pastor **26.00**  ·  Selvi Clua **41.00**  ·  Kevin Prieto **41.00**  ·  Korede Osundina **41.00**  ·  Cassiano Dias **26.00**
+- **Anytime Goal Scorer:** Domingos Kaly **13.00**  ·  Sorriso **4.50**  ·  Marcos Pena **7.00**  ·  Alassana Jatta **3.00**  ·  Claudio Mendes **3.75**  ·  Romeo Beney **4.75**  ·  Umar Abubakar **3.40**  ·  Pedro Bondo **11.00**  ·  Evans Maurin **3.75**  ·  Benjamin Pauwels **4.00**  ·  Finn van Breemen **12.00**  ·  Lima Kaique Rocha **11.00**  ·  Albino Sousa **12.00**  ·  Matheus Mattara **11.00**  ·  Mathis Jangeal **4.33**  ·  Victor Rofino **8.50**  ·  Patricio Salas **3.00**  ·  Georgios Koutsias **3.10**  ·  Tamas Szucs **4.00**  ·  Joao Rego **4.50**  ·  Abdu Conte **11.00**  ·  Pedro Rosas **11.00**  ·  Rudi Almeida **3.40**  ·  Vojin Serafimovic **9.50**  ·  Abdu Dafe **5.50**  ·  Henrique Araujo **3.25**  ·  Pedro Santos **4.00**  ·  Lawrence Ofori **8.50**  ·  Sebastian Perez **12.00**  ·  Diogo Rochinha **4.33**  ·  Oscar Aranda **4.00**  ·  Gil Dias **3.60**  ·  Mathias De Amorim **7.00**  ·  Tommie Van de Looi **8.50**  ·  Rodrigo Pinheiro **11.00**  ·  Paulo Moreira **8.50**  ·  Jeremy Livolant **4.75**  ·  Gustavo Garcia **11.00**  ·  Barros Andre Geraldes **13.00**  ·  Joao Goulart **13.00**  ·  Felipe Silva **13.00**  ·  Leny Meyer **12.00**  ·  Salah El Boukammiri **3.75**  ·  Aymen Zouin **4.00**  ·  Augusto Junvenal Correia **9.50**  ·  Leonardo Realpe **12.00**  ·  Gonzalo Pastor **5.50**  ·  Selvi Clua **9.50**  ·  Kevin Prieto **5.00**  ·  Korede Osundina **5.00**  ·  Cassiano Dias **3.00**  ·  JP Morais **8.50**
+- **Player to Score or Assist:** Domingos Kaly **9.00**  ·  Sorriso **2.60**  ·  Marcos Pena **4.33**  ·  Alassana Jatta **2.20**  ·  Claudio Mendes **2.50**  ·  Romeo Beney **3.10**  ·  Umar Abubakar **2.38**  ·  Pedro Bondo **5.00**  ·  Evans Maurin **2.75**  ·  Benjamin Pauwels **2.50**  ·  Finn van Breemen **7.00**  ·  Lima Kaique Rocha **7.00**  ·  Albino Sousa **8.00**  ·  Matheus Mattara **6.50**  ·  Mathis Jangeal **2.60**  ·  Victor Rofino **4.75**  ·  Patricio Salas **2.10**  ·  Georgios Koutsias **2.20**  ·  Tamas Szucs **2.88**  ·  Joao Rego **2.75**  ·  Abdu Conte **4.33**  ·  Pedro Rosas **5.00**  ·  Rudi Almeida **2.38**  ·  Vojin Serafimovic **6.00**  ·  Abdu Dafe **3.00**  ·  Henrique Araujo **2.40**  ·  Pedro Santos **2.60**  ·  Lawrence Ofori **4.75**  ·  Sebastian Perez **8.00**  ·  Diogo Rochinha **2.62**  ·  Oscar Aranda **2.88**  ·  Gil Dias **2.40**  ·  Mathias De Amorim **3.75**  ·  Tommie Van de Looi **4.75**  ·  Rodrigo Pinheiro **5.50**  ·  Paulo Moreira **4.75**  ·  Jeremy Livolant **2.50**  ·  Gustavo Garcia **3.75**  ·  Barros Andre Geraldes **6.00**  ·  Joao Goulart **7.50**  ·  Felipe Silva **7.50**  ·  Leny Meyer **5.50**  ·  Salah El Boukammiri **2.50**  ·  Gabi Pereira **3.25**  ·  Aymen Zouin **2.40**  ·  Augusto Junvenal Correia **4.00**  ·  Leonardo Realpe **7.50**  ·  Gonzalo Pastor **3.10**  ·  Selvi Clua **6.00**  ·  Kevin Prieto **2.75**  ·  Korede Osundina **2.75**  ·  Cassiano Dias **2.30**  ·  JP Morais **3.60**
 
 ## Estadísticas de equipo
 | | Casa Pia (total) | Casa Pia en casa | Famalicao (total) | Famalicao fuera |

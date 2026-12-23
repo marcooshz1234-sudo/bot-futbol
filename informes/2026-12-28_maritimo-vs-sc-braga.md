@@ -1,12 +1,12 @@
 # Maritimo – SC Braga
 **Primeira Liga** · Regular Season - 16 · 28/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 22:29_
+_Actualizadas: 23/12 06:05_
 
-- **1X2:** 1 **6.00**  ·  X **3.90**  ·  2 **1.53**
+- **1X2:** 1 **5.00**  ·  X **3.60**  ·  2 **1.67**
 - **Doble oportunidad:** 1X **2.38**  ·  12 **1.25**  ·  X2 **1.12**
 - **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**
@@ -18,8 +18,8 @@ _Actualizadas: 21/12 22:29_
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **7.00** · menos **1.10**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
     - 0,5: más **1.67** · menos **2.10**
     - 1,5: más **4.33** · menos **1.20**
@@ -32,27 +32,27 @@ _Actualizadas: 21/12 22:29_
     - 8: más **1.82** · menos **1.98**
     - 8,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **3.40**  ·  X **8.00**  ·  2 **1.44**
-- **1X2 descanso:** 1 **6.00**  ·  X **2.30**  ·  2 **2.05**
+- **1X2 descanso:** 1 **5.50**  ·  X **2.25**  ·  2 **2.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **3.25**  ·  2 **1.30**
-- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **2.50**
-- **Win Both Halves:** 1 **26.00**  ·  2 **4.00**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **2.75**  ·  2 **1.40**
+- **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.75**
+- **Win Both Halves:** 1 **21.00**  ·  2 **4.50**
 - **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.50**  ·  Home/No **11.00**  ·  Draw/No **11.00**  ·  Away/No **2.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.38**
 - **Home Corners Over/Under:**
     - 2,5: más **1.62** · menos **2.20**
 - **Away Corners Over/Under:**
     - 4,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.50**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.60**  ·  Menos de 4 **2.05**
 - **Away Player Shots On Target Total:** Ruben Furtado **29.00**  ·  Ibrahim Alani **51.00**  ·  Simo Bouzaidi **51.00**  ·  Denis Huseinbasic **29.00**  ·  Adrian Barisic **19.00**  ·  Mario Dorgeles **34.00**  ·  Mons Bassouamina **21.00**  ·  Maxime Dominguez **51.00**  ·  Joao Aragao **34.00**  ·  Diego Rodrigues **34.00**  ·  Nathanael Ogbeta **26.00**  ·  Raphael Guzzo **17.00**  ·  Tomas Tavares **101.00**  ·  Martin Tejon **51.00**  ·  Gustaf Lagerbielke **13.00**  ·  Pau Victor **9.50**  ·  Gabriel Martinez **51.00**  ·  Gabor Szalai **23.00**  ·  Tomas Marques **41.00**  ·  Adrian Bajrami **21.00**  ·  Francisco Silva **29.00**  ·  Luz Ricardo Horta **26.00**  ·  Fran Navarro **5.50**  ·  Felipe Joao Moutinho **51.00**  ·  Jean-Baptiste Gorby **51.00**  ·  Vitor Carvalho **21.00**  ·  Bright Arrey-Mbi **34.00**  ·  Victor Gomez **67.00**  ·  Teixeira Luisinho **15.00**  ·  Adrian Butzke **9.00**  ·  Diogo Travassos **51.00**  ·  Rodrigues Paulo Henrique **81.00**  ·  Demir Tiknaz **19.00**  ·  Jovan Milosevic **6.00**  ·  Enrique Pena Zauner **51.00**  ·  Israel Isaac Ayuma **26.00**  ·  Romain Correia **23.00**  ·  Nelio Batista **51.00**  ·  Maurice Boakye **21.00**  ·  Vladan Danilovic **29.00**  ·  Noah Madsen **23.00**  ·  Jose Melro **21.00**  ·  de Carvalho Igor Juliao **81.00**  ·  Carlos Daniel Barbosa **41.00**  ·  Xiko Gomes **51.00**  ·  Flinto Costa **23.00**  ·  Diogo Lobo **51.00**  ·  Rodrigo Andrade **29.00**  ·  Yellu Santiago **26.00**  ·  Jonas Wind **9.00**  ·  Samuel Bamba **41.00**  ·  Bryan Limbombe **41.00**  ·  Gabriel Silva Vieira **23.00**
-- **Anytime Goal Scorer:** Ruben Furtado **3.25**  ·  Ibrahim Alani **13.00**  ·  Simo Bouzaidi **6.00**  ·  Denis Huseinbasic **3.25**  ·  Adrian Barisic **11.00**  ·  Mario Dorgeles **3.75**  ·  Mons Bassouamina **4.75**  ·  Maxime Dominguez **6.50**  ·  Joao Aragao **3.75**  ·  Diego Rodrigues **6.00**  ·  Nathanael Ogbeta **13.00**  ·  Raphael Guzzo **6.50**  ·  Tomas Tavares **13.00**  ·  Martin Tejon **6.00**  ·  Gustaf Lagerbielke **8.50**  ·  Pau Victor **2.05**  ·  Gabriel Martinez **3.10**  ·  Gabor Szalai **15.00**  ·  Tomas Marques **8.50**  ·  Adrian Bajrami **11.00**  ·  Francisco Silva **13.00**  ·  Luz Ricardo Horta **2.38**  ·  Fran Navarro **2.20**  ·  Felipe Joao Moutinho **5.00**  ·  Jean-Baptiste Gorby **6.00**  ·  Vitor Carvalho **7.00**  ·  Bright Arrey-Mbi **8.50**  ·  Victor Gomez **8.50**  ·  Teixeira Luisinho **3.25**  ·  Adrian Butzke **4.75**  ·  Diogo Travassos **6.50**  ·  Lopes Nilton Varela **13.00**  ·  Rodrigues Paulo Henrique **19.00**  ·  Demir Tiknaz **6.00**  ·  Sergio Barcia **7.00**  ·  Jovan Milosevic **2.60**  ·  Enrique Pena Zauner **6.50**  ·  Israel Isaac Ayuma **11.00**  ·  Romain Correia **19.00**  ·  Nelio Batista **11.00**  ·  Maurice Boakye **4.75**  ·  Vladan Danilovic **13.00**  ·  Noah Madsen **19.00**  ·  Jose Melro **4.75**  ·  de Carvalho Igor Juliao **19.00**  ·  Carlos Daniel Barbosa **8.50**  ·  Xiko Gomes **6.50**  ·  Joao Trovisco **2.75**  ·  Flinto Costa **2.60**  ·  Diogo Lobo **6.50**  ·  Rodrigo Andrade **13.00**  ·  Yellu Santiago **11.00**  ·  Jonas Wind **2.38**  ·  Samuel Bamba **4.75**  ·  Rafael Fernandes **19.00**  ·  Bryan Limbombe **6.00**  ·  Gabriel Silva Vieira **2.60**
-- **Player to Score or Assist:** Ruben Furtado **1.95**  ·  Ibrahim Alani **6.00**  ·  Simo Bouzaidi **4.00**  ·  Denis Huseinbasic **2.40**  ·  Adrian Barisic **7.50**  ·  Mario Dorgeles **2.50**  ·  Mons Bassouamina **3.25**  ·  Maxime Dominguez **4.33**  ·  Joao Aragao **2.20**  ·  Diego Rodrigues **3.10**  ·  Nathanael Ogbeta **5.50**  ·  Raphael Guzzo **4.50**  ·  Tomas Tavares **6.00**  ·  Martin Tejon **4.00**  ·  Gustaf Lagerbielke **5.00**  ·  Pau Victor **1.67**  ·  Gabriel Martinez **2.05**  ·  Gabor Szalai **10.00**  ·  Tomas Marques **3.75**  ·  Adrian Bajrami **6.00**  ·  Francisco Silva **7.00**  ·  Luz Ricardo Horta **1.62**  ·  Fran Navarro **1.67**  ·  Felipe Joao Moutinho **3.00**  ·  Jean-Baptiste Gorby **3.10**  ·  Vitor Carvalho **4.00**  ·  Bright Arrey-Mbi **5.00**  ·  Victor Gomez **3.40**  ·  Teixeira Luisinho **1.95**  ·  Adrian Butzke **3.40**  ·  Diogo Travassos **4.33**  ·  Lopes Nilton Varela **6.00**  ·  Rodrigues Paulo Henrique **8.00**  ·  Demir Tiknaz **2.75**  ·  Sergio Barcia **4.33**  ·  Jovan Milosevic **1.83**  ·  Enrique Pena Zauner **4.50**  ·  Israel Isaac Ayuma **5.50**  ·  Romain Correia **11.00**  ·  Nelio Batista **6.50**  ·  Maurice Boakye **3.60**  ·  Vladan Danilovic **7.00**  ·  Noah Madsen **11.00**  ·  Jose Melro **3.60**  ·  de Carvalho Igor Juliao **8.00**  ·  Carlos Daniel Barbosa **6.00**  ·  Xiko Gomes **4.50**  ·  Joao Trovisco **1.83**  ·  Flinto Costa **1.73**  ·  Diogo Lobo **3.00**  ·  Rodrigo Andrade **7.00**  ·  Yellu Santiago **5.50**  ·  Jonas Wind **1.83**  ·  Samuel Bamba **3.40**  ·  Rafael Fernandes **8.50**  ·  Bryan Limbombe **3.50**  ·  Gabriel Silva Vieira **1.91**
+- **Anytime Goal Scorer:** Ruben Furtado **3.25**  ·  Ibrahim Alani **13.00**  ·  Simo Bouzaidi **6.00**  ·  Denis Huseinbasic **3.25**  ·  Adrian Barisic **11.00**  ·  Mario Dorgeles **3.75**  ·  Mons Bassouamina **4.75**  ·  Afonso Sousa **7.00**  ·  Maxime Dominguez **6.50**  ·  Joao Aragao **3.75**  ·  Diego Rodrigues **6.00**  ·  Nathanael Ogbeta **13.00**  ·  Raphael Guzzo **6.50**  ·  Tomas Tavares **13.00**  ·  Martin Tejon **6.00**  ·  Gustaf Lagerbielke **8.50**  ·  Pau Victor **2.05**  ·  Gabriel Martinez **3.10**  ·  Gabor Szalai **15.00**  ·  Tomas Marques **8.50**  ·  Adrian Bajrami **11.00**  ·  Francisco Silva **13.00**  ·  Luz Ricardo Horta **2.38**  ·  Fran Navarro **2.20**  ·  Felipe Joao Moutinho **5.00**  ·  Jean-Baptiste Gorby **6.00**  ·  Vitor Carvalho **7.00**  ·  Bright Arrey-Mbi **8.50**  ·  Victor Gomez **8.50**  ·  Teixeira Luisinho **3.25**  ·  Adrian Butzke **4.75**  ·  Diogo Travassos **6.50**  ·  Lopes Nilton Varela **13.00**  ·  Rodrigues Paulo Henrique **19.00**  ·  Demir Tiknaz **6.00**  ·  Sergio Barcia **7.00**  ·  Jovan Milosevic **2.60**  ·  Enrique Pena Zauner **6.50**  ·  Israel Isaac Ayuma **11.00**  ·  Romain Correia **19.00**  ·  Nelio Batista **11.00**  ·  Maurice Boakye **4.75**  ·  Vladan Danilovic **13.00**  ·  Noah Madsen **19.00**  ·  Jose Melro **4.75**  ·  de Carvalho Igor Juliao **19.00**  ·  Carlos Daniel Barbosa **8.50**  ·  Xiko Gomes **6.50**  ·  Joao Trovisco **2.75**  ·  Flinto Costa **2.60**  ·  Diogo Lobo **6.50**  ·  Rodrigo Andrade **13.00**  ·  Yellu Santiago **11.00**  ·  Jonas Wind **2.38**  ·  Samuel Bamba **4.75**  ·  Rafael Fernandes **19.00**  ·  Bryan Limbombe **6.00**  ·  Gabriel Silva Vieira **2.60**
+- **Player to Score or Assist:** Ruben Furtado **2.10**  ·  Ibrahim Alani **5.50**  ·  Simo Bouzaidi **3.75**  ·  Denis Huseinbasic **2.60**  ·  Adrian Barisic **7.50**  ·  Mario Dorgeles **2.62**  ·  Mons Bassouamina **3.10**  ·  Afonso Sousa **5.00**  ·  Maxime Dominguez **3.75**  ·  Joao Aragao **2.30**  ·  Diego Rodrigues **3.50**  ·  Nathanael Ogbeta **5.00**  ·  Raphael Guzzo **4.33**  ·  Tomas Tavares **6.00**  ·  Martin Tejon **3.50**  ·  Gustaf Lagerbielke **5.50**  ·  Pau Victor **1.67**  ·  Gabriel Martinez **2.05**  ·  Gabor Szalai **10.00**  ·  Tomas Marques **4.00**  ·  Adrian Bajrami **6.50**  ·  Francisco Silva **7.00**  ·  Luz Ricardo Horta **1.62**  ·  Fran Navarro **1.67**  ·  Felipe Joao Moutinho **3.00**  ·  Jean-Baptiste Gorby **3.50**  ·  Vitor Carvalho **4.33**  ·  Bright Arrey-Mbi **5.50**  ·  Victor Gomez **3.60**  ·  Teixeira Luisinho **2.10**  ·  Adrian Butzke **3.40**  ·  Diogo Travassos **4.75**  ·  Lopes Nilton Varela **5.50**  ·  Rodrigues Paulo Henrique **7.00**  ·  Demir Tiknaz **3.00**  ·  Sergio Barcia **4.75**  ·  Jovan Milosevic **2.00**  ·  Enrique Pena Zauner **4.00**  ·  Israel Isaac Ayuma **5.50**  ·  Romain Correia **10.00**  ·  Nelio Batista **6.50**  ·  Maurice Boakye **3.40**  ·  Vladan Danilovic **6.50**  ·  Noah Madsen **10.00**  ·  Jose Melro **3.40**  ·  de Carvalho Igor Juliao **7.00**  ·  Carlos Daniel Barbosa **5.50**  ·  Xiko Gomes **4.33**  ·  Joao Trovisco **2.00**  ·  Flinto Costa **1.83**  ·  Diogo Lobo **3.25**  ·  Rodrigo Andrade **6.50**  ·  Yellu Santiago **5.50**  ·  Jonas Wind **2.00**  ·  Samuel Bamba **3.20**  ·  Rafael Fernandes **7.50**  ·  Bryan Limbombe **3.20**  ·  Gabriel Silva Vieira **2.05**
 
 ## Estadísticas de equipo
 | | Maritimo (total) | Maritimo en casa | SC Braga (total) | SC Braga fuera |

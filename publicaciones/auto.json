@@ -43117,11 +43117,11 @@
       "1557535|Match Winner|Away"
     ],
     "cuotas": [
-      2.25,
-      1.7,
+      2.15,
+      1.67,
       1.85,
-      1.8,
-      2.1,
+      1.83,
+      2.2,
       1.53,
       1.85
     ],
@@ -43220,7 +43220,7 @@
   {
     "id": "2026-12-26-pick-seguro-4",
     "fecha": "2026-12-26T13:30",
-    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich – Brentford · 16:00\n\n🍀 Brentford gana una parte @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Ipswich no ha ganado ninguno de sus últimos 5.\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich – Brentford · 16:00\n\n🍀 Brentford gana una parte @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Ipswich no ha ganado ninguno de sus últimos 5.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -43228,22 +43228,22 @@
       "1557533|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.4
+      1.36
     ]
   },
   {
     "id": "2026-12-26-combi-tres",
     "fecha": "2026-12-26T13:30",
-    "texto": "Vamos con la combi del sábado familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 James Maddison (Tottenham): 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n\n📈 Cuota @2,50",
+    "texto": "Vamos con la combi del sábado familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham ve más de 1,5 tarjetas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n\n📈 Cuota @2,70",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557536|Home Player Shots|James Maddison - 2",
+      "1557536|Home Team Total Cards|Over 1.5",
       "1557532|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.67,
+      1.8,
       1.5
     ],
     "solo_redes": true
@@ -43251,29 +43251,15 @@
   {
     "id": "2026-12-26-pick-seguro-5",
     "fecha": "2026-12-26T15:00",
-    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Bournemouth · 16:00\n\n🍀 James Maddison: 2+ tiros @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City saca 4 o más córners @1,73\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557536|Home Player Shots|James Maddison - 2"
+      "1557532|Home Corners Over/Under|Over 3.5"
     ],
     "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-26-pick-seguro-6",
-    "fecha": "2026-12-26T16:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City marca @1,50\n🧠 Stake 3/10\n\n👨‍💻 El Hull City ha marcado en 8 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557532|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.5
+      1.73
     ]
   },
   {
@@ -43306,8 +43292,8 @@
     ],
     "cuotas": [
       1.62,
-      2.05,
-      1.42
+      2.1,
+      1.45
     ],
     "ganadores_img": {
       "titulo": "PREMIER LEAGUE",
@@ -43358,47 +43344,61 @@
   {
     "id": "2026-12-27-pick-seguro-3",
     "fecha": "2026-12-27T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Brandon Thomas-Asante: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Nottingham Forest o empate @1,73\n🧠 Stake 3/10\n\n👨‍💻 El Nottingham Forest no ha perdido en 7 de sus últimos 10.\n👨‍💻 El Manchester United solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557528|Home Player Shots|Brandon Thomas-Asante - 2"
+      "1557534|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.44
+      1.73
     ]
   },
   {
     "id": "2026-12-27-pick-seguro-4",
     "fecha": "2026-12-27T13:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 James McAtee: 1+ tiro @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Coventry marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Coventry ha marcado en 7 de sus últimos 10.\n👨‍💻 El Chelsea ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557534|Away Player Shots|James McAtee - 1"
+      "1557528|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.4
+      1.36
     ]
   },
   {
     "id": "2026-12-27-combi-tres",
     "fecha": "2026-12-27T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace marca\n\n📈 Cuota @2,14\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry ve más de 1,5 tarjetas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace marca\n\n📈 Cuota @2,40\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557528|Total - Home|Over 0.5",
+      "1557528|Home Team Total Cards|Over 1.5",
       "1557529|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.4,
-      1.53
+      1.53,
+      1.57
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-27-pick-seguro-5",
+    "fecha": "2026-12-27T15:00",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Manchester United hace más tiros @1,36\n\n👨‍💻 El Nottingham Forest no ha ganado fuera en sus últimos 6 partidos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557534|Shots.1x2|Home"
+    ],
+    "cuotas": [
+      1.36
+    ]
   },
   {
     "id": "2026-12-29-pick-seguro",
@@ -43417,12 +43417,12 @@
   {
     "id": "2026-12-29-pick-seguro-3",
     "fecha": "2026-12-29T12:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Leeds llevan 2,4 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Más de 1,5 goles en Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Más de 1,5 goles en 8 de los últimos 10 partidos del Hull City.\n👨‍💻 Y en 7 de los últimos 10 del Leeds.\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557542|Goals Over/Under First Half|Under 1.5"
+      "1557542|Goals Over/Under|Over 1.5"
     ],
     "cuotas": [
       1.36

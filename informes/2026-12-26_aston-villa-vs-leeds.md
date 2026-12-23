@@ -1,14 +1,14 @@
 # Aston Villa – Leeds
 **Premier League** · Regular Season - 17 · 26/12/2026 13:30 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 00:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 22:29_
+_Actualizadas: 23/12 06:00_
 
-- **1X2:** 1 **2.25**  ·  X **3.40**  ·  2 **3.00**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.62**
-- **Ambos marcan:** Sí **1.70**  ·  No **2.05**
+- **1X2:** 1 **2.15**  ·  X **3.50**  ·  2 **3.30**
+- **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.70**
+- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.75**
@@ -22,31 +22,60 @@ _Actualizadas: 21/12 22:29_
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **13.00** · menos **1.04**
-- **Goles del visitante:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **7.00** · menos **1.10**
-- **1X2 descanso:** 1 **2.88**  ·  X **2.20**  ·  2 **3.60**
-- **Goals Over/Under - Second Half:**
-    - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.50**
+- **Tarjetas más/menos:**
+    - 4,5: más **1.83** · menos **1.83**
+- **1X2 descanso:** 1 **2.75**  ·  X **2.20**  ·  2 **3.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.67**  ·  2 **2.00**
-- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **4.00**
-- **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
-- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **11.00**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
-- **Away Player Shots On Target Total:** Brian Madjo **10.00**  ·  Gabriel Gudmundsson **101.00**  ·  Victor Lindelof **21.00**  ·  Alysson Edward **23.00**  ·  Nico Elvedi **21.00**  ·  Joe Rodon **19.00**  ·  Ao Tanaka **29.00**  ·  George Hemmings **51.00**  ·  Brenden Aaronson **81.00**  ·  Daniel James **41.00**  ·  Jayden Bogle **51.00**  ·  Ibrahim Mbaye **21.00**  ·  Melvin Bard **41.00**  ·  Tarik Muharemovic **19.00**  ·  Emiliano Buendia **23.00**  ·  Jean-Matteo Bahoya **41.00**  ·  Alfie Cresswell **19.00**  ·  Nicolas Jackson **11.00**  ·  Matty Cash **101.00**  ·  Pau Torres **26.00**  ·  Ross Barkley **26.00**  ·  Alejandro Garnacho **41.00**  ·  Dominic Calvert-Lewin **5.00**  ·  James Justin **51.00**  ·  Taylor Harwood-Bellis **13.00**  ·  Aaron Wan-Bissaka **151.00**  ·  Noah Okafor **19.00**  ·  Tammy Abraham **7.50**  ·  Anton Stach **67.00**  ·  Leon Goretzka **34.00**  ·  Ian Maatsen **81.00**  ·  Lamare Bogarde **21.00**  ·  John McGinn **41.00**  ·  Boubacar Kamara **41.00**  ·  Tyrone Mings **19.00**  ·  Sean Longstaff **67.00**  ·  Matteo Ruggeri **34.00**  ·  Joao Gomes **81.00**  ·  Harry Wilson **34.00**  ·  Johan Manzambi **15.00**  ·  Jaka Bijol **17.00**  ·  Lukas Nmecha **13.00**  ·  Ethan Ampadu **34.00**  ·  Ilia Gruev **51.00**  ·  Modou Cisse **19.00**
-- **Home Player Shots:** Taylor Harwood-Bellis - 1 **1.73**  ·  Taylor Harwood-Bellis - 2 **4.33**  ·  Taylor Harwood-Bellis - 3 **13.00**  ·  Ibrahim Mbaye - 1 **1.18**  ·  Ibrahim Mbaye - 2 **1.80**  ·  Ibrahim Mbaye - 3 **3.40**  ·  Ibrahim Mbaye - 4 **7.00**  ·  Ibrahim Mbaye - 5 **15.00**  ·  Tammy Abraham - 1 **1.04**  ·  Brian Madjo - 1 **1.05**  ·  Emiliano Buendia - 1 **1.07**  ·  Alejandro Garnacho - 1 **1.14**  ·  Johan Manzambi - 1 **1.10**  ·  George Hemmings - 1 **1.33**  ·  Ross Barkley - 1 **1.22**  ·  Alysson Edward - 1 **1.11**  ·  John McGinn - 1 **1.18**  ·  Ian Maatsen - 1 **1.57**  ·  Matty Cash - 1 **1.83**  ·  Modou Cisse - 1 **1.67**  ·  Lamare Bogarde - 1 **2.25**  ·  Victor Lindelof - 1 **2.25**  ·  Boubacar Kamara - 1 **1.83**  ·  Pau Torres - 1 **2.25**  ·  Tyrone Mings - 1 **2.25**  ·  Aaron Wan-Bissaka - 1 **2.38**  ·  Tammy Abraham - 2 **1.25**  ·  Brian Madjo - 2 **1.28**  ·  Emiliano Buendia - 2 **1.40**  ·  Alejandro Garnacho - 2 **1.62**  ·  Johan Manzambi - 2 **1.44**  ·  George Hemmings - 2 **2.38**  ·  Ross Barkley - 2 **1.91**  ·  Alysson Edward - 2 **1.53**  ·  John McGinn - 2 **1.80**  ·  Ian Maatsen - 2 **3.50**  ·  Matty Cash - 2 **5.00**  ·  Modou Cisse - 2 **4.00**  ·  Lamare Bogarde - 2 **8.00**  ·  Victor Lindelof - 2 **8.00**  ·  Boubacar Kamara - 2 **5.00**  ·  Pau Torres - 2 **8.00**  ·  Tyrone Mings - 2 **8.00**  ·  Aaron Wan-Bissaka - 2 **8.00**  ·  Tammy Abraham - 3 **1.73**  ·  Brian Madjo - 3 **1.83**  ·  Emiliano Buendia - 3 **2.10**  ·  Alejandro Garnacho - 3 **2.75**  ·  Johan Manzambi - 3 **2.25**  ·  George Hemmings - 3 **5.50**  ·  Ross Barkley - 3 **3.75**  ·  Alysson Edward - 3 **2.50**  ·  John McGinn - 3 **3.40**  ·  Ian Maatsen - 3 **10.00**  ·  Matty Cash - 3 **15.00**  ·  Modou Cisse - 3 **11.00**  ·  Lamare Bogarde - 3 **21.00**  ·  Victor Lindelof - 3 **21.00**  ·  Tammy Abraham - 4 **2.75**  ·  Brian Madjo - 4 **3.00**  ·  Emiliano Buendia - 4 **3.75**  ·  Alejandro Garnacho - 4 **5.50**  ·  Johan Manzambi - 4 **4.00**  ·  George Hemmings - 4 **13.00**  ·  Ross Barkley - 4 **9.00**  ·  Alysson Edward - 4 **4.50**  ·  John McGinn - 4 **7.00**  ·  Tammy Abraham - 5 **5.00**  ·  Brian Madjo - 5 **5.50**  ·  Emiliano Buendia - 5 **7.00**  ·  Alejandro Garnacho - 5 **13.00**  ·  Johan Manzambi - 5 **9.00**  ·  Ross Barkley - 5 **19.00**  ·  Tammy Abraham - 6 **10.00**  ·  Brian Madjo - 6 **11.00**  ·  Emiliano Buendia - 6 **15.00**  ·  Nicolas Jackson - 1 **1.04**  ·  Nicolas Jackson - 2 **1.22**  ·  Nicolas Jackson - 3 **1.67**  ·  Nicolas Jackson - 4 **2.62**  ·  Nicolas Jackson - 5 **4.50**  ·  Nicolas Jackson - 6 **9.00**  ·  Boubacar Kamara - 3 **15.00**  ·  Aaron Wan-Bissaka - 3 **21.00**  ·  Tyrone Mings - 3 **21.00**  ·  Ian Maatsen - 4 **21.00**  ·  Pau Torres - 3 **21.00**  ·  Joao Gomes - 1 **1.73**  ·  Leon Goretzka - 1 **1.53**  ·  Joao Gomes - 2 **4.33**  ·  Leon Goretzka - 2 **3.40**  ·  Joao Gomes - 3 **13.00**  ·  Leon Goretzka - 3 **9.00**  ·  Leon Goretzka - 4 **21.00**  ·  Alysson Edward - 5 **10.00**  ·  John McGinn - 5 **15.00**  ·  Johan Manzambi - 6 **17.00**  ·  Alejandro Garnacho - 6 **21.00**  ·  Alysson Edward - 6 **21.00**  ·  Tammy Abraham - 7 **19.00**  ·  Brian Madjo - 7 **21.00**  ·  Nicolas Jackson - 7 **17.00**
-- **Away Player Shots:** Melvin Bard - 1 **1.83**  ·  Melvin Bard - 2 **5.00**  ·  Melvin Bard - 3 **15.00**  ·  Lukas Nmecha - 1 **1.02**  ·  Dominic Calvert-Lewin - 1 **1.04**  ·  Noah Okafor - 1 **1.07**  ·  Daniel James - 1 **1.10**  ·  Brenden Aaronson - 1 **1.14**  ·  Harry Wilson - 1 **1.10**  ·  Anton Stach - 1 **1.36**  ·  Ao Tanaka - 1 **1.53**  ·  Sean Longstaff - 1 **1.57**  ·  Jaka Bijol - 1 **1.57**  ·  Jayden Bogle - 1 **1.44**  ·  James Justin - 1 **1.91**  ·  Alfie Cresswell - 1 **1.73**  ·  Tarik Muharemovic - 1 **2.10**  ·  Ethan Ampadu - 1 **2.20**  ·  Nico Elvedi - 1 **2.25**  ·  Joe Rodon - 1 **2.38**  ·  Lukas Nmecha - 2 **1.14**  ·  Dominic Calvert-Lewin - 2 **1.22**  ·  Noah Okafor - 2 **1.40**  ·  Daniel James - 2 **1.50**  ·  Brenden Aaronson - 2 **1.62**  ·  Harry Wilson - 2 **1.44**  ·  Anton Stach - 2 **2.50**  ·  Ao Tanaka - 2 **3.40**  ·  Sean Longstaff - 2 **3.50**  ·  Jaka Bijol - 2 **3.50**  ·  Jayden Bogle - 2 **2.75**  ·  James Justin - 2 **5.50**  ·  Alfie Cresswell - 2 **4.33**  ·  Tarik Muharemovic - 2 **6.50**  ·  Ethan Ampadu - 2 **7.00**  ·  Nico Elvedi - 2 **8.00**  ·  Joe Rodon - 2 **8.00**  ·  Lukas Nmecha - 3 **1.44**  ·  Dominic Calvert-Lewin - 3 **1.67**  ·  Noah Okafor - 3 **2.10**  ·  Daniel James - 3 **2.38**  ·  Brenden Aaronson - 3 **2.75**  ·  Harry Wilson - 3 **2.25**  ·  Anton Stach - 3 **5.50**  ·  Ao Tanaka - 3 **9.00**  ·  Sean Longstaff - 3 **10.00**  ·  Jaka Bijol - 3 **10.00**  ·  Jayden Bogle - 3 **7.00**  ·  James Justin - 3 **17.00**  ·  Alfie Cresswell - 3 **13.00**  ·  Tarik Muharemovic - 3 **19.00**  ·  Ethan Ampadu - 3 **21.00**  ·  Nico Elvedi - 3 **21.00**  ·  Joe Rodon - 3 **21.00**  ·  Lukas Nmecha - 4 **2.10**  ·  Dominic Calvert-Lewin - 4 **2.62**  ·  Noah Okafor - 4 **3.75**  ·  Daniel James - 4 **4.33**  ·  Brenden Aaronson - 4 **5.50**  ·  Harry Wilson - 4 **4.00**  ·  Anton Stach - 4 **15.00**  ·  Ao Tanaka - 4 **21.00**  ·  Sean Longstaff - 4 **21.00**  ·  Jaka Bijol - 4 **21.00**  ·  Jayden Bogle - 4 **17.00**  ·  Lukas Nmecha - 5 **3.40**  ·  Dominic Calvert-Lewin - 5 **4.50**  ·  Noah Okafor - 5 **7.00**  ·  Daniel James - 5 **9.00**  ·  Brenden Aaronson - 5 **13.00**  ·  Harry Wilson - 5 **9.00**  ·  Lukas Nmecha - 6 **6.00**  ·  Dominic Calvert-Lewin - 6 **9.00**  ·  Noah Okafor - 6 **15.00**  ·  Daniel James - 6 **19.00**  ·  Brenden Aaronson - 6 **21.00**  ·  Harry Wilson - 6 **17.00**  ·  Lukas Nmecha - 7 **11.00**  ·  Dominic Calvert-Lewin - 7 **17.00**  ·  Lukas Nmecha - 8 **21.00**  ·  Jean-Matteo Bahoya - 1 **1.20**  ·  Jean-Matteo Bahoya - 2 **1.83**  ·  Jean-Matteo Bahoya - 3 **3.75**  ·  Jean-Matteo Bahoya - 4 **8.00**  ·  Jean-Matteo Bahoya - 5 **19.00**  ·  Gabriel Gudmundsson - 1 **2.10**  ·  Gabriel Gudmundsson - 2 **6.50**  ·  Gabriel Gudmundsson - 3 **19.00**  ·  Ilia Gruev - 1 **2.25**  ·  Ilia Gruev - 2 **8.00**  ·  Ilia Gruev - 3 **21.00**
-- **Anytime Goal Scorer:** Brian Madjo **3.10**  ·  Gabriel Gudmundsson **13.00**  ·  Victor Lindelof **13.00**  ·  Alysson Edward **4.00**  ·  Nico Elvedi **13.00**  ·  Joe Rodon **15.00**  ·  Ao Tanaka **6.50**  ·  George Hemmings **6.00**  ·  Brenden Aaronson **5.00**  ·  Daniel James **4.75**  ·  Jayden Bogle **8.00**  ·  Ibrahim Mbaye **4.75**  ·  Melvin Bard **15.00**  ·  Tarik Muharemovic **13.00**  ·  Emiliano Buendia **3.60**  ·  Jean-Matteo Bahoya **5.00**  ·  Alfie Cresswell **10.00**  ·  Nicolas Jackson **2.40**  ·  Matty Cash **11.00**  ·  Pau Torres **13.00**  ·  Ross Barkley **6.00**  ·  Alejandro Garnacho **4.75**  ·  Dominic Calvert-Lewin **2.40**  ·  James Justin **13.00**  ·  Taylor Harwood-Bellis **11.00**  ·  Aaron Wan-Bissaka **15.00**  ·  Noah Okafor **3.50**  ·  Tammy Abraham **2.75**  ·  Anton Stach **7.50**  ·  Leon Goretzka **7.50**  ·  Ian Maatsen **10.00**  ·  Lamare Bogarde **13.00**  ·  John McGinn **4.75**  ·  Boubacar Kamara **13.00**  ·  Tyrone Mings **13.00**  ·  Sean Longstaff **7.50**  ·  Matteo Ruggeri **11.00**  ·  Joao Gomes **10.00**  ·  Harry Wilson **3.75**  ·  Johan Manzambi **3.60**  ·  Jaka Bijol **10.00**  ·  Lukas Nmecha **3.25**  ·  Ethan Ampadu **15.00**  ·  Ilia Gruev **13.00**  ·  Modou Cisse **8.50**
-- **Player to Score or Assist:** Brian Madjo **2.38**  ·  Gabriel Gudmundsson **6.50**  ·  Victor Lindelof **9.50**  ·  Alysson Edward **2.60**  ·  Nico Elvedi **8.50**  ·  Joe Rodon **11.00**  ·  Ao Tanaka **3.75**  ·  George Hemmings **3.60**  ·  Brenden Aaronson **3.10**  ·  Daniel James **3.00**  ·  Jayden Bogle **5.00**  ·  Ibrahim Mbaye **2.75**  ·  Melvin Bard **6.50**  ·  Tarik Muharemovic **7.50**  ·  Emiliano Buendia **2.30**  ·  Jean-Matteo Bahoya **3.25**  ·  Alfie Cresswell **6.00**  ·  Nicolas Jackson **1.95**  ·  Matty Cash **5.00**  ·  Pau Torres **9.50**  ·  Ross Barkley **3.25**  ·  Alejandro Garnacho **2.88**  ·  Dominic Calvert-Lewin **2.10**  ·  James Justin **6.50**  ·  Taylor Harwood-Bellis **8.00**  ·  Aaron Wan-Bissaka **6.50**  ·  Noah Okafor **2.50**  ·  Tammy Abraham **2.25**  ·  Anton Stach **3.75**  ·  Leon Goretzka **3.75**  ·  Ian Maatsen **4.00**  ·  Lamare Bogarde **6.50**  ·  John McGinn **2.75**  ·  Boubacar Kamara **5.50**  ·  Tyrone Mings **8.50**  ·  Sean Longstaff **3.20**  ·  Matteo Ruggeri **5.00**  ·  Joao Gomes **4.75**  ·  Harry Wilson **2.60**  ·  Johan Manzambi **2.30**  ·  Jaka Bijol **7.50**  ·  Lukas Nmecha **2.60**  ·  Ethan Ampadu **9.50**  ·  Ilia Gruev **6.00**  ·  Modou Cisse **4.50**
+- **To Win Either Half:** 1 **1.62**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **4.33**
+- **Win Both Halves:** 1 **7.00**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **3.75**  ·  Draw/No **11.00**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.62** · menos **2.20**
+    - 4,5: más **2.20** · menos **1.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
+- **Home Team Total Cards:**
+    - 1,5: más **1.53** · menos **2.38**
+- **Away Team Total Cards:**
+    - 2,5: más **1.91** · menos **1.80**
+- **Total ShotOnGoal:**
+    - 8,5: más **1.83** · menos **1.83**
+- **ShotOnTarget 1x2:** 1 **1.95**  ·  X **7.00**  ·  2 **2.20**
+- **Total Shots:**
+    - 26,5: más **1.83** · menos **1.83**
+- **Shots.1x2:** 1 **1.53**  ·  X **15.00**  ·  2 **2.50**
+- **Offsides Total:**
+    - 5,5: más **1.83** · menos **1.83**
+- **Offsides Home Total:**
+    - 1,5: más **2.00** · menos **1.73**
+- **Offsides Away Total:**
+    - 3,5: más **1.67** · menos **2.10**
+- **Away Player Shots On Target Total:** Brian Madjo **9.50**  ·  Gabriel Gudmundsson **101.00**  ·  Victor Lindelof **21.00**  ·  Alysson Edward **23.00**  ·  Nico Elvedi **21.00**  ·  Joe Rodon **19.00**  ·  Ao Tanaka **29.00**  ·  George Hemmings **51.00**  ·  Daniel James **41.00**  ·  Jayden Bogle **67.00**  ·  Ibrahim Mbaye **21.00**  ·  Melvin Bard **41.00**  ·  Tarik Muharemovic **19.00**  ·  Emiliano Buendia **23.00**  ·  Jean-Matteo Bahoya **51.00**  ·  Alfie Cresswell **19.00**  ·  Nicolas Jackson **11.00**  ·  Matty Cash **101.00**  ·  Pau Torres **26.00**  ·  Ross Barkley **26.00**  ·  Alejandro Garnacho **41.00**  ·  Dominic Calvert-Lewin **5.00**  ·  James Justin **51.00**  ·  Taylor Harwood-Bellis **13.00**  ·  Aaron Wan-Bissaka **151.00**  ·  Noah Okafor **19.00**  ·  Tammy Abraham **7.00**  ·  Anton Stach **67.00**  ·  Leon Goretzka **34.00**  ·  Ian Maatsen **81.00**  ·  Lamare Bogarde **21.00**  ·  John McGinn **41.00**  ·  Boubacar Kamara **41.00**  ·  Tyrone Mings **19.00**  ·  Sean Longstaff **67.00**  ·  Matteo Ruggeri **34.00**  ·  Joao Gomes **81.00**  ·  Harry Wilson **34.00**  ·  Johan Manzambi **15.00**  ·  Jaka Bijol **17.00**  ·  Lukas Nmecha **13.00**  ·  Ilia Gruev **51.00**  ·  Modou Cisse **19.00**
+- **Away Player Shots Total:**
+    - 11,5: más **1.73** · menos **2.00**
+- **Player Fouls Committed:** 1 **2.38**  ·  2 **9.00**  ·  3 **26.00**  ·  4 **26.00**  ·  5 **26.00**
+- **Goalkeeper Saves:** James Trafford - 2 **1.20**  ·  James Trafford - 3 **1.62**  ·  James Trafford - 4 **2.62**  ·  James Trafford - 5 **4.50**  ·  James Trafford - 6 **10.00**  ·  Zion Suzuki - 2 **1.18**  ·  Zion Suzuki - 3 **1.62**  ·  Zion Suzuki - 4 **2.50**  ·  Zion Suzuki - 5 **4.33**  ·  Zion Suzuki - 6 **9.00**
+- **Anytime Goal Scorer:** Brian Madjo **2.88**  ·  Gabriel Gudmundsson **13.00**  ·  Victor Lindelof **13.00**  ·  Alysson Edward **4.00**  ·  Nico Elvedi **13.00**  ·  Joe Rodon **15.00**  ·  Ao Tanaka **6.50**  ·  George Hemmings **6.00**  ·  Daniel James **4.75**  ·  Jayden Bogle **8.50**  ·  Ibrahim Mbaye **4.75**  ·  Melvin Bard **15.00**  ·  Tarik Muharemovic **13.00**  ·  Emiliano Buendia **3.60**  ·  Jean-Matteo Bahoya **6.00**  ·  Alfie Cresswell **10.00**  ·  Nicolas Jackson **2.40**  ·  Matty Cash **11.00**  ·  Pau Torres **13.00**  ·  Ross Barkley **6.00**  ·  Alejandro Garnacho **4.75**  ·  Dominic Calvert-Lewin **2.40**  ·  James Justin **13.00**  ·  Taylor Harwood-Bellis **11.00**  ·  Aaron Wan-Bissaka **15.00**  ·  Noah Okafor **3.50**  ·  Tammy Abraham **2.60**  ·  Anton Stach **7.50**  ·  Leon Goretzka **7.50**  ·  Ian Maatsen **8.50**  ·  Lamare Bogarde **13.00**  ·  John McGinn **4.75**  ·  Boubacar Kamara **13.00**  ·  Tyrone Mings **13.00**  ·  Sean Longstaff **7.50**  ·  Matteo Ruggeri **11.00**  ·  Joao Gomes **10.00**  ·  Harry Wilson **4.00**  ·  Johan Manzambi **3.60**  ·  Jaka Bijol **10.00**  ·  Lukas Nmecha **3.50**  ·  Ilia Gruev **13.00**  ·  Modou Cisse **8.50**
+- **Player to Score or Assist:** Brian Madjo **2.25**  ·  Gabriel Gudmundsson **6.50**  ·  Victor Lindelof **9.50**  ·  Alysson Edward **2.60**  ·  Nico Elvedi **8.50**  ·  Joe Rodon **12.00**  ·  Ao Tanaka **4.00**  ·  George Hemmings **3.60**  ·  Daniel James **3.10**  ·  Jayden Bogle **5.50**  ·  Ibrahim Mbaye **2.75**  ·  Melvin Bard **6.50**  ·  Tarik Muharemovic **8.00**  ·  Emiliano Buendia **2.30**  ·  Jean-Matteo Bahoya **3.60**  ·  Alfie Cresswell **6.50**  ·  Nicolas Jackson **1.95**  ·  Matty Cash **5.00**  ·  Pau Torres **9.50**  ·  Ross Barkley **3.25**  ·  Alejandro Garnacho **2.88**  ·  Dominic Calvert-Lewin **2.10**  ·  James Justin **6.50**  ·  Taylor Harwood-Bellis **7.50**  ·  Aaron Wan-Bissaka **6.00**  ·  Noah Okafor **2.50**  ·  Tammy Abraham **2.10**  ·  Anton Stach **4.00**  ·  Leon Goretzka **3.75**  ·  Ian Maatsen **3.75**  ·  Lamare Bogarde **6.50**  ·  John McGinn **2.62**  ·  Boubacar Kamara **5.50**  ·  Tyrone Mings **8.50**  ·  Sean Longstaff **3.25**  ·  Matteo Ruggeri **5.00**  ·  Joao Gomes **4.75**  ·  Harry Wilson **2.75**  ·  Johan Manzambi **2.25**  ·  Jaka Bijol **7.50**  ·  Lukas Nmecha **2.75**  ·  Ilia Gruev **6.00**  ·  Modou Cisse **4.33**
 
 ## Estadísticas de equipo
 | | Aston Villa (total) | Aston Villa en casa | Leeds (total) | Leeds fuera |

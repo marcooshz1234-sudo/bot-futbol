@@ -162,22 +162,30 @@
    "visitante": "Leeds",
    "liga": "Premier",
    "datos": [
-    "El Aston Villa no ha perdido en 8 de sus últimos 10.",
     "El Aston Villa no ha perdido en casa en sus últimos 6 partidos (2V 4E).",
-    "El Aston Villa ha ganado 3 de sus últimos 5 partidos."
+    "El Aston Villa ha ganado 3 de sus últimos 5 partidos.",
+    "El Leeds ha marcado en 6 de sus últimos 10.",
+    "El Aston Villa ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Aston Villa llevan 3,0 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557527|Away Player Shots|Jayden Bogle - 1",
-     "texto": "Jayden Bogle: 1+ tiros",
-     "cuota": 1.44,
-     "prob": 0.6
+     "sel": "1557527|Shots.1x2|Home",
+     "texto": "Aston Villa hace más tiros",
+     "cuota": 1.53,
+     "prob": 0.64
     },
     {
-     "sel": "1557527|Double Chance|Home/Draw",
-     "texto": "Aston Villa o empate",
+     "sel": "1557527|Home Team Total Cards|Over 1.5",
+     "texto": "Aston Villa ve más de 1,5 tarjetas",
+     "cuota": 1.53,
+     "prob": 0.58
+    },
+    {
+     "sel": "1557527|Total - Away|Over 0.5",
+     "texto": "Leeds marca",
      "cuota": 1.36,
-     "prob": 0.49
+     "prob": 0.51
     }
    ]
   },
@@ -256,23 +264,15 @@
    "visitante": "Bournemouth",
    "liga": "Premier",
    "datos": [
-    "El Tottenham no ha perdido en 7 de sus últimos 10.",
-    "El Bournemouth no ha ganado ninguno de sus últimos 5.",
     "Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).",
     "Los partidos del Bournemouth llevan 3,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557536|Home Player Shots|James Maddison - 2",
-     "texto": "James Maddison: 2+ tiros",
-     "cuota": 1.67,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557536|Double Chance|Home/Draw",
-     "texto": "Tottenham o empate",
-     "cuota": 1.36,
-     "prob": 0.49
+     "sel": "1557536|Home Team Total Cards|Over 1.5",
+     "texto": "Tottenham ve más de 1,5 tarjetas",
+     "cuota": 1.8,
+     "prob": 0.57
     },
     {
      "sel": "1557536|Both Teams Score|Yes",
@@ -312,33 +312,39 @@
     "El Ipswich ha marcado en 6 de sus últimos 10.",
     "El Brentford ha encajado en 6 de sus últimos 10.",
     "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Brentford llevan 2,9 goles de media (últimos 8).",
-    "El Brentford ha ganado 4 de sus últimos 10."
+    "El Ipswich no ha ganado ninguno de sus últimos 5.",
+    "Los partidos del Brentford llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1557533|Total - Home|Over 0.5",
      "texto": "Ipswich marca",
      "cuota": 1.4,
-     "prob": 0.62
+     "prob": 0.61
+    },
+    {
+     "sel": "1557533|Corners 1x2|Away",
+     "texto": "Brentford hace más córners",
+     "cuota": 1.62,
+     "prob": 0.47
+    },
+    {
+     "sel": "1557533|To Win Either Half|Away",
+     "texto": "Brentford gana alguna de las dos partes",
+     "cuota": 1.36,
+     "prob": 0.46
     },
     {
      "sel": "1557533|Both Teams Score|Yes",
      "texto": "Ambos marcan en Ipswich–Brentford",
      "cuota": 1.62,
-     "prob": 0.47
+     "prob": 0.46
     },
     {
      "sel": "1557533|Match Winner|Away",
      "texto": "Gana el Brentford",
-     "cuota": 1.7,
+     "cuota": 1.67,
      "prob": 0.4
-    },
-    {
-     "sel": "1557533|Total - Away|Over 1.5",
-     "texto": "Brentford marca 2 o más",
-     "cuota": 1.62,
-     "prob": 0.39
     }
    ]
   },
@@ -349,15 +355,28 @@
    "visitante": "Sunderland",
    "liga": "Premier",
    "datos": [
+    "El Sunderland solo ha ganado 1 de sus últimos 5.",
     "El Sunderland ha marcado en 6 de sus últimos 10.",
     "El Everton ha encajado en 8 de sus últimos 10.",
     "Los partidos del Everton llevan 3,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
+     "sel": "1557530|Home Team Total Cards|Over 1.5",
+     "texto": "Everton ve más de 1,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.58
+    },
+    {
+     "sel": "1557530|ShotOnTarget 1x2|Home",
+     "texto": "Everton hace más tiros a puerta",
+     "cuota": 1.62,
+     "prob": 0.55
+    },
+    {
      "sel": "1557530|Total - Away|Over 0.5",
      "texto": "Sunderland marca",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "prob": 0.47
     }
    ]
@@ -738,10 +757,22 @@
      "prob": 0.62
     },
     {
+     "sel": "1557532|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Hull City–Liverpool",
+     "cuota": 1.8,
+     "prob": 0.5
+    },
+    {
      "sel": "1557532|Both Teams Score|Yes",
      "texto": "Ambos marcan en Hull City–Liverpool",
      "cuota": 1.7,
      "prob": 0.45
+    },
+    {
+     "sel": "1557532|Away Team Total Cards|Over 1.5",
+     "texto": "Liverpool ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.36
     }
    ]
   },
@@ -788,7 +819,7 @@
      "sel": "1576571|Total - Away|Over 0.5",
      "texto": "Lusitânia Lourosa marca",
      "cuota": 1.4,
-     "prob": 0.51
+     "prob": 0.52
     }
    ]
   },
@@ -832,14 +863,20 @@
     "El Chelsea ha encajado en 8 de sus últimos 10.",
     "Los partidos del Coventry llevan 3,8 goles de media (últimos 8).",
     "Los partidos del Chelsea llevan 3,4 goles de media (últimos 8).",
-    "El Chelsea ha marcado 2 o más en 5 de sus últimos 10."
+    "El Coventry solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
      "sel": "1557528|Total - Home|Over 0.5",
      "texto": "Coventry marca",
-     "cuota": 1.4,
-     "prob": 0.64
+     "cuota": 1.36,
+     "prob": 0.63
+    },
+    {
+     "sel": "1557528|Home Team Total Cards|Over 1.5",
+     "texto": "Coventry ve más de 1,5 tarjetas",
+     "cuota": 1.53,
+     "prob": 0.59
     },
     {
      "sel": "1557528|Goals Over/Under - Second Half|Over 1.5",
@@ -848,16 +885,16 @@
      "prob": 0.51
     },
     {
+     "sel": "1557528|Corners 1x2|Away",
+     "texto": "Chelsea hace más córners",
+     "cuota": 1.44,
+     "prob": 0.48
+    },
+    {
      "sel": "1557528|Both Teams Score|Yes",
      "texto": "Ambos marcan en Coventry–Chelsea",
      "cuota": 1.57,
      "prob": 0.47
-    },
-    {
-     "sel": "1557528|Total - Away|Over 1.5",
-     "texto": "Chelsea marca 2 o más",
-     "cuota": 1.53,
-     "prob": 0.37
     }
    ]
   },
@@ -901,12 +938,24 @@
    "visitante": "Nottingham Forest",
    "liga": "Premier",
    "datos": [
-    "El Manchester United no ha perdido en 5 de sus últimos 10.",
     "El Nottingham Forest no ha ganado fuera en sus últimos 6 partidos.",
+    "El Manchester United no ha perdido en 5 de sus últimos 10.",
     "Los partidos del Manchester United llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Nottingham Forest llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1557534|Shots.1x2|Home",
+     "texto": "Manchester United hace más tiros",
+     "cuota": 1.36,
+     "prob": 0.66
+    },
+    {
+     "sel": "1557534|Home Team Total Cards|Over 1.5",
+     "texto": "Manchester United ve más de 1,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.57
+    },
     {
      "sel": "1557534|Double Chance|Home/Draw",
      "texto": "Manchester United o empate",
@@ -916,7 +965,7 @@
     {
      "sel": "1557534|Both Teams Score|Yes",
      "texto": "Ambos marcan en Manchester United–Nottingham Forest",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "prob": 0.47
     }
    ]
@@ -938,7 +987,7 @@
     {
      "sel": "1557529|Total - Home|Over 0.5",
      "texto": "Crystal Palace marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "prob": 0.6
     },
     {
@@ -951,13 +1000,19 @@
      "sel": "1557529|Both Teams Score|Yes",
      "texto": "Ambos marcan en Crystal Palace–Arsenal",
      "cuota": 1.75,
-     "prob": 0.44
+     "prob": 0.43
     },
     {
      "sel": "1557529|Total - Away|Over 1.5",
      "texto": "Arsenal marca 2 o más",
      "cuota": 1.44,
      "prob": 0.39
+    },
+    {
+     "sel": "1557529|Away Team Total Cards|Over 1.5",
+     "texto": "Arsenal ve más de 1,5 tarjetas",
+     "cuota": 1.62,
+     "prob": 0.37
     }
    ]
   }
@@ -980,12 +1035,18 @@
     {
      "sel": "1575582|Total - Home|Over 0.5",
      "texto": "Casa Pia marca",
-     "cuota": 1.44,
-     "prob": 0.62
+     "cuota": 1.36,
+     "prob": 0.63
     },
     {
      "sel": "1575582|Corners 1x2|Away",
      "texto": "Famalicao hace más córners",
+     "cuota": 1.5,
+     "prob": 0.47
+    },
+    {
+     "sel": "1575582|Double Chance|Home/Draw",
+     "texto": "Casa Pia o empate",
      "cuota": 1.5,
      "prob": 0.47
     }

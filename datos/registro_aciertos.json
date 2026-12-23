@@ -20185,5 +20185,27 @@
   "ventaja": 0.1,
   "prob_aprendida": 0.678,
   "acierto": null
+ },
+ "1557536|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1557536,
+  "fecha": "2026-12-26T16:00",
+  "competicion": "Premier",
+  "local": "Tottenham",
+  "visitante": "Bournemouth",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Tottenham ve más de 1,5 tarjetas",
+  "cuota": 1.8,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.125,
+  "movimiento": null,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.589,
+  "acierto": null
  }
 }
