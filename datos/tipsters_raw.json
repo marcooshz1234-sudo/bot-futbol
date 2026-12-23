@@ -1490,22 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48218",
-   "fecha": "2026-12-16T23:41",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-17T01:05",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48218.jpg"
-  },
-  {
-   "id": "-1001468963672/48217",
-   "fecha": "2026-12-16T23:41",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-17T01:05",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48217.jpg"
-  },
-  {
    "id": "-1001468963672/48219",
    "fecha": "2026-12-16T23:53",
    "texto": "No quiero marcar en exceso los aciertos. Solo trabajar duro detectando valor. Orgulloso del buen trabajo de cada selección 🫱🏼‍🫲🏾\n\n🔥 Estamos en una RACHA de 8 ediciones ÉLITE PÉREZ, contento con mi trabajo.",
@@ -2970,6 +2954,22 @@
    "texto": "Mañana seguimos con la NBA y le sangramos a esta gente.",
    "foto": false,
    "visto": "2026-12-22T23:37"
+  },
+  {
+   "id": "-1001468963672/48426",
+   "fecha": "2026-12-23T11:34",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T11:39",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48426.jpg"
+  },
+  {
+   "id": "-1001468963672/48425",
+   "fecha": "2026-12-23T11:34",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T11:39",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48425.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -26543,13 +26543,6 @@
  ],
  "ICARDI | PICKS": [
   {
-   "id": "-1002192352571/5452",
-   "fecha": "2026-11-27T14:01",
-   "texto": "❗PLAZAS LIMITADAS❗\n\n*mismo precio que estos días \n\nPINCHA AQUÍ PARA ACCEDER\n\nenlace de venta\n\nhttps://premiumpay.pro/o/vip_icardi_viernes_2711_e86205",
-   "foto": false,
-   "visto": "2026-11-27T14:08"
-  },
-  {
    "id": "-1002192352571/5453",
    "fecha": "2026-11-27T15:12",
    "texto": "* resumen de Noviembre, 13/15",
@@ -28054,6 +28047,14 @@
    "foto": true,
    "visto": "2026-12-21T22:44",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5657.jpg"
+  },
+  {
+   "id": "-1002192352571/5658",
+   "fecha": "2026-12-23T11:31",
+   "texto": "https://x.com/icardipicks/status/2135684741433352463?s=46",
+   "foto": true,
+   "visto": "2026-12-23T11:39",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5658.jpg"
   }
  ],
  "Messi apuestas": [
