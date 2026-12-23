@@ -12319,6 +12319,11 @@
    "prob_cuota": 0.704,
    "prob_pinnacle": 0.686,
    "valor_pinnacle": -0.026
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   2
+  ]
  }
 ]

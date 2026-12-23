@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23 06:55",
+ "generado": "2026-12-23 13:39",
  "picks_usados": 873,
  "aciertos": 538,
  "prometido_medio": 0.706,
@@ -835,22 +835,22 @@
    "cuota_implicita": 0.647
   },
   "Goals Over/Under - Second Half|Over": {
-   "ajuste": -0.0562,
-   "n": 197,
-   "aciertos": 104,
+   "ajuste": -0.0528,
+   "n": 198,
+   "aciertos": 105,
    "cuota_implicita": 0.584
   },
   "Both Teams Score|Yes": {
-   "ajuste": -0.016,
-   "n": 173,
-   "aciertos": 100,
-   "cuota_implicita": 0.595
+   "ajuste": -0.0123,
+   "n": 174,
+   "aciertos": 101,
+   "cuota_implicita": 0.594
   },
   "Match Winner": {
-   "ajuste": -0.0286,
-   "n": 512,
-   "aciertos": 292,
-   "cuota_implicita": 0.596
+   "ajuste": -0.0273,
+   "n": 514,
+   "aciertos": 294,
+   "cuota_implicita": 0.597
   },
   "Home Team Total Cards|Over": {
    "ajuste": -0.1186,
@@ -865,15 +865,15 @@
    "cuota_implicita": 0.676
   },
   "Total - Away|Over 0.5": {
-   "ajuste": 0.0019,
-   "n": 127,
-   "aciertos": 80,
+   "ajuste": 0.006,
+   "n": 128,
+   "aciertos": 81,
    "cuota_implicita": 0.643
   },
   "Away Corners Over/Under|Over": {
-   "ajuste": -0.0174,
-   "n": 145,
-   "aciertos": 79,
+   "ajuste": -0.0092,
+   "n": 147,
+   "aciertos": 81,
    "cuota_implicita": 0.575
   },
   "To Score In Both Halves By Teams|Home": {
@@ -901,22 +901,22 @@
    "cuota_implicita": 0.605
   },
   "Total - Away|Over 1.5": {
-   "ajuste": -0.0158,
-   "n": 77,
-   "aciertos": 36,
-   "cuota_implicita": 0.485
+   "ajuste": -0.0067,
+   "n": 79,
+   "aciertos": 37,
+   "cuota_implicita": 0.477
   },
   "To Win Either Half": {
-   "ajuste": -0.0035,
-   "n": 208,
-   "aciertos": 113,
-   "cuota_implicita": 0.544
+   "ajuste": -0.0002,
+   "n": 210,
+   "aciertos": 114,
+   "cuota_implicita": 0.541
   },
   "Double Chance|Draw/Away": {
-   "ajuste": -0.0612,
-   "n": 129,
+   "ajuste": -0.0656,
+   "n": 131,
    "aciertos": 59,
-   "cuota_implicita": 0.533
+   "cuota_implicita": 0.529
   },
   "Shots.1x2|Home": {
    "ajuste": 0.0143,
@@ -997,9 +997,9 @@
    "cuota_implicita": 0.645
   },
   "Corners Over Under|Over": {
-   "ajuste": -0.0562,
-   "n": 120,
-   "aciertos": 58,
+   "ajuste": -0.0412,
+   "n": 123,
+   "aciertos": 61,
    "cuota_implicita": 0.55
   },
   "Corners 1x2|Home": {
@@ -2652,9 +2652,9 @@
    "aciertos": 0
   },
   "equipo|Estoril|Corners Over/Under|Over 2.5": {
-   "ajuste": -0.0291,
-   "n": 1,
-   "aciertos": 0
+   "ajuste": 0.0262,
+   "n": 2,
+   "aciertos": 1
   },
   "jugador|Cian Ashford|tiros": {
    "ajuste": 0.0105,
@@ -3542,9 +3542,9 @@
    "aciertos": 3
   },
   "equipo|SC Braga|Match Winner|gana": {
-   "ajuste": 0.0404,
-   "n": 3,
-   "aciertos": 3
+   "ajuste": 0.0632,
+   "n": 4,
+   "aciertos": 4
   },
   "equipo|Monaco|Match Winner|gana": {
    "ajuste": -0.0261,
@@ -5122,9 +5122,9 @@
    "aciertos": 1
   },
   "equipo|Sporting CP|Match Winner|gana": {
-   "ajuste": -0.006,
-   "n": 4,
-   "aciertos": 3
+   "ajuste": 0.0071,
+   "n": 5,
+   "aciertos": 4
   },
   "jugador|Erling Haaland|goles": {
    "ajuste": 0.0883,
@@ -8821,6 +8821,46 @@
    "n": 1,
    "aciertos": 0
   },
+  "equipo|Academico Viseu|Total|Over 0.5": {
+   "ajuste": 0.044,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Estoril|Double Chance|o empate": {
+   "ajuste": -0.0253,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Estoril|Total|Over 1.5": {
+   "ajuste": -0.0199,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Academico Viseu|To Win Either Half|gana": {
+   "ajuste": -0.0597,
+   "n": 2,
+   "aciertos": 0
+  },
+  "equipo|Academico Viseu|Double Chance|o empate": {
+   "ajuste": -0.0749,
+   "n": 2,
+   "aciertos": 0
+  },
+  "equipo|Estoril|To Win Either Half|gana": {
+   "ajuste": 0.0877,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Academico Viseu|Corners Over/Under|Over 2.5": {
+   "ajuste": 0.0462,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Academico Viseu|Total|Over 1.5": {
+   "ajuste": 0.0852,
+   "n": 1,
+   "aciertos": 1
+  },
   "jugador|Maximilian Eggestein|tiros": {
    "ajuste": -0.027,
    "n": 2,
@@ -9335,16 +9375,6 @@
    "ajuste": 0.0123,
    "n": 1,
    "aciertos": 1
-  },
-  "equipo|Academico Viseu|To Win Either Half|gana": {
-   "ajuste": -0.0335,
-   "n": 1,
-   "aciertos": 0
-  },
-  "equipo|Academico Viseu|Double Chance|o empate": {
-   "ajuste": -0.0414,
-   "n": 1,
-   "aciertos": 0
   },
   "jugador|Stefan Dzodic|tiros": {
    "ajuste": 0.0168,

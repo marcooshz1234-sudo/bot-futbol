@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 23/12/2026 06:54 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 23/12/2026 13:39 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Miércoles 23/12
@@ -75,3 +75,6 @@ _Actualizado el 23/12/2026 06:54 (hora España). Partidos guardados en la base d
 - 21:15 · Premier League · [Aston Villa – Liverpool](informes/2026-12-30_aston-villa-vs-liverpool.md)
 - 21:15 · Primeira Liga · [Estoril – Alverca](informes/2026-12-30_estoril-vs-alverca.md)
 - 21:15 · Segunda Liga · [Lusitânia Lourosa – União de Leiria](informes/2026-12-30_lusitania-lourosa-vs-uniao-de-leiria.md)
+
+## Jueves 31/12
+- 12:00 · Taça de Portugal · [Felgueiras 1932 – Estrela](informes/2026-12-31_felgueiras-1932-vs-estrela.md)
