@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48231",
-   "fecha": "2026-12-17T14:07",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-17T14:09"
-  },
-  {
    "id": "-1001468963672/48232",
    "fecha": "2026-12-17T14:16",
    "texto": "📍TENEMOS ESTA APUESTA PENDIENTE \n👉 ¡Hazla ahora antes de que la cuota baje!",
@@ -2969,6 +2962,14 @@
    "texto": "📍TENEMOS ESTA APUESTA PENDIENTE \n👉 ¡Hazla ahora antes de que la cuota baje!",
    "foto": false,
    "visto": "2026-12-23T14:05"
+  },
+  {
+   "id": "-1001468963672/48439",
+   "fecha": "2026-12-23T17:51",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T17:52",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48439.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5946,29 +5947,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102720",
-   "fecha": "2026-12-20T10:52",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-20T11:01",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102720.jpg"
-  },
-  {
-   "id": "-1001550157115/102721",
-   "fecha": "2026-12-20T10:57",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-20T11:01",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102721.jpg"
-  },
-  {
-   "id": "-1001550157115/102722",
-   "fecha": "2026-12-20T11:50",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-20T11:56"
-  },
-  {
    "id": "-1001550157115/102723",
    "fecha": "2026-12-20T11:52",
    "texto": "",
@@ -7426,6 +7404,29 @@
    "texto": "LA CUOTA ESTÁ AHÍ. AHORA TOCA TOMAR LA DECISIÓN. ⏳\n\nLlevamos horas trabajando la jornada y finalmente tenemos seleccionada nuestra apuesta premium. Datos, contexto y una cuota que consideramos muy interesante en estos momentos. No podemos dejarlo pasar. 🤝\n\n➡️ RESERVA TU ACCESO PREMIUM EN EL SIGUIENTE LINK: https://mypago.net/shop/grupoviptrader",
    "foto": false,
    "visto": "2026-12-23T16:15"
+  },
+  {
+   "id": "-1001550157115/102922",
+   "fecha": "2026-12-23T17:46",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T17:52",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102922.jpg"
+  },
+  {
+   "id": "-1001550157115/102921",
+   "fecha": "2026-12-23T17:46",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-23T17:52"
+  },
+  {
+   "id": "-1001550157115/102923",
+   "fecha": "2026-12-23T17:47",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-23T17:52",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102923.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -29683,13 +29684,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11606",
-   "fecha": "2026-12-14T00:35",
-   "texto": "TENGO COMBINADA Y PRONÓSTICO, NO LO QUIEREN?🤔",
-   "foto": false,
-   "visto": "2026-12-14T00:36"
-  },
-  {
    "id": "-1002685171001/11607",
    "fecha": "2026-12-14T00:38",
    "texto": "NO PIDO MUCHO SEÑORES…\nSOLO QUE ENTREN EN LOS ENLACES Y DEJEN UN❤️",
@@ -31185,6 +31179,13 @@
    "texto": "PARA HOY TENDREMOS UN PRONÓSTICO DE FUTBOL Y MUCHA NOCHE DE NBA\n\n+20🔥RÁPIDO Y EMPEZAMOS💪🏽",
    "foto": false,
    "visto": "2026-12-23T17:31"
+  },
+  {
+   "id": "-1002685171001/11815",
+   "fecha": "2026-12-23T17:47",
+   "texto": "HAN CONFIRMADO ALINEACIONES Y ESTÁN BAJANDO LAS CUOTAS!",
+   "foto": false,
+   "visto": "2026-12-23T17:52"
   }
  ],
  "LOLITA BETS": [
