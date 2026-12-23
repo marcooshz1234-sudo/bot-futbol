@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-23",
  "vistos": {
-  "bucle-avisos-2026122011": "2026-12-20T11:04",
-  "bucle-combis_semana-2026122011": "2026-12-20T11:04",
   "regla-cuota_alta-2026-12-20-pick-claude-depor-btts": "2026-12-20T11:35",
   "bucle-combis_semana-2026122012": "2026-12-20T12:01",
   "bucle-avisos-2026122012": "2026-12-20T12:01",
@@ -209,24 +207,36 @@
   "bucle-cuotas_frescas-2026122309": "2026-12-23T09:15",
   "bucle-cuotas_frescas-2026122310": "2026-12-23T10:05",
   "bucle-avisos-2026122310": "2026-12-23T10:05",
-  "bucle-combis_semana-2026122310": "2026-12-23T10:05"
+  "bucle-combis_semana-2026122310": "2026-12-23T10:05",
+  "bucle-avisos-2026122311": "2026-12-23T11:06",
+  "bucle-combis_semana-2026122311": "2026-12-23T11:06"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122310",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-avisos-2026122311",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122310",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122311",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-23T10:57",
+ "revisado": "2026-12-23T11:06",
  "historial": [
+  {
+   "hora": "2026-12-23T11:06",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122311"
+  },
+  {
+   "hora": "2026-12-23T11:06",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122311"
+  },
   {
    "hora": "2026-12-23T10:05",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
@@ -516,16 +526,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 114 🤑💸. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-1830-x100-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:07",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122218"
-  },
-  {
-   "hora": "2026-12-22T17:04",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122217"
   }
  ]
 }
