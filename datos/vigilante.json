@@ -209,15 +209,17 @@
   "bucle-combis_semana-2026122311": "2026-12-23T11:06",
   "bucle-combis_semana-2026122312": "2026-12-23T12:08",
   "bucle-avisos-2026122312": "2026-12-23T12:08",
-  "escalera-2026-12-23": "2026-12-23T12:08"
+  "escalera-2026-12-23": "2026-12-23T12:08",
+  "bucle-avisos-2026122313": "2026-12-23T13:00",
+  "bucle-combis_semana-2026122313": "2026-12-23T13:00"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122312",
+   "clave": "bucle-avisos-2026122313",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122312",
+   "clave": "bucle-combis_semana-2026122313",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -229,8 +231,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-23T12:49",
+ "revisado": "2026-12-23T13:00",
  "historial": [
+  {
+   "hora": "2026-12-23T13:00",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122313"
+  },
+  {
+   "hora": "2026-12-23T13:00",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122313"
+  },
   {
    "hora": "2026-12-23T12:08",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
@@ -520,16 +532,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): ⚡ COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 ⚡. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-1600-escudos-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 COMBI POR 99,98 🎰. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1630-x100-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 COMBI x77,25 🧨. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1700-x50-partido 1576569 aplazado o sus"
   }
  ]
 }
