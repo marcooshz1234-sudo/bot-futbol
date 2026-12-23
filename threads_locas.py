@@ -379,6 +379,8 @@ def combi_cuota(partidos, objetivo, semilla, usados):
         f_ = fams.get(pt["fid"], set())
         if n >= max_por or p["familia"] in f_ or CHOCAN.get(p["familia"], set()) & f_:
             continue
+        if incoherente(p, [x for q, x in sel if q["fid"] == pt["fid"]]):
+            continue
         if p["familia"] in ("corners", "jugador") and sum(1 for _, x in sel if x["familia"] in ("corners", "jugador")) >= 2:
             continue   # 18/11: que no sea todo tiros y córners
         if cuota * p["cuota"] > objetivo * 1.6 and cuota >= objetivo * 0.5:
@@ -526,6 +528,39 @@ def _abreviar(t):
 # familias que no van juntas en el mismo partido (las normas del 31/10 y 02/11 de comprobar_post)
 CHOCAN = {"ambos": {"marca", "doble"}, "marca": {"ambos", "doble"}, "doble": {"ambos", "marca", "gana"},
           "gana": {"doble", "descanso"}, "descanso": {"gana"}}   # «gana X» ya incluye «X o empate»: las dos juntas inflan la cuota
+
+
+
+def _a_favor(p):
+    """23/12: de qué equipo dice la pata que es mejor (gana, gana una parte, descanso, «X o empate»). None si ninguno."""
+    m, o = p["mercado"], str(p["opcion"])
+    if m == "Double Chance":
+        return {"Home/Draw": "home", "Draw/Away": "away"}.get(o)
+    if p["familia"] in ("gana", "descanso"):
+        return lado_de(m, o.split("/")[0])
+    return None
+
+
+def _pide_goles(p):
+    """23/12: equipo al que la pata le pide 2+ goles (o marcar en las dos partes). None si no."""
+    m, o = p["mercado"], str(p["opcion"])
+    if m in ("Total - Home", "Total - Away") and o != "Over 0.5":
+        return lado_de(m, o)
+    if m == "To Score In Both Halves By Teams":
+        return o.lower()
+    return None
+
+
+def incoherente(p, otras):
+    """23/12 (Marcos: «que sea más coherente»; reto del 22/12: «Leiria marca 2+» + «Gana el Felgueiras» en el mismo
+    partido). True si la pata dice que un equipo es mejor y otra le pide 2+ goles al rival (o al revés)."""
+    for q in otras:
+        for a, b in ((p, q), (q, p)):
+            fav, gol = _a_favor(a), _pide_goles(b)
+            if fav and gol and fav != gol:
+                return True
+    return False
+
 
 TITULOS = {50: ["🤑 COMBI x{c} 🤑", "💸 LA DE x{c} 💸"], 100: ["🔥 COMBI POR {c} 🔥", "💯 LA CENTENARIA x{c} 💯"],
            500: ["🤪 LA LOCURA DE x{c} 🤪", "💎 COMBI x{c} 💎"], 1000: ["🚀 COMBI x{c} 🚀", "🎰 LA MILLONARIA x{c} 🎰"]}
@@ -824,6 +859,8 @@ def escudos(pt, usados):
             if jug >= (4 if grande else 2) or any(nombre in x["texto"] for _, x in sel):
                 continue
         elif p["familia"] in fams or CHOCAN.get(p["familia"], set()) & fams:
+            continue
+        if incoherente(p, [x for _, x in sel]):
             continue
         sel.append((pt, p))
         fams.add(p["familia"])
