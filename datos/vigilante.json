@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-22",
  "vistos": {
-  "bucle-avisos-2026122003": "2026-12-20T03:05",
-  "bucle-combis_semana-2026122003": "2026-12-20T03:05",
   "bucle-avisos-2026122004": "2026-12-20T04:05",
   "bucle-combis_semana-2026122004": "2026-12-20T04:05",
   "prensa-1550240-7d1db5b1": "2026-12-20T04:56",
@@ -213,13 +211,10 @@
   "claves-2026-12-20": "2026-12-23T00:25",
   "bucle-directo-2026122301": "2026-12-23T01:05",
   "bucle-avisos-2026122301": "2026-12-23T01:05",
-  "bucle-avisos-2026122302": "2026-12-23T02:07"
+  "bucle-avisos-2026122302": "2026-12-23T02:07",
+  "bucle-avisos-2026122303": "2026-12-23T03:09"
  },
  "abiertos": [
-  {
-   "clave": "publicado-2026-12-22-loca-th-0300-reto-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💶 RETO: DE 1€ A 206€ 💶. Hay que avisar o borrarlo"
-  },
   {
    "clave": "publicado-2026-12-22-loca-th-0400-x100-partido 1576569 aplazado o sus",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 66,54 🤑💸. Hay que avisar o borrarlo"
@@ -317,7 +312,7 @@
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 114 🤑💸. Hay que avisar o borrarlo"
   },
   {
-   "clave": "bucle-avisos-2026122302",
+   "clave": "bucle-avisos-2026122303",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -325,8 +320,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-23T02:58",
+ "revisado": "2026-12-23T03:09",
  "historial": [
+  {
+   "hora": "2026-12-23T03:09",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122303"
+  },
   {
    "hora": "2026-12-23T02:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -621,11 +621,6 @@
    "hora": "2026-12-22T08:02",
    "t": "🔁 22/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x500, loca-th-1300-x500)",
    "k": "repe-2026-12-22-1576568|Match Winner|Away"
-  },
-  {
-   "hora": "2026-12-22T08:02",
-   "t": "🔁 22/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x50, loca-th-0200-lista-corners, loca-th-1000-x50, loca-th-1030-lista-corners)",
-   "k": "repe-2026-12-22-1575574|Corners Over Under|Over 8.5"
   }
  ]
 }
