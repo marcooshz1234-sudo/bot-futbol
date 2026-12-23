@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-22",
  "vistos": {
-  "repe-2026-12-20-1550242|Goals Over/Under|Over 1.5": "2026-12-20T08:00",
-  "bucle-avisos-2026122008": "2026-12-20T08:00",
-  "bucle-combis_semana-2026122008": "2026-12-20T08:00",
   "bucle-avisos-2026122009": "2026-12-20T09:02",
   "bucle-combis_semana-2026122009": "2026-12-20T09:02",
   "bucle-avisos-2026122010": "2026-12-20T10:04",
@@ -208,95 +205,17 @@
   "bucle-avisos-2026122306": "2026-12-23T06:01",
   "bucle-combis_semana-2026122306": "2026-12-23T06:52",
   "bucle-avisos-2026122307": "2026-12-23T07:03",
-  "bucle-combis_semana-2026122307": "2026-12-23T07:03"
+  "bucle-combis_semana-2026122307": "2026-12-23T07:03",
+  "bucle-avisos-2026122308": "2026-12-23T08:03",
+  "bucle-combis_semana-2026122308": "2026-12-23T08:03"
  },
  "abiertos": [
   {
-   "clave": "publicado-2026-12-22-loca-th-0800-x50-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 LA DE x39,19 🧨. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-ganadores-resto-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-0930-x100-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑 COMBI POR 97,13 🤑. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1000-x50-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 LA DE x51,59 🤑💸. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1030-lista-corners-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🚩 CÓRNERS DEL DÍA 🚩. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1100-reto-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💶 RETO: DE 1€ A 2.092€ 💶. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1130-x100-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💰🚀 LA CENTENARIA x94,65 💰🚀. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1200-x50-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑 LA DE x81,79 🤑. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1230-lista-corners-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🚩 CÓRNERS DEL DÍA 🚩. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1300-x500-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 COMBI x128 🧨. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1400-x1000-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 LA MILLONARIA x190 🎰. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1430-escudos-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🔥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 🔥. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1500-escudos-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 💥. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1530-x500-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 COMBI x139 🎰. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1600-escudos-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): ⚡ COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 ⚡. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1630-x100-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 COMBI POR 99,98 🎰. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1700-x50-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 COMBI x77,25 🧨. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1730-lista-corners-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🚩 CÓRNERS DEL DÍA 🚩. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1800-reto-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💶 RETO: DE 1€ A 2.092€ 💶. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "publicado-2026-12-22-loca-th-1830-x100-partido 1576569 aplazado o sus",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 114 🤑💸. Hay que avisar o borrarlo"
-  },
-  {
-   "clave": "bucle-avisos-2026122307",
+   "clave": "bucle-avisos-2026122308",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122307",
+   "clave": "bucle-combis_semana-2026122308",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -304,8 +223,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-23T07:53",
+ "revisado": "2026-12-23T08:03",
  "historial": [
+  {
+   "hora": "2026-12-23T08:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122308"
+  },
+  {
+   "hora": "2026-12-23T08:03",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122308"
+  },
   {
    "hora": "2026-12-23T07:03",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -595,16 +524,6 @@
    "hora": "2026-12-22T12:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122212"
-  },
-  {
-   "hora": "2026-12-22T12:07",
-   "t": "🪜 Son más de las 12:00 y no hay escalera de hoy",
-   "k": "escalera-2026-12-22"
-  },
-  {
-   "hora": "2026-12-22T11:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122211"
   }
  ]
 }
