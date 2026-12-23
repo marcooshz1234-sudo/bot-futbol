@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-23",
  "vistos": {
-  "bucle-combis_semana-2026122012": "2026-12-20T12:01",
-  "bucle-avisos-2026122012": "2026-12-20T12:01",
   "bucle-avisos-2026122013": "2026-12-20T13:07",
   "bucle-combis_semana-2026122013": "2026-12-20T13:07",
   "bucle-avisos-2026122014": "2026-12-20T14:07",
@@ -208,24 +206,46 @@
   "bucle-avisos-2026122310": "2026-12-23T10:05",
   "bucle-combis_semana-2026122310": "2026-12-23T10:05",
   "bucle-avisos-2026122311": "2026-12-23T11:06",
-  "bucle-combis_semana-2026122311": "2026-12-23T11:06"
+  "bucle-combis_semana-2026122311": "2026-12-23T11:06",
+  "bucle-combis_semana-2026122312": "2026-12-23T12:08",
+  "bucle-avisos-2026122312": "2026-12-23T12:08",
+  "escalera-2026-12-23": "2026-12-23T12:08"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122311",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122312",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122311",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122312",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
+  },
+  {
+   "clave": "escalera-2026-12-23",
+   "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-23T11:57",
+ "revisado": "2026-12-23T12:08",
  "historial": [
+  {
+   "hora": "2026-12-23T12:08",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122312"
+  },
+  {
+   "hora": "2026-12-23T12:08",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122312"
+  },
+  {
+   "hora": "2026-12-23T12:08",
+   "t": "🪜 Son más de las 12:00 y no hay escalera de hoy",
+   "k": "escalera-2026-12-23"
+  },
   {
    "hora": "2026-12-23T11:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -510,21 +530,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🧨 COMBI x77,25 🧨. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-1700-x50-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🚩 CÓRNERS DEL DÍA 🚩. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1730-lista-corners-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💶 RETO: DE 1€ A 2.092€ 💶. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1800-reto-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑💸 COMBI POR 114 🤑💸. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1830-x100-partido 1576569 aplazado o sus"
   }
  ]
 }
