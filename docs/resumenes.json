@@ -6013,84 +6013,84 @@
     "dia": "2026-12-22",
     "total": 29,
     "cuentas": {
-      "verde": 0,
-      "rojo": 0,
-      "pendiente": 6,
-      "sin_datos": 23,
+      "verde": 1,
+      "rojo": 14,
+      "pendiente": 13,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 29
+      "sin_resolver": 14
     },
     "combis": [
       {
         "id": "2026-12-22-loca-th-0030-x100",
         "titulo": "🎰 LA CENTENARIA x113 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0100-x500",
         "titulo": "🧨 COMBI x388 🧨",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0200-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0300-reto",
         "titulo": "💶 RETO: DE 1€ A 206€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0400-x100",
         "titulo": "🤑💸 COMBI POR 66,54 🤑💸",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 66.54
       },
       {
         "id": "2026-12-22-loca-th-0500-x50",
         "titulo": "💰🚀 LA DE x124 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0600-x500",
         "titulo": "💰🚀 COMBI x180 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0700-x1000",
         "titulo": "🤑💸 COMBI x659 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0800-x50",
         "titulo": "🧨 LA DE x39,19 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 39.19
       },
       {
         "id": "2026-12-22-ganadores-resto",
         "titulo": "🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-0930-x100",
         "titulo": "🤑 COMBI POR 97,13 🤑",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 97.13
       },
       {
         "id": "2026-12-22-loca-th-1000-x50",
         "titulo": "🤑💸 LA DE x51,59 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 51.59
       },
       {
@@ -6102,19 +6102,19 @@
       {
         "id": "2026-12-22-loca-th-1100-reto",
         "titulo": "💶 RETO: DE 1€ A 2.092€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 2.092
       },
       {
         "id": "2026-12-22-loca-th-1130-x100",
         "titulo": "💰🚀 LA CENTENARIA x94,65 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 94.65
       },
       {
         "id": "2026-12-22-loca-th-1200-x50",
         "titulo": "🤑 LA DE x81,79 🤑",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 81.79
       },
       {
@@ -6126,13 +6126,13 @@
       {
         "id": "2026-12-22-loca-th-1300-x500",
         "titulo": "🧨 COMBI x128 🧨",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-1400-x1000",
         "titulo": "🎰 LA MILLONARIA x190 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -6156,7 +6156,7 @@
       {
         "id": "2026-12-22-loca-th-1530-x500",
         "titulo": "🎰 COMBI x139 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -6168,7 +6168,7 @@
       {
         "id": "2026-12-22-loca-th-1630-x100",
         "titulo": "🎰 COMBI POR 99,98 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 99.98
       },
       {
@@ -6180,27 +6180,27 @@
       {
         "id": "2026-12-22-loca-th-1830-x100",
         "titulo": "🤑💸 COMBI POR 114 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-22-loca-th-1900-x50",
         "titulo": "🧨 COMBI x30,40 🧨",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 30.4
       },
       {
         "id": "2026-12-22-loca-th-1930-x500",
         "titulo": "💰🚀 COMBI x125 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       }
     ],
     "picks": {
-      "verde": 0,
-      "rojo": 0,
+      "verde": 12,
+      "rojo": 4,
       "total": 41
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n❔ 🎰 LA CENTENARIA x113 🎰 · faltan datos\n❔ 🧨 COMBI x388 🧨 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 💶 RETO: DE 1€ A 206€ 💶 · faltan datos\n❔ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · faltan datos\n❔ 💰🚀 LA DE x124 💰🚀 · faltan datos\n❔ 💰🚀 COMBI x180 💰🚀 · faltan datos\n❔ 🤑💸 COMBI x659 🤑💸 · faltan datos\n❔ 🧨 LA DE x39,19 🧨 · 39,19 · faltan datos\n❔ 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n❔ 🤑 COMBI POR 97,13 🤑 · 97,13 · faltan datos\n❔ 🤑💸 LA DE x51,59 🤑💸 · 51,59 · faltan datos\n⏳ Sergio Barcia: 1+ tiro · 1,44 · pendiente\n❔ 💶 RETO: DE 1€ A 2.092€ 💶 · 2,09 · faltan datos\n❔ 💰🚀 LA CENTENARIA x94,65 💰🚀 · 94,65 · faltan datos\n❔ 🤑 LA DE x81,79 🤑 · 81,79 · faltan datos\n⏳ Más de 9,5 córners en FC Porto B–Sporting CP B · 1,67 · pendiente\n❔ 🧨 COMBI x128 🧨 · faltan datos\n❔ 🎰 LA MILLONARIA x190 🎰 · faltan datos\n⏳ 🔥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 🔥 · 4,76 · pendiente\n⏳ 💥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 💥 · 4,76 · pendiente\n⏳ Gana el SC Braga · 1,45 · pendiente\n❔ 🎰 COMBI x139 🎰 · faltan datos\n⏳ ⚡ COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 ⚡ · 4,76 · pendiente\n❔ 🎰 COMBI POR 99,98 🎰 · 99,98 · faltan datos\n❔ 🧨 COMBI x77,25 🧨 · 77,25 · faltan datos\n❔ 🤑💸 COMBI POR 114 🤑💸 · faltan datos\n❔ 🧨 COMBI x30,40 🧨 · 30,40 · faltan datos\n❔ 💰🚀 COMBI x125 💰🚀 · faltan datos\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 29 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 1 DE 15 EN VERDE 📊\n\n❌ 🎰 LA CENTENARIA x113 🎰\n⏳ 🧨 COMBI x388 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 💶 RETO: DE 1€ A 206€ 💶\n⏳ 🤑💸 COMBI POR 66,54 🤑💸 · 66,54 · pendiente\n❌ 💰🚀 LA DE x124 💰🚀\n❌ 💰🚀 COMBI x180 💰🚀\n❌ 🤑💸 COMBI x659 🤑💸\n❌ 🧨 LA DE x39,19 🧨 · 39,19\n⏳ 🏆 MARTES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 97,13 🤑 · 97,13 · pendiente\n❌ 🤑💸 LA DE x51,59 🤑💸 · 51,59\n⏳ Sergio Barcia: 1+ tiro · 1,44 · pendiente\n❌ 💶 RETO: DE 1€ A 2.092€ 💶 · 2,09\n❌ 💰🚀 LA CENTENARIA x94,65 💰🚀 · 94,65\n⏳ 🤑 LA DE x81,79 🤑 · 81,79 · pendiente\n⏳ Más de 9,5 córners en FC Porto B–Sporting CP B · 1,67 · pendiente\n⏳ 🧨 COMBI x128 🧨 · pendiente\n❌ 🎰 LA MILLONARIA x190 🎰\n⏳ 🔥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 🔥 · 4,76 · pendiente\n⏳ 💥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 💥 · 4,76 · pendiente\n⏳ Gana el SC Braga · 1,45 · pendiente\n❌ 🎰 COMBI x139 🎰\n⏳ ⚡ COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 ⚡ · 4,76 · pendiente\n❌ 🎰 COMBI POR 99,98 🎰 · 99,98\n❔ 🧨 COMBI x77,25 🧨 · 77,25 · faltan datos\n❌ 🤑💸 COMBI POR 114 🤑💸\n✅ 🧨 COMBI x30,40 🧨 · 30,40\n❌ 💰🚀 COMBI x125 💰🚀\n\n✅ 1 acertadas · ❌ 14 falladas · ⏳ 14 sin resolver"
   }
 }
