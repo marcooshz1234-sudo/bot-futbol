@@ -209,16 +209,18 @@
   "bucle-avisos-2026122312": "2026-12-23T12:08",
   "escalera-2026-12-23": "2026-12-23T12:08",
   "bucle-avisos-2026122313": "2026-12-23T13:00",
-  "bucle-combis_semana-2026122313": "2026-12-23T13:00"
+  "bucle-combis_semana-2026122313": "2026-12-23T13:00",
+  "bucle-avisos-2026122314": "2026-12-23T14:01",
+  "bucle-combis_semana-2026122314": "2026-12-23T14:01"
  },
  "abiertos": [
   {
-   "clave": "bucle-combis_semana-2026122313",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122314",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122313",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122314",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -229,8 +231,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-23T13:51",
+ "revisado": "2026-12-23T14:01",
  "historial": [
+  {
+   "hora": "2026-12-23T14:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122314"
+  },
+  {
+   "hora": "2026-12-23T14:01",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122314"
+  },
   {
    "hora": "2026-12-23T13:00",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -520,16 +532,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💥 COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 💥. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-1500-escudos-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 COMBI x139 🎰. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1530-x500-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): ⚡ COMBI UNIÃO DE LEIRIA – FELGUEIRAS 1932 ⚡. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-1600-escudos-partido 1576569 aplazado o sus"
   }
  ]
 }
