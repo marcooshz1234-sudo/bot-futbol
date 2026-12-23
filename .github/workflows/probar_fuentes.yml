@@ -1,5 +1,7 @@
 name: Probar fuentes de cuotas (solo lectura)
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   probar:
     runs-on: ubuntu-latest
@@ -17,7 +19,8 @@ jobs:
           curl -s -m 20 -o out/espn_summary.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=$ev"
           curl -s -m 20 -o out/espn_sb_1226.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226"
           ls -la out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: fuentes
-          path: out
+      - name: Guardar en la rama fuentes-prueba (no toca main)
+        run: |
+          cd out && git init -q && git checkout -q -b fuentes-prueba && git add -A
+          git -c user.name=bot -c user.email=bot@x commit -q -m "muestras"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fuentes-prueba
