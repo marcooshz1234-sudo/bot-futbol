@@ -1,7 +1,7 @@
 # Benfica B – Sporting CP B
 **Segunda Liga** · Regular Season - 16 · 30/12/2026 19:00 (hora España) · Benfica Campus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 21:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 23:53._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

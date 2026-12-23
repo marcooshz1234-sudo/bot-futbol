@@ -1,7 +1,7 @@
 # GIL Vicente – Arouca
 **Primeira Liga** · Regular Season - 16 · 28/12/2026 19:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 21:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 23:53._
 
 ## Cuotas Bet365
 _Actualizadas: 23/12 06:05_

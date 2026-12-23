@@ -258,31 +258,6 @@
    ]
   },
   {
-   "partido_id": 1557536,
-   "fecha": "2026-12-26T16:00",
-   "local": "Tottenham",
-   "visitante": "Bournemouth",
-   "liga": "Premier",
-   "datos": [
-    "Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).",
-    "Los partidos del Bournemouth llevan 3,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1557536|Home Team Total Cards|Over 1.5",
-     "texto": "Tottenham ve más de 1,5 tarjetas",
-     "cuota": 1.8,
-     "prob": 0.57
-    },
-    {
-     "sel": "1557536|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Tottenham–Bournemouth",
-     "cuota": 1.62,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
    "partido_id": 1557531,
    "fecha": "2026-12-26T16:00",
    "local": "Fulham",
@@ -382,108 +357,47 @@
    ]
   },
   {
-   "partido_id": 1563350,
+   "partido_id": 1557536,
    "fecha": "2026-12-26T16:00",
-   "local": "Charlton",
-   "visitante": "Southampton",
-   "liga": "Championship",
+   "local": "Tottenham",
+   "visitante": "Bournemouth",
+   "liga": "Premier",
    "datos": [
-    "El Charlton ha marcado en 6 de sus últimos 10.",
-    "El Southampton ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Charlton llevan 2,5 goles de media (últimos 8).",
-    "El Charlton solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Southampton llevan 3,0 goles de media (últimos 8)."
+    "Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).",
+    "Los partidos del Bournemouth llevan 3,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1563350|Total - Home|Over 0.5",
-     "texto": "Charlton marca",
-     "cuota": 1.36,
-     "prob": 0.64
+     "sel": "1557536|Home Team Total Cards|Over 1.5",
+     "texto": "Tottenham ve más de 1,5 tarjetas",
+     "cuota": 1.8,
+     "prob": 0.57
     },
     {
-     "sel": "1563350|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners en Charlton–Southampton",
-     "cuota": 1.67,
-     "prob": 0.5
-    },
-    {
-     "sel": "1563350|Corners 1x2|Away",
-     "texto": "Southampton hace más córners",
-     "cuota": 1.57,
-     "prob": 0.48
-    },
-    {
-     "sel": "1563350|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Charlton–Southampton",
+     "sel": "1557536|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Tottenham–Bournemouth",
      "cuota": 1.62,
      "prob": 0.45
     }
    ]
   },
   {
-   "partido_id": 1563356,
+   "partido_id": 1563352,
    "fecha": "2026-12-26T16:00",
-   "local": "Stoke City",
-   "visitante": "Wrexham",
+   "local": "Portsmouth",
+   "visitante": "Watford",
    "liga": "Championship",
    "datos": [
-    "El Wrexham ha marcado en 8 de sus últimos 10.",
-    "El Stoke City ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Stoke City llevan 2,2 goles de media (últimos 8)."
+    "El Watford ha marcado en 6 de sus últimos 10.",
+    "El Portsmouth ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Portsmouth llevan 1,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1563356|Total - Away|Over 0.5",
-     "texto": "Wrexham marca",
-     "cuota": 1.53,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1563357,
-   "fecha": "2026-12-26T16:00",
-   "local": "West Ham",
-   "visitante": "Norwich",
-   "liga": "Championship",
-   "datos": [
-    "El West Ham ha ganado 3 de sus últimos 5 partidos.",
-    "El Norwich solo ha ganado 1 de sus últimos 5.",
-    "El Norwich ha marcado en sus 10 últimos.",
-    "El West Ham ha encajado en 7 de sus últimos 10.",
-    "Los partidos del West Ham llevan 1,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563357|Corners 1x2|Home",
-     "texto": "West Ham hace más córners",
-     "cuota": 1.36,
-     "prob": 0.6
-    },
-    {
-     "sel": "1563357|To Win Either Half|Home",
-     "texto": "West Ham gana alguna de las dos partes",
-     "cuota": 1.36,
-     "prob": 0.52
-    },
-    {
-     "sel": "1563357|Total - Away|Over 0.5",
-     "texto": "Norwich marca",
-     "cuota": 1.4,
-     "prob": 0.52
-    },
-    {
-     "sel": "1563357|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del West Ham–Norwich",
-     "cuota": 1.8,
-     "prob": 0.5
-    },
-    {
-     "sel": "1563357|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en West Ham–Norwich",
-     "cuota": 1.8,
-     "prob": 0.47
+     "sel": "1563352|Total - Away|Over 0.5",
+     "texto": "Watford marca",
+     "cuota": 1.44,
+     "prob": 0.48
     }
    ]
   },
@@ -516,66 +430,6 @@
      "texto": "Ambos marcan en Preston–Derby",
      "cuota": 1.73,
      "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1563352,
-   "fecha": "2026-12-26T16:00",
-   "local": "Portsmouth",
-   "visitante": "Watford",
-   "liga": "Championship",
-   "datos": [
-    "El Watford ha marcado en 6 de sus últimos 10.",
-    "El Portsmouth ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Portsmouth llevan 1,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563352|Total - Away|Over 0.5",
-     "texto": "Watford marca",
-     "cuota": 1.44,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1563349,
-   "fecha": "2026-12-26T16:00",
-   "local": "Cardiff",
-   "visitante": "Millwall",
-   "liga": "Championship",
-   "datos": [
-    "El Cardiff ha ganado 3 de sus últimos 5 partidos.",
-    "El Millwall solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8).",
-    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8).",
-    "El Cardiff no ha perdido en 6 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1563349|Corners 1x2|Home",
-     "texto": "Cardiff hace más córners",
-     "cuota": 1.5,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563349|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Cardiff–Millwall",
-     "cuota": 1.67,
-     "prob": 0.52
-    },
-    {
-     "sel": "1563349|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Cardiff–Millwall",
-     "cuota": 1.4,
-     "prob": 0.51
-    },
-    {
-     "sel": "1563349|Double Chance|Home/Draw",
-     "texto": "Cardiff o empate",
-     "cuota": 1.36,
-     "prob": 0.5
     }
    ]
   },
@@ -616,52 +470,6 @@
      "texto": "West Brom hace más córners",
      "cuota": 1.53,
      "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1563358,
-   "fecha": "2026-12-26T16:00",
-   "local": "Wolves",
-   "visitante": "Swansea",
-   "liga": "Championship",
-   "datos": [
-    "El Wolves no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Wolves ha marcado 2 o más en 5 de sus últimos 10.",
-    "El Swansea ha encajado 2 o más en 6 de sus últimos 10.",
-    "Los partidos del Wolves llevan 2,5 goles de media (últimos 8).",
-    "El Swansea ha marcado en sus 10 últimos."
-   ],
-   "picks": [
-    {
-     "sel": "1563358|Corners 1x2|Home",
-     "texto": "Wolves hace más córners",
-     "cuota": 1.4,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563358|Away Corners Over/Under|Over 3.5",
-     "texto": "Swansea hace más de 3,5 córners",
-     "cuota": 1.62,
-     "prob": 0.55
-    },
-    {
-     "sel": "1563358|Total - Home|Over 1.5",
-     "texto": "Wolves marca 2 o más",
-     "cuota": 1.57,
-     "prob": 0.52
-    },
-    {
-     "sel": "1563358|Total - Away|Over 0.5",
-     "texto": "Swansea marca",
-     "cuota": 1.53,
-     "prob": 0.49
-    },
-    {
-     "sel": "1563358|Match Winner|Home",
-     "texto": "Gana el Wolves",
-     "cuota": 1.53,
-     "prob": 0.48
     }
    ]
   },
@@ -734,6 +542,198 @@
      "texto": "Ambos marcan en Blackburn–Birmingham",
      "cuota": 1.73,
      "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1563358,
+   "fecha": "2026-12-26T16:00",
+   "local": "Wolves",
+   "visitante": "Swansea",
+   "liga": "Championship",
+   "datos": [
+    "El Wolves no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
+    "El Wolves ha marcado 2 o más en 5 de sus últimos 10.",
+    "El Swansea ha encajado 2 o más en 6 de sus últimos 10.",
+    "Los partidos del Wolves llevan 2,5 goles de media (últimos 8).",
+    "El Swansea ha marcado en sus 10 últimos."
+   ],
+   "picks": [
+    {
+     "sel": "1563358|Corners 1x2|Home",
+     "texto": "Wolves hace más córners",
+     "cuota": 1.4,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563358|Away Corners Over/Under|Over 3.5",
+     "texto": "Swansea hace más de 3,5 córners",
+     "cuota": 1.62,
+     "prob": 0.55
+    },
+    {
+     "sel": "1563358|Total - Home|Over 1.5",
+     "texto": "Wolves marca 2 o más",
+     "cuota": 1.57,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563358|Total - Away|Over 0.5",
+     "texto": "Swansea marca",
+     "cuota": 1.53,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563358|Match Winner|Home",
+     "texto": "Gana el Wolves",
+     "cuota": 1.53,
+     "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1563349,
+   "fecha": "2026-12-26T16:00",
+   "local": "Cardiff",
+   "visitante": "Millwall",
+   "liga": "Championship",
+   "datos": [
+    "El Cardiff ha ganado 3 de sus últimos 5 partidos.",
+    "El Millwall solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8).",
+    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8).",
+    "El Cardiff no ha perdido en 6 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563349|Corners 1x2|Home",
+     "texto": "Cardiff hace más córners",
+     "cuota": 1.5,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563349|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Cardiff–Millwall",
+     "cuota": 1.67,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563349|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Cardiff–Millwall",
+     "cuota": 1.4,
+     "prob": 0.51
+    },
+    {
+     "sel": "1563349|Double Chance|Home/Draw",
+     "texto": "Cardiff o empate",
+     "cuota": 1.36,
+     "prob": 0.5
+    }
+   ]
+  },
+  {
+   "partido_id": 1563356,
+   "fecha": "2026-12-26T16:00",
+   "local": "Stoke City",
+   "visitante": "Wrexham",
+   "liga": "Championship",
+   "datos": [
+    "El Wrexham ha marcado en 8 de sus últimos 10.",
+    "El Stoke City ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Stoke City llevan 2,2 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563356|Total - Away|Over 0.5",
+     "texto": "Wrexham marca",
+     "cuota": 1.53,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563357,
+   "fecha": "2026-12-26T16:00",
+   "local": "West Ham",
+   "visitante": "Norwich",
+   "liga": "Championship",
+   "datos": [
+    "El West Ham ha ganado 3 de sus últimos 5 partidos.",
+    "El Norwich solo ha ganado 1 de sus últimos 5.",
+    "El Norwich ha marcado en sus 10 últimos.",
+    "El West Ham ha encajado en 7 de sus últimos 10.",
+    "Los partidos del West Ham llevan 1,9 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563357|Corners 1x2|Home",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.36,
+     "prob": 0.6
+    },
+    {
+     "sel": "1563357|To Win Either Half|Home",
+     "texto": "West Ham gana alguna de las dos partes",
+     "cuota": 1.36,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563357|Total - Away|Over 0.5",
+     "texto": "Norwich marca",
+     "cuota": 1.4,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563357|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del West Ham–Norwich",
+     "cuota": 1.8,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563357|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en West Ham–Norwich",
+     "cuota": 1.8,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1563350,
+   "fecha": "2026-12-26T16:00",
+   "local": "Charlton",
+   "visitante": "Southampton",
+   "liga": "Championship",
+   "datos": [
+    "El Charlton ha marcado en 6 de sus últimos 10.",
+    "El Southampton ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Charlton llevan 2,5 goles de media (últimos 8).",
+    "El Charlton solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Southampton llevan 3,0 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563350|Total - Home|Over 0.5",
+     "texto": "Charlton marca",
+     "cuota": 1.36,
+     "prob": 0.64
+    },
+    {
+     "sel": "1563350|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners en Charlton–Southampton",
+     "cuota": 1.67,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563350|Corners 1x2|Away",
+     "texto": "Southampton hace más córners",
+     "cuota": 1.57,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563350|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Charlton–Southampton",
+     "cuota": 1.62,
+     "prob": 0.45
     }
    ]
   },

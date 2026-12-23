@@ -1,7 +1,7 @@
 # Cardiff – Millwall
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 21:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 23:53._
 
 ## Cuotas Bet365
 _Actualizadas: 22/12 07:51_
