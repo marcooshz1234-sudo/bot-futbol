@@ -1,7 +1,7 @@
 # Tottenham – Bournemouth
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Tottenham Hotspur Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 13:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 14:40._
 
 ## Cuotas Bet365
 _Actualizadas: 23/12 06:01_
