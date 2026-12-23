@@ -60,13 +60,15 @@ def ids_publicados(partidos, ahora):
 
 
 def main():
+    import fuente_espn
     clave = os.environ.get("API_FOOTBALL_KEY")
-    if not clave:
+    espn = fuente_espn.api_football_caducada()   # 23/12: sin plan Pro, el directo y los resultados salen de ESPN
+    if not clave and not espn:
         print("Directo: sin API_FOOTBALL_KEY")
         return
     ahora = datetime.now(MADRID)
     picks = leer(DATOS / "picks.json", {}) or {}
-    api = API(clave)
+    api = fuente_espn.ApiEspn() if espn else API(clave)
     partidos = partidos_conocidos(api, ahora.strftime("%Y-%m-%d"))
     resumen = leer(DATOS / "en_directo.json", {}) or {}
     ids = set()

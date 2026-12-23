@@ -21,6 +21,10 @@ jobs:
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: python -u bot.py
+      - name: Cuotas de bet365 desde OddsPapi si API-Football no las da (23/12)
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+        run: python -u cuotas_oddspapi.py || echo "cuotas_oddspapi falló (no bloquea)"
       - name: Contexto extra (cansancio, tiempo, árbitro, cuotas, tabla) (09/11)
         run: python -u contexto_extra.py || echo "contexto_extra falló (no bloquea)"
       - name: Contexto de la Copa (categoría, arranque, campo, aplazamientos) (09/11)

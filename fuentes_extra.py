@@ -80,6 +80,13 @@ def oddspapi():
     if not clave:
         print("OddsPapi: sin clave (secreto ODDSPAPI_KEY), no se usa")
         return
+    try:   # 23/12: sin API-Football, las peticiones de OddsPapi son para las cuotas (cuotas_oddspapi.py)
+        from fuente_espn import api_football_caducada
+        if api_football_caducada():
+            print("OddsPapi (Pinnacle): en pausa, las peticiones son para las cuotas de bet365")
+            return
+    except Exception:
+        pass
     hoy = datetime.now(MADRID)
     ruta = DATOS / "cuotas_sharp.json"
     if (leer(ruta, {}) or {}).get("dia") == hoy.strftime("%Y-%m-%d"):

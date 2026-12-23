@@ -1,26 +1,37 @@
 name: Probar fuentes de cuotas (solo lectura)
 on: workflow_dispatch
 permissions:
-  contents: write
+  contents: read
 jobs:
   probar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Bajar mercados de OddsPapi y ejemplos de ESPN
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prueba real sin guardar nada en el repo (3 peticiones de OddsPapi)
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          ODDSPAPI_VENTANA_H: "90"
+          ODDSPAPI_TOPE_DIA: "3"
         run: |
-          mkdir -p out
-          curl -s -m 30 -o out/oddspapi_mercados.json "https://api.oddspapi.io/v4/markets?sportId=10&apiKey=$ODDSPAPI_KEY"
-          curl -s -m 30 -o out/oddspapi_torneos.json "https://api.oddspapi.io/v4/tournaments?sportId=10&apiKey=$ODDSPAPI_KEY"
-          curl -s -m 20 -o out/espn_sb_1220.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220"
-          ev=$(python3 -c "import json;print(json.load(open('out/espn_sb_1220.json'))['events'][0]['id'])")
-          curl -s -m 20 -o out/espn_summary.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=$ev"
-          curl -s -m 20 -o out/espn_sb_1226.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226"
-          ls -la out
-      - name: Guardar en la rama fuentes-prueba (no toca main)
-        run: |
-          cd out && git init -q && git checkout -q -b fuentes-prueba && git add -A
-          git -c user.name=bot -c user.email=bot@x commit -q -m "muestras"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fuentes-prueba
+          python -u cuotas_oddspapi.py
+          python - <<'P'
+          import json,glob
+          for f in glob.glob('datos/proximos/*.json'):
+              d=json.load(open(f))
+              if d.get('cuotas_fuente')=='oddspapi-bet365':
+                  p=d['partido']; print(p['teams']['home']['name'],'-',p['teams']['away']['name'])
+                  for k in ('Match Winner','Both Teams Score','Goals Over/Under','Home Corners Over/Under','Corners Over Under','Double Chance'):
+                      print('  ',k,d['cuotas'].get(k))
+          P
+          python - <<'P'
+          import fuente_espn as E
+          from bot import recortar_partido
+          a=E.ApiEspn()
+          for r in a.get('fixtures', ids='1557520-1557521'):
+              p=recortar_partido(r); print(p['local']['nombre'],p['visitante']['nombre'],p['estado'],p['goles'],p['descanso'],{k:v.get('corners') for k,v in p['stats'].items()})
+          print('peticiones ESPN', a.usadas)
+          P

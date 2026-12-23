@@ -114,7 +114,8 @@ class DirectoTest(unittest.TestCase):
                     patch.dict('os.environ', {'API_FOOTBALL_KEY': 'simulada'}), \
                     patch.object(directo, 'partidos_conocidos', return_value=partidos), \
                     patch.object(directo, 'ids_publicados', return_value={}), \
-                    patch.object(directo, 'API') as API:
+                    patch.object(directo, 'API') as API, \
+                    patch('fuente_espn.api_football_caducada', return_value=False):   # 23/12: con plan Pro
                 API.return_value.get.return_value=[]
                 directo.main()
                 API.return_value.get.assert_called_once_with('fixtures', ids='1-2')
