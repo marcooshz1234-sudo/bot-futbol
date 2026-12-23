@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-22",
  "vistos": {
-  "bucle-avisos-2026122007": "2026-12-20T07:08",
-  "bucle-combis_semana-2026122007": "2026-12-20T07:08",
   "repe-2026-12-20-1550242|Goals Over/Under|Over 1.5": "2026-12-20T08:00",
   "bucle-avisos-2026122008": "2026-12-20T08:00",
   "bucle-combis_semana-2026122008": "2026-12-20T08:00",
@@ -299,14 +297,14 @@
   },
   {
    "clave": "bucle-combis_semana-2026122307",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-23T07:03",
+ "revisado": "2026-12-23T07:13",
  "historial": [
   {
    "hora": "2026-12-23T07:03",
