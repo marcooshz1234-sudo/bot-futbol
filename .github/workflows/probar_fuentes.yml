@@ -5,22 +5,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Probar ESPN, TheSportsDB, OddsPapi y SofaScore
+      - name: Bajar mercados de OddsPapi y ejemplos de ESPN
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
         run: |
-          p() { echo "=== $1"; curl -s -m 20 -A "Mozilla/5.0" -o /tmp/r -w "HTTP %{http_code} · %{size_download} bytes\n" "$2"; head -c 700 /tmp/r | tr -d '\n'; echo; }
-          p ESPN_scoreboard "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226"
-          p ESPN_resultado "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220"
-          p TSDB_dia "https://www.thesportsdb.com/api/v1/json/3/eventsday.php?d=2026-12-20&s=Soccer"
-          p SOFA "https://api.sofascore.com/api/v1/sport/football/scheduled-events/2026-12-26"
-          p OP_fixtures "https://api.oddspapi.io/v4/fixtures?sportId=10&from=2026-12-26&to=2026-12-27&apiKey=$ODDSPAPI_KEY"
-          python3 - <<'P'
-          import json
-          d=json.load(open('/tmp/r'))
-          l=d if isinstance(d,list) else d.get('data') or []
-          print('OddsPapi partidos:',len(l)); 
-          for x in l[:400]:
-              s=json.dumps(x)
-              if 'Premier' in s or 'England' in s: print(s[:300]); break
-          P
+          mkdir -p out
+          curl -s -m 30 -o out/oddspapi_mercados.json "https://api.oddspapi.io/v4/markets?sportId=10&apiKey=$ODDSPAPI_KEY"
+          curl -s -m 30 -o out/oddspapi_torneos.json "https://api.oddspapi.io/v4/tournaments?sportId=10&apiKey=$ODDSPAPI_KEY"
+          curl -s -m 20 -o out/espn_sb_1220.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261220"
+          ev=$(python3 -c "import json;print(json.load(open('out/espn_sb_1220.json'))['events'][0]['id'])")
+          curl -s -m 20 -o out/espn_summary.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=$ev"
+          curl -s -m 20 -o out/espn_sb_1226.json "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226"
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fuentes
+          path: out
