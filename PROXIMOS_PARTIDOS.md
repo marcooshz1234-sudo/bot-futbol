@@ -1,11 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 23/12/2026 14:40 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 23/12/2026 21:19 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Miércoles 23/12
-- 19:00 · Segunda Liga · [Portimonense – Lusitânia Lourosa](informes/2026-12-23_portimonense-vs-lusitania-lourosa.md) · 1X2: 2.30 / 3.10 / 2.80
-- 21:15 · Segunda Liga · [Tondela – Benfica B](informes/2026-12-23_tondela-vs-benfica-b.md) · 1X2: 1.85 / 3.30 / 3.50
 
 ## Sábado 26/12
 - 13:30 · Premier League · [Aston Villa – Leeds](informes/2026-12-26_aston-villa-vs-leeds.md) · 1X2: 2.15 / 3.50 / 3.30
