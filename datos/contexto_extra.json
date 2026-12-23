@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 14.4
+   "viento_kmh": 4.2,
+   "temperatura": 14.2
   },
   "arbitro": {
    "nombre": "Carlos Macedo",
@@ -50,8 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.0,
-   "temperatura": 9.6
+   "viento_kmh": 5.8,
+   "temperatura": 8.6
   }
  }
 }

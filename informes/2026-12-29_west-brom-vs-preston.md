@@ -1,7 +1,7 @@
 # West Brom – Preston
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · The Hawthorns
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

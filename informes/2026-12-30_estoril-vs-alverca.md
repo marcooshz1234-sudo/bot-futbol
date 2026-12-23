@@ -1,7 +1,7 @@
 # Estoril – Alverca
 **Primeira Liga** · Regular Season - 16 · 30/12/2026 21:15 (hora España) · Estadio Antonio Coimbra da Mota
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 06:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
