@@ -208,12 +208,12 @@
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122319",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
-  },
-  {
    "clave": "bucle-combis_semana-2026122319",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+  },
+  {
+   "clave": "bucle-avisos-2026122319",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -224,7 +224,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-23T19:48",
+ "revisado": "2026-12-23T19:59",
  "historial": [
   {
    "hora": "2026-12-23T19:07",
