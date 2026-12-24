@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-23",
  "vistos": {
-  "bucle-avisos-2026122101": "2026-12-21T01:01",
-  "bucle-combis_semana-2026122101": "2026-12-21T01:01",
   "bucle-avisos-2026122102": "2026-12-21T02:03",
   "bucle-combis_semana-2026122102": "2026-12-21T02:03",
   "bucle-avisos-2026122103": "2026-12-21T03:04",
@@ -196,15 +194,17 @@
   "bucle-combis_semana-2026122323": "2026-12-23T23:01",
   "bucle-avisos-2026122323": "2026-12-23T23:01",
   "bucle-avisos-2026122400": "2026-12-24T00:21",
-  "bucle-combis_semana-2026122400": "2026-12-24T00:21"
+  "bucle-combis_semana-2026122400": "2026-12-24T00:21",
+  "bucle-avisos-2026122401": "2026-12-24T01:03",
+  "bucle-combis_semana-2026122401": "2026-12-24T01:03"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122400",
+   "clave": "bucle-avisos-2026122401",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122400",
+   "clave": "bucle-combis_semana-2026122401",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -212,8 +212,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-24T00:53",
+ "revisado": "2026-12-24T01:03",
  "historial": [
+  {
+   "hora": "2026-12-24T01:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122401"
+  },
+  {
+   "hora": "2026-12-24T01:03",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122401"
+  },
   {
    "hora": "2026-12-24T00:21",
    "t": "🔧 El paso «avisos» del bot ha fallado 7 veces en la última hora",
@@ -503,16 +513,6 @@
    "hora": "2026-12-22T18:57",
    "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 COMBI x378 🎰. Hay que avisar o borrarlo",
    "k": "publicado-2026-12-22-loca-th-noche-2200-x500-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 💶 RETO: DE 1€ A 3.212€ 💶. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-noche-2300-reto-partido 1576569 aplazado o sus"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🎰 LA CENTENARIA x113 🎰. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-0030-x100-partido 1576569 aplazado o sus"
   }
  ]
 }
