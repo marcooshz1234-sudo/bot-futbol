@@ -1,7 +1,7 @@
 # Manchester United – Nottingham Forest
 **Premier League** · Regular Season - 17 · 27/12/2026 17:30 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:58._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 13:04._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:22_

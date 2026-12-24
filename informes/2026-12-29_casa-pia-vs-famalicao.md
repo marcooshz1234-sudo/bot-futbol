@@ -1,7 +1,7 @@
 # Casa Pia – Famalicao
 **Primeira Liga** · Regular Season - 16 · 29/12/2026 19:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:58._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 13:04._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:25_

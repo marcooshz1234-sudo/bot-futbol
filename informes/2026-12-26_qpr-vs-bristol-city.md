@@ -1,7 +1,7 @@
 # QPR – Bristol City
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Loftus Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:58._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 13:04._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:19_
