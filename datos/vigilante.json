@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-24",
  "vistos": {
-  "bucle-avisos-2026122111": "2026-12-21T11:05",
-  "bucle-combis_semana-2026122111": "2026-12-21T11:05",
   "bucle-avisos-2026122112": "2026-12-21T12:08",
   "bucle-combis_semana-2026122112": "2026-12-21T12:08",
   "bucle-avisos-2026122113": "2026-12-21T13:08",
@@ -207,7 +205,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-24T11:02",
+ "revisado": "2026-12-24T11:13",
  "historial": [
   {
    "hora": "2026-12-24T11:02",
