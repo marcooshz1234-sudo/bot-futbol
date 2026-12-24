@@ -1,7 +1,7 @@
 # Manchester United – Sunderland
 **Premier League** · Regular Season - 18 · 30/12/2026 20:30 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 21:34._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 23:49._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
