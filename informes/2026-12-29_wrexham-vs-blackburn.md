@@ -1,7 +1,7 @@
 # Wrexham – Blackburn
 **Championship** · Regular Season - 24 · 29/12/2026 19:00 (hora España) · Racecourse Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 23:53._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:30._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -60,7 +60,8 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Wrexham:** S. Revan (baja, Hamstring Injury)
+**Blackburn:** L. Miller (baja, Achilles Tendon Problems)
 
 ## Enfrentamientos directos recientes
 - 2026-10-24 · Championship: Blackburn 2-0 Wrexham

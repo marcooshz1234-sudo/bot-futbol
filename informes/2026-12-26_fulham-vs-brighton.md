@@ -1,7 +1,7 @@
 # Fulham – Brighton
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 23/12 23:53._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:30._
 
 ## Cuotas Bet365
 _Actualizadas: 22/12 01:29_
@@ -102,7 +102,8 @@ _Actualizadas: 22/12 01:29_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Brighton:** K. Mitoma (baja, Hamstring Injury); O. Azeez (baja, Abdominal Strain); E. Ferguson (baja, Sprained Ankle); S. Tzimas (baja, Jumpers Knee)
+**Fulham:** O. Bobb (baja, Groin Injury); S. Charles (baja, Yellow Cards); J. King (baja, Ankle Injury); B. Lecomte (baja, Achilles Tendon Injury); A. Robinson (baja, Red Card); R. Sessegnon (baja, Hamstring Injury); H. Larsson (duda, Muscle Injury); E. Smith Rowe (duda, Injury)
+**Brighton:** L. Dunk (baja, Hip Injury); E. Ferguson (baja, Ankle Injury); K. Mitoma (baja, Hamstring Injury); S. Tzimas (baja, Knee Injury); M. Yalcouye (baja, Knee Injury); Z. Yohanna (baja, Thigh Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-24 · Premier League: Fulham 2-1 Brighton
