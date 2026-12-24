@@ -196,24 +196,36 @@
   "bucle-avisos-2026122402": "2026-12-24T02:03",
   "bucle-combis_semana-2026122402": "2026-12-24T02:03",
   "bucle-avisos-2026122403": "2026-12-24T03:04",
-  "bucle-combis_semana-2026122403": "2026-12-24T03:04"
+  "bucle-combis_semana-2026122403": "2026-12-24T03:04",
+  "bucle-avisos-2026122404": "2026-12-24T04:04",
+  "bucle-combis_semana-2026122404": "2026-12-24T04:04"
  },
  "abiertos": [
   {
-   "clave": "bucle-combis_semana-2026122403",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122404",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122403",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122404",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-24T03:54",
+ "revisado": "2026-12-24T04:04",
  "historial": [
+  {
+   "hora": "2026-12-24T04:04",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122404"
+  },
+  {
+   "hora": "2026-12-24T04:04",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122404"
+  },
   {
    "hora": "2026-12-24T03:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -503,16 +515,6 @@
    "hora": "2026-12-22T22:02",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122222"
-  },
-  {
-   "hora": "2026-12-22T21:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122221"
-  },
-  {
-   "hora": "2026-12-22T20:09",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122220"
   }
  ]
 }
