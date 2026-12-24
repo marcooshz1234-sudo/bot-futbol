@@ -1,7 +1,7 @@
 # Hull City – Leeds
 **Premier League** · Regular Season - 18 · 29/12/2026 20:30 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 06:58._
 
 ## Cuotas Bet365
 _Actualizadas: 23/12 06:08_
