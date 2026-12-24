@@ -1,7 +1,7 @@
 # Ipswich – Brentford
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Portman Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 14:45._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 21:34._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:17_

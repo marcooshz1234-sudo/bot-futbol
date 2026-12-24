@@ -1,7 +1,7 @@
 # Penafiel – Amarante
 **Segunda Liga** · Regular Season - 16 · 29/12/2026 19:00 (hora España) · Estadio Municipal 25 de Abril
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 14:45._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 21:34._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:25_

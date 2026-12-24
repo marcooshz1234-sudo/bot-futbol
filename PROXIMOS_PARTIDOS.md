@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 24/12/2026 14:45 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 24/12/2026 21:34 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 26/12
@@ -77,3 +77,15 @@ _Actualizado el 24/12/2026 14:45 (hora España). Partidos guardados en la base d
 
 ## Viernes 01/01
 - 13:30 · Championship · [Millwall – Wolves](informes/2027-01-01_millwall-vs-wolves.md)
+- 16:00 · Championship · [Watford – QPR](informes/2027-01-01_watford-vs-qpr.md)
+- 16:00 · Championship · [Southampton – Cardiff](informes/2027-01-01_southampton-vs-cardiff.md)
+- 16:00 · Championship · [Birmingham – Portsmouth](informes/2027-01-01_birmingham-vs-portsmouth.md)
+- 16:00 · Championship · [Bristol City – West Ham](informes/2027-01-01_bristol-city-vs-west-ham.md)
+- 16:00 · Championship · [West Brom – Stoke City](informes/2027-01-01_west-brom-vs-stoke-city.md)
+- 16:00 · Championship · [Derby – Blackburn](informes/2027-01-01_derby-vs-blackburn.md)
+- 16:00 · Championship · [Middlesbrough – Preston](informes/2027-01-01_middlesbrough-vs-preston.md)
+- 16:00 · Championship · [Norwich – Lincoln](informes/2027-01-01_norwich-vs-lincoln.md)
+- 16:00 · Championship · [Swansea – Charlton](informes/2027-01-01_swansea-vs-charlton.md)
+- 16:00 · Championship · [Wrexham – Bolton](informes/2027-01-01_wrexham-vs-bolton.md)
+- 18:30 · Championship · [Burnley – Sheffield Utd](informes/2027-01-01_burnley-vs-sheffield-utd.md)
+- 21:00 · Premier League · [Leeds – Everton](informes/2027-01-01_leeds-vs-everton.md)
