@@ -1,4 +1,3 @@
-2026-10-30 01:31:37 arranca el bot del móvil
 2026-10-30 07:35:49 arranca el bot del móvil
 2026-10-30 12:30:00 texto /hoy → ok
 2026-10-30 13:09:03 arranca el bot del móvil
@@ -299,3 +298,4 @@
 2026-12-23 14:01:19 arranca el bot del móvil
 2026-12-23 19:44:48 getUpdates falló: RuntimeError('Telegram no responde')
 2026-12-23 23:31:33 arranca el bot del móvil
+2026-12-24 02:14:53 getUpdates falló: RuntimeError('Telegram 502: Bad Gateway')
