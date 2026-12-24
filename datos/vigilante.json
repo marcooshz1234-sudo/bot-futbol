@@ -189,15 +189,17 @@
   "bucle-avisos-2026122418": "2026-12-24T18:00",
   "bucle-combis_semana-2026122418": "2026-12-24T18:00",
   "bucle-avisos-2026122419": "2026-12-24T19:01",
-  "bucle-combis_semana-2026122419": "2026-12-24T19:01"
+  "bucle-combis_semana-2026122419": "2026-12-24T19:01",
+  "bucle-avisos-2026122420": "2026-12-24T20:03",
+  "bucle-combis_semana-2026122420": "2026-12-24T20:03"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122419",
+   "clave": "bucle-avisos-2026122420",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122419",
+   "clave": "bucle-combis_semana-2026122420",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -209,8 +211,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-24T19:53",
+ "revisado": "2026-12-24T20:03",
  "historial": [
+  {
+   "hora": "2026-12-24T20:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122420"
+  },
+  {
+   "hora": "2026-12-24T20:03",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122420"
+  },
   {
    "hora": "2026-12-24T19:01",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -500,16 +512,6 @@
    "hora": "2026-12-23T15:02",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122315"
-  },
-  {
-   "hora": "2026-12-23T15:02",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122315"
-  },
-  {
-   "hora": "2026-12-23T14:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122314"
   }
  ]
 }
