@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-24",
  "vistos": {
-  "bucle-avisos-2026122116": "2026-12-21T16:02",
-  "bucle-combis_semana-2026122116": "2026-12-21T16:02",
   "bucle-avisos-2026122117": "2026-12-21T17:03",
   "bucle-combis_semana-2026122117": "2026-12-21T17:03",
   "prensa-1557521-6441d394": "2026-12-21T18:04",
@@ -190,16 +188,18 @@
   "bucle-avisos-2026122414": "2026-12-24T14:06",
   "bucle-combis_semana-2026122414": "2026-12-24T14:06",
   "bucle-avisos-2026122415": "2026-12-24T15:07",
-  "bucle-combis_semana-2026122415": "2026-12-24T15:07"
+  "bucle-combis_semana-2026122415": "2026-12-24T15:07",
+  "bucle-avisos-2026122416": "2026-12-24T16:08",
+  "bucle-combis_semana-2026122416": "2026-12-24T16:08"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122415",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122416",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122415",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122416",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -210,8 +210,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-24T15:58",
+ "revisado": "2026-12-24T16:08",
  "historial": [
+  {
+   "hora": "2026-12-24T16:08",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122416"
+  },
+  {
+   "hora": "2026-12-24T16:08",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122416"
+  },
   {
    "hora": "2026-12-24T15:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
@@ -501,16 +511,6 @@
    "hora": "2026-12-23T12:08",
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy",
    "k": "escalera-2026-12-23"
-  },
-  {
-   "hora": "2026-12-23T11:06",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122311"
-  },
-  {
-   "hora": "2026-12-23T11:06",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026122311"
   }
  ]
 }
