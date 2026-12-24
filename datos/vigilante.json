@@ -196,15 +196,17 @@
   "bucle-avisos-2026122401": "2026-12-24T01:03",
   "bucle-combis_semana-2026122401": "2026-12-24T01:03",
   "bucle-avisos-2026122402": "2026-12-24T02:03",
-  "bucle-combis_semana-2026122402": "2026-12-24T02:03"
+  "bucle-combis_semana-2026122402": "2026-12-24T02:03",
+  "bucle-avisos-2026122403": "2026-12-24T03:04",
+  "bucle-combis_semana-2026122403": "2026-12-24T03:04"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026122402",
+   "clave": "bucle-avisos-2026122403",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122402",
+   "clave": "bucle-combis_semana-2026122403",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -212,8 +214,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-24T02:53",
+ "revisado": "2026-12-24T03:04",
  "historial": [
+  {
+   "hora": "2026-12-24T03:04",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122403"
+  },
+  {
+   "hora": "2026-12-24T03:04",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122403"
+  },
   {
    "hora": "2026-12-24T02:03",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
@@ -503,16 +515,6 @@
    "hora": "2026-12-22T20:09",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122220"
-  },
-  {
-   "hora": "2026-12-22T19:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122219"
-  },
-  {
-   "hora": "2026-12-22T18:57",
-   "t": "🛑 Ya publicado y su partido 1576569 aplazado o suspendido (PST): 🤑 COMBI POR 123 🤑. Hay que avisar o borrarlo",
-   "k": "publicado-2026-12-22-loca-th-noche-2100-x100-partido 1576569 aplazado o sus"
   }
  ]
 }
