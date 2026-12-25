@@ -1,7 +1,7 @@
 # Felgueiras 1932 – Estrela
 **Taça de Portugal** · Round of 16 · 31/12/2026 12:00 (hora España) · Stadion Dr. Machado de Matos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

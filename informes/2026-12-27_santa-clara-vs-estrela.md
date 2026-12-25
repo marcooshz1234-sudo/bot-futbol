@@ -1,7 +1,7 @@
 # Santa Clara – Estrela
 **Primeira Liga** · Regular Season - 16 · 27/12/2026 16:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:19._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:54._
 
 ## Cuotas Bet365
 _Actualizadas: 25/12 06:10_
