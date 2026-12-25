@@ -211,7 +211,7 @@
   },
   {
    "clave": "bucle-cuotas_frescas-2026122523",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 3 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -222,7 +222,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T23:32",
+ "revisado": "2026-12-25T23:42",
  "historial": [
   {
    "hora": "2026-12-25T23:22",
