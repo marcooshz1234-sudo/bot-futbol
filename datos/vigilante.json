@@ -166,7 +166,8 @@
   "bucle-combis_semana-2026122523": "2026-12-25T23:01",
   "bucle-avisos-2026122523": "2026-12-25T23:01",
   "bucle-cuotas_frescas-2026122523": "2026-12-25T23:01",
-  "redes-2026-12-26-loca-th-noche-2300-tapados-threads": "2026-12-25T23:22"
+  "redes-2026-12-26-loca-th-noche-2300-tapados-threads": "2026-12-25T23:22",
+  "redes-2026-12-26-loca-th-noche-2330-x500-threads": "2026-12-25T23:52"
  },
  "abiertos": [
   {
@@ -183,7 +184,11 @@
   },
   {
    "clave": "redes-2026-12-26-loca-th-noche-2300-tapados-threads",
-   "t": "⏰ No ha salido en threads (23:00): 🐶 LA DE LOS TAPADOS 🐶 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads (23:00): 🐶 LA DE LOS TAPADOS 🐶 · error: caducado: no salió a tiempo"
+  },
+  {
+   "clave": "redes-2026-12-26-loca-th-noche-2330-x500-threads",
+   "t": "⏰ No ha salido en threads (23:30): 🤑💸 COMBI x91,57 🤑💸 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
   },
   {
    "clave": "prohibido-2026-12-26-pick-seguro",
@@ -210,10 +215,6 @@
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122523",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 3 veces en la última hora"
-  },
-  {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   },
@@ -222,8 +223,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T23:42",
+ "revisado": "2026-12-25T23:52",
  "historial": [
+  {
+   "hora": "2026-12-25T23:52",
+   "t": "⏰ No ha salido en threads (23:30): 🤑💸 COMBI x91,57 🤑💸 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-26-loca-th-noche-2330-x500-threads"
+  },
   {
    "hora": "2026-12-25T23:22",
    "t": "⏰ No ha salido en threads (23:00): 🐶 LA DE LOS TAPADOS 🐶 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -518,11 +524,6 @@
    "hora": "2026-12-25T02:10",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-combis_semana-2026122502"
-  },
-  {
-   "hora": "2026-12-25T01:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122501"
   }
  ]
 }
