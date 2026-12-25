@@ -13412,13 +13412,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17135",
-   "fecha": "2026-12-13T16:13",
-   "texto": "ÚLTIMAS EDICIONES 139/148 ✅",
-   "foto": false,
-   "visto": "2026-12-13T16:22"
-  },
-  {
    "id": "-1001393609245/17137",
    "fecha": "2026-12-13T16:41",
    "texto": "",
@@ -14894,6 +14887,14 @@
    "texto": "✅🚑✅🚑✅🚑✅🚑✅🚑✅",
    "foto": false,
    "visto": "2026-12-25T20:42"
+  },
+  {
+   "id": "-1001393609245/17341",
+   "fecha": "2026-12-25T20:52",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-25T20:52",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17341.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -17872,13 +17873,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13666",
-   "fecha": "2026-12-17T13:11",
-   "texto": "¿CÓMO ENTRAR A LA APUESTA PRIVADA DEL 🇪🇸 DE HOY? ℹ️\n\n1️⃣- Espera a las 14:00 de la tarde hora española. ⏰\n\n2️⃣- A esa hora, enviaré un mensaje dando toda la información sobre la apuesta. ✍️\n\n3️⃣- En ese mismo mensaje, verás un link al final del todo, desde ahí puedes acceder (hoy a precio rebajado) directamente al grupo donde encontrarás la apuesta. 💬\n\n4️⃣- Cópiala en tu casa de apuestas y espera a que se juegue el Stakazo. 💰\n\nAtentos que abro el acceso en 50 minutos ‼️",
-   "foto": false,
-   "visto": "2026-12-17T13:21"
-  },
-  {
    "id": "-1001938149766/13667",
    "fecha": "2026-12-17T13:52",
    "texto": "Abro plazas en breve solo 30 personas",
@@ -19351,6 +19345,13 @@
    "foto": true,
    "visto": "2026-12-25T13:14",
    "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13869.jpg"
+  },
+  {
+   "id": "-1001938149766/13874",
+   "fecha": "2026-12-25T20:43",
+   "texto": "💔 Me equivoqué analizando otro partido, fallo mío",
+   "foto": false,
+   "visto": "2026-12-25T20:52"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
