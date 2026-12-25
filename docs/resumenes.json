@@ -5891,14 +5891,14 @@
   },
   "2026-12-25": {
     "dia": "2026-12-25",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5906,6 +5906,12 @@
         "titulo": "🎰 COMBI POR 99,63 🎰",
         "estado": "pendiente",
         "cuota": 99.63
+      },
+      {
+        "id": "2026-12-26-loca-th-noche-2130-picks",
+        "titulo": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -5913,6 +5919,6 @@
       "rojo": 0,
       "total": 0
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 99,63 🎰 · 99,63 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 99,63 🎰 · 99,63 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
