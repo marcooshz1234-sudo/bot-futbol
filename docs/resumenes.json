@@ -1,204 +1,4 @@
 {
-  "2026-11-24": {
-    "dia": "2026-11-24",
-    "total": 30,
-    "cuentas": {
-      "verde": 6,
-      "rojo": 24,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-24-ganadores-champions",
-        "titulo": "🏆 CHAMPIONS LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-0030-x100",
-        "titulo": "🎰 LA CENTENARIA x63,23 🎰",
-        "estado": "rojo",
-        "cuota": 63.23
-      },
-      {
-        "id": "2026-11-24-loca-th-0100-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-0200-duelo",
-        "titulo": "🥊 EL DUELO DE TIROS 🥊",
-        "estado": "rojo",
-        "cuota": 4.4
-      },
-      {
-        "id": "2026-11-24-loca-th-0300-x50",
-        "titulo": "🧨 COMBI x38,99 🧨",
-        "estado": "rojo",
-        "cuota": 38.99
-      },
-      {
-        "id": "2026-11-24-loca-th-0500-tapados",
-        "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
-        "estado": "rojo",
-        "cuota": 21.42
-      },
-      {
-        "id": "2026-11-24-loca-th-0600-x500",
-        "titulo": "🧨 COMBI x224 🧨",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-0700-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-0800-reto",
-        "titulo": "💶 RETO: DE 1€ A 736€ 💶",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-0900-tiros",
-        "titulo": "🎯 COMBI DE TIROS · REAL MADRID vs PSV EINDHOVEN 🎯",
-        "estado": "rojo",
-        "cuota": 4.81
-      },
-      {
-        "id": "2026-11-24-escalera",
-        "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-1130-x100",
-        "titulo": "🎰 LA CENTENARIA x90,77 🎰",
-        "estado": "rojo",
-        "cuota": 90.77
-      },
-      {
-        "id": "2026-11-24-pick-claude-1",
-        "titulo": "Guirassy (Dortmund): 2+ remates",
-        "estado": "rojo",
-        "cuota": 1.62
-      },
-      {
-        "id": "2026-11-24-pick-extra-city",
-        "titulo": "Más de 1,5 goles en la 2.ª parte",
-        "estado": "verde",
-        "cuota": 1.57
-      },
-      {
-        "id": "2026-11-24-combi-tres",
-        "titulo": "Vamos con la combi del martes familia 🔥",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-1400-x50",
-        "titulo": "🧨 COMBI x55,22 🧨",
-        "estado": "rojo",
-        "cuota": 55.22
-      },
-      {
-        "id": "2026-11-24-pick-seguro-5",
-        "titulo": "Como marca en las dos partes",
-        "estado": "rojo",
-        "cuota": 1.67
-      },
-      {
-        "id": "2026-11-24-loca-th-1600-x500",
-        "titulo": "💰🚀 COMBI x309 💰🚀",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-pick-claude-2",
-        "titulo": "Armando Obispo (PSV): comete 1+ falta",
-        "estado": "verde",
-        "cuota": 1.53
-      },
-      {
-        "id": "2026-11-24-pick-extra-feyenoord",
-        "titulo": "Ambos marcan",
-        "estado": "rojo",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-24-pick-extra-leipzig",
-        "titulo": "Gana el RB Leipzig",
-        "estado": "verde",
-        "cuota": 1.38
-      },
-      {
-        "id": "2026-11-24-loca-th-1830-x1000",
-        "titulo": "🤑 COMBI x599 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-pick-claude-3",
-        "titulo": "Pick para la noche 👇",
-        "estado": "rojo",
-        "cuota": 1.4
-      },
-      {
-        "id": "2026-11-24-estrella-1635692",
-        "titulo": "Hoy hay partidazo: Manchester City 🆚 Napoli ⭐⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-24-loca-th-2050-champions",
-        "titulo": "¡Vamos a por ella! 🔥 COMBILOCAS CHAMPIONS 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-25-loca-th-noche-2100-x100",
-        "titulo": "🎰 COMBI POR 69,70 🎰",
-        "estado": "rojo",
-        "cuota": 69.7
-      },
-      {
-        "id": "2026-11-25-loca-th-noche-2130-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-25-loca-th-noche-2200-duelo",
-        "titulo": "🤺 EL DUELO DE TIROS 🤺",
-        "estado": "verde",
-        "cuota": 3.08
-      },
-      {
-        "id": "2026-11-25-loca-th-noche-2230-x50",
-        "titulo": "🤑💸 COMBI x46,47 🤑💸",
-        "estado": "rojo",
-        "cuota": 46.47
-      },
-      {
-        "id": "2026-11-25-loca-th-noche-2330-x500",
-        "titulo": "🎰 COMBI x507 🎰",
-        "estado": "rojo",
-        "cuota": null
-      }
-    ],
-    "picks": {
-      "verde": 42,
-      "rojo": 46,
-      "total": 89
-    },
-    "texto": "📊 BALANCE DEL MARTES: 6 DE 30 EN VERDE 📊\n\n❌ 🏆 CHAMPIONS LEAGUE - GANADORES\n❌ 🎰 LA CENTENARIA x63,23 🎰 · 63,23\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🥊 EL DUELO DE TIROS 🥊 · 4,40\n❌ 🧨 COMBI x38,99 🧨 · 38,99\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,42\n❌ 🧨 COMBI x224 🧨\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💶 RETO: DE 1€ A 736€ 💶\n❌ 🎯 COMBI DE TIROS · REAL MADRID vs PSV EINDHOVEN 🎯 · 4,81\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🎰 LA CENTENARIA x90,77 🎰 · 90,77\n❌ Guirassy (Dortmund): 2+ remates · 1,62\n✅ Más de 1,5 goles en la 2.ª parte · 1,57\n✅ Vamos con la combi del martes familia 🔥\n❌ 🧨 COMBI x55,22 🧨 · 55,22\n❌ Como marca en las dos partes · 1,67\n❌ 💰🚀 COMBI x309 💰🚀\n✅ Armando Obispo (PSV): comete 1+ falta · 1,53\n❌ Ambos marcan · 1,50\n✅ Gana el RB Leipzig · 1,38\n❌ 🤑 COMBI x599 🤑\n❌ Pick para la noche 👇 · 1,40\n❌ Hoy hay partidazo: Manchester City 🆚 Napoli ⭐⭐\n❌ ¡Vamos a por ella! 🔥 COMBILOCAS CHAMPIONS 🔥\n❌ 🎰 COMBI POR 69,70 🎰 · 69,70\n✅ ⚽ AMBOS MARCAN MAÑANA ⚽\n✅ 🤺 EL DUELO DE TIROS 🤺 · 3,08\n❌ 🤑💸 COMBI x46,47 🤑💸 · 46,47\n❌ 🎰 COMBI x507 🎰\n\n✅ 6 acertadas · ❌ 24 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-25": {
     "dia": "2026-11-25",
     "total": 31,
@@ -6088,5 +5888,31 @@
       "total": 0
     },
     "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ Gol en la 1.ª parte de Tondela–Benfica B · 1,36 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+  },
+  "2026-12-25": {
+    "dia": "2026-12-25",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-26-loca-th-noche-2100-x100",
+        "titulo": "🎰 COMBI POR 99,63 🎰",
+        "estado": "pendiente",
+        "cuota": 99.63
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 0
+    },
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 99,63 🎰 · 99,63 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
