@@ -169,16 +169,16 @@
    "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 4 post(s) de este partido: loca-th-noche-2200-x50, loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
   },
   {
+   "clave": "bucle-cuotas_frescas-2026122521",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+  },
+  {
    "clave": "bucle-avisos-2026122521",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "bucle-combis_semana-2026122521",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
-  },
-  {
-   "clave": "bucle-cuotas_frescas-2026122521",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -189,7 +189,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T21:30",
+ "revisado": "2026-12-25T21:40",
  "historial": [
   {
    "hora": "2026-12-25T21:10",
