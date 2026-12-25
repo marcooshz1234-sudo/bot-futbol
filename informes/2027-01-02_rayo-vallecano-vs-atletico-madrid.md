@@ -1,7 +1,7 @@
 # Rayo Vallecano – Atletico Madrid
 **LaLiga** · Regular Season - 18 · 02/01/2027 14:00 (hora España) · Campo de Futbol de Vallecas
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 21:18._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

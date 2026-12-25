@@ -1,7 +1,7 @@
 # Crystal Palace – Arsenal
 **Premier League** · Regular Season - 17 · 27/12/2026 20:00 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 21:18._
 
 ## Cuotas Bet365
 _Actualizadas: 25/12 06:11_

@@ -1,7 +1,7 @@
 # Tottenham – Brighton
 **Premier League** · Regular Season - 18 · 29/12/2026 20:30 (hora España) · Tottenham Hotspur Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 21:18._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:25_

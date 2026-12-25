@@ -1,7 +1,7 @@
 # Southampton – West Ham
 **Championship** · Regular Season - 24 · 29/12/2026 21:15 (hora España) · St. Mary's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 21:18._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

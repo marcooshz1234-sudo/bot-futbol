@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 25/12/2026 14:39 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 25/12/2026 21:18 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 26/12
@@ -95,3 +95,21 @@ _Actualizado el 25/12/2026 14:39 (hora España). Partidos guardados en la base d
 - 13:30 · Premier League · [Brighton – Manchester United](informes/2027-01-02_brighton-vs-manchester-united.md)
 - 14:00 · LaLiga · [Rayo Vallecano – Atletico Madrid](informes/2027-01-02_rayo-vallecano-vs-atletico-madrid.md)
 - 14:30 · Serie C · [Novara – Juventus U23](informes/2027-01-02_novara-vs-juventus-u23.md)
+- 15:00 · Serie A · [Fiorentina – Lazio](informes/2027-01-02_fiorentina-vs-lazio.md)
+- 15:00 · Serie A · [Torino – Venezia](informes/2027-01-02_torino-vs-venezia.md)
+- 16:00 · Premier League · [Liverpool – Coventry](informes/2027-01-02_liverpool-vs-coventry.md)
+- 16:00 · Premier League · [Arsenal – Ipswich](informes/2027-01-02_arsenal-vs-ipswich.md)
+- 16:00 · Premier League · [Brentford – Crystal Palace](informes/2027-01-02_brentford-vs-crystal-palace.md)
+- 16:00 · Premier League · [Nottingham Forest – Fulham](informes/2027-01-02_nottingham-forest-vs-fulham.md)
+- 16:00 · Premier League · [Sunderland – Hull City](informes/2027-01-02_sunderland-vs-hull-city.md)
+- 16:15 · LaLiga · [Levante – Valencia](informes/2027-01-02_levante-vs-valencia.md)
+- 17:00 · Ligue 1 · [Stade Brestois 29 – Marseille](informes/2027-01-02_stade-brestois-29-vs-marseille.md)
+- 18:00 · Serie A · [AS Roma – Frosinone](informes/2027-01-02_as-roma-vs-frosinone.md)
+- 18:30 · LaLiga · [Real Sociedad – Osasuna](informes/2027-01-02_real-sociedad-vs-osasuna.md)
+- 18:30 · Premier League · [Bournemouth – Aston Villa](informes/2027-01-02_bournemouth-vs-aston-villa.md)
+- 20:45 · Serie A · [Monza – AC Milan](informes/2027-01-02_monza-vs-ac-milan.md)
+- 21:00 · LaLiga · [Espanyol – Barcelona](informes/2027-01-02_espanyol-vs-barcelona.md)
+- 21:00 · Ligue 1 · [Monaco – Nice](informes/2027-01-02_monaco-vs-nice.md)
+- 21:00 · Ligue 1 · [Toulouse – Angers](informes/2027-01-02_toulouse-vs-angers.md)
+- 21:00 · Ligue 1 · [Lorient – Auxerre](informes/2027-01-02_lorient-vs-auxerre.md)
+- 21:00 · Ligue 1 · [Estac Troyes – Rennes](informes/2027-01-02_estac-troyes-vs-rennes.md)
