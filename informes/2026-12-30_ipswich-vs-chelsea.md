@@ -1,7 +1,7 @@
 # Ipswich – Chelsea
 **Premier League** · Regular Season - 18 · 30/12/2026 21:15 (hora España) · Portman Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 23:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:19._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

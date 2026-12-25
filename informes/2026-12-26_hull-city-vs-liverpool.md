@@ -1,7 +1,7 @@
 # Hull City – Liverpool
 **Premier League** · Regular Season - 17 · 26/12/2026 18:30 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 23:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:19._
 
 ## Cuotas Bet365
 _Actualizadas: 23/12 06:02_
@@ -134,7 +134,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Hull City:** L. Coyle (baja, Head Injury); R. Giles (baja, Calf Injury); T. Iroegbunam (baja, Hamstring Injury); E. Matazo (baja, Knee Injury); O. McBurnie (baja, Leg Injury); H. Morita (baja, Muscle Injury); E. Stroud (baja, Calf Injury); M. Targett (baja, Ankle Injury)
-**Liverpool:** R. Araujo (baja, Yellow Cards); C. Bradley (baja, Knee Injury); H. Ekitike (baja, Achilles Tendon Injury); W. Endo (baja, Calf Injury); R. Gravenberch (baja, Heel Injury); A. Nallo (baja, Leg Injury); V. van Dijk (baja, Knee Injury); V. Munoz (duda, Illness)
+**Liverpool:** R. Araujo (baja, Yellow Cards); C. Bradley (baja, Knee Injury); H. Ekitike (baja, Achilles Tendon Injury); W. Endo (baja, Calf Injury); R. Gravenberch (baja, Heel Injury); A. Nallo (baja, Leg Injury); V. van Dijk (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes
 - 2017-02-04 · Premier League: Hull City 2-0 Liverpool

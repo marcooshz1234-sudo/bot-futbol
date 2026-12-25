@@ -15,13 +15,13 @@
     {
      "sel": "1557527|Away Player Shots|Jayden Bogle - 1",
      "texto": "Jayden Bogle: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.6
+     "cuota": 1.36,
+     "prob": 0.61
     },
     {
      "sel": "1557527|Home Team Total Cards|Over 1.5",
      "texto": "Aston Villa ve más de 1,5 tarjetas",
-     "cuota": 1.5,
+     "cuota": 1.62,
      "prob": 0.58
     },
     {
@@ -39,11 +39,11 @@
    "visitante": "Burnley",
    "liga": "Championship",
    "datos": [
+    "Jugador del Bolton Wanderers es suspendido de forma indefinida tras ser acusado de violación (Radio Fórmula)",
     "El Bolton ha ganado 4 de sus últimos 5 partidos.",
     "El Burnley solo ha ganado 1 de sus últimos 5.",
     "El Bolton no ha perdido en 6 de sus últimos 10.",
-    "Los partidos del Bolton llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Burnley llevan 3,6 goles de media (últimos 8)."
+    "Los partidos del Bolton llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -79,17 +79,18 @@
    "visitante": "Middlesbrough",
    "liga": "Championship",
    "datos": [
-    "El Sheffield Utd no ha perdido en 8 de sus últimos 10.",
-    "El Sheffield Utd no ha perdido en casa en sus últimos 6 partidos (3V 3E).",
+    "El Sheffield Utd ha marcado en 9 de sus últimos 10.",
+    "El Middlesbrough ha encajado en 5 de sus últimos 10.",
+    "Los partidos del Sheffield Utd llevan 2,8 goles de media (últimos 8).",
     "El Sheffield Utd solo ha ganado 1 de sus últimos 5.",
     "El Middlesbrough ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
-     "sel": "1563355|Double Chance|Home/Draw",
-     "texto": "Sheffield Utd o empate",
-     "cuota": 1.67,
-     "prob": 0.47
+     "sel": "1563355|Total - Home|Over 0.5",
+     "texto": "Sheffield Utd marca",
+     "cuota": 1.36,
+     "prob": 0.66
     },
     {
      "sel": "1563355|Corners 1x2|Away",
@@ -100,51 +101,8 @@
     {
      "sel": "1563355|Away Team Total Cards|Over 1.5",
      "texto": "Middlesbrough ve más de 1,5 tarjetas",
-     "cuota": 1.57,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1557536,
-   "fecha": "2026-12-26T16:00",
-   "local": "Tottenham",
-   "visitante": "Bournemouth",
-   "liga": "Premier",
-   "datos": [
-    "El Tottenham no ha perdido en 7 de sus últimos 10.",
-    "El Bournemouth no ha ganado ninguno de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1557536|Home Player Shots|James Maddison - 2",
-     "texto": "James Maddison: 2+ tiros",
-     "cuota": 1.5,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557536|Home Player Shots On Target Total|James Maddison - 1",
-     "texto": "James Maddison: 1+ tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557536|Home Team Total Cards|Over 1.5",
-     "texto": "Tottenham ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.57
-    },
-    {
-     "sel": "1557536|Double Chance|Home/Draw",
-     "texto": "Tottenham o empate",
-     "cuota": 1.36,
-     "prob": 0.49
-    },
-    {
-     "sel": "1557536|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Tottenham–Bournemouth",
      "cuota": 1.62,
-     "prob": 0.46
+     "prob": 0.44
     }
    ]
   },
@@ -175,11 +133,11 @@
    "visitante": "Brentford",
    "liga": "Premier",
    "datos": [
+    "Ipswich descarta a Barry y busca un nuevo entrenador (KarloBag.eu)",
+    "La cuota de que gane Brentford ha bajado de 1,8 a 1,65: el mercado lo ve más claro",
     "El Ipswich no ha ganado ninguno de sus últimos 5.",
     "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Brentford llevan 2,9 goles de media (últimos 8).",
-    "El Brentford ha ganado 4 de sus últimos 10.",
-    "El Ipswich no ha ganado en sus 10 últimos."
+    "Los partidos del Brentford llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -209,7 +167,7 @@
     {
      "sel": "1557533|Total - Away|Over 1.5",
      "texto": "Brentford marca 2 o más",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "prob": 0.39
     }
    ]
@@ -231,137 +189,85 @@
    ]
   },
   {
-   "partido_id": 1563350,
+   "partido_id": 1557536,
    "fecha": "2026-12-26T16:00",
-   "local": "Charlton",
-   "visitante": "Southampton",
-   "liga": "Championship",
+   "local": "Tottenham",
+   "visitante": "Bournemouth",
+   "liga": "Premier",
    "datos": [
-    "El Charlton ha marcado en 6 de sus últimos 10.",
-    "El Southampton ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Charlton llevan 2,5 goles de media (últimos 8).",
-    "El Charlton solo ha ganado 1 de sus últimos 5."
+    "El Tottenham no ha perdido en 7 de sus últimos 10.",
+    "El Bournemouth no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
     {
-     "sel": "1563350|Total - Home|Over 0.5",
-     "texto": "Charlton marca",
-     "cuota": 1.36,
-     "prob": 0.64
-    },
-    {
-     "sel": "1563350|Shots.1x2|Away",
-     "texto": "Southampton hace más tiros",
-     "cuota": 1.5,
-     "prob": 0.56
-    },
-    {
-     "sel": "1563350|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners en Charlton–Southampton",
-     "cuota": 1.67,
-     "prob": 0.5
-    },
-    {
-     "sel": "1563350|Corners 1x2|Away",
-     "texto": "Southampton hace más córners",
-     "cuota": 1.57,
-     "prob": 0.48
-    },
-    {
-     "sel": "1563350|ShotOnTarget 1x2|Away",
-     "texto": "Southampton hace más tiros a puerta",
-     "cuota": 1.44,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1563356,
-   "fecha": "2026-12-26T16:00",
-   "local": "Stoke City",
-   "visitante": "Wrexham",
-   "liga": "Championship",
-   "datos": [
-    "El Stoke City no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "Los partidos del Stoke City llevan 2,2 goles de media (últimos 8).",
-    "Los partidos del Wrexham llevan 1,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563356|Shots.1x2|Home",
-     "texto": "Stoke City hace más tiros",
-     "cuota": 1.73,
-     "prob": 0.63
-    },
-    {
-     "sel": "1563356|Home Player Shots|Ethan Galbraith - 1",
-     "texto": "Ethan Galbraith: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.62
-    },
-    {
-     "sel": "1563356|Goals Over/Under - Second Half|Over 0.5",
-     "texto": "Gol en la 2ª parte del Stoke City–Wrexham",
-     "cuota": 1.36,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563356|Home Team Total Cards|Over 1.5",
-     "texto": "Stoke City ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.56
-    },
-    {
-     "sel": "1563356|Total - Away|Over 0.5",
-     "texto": "Wrexham marca",
-     "cuota": 1.57,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1563357,
-   "fecha": "2026-12-26T16:00",
-   "local": "West Ham",
-   "visitante": "Norwich",
-   "liga": "Championship",
-   "datos": [
-    "El West Ham ha ganado 3 de sus últimos 5 partidos.",
-    "El Norwich solo ha ganado 1 de sus últimos 5.",
-    "El Norwich ha marcado en sus 10 últimos.",
-    "El West Ham ha encajado en 7 de sus últimos 10.",
-    "Los partidos del West Ham llevan 1,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563357|Corners 1x2|Home",
-     "texto": "West Ham hace más córners",
+     "sel": "1557536|Home Player Shots|James Maddison - 2",
+     "texto": "James Maddison: 2+ tiros",
      "cuota": 1.36,
      "prob": 0.6
     },
     {
-     "sel": "1563357|Home Player Shots On Target Total|Divine Mukasa - 1",
-     "texto": "Divine Mukasa: 1+ tiros a puerta",
+     "sel": "1557536|Home Player Shots On Target Total|James Maddison - 1",
+     "texto": "James Maddison: 1+ tiros a puerta",
      "cuota": 1.73,
+     "prob": 0.59
+    },
+    {
+     "sel": "1557536|Home Team Total Cards|Over 1.5",
+     "texto": "Tottenham ve más de 1,5 tarjetas",
+     "cuota": 1.62,
      "prob": 0.58
     },
     {
-     "sel": "1563357|Total - Away|Over 0.5",
-     "texto": "Norwich marca",
+     "sel": "1557536|Double Chance|Home/Draw",
+     "texto": "Tottenham o empate",
+     "cuota": 1.36,
+     "prob": 0.49
+    },
+    {
+     "sel": "1557536|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Tottenham–Bournemouth",
+     "cuota": 1.62,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563352,
+   "fecha": "2026-12-26T16:00",
+   "local": "Portsmouth",
+   "visitante": "Watford",
+   "liga": "Championship",
+   "datos": [
+    "El Watford no ha ganado fuera en sus últimos 6 partidos.",
+    "El Watford solo ha ganado 1 de sus últimos 5.",
+    "El Watford ha marcado en 6 de sus últimos 10.",
+    "El Portsmouth ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Portsmouth llevan 1,5 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563352|Shots.1x2|Home",
+     "texto": "Portsmouth hace más tiros",
      "cuota": 1.4,
-     "prob": 0.52
+     "prob": 0.65
     },
     {
-     "sel": "1563357|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del West Ham–Norwich",
-     "cuota": 1.8,
-     "prob": 0.5
+     "sel": "1563352|Away Player Shots|Iker Bravo - 2",
+     "texto": "Iker Bravo: 2+ tiros",
+     "cuota": 1.5,
+     "prob": 0.6
     },
     {
-     "sel": "1563357|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en West Ham–Norwich",
-     "cuota": 1.8,
-     "prob": 0.47
+     "sel": "1563352|Home Team Total Cards|Over 1.5",
+     "texto": "Portsmouth ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563352|Total - Away|Over 0.5",
+     "texto": "Watford marca",
+     "cuota": 1.53,
+     "prob": 0.48
     }
    ]
   },
@@ -394,85 +300,6 @@
      "texto": "Ambos marcan en Preston–Derby",
      "cuota": 1.73,
      "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1563352,
-   "fecha": "2026-12-26T16:00",
-   "local": "Portsmouth",
-   "visitante": "Watford",
-   "liga": "Championship",
-   "datos": [
-    "El Watford no ha ganado fuera en sus últimos 6 partidos.",
-    "El Watford solo ha ganado 1 de sus últimos 5.",
-    "El Watford ha marcado en 6 de sus últimos 10.",
-    "El Portsmouth ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Portsmouth llevan 1,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563352|Shots.1x2|Home",
-     "texto": "Portsmouth hace más tiros",
-     "cuota": 1.4,
-     "prob": 0.65
-    },
-    {
-     "sel": "1563352|Away Player Shots|Iker Bravo - 2",
-     "texto": "Iker Bravo: 2+ tiros",
-     "cuota": 1.67,
-     "prob": 0.59
-    },
-    {
-     "sel": "1563352|Home Team Total Cards|Over 1.5",
-     "texto": "Portsmouth ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563352|Total - Away|Over 0.5",
-     "texto": "Watford marca",
-     "cuota": 1.53,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1563349,
-   "fecha": "2026-12-26T16:00",
-   "local": "Cardiff",
-   "visitante": "Millwall",
-   "liga": "Championship",
-   "datos": [
-    "El Cardiff ha ganado 3 de sus últimos 5 partidos.",
-    "El Millwall solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8).",
-    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563349|Corners 1x2|Home",
-     "texto": "Cardiff hace más córners",
-     "cuota": 1.5,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563349|ShotOnTarget 1x2|Home",
-     "texto": "Cardiff hace más tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.54
-    },
-    {
-     "sel": "1563349|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Cardiff–Millwall",
-     "cuota": 1.62,
-     "prob": 0.52
-    },
-    {
-     "sel": "1563349|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Cardiff–Millwall",
-     "cuota": 1.4,
-     "prob": 0.5
     }
    ]
   },
@@ -517,48 +344,6 @@
      "texto": "West Brom hace más de 5,5 córners",
      "cuota": 1.73,
      "prob": 0.58
-    }
-   ]
-  },
-  {
-   "partido_id": 1563358,
-   "fecha": "2026-12-26T16:00",
-   "local": "Wolves",
-   "visitante": "Swansea",
-   "liga": "Championship",
-   "datos": [
-    "El Wolves no ha perdido en casa en sus últimos 6 partidos (5V 1E)."
-   ],
-   "picks": [
-    {
-     "sel": "1563358|Home Player Shots On Target Total|Adam Armstrong - 1",
-     "texto": "Adam Armstrong: 1+ tiros a puerta",
-     "cuota": 1.5,
-     "prob": 0.6
-    },
-    {
-     "sel": "1563358|Home Player Shots|Ladislav Krejci - 1",
-     "texto": "Ladislav Krejci: 1+ tiros",
-     "cuota": 1.44,
-     "prob": 0.59
-    },
-    {
-     "sel": "1563358|Home Team Total Cards|Over 1.5",
-     "texto": "Wolves ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563358|Corners 1x2|Home",
-     "texto": "Wolves hace más córners",
-     "cuota": 1.4,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563358|Away Corners Over/Under|Over 3.5",
-     "texto": "Swansea hace más de 3,5 córners",
-     "cuota": 1.62,
-     "prob": 0.55
     }
    ]
   },
@@ -640,13 +425,235 @@
      "sel": "1563347|Both Teams Score|Yes",
      "texto": "Ambos marcan en Blackburn–Birmingham",
      "cuota": 1.67,
-     "prob": 0.45
+     "prob": 0.44
     },
     {
      "sel": "1563347|ShotOnTarget 1x2|Away",
      "texto": "Birmingham hace más tiros a puerta",
      "cuota": 1.73,
      "prob": 0.42
+    }
+   ]
+  },
+  {
+   "partido_id": 1563358,
+   "fecha": "2026-12-26T16:00",
+   "local": "Wolves",
+   "visitante": "Swansea",
+   "liga": "Championship",
+   "datos": [
+    "El Wolves no ha perdido en casa en sus últimos 6 partidos (5V 1E)."
+   ],
+   "picks": [
+    {
+     "sel": "1563358|Home Player Shots On Target Total|Adam Armstrong - 1",
+     "texto": "Adam Armstrong: 1+ tiros a puerta",
+     "cuota": 1.5,
+     "prob": 0.6
+    },
+    {
+     "sel": "1563358|Home Player Shots|Ladislav Krejci - 1",
+     "texto": "Ladislav Krejci: 1+ tiros",
+     "cuota": 1.44,
+     "prob": 0.59
+    },
+    {
+     "sel": "1563358|Home Team Total Cards|Over 1.5",
+     "texto": "Wolves ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563358|Corners 1x2|Home",
+     "texto": "Wolves hace más córners",
+     "cuota": 1.4,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563358|Away Corners Over/Under|Over 3.5",
+     "texto": "Swansea hace más de 3,5 córners",
+     "cuota": 1.62,
+     "prob": 0.55
+    }
+   ]
+  },
+  {
+   "partido_id": 1563349,
+   "fecha": "2026-12-26T16:00",
+   "local": "Cardiff",
+   "visitante": "Millwall",
+   "liga": "Championship",
+   "datos": [
+    "El Cardiff ha ganado 3 de sus últimos 5 partidos.",
+    "El Millwall solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8).",
+    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563349|Corners 1x2|Home",
+     "texto": "Cardiff hace más córners",
+     "cuota": 1.5,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563349|ShotOnTarget 1x2|Home",
+     "texto": "Cardiff hace más tiros a puerta",
+     "cuota": 1.73,
+     "prob": 0.54
+    },
+    {
+     "sel": "1563349|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Cardiff–Millwall",
+     "cuota": 1.67,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563349|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Cardiff–Millwall",
+     "cuota": 1.4,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563349|Double Chance|Home/Draw",
+     "texto": "Cardiff o empate",
+     "cuota": 1.36,
+     "prob": 0.5
+    }
+   ]
+  },
+  {
+   "partido_id": 1563356,
+   "fecha": "2026-12-26T16:00",
+   "local": "Stoke City",
+   "visitante": "Wrexham",
+   "liga": "Championship",
+   "datos": [
+    "El Stoke City no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
+    "Los partidos del Stoke City llevan 2,2 goles de media (últimos 8).",
+    "Los partidos del Wrexham llevan 1,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563356|Shots.1x2|Home",
+     "texto": "Stoke City hace más tiros",
+     "cuota": 1.73,
+     "prob": 0.63
+    },
+    {
+     "sel": "1563356|Home Player Shots|Ethan Galbraith - 1",
+     "texto": "Ethan Galbraith: 1+ tiros",
+     "cuota": 1.4,
+     "prob": 0.62
+    },
+    {
+     "sel": "1563356|Home Player Shots On Target Total|Jack McGlynn - 1",
+     "texto": "Jack McGlynn: 1+ tiros a puerta",
+     "cuota": 1.73,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563356|Goals Over/Under - Second Half|Over 0.5",
+     "texto": "Gol en la 2ª parte del Stoke City–Wrexham",
+     "cuota": 1.36,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563356|Home Team Total Cards|Over 1.5",
+     "texto": "Stoke City ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.56
+    }
+   ]
+  },
+  {
+   "partido_id": 1563357,
+   "fecha": "2026-12-26T16:00",
+   "local": "West Ham",
+   "visitante": "Norwich",
+   "liga": "Championship",
+   "datos": [
+    "Norwich nombra a Tomasson como técnico interino tras el diagnóstico de cáncer de Clement (laparadoja.com.mx)",
+    "El West Ham ha ganado 3 de sus últimos 5 partidos.",
+    "El Norwich solo ha ganado 1 de sus últimos 5.",
+    "El Norwich ha marcado en sus 10 últimos.",
+    "El West Ham ha encajado en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563357|Corners 1x2|Home",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.36,
+     "prob": 0.6
+    },
+    {
+     "sel": "1563357|Home Player Shots On Target Total|Divine Mukasa - 1",
+     "texto": "Divine Mukasa: 1+ tiros a puerta",
+     "cuota": 1.73,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563357|Total - Away|Over 0.5",
+     "texto": "Norwich marca",
+     "cuota": 1.4,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563357|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del West Ham–Norwich",
+     "cuota": 1.8,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563357|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en West Ham–Norwich",
+     "cuota": 1.8,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1563350,
+   "fecha": "2026-12-26T16:00",
+   "local": "Charlton",
+   "visitante": "Southampton",
+   "liga": "Championship",
+   "datos": [
+    "El Charlton ha marcado en 6 de sus últimos 10.",
+    "El Southampton ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Charlton llevan 2,5 goles de media (últimos 8).",
+    "El Charlton solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1563350|Total - Home|Over 0.5",
+     "texto": "Charlton marca",
+     "cuota": 1.36,
+     "prob": 0.64
+    },
+    {
+     "sel": "1563350|Shots.1x2|Away",
+     "texto": "Southampton hace más tiros",
+     "cuota": 1.5,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563350|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners en Charlton–Southampton",
+     "cuota": 1.67,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563350|Corners 1x2|Away",
+     "texto": "Southampton hace más córners",
+     "cuota": 1.57,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563350|ShotOnTarget 1x2|Away",
+     "texto": "Southampton hace más tiros a puerta",
+     "cuota": 1.44,
+     "prob": 0.46
     }
    ]
   },
@@ -693,6 +700,12 @@
    ],
    "picks": [
     {
+     "sel": "1557535|Shots.1x2|Away",
+     "texto": "Manchester City hace más tiros",
+     "cuota": 1.4,
+     "prob": 0.58
+    },
+    {
      "sel": "1557535|Player Fouls Committed|Ruben Dias - 1",
      "texto": "Ruben Dias comete 1+ faltas",
      "cuota": 1.44,
@@ -715,55 +728,6 @@
      "texto": "Manchester City hace más tiros a puerta",
      "cuota": 1.44,
      "prob": 0.44
-    }
-   ]
-  }
- ],
- "2026-12-23": [
-  {
-   "partido_id": 1576571,
-   "fecha": "2026-12-23T19:00",
-   "local": "Portimonense",
-   "visitante": "Lusitânia Lourosa",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Lusitânia Lourosa ha marcado en 9 de sus últimos 10.",
-    "El Portimonense ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Portimonense llevan 1,1 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576571|Total - Away|Over 0.5",
-     "texto": "Lusitânia Lourosa marca",
-     "cuota": 1.4,
-     "prob": 0.52
-    }
-   ]
-  },
-  {
-   "partido_id": 1576572,
-   "fecha": "2026-12-23T21:15",
-   "local": "Tondela",
-   "visitante": "Benfica B",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Benfica B ha marcado en 7 de sus últimos 10.",
-    "El Tondela ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Tondela llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Benfica B llevan 2,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576572|Total - Away|Over 0.5",
-     "texto": "Benfica B marca",
-     "cuota": 1.4,
-     "prob": 0.52
-    },
-    {
-     "sel": "1576572|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Tondela–Benfica B",
-     "cuota": 1.73,
-     "prob": 0.51
     }
    ]
   }
@@ -804,24 +768,16 @@
    "visitante": "Chelsea",
    "liga": "Premier",
    "datos": [
-    "El Coventry ha marcado en 7 de sus últimos 10.",
-    "El Chelsea ha encajado en 8 de sus últimos 10.",
     "Los partidos del Coventry llevan 3,8 goles de media (últimos 8).",
     "Los partidos del Chelsea llevan 3,4 goles de media (últimos 8).",
     "El Coventry solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
-     "sel": "1557528|Total - Home|Over 0.5",
-     "texto": "Coventry marca",
-     "cuota": 1.4,
-     "prob": 0.64
-    },
-    {
      "sel": "1557528|Home Team Total Cards|Over 1.5",
      "texto": "Coventry ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "prob": 0.59
+     "cuota": 1.67,
+     "prob": 0.58
     },
     {
      "sel": "1557528|Goals Over/Under - Second Half|Over 1.5",
@@ -832,13 +788,19 @@
     {
      "sel": "1557528|Corners 1x2|Away",
      "texto": "Chelsea hace más córners",
-     "cuota": 1.44,
-     "prob": 0.48
+     "cuota": 1.5,
+     "prob": 0.47
+    },
+    {
+     "sel": "1557528|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Coventry–Chelsea",
+     "cuota": 1.73,
+     "prob": 0.47
     },
     {
      "sel": "1557528|Both Teams Score|Yes",
      "texto": "Ambos marcan en Coventry–Chelsea",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "prob": 0.47
     }
    ]
@@ -933,8 +895,8 @@
     {
      "sel": "1557534|Home Team Total Cards|Over 1.5",
      "texto": "Manchester United ve más de 1,5 tarjetas",
-     "cuota": 1.57,
-     "prob": 0.57
+     "cuota": 1.73,
+     "prob": 0.56
     },
     {
      "sel": "1557534|Both Teams Score|Yes",
@@ -945,25 +907,38 @@
    ]
   },
   {
+   "partido_id": 1576579,
+   "fecha": "2026-12-27T19:00",
+   "local": "Felgueiras 1932",
+   "visitante": "Academica",
+   "liga": "Segunda Liga",
+   "datos": [
+    "El Academica ha marcado en 7 de sus últimos 10.",
+    "El Felgueiras 1932 ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Felgueiras 1932 llevan 3,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1576579|Total - Away|Over 0.5",
+     "texto": "Academica marca",
+     "cuota": 1.4,
+     "prob": 0.51
+    }
+   ]
+  },
+  {
    "partido_id": 1557529,
    "fecha": "2026-12-27T20:00",
    "local": "Crystal Palace",
    "visitante": "Arsenal",
    "liga": "Premier",
    "datos": [
-    "El Crystal Palace ha marcado en sus 10 últimos.",
-    "El Arsenal ha encajado en 9 de sus últimos 10.",
     "Los partidos del Crystal Palace llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).",
-    "El Arsenal ha marcado 2 o más en 6 de sus últimos 10."
+    "El Arsenal ha marcado 2 o más en 6 de sus últimos 10.",
+    "El Crystal Palace ha encajado 2 o más en 7 de sus últimos 10."
    ],
    "picks": [
-    {
-     "sel": "1557529|Total - Home|Over 0.5",
-     "texto": "Crystal Palace marca",
-     "cuota": 1.57,
-     "prob": 0.6
-    },
     {
      "sel": "1557529|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Crystal Palace–Arsenal",
@@ -971,9 +946,15 @@
      "prob": 0.5
     },
     {
+     "sel": "1557529|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Crystal Palace–Arsenal",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
+    {
      "sel": "1557529|Both Teams Score|Yes",
      "texto": "Ambos marcan en Crystal Palace–Arsenal",
-     "cuota": 1.75,
+     "cuota": 1.8,
      "prob": 0.43
     },
     {
@@ -985,8 +966,34 @@
     {
      "sel": "1557529|Away Team Total Cards|Over 1.5",
      "texto": "Arsenal ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.37
+     "cuota": 1.73,
+     "prob": 0.36
+    }
+   ]
+  },
+  {
+   "partido_id": 1576582,
+   "fecha": "2026-12-27T21:30",
+   "local": "Farense",
+   "visitante": "Portimonense",
+   "liga": "Segunda Liga",
+   "datos": [
+    "El Portimonense ha marcado en 4 de sus últimos 10.",
+    "El Farense ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Farense llevan 1,9 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1576582|Total - Away|Over 0.5",
+     "texto": "Portimonense marca",
+     "cuota": 1.44,
+     "prob": 0.48
+    },
+    {
+     "sel": "1576582|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Farense–Portimonense",
+     "cuota": 1.73,
+     "prob": 0.47
     }
    ]
   }

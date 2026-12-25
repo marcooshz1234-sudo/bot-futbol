@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24 23:49",
+ "generado": "2026-12-25 06:21",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -9,32 +9,6 @@
  "dias": {
   "2026-12-26": {
    "picks": [
-    {
-     "partido_id": 1557536,
-     "fecha": "2026-12-26T16:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Tottenham",
-     "visitante": "Bournemouth",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Tottenham ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "frecuencia": 0.75,
-     "ventaja": 0.172,
-     "detalle": "Tottenham 7/10 · Bournemouth (en contra) 8/10",
-     "valor_mercado": 0.068,
-     "movimiento": -0.039,
-     "cuota_inicial": 1.8,
-     "posiciones": [
-      12,
-      11,
-      20
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.591
-    },
     {
      "partido_id": 1563358,
      "fecha": "2026-12-26T16:00",
@@ -231,32 +205,6 @@
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1557536,
-     "fecha": "2026-12-26T16:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Tottenham",
-     "visitante": "Bournemouth",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Tottenham ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "frecuencia": 0.75,
-     "ventaja": 0.172,
-     "detalle": "Tottenham 7/10 · Bournemouth (en contra) 8/10",
-     "valor_mercado": 0.068,
-     "movimiento": -0.039,
-     "cuota_inicial": 1.8,
-     "posiciones": [
-      12,
-      11,
-      20
-     ],
-     "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.591
-    },
-    {
      "partido_id": 1563358,
      "fecha": "2026-12-26T16:00",
      "competicion": "Championship",
@@ -361,39 +309,41 @@
      ],
      "contexto": "mejor_lejos_medio",
      "prob_aprendida": 0.613
+    },
+    {
+     "partido_id": 1557536,
+     "fecha": "2026-12-26T16:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Tottenham",
+     "visitante": "Bournemouth",
+     "mercado": "Home Player Shots On Target Total",
+     "opcion": "James Maddison - 1",
+     "cuota": 1.73,
+     "frecuencia": 0.833,
+     "ventaja": 0.255,
+     "tipo": "jugador",
+     "jugador": "James Maddison",
+     "equipo": "Tottenham",
+     "jugador_id": 18784,
+     "campo": "a_puerta",
+     "n": 1,
+     "texto": "James Maddison: 1+ tiros a puerta",
+     "detalle": "James Maddison 5/6",
+     "temporada": "5/6",
+     "posiciones": [
+      12,
+      11,
+      20
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.564
     }
    ],
    "combis": {
     "segura": null,
-    "cuota_3": null,
-    "loca": {
+    "cuota_3": {
      "picks": [
-      {
-       "partido_id": 1557536,
-       "fecha": "2026-12-26T16:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Tottenham",
-       "visitante": "Bournemouth",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Tottenham ve más de 1,5 tarjetas",
-       "cuota": 1.73,
-       "frecuencia": 0.75,
-       "ventaja": 0.172,
-       "detalle": "Tottenham 7/10 · Bournemouth (en contra) 8/10",
-       "valor_mercado": 0.068,
-       "movimiento": -0.039,
-       "cuota_inicial": 1.8,
-       "posiciones": [
-        12,
-        11,
-        20
-       ],
-       "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.591
-      },
       {
        "partido_id": 1563358,
        "fecha": "2026-12-26T16:00",
@@ -448,30 +398,6 @@
        "prob_aprendida": 0.665
       },
       {
-       "partido_id": 1563352,
-       "fecha": "2026-12-26T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Portsmouth",
-       "visitante": "Watford",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Portsmouth ve más de 1,5 tarjetas",
-       "cuota": 1.67,
-       "frecuencia": 0.75,
-       "ventaja": 0.151,
-       "detalle": "Portsmouth 8/10 · Watford (en contra) 7/10",
-       "valor_mercado": -0.018,
-       "posiciones": [
-        14,
-        20,
-        24
-       ],
-       "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.61
-      },
-      {
        "partido_id": 1563356,
        "fecha": "2026-12-26T16:00",
        "competicion": "Championship",
@@ -501,8 +427,9 @@
        "prob_aprendida": 0.613
       }
      ],
-     "cuota": 8.96
+     "cuota": 3.1
     },
+    "loca": null,
     "doble": null
    },
    "estilos": {
@@ -523,7 +450,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.15,
        "detalle": "Lincoln 7/10 · West Brom 6/10",
-       "valor_mercado": -0.01,
+       "valor_mercado": 0.0,
        "posiciones": [
         19,
         3,
@@ -547,7 +474,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.151,
        "detalle": "Charlton 6/10 · Southampton 9/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": -0.006,
        "posiciones": [
         17,
         5,
@@ -557,33 +484,31 @@
        "prob_aprendida": 0.619
       },
       {
-       "partido_id": 1563358,
+       "partido_id": 1563352,
        "fecha": "2026-12-26T16:00",
        "competicion": "Championship",
        "liga_id": 40,
-       "local": "Wolves",
-       "visitante": "Swansea",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Wolves–Swansea",
-       "cuota": 1.73,
-       "frecuencia": 0.7,
-       "ventaja": 0.122,
-       "detalle": "Wolves 6/10 · Swansea 8/10",
-       "valor_mercado": -0.017,
-       "prob_xg": 0.597,
-       "xg_esperado": 3.09,
+       "local": "Portsmouth",
+       "visitante": "Watford",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Portsmouth ve más de 1,5 tarjetas",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Portsmouth 8/10 · Watford (en contra) 7/10",
+       "valor_mercado": -0.018,
        "posiciones": [
-        2,
-        7,
+        14,
+        20,
         24
        ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.582
+       "contexto": "mejor_lejos_abajo",
+       "prob_aprendida": 0.61
       }
      ],
-     "cuota": 5.78,
+     "cuota": 5.58,
      "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
      "liga": "Championship"
     },
@@ -628,7 +553,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.176,
        "detalle": "Newcastle 7/10 · Manchester City 7/10",
-       "valor_mercado": -0.03,
+       "valor_mercado": -0.021,
        "movimiento": -0.068,
        "cuota_inicial": 2.05,
        "posiciones": [
@@ -654,7 +579,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.094,
        "detalle": "Lincoln 7/10 · West Brom 6/10",
-       "valor_mercado": -0.006,
+       "valor_mercado": 0.011,
        "posiciones": [
         19,
         3,

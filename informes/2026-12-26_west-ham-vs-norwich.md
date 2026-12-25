@@ -1,10 +1,10 @@
 # West Ham – Norwich
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · London Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 24/12 23:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:19._
 
 ## Cuotas Bet365
-_Actualizadas: 24/12 06:18_
+_Actualizadas: 25/12 06:05_
 
 - **1X2:** 1 **1.73**  ·  X **4.10**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.22**  ·  X2 **2.05**
@@ -32,7 +32,7 @@ _Actualizadas: 24/12 06:18_
     - 9,5: más **1.80** · menos **2.00**
 - **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.60**
 - **Tarjetas más/menos:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.50**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
@@ -52,9 +52,10 @@ _Actualizadas: 24/12 06:18_
     - 3,5: más **1.83** · menos **1.83**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 - **Home Team Total Cards:**
+    - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.50** · menos **1.50**
 - **Away Team Total Cards:**
-    - 2,5: más **1.91** · menos **1.80**
+    - 2,5: más **2.10** · menos **1.67**
 - **Total ShotOnGoal:**
     - 9,5: más **1.91** · menos **1.80**
 - **ShotOnTarget 1x2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.88**
