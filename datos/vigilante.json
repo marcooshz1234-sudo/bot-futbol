@@ -157,9 +157,14 @@
   "bucle-cuotas_frescas-2026122520": "2026-12-25T20:28",
   "bucle-cuotas_frescas-2026122521": "2026-12-25T21:10",
   "bucle-avisos-2026122521": "2026-12-25T21:10",
-  "bucle-combis_semana-2026122521": "2026-12-25T21:10"
+  "bucle-combis_semana-2026122521": "2026-12-25T21:10",
+  "redes-2026-12-26-loca-th-noche-2130-picks-threads": "2026-12-25T21:50"
  },
  "abiertos": [
+  {
+   "clave": "redes-2026-12-26-loca-th-noche-2130-picks-threads",
+   "t": "⏰ No ha salido en threads (21:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+  },
   {
    "clave": "prohibido-2026-12-26-pick-seguro",
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊"
@@ -167,10 +172,6 @@
   {
    "clave": "prensa-1557532-EHaaland",
    "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 4 post(s) de este partido: loca-th-noche-2200-x50, loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
-  },
-  {
-   "clave": "bucle-cuotas_frescas-2026122521",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
   },
   {
    "clave": "bucle-avisos-2026122521",
@@ -181,6 +182,10 @@
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
+   "clave": "bucle-cuotas_frescas-2026122521",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
+  },
+  {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   },
@@ -189,8 +194,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T21:40",
+ "revisado": "2026-12-25T21:50",
  "historial": [
+  {
+   "hora": "2026-12-25T21:50",
+   "t": "⏰ No ha salido en threads (21:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-26-loca-th-noche-2130-picks-threads"
+  },
   {
    "hora": "2026-12-25T21:10",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
@@ -485,11 +495,6 @@
    "hora": "2026-12-24T23:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122423"
-  },
-  {
-   "hora": "2026-12-24T23:06",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122423"
   }
  ]
 }
