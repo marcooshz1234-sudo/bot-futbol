@@ -158,7 +158,10 @@
   "bucle-cuotas_frescas-2026122521": "2026-12-25T21:10",
   "bucle-avisos-2026122521": "2026-12-25T21:10",
   "bucle-combis_semana-2026122521": "2026-12-25T21:10",
-  "redes-2026-12-26-loca-th-noche-2130-picks-threads": "2026-12-25T21:50"
+  "redes-2026-12-26-loca-th-noche-2130-picks-threads": "2026-12-25T21:50",
+  "bucle-avisos-2026122522": "2026-12-25T22:00",
+  "bucle-combis_semana-2026122522": "2026-12-25T22:00",
+  "bucle-cuotas_frescas-2026122522": "2026-12-25T22:00"
  },
  "abiertos": [
   {
@@ -171,18 +174,18 @@
   },
   {
    "clave": "prensa-1557532-EHaaland",
-   "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 4 post(s) de este partido: loca-th-noche-2200-x50, loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
+   "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 3 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
   },
   {
-   "clave": "bucle-avisos-2026122521",
+   "clave": "bucle-avisos-2026122522",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122521",
+   "clave": "bucle-combis_semana-2026122522",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122521",
+   "clave": "bucle-cuotas_frescas-2026122522",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
@@ -194,8 +197,23 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T21:50",
+ "revisado": "2026-12-25T22:00",
  "historial": [
+  {
+   "hora": "2026-12-25T22:00",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122522"
+  },
+  {
+   "hora": "2026-12-25T22:00",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122522"
+  },
+  {
+   "hora": "2026-12-25T22:00",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026122522"
+  },
   {
    "hora": "2026-12-25T21:50",
    "t": "⏰ No ha salido en threads (21:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -480,21 +498,6 @@
    "hora": "2026-12-25T00:49",
    "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 2 post(s) de este partido: ganadores-premier, escalera",
    "k": "prensa-1557535-67799274"
-  },
-  {
-   "hora": "2026-12-25T00:07",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122500"
-  },
-  {
-   "hora": "2026-12-25T00:07",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026122500"
-  },
-  {
-   "hora": "2026-12-24T23:06",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122423"
   }
  ]
 }
