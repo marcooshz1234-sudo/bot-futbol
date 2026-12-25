@@ -176,19 +176,21 @@
   "bucle-avisos-2026122501": "2026-12-25T01:08",
   "bucle-combis_semana-2026122501": "2026-12-25T01:08",
   "bucle-avisos-2026122502": "2026-12-25T02:10",
-  "bucle-combis_semana-2026122502": "2026-12-25T02:10"
+  "bucle-combis_semana-2026122502": "2026-12-25T02:10",
+  "bucle-combis_semana-2026122503": "2026-12-25T03:01",
+  "bucle-avisos-2026122503": "2026-12-25T03:01"
  },
  "abiertos": [
   {
    "clave": "prensa-1557532-EHaaland",
-   "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-premier"
+   "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-5"
   },
   {
-   "clave": "bucle-combis_semana-2026122502",
+   "clave": "bucle-combis_semana-2026122503",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122502",
+   "clave": "bucle-avisos-2026122503",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -196,8 +198,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-25T02:51",
+ "revisado": "2026-12-25T03:01",
  "historial": [
+  {
+   "hora": "2026-12-25T03:01",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122503"
+  },
+  {
+   "hora": "2026-12-25T03:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122503"
+  },
   {
    "hora": "2026-12-25T02:10",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -487,16 +499,6 @@
    "hora": "2026-12-24T01:03",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122401"
-  },
-  {
-   "hora": "2026-12-24T01:03",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122401"
-  },
-  {
-   "hora": "2026-12-24T00:21",
-   "t": "🔧 El paso «avisos» del bot ha fallado 7 veces en la última hora",
-   "k": "bucle-avisos-2026122400"
   }
  ]
 }
