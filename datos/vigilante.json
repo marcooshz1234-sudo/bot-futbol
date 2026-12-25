@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-25",
  "vistos": {
-  "bucle-avisos-2026122223": "2026-12-22T23:04",
   "bucle-avisos-2026122300": "2026-12-23T00:04",
   "bucle-directo-2026122300": "2026-12-23T00:14",
   "claves-2026-12-20": "2026-12-23T00:25",
@@ -186,8 +185,8 @@
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊"
   },
   {
-   "clave": "prensa-1557532-4c4b1c99",
-   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 3 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
+   "clave": "prensa-1557533-TBarry",
+   "t": "📰 Ipswich–Brentford: «Ipswich descarta a Barry y busca un nuevo entrenador» (KarloBag.eu) · tenemos 4 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-4, combi-tres"
   },
   {
    "clave": "prensa-1557532-EHaaland",
@@ -198,16 +197,16 @@
    "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 4 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro, escalera"
   },
   {
+   "clave": "bucle-avisos-2026122523",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+  },
+  {
    "clave": "bucle-combis_semana-2026122523",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122523",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
-  },
-  {
    "clave": "bucle-cuotas_frescas-2026122523",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -218,7 +217,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T23:01",
+ "revisado": "2026-12-25T23:11",
  "historial": [
   {
    "hora": "2026-12-25T23:01",
