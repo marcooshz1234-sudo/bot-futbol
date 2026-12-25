@@ -1,7 +1,7 @@
 # Burnley – Sheffield Utd
 **Championship** · Regular Season - 25 · 01/01/2027 18:30 (hora España) · Turf Moor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

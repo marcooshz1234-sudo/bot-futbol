@@ -1,58 +1,91 @@
 # Preston – Derby
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Deepdale
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
-_Actualizadas: 22/12 07:51_
+_Actualizadas: 25/12 13:41_
 
-- **1X2:** 1 **2.38**  ·  X **3.40**  ·  2 **2.80**
-- **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.53**
-- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **1X2:** 1 **2.45**  ·  X **3.25**  ·  2 **2.87**
+- **Doble oportunidad:** 12 **1.33**  ·  1X **1.40**  ·  X2 **1.53**
+- **Ambos marcan:** No **1.90**  ·  Sí **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.28** · menos **3.75**
-    - 2,5: más **1.91** · menos **1.91**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.30** · menos **3.50**
+    - 2,5: más **1.90** · menos **1.90**
     - 3,5: más **3.40** · menos **1.33**
-    - 4,5: más **6.00** · menos **1.12**
+    - 4,5: más **6.50** · menos **1.11**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.37** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del visitante:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 10,5: más **1.73** · menos **2.00**
+    - 1,5: más **–** · menos **101.00**
+    - 6,5: más **1.06** · menos **10.00**
+    - 7,5: más **1.14** · menos **5.50**
+    - 8,5: más **1.25** · menos **3.75**
+    - 9,5: más **1.44** · menos **2.62**
+    - 10,5: más **1.72** · menos **2.00**
     - 11: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **1.91**  ·  X **8.50**  ·  2 **2.10**
-- **1X2 descanso:** 1 **3.00**  ·  X **2.20**  ·  2 **3.40**
+    - 11,5: más **2.20** · menos **1.61**
+    - 12,5: más **2.75** · menos **1.40**
+    - 13,5: más **3.75** · menos **1.25**
+    - 14,5: más **5.50** · menos **1.14**
+    - 15,5: más **8.00** · menos **1.08**
+    - 16,5: más **12.00** · menos **1.04**
+- **Córners 1X2:** 2 **2.10**  ·  1 **1.90**  ·  X **8.50**
+- **1X2 descanso:** 2 **3.50**  ·  1 **3.10**  ·  X **2.10**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **11.00** · menos **1.05**
-- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
-- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.73**  ·  2 **1.83**
-- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **4.00**
-- **Win Both Halves:** 1 **8.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **11.00**  ·  Away/No **5.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** No **1.18**  ·  Sí **4.50**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.72**  ·  2 **1.90**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.33**
+- **Win Both Halves:** 1 **9.00**  ·  2 **11.00**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.91** · menos **1.80**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.07** · menos **7.50**
+    - 3,5: más **1.22** · menos **4.00**
+    - 4,5: más **1.50** · menos **2.50**
+    - 5,5: más **1.90** · menos **1.80**
+    - 6,5: más **2.62** · menos **1.44**
+    - 7,5: más **3.75** · menos **1.22**
+    - 8,5: más **6.00** · menos **1.11**
+    - 9,5: más **9.00** · menos **1.05**
+    - 11,5: más **19.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 5,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **1.85**
-- **Away Player Shots On Target Total:** Max Johnston **15.00**  ·  Bobby Clark **41.00**  ·  Andrija Vukcevic **67.00**  ·  Sammie Szmodics **29.00**  ·  Alistair McCann **67.00**  ·  Jordan Thompson **41.00**  ·  Jack Robinson **26.00**  ·  Dion Sanderson **29.00**  ·  Liam Lindsay **9.50**  ·  Leo Leroy **51.00**  ·  George Gryba **9.50**  ·  Delano Burgzorg **41.00**  ·  Carlton Morris **7.50**  ·  Alex Mowatt **67.00**  ·  Matt Clarke **17.00**  ·  Callum Lang **17.00**  ·  Shane Duffy **12.00**  ·  Andrew Moran **23.00**  ·  Lewis Gibson **23.00**  ·  Ryan Hedges **41.00**  ·  Brad Potts **17.00**  ·  Andrew Hughes **13.00**  ·  Jordan Storey **10.00**  ·  Rhian Brewster **26.00**  ·  Joe Ward **51.00**  ·  Corey Blackett-Taylor **34.00**  ·  Eiran Cashin **29.00**  ·  Ryan Nyambe **81.00**  ·  Pol Valentin **81.00**  ·  David Ozoh **34.00**  ·  Caleb Wiley **51.00**  ·  Lewis Travis **51.00**  ·  Mohammed Fuseini **23.00**  ·  Oliver Lukic **51.00**  ·  Alfie Devine **26.00**  ·  Odeluga Offiah **41.00**  ·  Greg Docherty **51.00**  ·  Thierry Small **29.00**  ·  Oscar Fraulo **41.00**  ·  Lars-Jorgen Salvesen **6.00**  ·  Harrison Clarke **34.00**  ·  Jusef Erabi **12.00**  ·  Filip Bilbija **17.00**  ·  Patrick Agyemang **10.00**  ·  Rio Canoville **23.00**  ·  Charlie Smith **67.00**  ·  Raymond Offor **19.00**  ·  Justin Oguntolu **23.00**  ·  Nathan Snowball **11.00**  ·  Kacper Pasiek **81.00**  ·  Stanley Mills **67.00**
-- **Anytime Goal Scorer:** Max Johnston **10.00**  ·  Bobby Clark **4.33**  ·  Andrija Vukcevic **11.00**  ·  Sammie Szmodics **3.50**  ·  Alistair McCann **8.00**  ·  Jordan Thompson **6.50**  ·  Jack Robinson **13.00**  ·  Dion Sanderson **19.00**  ·  Liam Lindsay **8.00**  ·  Leo Leroy **6.50**  ·  George Gryba **2.88**  ·  Delano Burgzorg **4.33**  ·  Carlton Morris **3.50**  ·  Alex Mowatt **8.00**  ·  Matt Clarke **13.00**  ·  Callum Lang **3.10**  ·  Shane Duffy **10.00**  ·  Andrew Moran **3.75**  ·  Lewis Gibson **13.00**  ·  Ryan Hedges **7.50**  ·  Brad Potts **4.33**  ·  Andrew Hughes **11.00**  ·  Jordan Storey **9.00**  ·  Rhian Brewster **4.33**  ·  Joe Ward **6.50**  ·  Corey Blackett-Taylor **3.60**  ·  Eiran Cashin **13.00**  ·  Ryan Nyambe **19.00**  ·  Pol Valentin **13.00**  ·  David Ozoh **8.00**  ·  Caleb Wiley **6.50**  ·  Lewis Travis **13.00**  ·  Mohammed Fuseini **4.00**  ·  Oliver Lukic **11.00**  ·  Alfie Devine **3.50**  ·  Odeluga Offiah **11.00**  ·  Greg Docherty **6.50**  ·  Thierry Small **3.50**  ·  Oscar Fraulo **6.50**  ·  Lars-Jorgen Salvesen **3.10**  ·  Harrison Clarke **10.00**  ·  Jusef Erabi **3.10**  ·  Filip Bilbija **4.00**  ·  Ed Nolan **13.00**  ·  Patrick Agyemang **2.60**  ·  Isaac Irwin **11.00**  ·  Rio Canoville **10.00**  ·  Charlie Smith **8.00**  ·  Raymond Offor **13.00**  ·  Justin Oguntolu **4.00**  ·  Nathan Snowball **9.00**  ·  Kacper Pasiek **11.00**  ·  Stanley Mills **7.50**  ·  Cathal O'Sullivan **4.75**
-- **Player to Score or Assist:** Max Johnston **5.00**  ·  Bobby Clark **2.75**  ·  Andrija Vukcevic **5.50**  ·  Sammie Szmodics **2.50**  ·  Alistair McCann **4.33**  ·  Jordan Thompson **4.00**  ·  Jack Robinson **7.00**  ·  Dion Sanderson **13.00**  ·  Liam Lindsay **5.50**  ·  Leo Leroy **3.50**  ·  George Gryba **2.20**  ·  Delano Burgzorg **2.62**  ·  Carlton Morris **2.62**  ·  Alex Mowatt **4.00**  ·  Matt Clarke **7.00**  ·  Callum Lang **2.30**  ·  Shane Duffy **7.50**  ·  Andrew Moran **2.50**  ·  Lewis Gibson **8.50**  ·  Ryan Hedges **3.40**  ·  Brad Potts **2.75**  ·  Andrew Hughes **6.00**  ·  Jordan Storey **6.00**  ·  Rhian Brewster **3.10**  ·  Joe Ward **2.75**  ·  Corey Blackett-Taylor **2.60**  ·  Eiran Cashin **8.50**  ·  Ryan Nyambe **13.00**  ·  Pol Valentin **4.75**  ·  David Ozoh **5.50**  ·  Caleb Wiley **3.60**  ·  Lewis Travis **5.00**  ·  Mohammed Fuseini **2.88**  ·  Oliver Lukic **6.50**  ·  Alfie Devine **2.20**  ·  Odeluga Offiah **5.50**  ·  Greg Docherty **4.33**  ·  Thierry Small **2.25**  ·  Oscar Fraulo **3.75**  ·  Lars-Jorgen Salvesen **2.50**  ·  Harrison Clarke **4.00**  ·  Jusef Erabi **2.40**  ·  Filip Bilbija **2.75**  ·  Ed Nolan **7.00**  ·  Patrick Agyemang **2.10**  ·  Isaac Irwin **6.50**  ·  Rio Canoville **6.00**  ·  Charlie Smith **4.00**  ·  Raymond Offor **7.00**  ·  Justin Oguntolu **2.60**  ·  Nathan Snowball **5.50**  ·  Kacper Pasiek **6.00**  ·  Stanley Mills **3.20**  ·  Cathal O'Sullivan **2.50**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.10** · menos **6.50**
+    - 3,5: más **1.28** · menos **3.40**
+    - 4,5: más **1.61** · menos **2.25**
+    - 5,5: más **2.10** · menos **1.66**
+    - 6,5: más **3.00** · menos **1.36**
+    - 7,5: más **4.50** · menos **1.18**
+    - 8,5: más **7.00** · menos **1.08**
+    - 9,5: más **11.00** · menos **1.04**
+    - 11,5: más **23.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.08** · menos **7.00**
+    - 3,5: más **1.28** · menos **3.50**
+    - 4,5: más **1.61** · menos **2.20**
+    - 5,5: más **2.25** · menos **1.57**
+    - 6,5: más **3.40** · menos **1.28**
+    - 7,5: más **5.50** · menos **1.12**
+    - 8,5: más **9.50** · menos **1.05**
+    - 10,5: más **23.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Preston (total) | Preston en casa | Derby (total) | Derby fuera |

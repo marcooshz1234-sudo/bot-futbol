@@ -1,20 +1,20 @@
 # Charlton – Southampton
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · The Valley
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 06:07_
+_Actualizadas: 25/12 13:41_
 
-- **1X2:** 1 **3.75**  ·  X **3.60**  ·  2 **1.91**
-- **Doble oportunidad:** 1X **1.83**  ·  12 **1.28**  ·  X2 **1.25**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **3.75**  ·  X **3.60**  ·  2 **1.90**
+- **Doble oportunidad:** 12 **1.28**  ·  1X **1.83**  ·  X2 **1.25**
+- **Ambos marcan:** No **2.20**  ·  Sí **1.61**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.73** · menos **2.10**
+    - 2,5: más **1.72** · menos **2.10**
     - 3,5: más **2.75** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 4,5: más **5.00** · menos **1.16**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
@@ -25,53 +25,69 @@ _Actualizadas: 25/12 06:07_
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
+    - 0,5: más **1.16** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.90**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 10,5: más **1.67** · menos **2.10**
+    - 1,5: más **–** · menos **101.00**
+    - 6,5: más **1.06** · menos **10.00**
+    - 7,5: más **1.12** · menos **6.00**
+    - 8,5: más **1.25** · menos **3.75**
+    - 9,5: más **1.40** · menos **2.75**
+    - 10,5: más **1.66** · menos **2.10**
     - 11: más **1.90** · menos **1.90**
+    - 11,5: más **2.10** · menos **1.66**
+    - 12,5: más **2.62** · menos **1.44**
+    - 13,5: más **3.75** · menos **1.25**
+    - 14,5: más **5.00** · menos **1.16**
+    - 15,5: más **7.00** · menos **1.10**
+    - 16,5: más **11.00** · menos **1.05**
 - **Córners 1X2:** 1 **2.75**  ·  X **9.00**  ·  2 **1.57**
-- **Tarjetas más/menos:**
-    - 4,5: más **1.91** · menos **1.80**
-- **1X2 descanso:** 1 **4.00**  ·  X **2.30**  ·  2 **2.50**
+- **1X2 descanso:** 1 **4.00**  ·  2 **2.50**  ·  X **2.30**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **2.20**  ·  2 **1.50**
-- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **2.75**
+- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
+- **To Win Either Half:** 2 **1.50**  ·  1 **2.20**
+- **To Score In Both Halves By Teams:** 2 **2.75**  ·  1 **4.33**
 - **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.60**  ·  Home/No **8.00**  ·  Draw/No **13.00**  ·  Away/No **3.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.80** · menos **1.91**
+    - 0,5: más **–** · menos **29.00**
+    - 1,5: más **1.04** · menos **11.00**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.40** · menos **2.87**
+    - 4,5: más **1.80** · menos **1.90**
+    - 5,5: más **2.50** · menos **1.50**
+    - 6,5: más **3.75** · menos **1.25**
+    - 7,5: más **5.50** · menos **1.12**
+    - 8,5: más **9.00** · menos **1.05**
+    - 10,5: más **21.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 6,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.20**  ·  Menos de 5 **2.25**
-- **Home Team Total Cards:**
-    - 2,5: más **2.20** · menos **1.62**
-- **Away Team Total Cards:**
-    - 2,5: más **2.38** · menos **1.53**
-- **Total ShotOnGoal:**
-    - 9,5: más **1.83** · menos **1.83**
-- **ShotOnTarget 1x2:** 1 **3.25**  ·  X **8.00**  ·  2 **1.44**
-- **Total Shots:**
-    - 28,5: más **1.73** · menos **2.00**
-- **Shots.1x2:** 1 **2.62**  ·  X **17.00**  ·  2 **1.50**
-- **Home Player Shots On Target Total:** Sonny Carey - 1 **2.25**  ·  Charlie Kelman - 1 **1.62**  ·  Matt Godden - 1 **1.44**  ·  Miles Leaburn - 1 **2.10**  ·  Karlan Ahearne-Grant - 1 **1.62**  ·  Millenic Alli - 1 **1.91**  ·  Harvey Knibbs - 1 **1.80**  ·  Micah Mbick - 1 **2.25**  ·  Tyreece Campbell - 1 **1.83**  ·  Joe Rankin-Costello - 1 **2.50**  ·  Timothy Ouma - 1 **4.50**  ·  Billy Koumetio - 1 **3.75**  ·  Lloyd Jones - 1 **3.25**  ·  Nathaniel Chalobah - 1 **5.00**  ·  Conor Coventry - 1 **5.50**  ·  Ivan Mesik - 1 **4.33**  ·  Kayne Ramsay - 1 **6.00**  ·  Danny McNamara - 1 **8.00**  ·  Josh Edwards - 1 **6.00**  ·  Amari'i Bell - 1 **8.00**  ·  Sonny Carey - 2 **8.00**  ·  Charlie Kelman - 2 **4.00**  ·  Matt Godden - 2 **3.25**  ·  Miles Leaburn - 2 **7.00**  ·  Karlan Ahearne-Grant - 2 **4.00**  ·  Millenic Alli - 2 **6.00**  ·  Harvey Knibbs - 2 **5.00**  ·  Micah Mbick - 2 **8.00**  ·  Tyreece Campbell - 2 **5.50**  ·  Joe Rankin-Costello - 2 **11.00**  ·  Timothy Ouma - 2 **21.00**  ·  Billy Koumetio - 2 **21.00**  ·  Lloyd Jones - 2 **15.00**  ·  Ivan Mesik - 2 **21.00**  ·  Charlie Kelman - 3 **13.00**  ·  Matt Godden - 3 **9.00**  ·  Miles Leaburn - 3 **21.00**  ·  Karlan Ahearne-Grant - 3 **13.00**  ·  Millenic Alli - 3 **21.00**  ·  Harvey Knibbs - 3 **19.00**  ·  Tyreece Campbell - 3 **19.00**  ·  Matt Godden - 4 **21.00**  ·  Tyler Bindon - 1 **4.50**  ·  Tyler Bindon - 2 **21.00**  ·  Junior Nkeng - 2 **9.00**  ·  Junior Nkeng - 1 **2.38**  ·  Oliver Skipp - 1 **3.75**  ·  Oliver Skipp - 2 **21.00**  ·  Alan Mwamba - 1 **4.33**  ·  Alan Mwamba - 2 **21.00**  ·  Joshua Hebert - 1 **1.62**  ·  Joshua Hebert - 2 **4.00**  ·  Joshua Hebert - 3 **13.00**
-- **Away Player Shots On Target Total:** Finn Azaz **21.00**  ·  Cameron Bragg **51.00**  ·  Harvey Knibbs **26.00**  ·  Tyler Bindon **23.00**  ·  Charlie Kelman **11.00**  ·  Timothy Ouma **34.00**  ·  Junior Nkeng **51.00**  ·  Princewill Ehibhatiomhan **11.00**  ·  Lewis Dobbin **21.00**  ·  Karlan Ahearne-Grant **23.00**  ·  Tom Fellows **34.00**  ·  Millenic Alli **26.00**  ·  Joe Rankin-Costello **26.00**  ·  Danny McNamara **126.00**  ·  Nathaniel Chalobah **34.00**  ·  Amari'i Bell **101.00**  ·  Matt Godden **17.00**  ·  Miles Leaburn **12.00**  ·  Sonny Carey **19.00**  ·  Tyreece Campbell **21.00**  ·  Conor Coventry **126.00**  ·  Josh Edwards **29.00**  ·  Lloyd Jones **13.00**  ·  Kayne Ramsay **67.00**  ·  Samuel Edozie **34.00**  ·  Keven Schlotterbeck **11.00**  ·  Ivan Mesik **15.00**  ·  Billy Koumetio **12.00**  ·  Caspar Jander **67.00**  ·  Kuryu Matsuki **34.00**  ·  Micah Mbick **23.00**  ·  James Ward-Prowse **26.00**  ·  Cyle Larin **7.50**  ·  Joshua Hebert **34.00**  ·  Max Little **34.00**  ·  Flynn Downes **41.00**  ·  Jack Stephens **19.00**  ·  Oliver Skipp **81.00**  ·  Zach Abbott **21.00**  ·  Leo Scienza **21.00**  ·  Mads Roerslev **51.00**  ·  James Bree **51.00**  ·  Ryan Manning **34.00**  ·  Nathan Wood-Gordon **15.00**  ·  Divin Mubama **7.50**  ·  Welington **101.00**
-- **Away Player Shots Total:**
-    - 15,5: más **1.80** · menos **1.91**
-- **Home Player Shots:** Sonny Carey - 1 **1.14**  ·  Charlie Kelman - 1 **1.07**  ·  Matt Godden - 1 **1.04**  ·  Miles Leaburn - 1 **1.14**  ·  Karlan Ahearne-Grant - 1 **1.05**  ·  Millenic Alli - 1 **1.11**  ·  Harvey Knibbs - 1 **1.10**  ·  Micah Mbick - 1 **1.22**  ·  Tyreece Campbell - 1 **1.14**  ·  Joe Rankin-Costello - 1 **1.18**  ·  Timothy Ouma - 1 **1.73**  ·  Billy Koumetio - 1 **1.44**  ·  Lloyd Jones - 1 **1.44**  ·  Nathaniel Chalobah - 1 **1.91**  ·  Conor Coventry - 1 **2.00**  ·  Ivan Mesik - 1 **1.73**  ·  Kayne Ramsay - 1 **2.00**  ·  Danny McNamara - 1 **2.62**  ·  Josh Edwards - 1 **2.20**  ·  Amari'i Bell - 1 **2.38**  ·  Sonny Carey - 2 **1.62**  ·  Charlie Kelman - 2 **1.36**  ·  Matt Godden - 2 **1.22**  ·  Miles Leaburn - 2 **1.62**  ·  Karlan Ahearne-Grant - 2 **1.30**  ·  Millenic Alli - 2 **1.50**  ·  Harvey Knibbs - 2 **1.44**  ·  Micah Mbick - 2 **2.00**  ·  Tyreece Campbell - 2 **1.62**  ·  Joe Rankin-Costello - 2 **1.80**  ·  Timothy Ouma - 2 **4.00**  ·  Billy Koumetio - 2 **3.00**  ·  Lloyd Jones - 2 **2.75**  ·  Nathaniel Chalobah - 2 **5.50**  ·  Conor Coventry - 2 **6.00**  ·  Ivan Mesik - 2 **4.00**  ·  Kayne Ramsay - 2 **6.00**  ·  Danny McNamara - 2 **10.00**  ·  Josh Edwards - 2 **7.00**  ·  Amari'i Bell - 2 **8.00**  ·  Sonny Carey - 3 **2.75**  ·  Charlie Kelman - 3 **2.00**  ·  Matt Godden - 3 **1.67**  ·  Miles Leaburn - 3 **2.75**  ·  Karlan Ahearne-Grant - 3 **1.83**  ·  Millenic Alli - 3 **2.50**  ·  Harvey Knibbs - 3 **2.38**  ·  Micah Mbick - 3 **3.75**  ·  Tyreece Campbell - 3 **2.75**  ·  Joe Rankin-Costello - 3 **3.25**  ·  Timothy Ouma - 3 **13.00**  ·  Billy Koumetio - 3 **8.00**  ·  Lloyd Jones - 3 **6.50**  ·  Nathaniel Chalobah - 3 **15.00**  ·  Conor Coventry - 3 **19.00**  ·  Ivan Mesik - 3 **13.00**  ·  Kayne Ramsay - 3 **19.00**  ·  Josh Edwards - 3 **21.00**  ·  Amari'i Bell - 3 **21.00**  ·  Sonny Carey - 4 **5.50**  ·  Charlie Kelman - 4 **3.50**  ·  Matt Godden - 4 **2.62**  ·  Miles Leaburn - 4 **5.50**  ·  Karlan Ahearne-Grant - 4 **3.00**  ·  Millenic Alli - 4 **4.50**  ·  Harvey Knibbs - 4 **4.33**  ·  Micah Mbick - 4 **9.00**  ·  Tyreece Campbell - 4 **5.50**  ·  Joe Rankin-Costello - 4 **7.00**  ·  Billy Koumetio - 4 **19.00**  ·  Lloyd Jones - 4 **17.00**  ·  Sonny Carey - 5 **11.00**  ·  Charlie Kelman - 5 **6.50**  ·  Matt Godden - 5 **4.33**  ·  Miles Leaburn - 5 **11.00**  ·  Karlan Ahearne-Grant - 5 **5.50**  ·  Millenic Alli - 5 **10.00**  ·  Harvey Knibbs - 5 **9.00**  ·  Micah Mbick - 5 **19.00**  ·  Tyreece Campbell - 5 **11.00**  ·  Joe Rankin-Costello - 5 **15.00**  ·  Sonny Carey - 6 **21.00**  ·  Charlie Kelman - 6 **13.00**  ·  Matt Godden - 6 **9.00**  ·  Miles Leaburn - 6 **21.00**  ·  Karlan Ahearne-Grant - 6 **11.00**  ·  Millenic Alli - 6 **19.00**  ·  Harvey Knibbs - 6 **19.00**  ·  Tyreece Campbell - 6 **21.00**  ·  Charlie Kelman - 7 **21.00**  ·  Matt Godden - 7 **17.00**  ·  Karlan Ahearne-Grant - 7 **21.00**  ·  Tyler Bindon - 1 **1.73**  ·  Tyler Bindon - 2 **4.00**  ·  Junior Nkeng - 2 **2.38**  ·  Junior Nkeng - 1 **1.33**  ·  Oliver Skipp - 1 **1.53**  ·  Oliver Skipp - 2 **3.25**  ·  Junior Nkeng - 3 **5.00**  ·  Oliver Skipp - 3 **8.00**  ·  Tyler Bindon - 3 **13.00**  ·  Junior Nkeng - 4 **13.00**  ·  Oliver Skipp - 4 **21.00**  ·  Junior Nkeng - 5 **21.00**  ·  Alan Mwamba - 1 **1.53**  ·  Alan Mwamba - 2 **3.25**  ·  Alan Mwamba - 3 **8.00**  ·  Alan Mwamba - 4 **21.00**  ·  Joshua Hebert - 1 **1.06**  ·  Joshua Hebert - 2 **1.33**  ·  Joshua Hebert - 3 **1.91**  ·  Joshua Hebert - 4 **3.40**  ·  Joshua Hebert - 5 **6.50**  ·  Joshua Hebert - 6 **13.00**  ·  Joshua Hebert - 7 **21.00**
-- **Away Player Shots:** Zach Abbott - 1 **2.00**  ·  Zach Abbott - 2 **6.00**  ·  Zach Abbott - 3 **19.00**  ·  Lewis Dobbin - 1 **1.06**  ·  Cyle Larin - 1 **1.01**  ·  Divin Mubama - 1 **1.02**  ·  Leo Scienza - 1 **1.10**  ·  Finn Azaz - 1 **1.06**  ·  Kuryu Matsuki - 1 **1.08**  ·  Samuel Edozie - 1 **1.10**  ·  James Bree - 1 **1.83**  ·  Tom Fellows - 1 **1.40**  ·  Ryan Manning - 1 **1.36**  ·  Caspar Jander - 1 **1.57**  ·  Cameron Bragg - 1 **1.57**  ·  Mads Roerslev - 1 **2.00**  ·  Welington - 1 **2.50**  ·  Jack Stephens - 1 **2.50**  ·  Nathan Wood-Gordon - 1 **2.50**  ·  Lewis Dobbin - 2 **1.30**  ·  Cyle Larin - 2 **1.08**  ·  Divin Mubama - 2 **1.14**  ·  Leo Scienza - 2 **1.44**  ·  Finn Azaz - 2 **1.30**  ·  Kuryu Matsuki - 2 **1.40**  ·  Samuel Edozie - 2 **1.50**  ·  James Bree - 2 **5.00**  ·  Tom Fellows - 2 **2.75**  ·  Ryan Manning - 2 **2.50**  ·  Caspar Jander - 2 **3.50**  ·  Cameron Bragg - 2 **3.50**  ·  Mads Roerslev - 2 **6.00**  ·  Welington - 2 **9.00**  ·  Jack Stephens - 2 **9.00**  ·  Nathan Wood-Gordon - 2 **9.00**  ·  Lewis Dobbin - 3 **1.83**  ·  Cyle Larin - 3 **1.28**  ·  Divin Mubama - 3 **1.44**  ·  Leo Scienza - 3 **2.25**  ·  Finn Azaz - 3 **1.83**  ·  Kuryu Matsuki - 3 **2.10**  ·  Samuel Edozie - 3 **2.38**  ·  James Bree - 3 **15.00**  ·  Tom Fellows - 3 **6.50**  ·  Ryan Manning - 3 **6.00**  ·  Caspar Jander - 3 **10.00**  ·  Cameron Bragg - 3 **10.00**  ·  Mads Roerslev - 3 **19.00**  ·  Welington - 3 **21.00**  ·  Jack Stephens - 3 **21.00**  ·  Nathan Wood-Gordon - 3 **21.00**  ·  Lewis Dobbin - 4 **3.00**  ·  Cyle Larin - 4 **1.67**  ·  Divin Mubama - 4 **2.00**  ·  Leo Scienza - 4 **4.00**  ·  Finn Azaz - 4 **3.00**  ·  Kuryu Matsuki - 4 **3.75**  ·  Samuel Edozie - 4 **4.33**  ·  Tom Fellows - 4 **17.00**  ·  Ryan Manning - 4 **15.00**  ·  Caspar Jander - 4 **21.00**  ·  Cameron Bragg - 4 **21.00**  ·  Lewis Dobbin - 5 **5.50**  ·  Cyle Larin - 5 **2.50**  ·  Divin Mubama - 5 **3.25**  ·  Leo Scienza - 5 **8.00**  ·  Finn Azaz - 5 **5.50**  ·  Kuryu Matsuki - 5 **7.00**  ·  Samuel Edozie - 5 **9.00**  ·  Lewis Dobbin - 6 **11.00**  ·  Cyle Larin - 6 **3.75**  ·  Divin Mubama - 6 **5.50**  ·  Leo Scienza - 6 **17.00**  ·  Finn Azaz - 6 **11.00**  ·  Kuryu Matsuki - 6 **15.00**  ·  Samuel Edozie - 6 **19.00**  ·  Lewis Dobbin - 7 **21.00**  ·  Cyle Larin - 7 **6.50**  ·  Divin Mubama - 7 **10.00**  ·  Finn Azaz - 7 **21.00**  ·  Cyle Larin - 8 **13.00**  ·  Divin Mubama - 8 **19.00**  ·  James Ward-Prowse - 1 **1.11**  ·  Keven Schlotterbeck - 1 **1.44**  ·  James Ward-Prowse - 2 **1.53**  ·  Keven Schlotterbeck - 2 **3.00**  ·  James Ward-Prowse - 3 **2.50**  ·  Keven Schlotterbeck - 3 **7.00**  ·  James Ward-Prowse - 4 **4.50**  ·  Keven Schlotterbeck - 4 **19.00**  ·  Princewill Ehibhatiomhan - 1 **1.04**  ·  Princewill Ehibhatiomhan - 2 **1.22**  ·  Princewill Ehibhatiomhan - 3 **1.67**  ·  Princewill Ehibhatiomhan - 4 **2.50**  ·  Princewill Ehibhatiomhan - 5 **4.33**  ·  Princewill Ehibhatiomhan - 6 **8.00**  ·  Princewill Ehibhatiomhan - 7 **15.00**  ·  Princewill Ehibhatiomhan - 8 **21.00**  ·  James Ward-Prowse - 5 **10.00**  ·  James Ward-Prowse - 6 **21.00**  ·  Cyle Larin - 9 **21.00**  ·  Barnaby Williams - 1 **1.44**  ·  Barnaby Williams - 2 **3.00**  ·  Barnaby Williams - 3 **7.00**  ·  Barnaby Williams - 4 **19.00**
-- **Goalkeeper Saves:** Arthur Okonkwo - 2 **1.07**  ·  Arthur Okonkwo - 3 **1.25**  ·  Arthur Okonkwo - 4 **1.67**  ·  Arthur Okonkwo - 5 **2.50**  ·  Arthur Okonkwo - 6 **4.00**  ·  Arthur Okonkwo - 7 **8.00**  ·  Daniel Peretz - 3 **1.80**  ·  Daniel Peretz - 4 **3.00**  ·  Daniel Peretz - 5 **6.00**  ·  Daniel Peretz - 2 **1.25**
-- **Anytime Goal Scorer:** Finn Azaz **3.25**  ·  Cameron Bragg **8.00**  ·  Harvey Knibbs **4.33**  ·  Tyler Bindon **12.00**  ·  Charlie Kelman **3.25**  ·  Timothy Ouma **10.00**  ·  Junior Nkeng **6.00**  ·  Princewill Ehibhatiomhan **3.25**  ·  Alan Mwamba **8.00**  ·  Lewis Dobbin **2.60**  ·  Karlan Ahearne-Grant **3.25**  ·  Tom Fellows **5.50**  ·  Millenic Alli **4.33**  ·  Joe Rankin-Costello **5.50**  ·  Danny McNamara **15.00**  ·  Nathaniel Chalobah **12.00**  ·  Amari'i Bell **15.00**  ·  Matt Godden **3.40**  ·  Miles Leaburn **3.75**  ·  Sonny Carey **4.00**  ·  Tyreece Campbell **3.40**  ·  Conor Coventry **12.00**  ·  Josh Edwards **12.00**  ·  Lloyd Jones **7.50**  ·  Kayne Ramsay **12.00**  ·  Samuel Edozie **4.00**  ·  Keven Schlotterbeck **7.50**  ·  Ivan Mesik **10.00**  ·  Billy Koumetio **8.00**  ·  Caspar Jander **7.50**  ·  Kuryu Matsuki **4.00**  ·  Barnaby Williams **6.00**  ·  Micah Mbick **4.75**  ·  James Ward-Prowse **4.75**  ·  Cyle Larin **2.25**  ·  Joshua Hebert **5.50**  ·  Max Little **4.00**  ·  Flynn Downes **7.50**  ·  Jack Stephens **12.00**  ·  Oliver Skipp **9.00**  ·  Zach Abbott **12.00**  ·  Leo Scienza **3.25**  ·  Mads Roerslev **8.00**  ·  James Bree **8.00**  ·  Ryan Manning **5.50**  ·  Nathan Wood-Gordon **12.00**  ·  Divin Mubama **2.40**  ·  Welington **12.00**
-- **Player to Score or Assist:** Finn Azaz **2.00**  ·  Cameron Bragg **4.33**  ·  Harvey Knibbs **2.88**  ·  Tyler Bindon **8.50**  ·  Charlie Kelman **2.38**  ·  Timothy Ouma **5.00**  ·  Junior Nkeng **3.60**  ·  Princewill Ehibhatiomhan **2.50**  ·  Alan Mwamba **4.50**  ·  Lewis Dobbin **1.80**  ·  Karlan Ahearne-Grant **2.20**  ·  Tom Fellows **2.50**  ·  Millenic Alli **2.88**  ·  Joe Rankin-Costello **3.40**  ·  Danny McNamara **6.00**  ·  Nathaniel Chalobah **6.50**  ·  Amari'i Bell **8.50**  ·  Matt Godden **2.75**  ·  Miles Leaburn **2.62**  ·  Sonny Carey **3.00**  ·  Tyreece Campbell **2.30**  ·  Conor Coventry **4.75**  ·  Josh Edwards **4.33**  ·  Lloyd Jones **5.50**  ·  Kayne Ramsay **7.00**  ·  Samuel Edozie **2.60**  ·  Keven Schlotterbeck **4.33**  ·  Ivan Mesik **5.00**  ·  Billy Koumetio **4.75**  ·  Caspar Jander **4.00**  ·  Kuryu Matsuki **2.62**  ·  Barnaby Williams **3.00**  ·  Micah Mbick **3.25**  ·  James Ward-Prowse **2.50**  ·  Cyle Larin **1.80**  ·  Joshua Hebert **2.88**  ·  Max Little **2.60**  ·  Flynn Downes **4.50**  ·  Jack Stephens **7.00**  ·  Oliver Skipp **4.75**  ·  Zach Abbott **6.00**  ·  Leo Scienza **2.05**  ·  Mads Roerslev **4.33**  ·  James Bree **3.75**  ·  Ryan Manning **3.20**  ·  Nathan Wood-Gordon **6.50**  ·  Divin Mubama **2.00**  ·  Welington **5.00**
+    - 1,5: más **–** · menos **21.00**
+    - 2,5: más **1.04** · menos **10.00**
+    - 3,5: más **1.14** · menos **5.00**
+    - 4,5: más **1.33** · menos **3.25**
+    - 5,5: más **1.66** · menos **2.10**
+    - 6,5: más **2.10** · menos **1.66**
+    - 7,5: más **2.87** · menos **1.36**
+    - 8,5: más **4.33** · menos **1.20**
+    - 9,5: más **6.50** · menos **1.10**
+    - 10,5: más **9.50** · menos **1.05**
+    - 12,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.07** · menos **7.00**
+    - 3,5: más **1.25** · menos **3.60**
+    - 4,5: más **1.57** · menos **2.25**
+    - 5,5: más **2.20** · menos **1.61**
+    - 6,5: más **3.20** · menos **1.33**
+    - 7,5: más **5.00** · menos **1.14**
+    - 8,5: más **8.50** · menos **1.05**
+    - 10,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Charlton (total) | Charlton en casa | Southampton (total) | Southampton fuera |

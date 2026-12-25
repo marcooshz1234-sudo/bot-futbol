@@ -1,76 +1,90 @@
 # Bolton – Burnley
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Toughsheet Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 06:03_
+_Actualizadas: 25/12 13:41_
 
-- **1X2:** 1 **2.25**  ·  X **3.60**  ·  2 **2.90**
-- **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.62**
-- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
+- **1X2:** X **3.60**  ·  2 **2.90**  ·  1 **2.25**
+- **Doble oportunidad:** 12 **1.28**  ·  1X **1.40**  ·  X2 **1.61**
+- **Ambos marcan:** No **2.37**  ·  Sí **1.53**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.30**
+    - 2,5: más **1.61** · menos **2.30**
     - 3,5: más **2.50** · menos **1.53**
     - 4,5: más **4.50** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
+    - 1,5: más **2.37** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.91** · menos **1.80**
+    - 1,5: más **1.90** · menos **1.80**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
 - **Córners más/menos:**
-    - 9,5: más **1.73** · menos **2.00**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.05** · menos **11.00**
+    - 6,5: más **1.11** · menos **6.50**
+    - 7,5: más **1.22** · menos **4.00**
+    - 8,5: más **1.40** · menos **2.75**
+    - 9,5: más **1.72** · menos **2.00**
     - 10: más **1.95** · menos **1.85**
-- **Córners 1X2:** 1 **1.91**  ·  X **8.00**  ·  2 **2.20**
-- **Tarjetas más/menos:**
-    - 3,5: más **1.80** · menos **1.91**
-- **1X2 descanso:** 1 **2.75**  ·  X **2.38**  ·  2 **3.40**
+    - 10,5: más **2.10** · menos **1.66**
+    - 11,5: más **2.75** · menos **1.40**
+    - 12,5: más **3.75** · menos **1.25**
+    - 13,5: más **5.50** · menos **1.14**
+    - 14,5: más **8.00** · menos **1.08**
+    - 15,5: más **12.00** · menos **1.04**
+- **Córners 1X2:** X **8.00**  ·  1 **1.80**  ·  2 **2.37**
+- **1X2 descanso:** 2 **3.40**  ·  1 **2.75**  ·  X **2.37**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
+    - 0,5: más **1.16** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.90**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **1.67**  ·  2 **1.83**
+- **Both Teams To Score - Second Half:** No **1.40**  ·  Sí **2.75**
+- **To Win Either Half:** 2 **1.83**  ·  1 **1.66**
 - **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.50**
-- **Win Both Halves:** 1 **7.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **4.50**  ·  Draw/No **15.00**  ·  Away/No **6.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.00**
+- **Win Both Halves:** 2 **10.00**  ·  1 **7.00**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.67** · menos **2.10**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.09** · menos **6.50**
+    - 3,5: más **1.28** · menos **3.50**
+    - 4,5: más **1.57** · menos **2.25**
+    - 5,5: más **2.10** · menos **1.66**
+    - 6,5: más **2.87** · menos **1.36**
+    - 7,5: más **4.33** · menos **1.20**
+    - 8,5: más **6.50** · menos **1.09**
+    - 9,5: más **10.00** · menos **1.04**
+    - 11,5: más **21.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
-- **Home Team Total Cards:**
-    - 1,5: más **1.83** · menos **1.83**
-- **Away Team Total Cards:**
-    - 2,5: más **2.50** · menos **1.50**
-- **Total ShotOnGoal:**
-    - 9,5: más **2.10** · menos **1.67**
-- **ShotOnTarget 1x2:** 1 **1.83**  ·  X **7.50**  ·  2 **2.30**
-- **Total Shots:**
-    - 26,5: más **1.80** · menos **1.91**
-- **Shots.1x2:** 1 **1.44**  ·  X **15.00**  ·  2 **2.88**
-- **Home Player Shots On Target Total:** Atsuki Ito - 1 **2.20**  ·  Atsuki Ito - 2 **8.00**  ·  Atsuki Ito - 3 **21.00**  ·  Ryan Hardie - 1 **1.44**  ·  Sam Dalby - 1 **1.53**  ·  John McAtee - 1 **1.62**  ·  Ruben Rodrigues - 1 **1.62**  ·  Thierry Gale - 1 **1.67**  ·  Kyliane Dong - 1 **1.73**  ·  Gaizka Larrazabal - 1 **2.75**  ·  Josh Sheehan - 1 **2.00**  ·  David Watson - 1 **2.38**  ·  Samuel Iling-Junior - 1 **1.67**  ·  Xavier Simons - 1 **1.83**  ·  Luca Stephenson - 1 **2.75**  ·  Chris Forino - 1 **3.50**  ·  Eoin Toal - 1 **4.00**  ·  Akin Famewo - 1 **3.75**  ·  Ethan Erhahon - 1 **4.00**  ·  Lewis Brunt - 1 **4.50**  ·  Maxwell Conway - 1 **6.50**  ·  Ben Davies - 1 **6.50**  ·  Ryan Hardie - 2 **3.00**  ·  Sam Dalby - 2 **3.75**  ·  John McAtee - 2 **4.00**  ·  Ruben Rodrigues - 2 **3.75**  ·  Thierry Gale - 2 **4.33**  ·  Kyliane Dong - 2 **4.50**  ·  Gaizka Larrazabal - 2 **13.00**  ·  Josh Sheehan - 2 **6.50**  ·  David Watson - 2 **10.00**  ·  Samuel Iling-Junior - 2 **4.00**  ·  Xavier Simons - 2 **5.50**  ·  Luca Stephenson - 2 **13.00**  ·  Chris Forino - 2 **19.00**  ·  Eoin Toal - 2 **21.00**  ·  Akin Famewo - 2 **21.00**  ·  Ethan Erhahon - 2 **21.00**  ·  Lewis Brunt - 2 **21.00**  ·  Ryan Hardie - 3 **8.00**  ·  Sam Dalby - 3 **11.00**  ·  John McAtee - 3 **13.00**  ·  Ruben Rodrigues - 3 **13.00**  ·  Thierry Gale - 3 **15.00**  ·  Kyliane Dong - 3 **15.00**  ·  Josh Sheehan - 3 **21.00**  ·  Samuel Iling-Junior - 3 **13.00**  ·  Xavier Simons - 3 **19.00**  ·  Ryan Hardie - 4 **21.00**  ·  Theo Bair - 1 **1.50**  ·  Theo Bair - 2 **3.50**  ·  Theo Bair - 3 **10.00**  ·  Theo Bair - 4 **21.00**  ·  Jayden Nelson - 1 **1.67**  ·  Jayden Nelson - 2 **4.00**  ·  Jayden Nelson - 3 **13.00**  ·  Max Lott - 1 **1.44**  ·  Max Lott - 2 **3.25**  ·  Max Lott - 3 **9.00**  ·  Max Lott - 4 **21.00**  ·  Daeshon Lawrence - 1 **1.67**  ·  Daeshon Lawrence - 2 **4.33**  ·  Daeshon Lawrence - 3 **15.00**
-- **Away Player Shots On Target Total:** Dastan Satpaev **13.00**  ·  Reo Hatate **34.00**  ·  Zeki Amdouni **21.00**  ·  Josh Cullen **51.00**  ·  Connor Roberts **51.00**  ·  Josh Sheehan **41.00**  ·  Eoin Toal **15.00**  ·  Maxwell Conway **101.00**  ·  Ethan Erhahon **81.00**  ·  Oliver Sonne **26.00**  ·  Largie Ramazani **29.00**  ·  Ruben Rodrigues **13.00**  ·  Andreas Hountondji **19.00**  ·  Theo Bair **13.00**  ·  Anel Ahmedhodzic **17.00**  ·  Ryan Hardie **23.00**  ·  Aaron Ramsey **41.00**  ·  Josh Laurent **29.00**  ·  Bashir Humphreys **19.00**  ·  Akin Famewo **17.00**  ·  Xavier Simons **21.00**  ·  John McAtee **19.00**  ·  Lewis Brunt **26.00**  ·  Atsuki Ito **11.00**  ·  Chris Forino **15.00**  ·  Igor Julio **19.00**  ·  Sam Dalby **8.00**  ·  Luca Stephenson **15.00**  ·  Jayden Nelson **51.00**  ·  Jaydon Banel **41.00**  ·  David Watson **26.00**  ·  Marcus Edwards **34.00**  ·  Mike Ndayishimiye **29.00**  ·  Enock Agyei **23.00**  ·  Gaizka Larrazabal **51.00**  ·  Thierry Gale **29.00**  ·  Max Lott **26.00**  ·  Kyle Walker **81.00**  ·  Max Alleyne **21.00**  ·  Jamie Vardy **19.00**  ·  Lucas Pires **67.00**  ·  Ben Davies **21.00**  ·  Samuel Iling-Junior **29.00**  ·  Armando Broja **8.00**  ·  Hjalmar Ekdal **21.00**  ·  Kyliane Dong **23.00**  ·  Ugo Raghouber **19.00**
-- **Away Player Shots Total:**
-    - 11,5: más **1.83** · menos **1.83**
-- **Home Player Shots:** Atsuki Ito - 1 **1.14**  ·  Atsuki Ito - 2 **1.62**  ·  Atsuki Ito - 3 **2.75**  ·  Atsuki Ito - 4 **5.50**  ·  Ryan Hardie - 1 **1.04**  ·  Sam Dalby - 1 **1.10**  ·  John McAtee - 1 **1.06**  ·  Ruben Rodrigues - 1 **1.04**  ·  Thierry Gale - 1 **1.10**  ·  Kyliane Dong - 1 **1.06**  ·  Gaizka Larrazabal - 1 **1.25**  ·  Josh Sheehan - 1 **1.10**  ·  David Watson - 1 **1.17**  ·  Samuel Iling-Junior - 1 **1.10**  ·  Xavier Simons - 1 **1.14**  ·  Luca Stephenson - 1 **1.25**  ·  Chris Forino - 1 **1.50**  ·  Eoin Toal - 1 **1.67**  ·  Akin Famewo - 1 **1.57**  ·  Ethan Erhahon - 1 **1.73**  ·  Lewis Brunt - 1 **1.83**  ·  Maxwell Conway - 1 **2.20**  ·  Ben Davies - 1 **2.20**  ·  Ryan Hardie - 2 **1.22**  ·  Sam Dalby - 2 **1.50**  ·  John McAtee - 2 **1.33**  ·  Ruben Rodrigues - 2 **1.25**  ·  Thierry Gale - 2 **1.50**  ·  Kyliane Dong - 2 **1.33**  ·  Gaizka Larrazabal - 2 **2.10**  ·  Josh Sheehan - 2 **1.44**  ·  David Watson - 2 **1.73**  ·  Samuel Iling-Junior - 2 **1.44**  ·  Xavier Simons - 2 **1.67**  ·  Luca Stephenson - 2 **2.10**  ·  Chris Forino - 2 **3.25**  ·  Eoin Toal - 2 **3.75**  ·  Akin Famewo - 2 **3.50**  ·  Ethan Erhahon - 2 **4.33**  ·  Lewis Brunt - 2 **5.00**  ·  Maxwell Conway - 2 **6.50**  ·  Ben Davies - 2 **6.50**  ·  Ryan Hardie - 3 **1.67**  ·  Sam Dalby - 3 **2.38**  ·  John McAtee - 3 **1.91**  ·  Ruben Rodrigues - 3 **1.73**  ·  Thierry Gale - 3 **2.38**  ·  Kyliane Dong - 3 **1.91**  ·  Gaizka Larrazabal - 3 **4.33**  ·  Josh Sheehan - 3 **2.25**  ·  David Watson - 3 **3.25**  ·  Samuel Iling-Junior - 3 **2.25**  ·  Xavier Simons - 3 **3.00**  ·  Luca Stephenson - 3 **4.33**  ·  Chris Forino - 3 **8.00**  ·  Eoin Toal - 3 **11.00**  ·  Akin Famewo - 3 **10.00**  ·  Ethan Erhahon - 3 **13.00**  ·  Lewis Brunt - 3 **15.00**  ·  Maxwell Conway - 3 **21.00**  ·  Ben Davies - 3 **21.00**  ·  Ryan Hardie - 4 **2.62**  ·  Sam Dalby - 4 **4.33**  ·  John McAtee - 4 **3.40**  ·  Ruben Rodrigues - 4 **2.62**  ·  Thierry Gale - 4 **4.33**  ·  Kyliane Dong - 4 **3.40**  ·  Gaizka Larrazabal - 4 **10.00**  ·  Josh Sheehan - 4 **4.00**  ·  David Watson - 4 **6.50**  ·  Samuel Iling-Junior - 4 **4.00**  ·  Xavier Simons - 4 **6.00**  ·  Luca Stephenson - 4 **10.00**  ·  Ryan Hardie - 5 **4.33**  ·  Sam Dalby - 5 **9.00**  ·  John McAtee - 5 **6.00**  ·  Ruben Rodrigues - 5 **4.50**  ·  Thierry Gale - 5 **9.00**  ·  Kyliane Dong - 5 **6.00**  ·  Gaizka Larrazabal - 5 **21.00**  ·  Josh Sheehan - 5 **8.00**  ·  Ryan Hardie - 6 **9.00**  ·  Sam Dalby - 6 **19.00**  ·  John McAtee - 6 **13.00**  ·  Ruben Rodrigues - 6 **9.00**  ·  Thierry Gale - 6 **19.00**  ·  Kyliane Dong - 6 **13.00**  ·  Ryan Hardie - 7 **17.00**  ·  John McAtee - 7 **21.00**  ·  Theo Bair - 1 **1.05**  ·  Theo Bair - 2 **1.28**  ·  Theo Bair - 3 **1.83**  ·  Theo Bair - 4 **3.00**  ·  Theo Bair - 5 **5.50**  ·  Theo Bair - 6 **11.00**  ·  Theo Bair - 7 **21.00**  ·  Jayden Nelson - 1 **1.05**  ·  Jayden Nelson - 2 **1.28**  ·  Jayden Nelson - 3 **1.83**  ·  Jayden Nelson - 4 **3.00**  ·  Jayden Nelson - 5 **5.50**  ·  Jayden Nelson - 6 **11.00**  ·  Samuel Iling-Junior - 5 **8.00**  ·  Chris Forino - 4 **21.00**  ·  Eoin Toal - 4 **21.00**  ·  David Watson - 5 **15.00**  ·  Xavier Simons - 5 **13.00**  ·  Atsuki Ito - 5 **11.00**  ·  Jayden Nelson - 7 **21.00**  ·  Josh Sheehan - 6 **17.00**  ·  Ruben Rodrigues - 7 **17.00**  ·  Luca Stephenson - 5 **21.00**  ·  Samuel Iling-Junior - 6 **17.00**  ·  Xavier Simons - 6 **21.00**  ·  Max Lott - 1 **1.04**  ·  Max Lott - 2 **1.22**  ·  Max Lott - 3 **1.67**  ·  Max Lott - 4 **2.62**  ·  Max Lott - 5 **4.33**  ·  Max Lott - 6 **9.00**  ·  Max Lott - 7 **17.00**  ·  Akin Famewo - 4 **21.00**  ·  Atsuki Ito - 6 **21.00**  ·  Kyliane Dong - 7 **21.00**  ·  David Watson - 6 **21.00**  ·  Daeshon Lawrence - 1 **1.10**  ·  Daeshon Lawrence - 2 **1.50**  ·  Daeshon Lawrence - 3 **2.38**  ·  Daeshon Lawrence - 4 **4.33**  ·  Daeshon Lawrence - 5 **9.00**  ·  Daeshon Lawrence - 6 **19.00**
-- **Away Player Shots:** Armando Broja - 1 **1.10**  ·  Dastan Satpaev - 1 **1.10**  ·  Andreas Hountondji - 1 **1.12**  ·  Zeki Amdouni - 1 **1.06**  ·  Marcus Edwards - 1 **1.20**  ·  Mike Ndayishimiye - 1 **1.20**  ·  Aaron Ramsey - 1 **1.14**  ·  Jaydon Banel - 1 **1.14**  ·  Josh Laurent - 1 **1.67**  ·  Lucas Pires - 1 **1.91**  ·  Ugo Raghouber - 1 **1.40**  ·  Anel Ahmedhodzic - 1 **2.38**  ·  Oliver Sonne - 1 **2.20**  ·  Connor Roberts - 1 **2.75**  ·  Bashir Humphreys - 1 **2.38**  ·  Hjalmar Ekdal - 1 **2.38**  ·  Kyle Walker - 1 **2.75**  ·  Max Alleyne - 1 **2.75**  ·  Armando Broja - 2 **1.44**  ·  Dastan Satpaev - 2 **1.44**  ·  Andreas Hountondji - 2 **1.57**  ·  Zeki Amdouni - 2 **1.33**  ·  Marcus Edwards - 2 **1.83**  ·  Mike Ndayishimiye - 2 **1.83**  ·  Aaron Ramsey - 2 **1.62**  ·  Jaydon Banel - 2 **1.67**  ·  Josh Laurent - 2 **4.00**  ·  Lucas Pires - 2 **5.50**  ·  Ugo Raghouber - 2 **2.62**  ·  Anel Ahmedhodzic - 2 **8.00**  ·  Oliver Sonne - 2 **6.50**  ·  Connor Roberts - 2 **11.00**  ·  Bashir Humphreys - 2 **8.00**  ·  Hjalmar Ekdal - 2 **8.00**  ·  Kyle Walker - 2 **11.00**  ·  Max Alleyne - 2 **11.00**  ·  Armando Broja - 3 **2.25**  ·  Dastan Satpaev - 3 **2.25**  ·  Andreas Hountondji - 3 **2.62**  ·  Zeki Amdouni - 3 **1.91**  ·  Marcus Edwards - 3 **3.50**  ·  Mike Ndayishimiye - 3 **3.50**  ·  Aaron Ramsey - 3 **2.75**  ·  Jaydon Banel - 3 **3.00**  ·  Josh Laurent - 3 **11.00**  ·  Lucas Pires - 3 **17.00**  ·  Ugo Raghouber - 3 **6.00**  ·  Anel Ahmedhodzic - 3 **21.00**  ·  Oliver Sonne - 3 **21.00**  ·  Bashir Humphreys - 3 **21.00**  ·  Hjalmar Ekdal - 3 **21.00**  ·  Armando Broja - 4 **4.00**  ·  Dastan Satpaev - 4 **4.00**  ·  Andreas Hountondji - 4 **5.50**  ·  Zeki Amdouni - 4 **3.25**  ·  Marcus Edwards - 4 **8.00**  ·  Mike Ndayishimiye - 4 **8.00**  ·  Aaron Ramsey - 4 **5.50**  ·  Jaydon Banel - 4 **6.00**  ·  Josh Laurent - 4 **21.00**  ·  Ugo Raghouber - 4 **15.00**  ·  Armando Broja - 5 **9.00**  ·  Dastan Satpaev - 5 **9.00**  ·  Andreas Hountondji - 5 **11.00**  ·  Zeki Amdouni - 5 **6.00**  ·  Marcus Edwards - 5 **17.00**  ·  Mike Ndayishimiye - 5 **17.00**  ·  Aaron Ramsey - 5 **11.00**  ·  Jaydon Banel - 5 **13.00**  ·  Armando Broja - 6 **17.00**  ·  Dastan Satpaev - 6 **17.00**  ·  Andreas Hountondji - 6 **21.00**  ·  Zeki Amdouni - 6 **13.00**  ·  Aaron Ramsey - 6 **21.00**  ·  Zeki Amdouni - 7 **21.00**  ·  Reo Hatate - 1 **1.20**  ·  Reo Hatate - 2 **1.83**  ·  Reo Hatate - 3 **3.50**  ·  Reo Hatate - 4 **8.00**  ·  Reo Hatate - 5 **17.00**  ·  Jaydon Banel - 6 **21.00**  ·  Largie Ramazani - 1 **1.06**  ·  Igor Julio - 1 **1.91**  ·  Largie Ramazani - 2 **1.30**  ·  Igor Julio - 2 **5.50**  ·  Largie Ramazani - 3 **1.83**  ·  Igor Julio - 3 **17.00**  ·  Largie Ramazani - 4 **3.25**  ·  Largie Ramazani - 5 **5.50**  ·  Largie Ramazani - 6 **11.00**  ·  Largie Ramazani - 7 **21.00**  ·  Jamie Vardy - 1 **1.18**  ·  Jamie Vardy - 2 **1.83**  ·  Jamie Vardy - 3 **3.40**  ·  Jamie Vardy - 4 **7.00**  ·  Jamie Vardy - 5 **17.00**  ·  Enock Agyei - 1 **1.08**  ·  Enock Agyei - 2 **1.44**  ·  Enock Agyei - 3 **2.20**  ·  Enock Agyei - 4 **4.00**  ·  Enock Agyei - 5 **8.00**  ·  Enock Agyei - 6 **17.00**  ·  Josh Cullen - 1 **1.83**  ·  Josh Cullen - 2 **4.50**  ·  Josh Cullen - 3 **15.00**
-- **Goalkeeper Saves:** Gavin Bazunu - 2 **1.22**  ·  Gavin Bazunu - 3 **1.67**  ·  Gavin Bazunu - 4 **2.62**  ·  Gavin Bazunu - 5 **5.00**  ·  Gavin Bazunu - 6 **10.00**  ·  Max Weiss - 2 **1.17**  ·  Max Weiss - 3 **1.50**  ·  Max Weiss - 4 **2.25**  ·  Max Weiss - 5 **3.75**  ·  Max Weiss - 6 **8.00**
-- **Anytime Goal Scorer:** Dastan Satpaev **2.62**  ·  Reo Hatate **4.00**  ·  Daeshon Lawrence **4.50**  ·  Zeki Amdouni **2.88**  ·  Josh Cullen **9.00**  ·  Connor Roberts **13.00**  ·  Josh Sheehan **4.50**  ·  Eoin Toal **8.00**  ·  Maxwell Conway **11.00**  ·  Ethan Erhahon **10.00**  ·  Oliver Sonne **11.00**  ·  Largie Ramazani **3.25**  ·  Ruben Rodrigues **3.25**  ·  Andreas Hountondji **3.00**  ·  Theo Bair **2.88**  ·  Anel Ahmedhodzic **11.00**  ·  Ryan Hardie **2.50**  ·  Aaron Ramsey **4.33**  ·  Josh Laurent **8.00**  ·  Bashir Humphreys **13.00**  ·  Akin Famewo **9.00**  ·  Xavier Simons **4.50**  ·  John McAtee **2.88**  ·  Lewis Brunt **10.00**  ·  Atsuki Ito **4.50**  ·  Chris Forino **8.00**  ·  Igor Julio **11.00**  ·  Sam Dalby **2.88**  ·  Luca Stephenson **5.00**  ·  Jayden Nelson **3.10**  ·  Jaydon Banel **3.60**  ·  David Watson **4.50**  ·  Marcus Edwards **3.60**  ·  Mike Ndayishimiye **3.25**  ·  Enock Agyei **3.60**  ·  Gaizka Larrazabal **6.00**  ·  Thierry Gale **3.25**  ·  Max Lott **6.00**  ·  Kyle Walker **17.00**  ·  Max Alleyne **13.00**  ·  Jamie Vardy **3.10**  ·  Lucas Pires **8.00**  ·  Ben Davies **11.00**  ·  Samuel Iling-Junior **3.25**  ·  Armando Broja **2.50**  ·  Hjalmar Ekdal **13.00**  ·  Kyliane Dong **3.60**  ·  Ugo Raghouber **6.00**
-- **Player to Score or Assist:** Dastan Satpaev **2.05**  ·  Reo Hatate **2.50**  ·  Daeshon Lawrence **2.75**  ·  Zeki Amdouni **2.05**  ·  Josh Cullen **4.00**  ·  Connor Roberts **5.50**  ·  Josh Sheehan **2.62**  ·  Eoin Toal **6.00**  ·  Maxwell Conway **5.00**  ·  Ethan Erhahon **4.33**  ·  Oliver Sonne **6.50**  ·  Largie Ramazani **2.20**  ·  Ruben Rodrigues **2.00**  ·  Andreas Hountondji **2.30**  ·  Theo Bair **2.10**  ·  Anel Ahmedhodzic **7.00**  ·  Ryan Hardie **1.95**  ·  Aaron Ramsey **2.75**  ·  Josh Laurent **3.75**  ·  Bashir Humphreys **5.50**  ·  Akin Famewo **6.50**  ·  Xavier Simons **3.00**  ·  John McAtee **2.05**  ·  Lewis Brunt **7.00**  ·  Atsuki Ito **3.00**  ·  Chris Forino **5.50**  ·  Igor Julio **8.00**  ·  Sam Dalby **2.05**  ·  Luca Stephenson **3.00**  ·  Jayden Nelson **1.95**  ·  Jaydon Banel **2.60**  ·  David Watson **3.25**  ·  Marcus Edwards **2.50**  ·  Mike Ndayishimiye **2.50**  ·  Enock Agyei **2.50**  ·  Gaizka Larrazabal **2.75**  ·  Thierry Gale **2.25**  ·  Max Lott **2.75**  ·  Kyle Walker **7.00**  ·  Max Alleyne **7.00**  ·  Jamie Vardy **2.30**  ·  Lucas Pires **3.50**  ·  Ben Davies **7.50**  ·  Samuel Iling-Junior **2.20**  ·  Armando Broja **2.00**  ·  Hjalmar Ekdal **6.50**  ·  Kyliane Dong **2.50**  ·  Ugo Raghouber **3.75**
+    - 0,5: más **–** · menos **26.00**
+    - 1,5: más **1.04** · menos **10.00**
+    - 2,5: más **1.18** · menos **4.50**
+    - 3,5: más **1.44** · menos **2.62**
+    - 4,5: más **1.90** · menos **1.80**
+    - 5,5: más **2.75** · menos **1.44**
+    - 6,5: más **4.00** · menos **1.22**
+    - 7,5: más **6.50** · menos **1.10**
+    - 8,5: más **10.00** · menos **1.04**
+    - 10,5: más **23.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.40** · menos **2.87**
+    - 4,5: más **1.88** · menos **1.93**
+    - 5,5: más **2.75** · menos **1.44**
+    - 6,5: más **4.33** · menos **1.20**
+    - 7,5: más **7.00** · menos **1.08**
+    - 9,5: más **19.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Bolton (total) | Bolton en casa | Burnley (total) | Burnley fuera |

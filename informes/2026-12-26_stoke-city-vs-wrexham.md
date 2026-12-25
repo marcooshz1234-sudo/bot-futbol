@@ -1,22 +1,22 @@
 # Stoke City – Wrexham
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 06:06_
+_Actualizadas: 25/12 13:41_
 
-- **1X2:** 1 **2.20**  ·  X **3.10**  ·  2 **3.50**
-- **Doble oportunidad:** 1X **1.28**  ·  12 **1.36**  ·  X2 **1.67**
-- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **1X2:** 1 **2.20**  ·  2 **3.50**  ·  X **3.10**
+- **Doble oportunidad:** 12 **1.36**  ·  1X **1.28**  ·  X2 **1.66**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.66**
 - **Goles más/menos:**
     - 0,5: más **1.11** · menos **6.50**
     - 1,5: más **1.50** · menos **2.62**
     - 2,5: más **2.62** · menos **1.50**
-    - 3,5: más **5.00** · menos **1.17**
+    - 3,5: más **5.00** · menos **1.16**
     - 4,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.53** · menos **2.38**
+    - 0,5: más **1.53** · menos **2.37**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
 - **Goles del local:**
@@ -28,47 +28,58 @@ _Actualizadas: 25/12 06:06_
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **2.00**
-- **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
-- **Tarjetas más/menos:**
-    - 3,5: más **2.20** · menos **1.62**
-- **1X2 descanso:** 1 **3.00**  ·  X **1.95**  ·  2 **4.33**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.05** · menos **11.00**
+    - 6,5: más **1.12** · menos **6.00**
+    - 7,5: más **1.25** · menos **3.75**
+    - 8,5: más **1.44** · menos **2.62**
+    - 9,5: más **1.80** · menos **1.90**
+    - 10,5: más **2.25** · menos **1.57**
+    - 11,5: más **3.00** · menos **1.36**
+    - 12,5: más **4.33** · menos **1.20**
+    - 13,5: más **6.00** · menos **1.12**
+    - 14,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** X **8.00**  ·  1 **1.95**  ·  2 **2.05**
+- **1X2 descanso:** 1 **3.00**  ·  2 **4.33**  ·  X **1.95**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
-- **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
-- **Both Teams To Score - Second Half:** Sí **4.33**  ·  No **1.20**
-- **To Win Either Half:** 1 **1.73**  ·  2 **2.25**
-- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **6.50**
+- **Both Teams Score - First Half:** No **1.12**  ·  Sí **6.00**
+- **Both Teams To Score - Second Half:** No **1.20**  ·  Sí **4.33**
+- **To Win Either Half:** 1 **1.72**  ·  2 **2.25**
+- **To Score In Both Halves By Teams:** 2 **6.50**  ·  1 **4.33**
 - **Win Both Halves:** 1 **8.00**  ·  2 **15.00**
-- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.40**  ·  Draw/No **6.50**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **3.00**  ·  o/no 2.5 **12.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **1.83**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.73** · menos **2.00**
+    - 0,5: más **–** · menos **29.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.36** · menos **3.00**
+    - 4,5: más **1.72** · menos **2.00**
+    - 5,5: más **2.40** · menos **1.53**
+    - 6,5: más **3.50** · menos **1.28**
+    - 7,5: más **5.50** · menos **1.14**
+    - 8,5: más **8.50** · menos **1.05**
+    - 10,5: más **19.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.80** · menos **1.91**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
-- **Home Team Total Cards:**
-    - 1,5: más **1.73** · menos **2.00**
-- **Away Team Total Cards:**
-    - 1,5: más **1.67** · menos **2.10**
-- **Total ShotOnGoal:**
-    - 7,5: más **1.83** · menos **1.83**
-- **ShotOnTarget 1x2:** 1 **1.95**  ·  X **6.50**  ·  2 **2.20**
-- **Total Shots:**
-    - 22,5: más **2.00** · menos **1.73**
-    - 23,5: más **1.83** · menos **1.83**
-- **Shots.1x2:** 1 **1.73**  ·  X **13.00**  ·  2 **2.10**
-- **Home Player Shots On Target Total:** Jack McGlynn - 1 **1.73**  ·  Jack McGlynn - 2 **5.00**  ·  Jack McGlynn - 3 **17.00**  ·  George Hirst - 1 **1.80**  ·  Robert Bozenik - 1 **1.73**  ·  Sam Gallagher - 1 **1.91**  ·  Lamine Cisse - 1 **1.73**  ·  Million Manhoef - 1 **1.91**  ·  Jun-Ho Bae - 1 **3.00**  ·  Tomas Rigo - 1 **2.50**  ·  Djibril Soumare - 1 **3.50**  ·  Ethan Galbraith - 1 **3.00**  ·  Svante Ingelsson - 1 **3.25**  ·  Ben Johnson - 1 **3.00**  ·  Bosun Lawal - 1 **4.33**  ·  Freddie Anderson - 1 **6.00**  ·  Eric Junior Bocat - 1 **2.62**  ·  Ben Pearson - 1 **6.50**  ·  Ben Wilmot - 1 **5.00**  ·  Aaron Cresswell - 1 **5.00**  ·  Ben Gibson - 1 **6.00**  ·  Junior Tchamadeu - 1 **6.50**  ·  Luke Graham - 1 **8.00**  ·  Maksym Talovierov - 1 **5.00**  ·  George Hirst - 2 **5.50**  ·  Robert Bozenik - 2 **4.50**  ·  Sam Gallagher - 2 **6.00**  ·  Lamine Cisse - 2 **4.50**  ·  Million Manhoef - 2 **6.00**  ·  Jun-Ho Bae - 2 **13.00**  ·  Tomas Rigo - 2 **10.00**  ·  Djibril Soumare - 2 **19.00**  ·  Ethan Galbraith - 2 **13.00**  ·  Svante Ingelsson - 2 **15.00**  ·  Ben Johnson - 2 **13.00**  ·  Bosun Lawal - 2 **21.00**  ·  Eric Junior Bocat - 2 **11.00**  ·  George Hirst - 3 **19.00**  ·  Robert Bozenik - 3 **15.00**  ·  Sam Gallagher - 3 **21.00**  ·  Lamine Cisse - 3 **15.00**  ·  Million Manhoef - 3 **21.00**  ·  Luca Bombino - 1 **6.00**  ·  Justin Devenny - 1 **1.73**  ·  Justin Devenny - 2 **4.50**  ·  Justin Devenny - 3 **15.00**
-- **Away Player Shots On Target Total:** Robert Bozenik **9.00**  ·  Kieffer Moore **8.00**  ·  Ethan Galbraith **101.00**  ·  Bailey-Tye Cadamarteri **11.00**  ·  Luke Graham **19.00**  ·  Lewis O'Brien **51.00**  ·  Luca Bombino **81.00**  ·  Callum Doyle **26.00**  ·  Zak Vyner **34.00**  ·  Sam Gallagher **10.00**  ·  Million Manhoef **41.00**  ·  Jun-ho Bae **51.00**  ·  Ben Pearson **126.00**  ·  Eric Junior Bocat **41.00**  ·  Junior Tchamadeu **81.00**  ·  Ben Gibson **19.00**  ·  Ben Wilmot **15.00**  ·  Freddie Anderson **17.00**  ·  Dominic Hyam **23.00**  ·  Ben Sheaf **41.00**  ·  Ben Whiteman **41.00**  ·  Callum O'Hare **41.00**  ·  Joe Worrall **23.00**  ·  Josh Windass **41.00**  ·  Svante Ingelsson **67.00**  ·  Jacques Ekomie **67.00**  ·  Danny Imray **81.00**  ·  George Dobson **81.00**  ·  Oliver Rathbone **51.00**  ·  Aaron James **126.00**  ·  Max Cleworth **23.00**  ·  George Thomason **126.00**  ·  Jack McGlynn **34.00**  ·  Issa Kabore **126.00**  ·  Djibril Soumare **34.00**  ·  Matty James **126.00**  ·  Samuel Chesworth **19.00**  ·  Justin Devenny **21.00**  ·  Aaron Cresswell **126.00**  ·  Ryan Longman **101.00**  ·  Liberato Cacace **101.00**  ·  Bosun Lawal **17.00**  ·  Ben Johnson **51.00**  ·  George Hirst **12.00**  ·  Nathan Broadhead **34.00**  ·  Lamine Cisse **21.00**  ·  Maksym Talovierov **21.00**
-- **Away Player Shots Total:**
-    - 11,5: más **2.00** · menos **1.73**
-- **Home Player Shots:** Jack McGlynn - 1 **1.10**  ·  Jack McGlynn - 2 **1.50**  ·  Jack McGlynn - 3 **2.38**  ·  Jack McGlynn - 4 **4.33**  ·  Jack McGlynn - 5 **9.00**  ·  Jack McGlynn - 6 **19.00**  ·  George Hirst - 1 **1.10**  ·  Robert Bozenik - 1 **1.08**  ·  Sam Gallagher - 1 **1.18**  ·  Lamine Cisse - 1 **1.06**  ·  Million Manhoef - 1 **1.18**  ·  Jun-Ho Bae - 1 **1.33**  ·  Tomas Rigo - 1 **1.30**  ·  Djibril Soumare - 1 **1.53**  ·  Ethan Galbraith - 1 **1.40**  ·  Svante Ingelsson - 1 **1.44**  ·  Ben Johnson - 1 **1.50**  ·  Bosun Lawal - 1 **1.62**  ·  Freddie Anderson - 1 **2.50**  ·  Eric Junior Bocat - 1 **1.30**  ·  Ben Pearson - 1 **2.50**  ·  Ben Wilmot - 1 **2.10**  ·  Aaron Cresswell - 1 **2.00**  ·  Ben Gibson - 1 **2.00**  ·  Junior Tchamadeu - 1 **2.50**  ·  Luke Graham - 1 **2.75**  ·  Maksym Talovierov - 1 **2.00**  ·  George Hirst - 2 **1.44**  ·  Robert Bozenik - 2 **1.40**  ·  Sam Gallagher - 2 **1.83**  ·  Lamine Cisse - 2 **1.33**  ·  Million Manhoef - 2 **1.83**  ·  Jun-Ho Bae - 2 **2.38**  ·  Tomas Rigo - 2 **2.25**  ·  Djibril Soumare - 2 **3.40**  ·  Ethan Galbraith - 2 **2.62**  ·  Svante Ingelsson - 2 **2.75**  ·  Ben Johnson - 2 **3.00**  ·  Bosun Lawal - 2 **3.75**  ·  Freddie Anderson - 2 **9.00**  ·  Eric Junior Bocat - 2 **2.25**  ·  Ben Pearson - 2 **9.00**  ·  Ben Wilmot - 2 **6.50**  ·  Aaron Cresswell - 2 **5.50**  ·  Ben Gibson - 2 **5.50**  ·  Junior Tchamadeu - 2 **9.00**  ·  Luke Graham - 2 **11.00**  ·  Maksym Talovierov - 2 **5.50**  ·  George Hirst - 3 **2.25**  ·  Robert Bozenik - 3 **2.10**  ·  Sam Gallagher - 3 **3.40**  ·  Lamine Cisse - 3 **1.91**  ·  Million Manhoef - 3 **3.40**  ·  Jun-Ho Bae - 3 **5.50**  ·  Tomas Rigo - 3 **5.00**  ·  Djibril Soumare - 3 **9.00**  ·  Ethan Galbraith - 3 **6.00**  ·  Svante Ingelsson - 3 **7.00**  ·  Ben Johnson - 3 **8.00**  ·  Bosun Lawal - 3 **11.00**  ·  Freddie Anderson - 3 **21.00**  ·  Eric Junior Bocat - 3 **5.00**  ·  Ben Pearson - 3 **21.00**  ·  Ben Wilmot - 3 **21.00**  ·  George Hirst - 4 **4.00**  ·  Robert Bozenik - 4 **3.75**  ·  Sam Gallagher - 4 **7.00**  ·  Lamine Cisse - 4 **3.40**  ·  Million Manhoef - 4 **7.00**  ·  Jun-Ho Bae - 4 **13.00**  ·  Tomas Rigo - 4 **13.00**  ·  Djibril Soumare - 4 **21.00**  ·  Ethan Galbraith - 4 **15.00**  ·  George Hirst - 5 **9.00**  ·  Robert Bozenik - 5 **7.00**  ·  Sam Gallagher - 5 **17.00**  ·  Lamine Cisse - 5 **6.00**  ·  Million Manhoef - 5 **17.00**  ·  George Hirst - 6 **17.00**  ·  Robert Bozenik - 6 **15.00**  ·  Luca Bombino - 1 **1.67**  ·  Luca Bombino - 2 **4.00**  ·  Luca Bombino - 3 **11.00**  ·  Luca Bombino - 4 **21.00**  ·  Justin Devenny - 1 **1.10**  ·  Justin Devenny - 2 **1.44**  ·  Justin Devenny - 3 **2.25**  ·  Justin Devenny - 4 **4.00**  ·  Justin Devenny - 5 **9.00**  ·  Justin Devenny - 6 **17.00**  ·  Aaron Cresswell - 3 **17.00**  ·  Ben Gibson - 3 **17.00**  ·  Junior Tchamadeu - 3 **21.00**  ·  Maksym Talovierov - 3 **17.00**  ·  Svante Ingelsson - 4 **17.00**  ·  Bosun Lawal - 4 **21.00**  ·  Lamine Cisse - 6 **13.00**  ·  Eric Junior Bocat - 4 **13.00**  ·  Ben Johnson - 4 **19.00**  ·  Tomas Rigo - 5 **21.00**  ·  Lamine Cisse - 7 **21.00**  ·  Eric Junior Bocat - 5 **21.00**
-- **Away Player Shots:** Joe Worrall - 1 **2.62**  ·  Joe Worrall - 2 **10.00**  ·  Jacques Ekomie - 1 **1.67**  ·  Jacques Ekomie - 2 **3.75**  ·  Jacques Ekomie - 3 **11.00**  ·  Kieffer Moore - 1 **1.06**  ·  Bailey-Tye Cadamarteri - 1 **1.12**  ·  Josh Windass - 1 **1.10**  ·  Nathan Broadhead - 1 **1.14**  ·  Oliver Rathbone - 1 **1.17**  ·  Ben Whiteman - 1 **1.67**  ·  Lewis O'Brien - 1 **1.44**  ·  Danny Imray - 1 **1.30**  ·  Callum Doyle - 1 **1.73**  ·  Ben Sheaf - 1 **1.73**  ·  George Dobson - 1 **2.38**  ·  Matty James - 1 **1.83**  ·  Zak Vyner - 1 **1.83**  ·  Max Cleworth - 1 **1.83**  ·  Ryan Longman - 1 **1.80**  ·  George Thomason - 1 **1.73**  ·  Liberato Cacace - 1 **1.83**  ·  Aaron James - 1 **2.20**  ·  Dominic Hyam - 1 **3.40**  ·  Kieffer Moore - 2 **1.33**  ·  Bailey-Tye Cadamarteri - 2 **1.57**  ·  Josh Windass - 2 **1.44**  ·  Nathan Broadhead - 2 **1.67**  ·  Oliver Rathbone - 2 **1.73**  ·  Ben Whiteman - 2 **3.75**  ·  Lewis O'Brien - 2 **3.00**  ·  Danny Imray - 2 **2.25**  ·  Callum Doyle - 2 **4.33**  ·  Ben Sheaf - 2 **4.00**  ·  George Dobson - 2 **8.00**  ·  Matty James - 2 **5.00**  ·  Zak Vyner - 2 **5.00**  ·  Max Cleworth - 2 **5.00**  ·  Ryan Longman - 2 **4.50**  ·  George Thomason - 2 **4.33**  ·  Liberato Cacace - 2 **5.00**  ·  Aaron James - 2 **7.00**  ·  Dominic Hyam - 2 **13.00**  ·  Kieffer Moore - 3 **1.91**  ·  Bailey-Tye Cadamarteri - 3 **2.62**  ·  Josh Windass - 3 **2.38**  ·  Nathan Broadhead - 3 **3.00**  ·  Oliver Rathbone - 3 **3.25**  ·  Ben Whiteman - 3 **11.00**  ·  Lewis O'Brien - 3 **7.00**  ·  Danny Imray - 3 **5.00**  ·  Callum Doyle - 3 **13.00**  ·  Ben Sheaf - 3 **11.00**  ·  George Dobson - 3 **21.00**  ·  Matty James - 3 **15.00**  ·  Zak Vyner - 3 **15.00**  ·  Max Cleworth - 3 **15.00**  ·  Ryan Longman - 3 **13.00**  ·  George Thomason - 3 **13.00**  ·  Liberato Cacace - 3 **15.00**  ·  Aaron James - 3 **21.00**  ·  Kieffer Moore - 4 **3.40**  ·  Bailey-Tye Cadamarteri - 4 **5.00**  ·  Josh Windass - 4 **4.33**  ·  Nathan Broadhead - 4 **6.00**  ·  Oliver Rathbone - 4 **6.50**  ·  Ben Whiteman - 4 **21.00**  ·  Lewis O'Brien - 4 **19.00**  ·  Danny Imray - 4 **11.00**  ·  Kieffer Moore - 5 **6.00**  ·  Bailey-Tye Cadamarteri - 5 **11.00**  ·  Josh Windass - 5 **9.00**  ·  Nathan Broadhead - 5 **13.00**  ·  Oliver Rathbone - 5 **15.00**  ·  Kieffer Moore - 6 **13.00**  ·  Bailey-Tye Cadamarteri - 6 **21.00**  ·  Josh Windass - 6 **19.00**  ·  Nathan Broadhead - 6 **21.00**  ·  Kieffer Moore - 7 **21.00**  ·  Issa Kabore - 1 **3.00**  ·  Issa Kabore - 2 **11.00**  ·  Jacques Ekomie - 4 **21.00**  ·  Samuel Chesworth - 1 **1.10**  ·  Samuel Chesworth - 2 **1.44**  ·  Samuel Chesworth - 3 **2.38**  ·  Samuel Chesworth - 4 **4.33**  ·  Samuel Chesworth - 5 **9.00**  ·  Samuel Chesworth - 6 **19.00**  ·  Danny Imray - 5 **21.00**
-- **Goalkeeper Saves:** Viktor Johansson - 2 **1.25**  ·  Viktor Johansson - 3 **1.80**  ·  Viktor Johansson - 4 **3.00**  ·  Viktor Johansson - 5 **5.50**  ·  Viktor Johansson - 6 **11.00**  ·  Anthony Patterson - 2 **1.28**  ·  Anthony Patterson - 3 **1.83**  ·  Anthony Patterson - 4 **3.25**  ·  Anthony Patterson - 5 **6.00**  ·  Anthony Patterson - 1 **1.05**
-- **Anytime Goal Scorer:** Robert Bozenik **3.10**  ·  Tomas Rigo **5.50**  ·  Kieffer Moore **3.75**  ·  Ethan Galbraith **7.50**  ·  Bailey-Tye Cadamarteri **4.33**  ·  Luke Graham **15.00**  ·  Lewis O'Brien **6.50**  ·  Luca Bombino **13.00**  ·  Callum Doyle **15.00**  ·  Zak Vyner **15.00**  ·  Sam Gallagher **4.00**  ·  Million Manhoef **4.33**  ·  Jun-ho Bae **6.50**  ·  Ben Pearson **13.00**  ·  Eric Junior Bocat **6.00**  ·  Junior Tchamadeu **13.00**  ·  Ben Gibson **13.00**  ·  Ben Wilmot **10.00**  ·  Freddie Anderson **13.00**  ·  Dominic Hyam **17.00**  ·  Ben Sheaf **13.00**  ·  Ben Whiteman **9.50**  ·  Callum O'Hare **5.00**  ·  Joe Worrall **15.00**  ·  Josh Windass **4.33**  ·  Svante Ingelsson **7.50**  ·  Jacques Ekomie **10.00**  ·  Danny Imray **9.50**  ·  George Dobson **15.00**  ·  Oliver Rathbone **6.00**  ·  Aaron James **15.00**  ·  Max Cleworth **15.00**  ·  George Thomason **13.00**  ·  Jack McGlynn **3.60**  ·  Issa Kabore **15.00**  ·  Djibril Soumare **11.00**  ·  Matty James **13.00**  ·  Samuel Chesworth **4.00**  ·  Justin Devenny **3.60**  ·  Aaron Cresswell **13.00**  ·  Ryan Longman **11.00**  ·  Liberato Cacace **15.00**  ·  Bosun Lawal **8.50**  ·  Ben Johnson **6.50**  ·  George Hirst **3.60**  ·  Nathan Broadhead **5.50**  ·  Lamine Cisse **3.40**  ·  Maksym Talovierov **13.00**
-- **Player to Score or Assist:** Robert Bozenik **2.62**  ·  Tomas Rigo **4.00**  ·  Kieffer Moore **2.88**  ·  Ethan Galbraith **4.33**  ·  Bailey-Tye Cadamarteri **3.40**  ·  Luke Graham **9.00**  ·  Lewis O'Brien **4.00**  ·  Luca Bombino **6.00**  ·  Callum Doyle **9.00**  ·  Zak Vyner **11.00**  ·  Sam Gallagher **3.20**  ·  Million Manhoef **2.60**  ·  Jun-ho Bae **3.25**  ·  Ben Pearson **7.00**  ·  Eric Junior Bocat **4.00**  ·  Junior Tchamadeu **7.00**  ·  Ben Gibson **9.50**  ·  Ben Wilmot **6.50**  ·  Freddie Anderson **7.50**  ·  Dominic Hyam **13.00**  ·  Ben Sheaf **7.00**  ·  Ben Whiteman **4.75**  ·  Callum O'Hare **3.10**  ·  Joe Worrall **8.50**  ·  Josh Windass **2.75**  ·  Svante Ingelsson **3.75**  ·  Jacques Ekomie **5.00**  ·  Danny Imray **5.50**  ·  George Dobson **7.00**  ·  Oliver Rathbone **4.00**  ·  Aaron James **8.50**  ·  Max Cleworth **7.00**  ·  George Thomason **5.00**  ·  Jack McGlynn **2.38**  ·  Issa Kabore **6.00**  ·  Djibril Soumare **5.50**  ·  Matty James **5.50**  ·  Samuel Chesworth **2.88**  ·  Justin Devenny **2.38**  ·  Aaron Cresswell **5.00**  ·  Ryan Longman **5.50**  ·  Liberato Cacace **5.00**  ·  Bosun Lawal **6.00**  ·  Ben Johnson **3.75**  ·  George Hirst **2.75**  ·  Nathan Broadhead **3.50**  ·  Lamine Cisse **2.38**  ·  Maksym Talovierov **9.00**
+    - 0,5: más **–** · menos **29.00**
+    - 1,5: más **1.04** · menos **11.00**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.40** · menos **2.87**
+    - 4,5: más **1.80** · menos **1.90**
+    - 5,5: más **2.50** · menos **1.50**
+    - 6,5: más **3.75** · menos **1.25**
+    - 7,5: más **6.00** · menos **1.12**
+    - 8,5: más **9.50** · menos **1.05**
+    - 10,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.40** · menos **2.75**
+    - 4,5: más **1.95** · menos **1.85**
+    - 5,5: más **2.87** · menos **1.40**
+    - 6,5: más **4.50** · menos **1.18**
+    - 7,5: más **8.00** · menos **1.06**
+    - 9,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Stoke City (total) | Stoke City en casa | Wrexham (total) | Wrexham fuera |

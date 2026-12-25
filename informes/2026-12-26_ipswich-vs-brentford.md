@@ -1,18 +1,18 @@
 # Ipswich – Brentford
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Portman Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 06:04_
+_Actualizadas: 25/12 13:41_
 
-- **1X2:** 1 **4.75**  ·  X **4.10**  ·  2 **1.65**
-- **Doble oportunidad:** 1X **2.20**  ·  12 **1.22**  ·  X2 **1.18**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **4.75**  ·  2 **1.65**  ·  X **4.10**
+- **Doble oportunidad:** 12 **1.22**  ·  1X **2.20**  ·  X2 **1.18**
+- **Ambos marcan:** Sí **1.61**  ·  No **2.20**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.62** · menos **2.30**
-    - 3,5: más **2.38** · menos **1.57**
+    - 1,5: más **1.16** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.37**
+    - 3,5: más **2.37** · menos **1.57**
     - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
@@ -25,53 +25,64 @@ _Actualizadas: 25/12 06:04_
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.62** · menos **2.20**
+    - 1,5: más **1.61** · menos **2.20**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 9,5: más **1.95** · menos **1.85**
-- **Córners 1X2:** 1 **2.62**  ·  X **8.00**  ·  2 **1.62**
-- **Tarjetas más/menos:**
-    - 4,5: más **1.83** · menos **1.83**
-    - 5,5: más **2.20** · menos **1.62**
-- **1X2 descanso:** 1 **4.75**  ·  X **2.40**  ·  2 **2.20**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.07** · menos **9.00**
+    - 6,5: más **1.16** · menos **5.00**
+    - 7,5: más **1.30** · menos **3.40**
+    - 8,5: más **1.53** · menos **2.37**
+    - 9,5: más **1.83** · menos **1.85**
+    - 10,5: más **2.50** · menos **1.50**
+    - 11,5: más **3.40** · menos **1.30**
+    - 12,5: más **4.50** · menos **1.18**
+    - 13,5: más **7.00** · menos **1.10**
+    - 14,5: más **11.00** · menos **1.05**
+- **Córners 1X2:** 2 **1.61**  ·  X **8.00**  ·  1 **2.62**
+- **1X2 descanso:** X **2.40**  ·  2 **2.20**  ·  1 **4.75**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
+    - 0,5: más **1.16** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.90**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **Both Teams Score - First Half:** No **1.22**  ·  Sí **4.00**
+- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
 - **To Win Either Half:** 1 **2.62**  ·  2 **1.36**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.38**
+- **To Score In Both Halves By Teams:** 2 **2.37**  ·  1 **5.00**
 - **Win Both Halves:** 1 **19.00**  ·  2 **4.33**
-- **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.10**  ·  Home/No **10.00**  ·  Draw/No **15.00**  ·  Away/No **3.25**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
-    - 3,5: más **1.62** · menos **2.20**
+    - 0,5: más **–** · menos **21.00**
+    - 1,5: más **1.06** · menos **7.50**
+    - 2,5: más **1.25** · menos **3.60**
+    - 3,5: más **1.61** · menos **2.20**
+    - 4,5: más **2.25** · menos **1.57**
+    - 5,5: más **3.40** · menos **1.30**
+    - 6,5: más **5.50** · menos **1.14**
+    - 7,5: más **8.50** · menos **1.05**
+    - 9,5: más **21.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 5,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
-- **Home Team Total Cards:**
-    - 2,5: más **2.20** · menos **1.62**
-- **Away Team Total Cards:**
-    - 2,5: más **2.20** · menos **1.62**
-- **Total ShotOnGoal:**
-    - 9,5: más **1.91** · menos **1.80**
-- **ShotOnTarget 1x2:** 1 **3.10**  ·  X **8.00**  ·  2 **1.50**
-- **Total Shots:**
-    - 28,5: más **2.00** · menos **1.73**
-- **Shots.1x2:** 1 **2.50**  ·  X **15.00**  ·  2 **1.53**
-- **Home Player Shots On Target Total:** Zian Flemming - 1 **1.53**  ·  Zian Flemming - 2 **3.50**  ·  Zian Flemming - 3 **11.00**  ·  Abdoul Ouattara - 1 **2.38**  ·  Abdoul Ouattara - 2 **10.00**  ·  Julio Enciso - 1 **1.53**  ·  Chuba Akpom - 1 **2.00**  ·  Emersonn Silva - 1 **1.83**  ·  Sindre Walle - 1 **1.83**  ·  Issahaku Fatawu - 1 **1.91**  ·  Jack Clarke - 1 **1.83**  ·  Daizen Maeda - 1 **1.83**  ·  Kasey McAteer - 1 **2.25**  ·  Marcelino Nunez - 1 **2.20**  ·  Luis Florentino - 1 **2.62**  ·  Darnell Furlong - 1 **5.00**  ·  Dara O'Shea - 1 **5.50**  ·  Sasa Lukic - 1 **5.00**  ·  Cedric Kipre - 1 **6.00**  ·  Leif Davis - 1 **3.75**  ·  Azor Matusiwa - 1 **6.50**  ·  Issa Diop - 1 **8.00**  ·  Jacob Greaves - 1 **6.00**  ·  Julio Enciso - 2 **3.50**  ·  Chuba Akpom - 2 **6.50**  ·  Emersonn Silva - 2 **5.50**  ·  Sindre Walle - 2 **5.50**  ·  Issahaku Fatawu - 2 **6.00**  ·  Jack Clarke - 2 **5.50**  ·  Daizen Maeda - 2 **5.50**  ·  Kasey McAteer - 2 **9.00**  ·  Marcelino Nunez - 2 **8.00**  ·  Luis Florentino - 2 **13.00**  ·  Leif Davis - 2 **21.00**  ·  Julio Enciso - 3 **11.00**  ·  Chuba Akpom - 3 **21.00**  ·  Emersonn Silva - 3 **19.00**  ·  Sindre Walle - 3 **19.00**  ·  Issahaku Fatawu - 3 **21.00**  ·  Jack Clarke - 3 **19.00**  ·  Daizen Maeda - 3 **19.00**  ·  Jaden Philogene-Bidace - 1 **1.73**  ·  Exequiel Palacios - 1 **4.33**  ·  Jaden Philogene-Bidace - 2 **5.00**  ·  Exequiel Palacios - 2 **21.00**  ·  Jaden Philogene-Bidace - 3 **17.00**
-- **Away Player Shots On Target Total:** Benjamin Fredrick **17.00**  ·  Antoni Milambo **29.00**  ·  Daizen Maeda **12.00**  ·  Gustavo Nunes Gomes **41.00**  ·  Sindre Walle **17.00**  ·  Jannik Schuster **11.00**  ·  Cedric Kipre **19.00**  ·  El Hadji Diouf **41.00**  ·  Marcelino Nunez **51.00**  ·  Yegor Yarmolyuk **67.00**  ·  Darnell Furlong **51.00**  ·  Zian Flemming **11.00**  ·  Jaidon Anthony **19.00**  ·  Azor Matusiwa **151.00**  ·  Abdoul Ouattara **51.00**  ·  Mamadou Sangare **17.00**  ·  Chuba Akpom **15.00**  ·  Luis Florentino **23.00**  ·  Dango Ouattara **11.00**  ·  Sasa Lukic **34.00**  ·  Fabio Carvalho **41.00**  ·  Keane Lewis-Potter **11.00**  ·  Kevin Schade **13.00**  ·  Kristoffer Ajer **34.00**  ·  Mathias Jensen **67.00**  ·  Mikkel Damsgaard **23.00**  ·  Nathan Collins **11.00**  ·  Sepp van den Berg **15.00**  ·  Vitaly Janelt **34.00**  ·  Dara O'Shea **23.00**  ·  Jack Clarke **41.00**  ·  Jacob Greaves **29.00**  ·  Leif Davis **34.00**  ·  Michael Kayode **67.00**  ·  Julio Enciso **19.00**  ·  Jaden Philogene-Bidace **81.00**  ·  Igor Thiago **6.00**  ·  Callum Wilson **7.50**  ·  Kasey McAteer **51.00**  ·  Issa Diop **23.00**  ·  Rico Henry **23.00**  ·  Issahaku Fatawu **51.00**  ·  Aaron Hickey **81.00**  ·  Josh Dasilva **41.00**  ·  Exequiel Palacios **67.00**  ·  Emersonn Silva **12.00**
-- **Away Player Shots Total:**
-    - 15,5: más **2.00** · menos **1.73**
-- **Home Player Shots:** Zian Flemming - 1 **1.07**  ·  Zian Flemming - 2 **1.36**  ·  Zian Flemming - 3 **2.10**  ·  Zian Flemming - 4 **3.50**  ·  Zian Flemming - 5 **7.00**  ·  Zian Flemming - 6 **15.00**  ·  Zian Flemming - 7 **21.00**  ·  Abdoul Ouattara - 1 **1.22**  ·  Abdoul Ouattara - 2 **1.91**  ·  Abdoul Ouattara - 3 **3.75**  ·  Abdoul Ouattara - 4 **8.00**  ·  Abdoul Ouattara - 5 **19.00**  ·  Julio Enciso - 1 **1.04**  ·  Chuba Akpom - 1 **1.17**  ·  Emersonn Silva - 1 **1.08**  ·  Sindre Walle - 1 **1.10**  ·  Issahaku Fatawu - 1 **1.08**  ·  Jack Clarke - 1 **1.17**  ·  Daizen Maeda - 1 **1.18**  ·  Kasey McAteer - 1 **1.22**  ·  Marcelino Nunez - 1 **1.25**  ·  Luis Florentino - 1 **1.83**  ·  Darnell Furlong - 1 **1.73**  ·  Dara O'Shea - 1 **2.00**  ·  Sasa Lukic - 1 **2.00**  ·  Cedric Kipre - 1 **2.20**  ·  Leif Davis - 1 **1.67**  ·  Azor Matusiwa - 1 **2.38**  ·  Issa Diop - 1 **3.50**  ·  Jacob Greaves - 1 **2.00**  ·  Julio Enciso - 2 **1.22**  ·  Chuba Akpom - 2 **1.73**  ·  Emersonn Silva - 2 **1.40**  ·  Sindre Walle - 2 **1.44**  ·  Issahaku Fatawu - 2 **1.44**  ·  Jack Clarke - 2 **1.73**  ·  Daizen Maeda - 2 **1.80**  ·  Kasey McAteer - 2 **2.00**  ·  Marcelino Nunez - 2 **2.10**  ·  Luis Florentino - 2 **4.50**  ·  Darnell Furlong - 2 **4.33**  ·  Dara O'Shea - 2 **6.00**  ·  Sasa Lukic - 2 **6.00**  ·  Cedric Kipre - 2 **7.00**  ·  Leif Davis - 2 **3.75**  ·  Azor Matusiwa - 2 **8.00**  ·  Issa Diop - 2 **15.00**  ·  Jacob Greaves - 2 **6.00**  ·  Julio Enciso - 3 **1.67**  ·  Chuba Akpom - 3 **3.25**  ·  Emersonn Silva - 3 **2.10**  ·  Sindre Walle - 3 **2.25**  ·  Issahaku Fatawu - 3 **2.20**  ·  Jack Clarke - 3 **3.25**  ·  Daizen Maeda - 3 **3.40**  ·  Kasey McAteer - 3 **4.00**  ·  Marcelino Nunez - 3 **4.33**  ·  Luis Florentino - 3 **15.00**  ·  Darnell Furlong - 3 **13.00**  ·  Dara O'Shea - 3 **19.00**  ·  Sasa Lukic - 3 **19.00**  ·  Cedric Kipre - 3 **21.00**  ·  Leif Davis - 3 **11.00**  ·  Julio Enciso - 4 **2.62**  ·  Chuba Akpom - 4 **6.50**  ·  Emersonn Silva - 4 **3.75**  ·  Sindre Walle - 4 **4.00**  ·  Issahaku Fatawu - 4 **4.00**  ·  Jack Clarke - 4 **6.50**  ·  Daizen Maeda - 4 **7.00**  ·  Kasey McAteer - 4 **9.00**  ·  Marcelino Nunez - 4 **10.00**  ·  Julio Enciso - 5 **4.50**  ·  Chuba Akpom - 5 **15.00**  ·  Emersonn Silva - 5 **8.00**  ·  Sindre Walle - 5 **9.00**  ·  Issahaku Fatawu - 5 **8.00**  ·  Jack Clarke - 5 **15.00**  ·  Daizen Maeda - 5 **15.00**  ·  Julio Enciso - 6 **9.00**  ·  Emersonn Silva - 6 **15.00**  ·  Azor Matusiwa - 3 **21.00**  ·  Jacob Greaves - 3 **19.00**  ·  Leif Davis - 4 **21.00**  ·  Kasey McAteer - 5 **21.00**  ·  Marcelino Nunez - 5 **21.00**  ·  Jaden Philogene-Bidace - 1 **1.06**  ·  Exequiel Palacios - 1 **1.53**  ·  Jaden Philogene-Bidace - 2 **1.33**  ·  Exequiel Palacios - 2 **3.40**  ·  Jaden Philogene-Bidace - 3 **1.91**  ·  Exequiel Palacios - 3 **9.00**  ·  Jaden Philogene-Bidace - 4 **3.40**  ·  Exequiel Palacios - 4 **21.00**  ·  Jaden Philogene-Bidace - 5 **6.00**  ·  Jaden Philogene-Bidace - 6 **13.00**  ·  Issahaku Fatawu - 6 **17.00**  ·  Sindre Walle - 6 **17.00**  ·  Julio Enciso - 7 **17.00**  ·  Jaden Philogene-Bidace - 7 **21.00**
-- **Away Player Shots:** Igor Thiago - 1 **1.03**  ·  Callum Wilson - 1 **1.04**  ·  Kevin Schade - 1 **1.05**  ·  Jaidon Anthony - 1 **1.06**  ·  Dango Ouattara - 1 **1.05**  ·  Fabio Carvalho - 1 **1.10**  ·  Keane Lewis-Potter - 1 **1.14**  ·  Vitaly Janelt - 1 **1.40**  ·  Gustavo Nunes Gomes - 1 **1.10**  ·  Mamadou Sangare - 1 **1.22**  ·  Mikkel Damsgaard - 1 **1.28**  ·  Mathias Jensen - 1 **1.25**  ·  El Hadji Diouf - 1 **1.25**  ·  Rico Henry - 1 **1.50**  ·  Michael Kayode - 1 **1.83**  ·  Kristoffer Ajer - 1 **2.10**  ·  Nathan Collins - 1 **1.30**  ·  Aaron Hickey - 1 **1.50**  ·  Igor Thiago - 2 **1.20**  ·  Callum Wilson - 2 **1.22**  ·  Kevin Schade - 2 **1.28**  ·  Jaidon Anthony - 2 **1.33**  ·  Dango Ouattara - 2 **1.28**  ·  Fabio Carvalho - 2 **1.44**  ·  Keane Lewis-Potter - 2 **1.62**  ·  Vitaly Janelt - 2 **2.62**  ·  Gustavo Nunes Gomes - 2 **1.44**  ·  Mamadou Sangare - 2 **2.00**  ·  Mikkel Damsgaard - 2 **2.20**  ·  Mathias Jensen - 2 **2.10**  ·  El Hadji Diouf - 2 **2.10**  ·  Rico Henry - 2 **3.25**  ·  Michael Kayode - 2 **4.50**  ·  Kristoffer Ajer - 2 **6.50**  ·  Nathan Collins - 2 **2.38**  ·  Aaron Hickey - 2 **3.25**  ·  Igor Thiago - 3 **1.57**  ·  Callum Wilson - 3 **1.62**  ·  Kevin Schade - 3 **1.83**  ·  Jaidon Anthony - 3 **1.91**  ·  Dango Ouattara - 3 **1.83**  ·  Fabio Carvalho - 3 **2.25**  ·  Keane Lewis-Potter - 3 **2.75**  ·  Vitaly Janelt - 3 **6.50**  ·  Gustavo Nunes Gomes - 3 **2.25**  ·  Mamadou Sangare - 3 **4.00**  ·  Mikkel Damsgaard - 3 **4.50**  ·  Mathias Jensen - 3 **4.33**  ·  El Hadji Diouf - 3 **4.33**  ·  Rico Henry - 3 **8.00**  ·  Michael Kayode - 3 **15.00**  ·  Kristoffer Ajer - 3 **21.00**  ·  Nathan Collins - 3 **5.00**  ·  Aaron Hickey - 3 **8.00**  ·  Igor Thiago - 4 **2.38**  ·  Callum Wilson - 4 **2.50**  ·  Kevin Schade - 4 **3.00**  ·  Jaidon Anthony - 4 **3.40**  ·  Dango Ouattara - 4 **3.00**  ·  Fabio Carvalho - 4 **4.33**  ·  Keane Lewis-Potter - 4 **5.50**  ·  Vitaly Janelt - 4 **17.00**  ·  Gustavo Nunes Gomes - 4 **4.33**  ·  Mamadou Sangare - 4 **9.00**  ·  Mikkel Damsgaard - 4 **11.00**  ·  Mathias Jensen - 4 **10.00**  ·  Igor Thiago - 5 **4.00**  ·  Callum Wilson - 5 **4.33**  ·  Kevin Schade - 5 **5.50**  ·  Jaidon Anthony - 5 **6.00**  ·  Dango Ouattara - 5 **5.50**  ·  Fabio Carvalho - 5 **9.00**  ·  Keane Lewis-Potter - 5 **13.00**  ·  Igor Thiago - 6 **8.00**  ·  Callum Wilson - 6 **8.00**  ·  Kevin Schade - 6 **11.00**  ·  Jaidon Anthony - 6 **13.00**  ·  Dango Ouattara - 6 **11.00**  ·  Fabio Carvalho - 6 **19.00**  ·  Igor Thiago - 7 **15.00**  ·  Callum Wilson - 7 **15.00**  ·  Kevin Schade - 7 **21.00**  ·  Jaidon Anthony - 7 **21.00**  ·  Igor Thiago - 8 **21.00**  ·  Aaron Hickey - 4 **21.00**  ·  Rico Henry - 4 **21.00**  ·  Gustavo Nunes Gomes - 5 **9.00**  ·  El Hadji Diouf - 4 **10.00**  ·  Mikkel Damsgaard - 5 **21.00**  ·  Mamadou Sangare - 5 **21.00**  ·  Nathan Collins - 4 **13.00**  ·  Keane Lewis-Potter - 6 **21.00**  ·  Gustavo Nunes Gomes - 6 **19.00**  ·  Dango Ouattara - 7 **21.00**  ·  Callum Wilson - 8 **21.00**  ·  Mathias Jensen - 5 **21.00**  ·  Nathan Collins - 5 **21.00**  ·  El Hadji Diouf - 5 **21.00**  ·  Sepp van den Berg - 1 **1.83**  ·  Sepp van den Berg - 2 **4.50**  ·  Sepp van den Berg - 3 **15.00**
-- **Player Fouls Committed:** 1 **1.91**  ·  2 **6.00**  ·  3 **19.00**  ·  4 **23.00**  ·  5 **26.00**  ·  6 **23.00**  ·  Igor Thiago - 1 **1.11**  ·  Callum Wilson - 1 **1.22**  ·  Kevin Schade - 1 **1.33**  ·  Jaidon Anthony - 1 **1.33**  ·  Dango Ouattara - 1 **1.50**  ·  Fabio Carvalho - 1 **1.28**  ·  Keane Lewis-Potter - 1 **1.40**  ·  Vitaly Janelt - 1 **1.33**  ·  Gustavo Nunes Gomes - 1 **1.14**  ·  Mamadou Sangare - 1 **1.17**  ·  Mikkel Damsgaard - 1 **1.50**  ·  Mathias Jensen - 1 **1.33**  ·  El Hadji Diouf - 1 **1.40**  ·  Rico Henry - 1 **1.36**  ·  Michael Kayode - 1 **1.36**  ·  Kristoffer Ajer - 1 **1.40**  ·  Nathan Collins - 1 **1.62**  ·  Aaron Hickey - 1 **1.33**  ·  Igor Thiago - 2 **1.53**  ·  Callum Wilson - 2 **2.00**  ·  Kevin Schade - 2 **2.50**  ·  Jaidon Anthony - 2 **2.50**  ·  Dango Ouattara - 2 **3.40**  ·  Fabio Carvalho - 2 **2.20**  ·  Keane Lewis-Potter - 2 **2.75**  ·  Vitaly Janelt - 2 **2.50**  ·  Gustavo Nunes Gomes - 2 **1.67**  ·  Mamadou Sangare - 2 **1.73**  ·  Mikkel Damsgaard - 2 **3.40**  ·  Mathias Jensen - 2 **2.50**  ·  El Hadji Diouf - 2 **2.75**  ·  Rico Henry - 2 **2.62**  ·  Michael Kayode - 2 **2.62**  ·  Kristoffer Ajer - 2 **2.75**  ·  Nathan Collins - 2 **3.75**  ·  Aaron Hickey - 2 **2.50**  ·  Igor Thiago - 3 **2.62**  ·  Callum Wilson - 3 **4.33**  ·  Kevin Schade - 3 **6.00**  ·  Jaidon Anthony - 3 **6.00**  ·  Dango Ouattara - 3 **9.00**  ·  Fabio Carvalho - 3 **5.00**  ·  Keane Lewis-Potter - 3 **7.00**  ·  Vitaly Janelt - 3 **6.00**  ·  Gustavo Nunes Gomes - 3 **3.00**  ·  Mamadou Sangare - 3 **3.40**  ·  Mikkel Damsgaard - 3 **9.00**  ·  Mathias Jensen - 3 **6.00**  ·  El Hadji Diouf - 3 **7.00**  ·  Rico Henry - 3 **6.50**  ·  Michael Kayode - 3 **6.50**  ·  Kristoffer Ajer - 3 **7.00**  ·  Nathan Collins - 3 **11.00**  ·  Aaron Hickey - 3 **6.00**  ·  Igor Thiago - 4 **5.00**  ·  Callum Wilson - 4 **10.00**  ·  Kevin Schade - 4 **15.00**  ·  Jaidon Anthony - 4 **15.00**  ·  Dango Ouattara - 4 **23.00**  ·  Fabio Carvalho - 4 **13.00**  ·  Keane Lewis-Potter - 4 **19.00**  ·  Vitaly Janelt - 4 **15.00**  ·  Gustavo Nunes Gomes - 4 **6.00**  ·  Mamadou Sangare - 4 **7.00**  ·  Mikkel Damsgaard - 4 **23.00**  ·  Mathias Jensen - 4 **15.00**  ·  Igor Thiago - 5 **11.00**  ·  Callum Wilson - 5 **23.00**  ·  Igor Thiago - 6 **23.00**  ·  Zian Flemming - 1 **1.12**  ·  Zian Flemming - 2 **1.62**  ·  Zian Flemming - 3 **2.75**  ·  Zian Flemming - 4 **6.00**  ·  Zian Flemming - 5 **13.00**  ·  Abdoul Ouattara - 1 **1.73**  ·  Abdoul Ouattara - 2 **4.33**  ·  Abdoul Ouattara - 3 **13.00**  ·  Julio Enciso - 1 **1.73**  ·  Chuba Akpom - 1 **1.44**  ·  Emersonn Silva - 1 **1.28**  ·  Sindre Walle - 1 **1.44**  ·  Issahaku Fatawu - 1 **1.25**  ·  Jack Clarke - 1 **1.44**  ·  Daizen Maeda - 1 **1.36**  ·  Kasey McAteer - 1 **1.22**  ·  Marcelino Nunez - 1 **1.44**  ·  Luis Florentino - 1 **1.28**  ·  Darnell Furlong - 1 **1.36**  ·  Dara O'Shea - 1 **1.50**  ·  Sasa Lukic - 1 **1.11**  ·  Cedric Kipre - 1 **1.62**  ·  Leif Davis - 1 **1.91**  ·  Azor Matusiwa - 1 **1.44**  ·  Issa Diop - 1 **1.62**  ·  Jacob Greaves - 1 **1.62**  ·  Julio Enciso - 2 **4.33**  ·  Chuba Akpom - 2 **3.00**  ·  Emersonn Silva - 2 **2.20**  ·  Sindre Walle - 2 **3.00**  ·  Issahaku Fatawu - 2 **2.10**  ·  Jack Clarke - 2 **3.00**  ·  Daizen Maeda - 2 **2.62**  ·  Kasey McAteer - 2 **2.00**  ·  Marcelino Nunez - 2 **3.00**  ·  Luis Florentino - 2 **2.20**  ·  Darnell Furlong - 2 **2.62**  ·  Dara O'Shea - 2 **3.40**  ·  Sasa Lukic - 2 **1.53**  ·  Cedric Kipre - 2 **3.75**  ·  Leif Davis - 2 **6.00**  ·  Azor Matusiwa - 2 **3.00**  ·  Issa Diop - 2 **3.75**  ·  Jacob Greaves - 2 **3.75**  ·  Julio Enciso - 3 **13.00**  ·  Chuba Akpom - 3 **8.00**  ·  Emersonn Silva - 3 **5.00**  ·  Sindre Walle - 3 **8.00**  ·  Issahaku Fatawu - 3 **4.33**  ·  Jack Clarke - 3 **8.00**  ·  Daizen Maeda - 3 **6.50**  ·  Kasey McAteer - 3 **4.00**  ·  Marcelino Nunez - 3 **8.00**  ·  Luis Florentino - 3 **5.00**  ·  Darnell Furlong - 3 **6.50**  ·  Dara O'Shea - 3 **9.00**  ·  Sasa Lukic - 3 **2.62**  ·  Cedric Kipre - 3 **11.00**  ·  Leif Davis - 3 **19.00**  ·  Chuba Akpom - 4 **21.00**  ·  Emersonn Silva - 4 **13.00**  ·  Sindre Walle - 4 **21.00**  ·  Issahaku Fatawu - 4 **11.00**  ·  Jack Clarke - 4 **21.00**  ·  Daizen Maeda - 4 **17.00**  ·  Kasey McAteer - 4 **10.00**  ·  Marcelino Nunez - 4 **21.00**  ·  Issahaku Fatawu - 5 **26.00**  ·  Azor Matusiwa - 3 **8.00**  ·  Issa Diop - 3 **11.00**  ·  Jacob Greaves - 3 **11.00**  ·  Sasa Lukic - 4 **5.00**  ·  Luis Florentino - 4 **13.00**  ·  Darnell Furlong - 4 **17.00**  ·  Azor Matusiwa - 4 **21.00**  ·  Sasa Lukic - 5 **11.00**  ·  Kasey McAteer - 5 **23.00**  ·  Sasa Lukic - 6 **23.00**  ·  Dara O'Shea - 4 **23.00**  ·  Aaron Hickey - 4 **15.00**  ·  Rico Henry - 4 **17.00**  ·  Gustavo Nunes Gomes - 5 **15.00**  ·  Michael Kayode - 4 **17.00**  ·  Kristoffer Ajer - 4 **19.00**  ·  El Hadji Diouf - 4 **19.00**  ·  Mamadou Sangare - 5 **17.00**  ·  Jaden Philogene-Bidace - 1 **1.50**  ·  Exequiel Palacios - 1 **1.44**  ·  Jaden Philogene-Bidace - 2 **3.40**  ·  Exequiel Palacios - 2 **3.00**  ·  Jaden Philogene-Bidace - 3 **9.00**  ·  Exequiel Palacios - 3 **8.00**  ·  Jaden Philogene-Bidace - 4 **23.00**  ·  Exequiel Palacios - 4 **21.00**  ·  Sepp van den Berg - 1 **1.20**  ·  Sepp van den Berg - 2 **1.83**  ·  Sepp van den Berg - 3 **3.75**  ·  Sepp van den Berg - 4 **9.00**  ·  Sepp van den Berg - 5 **21.00**
-- **Goalkeeper Saves:** Christian Walton - 2 **1.10**  ·  Christian Walton - 3 **1.36**  ·  Christian Walton - 4 **1.83**  ·  Christian Walton - 5 **3.00**  ·  Christian Walton - 6 **5.50**  ·  Hakon Rafn Valdimarsson - 3 **1.73**  ·  Hakon Rafn Valdimarsson - 4 **2.75**  ·  Hakon Rafn Valdimarsson - 5 **5.50**  ·  Hakon Rafn Valdimarsson - 6 **11.00**  ·  Hakon Rafn Valdimarsson - 2 **1.25**  ·  Christian Walton - 7 **11.00**
-- **Anytime Goal Scorer:** Benjamin Fredrick **10.00**  ·  Antoni Milambo **3.50**  ·  Daizen Maeda **4.33**  ·  Gustavo Nunes Gomes **4.33**  ·  Sindre Walle **4.50**  ·  Jannik Schuster **7.00**  ·  Cedric Kipre **13.00**  ·  El Hadji Diouf **7.00**  ·  Marcelino Nunez **6.50**  ·  Yegor Yarmolyuk **7.00**  ·  Darnell Furlong **17.00**  ·  Zian Flemming **3.60**  ·  Jaidon Anthony **3.00**  ·  Azor Matusiwa **17.00**  ·  Abdoul Ouattara **9.00**  ·  Mamadou Sangare **5.50**  ·  Chuba Akpom **4.00**  ·  Luis Florentino **10.00**  ·  Dango Ouattara **3.00**  ·  Sasa Lukic **10.00**  ·  Fabio Carvalho **3.20**  ·  Keane Lewis-Potter **4.50**  ·  Kevin Schade **2.62**  ·  Kristoffer Ajer **10.00**  ·  Mathias Jensen **7.00**  ·  Mikkel Damsgaard **4.50**  ·  Nathan Collins **7.00**  ·  Sepp van den Berg **9.00**  ·  Vitaly Janelt **7.00**  ·  Dara O'Shea **13.00**  ·  Jack Clarke **4.33**  ·  Jacob Greaves **17.00**  ·  Leif Davis **12.00**  ·  Michael Kayode **10.00**  ·  Julio Enciso **4.00**  ·  Jaden Philogene-Bidace **4.33**  ·  Igor Thiago **1.83**  ·  Callum Wilson **2.05**  ·  Kasey McAteer **5.50**  ·  Issa Diop **17.00**  ·  Ji-soo Kim **9.00**  ·  Rico Henry **7.00**  ·  Issahaku Fatawu **5.50**  ·  Aaron Hickey **10.00**  ·  Josh Dasilva **4.50**  ·  Exequiel Palacios **8.00**  ·  Emersonn Silva **3.60**
-- **Player to Score or Assist:** Benjamin Fredrick **5.50**  ·  Antoni Milambo **2.20**  ·  Daizen Maeda **3.00**  ·  Gustavo Nunes Gomes **2.62**  ·  Sindre Walle **3.10**  ·  Jannik Schuster **5.00**  ·  Cedric Kipre **8.00**  ·  El Hadji Diouf **3.25**  ·  Marcelino Nunez **4.33**  ·  Yegor Yarmolyuk **3.60**  ·  Darnell Furlong **6.50**  ·  Zian Flemming **2.62**  ·  Jaidon Anthony **2.05**  ·  Azor Matusiwa **8.00**  ·  Abdoul Ouattara **4.75**  ·  Mamadou Sangare **3.20**  ·  Chuba Akpom **3.10**  ·  Luis Florentino **5.50**  ·  Dango Ouattara **2.10**  ·  Sasa Lukic **5.00**  ·  Fabio Carvalho **2.10**  ·  Keane Lewis-Potter **2.75**  ·  Kevin Schade **2.05**  ·  Kristoffer Ajer **5.50**  ·  Mathias Jensen **3.60**  ·  Mikkel Damsgaard **2.30**  ·  Nathan Collins **5.50**  ·  Sepp van den Berg **5.50**  ·  Vitaly Janelt **4.00**  ·  Dara O'Shea **10.00**  ·  Jack Clarke **2.88**  ·  Jacob Greaves **11.00**  ·  Leif Davis **5.00**  ·  Michael Kayode **4.75**  ·  Julio Enciso **2.50**  ·  Jaden Philogene-Bidace **3.00**  ·  Igor Thiago **1.53**  ·  Callum Wilson **1.73**  ·  Kasey McAteer **3.50**  ·  Issa Diop **13.00**  ·  Ji-soo Kim **5.50**  ·  Rico Henry **4.00**  ·  Issahaku Fatawu **3.40**  ·  Aaron Hickey **6.50**  ·  Josh Dasilva **2.88**  ·  Exequiel Palacios **4.75**  ·  Emersonn Silva **2.88**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.10** · menos **6.50**
+    - 3,5: más **1.28** · menos **3.50**
+    - 4,5: más **1.57** · menos **2.25**
+    - 5,5: más **2.10** · menos **1.66**
+    - 6,5: más **3.00** · menos **1.36**
+    - 7,5: más **4.33** · menos **1.18**
+    - 8,5: más **7.00** · menos **1.09**
+    - 9,5: más **11.00** · menos **1.04**
+    - 11,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **29.00**
+    - 1,5: más **1.04** · menos **11.00**
+    - 2,5: más **1.16** · menos **4.75**
+    - 3,5: más **1.44** · menos **2.62**
+    - 4,5: más **2.02** · menos **1.77**
+    - 5,5: más **3.00** · menos **1.36**
+    - 6,5: más **4.75** · menos **1.16**
+    - 7,5: más **8.50** · menos **1.06**
+    - 9,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Ipswich (total) | Ipswich en casa | Brentford (total) | Brentford fuera |

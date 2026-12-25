@@ -1,80 +1,95 @@
 # Cardiff – Millwall
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 14:39._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 06:05_
+_Actualizadas: 25/12 13:41_
 
-- **1X2:** 1 **2.10**  ·  X **3.70**  ·  2 **3.10**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.70**
+- **1X2:** X **3.75**  ·  2 **3.20**  ·  1 **2.05**
+- **Doble oportunidad:** X2 **1.72**  ·  12 **1.25**  ·  1X **1.36**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**
-    - 1,5: más **1.14** · menos **5.50**
-    - 2,5: más **1.50** · menos **2.62**
-    - 3,5: más **2.10** · menos **1.73**
-    - 4,5: más **3.75** · menos **1.28**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.75**
+    - 3,5: más **2.10** · menos **1.72**
+    - 4,5: más **3.50** · menos **1.30**
     - 5,5: más **6.00** · menos **1.12**
     - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.67**
+    - 1,5: más **2.10** · menos **1.66**
     - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **13.00** · menos **1.04**
+    - 3,5: más **11.00** · menos **1.05**
 - **Goles del local:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.25** · menos **1.33**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.66** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.33** · menos **1.20**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 11,5: más **1.82** · menos **1.98**
-- **Córners 1X2:** 1 **1.50**  ·  X **9.50**  ·  2 **2.88**
-- **Tarjetas más/menos:**
-    - 4,5: más **1.83** · menos **1.83**
-- **1X2 descanso:** 1 **2.60**  ·  X **2.50**  ·  2 **3.40**
+    - 1,5: más **–** · menos **101.00**
+    - 6,5: más **1.05** · menos **11.00**
+    - 7,5: más **1.11** · menos **6.50**
+    - 8,5: más **1.22** · menos **4.00**
+    - 9,5: más **1.36** · menos **3.00**
+    - 10,5: más **1.61** · menos **2.20**
+    - 11: más **1.80** · menos **2.00**
+    - 11,5: más **2.00** · menos **1.72**
+    - 12,5: más **2.50** · menos **1.50**
+    - 13,5: más **3.40** · menos **1.30**
+    - 14,5: más **4.50** · menos **1.18**
+    - 15,5: más **6.50** · menos **1.11**
+    - 16,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **2.87**
+- **1X2 descanso:** 1 **2.50**  ·  2 **3.40**  ·  X **2.60**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.67** · menos **2.10**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.61** · menos **2.20**
     - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **6.50** · menos **1.11**
-- **Both Teams Score - First Half:** Sí **3.40**  ·  No **1.30**
-- **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
-- **To Win Either Half:** 1 **1.57**  ·  2 **1.83**
-- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **3.25**
-- **Win Both Halves:** 1 **6.50**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.00**  ·  Away/Yes **4.75**  ·  Home/No **5.00**  ·  Draw/No **19.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.60**
+- **Both Teams Score - First Half:** No **1.30**  ·  Sí **3.40**
+- **Both Teams To Score - Second Half:** No **1.53**  ·  Sí **2.37**
+- **To Win Either Half:** 2 **1.90**  ·  1 **1.53**
+- **To Score In Both Halves By Teams:** 2 **3.25**  ·  1 **2.50**
+- **Win Both Halves:** 1 **6.00**  ·  2 **11.00**
 - **Home Corners Over/Under:**
-    - 6,5: más **1.83** · menos **1.83**
+    - 1,5: más **–** · menos **23.00**
+    - 2,5: más **1.04** · menos **12.00**
+    - 3,5: más **1.11** · menos **6.00**
+    - 4,5: más **1.28** · menos **3.50**
+    - 5,5: más **1.53** · menos **2.37**
+    - 6,5: más **1.90** · menos **1.80**
+    - 7,5: más **2.62** · menos **1.44**
+    - 8,5: más **3.60** · menos **1.25**
+    - 9,5: más **5.50** · menos **1.12**
+    - 10,5: más **8.00** · menos **1.06**
+    - 13,5: más **23.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **2.50**  ·  Más de 5.5 **2.00**  ·  Menos de 5.5 **1.80**
-- **Home Team Total Cards:**
-    - 2,5: más **2.25** · menos **1.57**
-- **Away Team Total Cards:**
-    - 2,5: más **2.10** · menos **1.67**
-- **Total ShotOnGoal:**
-    - 10,5: más **1.91** · menos **1.80**
-- **ShotOnTarget 1x2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
-- **Total Shots:**
-    - 29,5: más **1.83** · menos **1.83**
-    - 30,5: más **1.73** · menos **2.00**
-- **Shots.1x2:** 1 **1.36**  ·  X **17.00**  ·  2 **3.00**
-- **Home Player Shots On Target Total:** Rubin Colwill - 1 **1.83**  ·  Yousef Salech - 1 **1.30**  ·  Callum Robinson - 1 **1.36**  ·  Isaak Davies - 1 **1.53**  ·  Chris Willock - 1 **2.62**  ·  Jack Moylan - 1 **1.28**  ·  Cian Ashford - 1 **1.80**  ·  Alex Robertson - 1 **3.00**  ·  David Turnbull - 1 **2.20**  ·  Joel Colwill - 1 **2.62**  ·  Ollie Tanner - 1 **1.62**  ·  Rob Tankiewicz - 1 **2.50**  ·  Perry Ng - 1 **3.25**  ·  Calum Scanlon - 1 **5.00**  ·  Gabriel Osho - 1 **5.50**  ·  Joel Bagan - 1 **5.50**  ·  William Fish - 1 **4.33**  ·  Rubin Colwill - 2 **5.50**  ·  Yousef Salech - 2 **2.38**  ·  Callum Robinson - 2 **2.62**  ·  Isaak Davies - 2 **3.50**  ·  Chris Willock - 2 **11.00**  ·  Jack Moylan - 2 **2.25**  ·  Cian Ashford - 2 **5.00**  ·  Alex Robertson - 2 **15.00**  ·  David Turnbull - 2 **8.00**  ·  Joel Colwill - 2 **11.00**  ·  Ollie Tanner - 2 **4.00**  ·  Rob Tankiewicz - 2 **10.00**  ·  Perry Ng - 2 **15.00**  ·  William Fish - 2 **21.00**  ·  Rubin Colwill - 3 **19.00**  ·  Yousef Salech - 3 **5.50**  ·  Callum Robinson - 3 **7.00**  ·  Isaak Davies - 3 **11.00**  ·  Jack Moylan - 3 **5.50**  ·  Cian Ashford - 3 **17.00**  ·  David Turnbull - 3 **21.00**  ·  Ollie Tanner - 3 **13.00**  ·  Yousef Salech - 4 **15.00**  ·  Callum Robinson - 4 **19.00**  ·  Jack Moylan - 4 **15.00**  ·  Krystian Bielik - 1 **4.33**  ·  Krystian Bielik - 2 **21.00**
-- **Away Player Shots On Target Total:** Jack Moylan **15.00**  ·  Mihailo Ivanovic **5.50**  ·  Caleb Taylor **7.50**  ·  Joel Colwill **26.00**  ·  Jenson Metcalfe **51.00**  ·  Lyndon Dykes **9.00**  ·  Krystian Bielik **23.00**  ·  Daniel Kelly **41.00**  ·  Tairyk Arconte **15.00**  ·  Joshua Coburn **6.50**  ·  Jack Howland **21.00**  ·  Mathis Servais **17.00**  ·  Derek Mazou-Sacko **51.00**  ·  Callum Robinson **9.00**  ·  Mark Sykes **34.00**  ·  Tristan Crama **17.00**  ·  Alex Robertson **51.00**  ·  Chris Willock **67.00**  ·  Cian Ashford **34.00**  ·  David Turnbull **41.00**  ·  Joel Bagan **41.00**  ·  Ollie Tanner **29.00**  ·  Perry Ng **21.00**  ·  Ronan Kpakio **67.00**  ·  Rubin Colwill **23.00**  ·  William Fish **13.00**  ·  Romain Esse **34.00**  ·  Ryan Leonard **67.00**  ·  Casper De Norre **34.00**  ·  Jake Cooper **9.50**  ·  Gabriel Osho **21.00**  ·  Calum Scanlon **51.00**  ·  Alfie Doughty **51.00**  ·  Yanis Issoufou **23.00**  ·  Danny Batth **19.00**  ·  Elkan Baggott **21.00**  ·  Jordi Osei-Tutu **67.00**  ·  Camiel Neghli **15.00**  ·  Yousef Salech **8.50**  ·  Kyrell Lisbie **19.00**  ·  Zak Lovelace **17.00**  ·  Jake Davies **21.00**  ·  Paul Moreno **21.00**  ·  Jac Thomas **26.00**  ·  Luke Cundle **34.00**  ·  Isaak Davies **13.00**  ·  Zak Sturge **51.00**  ·  Dylan Lawlor **13.00**
-- **Away Player Shots Total:**
-    - 12,5: más **1.83** · menos **1.83**
-    - 13,5: más **1.73** · menos **2.00**
-- **Home Player Shots:** Rubin Colwill - 1 **1.12**  ·  Yousef Salech - 1 **1.04**  ·  Callum Robinson - 1 **1.04**  ·  Isaak Davies - 1 **1.05**  ·  Chris Willock - 1 **1.30**  ·  Jack Moylan - 1 **1.01**  ·  Cian Ashford - 1 **1.14**  ·  Alex Robertson - 1 **1.36**  ·  David Turnbull - 1 **1.17**  ·  Joel Colwill - 1 **1.17**  ·  Ollie Tanner - 1 **1.05**  ·  Rob Tankiewicz - 1 **1.22**  ·  Perry Ng - 1 **1.33**  ·  Calum Scanlon - 1 **1.83**  ·  Gabriel Osho - 1 **2.20**  ·  Joel Bagan - 1 **2.20**  ·  William Fish - 1 **1.83**  ·  Rubin Colwill - 2 **1.57**  ·  Yousef Salech - 2 **1.22**  ·  Callum Robinson - 2 **1.20**  ·  Isaak Davies - 2 **1.28**  ·  Chris Willock - 2 **2.25**  ·  Jack Moylan - 2 **1.10**  ·  Cian Ashford - 2 **1.62**  ·  Alex Robertson - 2 **2.62**  ·  David Turnbull - 2 **1.73**  ·  Joel Colwill - 2 **1.73**  ·  Ollie Tanner - 2 **1.25**  ·  Rob Tankiewicz - 2 **1.91**  ·  Perry Ng - 2 **2.50**  ·  Calum Scanlon - 2 **5.00**  ·  Gabriel Osho - 2 **7.00**  ·  Joel Bagan - 2 **7.00**  ·  William Fish - 2 **5.00**  ·  Rubin Colwill - 3 **2.62**  ·  Yousef Salech - 3 **1.67**  ·  Callum Robinson - 3 **1.62**  ·  Isaak Davies - 3 **1.83**  ·  Chris Willock - 3 **5.00**  ·  Jack Moylan - 3 **1.33**  ·  Cian Ashford - 3 **2.75**  ·  Alex Robertson - 3 **6.00**  ·  David Turnbull - 3 **3.25**  ·  Joel Colwill - 3 **3.25**  ·  Ollie Tanner - 3 **1.80**  ·  Rob Tankiewicz - 3 **3.75**  ·  Perry Ng - 3 **5.50**  ·  Calum Scanlon - 3 **15.00**  ·  Gabriel Osho - 3 **21.00**  ·  Joel Bagan - 3 **21.00**  ·  William Fish - 3 **15.00**  ·  Rubin Colwill - 4 **5.00**  ·  Yousef Salech - 4 **2.62**  ·  Callum Robinson - 4 **2.50**  ·  Isaak Davies - 4 **3.00**  ·  Chris Willock - 4 **11.00**  ·  Jack Moylan - 4 **1.80**  ·  Cian Ashford - 4 **5.50**  ·  Alex Robertson - 4 **15.00**  ·  David Turnbull - 4 **6.50**  ·  Joel Colwill - 4 **6.50**  ·  Ollie Tanner - 4 **2.75**  ·  Rob Tankiewicz - 4 **8.00**  ·  Perry Ng - 4 **13.00**  ·  Rubin Colwill - 5 **11.00**  ·  Yousef Salech - 5 **4.33**  ·  Callum Robinson - 5 **4.00**  ·  Isaak Davies - 5 **5.50**  ·  Chris Willock - 5 **21.00**  ·  Jack Moylan - 5 **2.62**  ·  Cian Ashford - 5 **11.00**  ·  David Turnbull - 5 **15.00**  ·  Joel Colwill - 5 **15.00**  ·  Ollie Tanner - 5 **5.00**  ·  Rubin Colwill - 6 **21.00**  ·  Yousef Salech - 6 **8.00**  ·  Callum Robinson - 6 **8.00**  ·  Isaak Davies - 6 **11.00**  ·  Jack Moylan - 6 **4.33**  ·  Cian Ashford - 6 **21.00**  ·  Yousef Salech - 7 **17.00**  ·  Callum Robinson - 7 **15.00**  ·  Isaak Davies - 7 **21.00**  ·  Ollie Tanner - 6 **10.00**  ·  Jack Moylan - 7 **8.00**  ·  Krystian Bielik - 1 **2.00**  ·  Krystian Bielik - 2 **5.50**  ·  Krystian Bielik - 3 **17.00**  ·  Callum Robinson - 8 **21.00**  ·  Jack Moylan - 8 **13.00**  ·  Rob Tankiewicz - 5 **19.00**  ·  Ollie Tanner - 7 **19.00**  ·  Jack Moylan - 9 **21.00**
-- **Away Player Shots:** Ryan Leonard - 1 **1.91**  ·  Ryan Leonard - 2 **5.50**  ·  Ryan Leonard - 3 **17.00**  ·  Joshua Coburn - 1 **1.12**  ·  Mihailo Ivanovic - 1 **1.12**  ·  Camiel Neghli - 1 **1.22**  ·  Kyrell Lisbie - 1 **1.07**  ·  Tairyk Arconte - 1 **1.08**  ·  Lyndon Dykes - 1 **1.08**  ·  Zak Lovelace - 1 **1.12**  ·  Mathis Servais - 1 **1.20**  ·  Mark Sykes - 1 **1.28**  ·  Caleb Taylor - 1 **1.44**  ·  Luke Cundle - 1 **1.40**  ·  Alfie Doughty - 1 **2.20**  ·  Jenson Metcalfe - 1 **1.44**  ·  Daniel Kelly - 1 **1.73**  ·  Derek Mazou-Sacko - 1 **1.91**  ·  Jake Cooper - 1 **1.83**  ·  Casper De Norre - 1 **1.91**  ·  Jordi Osei-Tutu - 1 **1.62**  ·  Tristan Crama - 1 **1.67**  ·  Danny Batth - 1 **2.62**  ·  Elkan Baggott - 1 **2.10**  ·  Zak Sturge - 1 **2.62**  ·  Joshua Coburn - 2 **1.57**  ·  Mihailo Ivanovic - 2 **1.57**  ·  Camiel Neghli - 2 **1.91**  ·  Kyrell Lisbie - 2 **1.36**  ·  Tairyk Arconte - 2 **1.44**  ·  Lyndon Dykes - 2 **1.44**  ·  Zak Lovelace - 2 **1.57**  ·  Mathis Servais - 2 **1.83**  ·  Mark Sykes - 2 **2.20**  ·  Caleb Taylor - 2 **2.75**  ·  Luke Cundle - 2 **2.62**  ·  Alfie Doughty - 2 **7.00**  ·  Jenson Metcalfe - 2 **2.75**  ·  Daniel Kelly - 2 **4.33**  ·  Derek Mazou-Sacko - 2 **5.50**  ·  Jake Cooper - 2 **5.00**  ·  Casper De Norre - 2 **5.50**  ·  Jordi Osei-Tutu - 2 **3.50**  ·  Tristan Crama - 2 **3.75**  ·  Danny Batth - 2 **10.00**  ·  Elkan Baggott - 2 **6.00**  ·  Zak Sturge - 2 **10.00**  ·  Joshua Coburn - 3 **2.62**  ·  Mihailo Ivanovic - 3 **2.62**  ·  Camiel Neghli - 3 **3.75**  ·  Kyrell Lisbie - 3 **2.10**  ·  Tairyk Arconte - 3 **2.20**  ·  Lyndon Dykes - 3 **2.20**  ·  Zak Lovelace - 3 **2.62**  ·  Mathis Servais - 3 **3.50**  ·  Mark Sykes - 3 **4.50**  ·  Caleb Taylor - 3 **7.00**  ·  Luke Cundle - 3 **6.50**  ·  Alfie Doughty - 3 **21.00**  ·  Jenson Metcalfe - 3 **7.00**  ·  Daniel Kelly - 3 **13.00**  ·  Derek Mazou-Sacko - 3 **17.00**  ·  Jake Cooper - 3 **15.00**  ·  Casper De Norre - 3 **17.00**  ·  Jordi Osei-Tutu - 3 **10.00**  ·  Tristan Crama - 3 **11.00**  ·  Danny Batth - 3 **21.00**  ·  Elkan Baggott - 3 **19.00**  ·  Zak Sturge - 3 **21.00**  ·  Joshua Coburn - 4 **5.00**  ·  Mihailo Ivanovic - 4 **5.00**  ·  Camiel Neghli - 4 **8.00**  ·  Kyrell Lisbie - 4 **3.50**  ·  Tairyk Arconte - 4 **4.00**  ·  Lyndon Dykes - 4 **4.00**  ·  Zak Lovelace - 4 **5.00**  ·  Mathis Servais - 4 **8.00**  ·  Mark Sykes - 4 **11.00**  ·  Caleb Taylor - 4 **17.00**  ·  Luke Cundle - 4 **15.00**  ·  Jenson Metcalfe - 4 **17.00**  ·  Daniel Kelly - 4 **21.00**  ·  Joshua Coburn - 5 **11.00**  ·  Mihailo Ivanovic - 5 **11.00**  ·  Camiel Neghli - 5 **19.00**  ·  Kyrell Lisbie - 5 **7.00**  ·  Tairyk Arconte - 5 **8.00**  ·  Lyndon Dykes - 5 **8.00**  ·  Zak Lovelace - 5 **11.00**  ·  Mathis Servais - 5 **17.00**  ·  Mark Sykes - 5 **21.00**  ·  Joshua Coburn - 6 **21.00**  ·  Mihailo Ivanovic - 6 **21.00**  ·  Kyrell Lisbie - 6 **15.00**  ·  Tairyk Arconte - 6 **17.00**  ·  Lyndon Dykes - 6 **17.00**  ·  Zak Lovelace - 6 **21.00**  ·  Romain Esse - 1 **1.12**  ·  Romain Esse - 2 **1.57**  ·  Romain Esse - 3 **2.62**  ·  Romain Esse - 4 **5.00**  ·  Romain Esse - 5 **11.00**  ·  Kyrell Lisbie - 7 **21.00**  ·  Tairyk Arconte - 7 **21.00**  ·  Jordi Osei-Tutu - 4 **21.00**  ·  Mathis Servais - 6 **21.00**  ·  Lyndon Dykes - 7 **21.00**  ·  Luke Cundle - 5 **21.00**  ·  Yanis Issoufou - 1 **1.20**  ·  Yanis Issoufou - 2 **1.83**  ·  Yanis Issoufou - 3 **3.50**  ·  Yanis Issoufou - 4 **8.00**  ·  Yanis Issoufou - 5 **17.00**  ·  Romain Esse - 6 **21.00**  ·  Tristan Crama - 4 **21.00**  ·  Yanis Issoufou - 6 **21.00**  ·  Jack Howland - 1 **1.12**  ·  Jack Howland - 2 **1.62**  ·  Jack Howland - 3 **2.62**  ·  Jack Howland - 4 **5.50**  ·  Jack Howland - 5 **11.00**  ·  Jack Howland - 6 **21.00**
-- **Goalkeeper Saves:** Nathan Trott - 3 **1.50**  ·  Nathan Trott - 4 **2.20**  ·  Nathan Trott - 5 **3.75**  ·  Nathan Trott - 6 **7.00**  ·  Lukas Jensen - 3 **1.33**  ·  Lukas Jensen - 4 **1.83**  ·  Lukas Jensen - 5 **2.75**  ·  Lukas Jensen - 6 **5.00**  ·  Lukas Jensen - 7 **10.00**  ·  Nathan Trott - 2 **1.14**  ·  Lukas Jensen - 2 **1.10**
-- **Anytime Goal Scorer:** Jack Moylan **2.38**  ·  Mihailo Ivanovic **2.75**  ·  Caleb Taylor **5.50**  ·  Joel Colwill **5.50**  ·  Jenson Metcalfe **6.00**  ·  Lyndon Dykes **2.75**  ·  Krystian Bielik **7.00**  ·  Daniel Kelly **6.50**  ·  Tairyk Arconte **3.20**  ·  Joshua Coburn **2.75**  ·  Jack Howland **4.33**  ·  Mathis Servais **4.33**  ·  Derek Mazou-Sacko **8.00**  ·  Rob Tankiewicz **4.75**  ·  Callum Robinson **2.38**  ·  Mark Sykes **4.33**  ·  Tristan Crama **11.00**  ·  Alex Robertson **6.00**  ·  Chris Willock **6.00**  ·  Cian Ashford **3.60**  ·  David Turnbull **4.75**  ·  Joel Bagan **9.00**  ·  Ollie Tanner **3.10**  ·  Perry Ng **7.00**  ·  Ronan Kpakio **7.00**  ·  Rubin Colwill **4.00**  ·  William Fish **9.00**  ·  Romain Esse **4.00**  ·  Ryan Leonard **11.00**  ·  Casper De Norre **8.00**  ·  Jake Cooper **8.00**  ·  Gabriel Osho **11.00**  ·  Calum Scanlon **11.00**  ·  Alfie Doughty **8.00**  ·  Yanis Issoufou **4.33**  ·  Danny Batth **13.00**  ·  Elkan Baggott **11.00**  ·  Jordi Osei-Tutu **7.00**  ·  Camiel Neghli **3.40**  ·  Yousef Salech **2.62**  ·  Kyrell Lisbie **2.88**  ·  Zak Lovelace **3.40**  ·  Noah Williams **9.00**  ·  Jake Davies **4.33**  ·  Paul Moreno **4.33**  ·  Noah Anyadike **6.50**  ·  Charlie Holt **4.33**  ·  Jac Thomas **8.00**  ·  Luke Cundle **5.50**  ·  Isaak Davies **2.75**  ·  Troy Perrett **3.20**  ·  Zak Sturge **13.00**  ·  Dylan Lawlor **9.00**
-- **Player to Score or Assist:** Jack Moylan **1.80**  ·  Mihailo Ivanovic **1.95**  ·  Caleb Taylor **4.50**  ·  Joel Colwill **2.88**  ·  Jenson Metcalfe **3.40**  ·  Lyndon Dykes **2.10**  ·  Krystian Bielik **4.50**  ·  Daniel Kelly **4.33**  ·  Tairyk Arconte **2.40**  ·  Joshua Coburn **2.10**  ·  Jack Howland **2.40**  ·  Mathis Servais **2.62**  ·  Derek Mazou-Sacko **3.00**  ·  Rob Tankiewicz **2.75**  ·  Callum Robinson **1.73**  ·  Mark Sykes **2.40**  ·  Tristan Crama **5.00**  ·  Alex Robertson **2.88**  ·  Chris Willock **2.75**  ·  Cian Ashford **2.20**  ·  David Turnbull **2.75**  ·  Joel Bagan **4.33**  ·  Ollie Tanner **2.05**  ·  Perry Ng **4.00**  ·  Ronan Kpakio **2.62**  ·  Rubin Colwill **2.25**  ·  William Fish **5.50**  ·  Romain Esse **2.38**  ·  Ryan Leonard **5.00**  ·  Casper De Norre **3.75**  ·  Jake Cooper **5.00**  ·  Gabriel Osho **5.50**  ·  Calum Scanlon **5.50**  ·  Alfie Doughty **3.00**  ·  Yanis Issoufou **2.40**  ·  Danny Batth **9.00**  ·  Elkan Baggott **5.50**  ·  Jordi Osei-Tutu **3.75**  ·  Camiel Neghli **2.38**  ·  Yousef Salech **1.91**  ·  Kyrell Lisbie **1.95**  ·  Zak Lovelace **2.25**  ·  Noah Williams **5.50**  ·  Jake Davies **2.30**  ·  Paul Moreno **2.62**  ·  Noah Anyadike **4.33**  ·  Charlie Holt **2.25**  ·  Jac Thomas **3.20**  ·  Luke Cundle **3.10**  ·  Isaak Davies **2.25**  ·  Troy Perrett **2.00**  ·  Zak Sturge **5.50**  ·  Dylan Lawlor **5.50**
+    - 0,5: más **–** · menos **29.00**
+    - 1,5: más **1.04** · menos **11.00**
+    - 2,5: más **1.16** · menos **4.75**
+    - 3,5: más **1.40** · menos **2.75**
+    - 4,5: más **1.83** · menos **1.83**
+    - 5,5: más **2.62** · menos **1.44**
+    - 6,5: más **3.75** · menos **1.25**
+    - 7,5: más **6.00** · menos **1.11**
+    - 8,5: más **9.50** · menos **1.05**
+    - 10,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.07** · menos **7.50**
+    - 3,5: más **1.25** · menos **3.75**
+    - 4,5: más **1.57** · menos **2.37**
+    - 5,5: más **2.10** · menos **1.66**
+    - 6,5: más **3.10** · menos **1.33**
+    - 7,5: más **4.75** · menos **1.16**
+    - 8,5: más **8.00** · menos **1.06**
+    - 10,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Cardiff (total) | Cardiff en casa | Millwall (total) | Millwall fuera |
