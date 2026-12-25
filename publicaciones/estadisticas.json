@@ -1,11 +1,10 @@
 {
- "actualizado": "2026-12-25 23:52",
+ "actualizado": "2026-12-26 00:03",
  "redes": {
   "instagram": {
    "seguidores": null,
    "hoy": null,
    "serie": [
-    66,
     66,
     66,
     66,
@@ -16,7 +15,6 @@
    "seguidores": null,
    "hoy": null,
    "serie": [
-    4603,
     4607,
     4608,
     4603,
@@ -32,11 +30,11 @@
    "seguidores": 584,
    "hoy": 0,
    "serie": [
-    581,
     585,
     590,
     590,
     587,
+    584,
     584,
     584
    ]
@@ -426,6 +424,9 @@
    "telegram": 584
   },
   "2026-12-25": {
+   "telegram": 584
+  },
+  "2026-12-26": {
    "telegram": 584
   }
  },
