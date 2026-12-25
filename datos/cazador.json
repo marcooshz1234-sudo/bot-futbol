@@ -85,32 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Lincoln",
-   "visitante": "West Brom",
-   "inicio": "2026-12-26T16:00",
-   "texto": "Lincoln o empate",
-   "cuota": 1.91,
-   "justa": 1.93,
-   "ev": -0.008,
-   "fuente": "las otras casas",
-   "edad_h": 7.4
-  },
-  {
-   "local": "Blackburn",
-   "visitante": "Birmingham",
-   "inicio": "2026-12-26T16:00",
-   "texto": "Blackburn o empate",
-   "cuota": 1.8,
-   "justa": 1.83,
-   "ev": -0.018,
-   "fuente": "las otras casas",
-   "edad_h": 7.4
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-25T13:31",
+  "hora": "2026-12-25T13:51",
   "revisadas": 0,
   "mejor": null
  },

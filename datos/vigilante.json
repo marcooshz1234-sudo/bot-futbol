@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-25",
  "vistos": {
-  "redes-2026-12-22-combi-tres-threads-instagram": "2026-12-22T13:50",
   "bucle-avisos-2026122214": "2026-12-22T14:00",
   "bucle-avisos-2026122215": "2026-12-22T15:02",
   "bucle-avisos-2026122216": "2026-12-22T16:03",
@@ -176,12 +175,13 @@
   "bucle-avisos-2026122512": "2026-12-25T12:10",
   "escalera-2026-12-25": "2026-12-25T12:10",
   "bucle-combis_semana-2026122513": "2026-12-25T13:01",
-  "bucle-avisos-2026122513": "2026-12-25T13:01"
+  "bucle-avisos-2026122513": "2026-12-25T13:01",
+  "prohibido-2026-12-26-pick-seguro": "2026-12-25T13:51"
  },
  "abiertos": [
   {
-   "clave": "prensa-1557532-EHaaland",
-   "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-5"
+   "clave": "prohibido-2026-12-26-pick-seguro",
+   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊"
   },
   {
    "clave": "bucle-combis_semana-2026122513",
@@ -200,8 +200,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T13:41",
+ "revisado": "2026-12-25T13:51",
  "historial": [
+  {
+   "hora": "2026-12-25T13:51",
+   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊",
+   "k": "prohibido-2026-12-26-pick-seguro"
+  },
   {
    "hora": "2026-12-25T13:01",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
@@ -496,11 +501,6 @@
    "hora": "2026-12-24T12:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122412"
-  },
-  {
-   "hora": "2026-12-24T12:04",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122412"
   }
  ]
 }
