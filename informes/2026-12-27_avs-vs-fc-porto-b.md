@@ -1,7 +1,7 @@
 # AVS – FC Porto B
 **Segunda Liga** · Regular Season - 16 · 27/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
 
 ## Cuotas Bet365
 _Actualizadas: 25/12 06:10_

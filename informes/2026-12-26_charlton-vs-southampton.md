@@ -1,7 +1,7 @@
 # Charlton – Southampton
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · The Valley
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 06:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 13:41._
 
 ## Cuotas Bet365
 _Actualizadas: 25/12 06:07_

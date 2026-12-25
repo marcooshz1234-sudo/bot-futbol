@@ -78813,7 +78813,7 @@
   "dia": "2026-12-26",
   "escalon": 1,
   "stake": 20.0,
-  "cuota": 1.91,
+  "cuota": 1.9,
   "picks": [
    {
     "partido_id": 1557535,
@@ -78825,7 +78825,7 @@
     "por_datos": true,
     "mercado": "Double Chance",
     "opcion": "Home/Draw",
-    "cuota": 1.91,
+    "cuota": 1.9,
     "texto": "Newcastle o empate",
     "tipo": "equipo",
     "detalle": "Newcastle 7/10 · Manchester City 7/10",

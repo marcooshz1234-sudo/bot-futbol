@@ -13,18 +13,6 @@
    ],
    "picks": [
     {
-     "sel": "1557527|Away Player Shots|Jayden Bogle - 1",
-     "texto": "Jayden Bogle: 1+ tiros",
-     "cuota": 1.36,
-     "prob": 0.61
-    },
-    {
-     "sel": "1557527|Home Team Total Cards|Over 1.5",
-     "texto": "Aston Villa ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.58
-    },
-    {
      "sel": "1557527|Total - Away|Over 0.5",
      "texto": "Leeds marca",
      "cuota": 1.36,
@@ -40,17 +28,17 @@
    "liga": "Championship",
    "datos": [
     "Jugador del Bolton Wanderers es suspendido de forma indefinida tras ser acusado de violación (Radio Fórmula)",
-    "El Bolton ha ganado 4 de sus últimos 5 partidos.",
-    "El Burnley solo ha ganado 1 de sus últimos 5.",
     "El Bolton no ha perdido en 6 de sus últimos 10.",
-    "Los partidos del Bolton llevan 3,6 goles de media (últimos 8)."
+    "El Bolton ha ganado 4 de sus últimos 5 partidos.",
+    "Los partidos del Bolton llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del Burnley llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1563348|Shots.1x2|Home",
-     "texto": "Bolton hace más tiros",
-     "cuota": 1.44,
-     "prob": 0.65
+     "sel": "1563348|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Bolton–Burnley",
+     "cuota": 1.4,
+     "prob": 0.56
     },
     {
      "sel": "1563348|Double Chance|Home/Draw",
@@ -59,10 +47,10 @@
      "prob": 0.5
     },
     {
-     "sel": "1563348|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Bolton–Burnley",
-     "cuota": 1.73,
-     "prob": 0.47
+     "sel": "1563348|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Bolton–Burnley",
+     "cuota": 1.4,
+     "prob": 0.49
     },
     {
      "sel": "1563348|Both Teams Score|Yes",
@@ -95,14 +83,8 @@
     {
      "sel": "1563355|Corners 1x2|Away",
      "texto": "Middlesbrough hace más córners",
-     "cuota": 1.73,
+     "cuota": 1.72,
      "prob": 0.45
-    },
-    {
-     "sel": "1563355|Away Team Total Cards|Over 1.5",
-     "texto": "Middlesbrough ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.44
     }
    ]
   },
@@ -114,26 +96,22 @@
    "liga": "Premier",
    "datos": [
     "El Tottenham no ha perdido en 7 de sus últimos 10.",
-    "El Bournemouth no ha ganado ninguno de sus últimos 5."
+    "El Bournemouth no ha ganado ninguno de sus últimos 5.",
+    "Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).",
+    "Los partidos del Bournemouth llevan 3,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557536|Home Player Shots|James Maddison - 2",
-     "texto": "James Maddison: 2+ tiros",
+     "sel": "1557536|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Tottenham–Bournemouth",
      "cuota": 1.36,
-     "prob": 0.6
+     "prob": 0.56
     },
     {
-     "sel": "1557536|Home Player Shots On Target Total|James Maddison - 1",
-     "texto": "James Maddison: 1+ tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557536|Home Team Total Cards|Over 1.5",
-     "texto": "Tottenham ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.58
+     "sel": "1557536|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Tottenham–Bournemouth",
+     "cuota": 1.36,
+     "prob": 0.5
     },
     {
      "sel": "1557536|Double Chance|Home/Draw",
@@ -144,7 +122,7 @@
     {
      "sel": "1557536|Both Teams Score|Yes",
      "texto": "Ambos marcan en Tottenham–Bournemouth",
-     "cuota": 1.62,
+     "cuota": 1.61,
      "prob": 0.46
     }
    ]
@@ -164,8 +142,14 @@
     {
      "sel": "1557531|Total - Home|Over 0.5",
      "texto": "Fulham marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "prob": 0.61
+    },
+    {
+     "sel": "1557531|Away Corners Over/Under|Over 3.5",
+     "texto": "Brighton hace más de 3,5 córners",
+     "cuota": 1.36,
+     "prob": 0.6
     }
    ]
   },
@@ -184,6 +168,12 @@
    ],
    "picks": [
     {
+     "sel": "1557533|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Ipswich–Brentford",
+     "cuota": 1.44,
+     "prob": 0.56
+    },
+    {
      "sel": "1557533|To Win Either Half|Away",
      "texto": "Brentford gana alguna de las dos partes",
      "cuota": 1.36,
@@ -192,26 +182,20 @@
     {
      "sel": "1557533|Corners 1x2|Away",
      "texto": "Brentford hace más córners",
-     "cuota": 1.62,
+     "cuota": 1.61,
      "prob": 0.47
     },
     {
      "sel": "1557533|Both Teams Score|Yes",
      "texto": "Ambos marcan en Ipswich–Brentford",
-     "cuota": 1.62,
-     "prob": 0.46
+     "cuota": 1.61,
+     "prob": 0.47
     },
     {
      "sel": "1557533|Match Winner|Away",
      "texto": "Gana el Brentford",
      "cuota": 1.65,
      "prob": 0.41
-    },
-    {
-     "sel": "1557533|Total - Away|Over 1.5",
-     "texto": "Brentford marca 2 o más",
-     "cuota": 1.62,
-     "prob": 0.39
     }
    ]
   },
@@ -224,10 +208,10 @@
    "datos": [],
    "picks": [
     {
-     "sel": "1557530|Home Team Total Cards|Over 1.5",
-     "texto": "Everton ve más de 1,5 tarjetas",
-     "cuota": 1.57,
-     "prob": 0.58
+     "sel": "1557530|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Everton–Sunderland",
+     "cuota": 1.44,
+     "prob": 0.54
     }
    ]
   },
@@ -241,7 +225,8 @@
     "El Charlton ha marcado en 6 de sus últimos 10.",
     "El Southampton ha encajado en 8 de sus últimos 10.",
     "Los partidos del Charlton llevan 2,5 goles de media (últimos 8).",
-    "El Charlton solo ha ganado 1 de sus últimos 5."
+    "El Charlton solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Southampton llevan 3,0 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -251,28 +236,16 @@
      "prob": 0.64
     },
     {
-     "sel": "1563350|Shots.1x2|Away",
-     "texto": "Southampton hace más tiros",
-     "cuota": 1.5,
-     "prob": 0.56
-    },
-    {
-     "sel": "1563350|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners en Charlton–Southampton",
-     "cuota": 1.67,
-     "prob": 0.5
-    },
-    {
      "sel": "1563350|Corners 1x2|Away",
      "texto": "Southampton hace más córners",
      "cuota": 1.57,
      "prob": 0.48
     },
     {
-     "sel": "1563350|ShotOnTarget 1x2|Away",
-     "texto": "Southampton hace más tiros a puerta",
-     "cuota": 1.44,
-     "prob": 0.46
+     "sel": "1563350|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Charlton–Southampton",
+     "cuota": 1.61,
+     "prob": 0.45
     }
    ]
   },
@@ -283,28 +256,17 @@
    "visitante": "Wrexham",
    "liga": "Championship",
    "datos": [
-    "El Stoke City no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
     "Los partidos del Stoke City llevan 2,2 goles de media (últimos 8).",
-    "Los partidos del Wrexham llevan 1,8 goles de media (últimos 8)."
+    "Los partidos del Wrexham llevan 1,8 goles de media (últimos 8).",
+    "El Wrexham ha marcado en 8 de sus últimos 10.",
+    "El Stoke City ha encajado en 6 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1563356|Shots.1x2|Home",
-     "texto": "Stoke City hace más tiros",
-     "cuota": 1.73,
-     "prob": 0.63
-    },
-    {
-     "sel": "1563356|Home Player Shots|Ethan Galbraith - 1",
-     "texto": "Ethan Galbraith: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.62
-    },
-    {
-     "sel": "1563356|Home Player Shots On Target Total|Jack McGlynn - 1",
-     "texto": "Jack McGlynn: 1+ tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.58
+     "sel": "1563356|Home Corners Over/Under|Over 3.5",
+     "texto": "Stoke City hace más de 3,5 córners",
+     "cuota": 1.36,
+     "prob": 0.59
     },
     {
      "sel": "1563356|Goals Over/Under - Second Half|Over 0.5",
@@ -313,10 +275,10 @@
      "prob": 0.58
     },
     {
-     "sel": "1563356|Home Team Total Cards|Over 1.5",
-     "texto": "Stoke City ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.56
+     "sel": "1563356|Total - Away|Over 0.5",
+     "texto": "Wrexham marca",
+     "cuota": 1.57,
+     "prob": 0.46
     }
    ]
   },
@@ -341,10 +303,16 @@
      "prob": 0.6
     },
     {
-     "sel": "1563357|Home Player Shots On Target Total|Divine Mukasa - 1",
-     "texto": "Divine Mukasa: 1+ tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.58
+     "sel": "1563357|Away Corners Over/Under|Over 2.5",
+     "texto": "Norwich hace más de 2,5 córners",
+     "cuota": 1.4,
+     "prob": 0.59
+    },
+    {
+     "sel": "1563357|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en West Ham–Norwich",
+     "cuota": 1.4,
+     "prob": 0.56
     },
     {
      "sel": "1563357|Total - Away|Over 0.5",
@@ -353,16 +321,10 @@
      "prob": 0.52
     },
     {
-     "sel": "1563357|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del West Ham–Norwich",
-     "cuota": 1.8,
-     "prob": 0.5
-    },
-    {
-     "sel": "1563357|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en West Ham–Norwich",
-     "cuota": 1.8,
-     "prob": 0.47
+     "sel": "1563357|To Win Either Half|Home",
+     "texto": "West Ham gana alguna de las dos partes",
+     "cuota": 1.4,
+     "prob": 0.52
     }
    ]
   },
@@ -373,27 +335,29 @@
    "visitante": "Derby",
    "liga": "Championship",
    "datos": [
-    "El Preston no ha perdido en 6 de sus últimos 10.",
+    "El Derby ha marcado en 6 de sus últimos 10.",
+    "El Preston ha encajado en 8 de sus últimos 10.",
     "Los partidos del Preston llevan 2,2 goles de media (últimos 8).",
+    "El Preston no ha perdido en 6 de sus últimos 10.",
     "Los partidos del Derby llevan 2,1 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1563353|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners en Preston–Derby",
-     "cuota": 1.73,
-     "prob": 0.47
+     "sel": "1563353|Total - Away|Over 0.5",
+     "texto": "Derby marca",
+     "cuota": 1.36,
+     "prob": 0.51
     },
     {
      "sel": "1563353|Double Chance|Home/Draw",
      "texto": "Preston o empate",
-     "cuota": 1.44,
-     "prob": 0.47
+     "cuota": 1.4,
+     "prob": 0.48
     },
     {
      "sel": "1563353|Both Teams Score|Yes",
      "texto": "Ambos marcan en Preston–Derby",
-     "cuota": 1.73,
+     "cuota": 1.8,
      "prob": 0.46
     }
    ]
@@ -405,30 +369,16 @@
    "visitante": "Watford",
    "liga": "Championship",
    "datos": [
-    "El Watford no ha ganado fuera en sus últimos 6 partidos.",
-    "El Watford solo ha ganado 1 de sus últimos 5.",
     "El Watford ha marcado en 6 de sus últimos 10.",
     "El Portsmouth ha encajado en 7 de sus últimos 10.",
     "Los partidos del Portsmouth llevan 1,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1563352|Shots.1x2|Home",
-     "texto": "Portsmouth hace más tiros",
-     "cuota": 1.4,
-     "prob": 0.65
-    },
-    {
-     "sel": "1563352|Away Player Shots|Iker Bravo - 2",
-     "texto": "Iker Bravo: 2+ tiros",
-     "cuota": 1.5,
-     "prob": 0.6
-    },
-    {
-     "sel": "1563352|Home Team Total Cards|Over 1.5",
-     "texto": "Portsmouth ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.58
+     "sel": "1563352|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Portsmouth–Watford",
+     "cuota": 1.44,
+     "prob": 0.56
     },
     {
      "sel": "1563352|Total - Away|Over 0.5",
@@ -448,7 +398,8 @@
     "El Cardiff ha ganado 3 de sus últimos 5 partidos.",
     "El Millwall solo ha ganado 1 de sus últimos 5.",
     "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8).",
-    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8)."
+    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8).",
+    "El Cardiff no ha perdido en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -458,15 +409,9 @@
      "prob": 0.57
     },
     {
-     "sel": "1563349|ShotOnTarget 1x2|Home",
-     "texto": "Cardiff hace más tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.54
-    },
-    {
      "sel": "1563349|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Cardiff–Millwall",
-     "cuota": 1.67,
+     "cuota": 1.61,
      "prob": 0.52
     },
     {
@@ -480,6 +425,12 @@
      "texto": "Cardiff o empate",
      "cuota": 1.36,
      "prob": 0.5
+    },
+    {
+     "sel": "1563349|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Cardiff–Millwall",
+     "cuota": 1.36,
+     "prob": 0.49
     }
    ]
   },
@@ -492,7 +443,9 @@
    "datos": [
     "El Lincoln ha marcado en 6 de sus últimos 10.",
     "El West Brom ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Lincoln llevan 2,6 goles de media (últimos 8)."
+    "Los partidos del Lincoln llevan 2,6 goles de media (últimos 8).",
+    "El Lincoln solo ha ganado 1 de sus últimos 5.",
+    "El West Brom ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
@@ -502,28 +455,22 @@
      "prob": 0.61
     },
     {
-     "sel": "1563351|Home Player Shots On Target Total|Reeco Hackett - 1",
-     "texto": "Reeco Hackett: 1+ tiros a puerta",
-     "cuota": 1.62,
-     "prob": 0.58
+     "sel": "1563351|Away Corners Over/Under|Over 4.5",
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.4,
+     "prob": 0.59
     },
     {
-     "sel": "1563351|Home Team Total Cards|Over 1.5",
-     "texto": "Lincoln ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.58
+     "sel": "1563351|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Lincoln–West Brom",
+     "cuota": 1.36,
+     "prob": 0.5
     },
     {
-     "sel": "1563351|Home Player Shots|Reeco Hackett - 2",
-     "texto": "Reeco Hackett: 2+ tiros",
-     "cuota": 1.62,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563351|Away Corners Over/Under|Over 5.5",
-     "texto": "West Brom hace más de 5,5 córners",
-     "cuota": 1.73,
-     "prob": 0.58
+     "sel": "1563351|Corners 1x2|Away",
+     "texto": "West Brom hace más córners",
+     "cuota": 1.53,
+     "prob": 0.47
     }
    ]
   },
@@ -621,7 +568,6 @@
     "El Blackburn ha marcado en 8 de sus últimos 10.",
     "El Birmingham ha encajado en 7 de sus últimos 10.",
     "Los partidos del Blackburn llevan 2,9 goles de media (últimos 8).",
-    "El Blackburn solo ha ganado 1 de sus últimos 5.",
     "Los partidos del Birmingham llevan 3,0 goles de media (últimos 8)."
    ],
    "picks": [
@@ -632,28 +578,16 @@
      "prob": 0.63
     },
     {
-     "sel": "1563347|Home Player Shots On Target Total|Todd Cantwell - 1",
-     "texto": "Todd Cantwell: 1+ tiros a puerta",
-     "cuota": 1.8,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563347|Shots.1x2|Away",
-     "texto": "Birmingham hace más tiros",
-     "cuota": 1.67,
-     "prob": 0.55
+     "sel": "1563347|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Blackburn–Birmingham",
+     "cuota": 1.4,
+     "prob": 0.56
     },
     {
      "sel": "1563347|Both Teams Score|Yes",
      "texto": "Ambos marcan en Blackburn–Birmingham",
-     "cuota": 1.67,
+     "cuota": 1.66,
      "prob": 0.44
-    },
-    {
-     "sel": "1563347|ShotOnTarget 1x2|Away",
-     "texto": "Birmingham hace más tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.42
     }
    ]
   },
@@ -677,14 +611,8 @@
     {
      "sel": "1557532|Both Teams Score|Yes",
      "texto": "Ambos marcan en Hull City–Liverpool",
-     "cuota": 1.7,
-     "prob": 0.45
-    },
-    {
-     "sel": "1557532|Away Team Total Cards|Over 1.5",
-     "texto": "Liverpool ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.36
+     "cuota": 1.66,
+     "prob": 0.46
     }
    ]
   },
@@ -700,34 +628,28 @@
    ],
    "picks": [
     {
-     "sel": "1557535|Shots.1x2|Away",
-     "texto": "Manchester City hace más tiros",
-     "cuota": 1.4,
-     "prob": 0.58
-    },
-    {
-     "sel": "1557535|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias comete 1+ faltas",
-     "cuota": 1.44,
+     "sel": "1557535|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Newcastle–Manchester City",
+     "cuota": 1.36,
      "prob": 0.55
     },
     {
      "sel": "1557535|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Newcastle–Manchester City",
-     "cuota": 1.73,
+     "cuota": 1.72,
      "prob": 0.52
+    },
+    {
+     "sel": "1557535|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Newcastle–Manchester City",
+     "cuota": 1.36,
+     "prob": 0.5
     },
     {
      "sel": "1557535|Both Teams Score|Yes",
      "texto": "Ambos marcan en Newcastle–Manchester City",
      "cuota": 1.5,
      "prob": 0.48
-    },
-    {
-     "sel": "1557535|ShotOnTarget 1x2|Away",
-     "texto": "Manchester City hace más tiros a puerta",
-     "cuota": 1.44,
-     "prob": 0.44
     }
    ]
   }

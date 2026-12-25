@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 25/12/2026 06:54 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 25/12/2026 13:41 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 26/12
@@ -89,3 +89,7 @@ _Actualizado el 25/12/2026 06:54 (hora España). Partidos guardados en la base d
 - 16:00 · Championship · [Wrexham – Bolton](informes/2027-01-01_wrexham-vs-bolton.md)
 - 18:30 · Championship · [Burnley – Sheffield Utd](informes/2027-01-01_burnley-vs-sheffield-utd.md)
 - 21:00 · Premier League · [Leeds – Everton](informes/2027-01-01_leeds-vs-everton.md)
+
+## Sábado 02/01
+- 12:30 · Serie A · [Cagliari – Genoa](informes/2027-01-02_cagliari-vs-genoa.md)
+- 13:30 · Premier League · [Brighton – Manchester United](informes/2027-01-02_brighton-vs-manchester-united.md)
