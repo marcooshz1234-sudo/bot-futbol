@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-25",
  "vistos": {
-  "bucle-avisos-2026122214": "2026-12-22T14:00",
   "bucle-avisos-2026122215": "2026-12-22T15:02",
   "bucle-avisos-2026122216": "2026-12-22T16:03",
   "bucle-avisos-2026122217": "2026-12-22T17:04",
@@ -176,7 +175,9 @@
   "escalera-2026-12-25": "2026-12-25T12:10",
   "bucle-combis_semana-2026122513": "2026-12-25T13:01",
   "bucle-avisos-2026122513": "2026-12-25T13:01",
-  "prohibido-2026-12-26-pick-seguro": "2026-12-25T13:51"
+  "prohibido-2026-12-26-pick-seguro": "2026-12-25T13:51",
+  "bucle-avisos-2026122514": "2026-12-25T14:02",
+  "bucle-combis_semana-2026122514": "2026-12-25T14:02"
  },
  "abiertos": [
   {
@@ -184,12 +185,12 @@
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊"
   },
   {
-   "clave": "bucle-combis_semana-2026122513",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122514",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122513",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-combis_semana-2026122514",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -200,8 +201,18 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T13:51",
+ "revisado": "2026-12-25T14:02",
  "historial": [
+  {
+   "hora": "2026-12-25T14:02",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122514"
+  },
+  {
+   "hora": "2026-12-25T14:02",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122514"
+  },
   {
    "hora": "2026-12-25T13:51",
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊",
@@ -491,16 +502,6 @@
    "hora": "2026-12-24T13:05",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122413"
-  },
-  {
-   "hora": "2026-12-24T13:05",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122413"
-  },
-  {
-   "hora": "2026-12-24T12:04",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122412"
   }
  ]
 }
