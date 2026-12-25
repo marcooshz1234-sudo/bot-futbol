@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-25",
  "vistos": {
-  "bucle-avisos-2026122221": "2026-12-22T21:01",
   "bucle-avisos-2026122222": "2026-12-22T22:02",
   "bucle-avisos-2026122223": "2026-12-22T23:04",
   "bucle-avisos-2026122300": "2026-12-23T00:04",
@@ -155,7 +154,10 @@
   "repe-2026-12-26-1557527|Double Chance|Draw/Away": "2026-12-25T20:08",
   "bucle-avisos-2026122520": "2026-12-25T20:08",
   "bucle-combis_semana-2026122520": "2026-12-25T20:08",
-  "bucle-cuotas_frescas-2026122520": "2026-12-25T20:28"
+  "bucle-cuotas_frescas-2026122520": "2026-12-25T20:28",
+  "bucle-cuotas_frescas-2026122521": "2026-12-25T21:10",
+  "bucle-avisos-2026122521": "2026-12-25T21:10",
+  "bucle-combis_semana-2026122521": "2026-12-25T21:10"
  },
  "abiertos": [
   {
@@ -167,27 +169,27 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (escalera, loca-th-noche-2100-x100, loca-th-noche-2300-tapados)"
   },
   {
-   "clave": "repe-2026-12-26-1557530|Total - Away|Over 0.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, loca-th-noche-2200-x50)"
-  },
-  {
    "clave": "repe-2026-12-26-1557527|Double Chance|Draw/Away",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-tapados)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557530|Total - Away|Over 0.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, loca-th-noche-2200-x50)"
   },
   {
    "clave": "prensa-1557532-EHaaland",
    "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 5 post(s) de este partido: ganadores-premier, pick-seguro-5, loca-th-noche-2130-picks, loca-th-noche-2200-x50, loca-th-noche-2330-x500"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122520",
+   "clave": "bucle-cuotas_frescas-2026122521",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
-   "clave": "bucle-avisos-2026122520",
+   "clave": "bucle-avisos-2026122521",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122520",
+   "clave": "bucle-combis_semana-2026122521",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -199,8 +201,23 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T20:59",
+ "revisado": "2026-12-25T21:10",
  "historial": [
+  {
+   "hora": "2026-12-25T21:10",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026122521"
+  },
+  {
+   "hora": "2026-12-25T21:10",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122521"
+  },
+  {
+   "hora": "2026-12-25T21:10",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-combis_semana-2026122521"
+  },
   {
    "hora": "2026-12-25T20:28",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
@@ -485,21 +502,6 @@
    "hora": "2026-12-24T23:06",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-combis_semana-2026122423"
-  },
-  {
-   "hora": "2026-12-24T22:05",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122422"
-  },
-  {
-   "hora": "2026-12-24T22:05",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122422"
-  },
-  {
-   "hora": "2026-12-24T21:04",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122421"
   }
  ]
 }
