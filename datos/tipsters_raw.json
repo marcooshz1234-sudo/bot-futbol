@@ -4468,20 +4468,6 @@
  ],
  "TipsAnalistasNBA🏀": [
   {
-   "id": "-1001061550504/35950",
-   "fecha": "2026-11-07T16:00",
-   "texto": "Liga turca 🇹🇷 & UFC Vegas 🇺🇸",
-   "foto": true,
-   "visto": "2026-11-10T16:47"
-  },
-  {
-   "id": "-1001061550504/35957",
-   "fecha": "2026-11-07T20:14",
-   "texto": "Paseo 🚶 del Fener ✅",
-   "foto": true,
-   "visto": "2026-11-10T16:47"
-  },
-  {
    "id": "-1001061550504/35961",
    "fecha": "2026-11-09T18:50",
    "texto": "Semana muy potente 👂🏾",
@@ -5946,31 +5932,24 @@
    "foto": true,
    "visto": "2026-12-24T13:54",
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36314.jpg"
+  },
+  {
+   "id": "-1001061550504/36317",
+   "fecha": "2026-12-25T13:24",
+   "texto": "NBA CHRISTMAS DAY 🎄\n\nDía marcado a 🔥 en el calendario en Estados Unidos. Una de las jornadas más especiales de la temporada para las franquicias por las fiestas que se viven en los pabellones y la repercusión a nivel televisivo en todo el país. Jugadores clave aumentan su %uso por este motivo y es un dato clave \n\n5 encuentros esta jornada ⚔️ \nTendremos contenido FREE 🎁",
+   "foto": false,
+   "visto": "2026-12-25T13:24"
+  },
+  {
+   "id": "-1001061550504/36316",
+   "fecha": "2026-12-25T13:24",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-25T13:24",
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36316.jpg"
   }
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
-  {
-   "id": "-1001550157115/102748",
-   "fecha": "2026-12-20T16:45",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-20T16:48",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102748.jpg"
-  },
-  {
-   "id": "-1001550157115/102750",
-   "fecha": "2026-12-20T16:47",
-   "texto": "CADA DIA DEMUESTRO EL VALOR QUE OFRECEMOS EN NUESTROS VIPS! 💼\n\nEsto no es casualidad, es el trabajo diario y la información tan amplia que tenemos de este tipo de ligas. No lo digo yo, nuestros números hablan por sí  solos. Es el momento, ES TU MOMENTO. 🤝\n\nRESERVA EL BOMBAZO DEL DIA A UN PRECIO DE RISA: https://mypago.net/shop/grupoviptrader",
-   "foto": false,
-   "visto": "2026-12-20T16:48"
-  },
-  {
-   "id": "-1001550157115/102751",
-   "fecha": "2026-12-20T17:20",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-20T17:30"
-  },
   {
    "id": "-1001550157115/102752",
    "fecha": "2026-12-20T17:22",
@@ -7428,6 +7407,30 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-25T12:06"
+  },
+  {
+   "id": "-1001550157115/102951",
+   "fecha": "2026-12-25T13:20",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-25T13:24",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102951.jpg"
+  },
+  {
+   "id": "-1001550157115/102952",
+   "fecha": "2026-12-25T13:22",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-25T13:24",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102952.jpg"
+  },
+  {
+   "id": "-1001550157115/102953",
+   "fecha": "2026-12-25T13:24",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-25T13:24",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102953.jpg"
   }
  ],
  "MisterBasquet 🏀": [
