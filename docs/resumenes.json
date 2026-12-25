@@ -5891,14 +5891,14 @@
   },
   "2026-12-25": {
     "dia": "2026-12-25",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -5924,6 +5924,12 @@
         "titulo": "⏰ TODO A LAS 16:00 ⏰",
         "estado": "pendiente",
         "cuota": 6.28
+      },
+      {
+        "id": "2026-12-26-loca-th-noche-2300-tapados",
+        "titulo": "🐶 LA DE LOS TAPADOS 🐶",
+        "estado": "pendiente",
+        "cuota": 10.97
       }
     ],
     "picks": {
@@ -5931,6 +5937,6 @@
       "rojo": 0,
       "total": 0
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 99,63 🎰 · 99,63 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x47,22 🤑💸 · 47,22 · pendiente\n⏳ ⏰ TODO A LAS 16:00 ⏰ · 6,28 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 99,63 🎰 · 99,63 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x47,22 🤑💸 · 47,22 · pendiente\n⏳ ⏰ TODO A LAS 16:00 ⏰ · 6,28 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 10,97 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }

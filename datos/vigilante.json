@@ -162,7 +162,11 @@
   "bucle-combis_semana-2026122522": "2026-12-25T22:00",
   "bucle-cuotas_frescas-2026122522": "2026-12-25T22:00",
   "redes-2026-12-26-loca-th-noche-2200-x50-threads": "2026-12-25T22:20",
-  "redes-2026-12-26-loca-th-noche-2230-hora-threads": "2026-12-25T22:52"
+  "redes-2026-12-26-loca-th-noche-2230-hora-threads": "2026-12-25T22:52",
+  "prensa-1557532-4c4b1c99": "2026-12-25T23:01",
+  "bucle-combis_semana-2026122523": "2026-12-25T23:01",
+  "bucle-avisos-2026122523": "2026-12-25T23:01",
+  "bucle-cuotas_frescas-2026122523": "2026-12-25T23:01"
  },
  "abiertos": [
   {
@@ -182,24 +186,28 @@
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊"
   },
   {
-   "clave": "prensa-1557535-67799274",
-   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 5 post(s) de este partido: loca-th-noche-2300-tapados, loca-th-noche-2330-x500, ganadores-premier, pick-seguro, escalera"
+   "clave": "prensa-1557532-4c4b1c99",
+   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 3 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
   },
   {
    "clave": "prensa-1557532-EHaaland",
    "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 3 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122522",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
+   "clave": "prensa-1557535-67799274",
+   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 4 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro, escalera"
   },
   {
-   "clave": "bucle-avisos-2026122522",
+   "clave": "bucle-combis_semana-2026122523",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+  },
+  {
+   "clave": "bucle-avisos-2026122523",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122522",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-cuotas_frescas-2026122523",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -210,8 +218,28 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T22:52",
+ "revisado": "2026-12-25T23:01",
  "historial": [
+  {
+   "hora": "2026-12-25T23:01",
+   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 3 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5",
+   "k": "prensa-1557532-4c4b1c99"
+  },
+  {
+   "hora": "2026-12-25T23:01",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122523"
+  },
+  {
+   "hora": "2026-12-25T23:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122523"
+  },
+  {
+   "hora": "2026-12-25T23:01",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026122523"
+  },
   {
    "hora": "2026-12-25T22:52",
    "t": "⏰ No ha salido en threads (22:30): ⏰ TODO A LAS 16:00 ⏰ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -491,26 +519,6 @@
    "hora": "2026-12-25T01:08",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-combis_semana-2026122501"
-  },
-  {
-   "hora": "2026-12-25T00:49",
-   "t": "📰 Ipswich–Brentford: «Ipswich descarta a Barry y busca un nuevo entrenador» (KarloBag.eu) · tenemos 1 post(s) de este partido: ganadores-premier",
-   "k": "prensa-1557533-TBarry"
-  },
-  {
-   "hora": "2026-12-25T00:49",
-   "t": "📰 Fulham–Brighton: «El central de 35 años del Brighton renueva pese a estar lesionado» (Flashscore.es) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro",
-   "k": "prensa-1557531-6adce406"
-  },
-  {
-   "hora": "2026-12-25T00:49",
-   "t": "📰 Everton–Sunderland: «Baja importante del Sunderland durante las fechas navideñas» (Flashscore.es) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-3",
-   "k": "prensa-1557530-b4909b69"
-  },
-  {
-   "hora": "2026-12-25T00:49",
-   "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-premier",
-   "k": "prensa-1557532-EHaaland"
   }
  ]
 }
