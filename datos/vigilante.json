@@ -154,7 +154,8 @@
   "repe-2026-12-26-1557530|Total - Away|Over 0.5": "2026-12-25T20:08",
   "repe-2026-12-26-1557527|Double Chance|Draw/Away": "2026-12-25T20:08",
   "bucle-avisos-2026122520": "2026-12-25T20:08",
-  "bucle-combis_semana-2026122520": "2026-12-25T20:08"
+  "bucle-combis_semana-2026122520": "2026-12-25T20:08",
+  "bucle-cuotas_frescas-2026122520": "2026-12-25T20:28"
  },
  "abiertos": [
   {
@@ -166,12 +167,12 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (escalera, loca-th-noche-2100-x100, loca-th-noche-2300-tapados)"
   },
   {
-   "clave": "repe-2026-12-26-1557530|Total - Away|Over 0.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, loca-th-noche-2200-x50)"
-  },
-  {
    "clave": "repe-2026-12-26-1557527|Double Chance|Draw/Away",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-tapados)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557530|Total - Away|Over 0.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-picks, loca-th-noche-2200-x50)"
   },
   {
    "clave": "prensa-1557532-EHaaland",
@@ -186,6 +187,10 @@
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
+   "clave": "bucle-cuotas_frescas-2026122520",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora"
+  },
+  {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   },
@@ -194,8 +199,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-25T20:19",
+ "revisado": "2026-12-25T20:28",
  "historial": [
+  {
+   "hora": "2026-12-25T20:28",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026122520"
+  },
   {
    "hora": "2026-12-25T20:08",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (escalera, loca-th-noche-2100-x100, loca-th-noche-2300-tapados)",
@@ -490,11 +500,6 @@
    "hora": "2026-12-24T21:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122421"
-  },
-  {
-   "hora": "2026-12-24T21:04",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026122421"
   }
  ]
 }
