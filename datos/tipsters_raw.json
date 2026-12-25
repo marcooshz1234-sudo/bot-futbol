@@ -13412,36 +13412,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17139",
-   "fecha": "2026-12-13T17:49",
-   "texto": "✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅",
-   "foto": false,
-   "visto": "2026-12-13T17:55"
-  },
-  {
-   "id": "-1001393609245/17141",
-   "fecha": "2026-12-13T18:04",
-   "texto": "✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅",
-   "foto": false,
-   "visto": "2026-12-13T18:05"
-  },
-  {
-   "id": "-1001393609245/17140",
-   "fecha": "2026-12-13T18:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-13T18:05",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17140.jpg"
-  },
-  {
-   "id": "-1001393609245/17143",
-   "fecha": "2026-12-13T18:35",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-13T18:40",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17143.jpg"
-  },
-  {
    "id": "-1001393609245/17142",
    "fecha": "2026-12-13T18:35",
    "texto": "",
@@ -14895,6 +14865,35 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-25T21:34"
+  },
+  {
+   "id": "-1001393609245/17345",
+   "fecha": "2026-12-25T21:38",
+   "texto": "POSIBLE LIVE EN BREVE 🏀🏀",
+   "foto": false,
+   "visto": "2026-12-25T21:44"
+  },
+  {
+   "id": "-1001393609245/17347",
+   "fecha": "2026-12-25T21:41",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-25T21:44",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17347.jpg"
+  },
+  {
+   "id": "-1001393609245/17346",
+   "fecha": "2026-12-25T21:41",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-25T21:44"
+  },
+  {
+   "id": "-1001393609245/17348",
+   "fecha": "2026-12-25T21:42",
+   "texto": "LIVE STAKE 1 BOS CELTICS VS MIA HEAT",
+   "foto": false,
+   "visto": "2026-12-25T21:44"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
