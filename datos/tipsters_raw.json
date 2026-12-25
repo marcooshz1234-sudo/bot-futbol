@@ -4468,13 +4468,6 @@
  ],
  "TipsAnalistasNBA🏀": [
   {
-   "id": "-1001061550504/35961",
-   "fecha": "2026-11-09T18:50",
-   "texto": "Semana muy potente 👂🏾",
-   "foto": false,
-   "visto": "2026-11-10T16:47"
-  },
-  {
    "id": "-1001061550504/35960",
    "fecha": "2026-11-09T18:50",
    "texto": "",
@@ -5947,6 +5940,14 @@
    "foto": true,
    "visto": "2026-12-25T13:24",
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36316.jpg"
+  },
+  {
+   "id": "-1001061550504/36318",
+   "fecha": "2026-12-25T16:15",
+   "texto": "Suceso FREE NBA 🇺🇸",
+   "foto": true,
+   "visto": "2026-12-25T16:16",
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistasNBA__36318.jpg"
   }
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
