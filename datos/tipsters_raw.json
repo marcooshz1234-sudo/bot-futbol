@@ -13412,14 +13412,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17129",
-   "fecha": "2026-12-13T04:41",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-13T04:41",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17129.jpg"
-  },
-  {
    "id": "-1001393609245/17131",
    "fecha": "2026-12-13T04:43",
    "texto": "",
@@ -14897,6 +14889,13 @@
    "texto": "LIVE STAKE 1 NY KNICKS VS SA SPURS🏀",
    "foto": false,
    "visto": "2026-12-25T19:21"
+  },
+  {
+   "id": "-1001393609245/17336",
+   "fecha": "2026-12-25T19:46",
+   "texto": "OJO A CIERRE POR LESIÓN ⚠️",
+   "foto": false,
+   "visto": "2026-12-25T19:47"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
