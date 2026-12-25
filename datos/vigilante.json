@@ -1,17 +1,6 @@
 {
  "informe": "2026-12-24",
  "vistos": {
-  "repe-2026-12-22-1575574|Corners Over Under|Over 9": "2026-12-22T08:02",
-  "repe-2026-12-22-1576568|Match Winner|Away": "2026-12-22T08:02",
-  "repe-2026-12-22-1575574|Corners Over Under|Over 8.5": "2026-12-22T08:02",
-  "repe-2026-12-22-1575580|Total - Away|Over 1.5": "2026-12-22T08:02",
-  "repe-2026-12-22-1576568|Corners Over Under|Over 10.5": "2026-12-22T08:02",
-  "repe-2026-12-22-1576569|Home Corners Over/Under|Over 5.5": "2026-12-22T08:02",
-  "repe-2026-12-22-1575580|To Win Either Half|Away": "2026-12-22T08:02",
-  "repe-2026-12-22-1575574|Corners Over Under|Over 9.5": "2026-12-22T08:02",
-  "repe-2026-12-22-1576568|Total - Home|Over 1.5": "2026-12-22T08:02",
-  "repe-2026-12-22-1576568|Away Corners Over/Under|Over 5.5": "2026-12-22T08:02",
-  "bucle-avisos-2026122208": "2026-12-22T08:02",
   "repe-2026-12-22-1575574|Total - Away|Over 1.5": "2026-12-22T08:43",
   "repe-2026-12-22-1576569|Total - Away|Over 0.5": "2026-12-22T08:43",
   "bucle-avisos-2026122209": "2026-12-22T09:03",
@@ -182,23 +171,21 @@
   "bucle-combis_semana-2026122506": "2026-12-25T06:03",
   "bucle-avisos-2026122507": "2026-12-25T07:04",
   "bucle-combis_semana-2026122507": "2026-12-25T07:04",
-  "prensa-1563358-b1b65902": "2026-12-25T07:55"
+  "prensa-1563358-b1b65902": "2026-12-25T07:55",
+  "bucle-avisos-2026122508": "2026-12-25T08:05",
+  "bucle-combis_semana-2026122508": "2026-12-25T08:05"
  },
  "abiertos": [
-  {
-   "clave": "prensa-1563358-b1b65902",
-   "t": "📰 Wolves–Swansea: «El Swansea visita al Wolves con siete bajas» (السعودية نيوز) · tenemos 1 post(s) de este partido: picks-manana"
-  },
   {
    "clave": "prensa-1557532-EHaaland",
    "t": "📰 Hull City–Liverpool: ««100%, sin duda»: la admisión de Enzo Maresca sobre Erling Haaland antes de su regreso con el City» (Lente Desportiva) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-5"
   },
   {
-   "clave": "bucle-avisos-2026122507",
+   "clave": "bucle-avisos-2026122508",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
-   "clave": "bucle-combis_semana-2026122507",
+   "clave": "bucle-combis_semana-2026122508",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -206,8 +193,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-25T07:55",
+ "revisado": "2026-12-25T08:05",
  "historial": [
+  {
+   "hora": "2026-12-25T08:05",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122508"
+  },
+  {
+   "hora": "2026-12-25T08:05",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122508"
+  },
   {
    "hora": "2026-12-25T07:55",
    "t": "📰 Wolves–Swansea: «El Swansea visita al Wolves con siete bajas» (السعودية نيوز) · tenemos 1 post(s) de este partido: picks-manana",
@@ -497,16 +494,6 @@
    "hora": "2026-12-24T07:08",
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-combis_semana-2026122407"
-  },
-  {
-   "hora": "2026-12-24T06:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122406"
-  },
-  {
-   "hora": "2026-12-24T06:08",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-combis_semana-2026122406"
   }
  ]
 }
