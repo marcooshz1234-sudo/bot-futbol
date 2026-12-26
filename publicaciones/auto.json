@@ -43085,54 +43085,6 @@
     "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
-    "id": "2026-12-26-pick-seguro-4",
-    "fecha": "2026-12-26T13:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City saca 4 o más córners @1,72\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557532|Home Corners Over/Under|Over 3.5"
-    ],
-    "cuotas": [
-      1.72
-    ]
-  },
-  {
-    "id": "2026-12-26-combi-tres",
-    "fecha": "2026-12-26T13:30",
-    "texto": "Vamos con la combi del sábado familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 3,5 córners en la 1ª parte en Ipswich–Brentford\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 3,5 córners en la 1ª parte en Everton–Sunderland\n\n📈 Cuota @2,99",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557531|Total - Home|Over 0.5",
-      "1557533|Total Corners (1st Half)|Over 3.5",
-      "1557530|Total Corners (1st Half)|Over 3.5"
-    ],
-    "cuotas": [
-      1.44,
-      1.44,
-      1.44
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-26-escalera",
-    "fecha": "2026-12-26T13:38",
-    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 1 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle o empate\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557535|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.83
-    ],
-    "excepcion_cuota": true
-  },
-  {
     "id": "2026-12-26-loca-th-1400-x1000",
     "fecha": "2026-12-26T14:00",
     "texto": "🎰 COMBI x638 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n➡️ Sunderland +4,5 córners\n➡️ Everton marca en las dos partes\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n➡️ Gana el Tottenham\n➡️ Tottenham marca en las dos partes\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n➡️ Hull City +4,5 córners\n➡️ Hull City o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n➡️ Newcastle marca 2+\n\n💰 CUOTA 638 aprox. · 10€ → 6.384€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
@@ -43164,6 +43116,21 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-26-escalera",
+    "fecha": "2026-12-26T14:07",
+    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 1 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle o empate\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557535|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.83
+    ],
+    "excepcion_cuota": true
   },
   {
     "id": "2026-12-26-loca-th-1430-picks",
