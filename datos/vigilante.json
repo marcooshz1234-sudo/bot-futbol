@@ -218,9 +218,15 @@
   "bucle-combis_semana-2026122611": "2026-12-26T11:04",
   "bucle-avisos-2026122611": "2026-12-26T11:04",
   "bucle-cuotas_frescas-2026122611": "2026-12-26T11:04",
-  "redes-2026-12-26-escalera-threads-instagram": "2026-12-26T11:25"
+  "redes-2026-12-26-escalera-threads-instagram": "2026-12-26T11:25",
+  "redes-2026-12-26-combi-larga-a-threads-instagram": "2026-12-26T11:55",
+  "redes-2026-12-26-loca-th-1130-x50-threads": "2026-12-26T11:55"
  },
  "abiertos": [
+  {
+   "clave": "redes-2026-12-26-combi-larga-a-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (11:31): 🔥 COMBI LARGA DEL DÍA · 9 PARTIDOS 🔥 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+  },
   {
    "clave": "redes-2026-12-26-loca-th-0700-empates-threads",
    "t": "⏰ No ha salido en threads (07:00): 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · error: caducado: no salió a tiempo"
@@ -250,28 +256,32 @@
    "t": "⏰ No ha salido en threads ni instagram (11:00): 🪜 Reto escalera · Día 1/7 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "repe-2026-12-26-1557531|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1000-x100, loca-th-1230-x500)"
+   "clave": "redes-2026-12-26-loca-th-1130-x50-threads",
+   "t": "⏰ No ha salido en threads (11:30): 🎰 LA DE x35,17 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
   },
   {
    "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1130-x50, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557536|Corners Over Under|Over 9.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1030-hora, loca-th-1500-x50)"
+   "clave": "repe-2026-12-26-1557531|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1000-x100, loca-th-1230-x500)"
   },
   {
    "clave": "repe-2026-12-26-1557532|Total - Home|Over 0.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1430-picks, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
+   "clave": "repe-2026-12-26-1557536|Corners Over Under|Over 9.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1030-hora, loca-th-1500-x50)"
   },
   {
    "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
   },
   {
    "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
@@ -306,8 +316,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T11:45",
+ "revisado": "2026-12-26T11:55",
  "historial": [
+  {
+   "hora": "2026-12-26T11:55",
+   "t": "⏰ No ha salido en threads ni instagram (11:31): 🔥 COMBI LARGA DEL DÍA · 9 PARTIDOS 🔥 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-26-combi-larga-a-threads-instagram"
+  },
+  {
+   "hora": "2026-12-26T11:55",
+   "t": "⏰ No ha salido en threads (11:30): 🎰 LA DE x35,17 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-26-loca-th-1130-x50-threads"
+  },
   {
    "hora": "2026-12-26T11:25",
    "t": "⏰ No ha salido en threads ni instagram (11:00): 🪜 Reto escalera · Día 1/7 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -597,16 +617,6 @@
    "hora": "2026-12-26T00:03",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0300-hora, loca-th-0600-lista-corners)",
    "k": "repe-2026-12-26-1557533|Corners Over Under|Over 8.5"
-  },
-  {
-   "hora": "2026-12-26T00:03",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-lista-corners, loca-th-0930-picks)",
-   "k": "repe-2026-12-26-1557535|Home Corners Over/Under|Over 3.5"
-  },
-  {
-   "hora": "2026-12-26T00:03",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0200-x50, loca-th-0930-picks)",
-   "k": "repe-2026-12-26-1557532|Total - Home|Over 0.5"
   }
  ]
 }
