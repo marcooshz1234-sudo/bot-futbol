@@ -20,7 +20,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 13.4,
+   "viento_kmh": 12.2,
    "temperatura": 19.1
   }
  },
@@ -70,39 +70,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 15.5,
-   "temperatura": 10.7
-  }
- },
- "1557535": {
-  "local": {
-   "nombre": "Newcastle",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 8,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Manchester City",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 2,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
    "viento_kmh": 17.3,
-   "temperatura": 5.7
-  },
-  "cuotas": {
-   "Away": [
-    1.73,
-    1.95
-   ]
+   "temperatura": 10.6
   }
  },
  "1576579": {
@@ -175,9 +144,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 20.2,
-   "temperatura": 10.5
+   "lluvia_mm": 0.1,
+   "viento_kmh": 20.5,
+   "temperatura": 10.2
   }
  },
  "1557528": {
@@ -201,8 +170,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 16.2,
-   "temperatura": 9.6
+   "viento_kmh": 15.8,
+   "temperatura": 9.2
   }
  },
  "1576575": {

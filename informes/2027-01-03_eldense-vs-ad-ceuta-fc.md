@@ -1,7 +1,7 @@
 # Eldense – AD Ceuta FC
 **Segunda División** · Regular Season - 20 · 03/01/2027 17:00 (hora España) · Estadio Nuevo Pepico Amat
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 20:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 22:45._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

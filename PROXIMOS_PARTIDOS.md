@@ -1,10 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 26/12/2026 20:14 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 26/12/2026 22:45 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Sábado 26/12
-- 21:00 · Premier League · [Newcastle – Manchester City](informes/2026-12-26_newcastle-vs-manchester-city.md) · 1X2: 3.80 / 1.90 / 3.70
 
 ## Domingo 27/12
 - 12:00 · Segunda Liga · [Chaves – Torreense](informes/2026-12-27_chaves-vs-torreense.md) · 1X2: 2.38 / 3.10 / 2.62
@@ -135,3 +132,7 @@ _Actualizado el 26/12/2026 20:14 (hora España). Partidos guardados en la base d
 - 18:30 · LaLiga · [Malaga – Elche](informes/2027-01-03_malaga-vs-elche.md)
 - 18:30 · LaLiga · [Racing Santander – Athletic Club](informes/2027-01-03_racing-santander-vs-athletic-club.md)
 - 19:00 · Taça de Portugal · [GIL Vicente – SC Braga](informes/2027-01-03_gil-vicente-vs-sc-braga.md)
+- 20:45 · Serie A · [Bologna – Juventus](informes/2027-01-03_bologna-vs-juventus.md)
+- 20:45 · Ligue 1 · [Lens – Paris Saint Germain](informes/2027-01-03_lens-vs-paris-saint-germain.md)
+- 21:00 · LaLiga · [Celta Vigo – Deportivo La Coruna](informes/2027-01-03_celta-vigo-vs-deportivo-la-coruna.md)
+- 21:30 · Primeira Liga · [Vitória SC – Rio Ave](informes/2027-01-03_vitoria-sc-vs-rio-ave.md)

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26 20:14",
+ "generado": "2026-12-26 22:45",
  "picks_usados": 875,
  "aciertos": 540,
  "prometido_medio": 0.706,
@@ -847,9 +847,9 @@
    "cuota_implicita": 0.594
   },
   "Match Winner": {
-   "ajuste": -0.0256,
-   "n": 515,
-   "aciertos": 295,
+   "ajuste": -0.0272,
+   "n": 514,
+   "aciertos": 294,
    "cuota_implicita": 0.597
   },
   "Home Team Total Cards|Over": {
@@ -865,22 +865,22 @@
    "cuota_implicita": 0.676
   },
   "Total - Away|Over 0.5": {
-   "ajuste": 0.0099,
-   "n": 129,
-   "aciertos": 82,
+   "ajuste": 0.006,
+   "n": 128,
+   "aciertos": 81,
    "cuota_implicita": 0.643
   },
   "Away Corners Over/Under|Over": {
-   "ajuste": -0.0052,
-   "n": 150,
-   "aciertos": 83,
-   "cuota_implicita": 0.574
+   "ajuste": -0.0091,
+   "n": 147,
+   "aciertos": 81,
+   "cuota_implicita": 0.575
   },
   "To Score In Both Halves By Teams|Home": {
-   "ajuste": -0.0751,
-   "n": 35,
+   "ajuste": -0.0601,
+   "n": 33,
    "aciertos": 13,
-   "cuota_implicita": 0.474
+   "cuota_implicita": 0.485
   },
   "Away Player Shots Total": {
    "ajuste": 0.0361,
@@ -901,16 +901,16 @@
    "cuota_implicita": 0.605
   },
   "Total - Away|Over 1.5": {
-   "ajuste": -0.0161,
-   "n": 80,
+   "ajuste": -0.0067,
+   "n": 79,
    "aciertos": 37,
-   "cuota_implicita": 0.479
+   "cuota_implicita": 0.477
   },
   "To Win Either Half": {
-   "ajuste": 0.0022,
-   "n": 211,
-   "aciertos": 115,
-   "cuota_implicita": 0.542
+   "ajuste": -0.0002,
+   "n": 210,
+   "aciertos": 114,
+   "cuota_implicita": 0.541
   },
   "Double Chance|Draw/Away": {
    "ajuste": -0.0654,
@@ -943,10 +943,10 @@
    "cuota_implicita": 0.652
   },
   "Goals Over/Under|Over 1.5": {
-   "ajuste": 0.007,
-   "n": 21,
-   "aciertos": 15,
-   "cuota_implicita": 0.728
+   "ajuste": -0.0074,
+   "n": 20,
+   "aciertos": 14,
+   "cuota_implicita": 0.729
   },
   "Total - Home|Over 1.5": {
    "ajuste": -0.0611,
@@ -997,10 +997,10 @@
    "cuota_implicita": 0.645
   },
   "Corners Over Under|Over": {
-   "ajuste": -0.0533,
-   "n": 125,
+   "ajuste": -0.0411,
+   "n": 123,
    "aciertos": 61,
-   "cuota_implicita": 0.552
+   "cuota_implicita": 0.55
   },
   "Corners 1x2|Home": {
    "ajuste": 0.0962,
@@ -5072,9 +5072,9 @@
    "aciertos": 2
   },
   "equipo|Tottenham|Match Winner|gana": {
-   "ajuste": 0.1053,
-   "n": 3,
-   "aciertos": 3
+   "ajuste": 0.0566,
+   "n": 2,
+   "aciertos": 2
   },
   "jugador|Enzo Fernandez|tiros": {
    "ajuste": -0.0121,
@@ -5567,8 +5567,8 @@
    "aciertos": 1
   },
   "equipo|Brentford|Total|Over 1.5": {
-   "ajuste": -0.0457,
-   "n": 5,
+   "ajuste": 0.0097,
+   "n": 4,
    "aciertos": 2
   },
   "equipo|Elche|To Win Either Half|gana": {
@@ -6862,9 +6862,9 @@
    "aciertos": 1
   },
   "equipo|Sunderland|Total|Over 0.5": {
-   "ajuste": 0.0383,
-   "n": 4,
-   "aciertos": 3
+   "ajuste": 0.0068,
+   "n": 3,
+   "aciertos": 2
   },
   "equipo|Nottingham Forest|Match Winner|gana": {
    "ajuste": -0.0237,
@@ -8192,9 +8192,9 @@
    "aciertos": 1
   },
   "equipo|Bournemouth|Corners Over/Under|Over 3.5": {
-   "ajuste": 0.0764,
-   "n": 2,
-   "aciertos": 2
+   "ajuste": 0.0421,
+   "n": 1,
+   "aciertos": 1
   },
   "jugador|Esteban Lepaul|goles": {
    "ajuste": 0.0506,
@@ -8858,21 +8858,6 @@
   },
   "equipo|Academico Viseu|Total|Over 1.5": {
    "ajuste": 0.0818,
-   "n": 1,
-   "aciertos": 1
-  },
-  "equipo|Sunderland|Corners Over/Under|Over 4.5": {
-   "ajuste": -0.0424,
-   "n": 1,
-   "aciertos": 0
-  },
-  "equipo|Tottenham|To Win Either Half|gana": {
-   "ajuste": 0.0421,
-   "n": 1,
-   "aciertos": 1
-  },
-  "equipo|Brighton|Corners Over/Under|Over 4.5": {
-   "ajuste": 0.0465,
    "n": 1,
    "aciertos": 1
   },
