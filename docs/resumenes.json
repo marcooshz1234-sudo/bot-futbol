@@ -5741,14 +5741,14 @@
   },
   "2026-12-26": {
     "dia": "2026-12-26",
-    "total": 14,
+    "total": 16,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 14,
+      "pendiente": 16,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 14
+      "sin_resolver": 16
     },
     "combis": [
       {
@@ -5834,13 +5834,25 @@
         "titulo": "🎰 LA DE x35,17 🎰",
         "estado": "pendiente",
         "cuota": 35.17
+      },
+      {
+        "id": "2026-12-26-pick-seguro-3",
+        "titulo": "Gol en la 1.ª parte de Everton–Sunderland",
+        "estado": "pendiente",
+        "cuota": 1.44
+      },
+      {
+        "id": "2026-12-26-loca-th-1230-x500",
+        "titulo": "🎰 COMBI x493 🎰",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 34
+      "total": 38
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x85,33 🤑 · 85,33 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 💰🚀 LA DE x46,05 💰🚀 · 46,05 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 5,95 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,39 · pendiente\n⏳ 💎 COMBI x206 💎 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 47,77 · pendiente\n⏳ 💶 RETO: DE 1€ A 494€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 84,60 🤑 · 84,60 · pendiente\n⏳ 🕘 TODO A LAS 16:00 🕘 · 13,77 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🎰 LA DE x35,17 🎰 · 35,17 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x85,33 🤑 · 85,33 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 💰🚀 LA DE x46,05 💰🚀 · 46,05 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 5,95 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,39 · pendiente\n⏳ 💎 COMBI x206 💎 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 47,77 · pendiente\n⏳ 💶 RETO: DE 1€ A 494€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 84,60 🤑 · 84,60 · pendiente\n⏳ 🕘 TODO A LAS 16:00 🕘 · 13,77 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🎰 LA DE x35,17 🎰 · 35,17 · pendiente\n⏳ Gol en la 1.ª parte de Everton–Sunderland · 1,44 · pendiente\n⏳ 🎰 COMBI x493 🎰 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 16 sin resolver"
   }
 }
