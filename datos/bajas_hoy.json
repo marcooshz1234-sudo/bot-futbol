@@ -32373,48 +32373,10 @@
     "motivo": "Jumpers Knee"
    }
   ],
-  "1563355": [
-   {
-    "equipo": 62,
-    "jugador": "T. Chong",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 70,
-    "jugador": "W. Lankshear",
-    "tipo": "Missing Fixture",
-    "motivo": "Wound"
-   }
-  ],
-  "1563347": [
-   {
-    "equipo": 67,
-    "jugador": "L. Miller",
-    "tipo": "Missing Fixture",
-    "motivo": "Achilles Tendon Problems"
-   },
-   {
-    "equipo": 54,
-    "jugador": "E. Laird",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 54,
-    "jugador": "M. Leonard",
-    "tipo": "Missing Fixture",
-    "motivo": "Achilles Tendon Problems"
-   },
-   {
-    "equipo": 67,
-    "jugador": "Sam Morsy",
-    "tipo": "Missing Fixture",
-    "motivo": "Suspended"
-   }
-  ]
+  "1563355": [],
+  "1563347": []
  },
- "ultima": "2026-12-26T02:17:11.526225+01:00",
+ "ultima": "2026-12-26T02:51:21.525983+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
