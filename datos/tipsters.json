@@ -12394,7 +12394,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.48,
    "prob_cuota": 0.541
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "PABLO ANALISTA",
@@ -12414,6 +12419,31 @@
    "liga": "Premier League",
    "cuota_bet365": 1.48,
    "prob_cuota": 0.581
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   1
+  ]
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7552",
+  "dia": "2026-12-26",
+  "local": "Newcastle",
+  "visitante": "Manchester City",
+  "partido_id": 1557535,
+  "texto": "Ambos marcan en Newcastle–Manchester City",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "cuota": 1.51,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.53,
+   "prob_cuota": 0.662
   }
  }
 ]

@@ -13584,5 +13584,24 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "🧐 Copia que NO pasa nuestro filtro (cuota 2.15 fuera de 1.4-1.9). Solo sale si le das a Publicar."
+  },
+  {
+    "id": "2026-12-26-pick-tip-2",
+    "fecha": "2026-12-26T20:42",
+    "texto": "Vamos con otro pick, familia 👇\n📋 Números en la mano antes de meterla\n\n🍀 Ambos marcan en Newcastle–Manchester City @1,51\n\n⚽ Newcastle – Manchester City · hoy 21:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1557535|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.51
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
   }
 ]
