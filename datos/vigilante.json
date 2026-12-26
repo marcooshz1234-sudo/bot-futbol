@@ -236,23 +236,27 @@
  },
  "abiertos": [
   {
-   "clave": "prohibido-2026-12-27-pick-seguro-3",
-   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊"
+   "clave": "redes-2026-12-26-escalera-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (20:26): 🪜 Reto escalera · Día 1/7 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122620",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "clave": "prohibido-2026-12-27-pick-seguro-3",
+   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊"
   },
   {
    "clave": "bucle-avisos-2026122620",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
+   "clave": "bucle-cuotas_frescas-2026122620",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora"
+  },
+  {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T20:35",
+ "revisado": "2026-12-26T20:46",
  "historial": [
   {
    "hora": "2026-12-26T20:25",
