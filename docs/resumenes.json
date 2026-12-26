@@ -5741,14 +5741,14 @@
   },
   "2026-12-26": {
     "dia": "2026-12-26",
-    "total": 6,
+    "total": 7,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 6,
+      "pendiente": 7,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 6
+      "sin_resolver": 7
     },
     "combis": [
       {
@@ -5786,6 +5786,12 @@
         "titulo": "💎 COMBI x206 💎",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-26-loca-th-0600-lista-corners",
+        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -5793,6 +5799,6 @@
       "rojo": 0,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x85,33 🤑 · 85,33 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 💰🚀 LA DE x46,05 💰🚀 · 46,05 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 5,95 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,39 · pendiente\n⏳ 💎 COMBI x206 💎 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x85,33 🤑 · 85,33 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 💰🚀 LA DE x46,05 💰🚀 · 46,05 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 5,95 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,39 · pendiente\n⏳ 💎 COMBI x206 💎 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
   }
 }
