@@ -1,11 +1,10 @@
 {
- "actualizado": "2026-12-26 23:59",
+ "actualizado": "2026-12-27 00:09",
  "redes": {
   "instagram": {
    "seguidores": null,
    "hoy": null,
    "serie": [
-    66,
     66,
     66,
     66
@@ -15,7 +14,6 @@
    "seguidores": null,
    "hoy": null,
    "serie": [
-    4607,
     4608,
     4603,
     4605
@@ -28,27 +26,30 @@
   },
   "telegram": {
    "seguidores": 585,
-   "hoy": 1,
+   "hoy": 0,
    "serie": [
-    585,
     590,
     590,
     587,
     584,
     584,
+    585,
     585
    ]
   }
  },
  "total": 585,
- "total_hoy": 1,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
   "hora": "09:00",
   "dia": "2026-12-27",
   "titulo": "Domingo | premier league - ganadores"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 2,
+  "total": 2
+ },
  "escalera": {
   "dia": 1,
   "de": 7,
@@ -427,6 +428,9 @@
    "telegram": 584
   },
   "2026-12-26": {
+   "telegram": 585
+  },
+  "2026-12-27": {
    "telegram": 585
   }
  },
