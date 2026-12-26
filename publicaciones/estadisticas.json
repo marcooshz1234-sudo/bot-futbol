@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 20:15",
+ "actualizado": "2026-12-26 20:25",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -44,16 +44,16 @@
  "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "21:00",
+  "hora": "20:26",
   "dia": "2026-12-26",
-  "titulo": "La de los tapados"
+  "titulo": "Reto escalera · día 1/7"
  },
  "ayer": null,
  "escalera": {
   "dia": 1,
   "de": 7,
   "stake": 20.0,
-  "objetivo": 36.6,
+  "objetivo": 36.0,
   "fecha": "2026-12-26"
  },
  "historial": {
