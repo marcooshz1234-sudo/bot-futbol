@@ -32102,20 +32102,7 @@
     "motivo": "Jumpers Knee"
    }
   ],
-  "1563349": [
-   {
-    "equipo": 43,
-    "jugador": "C. Chambers",
-    "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee"
-   },
-   {
-    "equipo": 58,
-    "jugador": "M. Luongo",
-    "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee"
-   }
-  ],
+  "1563349": [],
   "1557532": [
    {
     "equipo": 64,
@@ -32427,7 +32414,7 @@
    }
   ]
  },
- "ultima": "2026-12-26T01:10:54.531574+01:00",
+ "ultima": "2026-12-26T01:44:18.292800+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
