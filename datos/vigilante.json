@@ -247,15 +247,15 @@
   },
   {
    "clave": "redes-2026-12-26-escalera-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (11:00): 🪜 Reto escalera · Día 1/7 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
-  },
-  {
-   "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1130-x50, loca-th-1500-x50)"
+   "t": "⏰ No ha salido en threads ni instagram (11:00): 🪜 Reto escalera · Día 1/7 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-26-1557531|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1000-x100, loca-th-1230-x500)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1130-x50, loca-th-1500-x50)"
   },
   {
    "clave": "repe-2026-12-26-1557536|Corners Over Under|Over 9.5",
@@ -306,7 +306,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T11:35",
+ "revisado": "2026-12-26T11:45",
  "historial": [
   {
    "hora": "2026-12-26T11:25",
