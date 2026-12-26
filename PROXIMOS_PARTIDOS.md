@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 26/12/2026 06:47 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 26/12/2026 13:26 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 26/12
@@ -114,3 +114,7 @@ _Actualizado el 26/12/2026 06:47 (hora España). Partidos guardados en la base d
 - 21:00 · Ligue 1 · [Lorient – Auxerre](informes/2027-01-02_lorient-vs-auxerre.md)
 - 21:00 · Ligue 1 · [Estac Troyes – Rennes](informes/2027-01-02_estac-troyes-vs-rennes.md)
 - 21:30 · Primeira Liga · [Sporting CP – Santa Clara](informes/2027-01-02_sporting-cp-vs-santa-clara.md)
+
+## Domingo 03/01
+- 12:30 · Serie A · [Inter – Sassuolo](informes/2027-01-03_inter-vs-sassuolo.md)
+- 12:30 · Serie C · [Lumezzane – Ospitaletto](informes/2027-01-03_lumezzane-vs-ospitaletto.md)

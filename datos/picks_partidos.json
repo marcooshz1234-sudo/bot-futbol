@@ -27,9 +27,9 @@
    "visitante": "Burnley",
    "liga": "Championship",
    "datos": [
-    "Jugador del Bolton Wanderers es suspendido de forma indefinida tras ser acusado de violación (Radio Fórmula)",
     "El Bolton no ha perdido en 6 de sus últimos 10.",
     "El Bolton ha ganado 4 de sus últimos 5 partidos.",
+    "El Burnley solo ha ganado 1 de sus últimos 5.",
     "Los partidos del Bolton llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Burnley llevan 3,6 goles de media (últimos 8)."
    ],
@@ -289,8 +289,8 @@
    "liga": "Championship",
    "datos": [
     "Norwich nomina un «entrenador interino» tras el diagnóstico de cáncer de su anterior técnico (Elbotola)",
-    "Norwich nombra a Tomasson como técnico interino tras el diagnóstico de cáncer de Clement (laparadoja.com.mx)",
-    "El West Ham ha ganado 3 de sus últimos 5 partidos."
+    "El West Ham ha ganado 3 de sus últimos 5 partidos.",
+    "El Norwich solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
@@ -684,15 +684,15 @@
    ],
    "picks": [
     {
-     "sel": "1557528|Home Team Total Cards|Over 1.5",
-     "texto": "Coventry ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.58
+     "sel": "1557528|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Coventry–Chelsea",
+     "cuota": 1.4,
+     "prob": 0.55
     },
     {
      "sel": "1557528|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Coventry–Chelsea",
-     "cuota": 1.73,
+     "cuota": 1.72,
      "prob": 0.51
     },
     {
@@ -702,16 +702,16 @@
      "prob": 0.47
     },
     {
-     "sel": "1557528|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Coventry–Chelsea",
-     "cuota": 1.73,
+     "sel": "1557528|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Coventry–Chelsea",
+     "cuota": 1.57,
      "prob": 0.47
     },
     {
-     "sel": "1557528|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Coventry–Chelsea",
-     "cuota": 1.62,
-     "prob": 0.47
+     "sel": "1557528|To Win Either Half|Away",
+     "texto": "Chelsea gana alguna de las dos partes",
+     "cuota": 1.36,
+     "prob": 0.43
     }
    ]
   },
@@ -782,32 +782,15 @@
    "visitante": "Nottingham Forest",
    "liga": "Premier",
    "datos": [
-    "El Nottingham Forest no ha ganado fuera en sus últimos 6 partidos."
+    "Los partidos del Manchester United llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del Nottingham Forest llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557534|Shots.1x2|Home",
-     "texto": "Manchester United hace más tiros",
-     "cuota": 1.36,
-     "prob": 0.66
-    },
-    {
-     "sel": "1557534|Home Player Shots On Target Total|Bruno Fernandes - 1",
-     "texto": "Bruno Fernandes: 1+ tiros a puerta",
-     "cuota": 1.36,
-     "prob": 0.6
-    },
-    {
-     "sel": "1557534|Home Player Shots|Bruno Fernandes - 3",
-     "texto": "Bruno Fernandes: 3+ tiros",
-     "cuota": 1.4,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557534|Home Team Total Cards|Over 1.5",
-     "texto": "Manchester United ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.56
+     "sel": "1557534|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Manchester United–Nottingham Forest",
+     "cuota": 1.44,
+     "prob": 0.55
     },
     {
      "sel": "1557534|Both Teams Score|Yes",
@@ -851,16 +834,16 @@
    ],
    "picks": [
     {
+     "sel": "1557529|Home Corners Over/Under|Over 2.5",
+     "texto": "Crystal Palace hace más de 2,5 córners",
+     "cuota": 1.44,
+     "prob": 0.58
+    },
+    {
      "sel": "1557529|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Crystal Palace–Arsenal",
      "cuota": 1.8,
      "prob": 0.5
-    },
-    {
-     "sel": "1557529|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Crystal Palace–Arsenal",
-     "cuota": 1.73,
-     "prob": 0.48
     },
     {
      "sel": "1557529|Both Teams Score|Yes",
@@ -873,12 +856,6 @@
      "texto": "Arsenal marca 2 o más",
      "cuota": 1.44,
      "prob": 0.39
-    },
-    {
-     "sel": "1557529|Away Team Total Cards|Over 1.5",
-     "texto": "Arsenal ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.36
     }
    ]
   },

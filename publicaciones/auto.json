@@ -43085,391 +43085,17 @@
     "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
-    "id": "2026-12-26-loca-th-0700-empates",
-    "fecha": "2026-12-26T07:00",
-    "texto": "😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n➡️ Empate @3,50\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n➡️ Empate @3,50\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n➡️ Empate @3,90\n\n💰 CUOTA 47,77 · 10€ → 478€\n\n😮‍💨 Para valientes 😮‍💨",
-    "sel": [
-      "1557527|Match Winner|Draw",
-      "1557531|Match Winner|Draw",
-      "1557535|Match Winner|Draw"
-    ],
-    "cuotas": [
-      3.5,
-      3.5,
-      3.9
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 47.77,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-26-loca-th-0800-reto",
-    "fecha": "2026-12-26T08:00",
-    "texto": "💶 RETO: DE 1€ A 494€ 💶\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n✅ Leeds gana una parte\n✅ Leeds +4,5 córners\n✅ Leeds marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n✅ Fulham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n✅ Brentford marca en las dos partes\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ Gana el Tottenham\n✅ Bournemouth +5,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ Newcastle gana una parte\n\n💰 CUOTA 494 aprox. · 1€ → 494€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1557527|To Win Either Half|Away",
-      "1557527|Away Corners Over/Under|Over 4.5",
-      "1557527|Total - Away|Over 1.5",
-      "1557531|To Win Either Half|Home",
-      "1557533|To Score In Both Halves By Teams|Away",
-      "1557536|Match Winner|Home",
-      "1557536|Away Corners Over/Under|Over 5.5",
-      "1557535|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      2.0,
-      2.2,
-      2.62,
-      2.37,
-      2.37,
-      2.25,
-      2.62,
-      2.2
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 494.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-ganadores-premier",
-    "fecha": "2026-12-26T09:00",
-    "texto": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton - Win\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham - Win\n6. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n7. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man City - Win\n\n🍀 ¿CUÁNTOS ACERTAMOS HOY? 👀💚",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1557527|Match Winner|Home",
-      "1557533|Match Winner|Away",
-      "1557531|Match Winner|Away",
-      "1557530|Match Winner|Home",
-      "1557536|Match Winner|Home",
-      "1557532|Match Winner|Away",
-      "1557535|Match Winner|Away"
-    ],
-    "cuotas": [
-      2.15,
-      1.65,
-      1.85,
-      1.9,
-      2.2,
-      1.48,
-      1.9
-    ],
-    "ganadores_img": {
-      "titulo": "PREMIER LEAGUE",
-      "liga": 39,
-      "filas": [
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/66.png",
-          "nombre": "Aston Villa",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/55.png",
-          "nombre": "Brentford",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
-          "nombre": "Brighton",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/45.png",
-          "nombre": "Everton",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/47.png",
-          "nombre": "Tottenham",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
-          "nombre": "Liverpool",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/50.png",
-          "nombre": "Man City",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿CUÁNTOS ACERTAMOS HOY?"
-    }
-  },
-  {
-    "id": "2026-12-26-loca-th-0930-picks",
-    "fecha": "2026-12-26T09:30",
-    "texto": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Leeds — +8.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Bournemouth — +9.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford — +1.5 goles\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City — MARCA\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle — +3.5 córners",
-    "sel": [
-      "1557527|Corners Over Under|Over 8.5",
-      "1557533|Total - Away|Over 1.5",
-      "1557536|Corners Over Under|Over 9.5",
-      "1557532|Total - Home|Over 0.5",
-      "1557535|Home Corners Over/Under|Over 3.5"
-    ],
-    "cuotas": [
-      1.57,
-      1.61,
-      1.61,
-      1.5,
-      1.44
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": null,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-loca-th-1000-x100",
-    "fecha": "2026-12-26T10:00",
-    "texto": "🤑 COMBI POR 84,60 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n✅ Leeds +3,5 córners\n✅ Leeds gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n✅ Fulham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ Newcastle +4,5 córners\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 84,60 aprox. · 10€ → 846€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1557527|Away Corners Over/Under|Over 3.5",
-      "1557527|To Win Either Half|Away",
-      "1557530|Both Teams Score|Yes",
-      "1557531|To Win Either Half|Home",
-      "1557536|To Win Either Half|Home",
-      "1557535|Home Corners Over/Under|Over 4.5",
-      "1557535|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.61,
-      2.0,
-      1.95,
-      2.37,
-      1.66,
-      1.83,
-      1.72
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 84.6,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-pick-seguro",
-    "fecha": "2026-12-26T10:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle – Manchester City · 21:00\n\n🍀 Menos de 11,5 córners en Newcastle–Manchester City @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557535|Corners Over Under|Under 11.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-26-loca-th-1030-hora",
-    "fecha": "2026-12-26T10:30",
-    "texto": "🕘 TODO A LAS 16:00 🕘\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n➡️ +9,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n➡️ Fulham +4,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n➡️ Brentford marca en las dos partes\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n➡️ Sunderland o empate\n\n💰 CUOTA 13,77 · 10€ → 138€\n\n⏳ Todo se decide a la vez 🔥",
-    "sel": [
-      "1557530|Double Chance|Draw/Away",
-      "1557531|Home Corners Over/Under|Over 4.5",
-      "1557533|To Score In Both Halves By Teams|Away",
-      "1557536|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.9,
-      1.9,
-      2.37,
-      1.61
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 13.77,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-26-escalera",
-    "fecha": "2026-12-26T11:00",
-    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 1 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle o empate\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557535|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.83
-    ],
-    "excepcion_cuota": true
-  },
-  {
-    "id": "2026-12-26-loca-th-1130-x50",
-    "fecha": "2026-12-26T11:30",
-    "texto": "🎰 LA DE x35,17 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n✅ +9,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Sunderland o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n✅ Hull City +3,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ Newcastle marca 2+\n✅ Newcastle gana una parte\n\n💰 CUOTA 35,17 aprox. · 10€ → 352€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1557527|Corners Over Under|Over 9.5",
-      "1557530|Double Chance|Draw/Away",
-      "1557536|To Win Either Half|Home",
-      "1557532|Home Corners Over/Under|Over 3.5",
-      "1557535|Total - Home|Over 1.5",
-      "1557535|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.9,
-      1.9,
-      1.66,
-      1.72,
-      2.5,
-      2.2
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 35.17,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-loca-th-1200-lista-corners",
-    "fecha": "2026-12-26T12:00",
-    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n➡️ Leeds +3,5 córners @1,61\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n➡️ +9,5 córners @1,50\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n➡️ Newcastle +4,5 córners @1,83\n\n👇 ¿Con cuál os quedáis? 👇",
-    "sel": [
-      "1557527|Away Corners Over/Under|Over 3.5",
-      "1557532|Corners Over Under|Over 9.5",
-      "1557535|Home Corners Over/Under|Over 4.5"
-    ],
-    "cuotas": [
-      1.61,
-      1.5,
-      1.83
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": null,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-pick-seguro-3",
-    "fecha": "2026-12-26T12:30",
-    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Sunderland · 16:00\n\n🍀 Gol en la 1.ª parte de Everton–Sunderland @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557530|Goals Over/Under First Half|Over 0.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-26-loca-th-1230-x500",
-    "fecha": "2026-12-26T12:30",
-    "texto": "🎰 COMBI x493 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n✅ Leeds marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n✅ Fulham +4,5 córners\n✅ Fulham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ Bournemouth gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n✅ +10,5 córners\n✅ Hull City o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ Newcastle marca 2+\n\n💰 CUOTA 493 aprox. · 10€ → 4.930€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557527|Total - Away|Over 1.5",
-      "1557530|Both Teams Score|Yes",
-      "1557531|Home Corners Over/Under|Over 4.5",
-      "1557531|To Win Either Half|Home",
-      "1557536|To Win Either Half|Away",
-      "1557532|Corners Over Under|Over 10.5",
-      "1557532|Double Chance|Home/Draw",
-      "1557535|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      2.62,
-      1.95,
-      1.9,
-      2.37,
-      1.9,
-      1.85,
-      2.37,
-      2.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 493.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
     "id": "2026-12-26-pick-seguro-4",
     "fecha": "2026-12-26T13:30",
-    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich – Brentford · 16:00\n\n🍀 Brentford gana una parte @1,36\n🧠 Stake 4/10\n\n👨‍💻 La cuota de que gane Brentford ha bajado de 1,8 a 1,65: el mercado lo ve más claro\n👨‍💻 El Ipswich no ha ganado ninguno de sus últimos 5.\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City saca 4 o más córners @1,72\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557533|To Win Either Half|Away"
+      "1557532|Home Corners Over/Under|Over 3.5"
     ],
     "cuotas": [
-      1.36
+      1.72
     ]
   },
   {
@@ -43490,6 +43116,21 @@
       1.44
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-26-escalera",
+    "fecha": "2026-12-26T13:38",
+    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 1 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle o empate\n\n📈 Cuota @1,83\n💶 20,00€ → 36,60€",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557535|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.83
+    ],
+    "excepcion_cuota": true
   },
   {
     "id": "2026-12-26-loca-th-1400-x1000",
@@ -43525,18 +43166,109 @@
     "enlace_telegram": true
   },
   {
+    "id": "2026-12-26-loca-th-1430-picks",
+    "fecha": "2026-12-26T14:30",
+    "texto": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich–Brentford — +8.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Sunderland — +1.5 goles\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — +3.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City — MARCA\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle — +3.5 córners",
+    "sel": [
+      "1557530|Goals Over/Under|Over 1.5",
+      "1557533|Corners Over Under|Over 8.5",
+      "1557536|Away Corners Over/Under|Over 3.5",
+      "1557532|Total - Home|Over 0.5",
+      "1557535|Home Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.53,
+      1.61,
+      1.5,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
     "id": "2026-12-26-pick-seguro-5",
     "fecha": "2026-12-26T15:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Liverpool · 18:30\n\n🍀 Hull City saca 4 o más córners @1,72\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Bournemouth · 16:00\n\n🍀 Tottenham saca menos de 6,5 córners @1,57\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557532|Home Corners Over/Under|Over 3.5"
+      "1557536|Home Corners Over/Under|Under 6.5"
     ],
     "cuotas": [
-      1.72
+      1.57
     ]
+  },
+  {
+    "id": "2026-12-26-loca-th-1500-x50",
+    "fecha": "2026-12-26T15:00",
+    "texto": "🤑 LA DE x48,81 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Sunderland marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n✅ Brentford marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ +9,5 córners\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n✅ +9,5 córners\n✅ Hull City marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ +1,5 goles en la 2ª parte\n✅ Newcastle gana una parte\n\n💰 CUOTA 48,81 aprox. · 10€ → 488€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1557530|Total - Away|Over 0.5",
+      "1557533|Total - Away|Over 1.5",
+      "1557536|Corners Over Under|Over 9.5",
+      "1557536|To Win Either Half|Home",
+      "1557532|Corners Over Under|Over 9.5",
+      "1557532|Total - Home|Over 0.5",
+      "1557535|Goals Over/Under - Second Half|Over 1.5",
+      "1557535|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.57,
+      1.57,
+      1.61,
+      1.61,
+      1.5,
+      1.5,
+      1.72,
+      2.1
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 48.81,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-26-loca-th-1530-hora",
+    "fecha": "2026-12-26T15:30",
+    "texto": "🕘 TODO A LAS 16:00 🕘\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n➡️ Brighton +4,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n➡️ +8,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n➡️ +1,5 goles\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n➡️ Tottenham gana una parte\n\n💰 CUOTA 5,93 · 10€ → 59,30€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1557530|Goals Over/Under|Over 1.5",
+      "1557531|Away Corners Over/Under|Over 4.5",
+      "1557533|Corners Over Under|Over 8.5",
+      "1557536|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.4,
+      1.72,
+      1.53,
+      1.61
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.93,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
   },
   {
     "id": "2026-12-27-ganadores-premier",
@@ -43553,7 +43285,7 @@
       "1557529|Match Winner|Away"
     ],
     "cuotas": [
-      1.65,
+      1.66,
       2.0,
       1.4
     ],
@@ -43606,61 +43338,49 @@
   {
     "id": "2026-12-27-pick-seguro-3",
     "fecha": "2026-12-27T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Brandon Thomas-Asante: 2+ tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Menos de 10,5 córners en Manchester United–Nottingham Forest @1,53\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557528|Home Player Shots|Brandon Thomas-Asante - 2"
+      "1557534|Corners Over Under|Under 10.5"
     ],
     "cuotas": [
-      1.44
+      1.53
     ]
   },
   {
     "id": "2026-12-27-pick-seguro-4",
     "fecha": "2026-12-27T13:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Bryan Mbeumo: 1+ falta @1,62\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Coventry marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 El Coventry ha marcado en 7 de sus últimos 10.\n👨‍💻 El Chelsea ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557534|Player Fouls Committed|Bryan Mbeumo - 1"
+      "1557528|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.62
+      1.4
     ]
   },
   {
     "id": "2026-12-27-combi-tres",
     "fecha": "2026-12-27T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry ve más de 1,5 tarjetas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United hace más tiros\n\n📈 Cuota @2,27\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 3,5 córners en la 1ª parte en Coventry–Chelsea\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 3,5 córners en la 1ª parte en Manchester United–Nottingham Forest\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace hace más de 2,5 córners\n\n📈 Cuota @2,90\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557528|Home Team Total Cards|Over 1.5",
-      "1557534|Shots.1x2|Home"
+      "1557528|Total Corners (1st Half)|Over 3.5",
+      "1557534|Total Corners (1st Half)|Over 3.5",
+      "1557529|Home Corners Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.67,
-      1.36
+      1.4,
+      1.44,
+      1.44
     ],
     "solo_redes": true
-  },
-  {
-    "id": "2026-12-27-pick-seguro-5",
-    "fecha": "2026-12-27T15:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Manchester United hace más tiros @1,36\n\n👨‍💻 El Nottingham Forest no ha ganado fuera en sus últimos 6 partidos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557534|Shots.1x2|Home"
-    ],
-    "cuotas": [
-      1.36
-    ]
   },
   {
     "id": "2026-12-28-pick-seguro",
@@ -43794,131 +43514,5 @@
     "solo_redes": true,
     "cuota_total": 4.61,
     "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-26-loca-th-1300-x100",
-    "fecha": "2026-12-26T13:00",
-    "texto": "🤑 LA CENTENARIA x72,35 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n✅ Leeds +3,5 córners\n✅ Leeds o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Sunderland marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n✅ Fulham o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ Bournemouth +3,5 córners\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ +1,5 goles en la 2ª parte\n✅ Newcastle o empate\n\n💰 CUOTA 72,35 aprox. · 10€ → 724€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557527|Away Corners Over/Under|Over 3.5",
-      "1557527|Double Chance|Draw/Away",
-      "1557530|Total - Away|Over 0.5",
-      "1557531|Double Chance|Home/Draw",
-      "1557536|Away Corners Over/Under|Over 3.5",
-      "1557536|To Win Either Half|Home",
-      "1557535|Goals Over/Under - Second Half|Over 1.5",
-      "1557535|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.61,
-      1.66,
-      1.57,
-      1.9,
-      1.61,
-      1.61,
-      1.72,
-      1.83
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 72.35,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-loca-th-1430-picks",
-    "fecha": "2026-12-26T14:30",
-    "texto": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich–Brentford — +8.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Sunderland — +1.5 goles\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — +3.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City — MARCA\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle — +3.5 córners",
-    "sel": [
-      "1557530|Goals Over/Under|Over 1.5",
-      "1557533|Corners Over Under|Over 8.5",
-      "1557536|Away Corners Over/Under|Over 3.5",
-      "1557532|Total - Home|Over 0.5",
-      "1557535|Home Corners Over/Under|Over 3.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.53,
-      1.61,
-      1.5,
-      1.44
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": null,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-loca-th-1500-x50",
-    "fecha": "2026-12-26T15:00",
-    "texto": "🤑 LA DE x48,81 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Sunderland marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n✅ Brentford marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ +9,5 córners\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n✅ +9,5 córners\n✅ Hull City marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ +1,5 goles en la 2ª parte\n✅ Newcastle gana una parte\n\n💰 CUOTA 48,81 aprox. · 10€ → 488€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1557530|Total - Away|Over 0.5",
-      "1557533|Total - Away|Over 1.5",
-      "1557536|Corners Over Under|Over 9.5",
-      "1557536|To Win Either Half|Home",
-      "1557532|Corners Over Under|Over 9.5",
-      "1557532|Total - Home|Over 0.5",
-      "1557535|Goals Over/Under - Second Half|Over 1.5",
-      "1557535|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.57,
-      1.57,
-      1.61,
-      1.61,
-      1.5,
-      1.5,
-      1.72,
-      2.1
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 48.81,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-26-loca-th-1530-hora",
-    "fecha": "2026-12-26T15:30",
-    "texto": "🕘 TODO A LAS 16:00 🕘\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n➡️ Brighton +4,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n➡️ +8,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n➡️ +1,5 goles\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n➡️ Tottenham gana una parte\n\n💰 CUOTA 5,93 · 10€ → 59,30€\n\n⏳ Todo se decide a la vez 🔥",
-    "sel": [
-      "1557530|Goals Over/Under|Over 1.5",
-      "1557531|Away Corners Over/Under|Over 4.5",
-      "1557533|Corners Over Under|Over 8.5",
-      "1557536|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.4,
-      1.72,
-      1.53,
-      1.61
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 5.93,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
   }
 ]

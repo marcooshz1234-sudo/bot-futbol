@@ -1,7 +1,7 @@
 # Bolton – Burnley
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Toughsheet Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 13:26._
 
 ## Cuotas Bet365
 _Actualizadas: 26/12 06:38_
