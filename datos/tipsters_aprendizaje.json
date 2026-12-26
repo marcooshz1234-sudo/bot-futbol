@@ -46,7 +46,7 @@
    "prob_cuota": 4.51
   },
   "MERIDIANPICKS 🌐": {
-   "n": 30,
+   "n": 31,
    "verdes": 16,
    "rojos": 13,
    "nulos": 0,
@@ -294,7 +294,7 @@
    "prob_cuota": 17.894
   },
   "Match Winner Away": {
-   "n": 32,
+   "n": 33,
    "verdes": 18,
    "rojos": 13,
    "nulos": 0,
@@ -1816,6 +1816,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.373
   },
+  "Liverpool": {
+   "n": 3,
+   "verdes": 1,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -0.1,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.039
+  },
   "AC Milan": {
    "n": 3,
    "verdes": 3,
@@ -1905,15 +1914,6 @@
    "unidades": -0.3,
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.088
-  },
-  "Liverpool": {
-   "n": 2,
-   "verdes": 1,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -0.1,
-   "resueltos_con_cuota": 2,
-   "prob_cuota": 1.039
   },
   "Napoli": {
    "n": 2,
@@ -2520,7 +2520,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 281,
+   "n": 282,
    "verdes": 125,
    "rojos": 60,
    "nulos": 0,
@@ -2621,7 +2621,7 @@
    "prob_cuota": 43.662
   },
   "1,80-2,20": {
-   "n": 72,
+   "n": 73,
    "verdes": 39,
    "rojos": 14,
    "nulos": 0,
@@ -2693,7 +2693,7 @@
    "prob_cuota": 6.483
   },
   "Premier League": {
-   "n": 32,
+   "n": 33,
    "verdes": 7,
    "rojos": 1,
    "nulos": 0,
@@ -2855,7 +2855,7 @@
    "prob_cuota": 59.7
   },
   "visitante": {
-   "n": 72,
+   "n": 73,
    "verdes": 42,
    "rojos": 23,
    "nulos": 0,
@@ -2866,7 +2866,7 @@
  },
  "por_que": {
   "—": {
-   "n": 386,
+   "n": 387,
    "verdes": 128,
    "rojos": 73,
    "nulos": 0,
@@ -2940,7 +2940,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 443,
+   "n": 444,
    "verdes": 160,
    "rojos": 80,
    "nulos": 0,

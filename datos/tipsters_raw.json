@@ -1490,20 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48257",
-   "fecha": "2026-12-17T20:03",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-17T20:11"
-  },
-  {
-   "id": "-1001468963672/48259",
-   "fecha": "2026-12-17T20:42",
-   "texto": "⏰… ¡Esto comienza, vamos al lío!",
-   "foto": false,
-   "visto": "2026-12-17T20:44"
-  },
-  {
    "id": "-1001468963672/48261",
    "fecha": "2026-12-17T22:13",
    "texto": "✅ Ajax \npendiente Real Madrid segunda parte",
@@ -2975,6 +2961,20 @@
    "texto": "➡️En el apartado disciplinario, el Newcastle promedia 2,9 amarillas por partido y el Manchester City 1,4.\n\n➡️El encargado de dirigir el encuentro será Stuart Attwell, colegiado que presenta una media histórica de 3,98 amarillas por partido, aunque esta temporada asciende a 5,09.",
    "foto": false,
    "visto": "2026-12-26T11:07"
+  },
+  {
+   "id": "-1001468963672/48466",
+   "fecha": "2026-12-26T15:11",
+   "texto": "✅",
+   "foto": false,
+   "visto": "2026-12-26T15:15"
+  },
+  {
+   "id": "-1001468963672/48467",
+   "fecha": "2026-12-26T15:12",
+   "texto": "¡Verde el STAKE 10 del GRUPO! \nSacamos otro grupo más este mes.",
+   "foto": false,
+   "visto": "2026-12-26T15:15"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -21074,14 +21074,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/193",
-   "fecha": "2026-12-08T01:13",
-   "texto": "HORNETS VS RAPTORS (NBA)\n\n➡️ Gana Raptors ✅\n\n➡️ Moussa Diabate 10+ rebotes y asistencias 🔥\n\n📊 CUOTA 2.00\n\n🔞 JUEGO RESPONSABLE",
-   "foto": true,
-   "visto": "2026-12-08T01:19",
-   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__193.jpg"
-  },
-  {
    "id": "-1003548284566/194",
    "fecha": "2026-12-08T01:15",
    "texto": "NETS VS BULLS (NBA)\n\n➡️ Michael Porter Jr 3+ triples 3️⃣\n\n➡️ Danny Wolf 1+ triples 3️⃣\n\n📊 CUOTA 2.00\n\n🔞 JUEGO RESPONSABLE",
@@ -22591,6 +22583,14 @@
    "foto": true,
    "visto": "2026-12-26T14:41",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__393.jpg"
+  },
+  {
+   "id": "-1003548284566/394",
+   "fecha": "2026-12-26T15:10",
+   "texto": "HULL VS LIVERPOOL (PREMIER LEAGUE)\n\n➡️ Gana Liverpool ✅\n\n➡️ Florian Wirtz +1.5 remates 🥅\n\n📊 CUOTA 1.85\n\n🔞 JUEGO RESPONSABLE",
+   "foto": true,
+   "visto": "2026-12-26T15:15",
+   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__394.jpg"
   }
  ],
  "OC TIPSTER": [
