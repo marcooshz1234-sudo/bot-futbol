@@ -1,7 +1,7 @@
 # Crystal Palace – Bournemouth
 **Premier League** · Regular Season - 18 · 30/12/2026 20:30 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 23:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

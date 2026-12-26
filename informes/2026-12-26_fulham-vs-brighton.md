@@ -1,16 +1,16 @@
 # Fulham – Brighton
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 23:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 25/12 23:49_
 
-- **1X2:** X **3.70**  ·  2 **1.90**  ·  1 **3.90**
-- **Doble oportunidad:** 1X **1.83**  ·  12 **1.28**  ·  X2 **1.25**
+- **1X2:** X **3.50**  ·  2 **1.85**  ·  1 **4.33**
+- **Doble oportunidad:** 1X **1.90**  ·  12 **1.28**  ·  X2 **1.20**
 - **Ambos marcan:** No **2.05**  ·  Sí **1.70**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.40**
@@ -26,7 +26,7 @@ _Actualizadas: 25/12 13:41_
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.16** · menos **5.00**
-    - 1,5: más **1.83** · menos **1.83**
+    - 1,5: más **1.80** · menos **1.90**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
@@ -41,39 +41,39 @@ _Actualizadas: 25/12 13:41_
     - 12,5: más **4.50** · menos **1.18**
     - 13,5: más **7.00** · menos **1.10**
     - 14,5: más **10.00** · menos **1.06**
-- **Córners 1X2:** X **8.00**  ·  1 **2.25**  ·  2 **1.83**
-- **1X2 descanso:** 2 **2.40**  ·  1 **4.33**  ·  X **2.25**
+- **Córners 1X2:** 1 **2.20**  ·  2 **1.90**  ·  X **8.00**
+- **1X2 descanso:** X **2.25**  ·  2 **2.40**  ·  1 **4.50**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.22** · menos **4.00**
+    - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.72**
-    - 2,5: más **4.33** · menos **1.20**
+    - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** No **1.20**  ·  Sí **4.33**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 2 **1.50**  ·  1 **2.37**
-- **To Score In Both Halves By Teams:** 2 **2.75**  ·  1 **5.00**
-- **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
+- **To Win Either Half:** 1 **2.37**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.75**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.50**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **26.00**
-    - 1,5: más **1.05** · menos **9.50**
-    - 2,5: más **1.18** · menos **4.33**
-    - 3,5: más **1.50** · menos **2.60**
+    - 1,5: más **1.04** · menos **9.50**
+    - 2,5: más **1.18** · menos **4.50**
+    - 3,5: más **1.44** · menos **2.60**
     - 4,5: más **1.90** · menos **1.80**
     - 5,5: más **2.75** · menos **1.40**
-    - 6,5: más **4.33** · menos **1.20**
+    - 6,5: más **4.00** · menos **1.20**
     - 7,5: más **6.50** · menos **1.09**
     - 8,5: más **11.00** · menos **1.04**
     - 10,5: más **23.00** · menos **–**
 - **Away Corners Over/Under:**
     - 0,5: más **–** · menos **29.00**
     - 2,5: más **1.12** · menos **5.50**
-    - 3,5: más **1.36** · menos **3.10**
+    - 3,5: más **1.36** · menos **3.00**
     - 4,5: más **1.72** · menos **2.00**
     - 5,5: más **2.37** · menos **1.53**
     - 6,5: más **3.40** · menos **1.28**
-    - 7,5: más **5.00** · menos **1.14**
-    - 8,5: más **8.00** · menos **1.06**
-    - 11,5: más **26.00** · menos **–**
+    - 7,5: más **5.50** · menos **1.14**
+    - 8,5: más **8.50** · menos **1.06**
+    - 10,5: más **19.00** · menos **–**
 - **Total Corners (1st Half):**
     - 0,5: más **–** · menos **34.00**
     - 1,5: más **1.04** · menos **12.00**

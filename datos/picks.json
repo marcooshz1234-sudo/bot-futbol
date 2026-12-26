@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25 23:51",
+ "generado": "2026-12-26 06:41",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -133,11 +133,11 @@
        "opcion": "Home/Draw",
        "tipo": "resultado",
        "texto": "Newcastle o empate",
-       "cuota": 1.9,
+       "cuota": 1.83,
        "frecuencia": 0.7,
-       "ventaja": 0.174,
+       "ventaja": 0.154,
        "detalle": "Newcastle 7/10 · Manchester City 7/10",
-       "movimiento": -0.073,
+       "movimiento": -0.107,
        "cuota_inicial": 2.05,
        "posiciones": [
         8,
@@ -145,7 +145,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.55
+       "prob_aprendida": 0.552
       },
       {
        "partido_id": 1563351,
@@ -171,7 +171,7 @@
        "prob_aprendida": 0.534
       }
      ],
-     "cuota": 6.57
+     "cuota": 6.33
     }
    },
    "combis_partido": []

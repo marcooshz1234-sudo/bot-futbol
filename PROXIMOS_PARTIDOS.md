@@ -1,13 +1,13 @@
 # Próximos partidos
 
-_Actualizado el 25/12/2026 23:49 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 26/12/2026 06:38 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 26/12
-- 13:30 · Premier League · [Aston Villa – Leeds](informes/2026-12-26_aston-villa-vs-leeds.md) · 1X2: 3.50 / 3.25 / 2.15
+- 13:30 · Premier League · [Aston Villa – Leeds](informes/2026-12-26_aston-villa-vs-leeds.md) · 1X2: 3.25 / 2.15 / 3.50
 - 13:30 · Championship · [Sheffield Utd – Middlesbrough](informes/2026-12-26_sheffield-utd-vs-middlesbrough.md) · 1X2: 3.25 / 3.40 / 2.15
 - 13:30 · Championship · [Bolton – Burnley](informes/2026-12-26_bolton-vs-burnley.md) · 1X2: 3.60 / 2.90 / 2.25
-- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.70 / 1.90 / 3.90
+- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.50 / 1.85 / 4.33
 - 16:00 · Premier League · [Everton – Sunderland](informes/2026-12-26_everton-vs-sunderland.md) · 1X2: 1.85 / 3.40 / 4.33
 - 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 3.60 / 3.00 / 2.25
 - 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.75 / 1.65 / 4.10

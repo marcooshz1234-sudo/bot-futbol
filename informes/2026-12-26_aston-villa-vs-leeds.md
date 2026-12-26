@@ -1,21 +1,21 @@
 # Aston Villa – Leeds
 **Premier League** · Regular Season - 17 · 26/12/2026 13:30 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 25/12 23:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 25/12 23:49_
 
-- **1X2:** X **3.50**  ·  2 **3.25**  ·  1 **2.15**
-- **Doble oportunidad:** X2 **1.66**  ·  12 **1.28**  ·  1X **1.33**
-- **Ambos marcan:** Sí **1.70**  ·  No **2.05**
+- **1X2:** 2 **3.25**  ·  1 **2.15**  ·  X **3.50**
+- **Doble oportunidad:** 12 **1.28**  ·  1X **1.33**  ·  X2 **1.66**
+- **Ambos marcan:** No **2.05**  ·  Sí **1.70**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.28** · menos **3.75**
-    - 2,5: más **1.90** · menos **1.90**
+    - 1,5: más **1.25** · menos **4.00**
+    - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.20** · menos **1.36**
-    - 4,5: más **6.00** · menos **1.12**
-    - 5,5: más **13.00** · menos **1.04**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
@@ -41,17 +41,17 @@ _Actualizadas: 25/12 13:41_
     - 12,5: más **5.00** · menos **1.16**
     - 13,5: más **8.00** · menos **1.08**
     - 14,5: más **11.00** · menos **1.05**
-- **Córners 1X2:** 2 **2.50**  ·  1 **1.72**  ·  X **8.00**
-- **1X2 descanso:** X **2.20**  ·  1 **2.75**  ·  2 **3.75**
+- **Córners 1X2:** X **8.00**  ·  2 **2.50**  ·  1 **1.72**
+- **1X2 descanso:** 2 **3.75**  ·  1 **2.75**  ·  X **2.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.72**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** No **1.20**  ·  Sí **4.33**
-- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.61**  ·  2 **2.00**
-- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **4.33**
+- **Both Teams To Score - Second Half:** No **1.33**  ·  Sí **3.25**
+- **To Win Either Half:** 2 **2.00**  ·  1 **1.61**
+- **To Score In Both Halves By Teams:** 2 **4.33**  ·  1 **3.25**
 - **Win Both Halves:** 2 **13.00**  ·  1 **7.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **34.00**

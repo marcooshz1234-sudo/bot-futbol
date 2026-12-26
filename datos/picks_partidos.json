@@ -55,8 +55,8 @@
     {
      "sel": "1563348|Both Teams Score|Yes",
      "texto": "Ambos marcan en Bolton–Burnley",
-     "cuota": 1.53,
-     "prob": 0.46
+     "cuota": 1.5,
+     "prob": 0.47
     }
    ]
   },
@@ -160,7 +160,6 @@
    "visitante": "Brentford",
    "liga": "Premier",
    "datos": [
-    "Ipswich descarta a Barry y busca un nuevo entrenador (KarloBag.eu)",
     "La cuota de que gane Brentford ha bajado de 1,8 a 1,65: el mercado lo ve más claro",
     "El Ipswich no ha ganado ninguno de sus últimos 5.",
     "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
@@ -188,7 +187,7 @@
     {
      "sel": "1557533|Both Teams Score|Yes",
      "texto": "Ambos marcan en Ipswich–Brentford",
-     "cuota": 1.61,
+     "cuota": 1.57,
      "prob": 0.47
     },
     {
@@ -233,7 +232,7 @@
      "sel": "1563350|Total - Home|Over 0.5",
      "texto": "Charlton marca",
      "cuota": 1.36,
-     "prob": 0.64
+     "prob": 0.65
     },
     {
      "sel": "1563350|Corners 1x2|Away",
@@ -244,8 +243,8 @@
     {
      "sel": "1563350|Both Teams Score|Yes",
      "texto": "Ambos marcan en Charlton–Southampton",
-     "cuota": 1.61,
-     "prob": 0.45
+     "cuota": 1.57,
+     "prob": 0.46
     }
    ]
   },
@@ -291,9 +290,7 @@
    "datos": [
     "Norwich nomina un «entrenador interino» tras el diagnóstico de cáncer de su anterior técnico (Elbotola)",
     "Norwich nombra a Tomasson como técnico interino tras el diagnóstico de cáncer de Clement (laparadoja.com.mx)",
-    "El West Ham ha ganado 3 de sus últimos 5 partidos.",
-    "El Norwich ha marcado en sus 10 últimos.",
-    "El West Ham ha encajado en 7 de sus últimos 10."
+    "El West Ham ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
@@ -315,14 +312,14 @@
      "prob": 0.56
     },
     {
-     "sel": "1563357|Total - Away|Over 0.5",
-     "texto": "Norwich marca",
+     "sel": "1563357|To Win Either Half|Home",
+     "texto": "West Ham gana alguna de las dos partes",
      "cuota": 1.4,
      "prob": 0.52
     },
     {
-     "sel": "1563357|To Win Either Half|Home",
-     "texto": "West Ham gana alguna de las dos partes",
+     "sel": "1563357|Total - Away|Over 0.5",
+     "texto": "Norwich marca",
      "cuota": 1.4,
      "prob": 0.52
     }
@@ -335,29 +332,27 @@
    "visitante": "Derby",
    "liga": "Championship",
    "datos": [
-    "El Derby ha marcado en 6 de sus últimos 10.",
-    "El Preston ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Preston llevan 2,2 goles de media (últimos 8).",
     "El Preston no ha perdido en 6 de sus últimos 10.",
+    "Los partidos del Preston llevan 2,2 goles de media (últimos 8).",
     "Los partidos del Derby llevan 2,1 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1563353|Total - Away|Over 0.5",
-     "texto": "Derby marca",
+     "sel": "1563353|Away Corners Over/Under|Over 3.5",
+     "texto": "Derby hace más de 3,5 córners",
      "cuota": 1.36,
-     "prob": 0.51
+     "prob": 0.61
     },
     {
      "sel": "1563353|Double Chance|Home/Draw",
      "texto": "Preston o empate",
-     "cuota": 1.4,
-     "prob": 0.48
+     "cuota": 1.44,
+     "prob": 0.47
     },
     {
      "sel": "1563353|Both Teams Score|Yes",
      "texto": "Ambos marcan en Preston–Derby",
-     "cuota": 1.8,
+     "cuota": 1.72,
      "prob": 0.46
     }
    ]
@@ -398,8 +393,7 @@
     "El Cardiff ha ganado 3 de sus últimos 5 partidos.",
     "El Millwall solo ha ganado 1 de sus últimos 5.",
     "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8).",
-    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8).",
-    "El Cardiff no ha perdido en 6 de sus últimos 10."
+    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -418,13 +412,7 @@
      "sel": "1563349|Both Teams Score|Yes",
      "texto": "Ambos marcan en Cardiff–Millwall",
      "cuota": 1.4,
-     "prob": 0.5
-    },
-    {
-     "sel": "1563349|Double Chance|Home/Draw",
-     "texto": "Cardiff o empate",
-     "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1563349|Corners Over Under|Over 9.5",
@@ -605,14 +593,14 @@
     {
      "sel": "1557532|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Hull City–Liverpool",
-     "cuota": 1.8,
-     "prob": 0.5
+     "cuota": 1.61,
+     "prob": 0.51
     },
     {
      "sel": "1557532|Both Teams Score|Yes",
      "texto": "Ambos marcan en Hull City–Liverpool",
-     "cuota": 1.66,
-     "prob": 0.46
+     "cuota": 1.53,
+     "prob": 0.47
     }
    ]
   },
@@ -649,7 +637,7 @@
      "sel": "1557535|Both Teams Score|Yes",
      "texto": "Ambos marcan en Newcastle–Manchester City",
      "cuota": 1.5,
-     "prob": 0.48
+     "prob": 0.47
     }
    ]
   }
@@ -767,6 +755,8 @@
    "visitante": "Estrela",
    "liga": "Primeira Liga",
    "datos": [
+    "El nuevo técnico de Barcelona SC iniciará la pretemporada en Lima el 8 de enero (El Futbolero Ecuador)",
+    "Rafael Verduga anuncia que el viernes 25 se conocerá el nuevo técnico de Barcelona SC (El Futbolero Ecuador)",
     "El Estrela ha marcado en 8 de sus últimos 10.",
     "El Santa Clara ha encajado en 6 de sus últimos 10.",
     "Los partidos del Santa Clara llevan 2,9 goles de media (últimos 8)."
@@ -793,7 +783,8 @@
    "visitante": "Nottingham Forest",
    "liga": "Premier",
    "datos": [
-    "El Nottingham Forest no ha ganado fuera en sus últimos 6 partidos."
+    "El Nottingham Forest no ha ganado fuera en sus últimos 6 partidos.",
+    "Rafael Verduga anuncia que el viernes 25 se conocerá el nuevo técnico de Barcelona SC (El Futbolero Ecuador)"
    ],
    "picks": [
     {
