@@ -245,8 +245,8 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0200-x50, loca-th-0930-picks)"
   },
   {
-   "clave": "repe-2026-12-26-1557531|Double Chance|Home/Draw",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0400-tapados, loca-th-0500-x500)"
+   "clave": "repe-2026-12-26-1557531|Away Corners Over/Under|Over 4.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-hora, loca-th-0600-lista-corners)"
   },
   {
    "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
@@ -265,19 +265,11 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0200-x50, loca-th-0400-tapados)"
   },
   {
-   "clave": "repe-2026-12-26-1557531|Away Corners Over/Under|Over 4.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-hora, loca-th-0600-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-26-1557532|Total - Home|Over 0.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0200-x50, loca-th-0930-picks)"
+   "clave": "repe-2026-12-26-1557531|Double Chance|Home/Draw",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0400-tapados, loca-th-0500-x500)"
   },
   {
    "clave": "repe-2026-12-26-1557533|Corners Over Under|Over 8.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0300-hora, loca-th-0600-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-26-1557536|Away Corners Over/Under|Over 3.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0300-hora, loca-th-0600-lista-corners)"
   },
   {
@@ -285,12 +277,20 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-lista-corners, loca-th-0930-picks)"
   },
   {
+   "clave": "repe-2026-12-26-1557530|Total - Away|Over 0.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0200-x50, loca-th-0300-hora)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557532|Total - Home|Over 0.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0200-x50, loca-th-0930-picks)"
+  },
+  {
    "clave": "repe-2026-12-26-1557535|Home Corners Over/Under|Over 3.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0600-lista-corners, loca-th-0930-picks)"
   },
   {
-   "clave": "repe-2026-12-26-1557530|Total - Away|Over 0.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0200-x50, loca-th-0300-hora)"
+   "clave": "repe-2026-12-26-1557536|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0100-picks, loca-th-0300-hora, loca-th-0600-lista-corners)"
   },
   {
    "clave": "repe-2026-12-26-1557532|Corners Over Under|Over 9.5",
@@ -309,10 +309,6 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0500-x500, loca-th-1000-x100, loca-th-1230-x500)"
   },
   {
-   "clave": "repe-2026-12-26-1557533|To Score In Both Halves By Teams|Away",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0500-x500, loca-th-0800-reto, loca-th-1030-hora)"
-  },
-  {
    "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0500-x500, loca-th-0800-reto, loca-th-1130-x50)"
   },
@@ -323,6 +319,10 @@
   {
    "clave": "repe-2026-12-26-1557532|Double Chance|Home/Draw",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0500-x500, loca-th-1230-x500, loca-th-1400-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557533|To Score In Both Halves By Teams|Away",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0500-x500, loca-th-0800-reto, loca-th-1030-hora)"
   },
   {
    "clave": "repe-2026-12-26-1557536|Match Winner|Home",
@@ -361,7 +361,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T05:28",
+ "revisado": "2026-12-26T05:39",
  "historial": [
   {
    "hora": "2026-12-26T05:28",
