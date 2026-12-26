@@ -252,7 +252,7 @@
   },
   {
    "clave": "redes-2026-12-26-loca-th-1430-picks-threads",
-   "t": "⏰ No ha salido en threads (14:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads (14:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: caducado: no salió a tiempo"
   },
   {
    "clave": "prohibido-2026-12-27-pick-seguro-3",
@@ -264,14 +264,14 @@
   },
   {
    "clave": "bucle-cuotas_frescas-2026122615",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T15:09",
+ "revisado": "2026-12-26T15:19",
  "historial": [
   {
    "hora": "2026-12-26T15:00",
