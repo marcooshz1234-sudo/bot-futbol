@@ -1,13 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-26 13:57 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
-
-## Sábado 26/12
-
-| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
-|---|---|---|---|---|---|
-| 16:00 | Wolves ve más de 1,5 tarjetas | tarjetas | 1.73 | 75% | Wolves 7/10 · Swansea (en contra) 8/10 |
-| 16:00 | Adam Armstrong: 1+ tiros a puerta | jugador | 1.50 | 90% | Adam Armstrong 9/10 |
+_Generado el 2026-12-26 20:16 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Martes 29/12
 

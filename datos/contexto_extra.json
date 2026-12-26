@@ -24,137 +24,6 @@
    "temperatura": 19.1
   }
  },
- "1563350": {
-  "local": {
-   "nombre": "Charlton",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 17,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Southampton",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 5,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 1.2,
-   "viento_kmh": 24.5,
-   "temperatura": 12.6
-  }
- },
- "1557536": {
-  "local": {
-   "nombre": "Tottenham",
-   "dias_desde": 6,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 12,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Bournemouth",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 10,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 1.2,
-   "viento_kmh": 24.5,
-   "temperatura": 12.6
-  }
- },
- "1563356": {
-  "local": {
-   "nombre": "Stoke City",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 4,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Wrexham",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 12,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 2.2,
-   "viento_kmh": 20.2,
-   "temperatura": 6.8
-  }
- },
- "1563357": {
-  "local": {
-   "nombre": "West Ham",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 8,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Norwich",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 9,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 1.2,
-   "viento_kmh": 24.5,
-   "temperatura": 12.6
-  }
- },
- "1557531": {
-  "local": {
-   "nombre": "Fulham",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 17,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Brighton",
-   "dias_desde": 6,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 3,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 1.2,
-   "viento_kmh": 24.5,
-   "temperatura": 12.6
-  },
-  "cuotas": {
-   "Away": [
-    2.1,
-    1.8
-   ]
-  }
- },
  "1576582": {
   "local": {
    "nombre": "Farense",
@@ -176,64 +45,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.6,
-   "temperatura": 12.2
-  }
- },
- "1563353": {
-  "local": {
-   "nombre": "Preston",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 24,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Derby",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 22,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 0.5,
-   "viento_kmh": 18.4,
-   "temperatura": 7.5
-  }
- },
- "1557533": {
-  "local": {
-   "nombre": "Ipswich",
-   "dias_desde": 6,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 19,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Brentford",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 6,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 27.7,
-   "temperatura": 12.3
-  },
-  "cuotas": {
-   "Away": [
-    1.8,
-    1.65
-   ]
+   "viento_kmh": 4.9,
+   "temperatura": 11.6
   }
  },
  "1557529": {
@@ -257,8 +70,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 15.8,
-   "temperatura": 10.5
+   "viento_kmh": 15.5,
+   "temperatura": 10.7
   }
  },
  "1557535": {
@@ -282,13 +95,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 20.9,
-   "temperatura": 5.8
+   "viento_kmh": 17.3,
+   "temperatura": 5.7
   },
   "cuotas": {
    "Away": [
     1.73,
-    1.9
+    1.95
    ]
   }
  },
@@ -313,8 +126,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.4,
-   "temperatura": 10.4
+   "viento_kmh": 6.0,
+   "temperatura": 10.8
   }
  },
  "1576577": {
@@ -339,57 +152,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 0.4,
-   "temperatura": 9.7
-  }
- },
- "1563352": {
-  "local": {
-   "nombre": "Portsmouth",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 15,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Watford",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 20,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 0.8,
-   "viento_kmh": 29.9,
-   "temperatura": 12.9
-  }
- },
- "1563349": {
-  "local": {
-   "nombre": "Cardiff",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 16,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Millwall",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 18,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 0.8,
-   "viento_kmh": 20.5,
-   "temperatura": 7.6
+   "temperatura": 9.4
   }
  },
  "1557534": {
@@ -413,58 +176,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.8,
-   "temperatura": 9.8
-  }
- },
- "1557532": {
-  "local": {
-   "nombre": "Hull City",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 9,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Liverpool",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 4,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 17.6,
-   "temperatura": 7.0
-  }
- },
- "1563351": {
-  "local": {
-   "nombre": "Lincoln",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 19,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "West Brom",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 3,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 3.3,
-   "viento_kmh": 22.3,
-   "temperatura": 8.5
+   "viento_kmh": 20.2,
+   "temperatura": 10.5
   }
  },
  "1557528": {
@@ -488,108 +201,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 15.5,
-   "temperatura": 9.3
-  }
- },
- "1563358": {
-  "local": {
-   "nombre": "Wolves",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 2,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Swansea",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 7,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 0.9,
-   "viento_kmh": 19.4,
-   "temperatura": 7.1
-  }
- },
- "1557530": {
-  "local": {
-   "nombre": "Everton",
-   "dias_desde": 6,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 13,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Sunderland",
-   "dias_desde": 6,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 16,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 0.7,
-   "viento_kmh": 19.4,
-   "temperatura": 6.8
-  }
- },
- "1563354": {
-  "local": {
-   "nombre": "QPR",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 10,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Bristol City",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 21,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 1.2,
-   "viento_kmh": 24.5,
-   "temperatura": 12.6
-  }
- },
- "1563347": {
-  "local": {
-   "nombre": "Blackburn",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 14,
-   "de": 24
-  },
-  "visitante": {
-   "nombre": "Birmingham",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 3,
-   "siguiente_europa": null,
-   "puesto": 6,
-   "de": 24
-  },
-  "tiempo": {
-   "lluvia_mm": 0.9,
-   "viento_kmh": 18.4,
-   "temperatura": 6.2
+   "viento_kmh": 16.2,
+   "temperatura": 9.6
   }
  },
  "1576575": {

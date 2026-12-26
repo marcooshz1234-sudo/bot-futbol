@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 873 · aciertos: 538 (62%) · beneficio a 1 € por pick: -80.45 €
+Picks ya jugados: 875 · aciertos: 540 (62%) · beneficio a 1 € por pick: -79.05 €
 
 ## Por tipo
 
@@ -9,7 +9,7 @@ Picks ya jugados: 873 · aciertos: 538 (62%) · beneficio a 1 € por pick: -80.
 | jugador | 167 | 259 | 64% | -28.82 € |
 | goles | 175 | 277 | 63% | -24.90 € |
 | corners | 47 | 77 | 61% | +0.65 € |
-| tarjetas | 33 | 56 | 59% | -3.60 € |
+| tarjetas | 35 | 58 | 60% | -2.20 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
 | resultado | 102 | 175 | 58% | -16.70 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
@@ -31,8 +31,8 @@ Picks ya jugados: 873 · aciertos: 538 (62%) · beneficio a 1 € por pick: -80.
 | Away Corners Over/Under · Over 3.5 | 12 | 17 | 71% |
 | To Win Either Half · Home | 14 | 20 | 70% |
 | Double Chance · Home/Draw | 18 | 26 | 69% |
+| Home Team Total Cards · Over 1.5 | 27 | 39 | 69% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Home Team Total Cards · Over 1.5 | 25 | 37 | 68% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 21 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
@@ -65,6 +65,10 @@ Picks ya jugados: 873 · aciertos: 538 (62%) · beneficio a 1 € por pick: -80.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-26 · 2/2
+- ✅ Tottenham ve más de 1,5 tarjetas · 1.73 (1-0)
+- ✅ Portsmouth ve más de 1,5 tarjetas · 1.67 (4-4)
 
 ### 2026-12-20 · 8/15
 - ✅ Ambos marcan en Fiorentina–Bologna · 1.70 (1-3)
@@ -113,20 +117,4 @@ Picks ya jugados: 873 · aciertos: 538 (62%) · beneficio a 1 € por pick: -80.
 - ✅ Felgueiras 1932 o empate · 1.50 (1-1)
 - ✅ Juventus ve más de 0,5 tarjetas · 1.50 (1-2)
 - ✅ Tottenham hace más tiros · 1.40 (2-0)
-
-### 2026-12-13 · 8/14
-- ✅ Amarante hace más de 3,5 córners · 1.73 (0-2)
-- ✅ Academica hace más de 3,5 córners · 1.73 (2-3)
-- ✅ Más de 8,5 córners en Lazio–AS Roma · 1.67 (2-1)
-- ❌ Gana el Arzignano Valchiampo · 1.60 (1-2)
-- ❌ Gana el Norwich · 2.10 (2-2)
-- ✅ FSV Mainz 05 ve más de 1,5 tarjetas · 1.67 (1-4)
-- ✅ Athletic Club hace más de 4,5 córners · 1.73 (1-1)
-- ✅ Más de 9,5 córners en Casa Pia–Nacional · 1.73 (0-1)
-- ✅ Fiorentina hace más tiros · 1.28 (1-0)
-- ❌ Burgos marca · 1.80 (1-0)
-- ❌ Gana el Rapid · 1.70 (2-2)
-- ✅ Uta Arad hace más de 3,5 córners · 1.73 (2-2)
-- ❌ Osasuna marca · 1.80 (5-0)
-- ❌ Tenerife hace más de 3,5 córners · 1.62 (2-1)
 

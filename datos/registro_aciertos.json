@@ -20206,7 +20206,8 @@
   "movimiento": -0.039,
   "ventaja": 0.172,
   "prob_aprendida": 0.591,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-0"
  },
  "1563358|Home Team Total Cards|Over 1.5": {
   "partido_id": 1563358,
@@ -20272,7 +20273,8 @@
   "movimiento": null,
   "ventaja": 0.151,
   "prob_aprendida": 0.61,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-4"
  },
  "1563349|Home Player Shots On Target Total|Yousef Salech - 1": {
   "partido_id": 1563349,

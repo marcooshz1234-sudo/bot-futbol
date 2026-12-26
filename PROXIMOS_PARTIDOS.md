@@ -1,24 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 26/12/2026 13:55 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 26/12/2026 20:14 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 26/12
-- 16:00 · Premier League · [Fulham – Brighton](informes/2026-12-26_fulham-vs-brighton.md) · 1X2: 3.50 / 1.80 / 4.50
-- 16:00 · Premier League · [Everton – Sunderland](informes/2026-12-26_everton-vs-sunderland.md) · 1X2: 4.33 / 1.90 / 3.40
-- 16:00 · Premier League · [Tottenham – Bournemouth](informes/2026-12-26_tottenham-vs-bournemouth.md) · 1X2: 3.10 / 3.60 / 2.20
-- 16:00 · Premier League · [Ipswich – Brentford](informes/2026-12-26_ipswich-vs-brentford.md) · 1X2: 4.75 / 4.10 / 1.65
-- 16:00 · Championship · [Wolves – Swansea](informes/2026-12-26_wolves-vs-swansea.md) · 1X2: 1.55 / 4.00 / 6.00
-- 16:00 · Championship · [Cardiff – Millwall](informes/2026-12-26_cardiff-vs-millwall.md) · 1X2: 3.30 / 3.80 / 2.00
-- 16:00 · Championship · [West Ham – Norwich](informes/2026-12-26_west-ham-vs-norwich.md) · 1X2: 4.50 / 1.72 / 4.10
-- 16:00 · Championship · [Preston – Derby](informes/2026-12-26_preston-vs-derby.md) · 1X2: 3.20 / 2.70 / 2.62
-- 16:00 · Championship · [Blackburn – Birmingham](informes/2026-12-26_blackburn-vs-birmingham.md) · 1X2: 2.10 / 3.40 / 3.40
-- 16:00 · Championship · [QPR – Bristol City](informes/2026-12-26_qpr-vs-bristol-city.md) · 1X2: 1.67 / 3.80 / 5.00
-- 16:00 · Championship · [Stoke City – Wrexham](informes/2026-12-26_stoke-city-vs-wrexham.md) · 1X2: 2.20 / 3.50 / 3.10
-- 16:00 · Championship · [Charlton – Southampton](informes/2026-12-26_charlton-vs-southampton.md) · 1X2: 3.90 / 1.85 / 3.60
-- 16:00 · Championship · [Portsmouth – Watford](informes/2026-12-26_portsmouth-vs-watford.md) · 1X2: 4.10 / 1.90 / 3.40
-- 16:00 · Championship · [Lincoln – West Brom](informes/2026-12-26_lincoln-vs-west-brom.md) · 1X2: 3.25 / 1.95 / 4.00
-- 18:30 · Premier League · [Hull City – Liverpool](informes/2026-12-26_hull-city-vs-liverpool.md) · 1X2: 6.00 / 4.75 / 1.48
 - 21:00 · Premier League · [Newcastle – Manchester City](informes/2026-12-26_newcastle-vs-manchester-city.md) · 1X2: 3.80 / 1.90 / 3.70
 
 ## Domingo 27/12
@@ -115,3 +100,38 @@ _Actualizado el 26/12/2026 13:55 (hora España). Partidos guardados en la base d
 ## Domingo 03/01
 - 12:30 · Serie A · [Inter – Sassuolo](informes/2027-01-03_inter-vs-sassuolo.md)
 - 12:30 · Serie C · [Lumezzane – Ospitaletto](informes/2027-01-03_lumezzane-vs-ospitaletto.md)
+- 14:00 · LaLiga · [Villarreal – Sevilla](informes/2027-01-03_villarreal-vs-sevilla.md)
+- 14:30 · Serie C · [Albinoleffe – Giana Erminio](informes/2027-01-03_albinoleffe-vs-giana-erminio.md)
+- 14:30 · Serie C · [Arzignano Valchiampo – Lecco](informes/2027-01-03_arzignano-valchiampo-vs-lecco.md)
+- 14:30 · Serie C · [Dolomiti Bellunesi – Folgore Caratese](informes/2027-01-03_dolomiti-bellunesi-vs-folgore-caratese.md)
+- 15:00 · Premier League · [Chelsea – Newcastle](informes/2027-01-03_chelsea-vs-newcastle.md)
+- 15:00 · Serie A · [Udinese – Atalanta](informes/2027-01-03_udinese-vs-atalanta.md)
+- 15:00 · Serie A · [Como – Lecce](informes/2027-01-03_como-vs-lecce.md)
+- 15:00 · Ligue 1 · [Le Mans – Lyon](informes/2027-01-03_le-mans-vs-lyon.md)
+- 16:15 · LaLiga · [Real Madrid – Getafe](informes/2027-01-03_real-madrid-vs-getafe.md)
+- 16:30 · Primeira Liga · [Moreirense – Academico Viseu](informes/2027-01-03_moreirense-vs-academico-viseu.md)
+- 16:30 · Taça de Portugal · [Farense – Academica](informes/2027-01-03_farense-vs-academica.md)
+- 16:30 · Segunda Liga · [FC Porto B – Torreense](informes/2027-01-03_fc-porto-b-vs-torreense.md)
+- 17:00 · Segunda División · [Las Palmas – Tenerife](informes/2027-01-03_las-palmas-vs-tenerife.md)
+- 17:00 · Segunda División · [Leganes – Celta de Vigo II](informes/2027-01-03_leganes-vs-celta-de-vigo-ii.md)
+- 17:00 · Segunda División · [Eibar – Real Sociedad II](informes/2027-01-03_eibar-vs-real-sociedad-ii.md)
+- 17:00 · Segunda División · [Girona – Sabadell](informes/2027-01-03_girona-vs-sabadell.md)
+- 17:00 · Segunda División · [Cordoba – FC Andorra](informes/2027-01-03_cordoba-vs-fc-andorra.md)
+- 17:00 · Segunda División · [Granada CF – Almeria](informes/2027-01-03_granada-cf-vs-almeria.md)
+- 17:00 · Segunda División · [Oviedo – Castellón](informes/2027-01-03_oviedo-vs-castellon.md)
+- 17:00 · Segunda División · [Valladolid – Burgos](informes/2027-01-03_valladolid-vs-burgos.md)
+- 17:00 · Segunda División · [Cadiz – Albacete](informes/2027-01-03_cadiz-vs-albacete.md)
+- 17:00 · Segunda División · [Mallorca – Sporting Gijon](informes/2027-01-03_mallorca-vs-sporting-gijon.md)
+- 17:00 · Segunda División · [Eldense – AD Ceuta FC](informes/2027-01-03_eldense-vs-ad-ceuta-fc.md)
+- 17:15 · Ligue 1 · [Lille – Strasbourg](informes/2027-01-03_lille-vs-strasbourg.md)
+- 17:15 · Ligue 1 · [Paris FC – Le Havre](informes/2027-01-03_paris-fc-vs-le-havre.md)
+- 17:30 · Premier League · [Manchester City – Tottenham](informes/2027-01-03_manchester-city-vs-tottenham.md)
+- 17:30 · Serie C · [Renate – Alcione](informes/2027-01-03_renate-vs-alcione.md)
+- 17:30 · Serie C · [Pergolettese – Cittadella](informes/2027-01-03_pergolettese-vs-cittadella.md)
+- 17:30 · Serie C · [Desenzano Calvina – PRO Vercelli](informes/2027-01-03_desenzano-calvina-vs-pro-vercelli.md)
+- 17:30 · Serie C · [Athletic Carpi – Union Brescia](informes/2027-01-03_athletic-carpi-vs-union-brescia.md)
+- 17:30 · Serie C · [Treviso – Trento](informes/2027-01-03_treviso-vs-trento.md)
+- 18:00 · Serie A · [Parma – Napoli](informes/2027-01-03_parma-vs-napoli.md)
+- 18:30 · LaLiga · [Malaga – Elche](informes/2027-01-03_malaga-vs-elche.md)
+- 18:30 · LaLiga · [Racing Santander – Athletic Club](informes/2027-01-03_racing-santander-vs-athletic-club.md)
+- 19:00 · Taça de Portugal · [GIL Vicente – SC Braga](informes/2027-01-03_gil-vicente-vs-sc-braga.md)
