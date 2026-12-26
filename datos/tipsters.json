@@ -12344,7 +12344,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.33,
    "prob_cuota": 0.5
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "TipsPro🤙",
@@ -12364,7 +12369,12 @@
    "liga": "Premier League",
    "cuota_bet365": 2.15,
    "prob_cuota": 0.641
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -12384,6 +12394,26 @@
    "liga": "Premier League",
    "cuota_bet365": 1.48,
    "prob_cuota": 0.541
+  }
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/17359",
+  "dia": "2026-12-26",
+  "local": "Hull City",
+  "visitante": "Liverpool",
+  "partido_id": 1557532,
+  "texto": "Gana el Liverpool",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.72,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.48,
+   "prob_cuota": 0.581
   }
  }
 ]
