@@ -1,234 +1,4 @@
 {
-  "2026-11-26": {
-    "dia": "2026-11-26",
-    "total": 35,
-    "cuentas": {
-      "verde": 6,
-      "rojo": 29,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-26-ganadores-europa",
-        "titulo": "🏆 EUROPA LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-loca-th-0020-x100",
-        "titulo": "🎰 LA CENTENARIA x30,82 🎰",
-        "estado": "rojo",
-        "cuota": 30.82
-      },
-      {
-        "id": "2026-11-26-loca-th-0040-ganaambos",
-        "titulo": "👑⚽ GANA Y AMBOS MARCAN 👑⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-ganadores-conference",
-        "titulo": "🏆 CONFERENCE LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-ganadores-resto",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-loca-th-0300-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-loca-th-0400-duelo",
-        "titulo": "🤺 EL DUELO DE TIROS 🤺",
-        "estado": "rojo",
-        "cuota": 4.85
-      },
-      {
-        "id": "2026-11-26-loca-th-0500-x50",
-        "titulo": "🎰 LA DE x15,22 🎰",
-        "estado": "rojo",
-        "cuota": 15.22
-      },
-      {
-        "id": "2026-11-26-loca-th-0700-tapados",
-        "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "rojo",
-        "cuota": 8.53
-      },
-      {
-        "id": "2026-11-26-loca-th-0800-x500",
-        "titulo": "🧨 COMBI x43,98 🧨",
-        "estado": "rojo",
-        "cuota": 43.98
-      },
-      {
-        "id": "2026-11-26-loca-th-0900-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-loca-th-0920-empates",
-        "titulo": "⚖️ LA COMBI DE LOS EMPATES ⚖️",
-        "estado": "rojo",
-        "cuota": 49.21
-      },
-      {
-        "id": "2026-11-26-loca-th-1000-tiros",
-        "titulo": "🎯 COMBI DE TIROS · SC FREIBURG vs TWENTE 🎯",
-        "estado": "rojo",
-        "cuota": 10.03
-      },
-      {
-        "id": "2026-11-26-pick-seguro",
-        "titulo": "Artur Serobyan (Ararat-Armenia): 2+ tiros",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-26-pick-tip-1",
-        "titulo": "Bournemouth marca 2 o más",
-        "estado": "verde",
-        "cuota": 2.0
-      },
-      {
-        "id": "2026-11-26-loca-th-1140-x100",
-        "titulo": "🤑💸 COMBI POR 34,84 🤑💸",
-        "estado": "rojo",
-        "cuota": 34.84
-      },
-      {
-        "id": "2026-11-26-pick-seguro-3",
-        "titulo": "Orri Steinn Oskarsson (Real Sociedad): 3+ tiros",
-        "estado": "rojo",
-        "cuota": 1.62
-      },
-      {
-        "id": "2026-11-26-pick-seguro-4",
-        "titulo": "Richard Sedlacek (FK Jablonec): 1+ tiros",
-        "estado": "verde",
-        "cuota": 1.53
-      },
-      {
-        "id": "2026-11-26-loca-th-1400-x50",
-        "titulo": "🤑 LA DE x8,92 🤑",
-        "estado": "rojo",
-        "cuota": 8.92
-      },
-      {
-        "id": "2026-11-26-loca-th-1440-escudos",
-        "titulo": "💥 COMBI BRANN – AARHUS 💥",
-        "estado": "rojo",
-        "cuota": 3.29
-      },
-      {
-        "id": "2026-11-26-pick-seguro-5",
-        "titulo": "Justin Kluivert (Bournemouth) comete 2+ faltas",
-        "estado": "rojo",
-        "cuota": 1.62
-      },
-      {
-        "id": "2026-11-26-loca-th-1600-x500",
-        "titulo": "🎰 LA LOCURA DE x88,72 🎰",
-        "estado": "rojo",
-        "cuota": 88.72
-      },
-      {
-        "id": "2026-11-26-pick-seguro-6",
-        "titulo": "Trai Hume (Sunderland) comete 1+ faltas",
-        "estado": "verde",
-        "cuota": 1.36
-      },
-      {
-        "id": "2026-11-26-loca-th-1700-escudos",
-        "titulo": "💥 COMBI SC FREIBURG – TWENTE 💥",
-        "estado": "verde",
-        "cuota": 5.06
-      },
-      {
-        "id": "2026-11-26-loca-th-1720-escudos",
-        "titulo": "🔥 COMBI SPARTA PRAHA – AZ ALKMAAR 🔥",
-        "estado": "rojo",
-        "cuota": 7.75
-      },
-      {
-        "id": "2026-11-26-loca-th-1740-escudos",
-        "titulo": "🔥 COMBI HNK HAJDUK SPLIT – ST. TRUIDEN 🔥",
-        "estado": "rojo",
-        "cuota": 5.95
-      },
-      {
-        "id": "2026-11-26-pick-seguro-2",
-        "titulo": "Borac Banja Luka marca",
-        "estado": "verde",
-        "cuota": 1.53
-      },
-      {
-        "id": "2026-11-26-estrella-1636255",
-        "titulo": "Hoy hay partidazo: Dinamo Zagreb 🆚 Bayer Leverkusen 🟠⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-loca-th-1840-duelo",
-        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "rojo",
-        "cuota": 2.18
-      },
-      {
-        "id": "2026-11-26-loca-th-1900-x1000",
-        "titulo": "🤑 COMBI x264 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-26-loca-th-1940-x100",
-        "titulo": "💰🚀 LA CENTENARIA x29,42 💰🚀",
-        "estado": "rojo",
-        "cuota": 29.42
-      },
-      {
-        "id": "2026-11-26-combi-partido-1636301",
-        "titulo": "Combi de 4 picks",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-27-loca-th-noche-2100-x100",
-        "titulo": "🧨 LA CENTENARIA x20,31 🧨",
-        "estado": "rojo",
-        "cuota": 20.31
-      },
-      {
-        "id": "2026-11-27-loca-th-noche-2130-ganaambos",
-        "titulo": "💥🏆 GANA Y AMBOS MARCAN 💥🏆",
-        "estado": "rojo",
-        "cuota": 54.0
-      },
-      {
-        "id": "2026-11-27-loca-th-noche-2200-lista-corners",
-        "titulo": "🚩 CÓRNERS DE MAÑANA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      }
-    ],
-    "picks": {
-      "verde": 69,
-      "rojo": 73,
-      "total": 143
-    },
-    "texto": "📊 BALANCE DEL JUEVES: 6 DE 35 EN VERDE 📊\n\n❌ 🏆 EUROPA LEAGUE - GANADORES\n❌ 🎰 LA CENTENARIA x30,82 🎰 · 30,82\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽\n❌ 🏆 CONFERENCE LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤺 EL DUELO DE TIROS 🤺 · 4,85\n❌ 🎰 LA DE x15,22 🎰 · 15,22\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 8,53\n❌ 🧨 COMBI x43,98 🧨 · 43,98\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 49,21\n❌ 🎯 COMBI DE TIROS · SC FREIBURG vs TWENTE 🎯 · 10,03\n✅ Artur Serobyan (Ararat-Armenia): 2+ tiros · 1,50\n✅ Bournemouth marca 2 o más · 2,00\n❌ 🤑💸 COMBI POR 34,84 🤑💸 · 34,84\n❌ Orri Steinn Oskarsson (Real Sociedad): 3+ tiros · 1,62\n✅ Richard Sedlacek (FK Jablonec): 1+ tiros · 1,53\n❌ 🤑 LA DE x8,92 🤑 · 8,92\n❌ 💥 COMBI BRANN – AARHUS 💥 · 3,29\n❌ Justin Kluivert (Bournemouth) comete 2+ faltas · 1,62\n❌ 🎰 LA LOCURA DE x88,72 🎰 · 88,72\n✅ Trai Hume (Sunderland) comete 1+ faltas · 1,36\n✅ 💥 COMBI SC FREIBURG – TWENTE 💥 · 5,06\n❌ 🔥 COMBI SPARTA PRAHA – AZ ALKMAAR 🔥 · 7,75\n❌ 🔥 COMBI HNK HAJDUK SPLIT – ST. TRUIDEN 🔥 · 5,95\n✅ Borac Banja Luka marca · 1,53\n❌ Hoy hay partidazo: Dinamo Zagreb 🆚 Bayer Leverkusen 🟠⭐\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18\n❌ 🤑 COMBI x264 🤑\n❌ 💰🚀 LA CENTENARIA x29,42 💰🚀 · 29,42\n❌ Combi de 4 picks\n❌ 🧨 LA CENTENARIA x20,31 🧨 · 20,31\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 54,00\n❌ 🚩 CÓRNERS DE MAÑANA 🚩\n\n✅ 6 acertadas · ❌ 29 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-27": {
     "dia": "2026-11-27",
     "total": 18,
@@ -5908,5 +5678,31 @@
       "total": 0
     },
     "texto": "📊 BALANCE DEL SÁBADO: 0 DE 2 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x85,33 🤑 · 85,33 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 💰🚀 LA DE x46,05 💰🚀 · 46,05 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 5,95 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 11,39 · pendiente\n⏳ 💎 COMBI x206 💎 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 47,77 · pendiente\n⏳ 💶 RETO: DE 1€ A 494€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🤑 COMBI POR 84,60 🤑 · 84,60 · pendiente\n⏳ 🕘 TODO A LAS 16:00 🕘 · 13,77 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🎰 LA DE x35,17 🎰 · 35,17 · pendiente\n⏳ Gol en la 1.ª parte de Everton–Sunderland · 1,44 · pendiente\n⏳ 🎰 COMBI x493 🎰 · pendiente\n⏳ 🤑 LA CENTENARIA x72,35 🤑 · 72,35 · pendiente\n⏳ Hull City saca 4 o más córners · 1,72 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n❌ 🎰 COMBI x638 🎰\n❌ 🤑 LA DE x48,81 🤑 · 48,81\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,64 · pendiente\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n⏳ 🤑💸 COMBI x334 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 2 falladas · ⏳ 23 sin resolver"
+  },
+  "2026-12-27": {
+    "dia": "2026-12-27",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-27-loca-th-0030-tapados",
+        "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
+        "estado": "pendiente",
+        "cuota": 10.64
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 3
+    },
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
