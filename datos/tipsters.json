@@ -12325,5 +12325,25 @@
    3,
    2
   ]
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/392",
+  "dia": "2026-12-26",
+  "local": "Aston Villa",
+  "visitante": "Leeds",
+  "partido_id": 1557527,
+  "texto": "Aston Villa o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 2.0,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.5
+  }
  }
 ]

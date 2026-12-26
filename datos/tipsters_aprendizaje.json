@@ -46,7 +46,7 @@
    "prob_cuota": 4.51
   },
   "MERIDIANPICKS 🌐": {
-   "n": 29,
+   "n": 30,
    "verdes": 16,
    "rojos": 13,
    "nulos": 0,
@@ -303,7 +303,7 @@
    "prob_cuota": 14.284
   },
   "Double Chance Home/Draw": {
-   "n": 26,
+   "n": 27,
    "verdes": 19,
    "rojos": 7,
    "nulos": 0,
@@ -2509,11 +2509,18 @@
    "unidades": 0.95,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.513
+  },
+  "Aston Villa": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 279,
+   "n": 280,
    "verdes": 125,
    "rojos": 60,
    "nulos": 0,
@@ -2614,7 +2621,7 @@
    "prob_cuota": 43.662
   },
   "1,80-2,20": {
-   "n": 71,
+   "n": 72,
    "verdes": 39,
    "rojos": 14,
    "nulos": 0,
@@ -2686,7 +2693,7 @@
    "prob_cuota": 6.483
   },
   "Premier League": {
-   "n": 30,
+   "n": 31,
    "verdes": 7,
    "rojos": 1,
    "nulos": 0,
@@ -2839,7 +2846,7 @@
    "prob_cuota": 43.109
   },
   "local": {
-   "n": 124,
+   "n": 125,
    "verdes": 79,
    "rojos": 36,
    "nulos": 0,
@@ -2859,7 +2866,7 @@
  },
  "por_que": {
   "—": {
-   "n": 384,
+   "n": 385,
    "verdes": 128,
    "rojos": 73,
    "nulos": 0,
@@ -2933,7 +2940,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 441,
+   "n": 442,
    "verdes": 160,
    "rojos": 80,
    "nulos": 0,
