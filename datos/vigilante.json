@@ -210,7 +210,10 @@
   "bucle-cuotas_frescas-2026122607": "2026-12-26T07:00",
   "bucle-avisos-2026122607": "2026-12-26T07:00",
   "bucle-combis_semana-2026122607": "2026-12-26T07:00",
-  "redes-2026-12-26-loca-th-0700-empates-threads": "2026-12-26T07:21"
+  "redes-2026-12-26-loca-th-0700-empates-threads": "2026-12-26T07:21",
+  "bucle-combis_semana-2026122608": "2026-12-26T08:01",
+  "bucle-cuotas_frescas-2026122608": "2026-12-26T08:01",
+  "bucle-avisos-2026122608": "2026-12-26T08:01"
  },
  "abiertos": [
   {
@@ -218,48 +221,83 @@
    "t": "⏰ No ha salido en threads (07:00): 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "cuotamov-2026-12-26-loca-th-0800-reto-1557536|Away Corners Over/Under|Over 5.5",
-   "t": "📉 Tottenham–Bournemouth Over 5.5: la cuota ha pasado de 2.62 a 3.40 (+30%) desde que se hizo «💶 RETO: DE 1€ A 494€ 💶» (08:00). Suele haber una noticia detrás"
-  },
-  {
    "clave": "prohibido-2026-12-26-pick-seguro",
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Pick de hoy, con datos detrás 📊"
+  },
+  {
+   "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1130-x50, loca-th-1500-x50)"
   },
   {
    "clave": "repe-2026-12-26-1557531|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1000-x100, loca-th-1230-x500)"
   },
   {
+   "clave": "repe-2026-12-26-1557536|Corners Over Under|Over 9.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1030-hora, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557532|Total - Home|Over 0.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1430-picks, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
+  },
+  {
    "clave": "repe-2026-12-26-1557535|Total - Home|Over 1.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, loca-th-1230-x500, loca-th-1400-x1000)"
   },
   {
-   "clave": "prensa-1557535-67799274",
-   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 10 post(s) de este partido: loca-th-0800-reto, ganadores-premier, loca-th-0930-picks, loca-th-1000-x100, pick-seguro, escalera, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000"
-  },
-  {
    "clave": "prensa-1557532-4c4b1c99",
-   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 7 post(s) de este partido: ganadores-premier, loca-th-0930-picks, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, pick-seguro-5"
+   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 9 post(s) de este partido: ganadores-premier, loca-th-0930-picks, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, pick-seguro-5, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122607",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "clave": "prensa-1557535-67799274",
+   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 12 post(s) de este partido: ganadores-premier, loca-th-0930-picks, loca-th-1000-x100, pick-seguro, escalera, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, loca-th-1300-x100, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
-   "clave": "bucle-avisos-2026122607",
+   "clave": "bucle-combis_semana-2026122608",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+  },
+  {
+   "clave": "bucle-cuotas_frescas-2026122608",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
+  },
+  {
+   "clave": "bucle-avisos-2026122608",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
-  },
-  {
-   "clave": "bucle-combis_semana-2026122607",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T07:50",
+ "revisado": "2026-12-26T08:01",
  "historial": [
+  {
+   "hora": "2026-12-26T08:01",
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-combis_semana-2026122608"
+  },
+  {
+   "hora": "2026-12-26T08:01",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026122608"
+  },
+  {
+   "hora": "2026-12-26T08:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122608"
+  },
   {
    "hora": "2026-12-26T07:21",
    "t": "⏰ No ha salido en threads (07:00): 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -544,21 +582,6 @@
    "hora": "2026-12-25T23:52",
    "t": "⏰ No ha salido en threads (23:30): 🤑💸 COMBI x91,57 🤑💸 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
    "k": "redes-2026-12-26-loca-th-noche-2330-x500-threads"
-  },
-  {
-   "hora": "2026-12-25T23:22",
-   "t": "⏰ No ha salido en threads (23:00): 🐶 LA DE LOS TAPADOS 🐶 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-26-loca-th-noche-2300-tapados-threads"
-  },
-  {
-   "hora": "2026-12-25T23:01",
-   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 3 post(s) de este partido: loca-th-noche-2330-x500, ganadores-premier, pick-seguro-5",
-   "k": "prensa-1557532-4c4b1c99"
-  },
-  {
-   "hora": "2026-12-25T23:01",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-combis_semana-2026122523"
   }
  ]
 }

@@ -43794,5 +43794,131 @@
     "solo_redes": true,
     "cuota_total": 4.61,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-26-loca-th-1300-x100",
+    "fecha": "2026-12-26T13:00",
+    "texto": "🤑 LA CENTENARIA x72,35 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – LEEDS · 13:30\n✅ Leeds +3,5 córners\n✅ Leeds o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Sunderland marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n✅ Fulham o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ Bournemouth +3,5 córners\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ +1,5 goles en la 2ª parte\n✅ Newcastle o empate\n\n💰 CUOTA 72,35 aprox. · 10€ → 724€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1557527|Away Corners Over/Under|Over 3.5",
+      "1557527|Double Chance|Draw/Away",
+      "1557530|Total - Away|Over 0.5",
+      "1557531|Double Chance|Home/Draw",
+      "1557536|Away Corners Over/Under|Over 3.5",
+      "1557536|To Win Either Half|Home",
+      "1557535|Goals Over/Under - Second Half|Over 1.5",
+      "1557535|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.61,
+      1.66,
+      1.57,
+      1.9,
+      1.61,
+      1.61,
+      1.72,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 72.35,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-26-loca-th-1430-picks",
+    "fecha": "2026-12-26T14:30",
+    "texto": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ipswich–Brentford — +8.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Sunderland — +1.5 goles\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — +3.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City — MARCA\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle — +3.5 córners",
+    "sel": [
+      "1557530|Goals Over/Under|Over 1.5",
+      "1557533|Corners Over Under|Over 8.5",
+      "1557536|Away Corners Over/Under|Over 3.5",
+      "1557532|Total - Home|Over 0.5",
+      "1557535|Home Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.53,
+      1.61,
+      1.5,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-26-loca-th-1500-x50",
+    "fecha": "2026-12-26T15:00",
+    "texto": "🤑 LA DE x48,81 🤑\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n✅ Sunderland marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n✅ Brentford marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n✅ +9,5 córners\n✅ Tottenham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LIVERPOOL · 18:30\n✅ +9,5 córners\n✅ Hull City marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 NEWCASTLE – MAN. CITY · 21:00\n✅ +1,5 goles en la 2ª parte\n✅ Newcastle gana una parte\n\n💰 CUOTA 48,81 aprox. · 10€ → 488€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1557530|Total - Away|Over 0.5",
+      "1557533|Total - Away|Over 1.5",
+      "1557536|Corners Over Under|Over 9.5",
+      "1557536|To Win Either Half|Home",
+      "1557532|Corners Over Under|Over 9.5",
+      "1557532|Total - Home|Over 0.5",
+      "1557535|Goals Over/Under - Second Half|Over 1.5",
+      "1557535|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.57,
+      1.57,
+      1.61,
+      1.61,
+      1.5,
+      1.5,
+      1.72,
+      2.1
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 48.81,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-26-loca-th-1530-hora",
+    "fecha": "2026-12-26T15:30",
+    "texto": "🕘 TODO A LAS 16:00 🕘\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRIGHTON · 16:00\n➡️ Brighton +4,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – BRENTFORD · 16:00\n➡️ +8,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – SUNDERLAND · 16:00\n➡️ +1,5 goles\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BOURNEMOUTH · 16:00\n➡️ Tottenham gana una parte\n\n💰 CUOTA 5,93 · 10€ → 59,30€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1557530|Goals Over/Under|Over 1.5",
+      "1557531|Away Corners Over/Under|Over 4.5",
+      "1557533|Corners Over Under|Over 8.5",
+      "1557536|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.4,
+      1.72,
+      1.53,
+      1.61
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.93,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
   }
 ]
