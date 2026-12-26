@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-26",
  "vistos": {
-  "bucle-combis_semana-2026122312": "2026-12-23T12:08",
-  "bucle-avisos-2026122312": "2026-12-23T12:08",
-  "escalera-2026-12-23": "2026-12-23T12:08",
   "bucle-avisos-2026122313": "2026-12-23T13:00",
   "bucle-combis_semana-2026122313": "2026-12-23T13:00",
   "bucle-avisos-2026122314": "2026-12-23T14:01",
@@ -228,7 +225,7 @@
  "abiertos": [
   {
    "clave": "redes-2026-12-26-combi-larga-a-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (11:31): 🔥 COMBI LARGA DEL DÍA · 9 PARTIDOS 🔥 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads ni instagram (11:31): 🔥 COMBI LARGA DEL DÍA · 9 PARTIDOS 🔥 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "redes-2026-12-26-loca-th-0700-empates-threads",
@@ -260,15 +257,15 @@
   },
   {
    "clave": "redes-2026-12-26-loca-th-1130-x50-threads",
-   "t": "⏰ No ha salido en threads (11:30): 🎰 LA DE x35,17 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
-  },
-  {
-   "clave": "repe-2026-12-26-1557531|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1000-x100, loca-th-1230-x500)"
+   "t": "⏰ No ha salido en threads (11:30): 🎰 LA DE x35,17 🎰 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1130-x50, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-26-1557531|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1000-x100, loca-th-1230-x500)"
   },
   {
    "clave": "repe-2026-12-26-1557536|Corners Over Under|Over 9.5",
@@ -279,16 +276,16 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1430-picks, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
+   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
+   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
   },
   {
    "clave": "repe-2026-12-26-1557535|Total - Home|Over 1.5",
@@ -303,23 +300,23 @@
    "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 5 post(s) de este partido: loca-th-1230-x500, loca-th-1400-x1000, loca-th-1300-x100, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122612",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
-  },
-  {
    "clave": "bucle-avisos-2026122612",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "bucle-combis_semana-2026122612",
-   "t": "🔧 El paso «combis_semana» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
+  },
+  {
+   "clave": "bucle-cuotas_frescas-2026122612",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T12:06",
+ "revisado": "2026-12-26T12:16",
  "historial": [
   {
    "hora": "2026-12-26T12:06",
