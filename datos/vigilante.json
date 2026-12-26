@@ -220,7 +220,8 @@
   "redes-2026-12-26-loca-th-1130-x50-threads": "2026-12-26T11:55",
   "bucle-cuotas_frescas-2026122612": "2026-12-26T12:06",
   "bucle-avisos-2026122612": "2026-12-26T12:06",
-  "bucle-combis_semana-2026122612": "2026-12-26T12:06"
+  "bucle-combis_semana-2026122612": "2026-12-26T12:06",
+  "redes-2026-12-26-loca-th-1200-lista-corners-threads": "2026-12-26T12:27"
  },
  "abiertos": [
   {
@@ -260,6 +261,10 @@
    "t": "⏰ No ha salido en threads (11:30): 🎰 LA DE x35,17 🎰 · error: caducado: no salió a tiempo"
   },
   {
+   "clave": "redes-2026-12-26-loca-th-1200-lista-corners-threads",
+   "t": "⏰ No ha salido en threads (12:00): 🚩 CÓRNERS DEL DÍA 🚩 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+  },
+  {
    "clave": "repe-2026-12-26-1557535|To Win Either Half|Home",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1130-x50, loca-th-1500-x50)"
   },
@@ -276,6 +281,10 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1430-picks, loca-th-1500-x50)"
   },
   {
+   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
+  },
+  {
    "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
   },
@@ -284,20 +293,12 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
-  },
-  {
    "clave": "repe-2026-12-26-1557535|Total - Home|Over 1.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, loca-th-1230-x500, loca-th-1400-x1000)"
   },
   {
    "clave": "prensa-1557532-4c4b1c99",
    "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 5 post(s) de este partido: loca-th-1230-x500, loca-th-1400-x1000, pick-seguro-5, loca-th-1430-picks, loca-th-1500-x50"
-  },
-  {
-   "clave": "prensa-1557535-67799274",
-   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 5 post(s) de este partido: loca-th-1230-x500, loca-th-1400-x1000, loca-th-1300-x100, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
    "clave": "bucle-avisos-2026122612",
@@ -316,8 +317,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T12:16",
+ "revisado": "2026-12-26T12:27",
  "historial": [
+  {
+   "hora": "2026-12-26T12:27",
+   "t": "⏰ No ha salido en threads (12:00): 🚩 CÓRNERS DEL DÍA 🚩 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-26-loca-th-1200-lista-corners-threads"
+  },
   {
    "hora": "2026-12-26T12:06",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora",
@@ -612,11 +618,6 @@
    "hora": "2026-12-26T00:03",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0200-x50, loca-th-1000-x100)",
    "k": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5"
-  },
-  {
-   "hora": "2026-12-26T00:03",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1000-x100, loca-th-1200-lista-corners)",
-   "k": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5"
   }
  ]
 }
