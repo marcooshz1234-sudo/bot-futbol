@@ -11619,5 +11619,16 @@
   "errores_redes": {
    "threads": "caducado: no salió a tiempo"
   }
+ },
+ "2026-12-26-loca-th-0300-hora": {
+  "redes": {
+   "instagram": null,
+   "instagram_reel": null,
+   "instagram_story": null,
+   "facebook": null
+  },
+  "errores_redes": {
+   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Friday, 25-Dec-26 18:00:03 PST."
+  }
  }
 }
