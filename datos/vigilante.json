@@ -235,10 +235,6 @@
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-26-combi-larga-b-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (12:32): 💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣 · error: caducado: no salió a tiempo"
-  },
-  {
    "clave": "redes-2026-12-26-escalera-threads-instagram",
    "t": "⏰ No ha salido en threads ni instagram (14:07): 🪜 Reto escalera · Día 1/7 · error: caducado: no salió a tiempo"
   },
@@ -255,7 +251,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T18:25",
+ "revisado": "2026-12-26T18:33",
  "historial": [
   {
    "hora": "2026-12-26T18:04",
