@@ -1,19 +1,19 @@
 # Newcastle – Manchester City
 **Premier League** · Regular Season - 17 · 26/12/2026 21:00 (hora España) · St. James' Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** 1 **3.90**  ·  2 **1.85**  ·  X **3.90**
-- **Doble oportunidad:** X2 **1.25**  ·  1X **1.90**  ·  12 **1.25**
-- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
+- **1X2:** X **3.80**  ·  2 **1.90**  ·  1 **3.70**
+- **Doble oportunidad:** X2 **1.28**  ·  12 **1.25**  ·  1X **1.83**
+- **Ambos marcan:** No **2.50**  ·  Sí **1.50**
 - **Goles más/menos:**
     - 1,5: más **1.16** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.50**
+    - 2,5: más **1.57** · menos **2.37**
     - 3,5: más **2.30** · menos **1.61**
-    - 4,5: más **4.00** · menos **1.25**
+    - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
@@ -21,14 +21,14 @@ _Actualizadas: 25/12 13:41_
     - 2,5: más **5.00** · menos **1.16**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.37** · menos **1.53**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
     - 0,5: más **1.12** · menos **6.00**
-    - 1,5: más **1.61** · menos **2.20**
-    - 2,5: más **3.00** · menos **1.36**
-    - 3,5: más **6.50** · menos **1.11**
+    - 1,5: más **1.66** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **81.00**
     - 5,5: más **1.04** · menos **13.00**
@@ -43,18 +43,18 @@ _Actualizadas: 25/12 13:41_
     - 13,5: más **5.00** · menos **1.16**
     - 14,5: más **8.00** · menos **1.08**
     - 15,5: más **11.00** · menos **1.05**
-- **Córners 1X2:** X **8.50**  ·  1 **2.40**  ·  2 **1.72**
-- **1X2 descanso:** X **2.50**  ·  1 **4.00**  ·  2 **2.37**
+- **Córners 1X2:** 1 **2.40**  ·  2 **1.72**  ·  X **8.50**
+- **1X2 descanso:** X **2.50**  ·  1 **3.75**  ·  2 **2.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.72** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
-- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
-- **To Win Either Half:** 1 **2.20**  ·  2 **1.44**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **2.50**
-- **Win Both Halves:** 1 **15.00**  ·  2 **5.00**
+- **Both Teams To Score - Second Half:** No **1.44**  ·  Sí **2.62**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 2 **2.50**  ·  1 **3.75**
+- **Win Both Halves:** 2 **5.50**  ·  1 **13.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **26.00**
     - 1,5: más **1.04** · menos **10.00**
@@ -85,7 +85,7 @@ _Actualizadas: 25/12 13:41_
     - 5,5: más **2.60** · menos **1.44**
     - 6,5: más **4.00** · menos **1.22**
     - 7,5: más **6.50** · menos **1.09**
-    - 8,5: más **11.00** · menos **1.04**
+    - 8,5: más **12.00** · menos **1.04**
     - 10,5: más **26.00** · menos **–**
 
 ## Estadísticas de equipo

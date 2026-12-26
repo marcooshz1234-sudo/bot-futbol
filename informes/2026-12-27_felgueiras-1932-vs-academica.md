@@ -1,7 +1,7 @@
 # Felgueiras 1932 – Academica
 **Segunda Liga** · Regular Season - 16 · 27/12/2026 19:00 (hora España) · Stadion Dr. Machado de Matos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
 _Actualizadas: 25/12 06:10_

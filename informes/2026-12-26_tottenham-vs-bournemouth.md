@@ -1,13 +1,13 @@
 # Tottenham – Bournemouth
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Tottenham Hotspur Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** X **3.60**  ·  2 **3.00**  ·  1 **2.25**
-- **Doble oportunidad:** 12 **1.28**  ·  1X **1.36**  ·  X2 **1.61**
+- **1X2:** 2 **3.10**  ·  X **3.60**  ·  1 **2.20**
+- **Doble oportunidad:** 1X **1.36**  ·  X2 **1.66**  ·  12 **1.28**
 - **Ambos marcan:** No **2.20**  ·  Sí **1.61**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -19,11 +19,11 @@ _Actualizadas: 25/12 13:41_
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.50** · menos **1.11**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **2.00** · menos **1.72**
-    - 2,5: más **4.33** · menos **1.20**
+    - 1,5: más **1.90** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
     - 0,5: más **1.30** · menos **3.40**
@@ -43,43 +43,43 @@ _Actualizadas: 25/12 13:41_
     - 13,5: más **5.00** · menos **1.16**
     - 14,5: más **7.00** · menos **1.10**
     - 15,5: más **11.00** · menos **1.05**
-- **Córners 1X2:** X **8.50**  ·  1 **1.72**  ·  2 **2.40**
-- **1X2 descanso:** 1 **2.87**  ·  2 **3.50**  ·  X **2.30**
+- **Córners 1X2:** 1 **1.50**  ·  2 **3.00**  ·  X **9.00**
+- **1X2 descanso:** X **2.30**  ·  2 **3.50**  ·  1 **2.75**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.90** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** No **1.22**  ·  Sí **4.00**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **1.66**  ·  2 **1.90**
-- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **3.75**
+- **To Win Either Half:** 1 **1.61**  ·  2 **1.90**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.75**
 - **Win Both Halves:** 1 **7.00**  ·  2 **11.00**
 - **Home Corners Over/Under:**
-    - 0,5: más **–** · menos **41.00**
-    - 2,5: más **1.07** · menos **7.50**
-    - 3,5: más **1.22** · menos **4.00**
-    - 4,5: más **1.50** · menos **2.50**
-    - 5,5: más **1.90** · menos **1.80**
-    - 6,5: más **–** · menos **1.44**
-    - 7,5: más **3.75** · menos **1.22**
-    - 8,5: más **6.00** · menos **1.11**
-    - 9,5: más **9.00** · menos **1.05**
-    - 11,5: más **19.00** · menos **–**
+    - 1,5: más **–** · menos **21.00**
+    - 2,5: más **1.05** · menos **9.00**
+    - 3,5: más **1.16** · menos **4.75**
+    - 4,5: más **1.36** · menos **3.00**
+    - 5,5: más **1.72** · menos **2.00**
+    - 6,5: más **2.30** · menos **1.57**
+    - 7,5: más **3.20** · menos **1.33**
+    - 8,5: más **4.50** · menos **1.16**
+    - 9,5: más **7.00** · menos **1.08**
+    - 10,5: más **11.00** · menos **1.04**
+    - 12,5: más **21.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 0,5: más **–** · menos **26.00**
-    - 1,5: más **1.04** · menos **10.00**
-    - 2,5: más **1.16** · menos **4.50**
-    - 3,5: más **1.44** · menos **2.62**
-    - 4,5: más **1.83** · menos **1.83**
-    - 5,5: más **2.62** · menos **1.44**
-    - 6,5: más **4.00** · menos **1.22**
-    - 7,5: más **6.00** · menos **1.10**
-    - 8,5: más **10.00** · menos **1.04**
-    - 10,5: más **21.00** · menos **–**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.06** · menos **8.00**
+    - 2,5: más **1.25** · menos **3.75**
+    - 3,5: más **1.61** · menos **2.25**
+    - 4,5: más **2.20** · menos **1.61**
+    - 5,5: más **3.40** · menos **1.30**
+    - 6,5: más **5.00** · menos **1.14**
+    - 7,5: más **8.50** · menos **1.06**
+    - 9,5: más **19.00** · menos **–**
 - **Total Corners (1st Half):**
     - 0,5: más **–** · menos **34.00**
-    - 2,5: más **1.11** · menos **5.50**
+    - 2,5: más **1.11** · menos **6.00**
     - 3,5: más **1.36** · menos **3.00**
     - 4,5: más **1.80** · menos **2.00**
     - 5,5: más **2.60** · menos **1.50**

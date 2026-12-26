@@ -1,10 +1,10 @@
 # Stoke City – Wrexham
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
 - **1X2:** 1 **2.20**  ·  2 **3.50**  ·  X **3.10**
 - **Doble oportunidad:** 12 **1.36**  ·  1X **1.28**  ·  X2 **1.66**
@@ -12,7 +12,7 @@ _Actualizadas: 25/12 13:41_
 - **Goles más/menos:**
     - 0,5: más **1.11** · menos **6.50**
     - 1,5: más **1.50** · menos **2.62**
-    - 2,5: más **2.62** · menos **1.50**
+    - 2,5: más **2.50** · menos **1.53**
     - 3,5: más **5.00** · menos **1.16**
     - 4,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
@@ -49,7 +49,7 @@ _Actualizadas: 25/12 13:41_
 - **Both Teams To Score - Second Half:** No **1.20**  ·  Sí **4.33**
 - **To Win Either Half:** 1 **1.72**  ·  2 **2.25**
 - **To Score In Both Halves By Teams:** 2 **6.50**  ·  1 **4.33**
-- **Win Both Halves:** 1 **8.00**  ·  2 **15.00**
+- **Win Both Halves:** 2 **15.00**  ·  1 **8.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **29.00**
     - 2,5: más **1.12** · menos **5.50**

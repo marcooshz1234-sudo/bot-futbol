@@ -1,20 +1,20 @@
 # Bolton – Burnley
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Toughsheet Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** X **3.60**  ·  2 **2.90**  ·  1 **2.25**
-- **Doble oportunidad:** 12 **1.28**  ·  1X **1.40**  ·  X2 **1.61**
-- **Ambos marcan:** No **2.37**  ·  Sí **1.53**
+- **1X2:** 2 **2.80**  ·  1 **2.25**  ·  X **3.60**
+- **Doble oportunidad:** 1X **1.40**  ·  X2 **1.61**  ·  12 **1.28**
+- **Ambos marcan:** No **2.50**  ·  Sí **1.50**
 - **Goles más/menos:**
-    - 1,5: más **1.20** · menos **4.50**
-    - 2,5: más **1.61** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.53**
-    - 4,5: más **4.50** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.16** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.37**
+    - 3,5: más **2.37** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.37** · menos **1.53**
@@ -28,6 +28,7 @@ _Actualizadas: 25/12 13:41_
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.61**
     - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **67.00**
     - 5,5: más **1.05** · menos **11.00**
@@ -43,7 +44,7 @@ _Actualizadas: 25/12 13:41_
     - 14,5: más **8.00** · menos **1.08**
     - 15,5: más **12.00** · menos **1.04**
 - **Córners 1X2:** X **8.00**  ·  1 **1.80**  ·  2 **2.37**
-- **1X2 descanso:** 2 **3.40**  ·  1 **2.75**  ·  X **2.37**
+- **1X2 descanso:** X **2.37**  ·  2 **3.25**  ·  1 **2.87**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.16** · menos **5.00**
     - 1,5: más **1.80** · menos **1.90**
@@ -51,9 +52,9 @@ _Actualizadas: 25/12 13:41_
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** No **1.40**  ·  Sí **2.75**
-- **To Win Either Half:** 2 **1.83**  ·  1 **1.66**
+- **To Win Either Half:** 1 **1.66**  ·  2 **1.83**
 - **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.50**
-- **Win Both Halves:** 2 **10.00**  ·  1 **7.00**
+- **Win Both Halves:** 1 **7.00**  ·  2 **10.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **34.00**
     - 2,5: más **1.09** · menos **6.50**

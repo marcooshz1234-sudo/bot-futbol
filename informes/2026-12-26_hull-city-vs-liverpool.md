@@ -1,39 +1,41 @@
 # Hull City – Liverpool
 **Premier League** · Regular Season - 17 · 26/12/2026 18:30 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** X **4.50**  ·  1 **5.50**  ·  2 **1.55**
-- **Doble oportunidad:** 1X **2.37**  ·  X2 **1.14**  ·  12 **1.18**
-- **Ambos marcan:** Sí **1.66**  ·  No **2.10**
+- **1X2:** 1 **6.00**  ·  X **4.75**  ·  2 **1.48**
+- **Doble oportunidad:** X2 **1.12**  ·  1X **2.62**  ·  12 **1.18**
+- **Ambos marcan:** No **2.37**  ·  Sí **1.53**
 - **Goles más/menos:**
-    - 1,5: más **1.16** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.37**
-    - 3,5: más **2.37** · menos **1.57**
-    - 4,5: más **4.33** · menos **1.22**
-    - 5,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.40** · menos **3.00**
+    - 3,5: más **2.00** · menos **1.80**
+    - 4,5: más **3.40** · menos **1.33**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.72**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
 - **Goles del local:**
     - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
-    - 4,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.37** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.18**
+    - 4,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **101.00**
     - 6,5: más **1.07** · menos **9.00**
     - 7,5: más **1.16** · menos **5.00**
-    - 8,5: más **1.28** · menos **3.50**
+    - 8,5: más **1.30** · menos **3.40**
     - 9,5: más **1.50** · menos **2.50**
     - 10,5: más **1.85** · menos **1.83**
     - 11,5: más **2.25** · menos **1.57**
@@ -41,18 +43,18 @@ _Actualizadas: 25/12 13:41_
     - 13,5: más **4.00** · menos **1.22**
     - 14,5: más **6.00** · menos **1.12**
     - 15,5: más **9.00** · menos **1.07**
-- **Córners 1X2:** X **10.00**  ·  2 **1.33**  ·  1 **3.75**
-- **1X2 descanso:** 1 **5.50**  ·  2 **2.00**  ·  X **2.50**
+- **Córners 1X2:** 2 **1.33**  ·  X **10.00**  ·  1 **3.75**
+- **1X2 descanso:** X **2.75**  ·  1 **5.50**  ·  2 **1.90**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.16** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.90**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
-- **To Win Either Half:** 1 **2.75**  ·  2 **1.30**
-- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.20**
-- **Win Both Halves:** 2 **3.75**  ·  1 **21.00**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.61** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** No **1.28**  ·  Sí **3.50**
+- **Both Teams To Score - Second Half:** No **1.44**  ·  Sí **2.62**
+- **To Win Either Half:** 2 **1.25**  ·  1 **2.75**
+- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **1.90**
+- **Win Both Halves:** 2 **3.50**  ·  1 **21.00**
 - **Home Corners Over/Under:**
     - 1,5: más **1.08** · menos **6.50**
     - 2,5: más **1.33** · menos **3.20**
@@ -70,7 +72,7 @@ _Actualizadas: 25/12 13:41_
     - 6,5: más **1.83** · menos **1.83**
     - 7,5: más **2.50** · menos **1.50**
     - 8,5: más **3.40** · menos **1.28**
-    - 9,5: más **5.00** · menos **1.16**
+    - 9,5: más **4.75** · menos **1.16**
     - 10,5: más **7.50** · menos **1.07**
     - 11,5: más **11.00** · menos **1.04**
     - 13,5: más **21.00** · menos **–**

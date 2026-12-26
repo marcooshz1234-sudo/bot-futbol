@@ -1,36 +1,36 @@
 # Cardiff – Millwall
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** X **3.75**  ·  2 **3.20**  ·  1 **2.05**
-- **Doble oportunidad:** X2 **1.72**  ·  12 **1.25**  ·  1X **1.36**
+- **1X2:** 2 **3.30**  ·  X **3.80**  ·  1 **2.00**
+- **Doble oportunidad:** 1X **1.33**  ·  12 **1.25**  ·  X2 **1.80**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**
     - 1,5: más **1.12** · menos **6.00**
-    - 2,5: más **1.44** · menos **2.75**
-    - 3,5: más **2.10** · menos **1.72**
-    - 4,5: más **3.50** · menos **1.30**
-    - 5,5: más **6.00** · menos **1.12**
-    - 6,5: más **13.00** · menos **1.04**
+    - 2,5: más **1.40** · menos **3.00**
+    - 3,5: más **2.00** · menos **1.80**
+    - 4,5: más **3.40** · menos **1.33**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.66**
-    - 2,5: más **4.50** · menos **1.18**
+    - 1,5: más **2.00** · menos **1.72**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del local:**
-    - 0,5: más **1.12** · menos **6.00**
-    - 1,5: más **1.66** · menos **2.10**
-    - 2,5: más **3.00** · menos **1.36**
-    - 3,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.61** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.66**
     - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **11.00** · menos **1.05**
+    - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **101.00**
     - 6,5: más **1.05** · menos **11.00**
@@ -45,35 +45,34 @@ _Actualizadas: 25/12 13:41_
     - 14,5: más **4.50** · menos **1.18**
     - 15,5: más **6.50** · menos **1.11**
     - 16,5: más **10.00** · menos **1.06**
-- **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **2.87**
-- **1X2 descanso:** 1 **2.50**  ·  2 **3.40**  ·  X **2.60**
+- **Córners 1X2:** 2 **3.00**  ·  1 **1.50**  ·  X **9.00**
+- **1X2 descanso:** 1 **2.50**  ·  2 **3.50**  ·  X **2.60**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.61** · menos **2.20**
     - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **6.50** · menos **1.11**
-- **Both Teams Score - First Half:** No **1.30**  ·  Sí **3.40**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
 - **Both Teams To Score - Second Half:** No **1.53**  ·  Sí **2.37**
-- **To Win Either Half:** 2 **1.90**  ·  1 **1.53**
-- **To Score In Both Halves By Teams:** 2 **3.25**  ·  1 **2.50**
-- **Win Both Halves:** 1 **6.00**  ·  2 **11.00**
+- **To Win Either Half:** 1 **1.50**  ·  2 **1.90**
+- **To Score In Both Halves By Teams:** 1 **2.37**  ·  2 **3.25**
+- **Win Both Halves:** 2 **11.00**  ·  1 **5.50**
 - **Home Corners Over/Under:**
     - 1,5: más **–** · menos **23.00**
-    - 2,5: más **1.04** · menos **12.00**
     - 3,5: más **1.11** · menos **6.00**
     - 4,5: más **1.28** · menos **3.50**
     - 5,5: más **1.53** · menos **2.37**
     - 6,5: más **1.90** · menos **1.80**
     - 7,5: más **2.62** · menos **1.44**
     - 8,5: más **3.60** · menos **1.25**
-    - 9,5: más **5.50** · menos **1.12**
+    - 9,5: más **5.50** · menos **1.14**
     - 10,5: más **8.00** · menos **1.06**
     - 13,5: más **23.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 0,5: más **–** · menos **29.00**
-    - 1,5: más **1.04** · menos **11.00**
+    - 0,5: más **–** · menos **26.00**
+    - 1,5: más **1.04** · menos **10.00**
     - 2,5: más **1.16** · menos **4.75**
-    - 3,5: más **1.40** · menos **2.75**
+    - 3,5: más **1.44** · menos **2.75**
     - 4,5: más **1.83** · menos **1.83**
     - 5,5: más **2.62** · menos **1.44**
     - 6,5: más **3.75** · menos **1.25**
@@ -84,7 +83,7 @@ _Actualizadas: 25/12 13:41_
     - 0,5: más **–** · menos **41.00**
     - 2,5: más **1.07** · menos **7.50**
     - 3,5: más **1.25** · menos **3.75**
-    - 4,5: más **1.57** · menos **2.37**
+    - 4,5: más **1.57** · menos **2.30**
     - 5,5: más **2.10** · menos **1.66**
     - 6,5: más **3.10** · menos **1.33**
     - 7,5: más **4.75** · menos **1.16**

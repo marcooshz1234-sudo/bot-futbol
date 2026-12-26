@@ -1,19 +1,19 @@
 # Sheffield Utd – Middlesbrough
 **Championship** · Regular Season - 23 · 26/12/2026 13:30 (hora España) · Bramall Lane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** 1 **3.25**  ·  X **3.40**  ·  2 **2.15**
+- **1X2:** 2 **2.15**  ·  1 **3.30**  ·  X **3.40**
 - **Doble oportunidad:** 1X **1.66**  ·  X2 **1.33**  ·  12 **1.30**
-- **Ambos marcan:** No **2.10**  ·  Sí **1.66**
+- **Ambos marcan:** No **2.00**  ·  Sí **1.72**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.28** · menos **3.75**
     - 2,5: más **1.90** · menos **1.90**
-    - 3,5: más **3.20** · menos **1.36**
+    - 3,5: más **3.40** · menos **1.33**
     - 4,5: más **6.00** · menos **1.12**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
@@ -23,12 +23,12 @@ _Actualizadas: 25/12 13:41_
 - **Goles del local:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **7.00** · menos **1.10**
+    - 2,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.72**
+    - 1,5: más **2.10** · menos **1.66**
     - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **11.00** · menos **1.05**
+    - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **67.00**
     - 5,5: más **1.05** · menos **11.00**
@@ -47,13 +47,13 @@ _Actualizadas: 25/12 13:41_
 - **1X2 descanso:** 1 **3.75**  ·  2 **2.75**  ·  X **2.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.72**
-    - 2,5: más **4.33** · menos **1.20**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **11.00** · menos **1.05**
-- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
-- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 2 **1.61**  ·  1 **2.00**
-- **To Score In Both Halves By Teams:** 2 **3.40**  ·  1 **4.33**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** No **1.30**  ·  Sí **3.40**
+- **To Win Either Half:** 2 **1.61**  ·  1 **2.10**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.40**
 - **Win Both Halves:** 2 **7.00**  ·  1 **13.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **26.00**

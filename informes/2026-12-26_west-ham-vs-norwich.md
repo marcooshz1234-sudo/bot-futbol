@@ -1,20 +1,20 @@
 # West Ham – Norwich
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · London Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** 2 **4.33**  ·  1 **1.72**  ·  X **4.10**
-- **Doble oportunidad:** X2 **2.05**  ·  12 **1.22**  ·  1X **1.20**
+- **1X2:** 2 **4.50**  ·  1 **1.72**  ·  X **4.10**
+- **Doble oportunidad:** 12 **1.22**  ·  X2 **2.05**  ·  1X **1.18**
 - **Ambos marcan:** No **2.20**  ·  Sí **1.61**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.50**
     - 2,5: más **1.61** · menos **2.30**
     - 3,5: más **2.50** · menos **1.53**
-    - 4,5: más **4.33** · menos **1.22**
-    - 5,5: más **8.00** · menos **1.08**
+    - 4,5: más **4.50** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
@@ -26,7 +26,7 @@ _Actualizadas: 25/12 13:41_
     - 3,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
     - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **2.75** · menos **1.40**
+    - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **67.00**
@@ -41,16 +41,16 @@ _Actualizadas: 25/12 13:41_
     - 13,5: más **6.00** · menos **1.12**
     - 14,5: más **9.00** · menos **1.07**
 - **Córners 1X2:** X **9.00**  ·  1 **1.36**  ·  2 **3.60**
-- **1X2 descanso:** X **2.50**  ·  1 **2.20**  ·  2 **4.50**
+- **1X2 descanso:** X **2.40**  ·  1 **2.20**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.16** · menos **5.00**
     - 1,5: más **1.80** · menos **1.90**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** No **1.40**  ·  Sí **2.75**
-- **To Win Either Half:** 2 **2.50**  ·  1 **1.40**
-- **To Score In Both Halves By Teams:** 2 **4.50**  ·  1 **2.37**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **2.37**  ·  2 **4.50**
 - **Win Both Halves:** 2 **17.00**  ·  1 **4.50**
 - **Home Corners Over/Under:**
     - 1,5: más **–** · menos **21.00**

@@ -1,32 +1,32 @@
 # Lincoln – West Brom
 **Championship** · Regular Season - 23 · 26/12/2026 16:00 (hora España) · LNER stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** X **3.30**  ·  2 **1.95**  ·  1 **4.00**
+- **1X2:** X **3.25**  ·  2 **1.95**  ·  1 **4.00**
 - **Doble oportunidad:** 12 **1.33**  ·  X2 **1.22**  ·  1X **1.80**
-- **Ambos marcan:** Sí **1.90**  ·  No **1.80**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.72**
 - **Goles más/menos:**
     - 0,5: más **1.08** · menos **8.00**
     - 1,5: más **1.40** · menos **3.00**
-    - 2,5: más **2.20** · menos **1.66**
-    - 3,5: más **4.00** · menos **1.25**
-    - 4,5: más **8.00** · menos **1.08**
+    - 2,5: más **2.30** · menos **1.61**
+    - 3,5: más **4.33** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.44** · menos **2.62**
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
     - 0,5: más **1.57** · menos **2.25**
-    - 1,5: más **3.75** · menos **1.25**
+    - 1,5: más **4.00** · menos **1.22**
     - 2,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
-    - 0,5: más **1.25** · menos **3.75**
+    - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.66**
-    - 2,5: más **5.00** · menos **1.16**
+    - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **81.00**
@@ -42,17 +42,17 @@ _Actualizadas: 25/12 13:41_
     - 13,5: más **5.00** · menos **1.16**
     - 14,5: más **7.00** · menos **1.10**
     - 15,5: más **11.00** · menos **1.05**
-- **Córners 1X2:** 2 **1.53**  ·  X **8.50**  ·  1 **3.00**
-- **1X2 descanso:** X **2.10**  ·  2 **2.62**  ·  1 **4.50**
+- **Córners 1X2:** 1 **3.00**  ·  2 **1.53**  ·  X **8.50**
+- **1X2 descanso:** 1 **4.50**  ·  X **2.05**  ·  2 **2.62**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.37** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
-- **Both Teams Score - First Half:** No **1.14**  ·  Sí **5.50**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 2 **1.53**  ·  1 **2.50**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** No **1.22**  ·  Sí **4.00**
+- **To Win Either Half:** 2 **1.57**  ·  1 **2.50**
 - **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **3.50**
-- **Win Both Halves:** 1 **17.00**  ·  2 **6.00**
+- **Win Both Halves:** 1 **17.00**  ·  2 **6.50**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **23.00**
     - 1,5: más **1.05** · menos **8.00**

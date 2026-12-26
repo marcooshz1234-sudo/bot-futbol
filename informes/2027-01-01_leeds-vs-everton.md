@@ -1,7 +1,7 @@
 # Leeds – Everton
 **Premier League** · Regular Season - 19 · 01/01/2027 21:00 (hora España) · Elland Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

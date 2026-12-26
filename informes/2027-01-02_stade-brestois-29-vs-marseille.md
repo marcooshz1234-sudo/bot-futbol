@@ -1,7 +1,7 @@
 # Stade Brestois 29 – Marseille
 **Ligue 1** · Regular Season - 15 · 02/01/2027 17:00 (hora España) · Stade Francis-Le-Blé
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

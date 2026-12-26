@@ -1,14 +1,14 @@
 # Ipswich – Brentford
 **Premier League** · Regular Season - 17 · 26/12/2026 16:00 (hora España) · Portman Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 26/12 06:47._
 
 ## Cuotas Bet365
-_Actualizadas: 25/12 13:41_
+_Actualizadas: 26/12 06:38_
 
-- **1X2:** 1 **4.75**  ·  2 **1.65**  ·  X **4.10**
-- **Doble oportunidad:** 12 **1.22**  ·  1X **2.20**  ·  X2 **1.18**
-- **Ambos marcan:** Sí **1.61**  ·  No **2.20**
+- **1X2:** 1 **4.75**  ·  X **4.10**  ·  2 **1.65**
+- **Doble oportunidad:** 1X **2.20**  ·  X2 **1.18**  ·  12 **1.22**
+- **Ambos marcan:** No **2.25**  ·  Sí **1.57**
 - **Goles más/menos:**
     - 1,5: más **1.16** · menos **5.00**
     - 2,5: más **1.57** · menos **2.37**
@@ -16,16 +16,16 @@ _Actualizadas: 25/12 13:41_
     - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
 - **Goles del local:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **9.00** · menos **1.07**
+    - 2,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.61** · menos **2.20**
+    - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
@@ -40,17 +40,17 @@ _Actualizadas: 25/12 13:41_
     - 12,5: más **4.50** · menos **1.18**
     - 13,5: más **7.00** · menos **1.10**
     - 14,5: más **11.00** · menos **1.05**
-- **Córners 1X2:** 2 **1.61**  ·  X **8.00**  ·  1 **2.62**
-- **1X2 descanso:** X **2.40**  ·  2 **2.20**  ·  1 **4.75**
+- **Córners 1X2:** 2 **1.61**  ·  1 **2.62**  ·  X **8.00**
+- **1X2 descanso:** X **2.50**  ·  2 **2.10**  ·  1 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.16** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.90**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** No **1.22**  ·  Sí **4.00**
-- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
-- **To Win Either Half:** 1 **2.62**  ·  2 **1.36**
-- **To Score In Both Halves By Teams:** 2 **2.37**  ·  1 **5.00**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** No **1.25**  ·  Sí **3.75**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.36**
+- **To Score In Both Halves By Teams:** 2 **2.25**  ·  1 **4.50**
 - **Win Both Halves:** 1 **19.00**  ·  2 **4.33**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **21.00**
