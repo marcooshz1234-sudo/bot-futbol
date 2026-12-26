@@ -249,28 +249,28 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1030-hora, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
+   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
   },
   {
    "clave": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
+   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-26-1557535|Total - Home|Over 1.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, loca-th-1230-x500, loca-th-1400-x1000)"
   },
   {
-   "clave": "prensa-1557532-4c4b1c99",
-   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 8 post(s) de este partido: loca-th-0930-picks, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, pick-seguro-5, loca-th-1430-picks, loca-th-1500-x50"
+   "clave": "prensa-1557535-67799274",
+   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 10 post(s) de este partido: loca-th-1000-x100, pick-seguro, escalera, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, loca-th-1300-x100, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
-   "clave": "prensa-1557535-67799274",
-   "t": "📰 Newcastle–Manchester City: «Amar Dedić ante un posible regreso contra el Manchester City tras su lesión y los problemas defensivos del New» (KarloBag.eu) · tenemos 11 post(s) de este partido: loca-th-0930-picks, loca-th-1000-x100, pick-seguro, escalera, loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, loca-th-1300-x100, loca-th-1430-picks, loca-th-1500-x50"
+   "clave": "prensa-1557532-4c4b1c99",
+   "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 7 post(s) de este partido: loca-th-1130-x50, loca-th-1200-lista-corners, loca-th-1230-x500, loca-th-1400-x1000, pick-seguro-5, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
    "clave": "bucle-avisos-2026122609",
@@ -289,7 +289,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T09:22",
+ "revisado": "2026-12-26T09:32",
  "historial": [
   {
    "hora": "2026-12-26T09:22",
