@@ -251,10 +251,6 @@
    "t": "📰 Hull City–Liverpool: «Romano descarta a Van Dijk para el Barça en invierno y destaca su peso en la élite: \"Es el Liverpool\"» (Tribuna.com) · tenemos 3 post(s) de este partido: loca-th-1400-x1000, loca-th-1430-picks, loca-th-1500-x50"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122613",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 7 veces en la última hora"
-  },
-  {
    "clave": "bucle-avisos-2026122613",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
@@ -263,11 +259,15 @@
    "t": "🔧 El paso «combis_semana» del bot ha fallado 9 veces en la última hora"
   },
   {
+   "clave": "bucle-cuotas_frescas-2026122613",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 7 veces en la última hora"
+  },
+  {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T13:37",
+ "revisado": "2026-12-26T13:47",
  "historial": [
   {
    "hora": "2026-12-26T13:37",
