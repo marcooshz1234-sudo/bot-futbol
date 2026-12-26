@@ -63,6 +63,15 @@
    "resueltos_con_cuota": 14,
    "prob_cuota": 8.034
   },
+  "TipsPro🤙": {
+   "n": 23,
+   "verdes": 12,
+   "rojos": 3,
+   "nulos": 0,
+   "unidades": 2.22,
+   "resueltos_con_cuota": 12,
+   "prob_cuota": 8.568
+  },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
    "n": 23,
    "verdes": 17,
@@ -71,15 +80,6 @@
    "unidades": 9.21,
    "resueltos_con_cuota": 21,
    "prob_cuota": 11.182
-  },
-  "TipsPro🤙": {
-   "n": 22,
-   "verdes": 12,
-   "rojos": 3,
-   "nulos": 0,
-   "unidades": 2.22,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 8.568
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -276,7 +276,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 77,
+   "n": 78,
    "verdes": 51,
    "rojos": 21,
    "nulos": 0,
@@ -2021,6 +2021,13 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.741
   },
+  "Aston Villa": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Celta Vigo": {
    "n": 1,
    "verdes": 1,
@@ -2509,18 +2516,11 @@
    "unidades": 0.95,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.513
-  },
-  "Aston Villa": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 280,
+   "n": 281,
    "verdes": 125,
    "rojos": 60,
    "nulos": 0,
@@ -2594,7 +2594,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 167,
+   "n": 168,
    "verdes": 59,
    "rojos": 32,
    "nulos": 0,
@@ -2693,7 +2693,7 @@
    "prob_cuota": 6.483
   },
   "Premier League": {
-   "n": 31,
+   "n": 32,
    "verdes": 7,
    "rojos": 1,
    "nulos": 0,
@@ -2846,7 +2846,7 @@
    "prob_cuota": 43.109
   },
   "local": {
-   "n": 125,
+   "n": 126,
    "verdes": 79,
    "rojos": 36,
    "nulos": 0,
@@ -2866,7 +2866,7 @@
  },
  "por_que": {
   "—": {
-   "n": 385,
+   "n": 386,
    "verdes": 128,
    "rojos": 73,
    "nulos": 0,
@@ -2940,7 +2940,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 442,
+   "n": 443,
    "verdes": 160,
    "rojos": 80,
    "nulos": 0,
