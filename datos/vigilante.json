@@ -231,7 +231,8 @@
   "redes-2026-12-26-loca-th-1400-x1000-threads": "2026-12-26T14:28",
   "redes-2026-12-26-loca-th-1430-picks-threads": "2026-12-26T15:00",
   "bucle-cuotas_frescas-2026122615": "2026-12-26T15:00",
-  "bucle-avisos-2026122615": "2026-12-26T15:00"
+  "bucle-avisos-2026122615": "2026-12-26T15:00",
+  "redes-2026-12-26-loca-th-1500-x50-threads": "2026-12-26T15:29"
  },
  "abiertos": [
   {
@@ -255,6 +256,10 @@
    "t": "⏰ No ha salido en threads (14:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: caducado: no salió a tiempo"
   },
   {
+   "clave": "redes-2026-12-26-loca-th-1500-x50-threads",
+   "t": "⏰ No ha salido en threads (15:00): 🤑 LA DE x48,81 🤑 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+  },
+  {
    "clave": "prohibido-2026-12-27-pick-seguro-3",
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊"
   },
@@ -271,8 +276,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T15:19",
+ "revisado": "2026-12-26T15:29",
  "historial": [
+  {
+   "hora": "2026-12-26T15:29",
+   "t": "⏰ No ha salido en threads (15:00): 🤑 LA DE x48,81 🤑 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-26-loca-th-1500-x50-threads"
+  },
   {
    "hora": "2026-12-26T15:00",
    "t": "⏰ No ha salido en threads (14:30): 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -567,11 +577,6 @@
    "hora": "2026-12-26T03:16",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
    "k": "bucle-cuotas_frescas-2026122603"
-  },
-  {
-   "hora": "2026-12-26T03:06",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026122603"
   }
  ]
 }
