@@ -255,16 +255,16 @@
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-0930-picks, loca-th-1030-hora, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
-   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
+   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1300-x100, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 26/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
+   "clave": "repe-2026-12-26-1557536|To Win Either Half|Home",
+   "t": "🔁 26/12: el mismo pronóstico en 5 posts (loca-th-1000-x100, loca-th-1130-x50, loca-th-1300-x100, loca-th-1500-x50, loca-th-1530-hora)"
   },
   {
    "clave": "repe-2026-12-26-1557535|Total - Home|Over 1.5",
@@ -295,7 +295,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-26T10:33",
+ "revisado": "2026-12-26T10:44",
  "historial": [
   {
    "hora": "2026-12-26T10:23",
