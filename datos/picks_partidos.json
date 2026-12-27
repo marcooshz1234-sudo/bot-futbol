@@ -637,34 +637,6 @@
  ],
  "2026-12-27": [
   {
-   "partido_id": 1576577,
-   "fecha": "2026-12-27T12:00",
-   "local": "Chaves",
-   "visitante": "Torreense",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Chaves no ha perdido en 6 de sus últimos 10.",
-    "El Torreense no ha ganado fuera en sus últimos 6 partidos.",
-    "El Torreense no ha ganado ninguno de sus últimos 5.",
-    "Los partidos del Chaves llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Torreense llevan 3,1 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576577|Double Chance|Home/Draw",
-     "texto": "Chaves o empate",
-     "cuota": 1.4,
-     "prob": 0.5
-    },
-    {
-     "sel": "1576577|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Chaves–Torreense",
-     "cuota": 1.8,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
    "partido_id": 1557528,
    "fecha": "2026-12-27T15:00",
    "local": "Coventry",
@@ -831,10 +803,19 @@
    "visitante": "Arsenal",
    "liga": "Premier",
    "datos": [
+    "El Crystal Palace ha marcado en sus 10 últimos.",
+    "El Arsenal ha encajado en 9 de sus últimos 10.",
     "Los partidos del Crystal Palace llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8)."
+    "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).",
+    "El Arsenal ha marcado 2 o más en 6 de sus últimos 10."
    ],
    "picks": [
+    {
+     "sel": "1557529|Total - Home|Over 0.5",
+     "texto": "Crystal Palace marca",
+     "cuota": 1.66,
+     "prob": 0.59
+    },
     {
      "sel": "1557529|Home Corners Over/Under|Over 2.5",
      "texto": "Crystal Palace hace más de 2,5 córners",
@@ -846,6 +827,12 @@
      "texto": "Ambos marcan en Crystal Palace–Arsenal",
      "cuota": 1.8,
      "prob": 0.43
+    },
+    {
+     "sel": "1557529|Total - Away|Over 1.5",
+     "texto": "Arsenal marca 2 o más",
+     "cuota": 1.44,
+     "prob": 0.39
     }
    ]
   },
@@ -1147,5 +1134,7 @@
     }
    ]
   }
- ]
+ ],
+ "2026-12-30": [],
+ "2026-12-31": []
 }

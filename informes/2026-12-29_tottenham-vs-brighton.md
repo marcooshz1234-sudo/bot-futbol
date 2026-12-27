@@ -1,7 +1,7 @@
 # Tottenham – Brighton
 **Premier League** · Regular Season - 18 · 29/12/2026 20:30 (hora España) · Tottenham Hotspur Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 14:07._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 20:55._
 
 ## Cuotas Bet365
 _Actualizadas: 24/12 06:25_
@@ -103,7 +103,7 @@ _Actualizadas: 24/12 06:25_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Brighton:** K. Mitoma (baja, Hamstring Injury); E. Ferguson (baja, Sprained Ankle); S. Tzimas (baja, Jumpers Knee)
+_Sin bajas comunicadas por ahora._
 
 ## Enfrentamientos directos recientes
 - 2026-04-18 · Premier League: Tottenham 2-2 Brighton

@@ -1,7 +1,7 @@
 # Millwall – Portsmouth
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 14:07._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 20:55._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -60,8 +60,7 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Millwall:** M. Luongo (baja, Knee Injury)
-**Portsmouth:** C. Ogilvie (baja, Jumpers Knee)
+_Sin bajas comunicadas por ahora._
 
 ## Enfrentamientos directos recientes
 - 2026-10-24 · Championship: Portsmouth 2-1 Millwall

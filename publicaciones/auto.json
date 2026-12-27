@@ -43085,184 +43085,6 @@
     "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
-    "id": "2026-12-27-escalera",
-    "fecha": "2026-12-27T14:18",
-    "texto": "🪜 Reto escalera · Día 1/7\n\nAyer no salió el día 1. Borrón y cuenta nueva: otra vez desde 20€ 💪\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Crystal Palace–Arsenal\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557529|Both Teams Score|Yes"
-    ],
-    "cuotas": [
-      1.8
-    ]
-  },
-  {
-    "id": "2026-12-27-loca-th-1430-x500",
-    "fecha": "2026-12-27T14:30",
-    "texto": "💰🚀 COMBI x289 💰🚀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry marca 2+\n➡️ Gana el Coventry\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest marca 2+\n➡️ Nott. Forest más córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace +3,5 córners\n➡️ Crystal Palace o empate\n\n💰 CUOTA 289 aprox. · 10€ → 2.890€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557528|Total - Home|Over 1.5",
-      "1557528|Match Winner|Home",
-      "1557534|Total - Away|Over 1.5",
-      "1557534|Corners 1x2|Away",
-      "1557529|Home Corners Over/Under|Over 3.5",
-      "1557529|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      3.0,
-      4.75,
-      2.37,
-      2.87,
-      2.0,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 289.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-28-pick-seguro",
-    "fecha": "2026-12-28T10:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇵🇹 FC Porto – Nacional · 21:45\n\n🍀 Miguel Baeza: 1+ tiro @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575584|Away Player Shots|Miguel Baeza - 1"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-28-pick-seguro-3",
-    "fecha": "2026-12-28T12:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇵🇹 Maritimo – SC Braga · 19:00\n\n🍀 Sergio Barcia: 1+ tiro @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575586|Away Player Shots|Sergio Barcia - 1"
-    ],
-    "cuotas": [
-      1.57
-    ]
-  },
-  {
-    "id": "2026-12-28-pick-seguro-2",
-    "fecha": "2026-12-28T18:00",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇵🇹 GIL Vicente – Arouca · 19:45\n\n🍀 Arouca marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Arouca ha marcado en 8 de sus últimos 10.\n👨‍💻 El GIL Vicente ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575585|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-29-pick-seguro",
-    "fecha": "2026-12-29T10:30",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Diego Gomez: 2+ tiros @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557546|Away Player Shots|Diego Gomez - 2"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-29-pick-seguro-3",
-    "fecha": "2026-12-29T12:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Más de 1,5 goles en Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Más de 1,5 goles en 8 de los últimos 10 partidos del Hull City.\n👨‍💻 Y en 7 de los últimos 10 del Leeds.\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557542|Goals Over/Under|Over 1.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-29-combi-tres",
-    "fecha": "2026-12-29T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 James Maddison (Tottenham): 2+ tiros\n\n📈 Cuota @2,92",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557542|Total - Home|Over 0.5",
-      "1557546|Home Player Shots|James Maddison - 2"
-    ],
-    "cuotas": [
-      1.62,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-29-pick-seguro-2",
-    "fecha": "2026-12-29T18:00",
-    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n\n🍀 Everton marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Everton ha marcado en 9 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557540|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-29-estrella-1557546",
-    "fecha": "2026-12-29T19:55",
-    "texto": "Hoy hay partidazo: Tottenham 🆚 Brighton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (20:30) 🔥\n\n🍀 Diego Gomez: 2+ tiros\n🍀 James Maddison: 1+ tiros a puerta\n🍀 Tottenham o empate\n\n📈 Cuota @4,61 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557546|Away Player Shots|Diego Gomez - 2",
-      "1557546|Home Player Shots On Target Total|James Maddison - 1",
-      "1557546|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.5,
-      2.0,
-      1.44
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Tottenham",
-      "visitante": "Brighton",
-      "id_l": 47,
-      "id_v": 51,
-      "logo_l": "https://media.api-sports.io/football/teams/47.png",
-      "logo_v": "https://media.api-sports.io/football/teams/51.png",
-      "fecha": "2026-12-29T20:30",
-      "liga": "Premier"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.61,
-    "cuota_calculada": true
-  },
-  {
     "id": "2026-12-28-loca-th-noche-2100-x50",
     "fecha": "2026-12-27T21:00",
     "texto": "💰🚀 LA DE x29,95 💰🚀\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ Martin Tejon: 2+ tiros\n✅ Maritimo +2,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Arouca gana una parte\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Gabriel Veiga marca\n✅ Nacional marca\n\n💰 CUOTA 29,95 aprox. · 10€ → 300€\n👇 ¿Cuál quitaríais? 👇",
@@ -43450,6 +43272,139 @@
       "liga": "Primeira Liga"
     },
     "cuota_total": 9.51,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-28-pick-seguro",
+    "fecha": "2026-12-28T10:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇵🇹 FC Porto – Nacional · 21:45\n\n🍀 Miguel Baeza: 1+ tiro @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575584|Away Player Shots|Miguel Baeza - 1"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-28-pick-seguro-3",
+    "fecha": "2026-12-28T12:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇵🇹 Maritimo – SC Braga · 19:00\n\n🍀 Sergio Barcia: 1+ tiro @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575586|Away Player Shots|Sergio Barcia - 1"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-28-pick-seguro-2",
+    "fecha": "2026-12-28T18:00",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇵🇹 GIL Vicente – Arouca · 19:45\n\n🍀 Arouca marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Arouca ha marcado en 8 de sus últimos 10.\n👨‍💻 El GIL Vicente ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575585|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-29-pick-seguro",
+    "fecha": "2026-12-29T10:30",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Diego Gomez: 2+ tiros @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557546|Away Player Shots|Diego Gomez - 2"
+    ],
+    "cuotas": [
+      1.5
+    ]
+  },
+  {
+    "id": "2026-12-29-pick-seguro-3",
+    "fecha": "2026-12-29T12:30",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Más de 1,5 goles en Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Más de 1,5 goles en 8 de los últimos 10 partidos del Hull City.\n👨‍💻 Y en 7 de los últimos 10 del Leeds.\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557542|Goals Over/Under|Over 1.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-29-combi-tres",
+    "fecha": "2026-12-29T13:30",
+    "texto": "Vamos con la combi del martes familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 James Maddison (Tottenham): 2+ tiros\n\n📈 Cuota @2,92",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557542|Total - Home|Over 0.5",
+      "1557546|Home Player Shots|James Maddison - 2"
+    ],
+    "cuotas": [
+      1.62,
+      1.8
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-29-pick-seguro-2",
+    "fecha": "2026-12-29T18:00",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n\n🍀 Everton marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Everton ha marcado en 9 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557540|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-29-estrella-1557546",
+    "fecha": "2026-12-29T19:55",
+    "texto": "Hoy hay partidazo: Tottenham 🆚 Brighton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (20:30) 🔥\n\n🍀 Diego Gomez: 2+ tiros\n🍀 James Maddison: 1+ tiros a puerta\n🍀 Tottenham o empate\n\n📈 Cuota @4,61 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557546|Away Player Shots|Diego Gomez - 2",
+      "1557546|Home Player Shots On Target Total|James Maddison - 1",
+      "1557546|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.5,
+      2.0,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Tottenham",
+      "visitante": "Brighton",
+      "id_l": 47,
+      "id_v": 51,
+      "logo_l": "https://media.api-sports.io/football/teams/47.png",
+      "logo_v": "https://media.api-sports.io/football/teams/51.png",
+      "fecha": "2026-12-29T20:30",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.61,
     "cuota_calculada": true
   }
 ]

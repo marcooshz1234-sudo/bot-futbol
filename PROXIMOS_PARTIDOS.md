@@ -1,13 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 27/12/2026 14:07 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 27/12/2026 20:55 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Domingo 27/12
-- 15:00 · Premier League · [Coventry – Chelsea](informes/2026-12-27_coventry-vs-chelsea.md) · 1X2: 4.10 / 4.75 / 1.66
-- 15:00 · Segunda Liga · [AVS – FC Porto B](informes/2026-12-27_avs-vs-fc-porto-b.md) · 1X2: 2.25 / 3.10 / 2.90
-- 16:30 · Primeira Liga · [Santa Clara – Estrela](informes/2026-12-27_santa-clara-vs-estrela.md) · 1X2: 1.95 / 3.40 / 3.90
-- 17:30 · Premier League · [Manchester United – Nottingham Forest](informes/2026-12-27_manchester-united-vs-nottingham-forest.md) · 1X2: 2.05 / 3.25 / 3.75
 - 19:00 · Segunda Liga · [Felgueiras 1932 – Academica](informes/2026-12-27_felgueiras-1932-vs-academica.md) · 1X2: 2.15 / 3.10 / 3.00
 - 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 5.00 / 7.50 / 1.38
 - 21:30 · Segunda Liga · [Farense – Portimonense](informes/2026-12-27_farense-vs-portimonense.md) · 1X2: 2.20 / 3.00 / 3.10
@@ -106,8 +102,8 @@ _Actualizado el 27/12/2026 14:07 (hora España). Partidos guardados en la base d
 - 15:00 · Ligue 1 · [Le Mans – Lyon](informes/2027-01-03_le-mans-vs-lyon.md)
 - 16:15 · LaLiga · [Real Madrid – Getafe](informes/2027-01-03_real-madrid-vs-getafe.md)
 - 16:30 · Primeira Liga · [Moreirense – Academico Viseu](informes/2027-01-03_moreirense-vs-academico-viseu.md)
-- 16:30 · Taça de Portugal · [Farense – Academica](informes/2027-01-03_farense-vs-academica.md)
 - 16:30 · Segunda Liga · [FC Porto B – Torreense](informes/2027-01-03_fc-porto-b-vs-torreense.md)
+- 16:30 · Taça de Portugal · [Farense – Academica](informes/2027-01-03_farense-vs-academica.md)
 - 17:00 · Segunda División · [Las Palmas – Tenerife](informes/2027-01-03_las-palmas-vs-tenerife.md)
 - 17:00 · Segunda División · [Leganes – Celta de Vigo II](informes/2027-01-03_leganes-vs-celta-de-vigo-ii.md)
 - 17:00 · Segunda División · [Eibar – Real Sociedad II](informes/2027-01-03_eibar-vs-real-sociedad-ii.md)
@@ -135,3 +131,6 @@ _Actualizado el 27/12/2026 14:07 (hora España). Partidos guardados en la base d
 - 20:45 · Ligue 1 · [Lens – Paris Saint Germain](informes/2027-01-03_lens-vs-paris-saint-germain.md)
 - 21:00 · LaLiga · [Celta Vigo – Deportivo La Coruna](informes/2027-01-03_celta-vigo-vs-deportivo-la-coruna.md)
 - 21:30 · Primeira Liga · [Vitória SC – Rio Ave](informes/2027-01-03_vitoria-sc-vs-rio-ave.md)
+
+## Lunes 04/01
+- 19:00 · Segunda Liga · [Vizela – Leixoes](informes/2027-01-04_vizela-vs-leixoes.md)

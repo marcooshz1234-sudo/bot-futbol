@@ -1,7 +1,7 @@
 # Aston Villa – Liverpool
 **Premier League** · Regular Season - 18 · 30/12/2026 21:15 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 14:07._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 20:55._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

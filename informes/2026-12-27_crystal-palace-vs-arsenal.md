@@ -1,7 +1,7 @@
 # Crystal Palace – Arsenal
 **Premier League** · Regular Season - 17 · 27/12/2026 20:00 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 14:07._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 20:55._
 
 ## Cuotas Bet365
 _Actualizadas: 27/12 05:35_
@@ -137,8 +137,7 @@ _Actualizadas: 27/12 05:35_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Crystal Palace:** H. Ahanor (baja, Hamstring Injury); B. Chilwell (baja, Calf Injury); C. Doucoure (baja, Injury); J. Larsen (baja, Ankle Injury); J. Mateta (baja, Muscle Injury); C. Riad (baja, Knee Injury - ACL); I. Sarr (baja, Groin Injury); Q. Timber (baja, Ankle Injury); T. Mitchell (duda, Knee Injury)
-**Arsenal:** B. Saka (baja, Thigh Injury); J. Porter (duda, Injury)
+_Sin bajas comunicadas por ahora._
 
 ## Enfrentamientos directos recientes
 - 2026-05-24 · Premier League: Crystal Palace 1-2 Arsenal

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27 14:07",
+ "generado": "2026-12-27 20:55",
  "picks_usados": 875,
  "aciertos": 540,
  "prometido_medio": 0.706,
@@ -847,10 +847,10 @@
    "cuota_implicita": 0.594
   },
   "Match Winner": {
-   "ajuste": -0.0272,
-   "n": 514,
+   "ajuste": -0.0278,
+   "n": 515,
    "aciertos": 294,
-   "cuota_implicita": 0.597
+   "cuota_implicita": 0.596
   },
   "Home Team Total Cards|Over": {
    "ajuste": -0.1169,
@@ -889,10 +889,10 @@
    "cuota_implicita": 0.583
   },
   "Corners 1x2|Away": {
-   "ajuste": -0.0729,
-   "n": 34,
+   "ajuste": -0.0813,
+   "n": 35,
    "aciertos": 16,
-   "cuota_implicita": 0.533
+   "cuota_implicita": 0.528
   },
   "Double Chance|Home/Draw": {
    "ajuste": -0.0114,
@@ -901,8 +901,8 @@
    "cuota_implicita": 0.605
   },
   "Total - Away|Over 1.5": {
-   "ajuste": -0.0067,
-   "n": 79,
+   "ajuste": -0.013,
+   "n": 80,
    "aciertos": 37,
    "cuota_implicita": 0.477
   },
@@ -949,10 +949,10 @@
    "cuota_implicita": 0.729
   },
   "Total - Home|Over 1.5": {
-   "ajuste": -0.061,
-   "n": 66,
+   "ajuste": -0.0661,
+   "n": 67,
    "aciertos": 32,
-   "cuota_implicita": 0.551
+   "cuota_implicita": 0.547
   },
   "Both Teams Cards|Yes": {
    "ajuste": -0.0066,
@@ -967,9 +967,9 @@
    "cuota_implicita": 0.556
   },
   "Home Corners Over/Under|Over": {
-   "ajuste": -0.0234,
-   "n": 95,
-   "aciertos": 58,
+   "ajuste": -0.0173,
+   "n": 96,
+   "aciertos": 59,
    "cuota_implicita": 0.628
   },
   "Goals Over/Under First Half|Over 0.5": {
@@ -2363,6 +2363,11 @@
   },
   "equipo|Real Betis|Total|Over 0.5": {
    "ajuste": 0.0236,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Coventry|Corners Over/Under|Over 3.5": {
+   "ajuste": 0.0442,
    "n": 1,
    "aciertos": 1
   },
@@ -6792,8 +6797,8 @@
    "aciertos": 0
   },
   "equipo|Coventry|Match Winner|gana": {
-   "ajuste": 0.0448,
-   "n": 1,
+   "ajuste": 0.0184,
+   "n": 2,
    "aciertos": 1
   },
   "jugador|Jack Rudoni|goles": {
@@ -8860,6 +8865,16 @@
    "ajuste": 0.0807,
    "n": 1,
    "aciertos": 1
+  },
+  "equipo|Coventry|Total|Over 1.5": {
+   "ajuste": -0.037,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Nottingham Forest|Total|Over 1.5": {
+   "ajuste": -0.0469,
+   "n": 1,
+   "aciertos": 0
   },
   "jugador|Maximilian Eggestein|tiros": {
    "ajuste": -0.0255,
