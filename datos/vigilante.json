@@ -277,11 +277,11 @@
    "t": "⏰ No ha salido en threads (02:00): 🚩 CÓRNERS DEL DÍA 🚩 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
+   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
+   "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
@@ -289,16 +289,16 @@
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
   {
+   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
+  },
+  {
    "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
+   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
   {
    "clave": "repe-2026-12-27-1557529|Both Teams Score|Yes",
@@ -345,7 +345,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T02:33",
+ "revisado": "2026-12-27T02:43",
  "historial": [
   {
    "hora": "2026-12-27T02:22",
