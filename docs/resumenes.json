@@ -5681,14 +5681,14 @@
   },
   "2026-12-27": {
     "dia": "2026-12-27",
-    "total": 18,
+    "total": 19,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 18,
+      "pendiente": 19,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 18
+      "sin_resolver": 19
     },
     "combis": [
       {
@@ -5798,13 +5798,19 @@
         "titulo": "Vamos con la combi del domingo familia 🔥",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-27-loca-th-1400-x50",
+        "titulo": "🤑💸 LA DE x60,80 🤑💸",
+        "estado": "pendiente",
+        "cuota": 60.8
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 5
+      "total": 11
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n⏳ 🤑💸 COMBI x222 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤑💸 COMBI x32,87 🤑💸 · 32,87 · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n⏳ 🤑💸 LA DE x28,59 🤑💸 · 28,59 · pendiente\n⏳ 🎰 COMBI x785 🎰 · pendiente\n⏳ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🤑💸 LA MILLONARIA x427 🤑💸 · pendiente\n⏳ 🎰 COMBI POR 48,92 🎰 · 48,92 · pendiente\n⏳ Crystal Palace marca · 1,66 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 11,09 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑💸 LA LOCURA DE x220 🤑💸 · pendiente\n⏳ Domingo de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽ · 1,66 · pendiente\n⏳ 💶 RETO: DE 1€ A 288€ 💶 · pendiente\n⏳ 🎰 COMBI POR 38,19 🎰 · 38,19 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n⏳ 🤑💸 COMBI x222 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤑💸 COMBI x32,87 🤑💸 · 32,87 · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n⏳ 🤑💸 LA DE x28,59 🤑💸 · 28,59 · pendiente\n⏳ 🎰 COMBI x785 🎰 · pendiente\n⏳ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🤑💸 LA MILLONARIA x427 🤑💸 · pendiente\n⏳ 🎰 COMBI POR 48,92 🎰 · 48,92 · pendiente\n⏳ Crystal Palace marca · 1,66 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 11,09 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑💸 LA LOCURA DE x220 🤑💸 · pendiente\n⏳ Domingo de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽ · 1,66 · pendiente\n⏳ 💶 RETO: DE 1€ A 288€ 💶 · pendiente\n⏳ 🎰 COMBI POR 38,19 🎰 · 38,19 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x60,80 🤑💸 · 60,80 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
   }
 }
