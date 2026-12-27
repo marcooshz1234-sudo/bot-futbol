@@ -46,7 +46,7 @@
    "prob_cuota": 4.51
   },
   "MERIDIANPICKS 🌐": {
-   "n": 31,
+   "n": 32,
    "verdes": 17,
    "rojos": 14,
    "nulos": 0,
@@ -303,7 +303,7 @@
    "prob_cuota": 15.406
   },
   "Double Chance Home/Draw": {
-   "n": 27,
+   "n": 28,
    "verdes": 20,
    "rojos": 7,
    "nulos": 0,
@@ -1951,6 +1951,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 0.735
   },
+  "Manchester United": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.86,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.538
+  },
   "AS Roma": {
    "n": 2,
    "verdes": 0,
@@ -2388,15 +2397,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.476
   },
-  "Manchester United": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.86,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.538
-  },
   "Galatasaray": {
    "n": 1,
    "verdes": 0,
@@ -2522,7 +2522,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 284,
+   "n": 285,
    "verdes": 128,
    "rojos": 62,
    "nulos": 0,
@@ -2623,7 +2623,7 @@
    "prob_cuota": 43.662
   },
   "1,80-2,20": {
-   "n": 73,
+   "n": 74,
    "verdes": 40,
    "rojos": 15,
    "nulos": 0,
@@ -2695,7 +2695,7 @@
    "prob_cuota": 6.483
   },
   "Premier League": {
-   "n": 35,
+   "n": 36,
    "verdes": 10,
    "rojos": 3,
    "nulos": 0,
@@ -2848,7 +2848,7 @@
    "prob_cuota": 43.771
   },
   "local": {
-   "n": 126,
+   "n": 127,
    "verdes": 81,
    "rojos": 36,
    "nulos": 0,
@@ -2868,7 +2868,7 @@
  },
  "por_que": {
   "—": {
-   "n": 389,
+   "n": 390,
    "verdes": 131,
    "rojos": 75,
    "nulos": 0,
@@ -2942,7 +2942,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 446,
+   "n": 447,
    "verdes": 163,
    "rojos": 82,
    "nulos": 0,

@@ -12450,5 +12450,25 @@
    1,
    2
   ]
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/409",
+  "dia": "2026-12-27",
+  "local": "Manchester United",
+  "visitante": "Nottingham Forest",
+  "partido_id": 1557534,
+  "texto": "Manchester United o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.81,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.552
+  }
  }
 ]
