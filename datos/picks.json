@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27 20:56",
+ "generado": "2026-12-27 23:13",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -31,7 +31,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.577
+     "prob_aprendida": 0.58
     }
    ],
    "mejores_por_partido": [
@@ -57,7 +57,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.577
+     "prob_aprendida": 0.58
     }
    ],
    "combis": {
@@ -91,7 +91,7 @@
         18
        ],
        "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.607
+       "prob_aprendida": 0.606
       },
       {
        "partido_id": 1557540,
@@ -115,7 +115,7 @@
         20
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.588
+       "prob_aprendida": 0.591
       }
      ],
      "cuota": 4.07

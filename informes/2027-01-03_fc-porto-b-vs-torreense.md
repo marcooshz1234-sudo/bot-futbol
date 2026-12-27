@@ -1,7 +1,7 @@
 # FC Porto B – Torreense
 **Segunda Liga** · Regular Season - 11 · 03/01/2027 16:30 (hora España) · Estadio Luis Filipe Menezes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 20:55._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 23:12._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

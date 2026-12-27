@@ -1,11 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 27/12/2026 20:55 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 27/12/2026 23:12 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Domingo 27/12
-- 19:00 · Segunda Liga · [Felgueiras 1932 – Academica](informes/2026-12-27_felgueiras-1932-vs-academica.md) · 1X2: 2.15 / 3.10 / 3.00
-- 20:00 · Premier League · [Crystal Palace – Arsenal](informes/2026-12-27_crystal-palace-vs-arsenal.md) · 1X2: 5.00 / 7.50 / 1.38
 - 21:30 · Segunda Liga · [Farense – Portimonense](informes/2026-12-27_farense-vs-portimonense.md) · 1X2: 2.20 / 3.00 / 3.10
 
 ## Lunes 28/12
@@ -134,3 +132,5 @@ _Actualizado el 27/12/2026 20:55 (hora España). Partidos guardados en la base d
 
 ## Lunes 04/01
 - 19:00 · Segunda Liga · [Vizela – Leixoes](informes/2027-01-04_vizela-vs-leixoes.md)
+- 21:00 · LaLiga · [Real Betis – Alaves](informes/2027-01-04_real-betis-vs-alaves.md)
+- 21:15 · Primeira Liga · [Estoril – Maritimo](informes/2027-01-04_estoril-vs-maritimo.md)

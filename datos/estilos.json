@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27 20:55",
+ "generado": "2026-12-27 23:12",
  "estilos": {
   "datos-rachas": {
    "nota": 1.019,
@@ -38,10 +38,10 @@
    "verdes": 0
   },
   "escalera": {
-   "nota": 1.391,
+   "nota": 2.453,
    "posts_threads": 41,
-   "resultados": 0,
-   "verdes": 0
+   "resultados": 1,
+   "verdes": 1
   },
   "combi-liga": {
    "nota": 1.375,
@@ -464,7 +464,7 @@
    "verdes": 0
   },
   "pick-seguro-2": {
-   "nota": 3.156,
+   "nota": 2.094,
    "posts_threads": 3,
    "resultados": 1,
    "verdes": 1

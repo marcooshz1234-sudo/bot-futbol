@@ -1,13 +1,13 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 875 · aciertos: 540 (62%) · beneficio a 1 € por pick: -79.05 €
+Picks ya jugados: 877 · aciertos: 542 (62%) · beneficio a 1 € por pick: -77.63 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | jugador | 167 | 259 | 64% | -28.82 € |
-| goles | 175 | 277 | 63% | -24.90 € |
+| goles | 177 | 279 | 63% | -23.48 € |
 | corners | 47 | 77 | 61% | +0.65 € |
 | tarjetas | 35 | 58 | 60% | -2.20 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
@@ -43,11 +43,11 @@ Picks ya jugados: 875 · aciertos: 540 (62%) · beneficio a 1 € por pick: -79.
 | Shots.1x2 · Away | 7 | 11 | 64% |
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Total - Home · Over 0.5 | 17 | 30 | 57% |
+| Total - Home · Over 0.5 | 18 | 31 | 58% |
 | Total - Away · Over 0.5 | 31 | 55 | 56% |
 | Match Winner · Home | 21 | 38 | 55% |
 | Match Winner · Away | 13 | 25 | 52% |
-| Both Teams Score · Yes | 17 | 34 | 50% |
+| Both Teams Score · Yes | 18 | 35 | 51% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | Corners Over Under · Over 9.5 | 5 | 10 | 50% |
@@ -65,6 +65,10 @@ Picks ya jugados: 875 · aciertos: 540 (62%) · beneficio a 1 € por pick: -79.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-27 · 2/2
+- ✅ Crystal Palace marca · 1.62 (1-1)
+- ✅ Ambos marcan en Crystal Palace–Arsenal · 1.80 (1-1)
 
 ### 2026-12-26 · 2/2
 - ✅ Tottenham ve más de 1,5 tarjetas · 1.73 (1-0)
@@ -112,9 +116,4 @@ Picks ya jugados: 875 · aciertos: 540 (62%) · beneficio a 1 € por pick: -79.
 - ✅ Gana el Granad. Tenerife W · 1.80 (1-0)
 - ✅ Crystal Palace ve más de 1,5 tarjetas · 1.67 (1-0)
 - ❌ Servette Chênois W marca · 1.53 (0-1)
-
-### 2026-12-14 · 3/3
-- ✅ Felgueiras 1932 o empate · 1.50 (1-1)
-- ✅ Juventus ve más de 0,5 tarjetas · 1.50 (1-2)
-- ✅ Tottenham hace más tiros · 1.40 (2-0)
 

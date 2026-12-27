@@ -1,5 +1,19 @@
 # Lecciones del bot
 
+## 2026-12-27
+
+```
+🧠 LECCIONES DEL 27/12
+Picks del bot: 2 ✅ · 0 ❌
+
+❌ Lo que falló en lo publicado:
+• Crystal Palace hace más de 2,5 córners → 1 de 3 córners
+
+📐 Modelo: 542/877 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 68% de la cuota.
+Peso de la estadística frente a la cuota: 0.30 (antes 0.29)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-26
 
 ```

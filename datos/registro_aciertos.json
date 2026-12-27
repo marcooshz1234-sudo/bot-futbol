@@ -20118,7 +20118,8 @@
   "movimiento": null,
   "ventaja": 0.283,
   "prob_aprendida": 0.633,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1557529|Both Teams Score|Yes": {
   "partido_id": 1557529,
@@ -20140,7 +20141,8 @@
   "movimiento": null,
   "ventaja": 0.294,
   "prob_aprendida": 0.573,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1557540|Goals Over/Under - Second Half|Over 1.5": {
   "partido_id": 1557540,
@@ -20161,7 +20163,7 @@
   "valor_mercado": -0.032,
   "movimiento": null,
   "ventaja": 0.194,
-  "prob_aprendida": 0.577,
+  "prob_aprendida": 0.58,
   "acierto": null
  },
  "1557532|Away Player Shots|Alexis Mac Allister - 1": {
