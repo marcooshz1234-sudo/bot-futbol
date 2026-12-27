@@ -297,16 +297,16 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0030-x50, loca-th-0200-x50)"
   },
   {
+   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
+  },
+  {
    "clave": "repe-2026-12-28-1575584|Anytime Goal Scorer|Gabriel Veiga",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
   },
   {
    "clave": "repe-2026-12-28-1575585|To Win Either Half|Away",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-1530-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
   },
   {
    "clave": "repe-2026-12-28-1575586|Goals Over/Under - Second Half|Over 1.5",
@@ -321,7 +321,7 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0200-x50, loca-th-0300-x500, loca-th-0500-x100)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Away Corners Over/Under|Over 2.5",
+   "clave": "repe-2026-12-28-1575586|Corners Over Under|Over 8.5",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
@@ -329,7 +329,7 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
-   "clave": "repe-2026-12-28-1575586|Corners Over Under|Over 8.5",
+   "clave": "repe-2026-12-28-1575584|Away Corners Over/Under|Over 2.5",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
@@ -338,7 +338,7 @@
   },
   {
    "clave": "prensa-1575584-36b4800a",
-   "t": "📰 FC Porto–Nacional: «¡Santiago Gimenez se pierde el último partido del 2026! El técnico del Porto explica qué pasa con el mexicano» (Claro Sports) · tenemos 9 post(s) de este partido: pick-seguro, loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50, loca-th-0300-x500, loca-th-0400-x1000, loca-th-0500-x100, loca-th-0600-reto, loca-th-0700-x100"
+   "t": "📰 FC Porto–Nacional: «¡Santiago Gimenez se pierde el último partido del 2026! El técnico del Porto explica qué pasa con el mexicano» (Claro Sports) · tenemos 8 post(s) de este partido: pick-seguro, loca-th-0100-x500, loca-th-0200-x50, loca-th-0300-x500, loca-th-0400-x1000, loca-th-0500-x100, loca-th-0600-reto, loca-th-0700-x100"
   },
   {
    "clave": "bucle-avisos-2026122800",
@@ -349,7 +349,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T00:27",
+ "revisado": "2026-12-28T00:37",
  "historial": [
   {
    "hora": "2026-12-28T00:07",
