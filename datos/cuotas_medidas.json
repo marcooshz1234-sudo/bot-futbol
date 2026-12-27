@@ -12398,5 +12398,33 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-28-loca-th-1530-escudos",
+  "fecha": "2026-12-28T15:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575585|Total - Away|Over 0.5",
+   "1575585|Home Player Shots|Santiago Garcia - 2",
+   "1575585|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   2.2
+  ],
+  "real": 3.45,
+  "multiplicando": 4.435,
+  "aj": 0.6499168529616877,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ]
+  ]
  }
 ]
