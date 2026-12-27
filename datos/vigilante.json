@@ -276,28 +276,28 @@
    "t": "⏰ No ha salido en threads (02:00): 🚩 CÓRNERS DEL DÍA 🚩 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
-  },
-  {
    "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
-   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
+   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
+   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
   },
   {
    "clave": "repe-2026-12-27-1557529|Home Corners Over/Under|Over 3.5",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
+   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
   },
   {
    "clave": "repe-2026-12-27-1557529|Both Teams Score|Yes",
@@ -337,14 +337,14 @@
   },
   {
    "clave": "bucle-avisos-2026122703",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T03:44",
+ "revisado": "2026-12-27T03:53",
  "historial": [
   {
    "hora": "2026-12-27T03:02",
