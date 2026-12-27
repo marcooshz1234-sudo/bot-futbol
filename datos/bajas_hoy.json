@@ -32437,74 +32437,7 @@
     "motivo": "Knee Injury"
    }
   ],
-  "1557529": [
-   {
-    "equipo": 52,
-    "jugador": "H. Ahanor",
-    "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "B. Chilwell",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "C. Doucoure",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "J. Larsen",
-    "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "J. Mateta",
-    "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "C. Riad",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 52,
-    "jugador": "I. Sarr",
-    "tipo": "Missing Fixture",
-    "motivo": "Groin Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "Q. Timber",
-    "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 52,
-    "jugador": "T. Mitchell",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 42,
-    "jugador": "B. Saka",
-    "tipo": "Missing Fixture",
-    "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 42,
-    "jugador": "J. Porter",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   }
-  ],
+  "1557529": [],
   "1576582": [],
   "1575588": [],
   "1576575": [],
@@ -32565,9 +32498,12 @@
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    }
-  ]
+  ],
+  "1575584": [],
+  "1575585": [],
+  "1575586": []
  },
- "ultima": "2026-12-27T17:05:40.768361+01:00",
+ "ultima": "2026-12-27T17:35:42.278943+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
