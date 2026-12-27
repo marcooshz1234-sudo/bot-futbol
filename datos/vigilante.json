@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-27",
  "vistos": {
-  "bucle-avisos-2026122410": "2026-12-24T10:01",
-  "bucle-combis_semana-2026122410": "2026-12-24T10:01",
   "bucle-avisos-2026122411": "2026-12-24T11:02",
   "bucle-combis_semana-2026122411": "2026-12-24T11:02",
   "bucle-avisos-2026122412": "2026-12-24T12:04",
@@ -291,36 +289,36 @@
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊"
   },
   {
-   "clave": "repe-2026-12-27-1557529|Corners Over Under|Over 9.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0700-x50, loca-th-1300-x100, loca-th-1400-x50)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557529|Total - Home|Over 0.5",
-   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, pick-seguro, loca-th-1300-x100, loca-th-1400-x50)"
-  },
-  {
    "clave": "repe-2026-12-27-1557528|Total - Home|Over 1.5",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1230-reto, loca-th-1300-x100, loca-th-1430-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557528|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1230-reto, loca-th-1300-x100, loca-th-1400-x50)"
+   "clave": "repe-2026-12-27-1557529|Corners Over Under|Over 9.5",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0700-x50, loca-th-1300-x100, loca-th-1400-x50)"
   },
   {
    "clave": "repe-2026-12-27-1557534|Away Corners Over/Under|Over 3.5",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
   },
   {
+   "clave": "repe-2026-12-27-1557529|Total - Home|Over 0.5",
+   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, pick-seguro, loca-th-1300-x100, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557528|To Win Either Half|Home",
+   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1230-reto, loca-th-1300-x100, loca-th-1400-x50)"
+  },
+  {
    "clave": "repe-2026-12-27-1557529|Both Teams Score|Yes",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0800-x500, escalera, loca-th-1000-x100, loca-th-1130-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557528|Match Winner|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0800-x500, loca-th-0930-x1000, loca-th-1430-x500)"
-  },
-  {
    "clave": "repe-2026-12-27-1557534|Double Chance|Draw/Away",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0800-x500, loca-th-1000-x100, loca-th-1030-tapados, loca-th-1300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557528|Match Winner|Home",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0800-x500, loca-th-0930-x1000, loca-th-1430-x500)"
   },
   {
    "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
@@ -343,11 +341,11 @@
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-1000-x100, loca-th-1030-tapados, loca-th-1130-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557529|Home Corners Over/Under|Over 3.5",
+   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-1130-x500, loca-th-1230-reto, loca-th-1430-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
+   "clave": "repe-2026-12-27-1557529|Home Corners Over/Under|Over 3.5",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-1130-x500, loca-th-1230-reto, loca-th-1430-x500)"
   },
   {
@@ -355,19 +353,19 @@
    "t": "📰 Crystal Palace–Arsenal: «Crystal Palace-Arsenal: alineaciones probables, bajas y hora» (jadwallive.com) · tenemos 10 post(s) de este partido: pick-seguro, escalera, combi-tres, loca-th-1030-tapados, loca-th-1130-x500, loca-th-1200-lista-corners, loca-th-1230-reto, loca-th-1300-x100, loca-th-1400-x50, loca-th-1430-x500"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122710",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
-  },
-  {
    "clave": "bucle-avisos-2026122710",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+  },
+  {
+   "clave": "bucle-cuotas_frescas-2026122710",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T10:01",
+ "revisado": "2026-12-27T10:12",
  "historial": [
   {
    "hora": "2026-12-27T10:01",
