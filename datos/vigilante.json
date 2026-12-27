@@ -272,7 +272,8 @@
   "repe-2026-12-28-1575584|Total - Away|Over 0.5": "2026-12-27T20:03",
   "repe-2026-12-28-1575586|Home Player Shots|Martin Tejon - 2": "2026-12-27T20:03",
   "repe-2026-12-28-1575586|Goals Over/Under - Second Half|Over 1.5": "2026-12-27T20:03",
-  "bucle-avisos-2026122720": "2026-12-27T20:03"
+  "bucle-avisos-2026122720": "2026-12-27T20:03",
+  "bucle-avisos-2026122721": "2026-12-27T21:04"
  },
  "abiertos": [
   {
@@ -284,12 +285,12 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
-  },
-  {
    "clave": "repe-2026-12-28-1575586|Home Player Shots|Martin Tejon - 2",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2200-x50, loca-th-noche-2330-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
   },
   {
    "clave": "repe-2026-12-28-1575584|Anytime Goal Scorer|Gabriel Veiga",
@@ -300,7 +301,7 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2230-x500, loca-th-noche-2300-x1000)"
   },
   {
-   "clave": "bucle-avisos-2026122720",
+   "clave": "bucle-avisos-2026122721",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -308,8 +309,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T20:53",
+ "revisado": "2026-12-27T21:04",
  "historial": [
+  {
+   "hora": "2026-12-27T21:04",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122721"
+  },
   {
    "hora": "2026-12-27T20:03",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)",
@@ -604,11 +610,6 @@
    "hora": "2026-12-27T01:21",
    "t": "⏰ No ha salido en threads (01:00): 🤑💸 COMBI x222 🤑💸 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
    "k": "redes-2026-12-27-loca-th-0100-x500-threads"
-  },
-  {
-   "hora": "2026-12-27T01:00",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
-   "k": "bucle-cuotas_frescas-2026122701"
   }
  ]
 }
