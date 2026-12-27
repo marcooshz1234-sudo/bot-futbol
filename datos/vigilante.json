@@ -253,7 +253,8 @@
   "redes-2026-12-27-loca-th-0400-x50-threads": "2026-12-27T04:25",
   "prensa-1575584-c0ab47e9": "2026-12-27T04:36",
   "bucle-avisos-2026122705": "2026-12-27T05:04",
-  "api-2026-12-27": "2026-12-27T05:04"
+  "api-2026-12-27": "2026-12-27T05:04",
+  "bucle-cuotas_frescas-2026122705": "2026-12-27T05:46"
  },
  "abiertos": [
   {
@@ -261,92 +262,25 @@
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊"
   },
   {
-   "clave": "redes-2026-12-27-loca-th-0030-tapados-threads",
-   "t": "⏰ No ha salido en threads (00:30): 🕵️ LA DE LOS TAPADOS 🕵️ · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-27-loca-th-0100-x500-threads",
-   "t": "⏰ No ha salido en threads (01:00): 🤑💸 COMBI x222 🤑💸 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-27-loca-th-0200-lista-corners-threads",
-   "t": "⏰ No ha salido en threads (02:00): 🚩 CÓRNERS DEL DÍA 🚩 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-27-loca-th-0400-x50-threads",
-   "t": "⏰ No ha salido en threads (04:00): 🤑💸 COMBI x32,87 🤑💸 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557529|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557529|Both Teams Score|Yes",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (pick-seguro, loca-th-0100-x500, loca-th-0800-x500)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557529|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0030-tapados, loca-th-0600-reto, loca-th-0930-x1000)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557534|Double Chance|Draw/Away",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0030-tapados, loca-th-0100-x500, loca-th-0800-x500)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557528|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0600-reto, loca-th-0700-x50)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557528|Total - Home|Over 1.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0600-reto, loca-th-0700-x50)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557534|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0200-lista-corners, loca-th-0400-x50, loca-th-0700-x50)"
-  },
-  {
-   "clave": "estrella-2026-12-27-ganadores-premier-LautaroMartínez",
-   "t": "⭐ Manchester United–Nottingham Forest: «Mauricio Pochettino descarta a Lisandro Martínez y Matthijs de Ligt para el partido contra el Nottingham Fores» (Tribuna.com). «🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽» (09:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
-   "clave": "prensa-1557529-57b786bb",
-   "t": "📰 Crystal Palace–Arsenal: «Crystal Palace-Arsenal: alineaciones probables, bajas y hora» (jadwallive.com) · tenemos 7 post(s) de este partido: ganadores-premier, pick-seguro, combi-tres, loca-th-0600-reto, loca-th-0700-x50, loca-th-0800-x500, loca-th-0930-x1000"
-  },
-  {
-   "clave": "estrella-2026-12-27-ganadores-premier-ANusa",
-   "t": "⭐ Crystal Palace–Arsenal: «Arsenal recibe impulso: RB Leipzig baja a 84 millones de libras el precio de Antonio Nusa» (懂球帝). «🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽» (09:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
    "clave": "bucle-avisos-2026122705",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+  },
+  {
+   "clave": "bucle-cuotas_frescas-2026122705",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 3 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T05:36",
+ "revisado": "2026-12-27T05:46",
  "historial": [
+  {
+   "hora": "2026-12-27T05:46",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 3 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026122705"
+  },
   {
    "hora": "2026-12-27T05:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -641,11 +575,6 @@
    "hora": "2026-12-26T13:37",
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 6.5): Vamos con otro pick 🍀",
    "k": "prohibido-2026-12-26-pick-seguro-5"
-  },
-  {
-   "hora": "2026-12-26T13:37",
-   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊",
-   "k": "prohibido-2026-12-27-pick-seguro-3"
   }
  ]
 }
