@@ -7445,13 +7445,6 @@
  ],
  "MisterBasquet 🏀": [
   {
-   "id": "-1002329712307/6577",
-   "fecha": "2026-11-09T19:11",
-   "texto": "😳 Le ha entrado todo a Karsiyaka en el último cuarto, solo podemos aplaudirles y seguir.",
-   "foto": false,
-   "visto": "2026-11-10T16:47"
-  },
-  {
    "id": "-1002329712307/6576",
    "fecha": "2026-11-09T19:11",
    "texto": "",
@@ -8931,6 +8924,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-27T13:57"
+  },
+  {
+   "id": "-1002329712307/7047",
+   "fecha": "2026-12-27T15:21",
+   "texto": "Ojo a la info de última hora…",
+   "foto": true,
+   "visto": "2026-12-27T15:30",
+   "foto_ruta": "datos/tipsters_fotos/MisterBasquet__7047.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️": [
