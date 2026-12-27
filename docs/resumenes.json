@@ -5681,14 +5681,14 @@
   },
   "2026-12-27": {
     "dia": "2026-12-27",
-    "total": 2,
+    "total": 3,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 2,
+      "pendiente": 3,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -5702,13 +5702,19 @@
         "titulo": "🤑💸 COMBI x222 🤑💸",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-27-loca-th-0200-lista-corners",
+        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 9
+      "total": 12
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n⏳ 🤑💸 COMBI x222 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n⏳ 🤑💸 COMBI x222 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
