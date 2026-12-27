@@ -280,7 +280,11 @@
    "t": "⏰ No ha salido en threads (18:21): ✅ ACERTADO EN NUESTRO TELEGRAM 🤑 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Anytime Goal Scorer|Gabriel Veiga",
+   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575585|To Win Either Half|Away",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
   },
   {
@@ -288,11 +292,7 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2200-x50, loca-th-noche-2330-escudos)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
-  },
-  {
-   "clave": "repe-2026-12-28-1575585|To Win Either Half|Away",
+   "clave": "repe-2026-12-28-1575584|Anytime Goal Scorer|Gabriel Veiga",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-x50)"
   },
   {
@@ -308,7 +308,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T20:23",
+ "revisado": "2026-12-27T20:33",
  "historial": [
   {
    "hora": "2026-12-27T20:03",
