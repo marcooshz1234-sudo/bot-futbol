@@ -1,7 +1,7 @@
 # Monza – AC Milan
 **Serie A** · Regular Season - 17 · 02/01/2027 20:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 06:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 13:14._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

@@ -1,10 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 27/12/2026 06:38 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 27/12/2026 13:14 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Domingo 27/12
-- 12:00 · Segunda Liga · [Chaves – Torreense](informes/2026-12-27_chaves-vs-torreense.md) · 1X2: 2.38 / 3.10 / 2.62
 - 15:00 · Premier League · [Coventry – Chelsea](informes/2026-12-27_coventry-vs-chelsea.md) · 1X2: 4.10 / 4.75 / 1.66
 - 15:00 · Segunda Liga · [AVS – FC Porto B](informes/2026-12-27_avs-vs-fc-porto-b.md) · 1X2: 2.25 / 3.10 / 2.90
 - 16:30 · Primeira Liga · [Santa Clara – Estrela](informes/2026-12-27_santa-clara-vs-estrela.md) · 1X2: 1.95 / 3.40 / 3.90

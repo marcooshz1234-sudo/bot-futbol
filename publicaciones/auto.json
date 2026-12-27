@@ -43085,166 +43085,8 @@
     "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
-    "id": "2026-12-27-loca-th-0700-x50",
-    "fecha": "2026-12-27T07:00",
-    "texto": "🤑💸 LA DE x28,59 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry gana una parte\n➡️ Coventry marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Ambos marcan\n➡️ Nott. Forest +3,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace marca\n➡️ +9,5 córners\n\n💰 CUOTA 28,59 aprox. · 10€ → 286€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1557528|To Win Either Half|Home",
-      "1557528|Total - Home|Over 1.5",
-      "1557534|Both Teams Score|Yes",
-      "1557534|Away Corners Over/Under|Over 3.5",
-      "1557529|Total - Home|Over 0.5",
-      "1557529|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      2.5,
-      2.75,
-      1.57,
-      1.66,
-      1.61,
-      1.72
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 28.59,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-loca-th-0800-x500",
-    "fecha": "2026-12-27T08:00",
-    "texto": "🎰 COMBI x785 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ Coventry marca en las dos partes\n✅ Gana el Coventry\n✅ +14,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Nott. Forest o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Ambos marcan\n✅ Crystal Palace +4,5 córners\n\n💰 CUOTA 785 aprox. · 10€ → 7.846€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1557528|To Score In Both Halves By Teams|Home",
-      "1557528|Match Winner|Home",
-      "1557528|Corners Over Under|Over 14.5",
-      "1557534|Double Chance|Draw/Away",
-      "1557529|Both Teams Score|Yes",
-      "1557529|Home Corners Over/Under|Over 4.5"
-    ],
-    "cuotas": [
-      4.5,
-      4.5,
-      9.0,
-      1.8,
-      1.8,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 785.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-ganadores-premier",
-    "fecha": "2026-12-27T09:00",
-    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man United - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n\n🍀 ¿QUIÉN SE APUNTA? 👀💚",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1557528|Match Winner|Away",
-      "1557534|Match Winner|Home",
-      "1557529|Match Winner|Away"
-    ],
-    "cuotas": [
-      1.66,
-      2.05,
-      1.38
-    ],
-    "ganadores_img": {
-      "titulo": "PREMIER LEAGUE",
-      "liga": 39,
-      "filas": [
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/49.png",
-          "nombre": "Chelsea",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/33.png",
-          "nombre": "Man United",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
-          "nombre": "Arsenal",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿QUIÉN SE APUNTA?"
-    }
-  },
-  {
-    "id": "2026-12-27-loca-th-0930-x1000",
-    "fecha": "2026-12-27T09:30",
-    "texto": "🤑💸 LA MILLONARIA x427 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry marca en las dos partes\n➡️ Gana el Coventry\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest marca 2+\n➡️ Gana el Nott. Forest\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace o empate\n➡️ Crystal Palace +4,5 córners\n\n💰 CUOTA 427 aprox. · 10€ → 4.270€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1557528|To Score In Both Halves By Teams|Home",
-      "1557528|Match Winner|Home",
-      "1557534|Total - Away|Over 1.5",
-      "1557534|Match Winner|Away",
-      "1557529|Double Chance|Home/Draw",
-      "1557529|Home Corners Over/Under|Over 4.5"
-    ],
-    "cuotas": [
-      4.5,
-      4.5,
-      2.5,
-      3.4,
-      2.75,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 427.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-27-pick-seguro",
-    "fecha": "2026-12-27T10:30",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00\n\n🍀 Crystal Palace marca @1,66\n🧠 Stake 4/10\n\n👨‍💻 El Crystal Palace ha marcado en sus 10 últimos.\n👨‍💻 El Arsenal ha encajado en 9 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557529|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.66
-    ]
-  },
-  {
     "id": "2026-12-27-escalera",
-    "fecha": "2026-12-27T11:00",
+    "fecha": "2026-12-27T13:25",
     "texto": "🪜 Reto escalera · Día 1/7\n\nAyer no salió el día 1. Borrón y cuenta nueva: otra vez desde 20€ 💪\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Crystal Palace–Arsenal\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€",
     "foto": null,
     "origen": "analista",
@@ -43254,34 +43096,6 @@
     ],
     "cuotas": [
       1.8
-    ]
-  },
-  {
-    "id": "2026-12-27-pick-seguro-3",
-    "fecha": "2026-12-27T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United – Nottingham Forest · 17:30\n\n🍀 Menos de 10,5 córners en Manchester United–Nottingham Forest @1,61\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557534|Corners Over Under|Under 10.5"
-    ],
-    "cuotas": [
-      1.61
-    ]
-  },
-  {
-    "id": "2026-12-27-pick-seguro-4",
-    "fecha": "2026-12-27T13:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Chelsea · 15:00\n\n🍀 Coventry marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 El Coventry ha marcado en 7 de sus últimos 10.\n👨‍💻 El Chelsea ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557528|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
     ]
   },
   {
@@ -43302,6 +43116,68 @@
       1.44
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-27-loca-th-1400-x50",
+    "fecha": "2026-12-27T14:00",
+    "texto": "🤑💸 LA DE x60,80 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ +9,5 córners\n✅ Coventry gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Ambos marcan\n✅ Gana el Nott. Forest\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Crystal Palace marca\n✅ +9,5 córners\n\n💰 CUOTA 60,80 aprox. · 10€ → 608€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1557528|Corners Over Under|Over 9.5",
+      "1557528|To Win Either Half|Home",
+      "1557534|Both Teams Score|Yes",
+      "1557534|Match Winner|Away",
+      "1557529|Total - Home|Over 0.5",
+      "1557529|Corners Over Under|Over 9.5"
+    ],
+    "cuotas": [
+      1.72,
+      2.5,
+      1.5,
+      3.25,
+      1.66,
+      1.77
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 60.8,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-27-loca-th-1430-x500",
+    "fecha": "2026-12-27T14:30",
+    "texto": "💰🚀 COMBI x289 💰🚀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry marca 2+\n➡️ Gana el Coventry\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest marca 2+\n➡️ Nott. Forest más córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace +3,5 córners\n➡️ Crystal Palace o empate\n\n💰 CUOTA 289 aprox. · 10€ → 2.890€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1557528|Total - Home|Over 1.5",
+      "1557528|Match Winner|Home",
+      "1557534|Total - Away|Over 1.5",
+      "1557534|Corners 1x2|Away",
+      "1557529|Home Corners Over/Under|Over 3.5",
+      "1557529|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      3.0,
+      4.75,
+      2.37,
+      2.87,
+      2.0,
+      3.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 289.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
   },
   {
     "id": "2026-12-28-pick-seguro",
@@ -43435,275 +43311,5 @@
     "solo_redes": true,
     "cuota_total": 4.61,
     "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-27-loca-th-1000-x100",
-    "fecha": "2026-12-27T10:00",
-    "texto": "🎰 COMBI POR 48,92 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ +9,5 córners\n✅ Coventry o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Nott. Forest +3,5 córners\n✅ Nott. Forest o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Ambos marcan\n✅ Crystal Palace gana una parte\n\n💰 CUOTA 48,92 aprox. · 10€ → 489€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1557528|Corners Over Under|Over 9.5",
-      "1557528|Double Chance|Home/Draw",
-      "1557534|Away Corners Over/Under|Over 3.5",
-      "1557534|Double Chance|Draw/Away",
-      "1557529|Both Teams Score|Yes",
-      "1557529|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.72,
-      2.15,
-      1.61,
-      1.72,
-      1.8,
-      3.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 48.92,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-loca-th-1030-tapados",
-    "fecha": "2026-12-27T10:30",
-    "texto": "🫣 LA DE LOS TAPADOS 🫣\n\nHoy vamos con los que nadie ve 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry o empate @2,15\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest o empate @1,72\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace o empate @3,00\n\n💰 CUOTA 11,09 · 10€ → 111€\n\n🤫 Si sale esta, nos retiramos 🤫",
-    "sel": [
-      "1557528|Double Chance|Home/Draw",
-      "1557534|Double Chance|Draw/Away",
-      "1557529|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      2.15,
-      1.72,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 11.09,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "ganadores_img": {
-      "titulo": "LA DE LOS TAPADOS",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/1346.png",
-          "nombre": "Coventry",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/65.png",
-          "nombre": "Nottingham Forest",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/52.png",
-          "nombre": "Crystal Palace",
-          "pick": "O EMPATE",
-          "seleccion": false
-        }
-      ],
-      "lema": null
-    }
-  },
-  {
-    "id": "2026-12-27-loca-th-1130-x500",
-    "fecha": "2026-12-27T11:30",
-    "texto": "🤑💸 LA LOCURA DE x220 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ Coventry o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Nott. Forest marca 2+\n✅ Gana el Nott. Forest\n✅ Nott. Forest más córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Crystal Palace +3,5 córners\n✅ Ambos marcan\n✅ Crystal Palace gana una parte\n\n💰 CUOTA 220 aprox. · 10€ → 2.200€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1557528|Double Chance|Home/Draw",
-      "1557534|Total - Away|Over 1.5",
-      "1557534|Match Winner|Away",
-      "1557534|Corners 1x2|Away",
-      "1557529|Home Corners Over/Under|Over 3.5",
-      "1557529|Both Teams Score|Yes",
-      "1557529|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      2.15,
-      2.37,
-      3.25,
-      2.87,
-      2.0,
-      1.8,
-      3.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 220.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-loca-th-1200-lista-corners",
-    "fecha": "2026-12-27T12:00",
-    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ +9,5 córners @1,72\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest +3,5 córners @1,61\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ +8,5 córners @1,44\n\n👇 ¿Con cuál os quedáis? 👇",
-    "sel": [
-      "1557528|Corners Over Under|Over 9.5",
-      "1557534|Away Corners Over/Under|Over 3.5",
-      "1557529|Corners Over Under|Over 8.5"
-    ],
-    "cuotas": [
-      1.72,
-      1.61,
-      1.44
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": null,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-27-loca-th-1230-reto",
-    "fecha": "2026-12-27T12:30",
-    "texto": "💶 RETO: DE 1€ A 288€ 💶\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ Coventry gana una parte\n✅ Coventry marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Nott. Forest marca 2+\n✅ Nott. Forest más córners\n✅ Gana el Nott. Forest\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Crystal Palace +3,5 córners\n✅ Crystal Palace o empate\n\n💰 CUOTA 288 aprox. · 1€ → 288€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1557528|To Win Either Half|Home",
-      "1557528|Total - Home|Over 1.5",
-      "1557534|Total - Away|Over 1.5",
-      "1557534|Corners 1x2|Away",
-      "1557534|Match Winner|Away",
-      "1557529|Home Corners Over/Under|Over 3.5",
-      "1557529|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      2.5,
-      3.0,
-      2.37,
-      2.87,
-      3.25,
-      2.0,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 288.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-loca-th-1300-x100",
-    "fecha": "2026-12-27T13:00",
-    "texto": "🎰 COMBI POR 38,19 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry gana una parte\n➡️ Coventry marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest +3,5 córners\n➡️ Nott. Forest o empate\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace marca\n➡️ +9,5 córners\n\n💰 CUOTA 38,19 aprox. · 10€ → 382€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1557528|To Win Either Half|Home",
-      "1557528|Total - Home|Over 1.5",
-      "1557534|Away Corners Over/Under|Over 3.5",
-      "1557534|Double Chance|Draw/Away",
-      "1557529|Total - Home|Over 0.5",
-      "1557529|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      2.5,
-      3.0,
-      1.61,
-      1.72,
-      1.66,
-      1.77
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 38.19,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-loca-th-1400-x50",
-    "fecha": "2026-12-27T14:00",
-    "texto": "🤑💸 LA DE x60,80 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ +9,5 córners\n✅ Coventry gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Ambos marcan\n✅ Gana el Nott. Forest\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Crystal Palace marca\n✅ +9,5 córners\n\n💰 CUOTA 60,80 aprox. · 10€ → 608€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557528|Corners Over Under|Over 9.5",
-      "1557528|To Win Either Half|Home",
-      "1557534|Both Teams Score|Yes",
-      "1557534|Match Winner|Away",
-      "1557529|Total - Home|Over 0.5",
-      "1557529|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.72,
-      2.5,
-      1.5,
-      3.25,
-      1.66,
-      1.77
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 60.8,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-27-loca-th-1430-x500",
-    "fecha": "2026-12-27T14:30",
-    "texto": "💰🚀 COMBI x289 💰🚀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n➡️ Coventry marca 2+\n➡️ Gana el Coventry\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n➡️ Nott. Forest marca 2+\n➡️ Nott. Forest más córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n➡️ Crystal Palace +3,5 córners\n➡️ Crystal Palace o empate\n\n💰 CUOTA 289 aprox. · 10€ → 2.890€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557528|Total - Home|Over 1.5",
-      "1557528|Match Winner|Home",
-      "1557534|Total - Away|Over 1.5",
-      "1557534|Corners 1x2|Away",
-      "1557529|Home Corners Over/Under|Over 3.5",
-      "1557529|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      3.0,
-      4.75,
-      2.37,
-      2.87,
-      2.0,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 289.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
   }
 ]
