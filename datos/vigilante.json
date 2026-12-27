@@ -270,15 +270,12 @@
   "bucle-avisos-2026122714": "2026-12-27T14:06",
   "redes-2026-12-27-loca-th-1430-x500-threads": "2026-12-27T14:57",
   "bucle-avisos-2026122715": "2026-12-27T15:08",
-  "bucle-avisos-2026122716": "2026-12-27T16:09"
+  "bucle-avisos-2026122716": "2026-12-27T16:09",
+  "bucle-avisos-2026122717": "2026-12-27T17:00"
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-27-loca-th-1430-x500-threads",
-   "t": "⏰ No ha salido en threads (14:30): 💰🚀 COMBI x289 💰🚀 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "bucle-avisos-2026122716",
+   "clave": "bucle-avisos-2026122717",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -286,8 +283,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T16:50",
+ "revisado": "2026-12-27T17:00",
  "historial": [
+  {
+   "hora": "2026-12-27T17:00",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122717"
+  },
   {
    "hora": "2026-12-27T16:09",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -582,11 +584,6 @@
    "hora": "2026-12-27T00:10",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)",
    "k": "repe-2026-12-27-1557534|Corners 1x2|Away"
-  },
-  {
-   "hora": "2026-12-27T00:10",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (pick-seguro, loca-th-0100-x500, loca-th-0800-x500)",
-   "k": "repe-2026-12-27-1557529|Both Teams Score|Yes"
   }
  ]
 }
