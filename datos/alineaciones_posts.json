@@ -501,5 +501,12 @@
   "mis|2026-11-05-marcos-crear-ganadores-252|1636345|Player Fouls Committed|Noa Mikic - 1",
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
- "alineaciones": {}
+ "alineaciones": {
+  "1557534": {
+   "hora": "2026-12-27T17:30:20.333017+01:00",
+   "xi": [],
+   "banquillo": [],
+   "equipos": {}
+  }
+ }
 }
