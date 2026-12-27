@@ -5681,14 +5681,14 @@
   },
   "2026-12-27": {
     "dia": "2026-12-27",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5720,13 +5720,19 @@
         "titulo": "💶 RETO: DE 1€ A 261€ 💶",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-27-loca-th-0700-x50",
+        "titulo": "🤑💸 LA DE x28,59 🤑💸",
+        "estado": "pendiente",
+        "cuota": 28.59
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 0
+      "total": 6
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n⏳ 🤑💸 COMBI x222 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤑💸 COMBI x32,87 🤑💸 · 32,87 · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,64 · pendiente\n⏳ 🤑💸 COMBI x222 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤑💸 COMBI x32,87 🤑💸 · 32,87 · pendiente\n⏳ 💶 RETO: DE 1€ A 261€ 💶 · pendiente\n⏳ 🤑💸 LA DE x28,59 🤑💸 · 28,59 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
