@@ -13769,5 +13769,19 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-27-verde-auto-2026-12-27-escalera",
+    "fecha": "2026-12-27T22:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ambos marcan en Crystal Palace–Arsenal\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€",
+    "foto": "publicaciones/media/2026-12-27-verde-auto-2026-12-27-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-27-escalera",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
