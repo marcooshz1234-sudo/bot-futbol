@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-26",
  "vistos": {
-  "bucle-avisos-2026122401": "2026-12-24T01:03",
-  "bucle-combis_semana-2026122401": "2026-12-24T01:03",
   "bucle-avisos-2026122402": "2026-12-24T02:03",
   "bucle-combis_semana-2026122402": "2026-12-24T02:03",
   "bucle-avisos-2026122403": "2026-12-24T03:04",
@@ -270,28 +268,28 @@
    "t": "⏰ No ha salido en threads (00:30): 🕵️ LA DE LOS TAPADOS 🕵️ · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
   },
   {
-   "clave": "repe-2026-12-27-1557529|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
-  },
-  {
    "clave": "repe-2026-12-27-1557534|Match Winner|Away",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
   },
   {
    "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
+   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
+  },
+  {
    "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
   {
-   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
+   "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557529|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
   {
    "clave": "repe-2026-12-27-1557529|Both Teams Score|Yes",
@@ -330,19 +328,19 @@
    "t": "⭐ Crystal Palace–Arsenal: «Arsenal recibe impulso: RB Leipzig baja a 84 millones de libras el precio de Antonio Nusa» (懂球帝). «🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽» (09:00) va a favor de ese equipo: te propongo quitarlo"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026122701",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
-  },
-  {
    "clave": "bucle-avisos-2026122701",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+  },
+  {
+   "clave": "bucle-cuotas_frescas-2026122701",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 3 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T01:00",
+ "revisado": "2026-12-27T01:11",
  "historial": [
   {
    "hora": "2026-12-27T01:00",
