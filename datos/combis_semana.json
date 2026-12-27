@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-27",
- "generado": "2026-12-27T06:39+01:00",
+ "generado": "2026-12-27T07:10+01:00",
  "rango": [
   "2026-12-27",
   "2026-12-30"
@@ -17,10 +17,10 @@
     {
      "sel": "1557529|Total - Home|Over 0.5",
      "texto": "Crystal Palace marca",
-     "cuota": 1.61,
+     "cuota": 1.66,
      "p": 0.839,
      "dato": "marca 1,8 por partido y el rival encaja 1,0",
-     "nota": 0.9915596338625099,
+     "nota": 1.0025230636944005,
      "partido": "Crystal Palace–Arsenal",
      "hora": "2026-12-27T20:00"
     },
@@ -35,7 +35,7 @@
      "hora": "2026-12-27T20:00"
     }
    ],
-   "cuota": 2.32
+   "cuota": 2.39
   }
  ],
  "destacadas": [],
