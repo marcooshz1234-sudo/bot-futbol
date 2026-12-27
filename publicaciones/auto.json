@@ -43522,12 +43522,12 @@
     ],
     "cuotas": [
       2.5,
-      2.75,
+      3.0,
       2.5,
       2.75,
-      3.4,
+      3.3,
       2.0,
-      2.75
+      3.0
     ],
     "solo_en": [
       "threads"
@@ -43538,7 +43538,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-27T04:30"
   },
   {
     "id": "2026-12-27-loca-th-0700-x50",
