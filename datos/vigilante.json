@@ -285,10 +285,6 @@
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-27-verde-auto-2026-12-27-pick-claude-coventry-corners-th-threads",
-   "t": "⏰ No ha salido en threads (18:21): ✅ ACERTADO EN NUESTRO TELEGRAM 🤑 · error: caducado: no salió a tiempo"
-  },
-  {
    "clave": "redes-2026-12-27-verde-auto-2026-12-27-escalera-th-threads",
    "t": "⏰ No ha salido en threads (22:14): ✅ ACERTADO EN NUESTRO TELEGRAM 🤑 · error: caducado: no salió a tiempo"
   },
@@ -313,12 +309,12 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|To Win Either Half|Away",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0500-x100, loca-th-0700-x100)"
-  },
-  {
    "clave": "repe-2026-12-28-1575586|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0300-x500, loca-th-0400-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575584|To Win Either Half|Away",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0500-x100, loca-th-0700-x100)"
   },
   {
    "clave": "repe-2026-12-28-1575585|Match Winner|Away",
@@ -353,7 +349,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T00:17",
+ "revisado": "2026-12-28T00:27",
  "historial": [
   {
    "hora": "2026-12-28T00:07",
