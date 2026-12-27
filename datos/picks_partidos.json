@@ -832,9 +832,7 @@
    "liga": "Premier",
    "datos": [
     "Los partidos del Crystal Palace llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).",
-    "El Arsenal ha marcado 2 o más en 6 de sus últimos 10.",
-    "El Crystal Palace ha encajado 2 o más en 7 de sus últimos 10."
+    "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -848,12 +846,6 @@
      "texto": "Ambos marcan en Crystal Palace–Arsenal",
      "cuota": 1.8,
      "prob": 0.43
-    },
-    {
-     "sel": "1557529|Total - Away|Over 1.5",
-     "texto": "Arsenal marca 2 o más",
-     "cuota": 1.44,
-     "prob": 0.39
     }
    ]
   },

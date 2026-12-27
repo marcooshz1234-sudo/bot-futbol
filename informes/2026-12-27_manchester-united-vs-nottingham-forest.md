@@ -1,87 +1,88 @@
 # Manchester United – Nottingham Forest
 **Premier League** · Regular Season - 17 · 27/12/2026 17:30 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 05:35._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 06:38._
 
 ## Cuotas Bet365
-_Actualizadas: 26/12 13:26_
+_Actualizadas: 27/12 05:35_
 
-- **1X2:** 1 **2.00**  ·  2 **3.40**  ·  X **3.80**
-- **Doble oportunidad:** 12 **1.25**  ·  1X **1.30**  ·  X2 **1.80**
-- **Ambos marcan:** No **2.25**  ·  Sí **1.57**
+- **1X2:** 1 **2.05**  ·  2 **3.25**  ·  X **3.75**
+- **Doble oportunidad:** X2 **1.72**  ·  12 **1.25**  ·  1X **1.33**
+- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
-    - 1,5: más **1.20** · menos **4.50**
+    - 1,5: más **1.16** · menos **5.00**
     - 2,5: más **1.61** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.53**
-    - 4,5: más **4.50** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 3,5: más **2.37** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.37** · menos **1.53**
+    - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.16** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.90**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.37** · menos **1.53**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **67.00**
-    - 5,5: más **1.06** · menos **10.00**
-    - 6,5: más **1.14** · menos **5.50**
-    - 7,5: más **1.28** · menos **3.50**
-    - 8,5: más **1.50** · menos **2.50**
-    - 9,5: más **1.88** · menos **1.83**
-    - 10,5: más **2.37** · menos **1.53**
-    - 11,5: más **3.25** · menos **1.33**
-    - 12,5: más **4.50** · menos **1.18**
-    - 13,5: más **6.50** · menos **1.11**
-    - 14,5: más **10.00** · menos **1.06**
-- **Córners 1X2:** 2 **2.75**  ·  X **8.50**  ·  1 **1.57**
-- **1X2 descanso:** 1 **2.50**  ·  2 **3.75**  ·  X **2.37**
+    - 5,5: más **1.05** · menos **11.00**
+    - 6,5: más **1.12** · menos **6.00**
+    - 7,5: más **1.22** · menos **4.00**
+    - 8,5: más **1.44** · menos **2.62**
+    - 9,5: más **1.88** · menos **2.00**
+    - 10,5: más **2.20** · menos **1.61**
+    - 11,5: más **2.75** · menos **1.40**
+    - 12,5: más **4.00** · menos **1.22**
+    - 13,5: más **5.50** · menos **1.14**
+    - 14,5: más **9.00** · menos **1.07**
+    - 15,5: más **13.00** · menos **1.04**
+- **Córners 1X2:** X **8.50**  ·  2 **2.87**  ·  1 **1.53**
+- **1X2 descanso:** 2 **3.60**  ·  1 **2.60**  ·  X **2.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.16** · menos **5.00**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.80** · menos **1.90**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 2 **2.10**  ·  1 **1.53**
-- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **4.00**
-- **Win Both Halves:** 2 **13.00**  ·  1 **6.00**
+- **Both Teams To Score - Second Half:** No **1.44**  ·  Sí **2.62**
+- **To Win Either Half:** 1 **1.57**  ·  2 **2.00**
+- **To Score In Both Halves By Teams:** 2 **3.75**  ·  1 **2.75**
+- **Win Both Halves:** 1 **6.50**  ·  2 **11.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **41.00**
-    - 2,5: más **1.08** · menos **7.00**
-    - 3,5: más **1.25** · menos **3.75**
-    - 4,5: más **1.53** · menos **2.37**
-    - 5,5: más **2.00** · menos **1.72**
-    - 6,5: más **2.75** · menos **1.40**
-    - 7,5: más **4.00** · menos **1.22**
-    - 8,5: más **6.00** · menos **1.11**
-    - 9,5: más **9.50** · menos **1.05**
-    - 11,5: más **21.00** · menos **–**
+    - 2,5: más **1.06** · menos **8.00**
+    - 3,5: más **1.22** · menos **4.00**
+    - 4,5: más **1.44** · menos **2.62**
+    - 5,5: más **1.83** · menos **1.83**
+    - 6,5: más **2.50** · menos **1.50**
+    - 7,5: más **3.60** · menos **1.25**
+    - 8,5: más **5.50** · menos **1.14**
+    - 9,5: más **8.50** · menos **1.06**
+    - 12,5: más **26.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 0,5: más **–** · menos **21.00**
-    - 1,5: más **1.07** · menos **7.50**
-    - 2,5: más **1.28** · menos **3.50**
-    - 3,5: más **1.66** · menos **2.10**
-    - 4,5: más **2.25** · menos **1.57**
-    - 5,5: más **3.50** · menos **1.28**
-    - 6,5: más **5.50** · menos **1.12**
-    - 7,5: más **9.00** · menos **1.05**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.06** · menos **7.50**
+    - 2,5: más **1.25** · menos **3.60**
+    - 3,5: más **1.61** · menos **2.20**
+    - 4,5: más **2.20** · menos **1.61**
+    - 5,5: más **3.40** · menos **1.30**
+    - 6,5: más **5.00** · menos **1.14**
+    - 7,5: más **8.50** · menos **1.06**
     - 9,5: más **21.00** · menos **–**
 - **Total Corners (1st Half):**
     - 0,5: más **–** · menos **34.00**
-    - 2,5: más **1.16** · menos **4.75**
-    - 3,5: más **1.44** · menos **2.62**
+    - 2,5: más **1.14** · menos **5.50**
+    - 3,5: más **1.40** · menos **2.87**
     - 4,5: más **2.00** · menos **1.80**
-    - 5,5: más **2.87** · menos **1.36**
-    - 6,5: más **4.75** · menos **1.16**
-    - 7,5: más **8.00** · menos **1.06**
-    - 9,5: más **21.00** · menos **–**
+    - 5,5: más **2.75** · menos **1.44**
+    - 6,5: más **4.33** · menos **1.20**
+    - 7,5: más **7.50** · menos **1.07**
+    - 9,5: más **19.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Manchester United (total) | Manchester United en casa | Nottingham Forest (total) | Nottingham Forest fuera |
