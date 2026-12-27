@@ -13736,5 +13736,27 @@
     "errores_redes": {
       "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Sunday, 27-Dec-26 09:22:37 PST."
     }
+  },
+  {
+    "id": "2026-12-27-pick-claude-palace-corners",
+    "fecha": "2026-12-27T18:23",
+    "sel": [
+      "1557529|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "prob_estimada": 0.82,
+    "nota": "Marcos 27/12 18:22 «Súbelo»",
+    "texto": "Para la noche de Premier 🌙🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\n⚽ Crystal Palace – Arsenal · 20:00\n\n🍀 Crystal Palace hace 3 o más córners @1,44\n\n📊 Por qué:\n• El Palace ha sacado 3+ córners en 8 de sus 10 últimos en casa.\n• Al Arsenal le han sacado 3+ en 9 de sus 10 últimos fuera.\n\n🧠 Stake 5/10"
   }
 ]
