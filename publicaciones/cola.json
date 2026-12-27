@@ -13702,6 +13702,39 @@
     "verde_de": "2026-12-27-pick-claude-coventry-corners",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-12-27T18:21",
+    "mensaje_id": 969,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-27-verde-auto-2026-12-27-pick-claude-coventry-corners-th",
+    "fecha": "2026-12-27T18:21",
+    "texto": "✅ ACERTADO EN NUESTRO TELEGRAM 🤑\n\n✅ Coventry hace 4 o más córners @1,66 ✔️\n\nLo dimos antes del partido, gratis y con datos 📊\nLos próximos salen aquí 👇\nt.me/tipscombilocas",
+    "foto": "publicaciones/media/2026-12-27-verde-auto-2026-12-27-pick-claude-coventry-corners.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "resultado": "verde",
+    "solo_en": [
+      "threads"
+    ],
+    "de_telegram": "2026-12-27-pick-claude-coventry-corners",
+    "ok_marcos": true,
+    "foto_en_threads": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "errores_redes": {
+      "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Sunday, 27-Dec-26 09:21:48 PST."
+    }
   }
 ]
