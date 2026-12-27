@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-26",
  "vistos": {
-  "bucle-avisos-2026122402": "2026-12-24T02:03",
-  "bucle-combis_semana-2026122402": "2026-12-24T02:03",
   "bucle-avisos-2026122403": "2026-12-24T03:04",
   "bucle-combis_semana-2026122403": "2026-12-24T03:04",
   "bucle-avisos-2026122404": "2026-12-24T04:04",
@@ -274,6 +272,10 @@
    "t": "⏰ No ha salido en threads (01:00): 🤑💸 COMBI x222 🤑💸 · error: caducado: no salió a tiempo"
   },
   {
+   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
+  },
+  {
    "clave": "repe-2026-12-27-1557534|Corners 1x2|Away",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
@@ -282,19 +284,15 @@
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0600-reto)"
   },
   {
-   "clave": "repe-2026-12-27-1557529|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0100-x500, loca-th-0400-x50)"
-  },
-  {
    "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0030-tapados, loca-th-0400-x50)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
+   "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Total - Away|Over 1.5",
+   "clave": "repe-2026-12-27-1557534|Match Winner|Away",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-x1000, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
@@ -302,19 +300,19 @@
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (pick-seguro, loca-th-0100-x500, loca-th-0800-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557529|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0030-tapados, loca-th-0600-reto, loca-th-0930-x1000)"
-  },
-  {
    "clave": "repe-2026-12-27-1557534|Double Chance|Draw/Away",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0030-tapados, loca-th-0100-x500, loca-th-0800-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557528|To Win Either Half|Home",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0600-reto, loca-th-0700-x50)"
+   "clave": "repe-2026-12-27-1557529|Double Chance|Home/Draw",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0030-tapados, loca-th-0600-reto, loca-th-0930-x1000)"
   },
   {
    "clave": "repe-2026-12-27-1557528|Total - Home|Over 1.5",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0600-reto, loca-th-0700-x50)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557528|To Win Either Half|Home",
    "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0100-x500, loca-th-0600-reto, loca-th-0700-x50)"
   },
   {
@@ -342,7 +340,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T02:02",
+ "revisado": "2026-12-27T02:12",
  "historial": [
   {
    "hora": "2026-12-27T02:02",
