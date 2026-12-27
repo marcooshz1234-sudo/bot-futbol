@@ -101,12 +101,12 @@
   },
   "ENZO TIPSTER🇦🇷": {
    "n": 14,
-   "verdes": 4,
+   "verdes": 5,
    "rojos": 5,
    "nulos": 0,
-   "unidades": -1.7,
-   "resueltos_con_cuota": 9,
-   "prob_cuota": 5.141
+   "unidades": -1.19,
+   "resueltos_con_cuota": 10,
+   "prob_cuota": 5.803
   },
   "TRADER FOOTBALL || FREE": {
    "n": 13,
@@ -331,12 +331,12 @@
   },
   "Both Teams Score Yes": {
    "n": 12,
-   "verdes": 8,
+   "verdes": 9,
    "rojos": 1,
    "nulos": 0,
-   "unidades": 3.27,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 4.254
+   "unidades": 3.78,
+   "resueltos_con_cuota": 8,
+   "prob_cuota": 4.916
   },
   "Total - Home Over 1.5": {
    "n": 12,
@@ -1701,12 +1701,12 @@
  "equipo": {
   "—": {
    "n": 291,
-   "verdes": 72,
+   "verdes": 73,
    "rojos": 34,
    "nulos": 0,
-   "unidades": 11.89,
-   "resueltos_con_cuota": 89,
-   "prob_cuota": 55.861
+   "unidades": 12.4,
+   "resueltos_con_cuota": 90,
+   "prob_cuota": 56.523
   },
   "Almeria": {
    "n": 11,
@@ -2523,12 +2523,12 @@
  "razon": {
   "sin razón": {
    "n": 284,
-   "verdes": 127,
+   "verdes": 128,
    "rojos": 62,
    "nulos": 0,
-   "unidades": 35.4,
-   "resueltos_con_cuota": 156,
-   "prob_cuota": 90.075
+   "unidades": 35.91,
+   "resueltos_con_cuota": 157,
+   "prob_cuota": 90.737
   },
   "goles": {
    "n": 113,
@@ -2597,12 +2597,12 @@
  "cuota": {
   "1,50-1,80": {
    "n": 170,
-   "verdes": 60,
+   "verdes": 61,
    "rojos": 33,
    "nulos": 0,
-   "unidades": 2.82,
-   "resueltos_con_cuota": 93,
-   "prob_cuota": 58.459
+   "unidades": 3.33,
+   "resueltos_con_cuota": 94,
+   "prob_cuota": 59.121
   },
   ">2,20": {
    "n": 99,
@@ -2696,12 +2696,12 @@
   },
   "Premier League": {
    "n": 35,
-   "verdes": 9,
+   "verdes": 10,
    "rojos": 3,
    "nulos": 0,
-   "unidades": 2.73,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 7.333
+   "unidades": 3.24,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 7.995
   },
   "Bundesliga": {
    "n": 27,
@@ -2840,12 +2840,12 @@
  "lado": {
   "partido": {
    "n": 268,
-   "verdes": 56,
+   "verdes": 57,
    "rojos": 26,
    "nulos": 0,
-   "unidades": 10.24,
-   "resueltos_con_cuota": 70,
-   "prob_cuota": 43.109
+   "unidades": 10.75,
+   "resueltos_con_cuota": 71,
+   "prob_cuota": 43.771
   },
   "local": {
    "n": 126,
@@ -2869,12 +2869,12 @@
  "por_que": {
   "—": {
    "n": 389,
-   "verdes": 130,
+   "verdes": 131,
    "rojos": 75,
    "nulos": 0,
-   "unidades": 28.28,
-   "resueltos_con_cuota": 180,
-   "prob_cuota": 105.732
+   "unidades": 28.79,
+   "resueltos_con_cuota": 181,
+   "prob_cuota": 106.394
   },
   "goles": {
    "n": 43,
@@ -2943,12 +2943,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 446,
-   "verdes": 162,
+   "verdes": 163,
    "rojos": 82,
    "nulos": 0,
-   "unidades": 29.82,
-   "resueltos_con_cuota": 209,
-   "prob_cuota": 127.623
+   "unidades": 30.33,
+   "resueltos_con_cuota": 210,
+   "prob_cuota": 128.285
   },
   "sin valor": {
    "n": 14,

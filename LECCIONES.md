@@ -1,5 +1,16 @@
 # Lecciones del bot
 
+## 2026-12-26
+
+```
+🧠 LECCIONES DEL 26/12
+Picks del bot: 2 ✅ · 0 ❌ · 8 sin resultado
+
+📐 Modelo: 540/875 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 68% de la cuota.
+Peso de la estadística frente a la cuota: 0.29 (antes 0.29)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-20
 
 ```

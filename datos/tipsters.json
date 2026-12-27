@@ -12444,6 +12444,11 @@
    "liga": "Premier League",
    "cuota_bet365": 1.53,
    "prob_cuota": 0.662
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  }
 ]

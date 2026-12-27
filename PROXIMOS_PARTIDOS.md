@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 26/12/2026 22:45 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 27/12/2026 05:35 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Domingo 27/12
