@@ -12356,5 +12356,47 @@
   "multiplicando": 6.468,
   "aj": 0.669840902821151,
   "parejas": []
+ },
+ {
+  "id": "2026-12-28-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-27T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575586|Home Player Shots|Martin Tejon - 2",
+   "1575586|Away Player Shots|Diogo Travassos - 1",
+   "1575586|Total - Home|Over 0.5",
+   "1575586|Match Winner|Away"
+  ],
+  "cuotas": [
+   1.62,
+   1.4,
+   1.62,
+   1.65
+  ],
+  "real": 9.51,
+  "multiplicando": 6.062,
+  "aj": 1.449411919950435,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
  }
 ]
