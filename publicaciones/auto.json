@@ -43086,7 +43086,7 @@
   },
   {
     "id": "2026-12-27-escalera",
-    "fecha": "2026-12-27T13:25",
+    "fecha": "2026-12-27T14:18",
     "texto": "🪜 Reto escalera · Día 1/7\n\nAyer no salió el día 1. Borrón y cuenta nueva: otra vez desde 20€ 💪\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ambos marcan en Crystal Palace–Arsenal\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€",
     "foto": null,
     "origen": "analista",
@@ -43097,56 +43097,6 @@
     "cuotas": [
       1.8
     ]
-  },
-  {
-    "id": "2026-12-27-combi-tres",
-    "fecha": "2026-12-27T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 3,5 córners en la 1ª parte en Coventry–Chelsea\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 3,5 córners en la 1ª parte en Manchester United–Nottingham Forest\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace hace más de 2,5 córners\n\n📈 Cuota @2,82\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557528|Total Corners (1st Half)|Over 3.5",
-      "1557534|Total Corners (1st Half)|Over 3.5",
-      "1557529|Home Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.4,
-      1.44
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-27-loca-th-1400-x50",
-    "fecha": "2026-12-27T14:00",
-    "texto": "🤑💸 LA DE x60,80 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 COVENTRY – CHELSEA · 15:00\n✅ +9,5 córners\n✅ Coventry gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – NOTT. FOREST · 17:30\n✅ Ambos marcan\n✅ Gana el Nott. Forest\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 CRYSTAL PALACE – ARSENAL · 20:00\n✅ Crystal Palace marca\n✅ +9,5 córners\n\n💰 CUOTA 60,80 aprox. · 10€ → 608€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1557528|Corners Over Under|Over 9.5",
-      "1557528|To Win Either Half|Home",
-      "1557534|Both Teams Score|Yes",
-      "1557534|Match Winner|Away",
-      "1557529|Total - Home|Over 0.5",
-      "1557529|Corners Over Under|Over 9.5"
-    ],
-    "cuotas": [
-      1.72,
-      2.5,
-      1.5,
-      3.25,
-      1.66,
-      1.77
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 60.8,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
   },
   {
     "id": "2026-12-27-loca-th-1430-x500",

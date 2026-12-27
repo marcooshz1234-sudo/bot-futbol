@@ -1,7 +1,7 @@
 # Millwall – Portsmouth
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 13:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 14:07._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

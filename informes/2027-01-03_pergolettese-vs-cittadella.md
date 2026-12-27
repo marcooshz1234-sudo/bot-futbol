@@ -1,7 +1,7 @@
 # Pergolettese – Cittadella
 **Serie C** · Girone A - 20 · 03/01/2027 17:30 (hora España) · Giuseppe Voltini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 13:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 27/12 14:07._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
