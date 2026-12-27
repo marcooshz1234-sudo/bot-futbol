@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-27",
  "vistos": {
-  "bucle-avisos-2026122414": "2026-12-24T14:06",
-  "bucle-combis_semana-2026122414": "2026-12-24T14:06",
   "bucle-avisos-2026122415": "2026-12-24T15:07",
   "bucle-combis_semana-2026122415": "2026-12-24T15:07",
   "bucle-avisos-2026122416": "2026-12-24T16:08",
@@ -277,10 +275,6 @@
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-27-combi-tres-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del domingo familia 🔥 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
-  },
-  {
    "clave": "prensa-1557528-a852d5f1",
    "t": "📰 Coventry–Chelsea: «Radiografía de un Chelsea en horas bajas: cuatro entrenadores en un año... y pocas certezas para 2027» (VAVEL.com) · tenemos 1 post(s) de este partido: loca-th-1430-x500"
   },
@@ -301,7 +295,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T14:06",
+ "revisado": "2026-12-27T14:16",
  "historial": [
   {
    "hora": "2026-12-27T14:06",
