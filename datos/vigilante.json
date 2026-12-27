@@ -289,10 +289,6 @@
    "t": "⏰ No ha salido en threads (09:30): 🤑💸 LA MILLONARIA x427 🤑💸 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "prohibido-2026-12-27-pick-seguro-3",
-   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 10.5): Pick de hoy, con datos detrás 📊"
-  },
-  {
    "clave": "redes-2026-12-27-loca-th-1000-x100-threads",
    "t": "⏰ No ha salido en threads (10:00): 🎰 COMBI POR 48,92 🎰 · error: caducado: no salió a tiempo"
   },
@@ -313,14 +309,6 @@
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (escalera, loca-th-0800-x500, loca-th-1000-x100, loca-th-1130-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557534|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-27-1557529|Corners Over Under|Over 9.5",
-   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0700-x50, loca-th-1300-x100, loca-th-1400-x50)"
-  },
-  {
    "clave": "repe-2026-12-27-1557528|Total - Home|Over 1.5",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1230-reto, loca-th-1300-x100, loca-th-1430-x500)"
   },
@@ -331,6 +319,14 @@
   {
    "clave": "repe-2026-12-27-1557529|Total - Home|Over 0.5",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, pick-seguro, loca-th-1300-x100, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557529|Corners Over Under|Over 9.5",
+   "t": "🔁 27/12: el mismo pronóstico en 3 posts (loca-th-0700-x50, loca-th-1300-x100, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557534|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0700-x50, loca-th-1000-x100, loca-th-1200-lista-corners, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-27-1557534|Double Chance|Draw/Away",
@@ -345,12 +341,12 @@
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0930-x1000, loca-th-1130-x500, loca-th-1230-reto, loca-th-1430-x500)"
   },
   {
-   "clave": "repe-2026-12-27-1557529|Double Chance|Home/Draw",
-   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0930-x1000, loca-th-1030-tapados, loca-th-1230-reto, loca-th-1430-x500)"
-  },
-  {
    "clave": "repe-2026-12-27-1557534|Match Winner|Away",
    "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0930-x1000, loca-th-1130-x500, loca-th-1230-reto, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-27-1557529|Double Chance|Home/Draw",
+   "t": "🔁 27/12: el mismo pronóstico en 4 posts (loca-th-0930-x1000, loca-th-1030-tapados, loca-th-1230-reto, loca-th-1430-x500)"
   },
   {
    "clave": "repe-2026-12-27-1557528|Double Chance|Home/Draw",
@@ -370,11 +366,11 @@
   },
   {
    "clave": "prensa-1557529-57b786bb",
-   "t": "📰 Crystal Palace–Arsenal: «Crystal Palace-Arsenal: alineaciones probables, bajas y hora» (jadwallive.com) · tenemos 5 post(s) de este partido: combi-tres, loca-th-1230-reto, loca-th-1300-x100, loca-th-1400-x50, loca-th-1430-x500"
+   "t": "📰 Crystal Palace–Arsenal: «Crystal Palace-Arsenal: alineaciones probables, bajas y hora» (jadwallive.com) · tenemos 4 post(s) de este partido: combi-tres, loca-th-1300-x100, loca-th-1400-x50, loca-th-1430-x500"
   },
   {
    "clave": "bucle-avisos-2026122712",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "bucle-cuotas_frescas-2026122712",
@@ -385,7 +381,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-27T12:24",
+ "revisado": "2026-12-27T12:34",
  "historial": [
   {
    "hora": "2026-12-27T12:24",
