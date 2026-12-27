@@ -13817,5 +13817,18 @@
     "errores_redes": {
       "threads": "caducado: no salió a tiempo"
     }
+  },
+  {
+    "id": "2026-12-27-balance-auto",
+    "fecha": "2026-12-27T23:15",
+    "texto": "📊 RESUMEN DEL DOMINGO 🍀\n\n✅ 2 de 3 picks en verde\n\n😤 Se nos escapó:\n🔸 Crystal Palace hace más de 2,5 córners @1,44\nCórners: 1.0 del Crystal Palace y 9.0 del Arsenal. Crystal Palace 1-1 Arsenal.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-27-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
