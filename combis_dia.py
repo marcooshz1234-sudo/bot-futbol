@@ -326,7 +326,11 @@ def posts_por_equipo(dia):
     for p in cola + (leer(pub / "auto.json", []) or []):
         if not p["id"].startswith(dia) or p.get("verde_de") or p["id"] in fuera or any(k in p["id"] for k in NO_CUENTAN_EQUIPO):
             continue
-        salio = p.get("enviado") or any((p.get("redes") or {}).values()) or p["id"] in env
+        # 27/12: estar en enviados*.json no es haber salido (un pick con todas las redes a None aún no ha salido;
+        # el «Palace marca» de Threads frenaba el mismo pick en Telegram sin haber salido en ningún sitio)
+        e_ = env.get(p["id"]) or {}
+        salio = (p.get("enviado") or p.get("mensaje_id") or any((p.get("redes") or {}).values())
+                 or e_.get("enviado") or e_.get("mensaje_id") or any((e_.get("redes") or {}).values()))
         if not (salio or (p in cola and not p.get("caducada"))):
             continue
         eqs = set()
@@ -1280,7 +1284,11 @@ def ya_publicadas(dia, excluir=None, red=None):
     out = Counter()
     cola = leer(pub / "cola.json", []) or []
     for p in cola + (leer(pub / "auto.json", []) or []):
-        salio = p.get("enviado") or any((p.get("redes") or {}).values()) or p["id"] in env
+        # 27/12: estar en enviados*.json no es haber salido (un pick con todas las redes a None aún no ha salido;
+        # el «Palace marca» de Threads frenaba el mismo pick en Telegram sin haber salido en ningún sitio)
+        e_ = env.get(p["id"]) or {}
+        salio = (p.get("enviado") or p.get("mensaje_id") or any((p.get("redes") or {}).values())
+                 or e_.get("enviado") or e_.get("mensaje_id") or any((e_.get("redes") or {}).values()))
         programado = p in cola and p["id"] not in fuera and not p.get("caducada")
         if p["id"] == excluir:   # 12/11 (comprobar_post): el propio post no cuenta contra sí mismo
             continue

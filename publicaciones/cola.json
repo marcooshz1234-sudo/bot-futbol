@@ -13603,5 +13603,71 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 27/12 11:51 «Súbelo a telegram» · cuotas bet365 vía OddsPapi 04:35",
+    "id": "2026-12-27-escalera",
+    "fecha": "2026-12-27T11:52",
+    "sel": [
+      "1557529|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.8
+    ],
+    "prob_estimada": 0.65,
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00 (Premier)\n🍀 Ambos marcan\n\n🔎 Por qué: marcaron los dos en 7 de los 10 últimos del Palace en casa y en 7 de los 10 últimos del Arsenal fuera.\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 27/12 11:51 «Súbelo a telegram» · cuotas bet365 vía OddsPapi 04:35",
+    "id": "2026-12-27-pick-claude-coventry-corners",
+    "fecha": "2026-12-27T11:52",
+    "sel": [
+      "1557528|Home Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.66
+    ],
+    "prob_estimada": 0.75,
+    "texto": "Domingo de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽\n\nCoventry – Chelsea · 15:00\n\n🍀 Coventry hace 4 o más córners @1,66\n\n🔎 Por qué:\n• El Coventry ha sacado 4+ córners en 8 de sus 10 últimos en casa.\n• Al Chelsea le han sacado 4+ en 8 de sus 10 últimos fuera.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 27/12 11:51 «Súbelo a telegram» · cuotas bet365 vía OddsPapi 04:35",
+    "id": "2026-12-27-pick-claude-palace-marca",
+    "fecha": "2026-12-27T11:52",
+    "sel": [
+      "1557529|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.66
+    ],
+    "prob_estimada": 0.8,
+    "texto": "El pick de la noche 🌙\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Arsenal · 20:00 (Premier)\n\n🍀 Marca el Crystal Palace @1,66\n\n🔎 Por qué:\n✔️ El Palace ha marcado en 9 de sus 10 últimos partidos en casa.\n✔️ El Arsenal ha encajado en 8 de sus 10 últimos fuera.\n\n🧠 Stake 5/10"
   }
 ]
