@@ -13829,6 +13829,13 @@
     "sin_instagram": true,
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
