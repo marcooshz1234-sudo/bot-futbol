@@ -277,7 +277,8 @@
   "bucle-avisos-2026122805": "2026-12-28T05:01",
   "redes-2026-12-28-loca-th-0500-x100-threads": "2026-12-28T05:21",
   "bucle-avisos-2026122806": "2026-12-28T06:03",
-  "redes-2026-12-28-loca-th-0600-reto-threads": "2026-12-28T06:22"
+  "redes-2026-12-28-loca-th-0600-reto-threads": "2026-12-28T06:22",
+  "bucle-avisos-2026122807": "2026-12-28T07:03"
  },
  "abiertos": [
   {
@@ -285,7 +286,7 @@
    "t": "⏰ No ha salido en threads (06:00): 💶 RETO: DE 1€ A 683€ 💶 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "bucle-avisos-2026122806",
+   "clave": "bucle-avisos-2026122807",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -293,8 +294,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T06:53",
+ "revisado": "2026-12-28T07:03",
  "historial": [
+  {
+   "hora": "2026-12-28T07:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122807"
+  },
   {
    "hora": "2026-12-28T06:22",
    "t": "⏰ No ha salido en threads (06:00): 💶 RETO: DE 1€ A 683€ 💶 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -589,11 +595,6 @@
    "hora": "2026-12-27T10:23",
    "t": "⏰ No ha salido en threads (10:00): 🎰 COMBI POR 48,92 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
    "k": "redes-2026-12-27-loca-th-1000-x100-threads"
-  },
-  {
-   "hora": "2026-12-27T10:01",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora",
-   "k": "bucle-cuotas_frescas-2026122710"
   }
  ]
 }
