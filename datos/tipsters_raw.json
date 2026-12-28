@@ -10436,14 +10436,6 @@
  ],
  "TipsPro🤙": [
   {
-   "id": "-1001262785423/10281",
-   "fecha": "2026-12-02T23:51",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T23:53",
-   "foto_ruta": "datos/tipsters_fotos/TipsPro__10281.jpg"
-  },
-  {
    "id": "-1001262785423/10280",
    "fecha": "2026-12-02T23:51",
    "texto": "",
@@ -11930,6 +11922,13 @@
    "foto": true,
    "visto": "2026-12-28T14:51",
    "foto_ruta": "datos/tipsters_fotos/TipsPro__10483.jpg"
+  },
+  {
+   "id": "-1001262785423/10485",
+   "fecha": "2026-12-28T19:55",
+   "texto": "👆⚠️Últimas 2 horas para hacer los pasos y acceder al reto de Navidad 🎄",
+   "foto": false,
+   "visto": "2026-12-28T20:03"
   }
  ],
  "INSIDER": [
