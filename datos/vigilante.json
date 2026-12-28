@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-27",
  "vistos": {
-  "bucle-avisos-2026122501": "2026-12-25T01:08",
-  "bucle-combis_semana-2026122501": "2026-12-25T01:08",
   "bucle-avisos-2026122502": "2026-12-25T02:10",
   "bucle-combis_semana-2026122502": "2026-12-25T02:10",
   "bucle-combis_semana-2026122503": "2026-12-25T03:01",
@@ -291,7 +289,7 @@
   },
   {
    "clave": "redes-2026-12-28-loca-th-0030-x50-threads",
-   "t": "⏰ No ha salido en threads (00:30): 🎰 COMBI x31,99 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads (00:30): 🎰 COMBI x31,99 🎰 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-28-1575586|Home Player Shots|Martin Tejon - 2",
@@ -322,7 +320,7 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0200-x50, loca-th-0300-x500, loca-th-0500-x100)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Double Chance|Draw/Away",
+   "clave": "repe-2026-12-28-1575586|Corners Over Under|Over 8.5",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
@@ -330,16 +328,12 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
-   "clave": "repe-2026-12-28-1575586|Corners Over Under|Over 8.5",
+   "clave": "repe-2026-12-28-1575584|Double Chance|Draw/Away",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
    "clave": "repe-2026-12-28-1575585|Results/Both Teams Score|Home/Yes",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0400-x1000, loca-th-0600-reto, loca-th-0700-x100)"
-  },
-  {
-   "clave": "prensa-1575584-1ac20e00",
-   "t": "📰 FC Porto–Nacional: «Santiago Giménez no levanta en Portugal y su futuro con el Porto está en duda» (vanguardia.com.mx) · tenemos 7 post(s) de este partido: pick-seguro, loca-th-0200-x50, loca-th-0300-x500, loca-th-0400-x1000, loca-th-0500-x100, loca-th-0600-reto, loca-th-0700-x100"
   },
   {
    "clave": "bucle-avisos-2026122801",
@@ -350,7 +344,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T01:08",
+ "revisado": "2026-12-28T01:18",
  "historial": [
   {
    "hora": "2026-12-28T01:08",
