@@ -12525,5 +12525,25 @@
    2,
    0
   ]
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10481",
+  "dia": "2026-12-29",
+  "local": "Everton",
+  "visitante": "Manchester City",
+  "partido_id": 1557540,
+  "texto": "Gana el Manchester City",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.65,
+   "prob_cuota": 0.606
+  }
  }
 ]

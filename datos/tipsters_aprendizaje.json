@@ -63,6 +63,15 @@
    "resueltos_con_cuota": 14,
    "prob_cuota": 8.034
   },
+  "TipsPro🤙": {
+   "n": 24,
+   "verdes": 13,
+   "rojos": 3,
+   "nulos": 0,
+   "unidades": 2.78,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 9.209
+  },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
    "n": 24,
    "verdes": 17,
@@ -71,15 +80,6 @@
    "unidades": 8.21,
    "resueltos_con_cuota": 22,
    "prob_cuota": 11.72
-  },
-  "TipsPro🤙": {
-   "n": 23,
-   "verdes": 13,
-   "rojos": 3,
-   "nulos": 0,
-   "unidades": 2.78,
-   "resueltos_con_cuota": 13,
-   "prob_cuota": 9.209
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -294,7 +294,7 @@
    "prob_cuota": 18.432
   },
   "Match Winner Away": {
-   "n": 34,
+   "n": 35,
    "verdes": 18,
    "rojos": 15,
    "nulos": 0,
@@ -1843,6 +1843,15 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.339
   },
+  "Manchester City": {
+   "n": 3,
+   "verdes": 2,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.33,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.721
+  },
   "Atletico Madrid": {
    "n": 2,
    "verdes": 1,
@@ -1932,15 +1941,6 @@
    "unidades": 1.46,
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.211
-  },
-  "Manchester City": {
-   "n": 2,
-   "verdes": 2,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.33,
-   "resueltos_con_cuota": 2,
-   "prob_cuota": 1.721
   },
   "Sevilla": {
    "n": 2,
@@ -2522,7 +2522,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 287,
+   "n": 288,
    "verdes": 129,
    "rojos": 64,
    "nulos": 0,
@@ -2632,7 +2632,7 @@
    "prob_cuota": 29.862
   },
   "?": {
-   "n": 46,
+   "n": 47,
    "verdes": 27,
    "rojos": 10,
    "nulos": 0,
@@ -2685,6 +2685,15 @@
    "resueltos_con_cuota": 28,
    "prob_cuota": 17.352
   },
+  "Premier League": {
+   "n": 39,
+   "verdes": 11,
+   "rojos": 5,
+   "nulos": 0,
+   "unidades": 2.05,
+   "resueltos_con_cuota": 16,
+   "prob_cuota": 9.687
+  },
   "Serie A": {
    "n": 38,
    "verdes": 11,
@@ -2693,15 +2702,6 @@
    "unidades": 3.73,
    "resueltos_con_cuota": 13,
    "prob_cuota": 6.483
-  },
-  "Premier League": {
-   "n": 38,
-   "verdes": 11,
-   "rojos": 5,
-   "nulos": 0,
-   "unidades": 2.05,
-   "resueltos_con_cuota": 16,
-   "prob_cuota": 9.687
   },
   "Bundesliga": {
    "n": 27,
@@ -2857,7 +2857,7 @@
    "prob_cuota": 61.393
   },
   "visitante": {
-   "n": 74,
+   "n": 75,
    "verdes": 42,
    "rojos": 25,
    "nulos": 0,
@@ -2868,7 +2868,7 @@
  },
  "por_que": {
   "—": {
-   "n": 392,
+   "n": 393,
    "verdes": 132,
    "rojos": 77,
    "nulos": 0,
@@ -2942,7 +2942,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 449,
+   "n": 450,
    "verdes": 164,
    "rojos": 84,
    "nulos": 0,
