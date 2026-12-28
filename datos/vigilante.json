@@ -275,64 +275,148 @@
   "redes-2026-12-28-loca-th-0600-reto-threads": "2026-12-28T06:22",
   "bucle-avisos-2026122807": "2026-12-28T07:03",
   "repe-2026-12-28-1575585|Total - Away|Over 0.5": "2026-12-28T08:05",
-  "bucle-avisos-2026122808": "2026-12-28T08:05"
+  "bucle-avisos-2026122808": "2026-12-28T08:05",
+  "repe-2026-12-28-1575585|Home Player Shots|Santiago Garcia - 2": "2026-12-28T08:45",
+  "repe-2026-12-28-1575586|Home Corners Over/Under|Over 2.5": "2026-12-28T08:45",
+  "repe-2026-12-28-1575585|Away Corners Over/Under|Over 3.5": "2026-12-28T08:45",
+  "repe-2026-12-28-1575586|Total - Away|Over 1.5": "2026-12-28T08:45",
+  "repe-2026-12-28-1575586|Away Corners Over/Under|Over 4.5": "2026-12-28T08:45",
+  "repe-2026-12-28-1575585|Corners Over Under|Over 8.5": "2026-12-28T08:45",
+  "repe-2026-12-28-1575586|Match Winner|Away": "2026-12-28T08:45",
+  "repe-2026-12-28-1575586|Total - Home|Over 0.5": "2026-12-28T08:45"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-28-1575585|Total - Away|Over 0.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1530-escudos, pick-seguro-2, loca-th-1600-escudos)"
+   "clave": "repe-2026-12-28-1575585|Home Player Shots|Santiago Garcia - 2",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos)"
   },
   {
    "clave": "repe-2026-12-28-1575585|To Win Either Half|Away",
-   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1530-escudos, loca-th-0900-x50, loca-th-0930-x500, loca-th-1600-escudos)"
+   "t": "🔁 28/12: el mismo pronóstico en 7 posts (loca-th-1530-escudos, loca-th-0900-x50, loca-th-0930-x500, loca-th-1600-escudos, loca-th-1300-x50, loca-th-1330-x500, loca-th-1630-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575585|Total - Away|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1530-escudos, pick-seguro-2, loca-th-1600-escudos, loca-th-1630-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575586|Home Corners Over/Under|Over 2.5",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-0900-x50, loca-th-1130-x100, loca-th-1300-x50, loca-th-1800-x100)"
   },
   {
    "clave": "repe-2026-12-28-1575584|Anytime Goal Scorer|Gabriel Veiga",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50)"
-  },
-  {
-   "clave": "repe-2026-12-28-1575586|Home Player Shots|Martin Tejon - 2",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0900-x50, loca-th-1000-x50, loca-th-1500-escudos)"
+   "t": "🔁 28/12: el mismo pronóstico en 6 posts (loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50, loca-th-1300-x50, loca-th-1330-x500, loca-th-1400-x50)"
   },
   {
    "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50)"
+   "t": "🔁 28/12: el mismo pronóstico en 6 posts (loca-th-0900-x50, loca-th-0930-x500, loca-th-1000-x50, loca-th-1300-x50, loca-th-1330-x500, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575586|Home Player Shots|Martin Tejon - 2",
+   "t": "🔁 28/12: el mismo pronóstico en 6 posts (loca-th-0900-x50, loca-th-1000-x50, loca-th-1500-escudos, loca-th-1300-x50, loca-th-1400-x50, loca-th-1430-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575585|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1330-x500)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575586|Total - Away|Over 1.5",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1330-x500, loca-th-1700-x500)"
   },
   {
    "clave": "repe-2026-12-28-1575584|To Win Either Half|Away",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0930-x500, loca-th-1130-x100, loca-th-1230-x100)"
+   "t": "🔁 28/12: el mismo pronóstico en 5 posts (loca-th-0930-x500, loca-th-1130-x100, loca-th-1230-x100, loca-th-1330-x500, loca-th-1730-x1000)"
   },
   {
    "clave": "repe-2026-12-28-1575586|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1100-x1000)"
+   "t": "🔁 28/12: el mismo pronóstico en 6 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1100-x1000, loca-th-1330-x500, loca-th-1700-x500, loca-th-1730-x1000)"
   },
   {
    "clave": "repe-2026-12-28-1575585|Match Winner|Away",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1030-x500, loca-th-1130-x100)"
+   "t": "🔁 28/12: el mismo pronóstico en 6 posts (loca-th-1000-x50, loca-th-1030-x500, loca-th-1130-x100, loca-th-1400-x50, loca-th-1700-x500, loca-th-1800-x100)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Double Chance|Draw/Away",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1030-x500, loca-th-1100-x1000, loca-th-1200-reto)"
+   "clave": "repe-2026-12-28-1575586|Away Corners Over/Under|Over 4.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1230-x100, loca-th-1400-x50)"
   },
   {
    "clave": "repe-2026-12-28-1575586|Corners Over Under|Over 8.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1030-x500, loca-th-1100-x1000, loca-th-1200-reto)"
+   "t": "🔁 28/12: el mismo pronóstico en 5 posts (loca-th-1030-x500, loca-th-1100-x1000, loca-th-1200-reto, loca-th-1330-x500, loca-th-1730-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575584|Double Chance|Draw/Away",
+   "t": "🔁 28/12: el mismo pronóstico en 5 posts (loca-th-1030-x500, loca-th-1100-x1000, loca-th-1200-reto, loca-th-1700-x500, loca-th-1800-x100)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575584|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1100-x1000, loca-th-1200-reto, loca-th-1700-x500, loca-th-1730-x1000)"
   },
   {
    "clave": "repe-2026-12-28-1575585|Results/Both Teams Score|Home/Yes",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1100-x1000, loca-th-1200-reto, loca-th-1230-x100)"
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1100-x1000, loca-th-1200-reto, loca-th-1230-x100, loca-th-1730-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575585|Corners Over Under|Over 8.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1130-x100, loca-th-1230-x100, loca-th-1800-x100)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575586|Match Winner|Away",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1130-x100, loca-th-1500-escudos, loca-th-1430-escudos, loca-th-1800-x100)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575586|Total - Home|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1230-x100, loca-th-1500-escudos, loca-th-1430-escudos)"
   },
   {
    "clave": "bucle-avisos-2026122808",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T08:36",
+ "revisado": "2026-12-28T08:45",
  "historial": [
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos)",
+   "k": "repe-2026-12-28-1575585|Home Player Shots|Santiago Garcia - 2"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-0900-x50, loca-th-1130-x100, loca-th-1300-x50, loca-th-1800-x100)",
+   "k": "repe-2026-12-28-1575586|Home Corners Over/Under|Over 2.5"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1330-x500)",
+   "k": "repe-2026-12-28-1575585|Away Corners Over/Under|Over 3.5"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-0930-x500, loca-th-1030-x500, loca-th-1330-x500, loca-th-1700-x500)",
+   "k": "repe-2026-12-28-1575586|Total - Away|Over 1.5"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1230-x100, loca-th-1400-x50)",
+   "k": "repe-2026-12-28-1575586|Away Corners Over/Under|Over 4.5"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1130-x100, loca-th-1230-x100, loca-th-1800-x100)",
+   "k": "repe-2026-12-28-1575585|Corners Over Under|Over 8.5"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1130-x100, loca-th-1500-escudos, loca-th-1430-escudos, loca-th-1800-x100)",
+   "k": "repe-2026-12-28-1575586|Match Winner|Away"
+  },
+  {
+   "hora": "2026-12-28T08:45",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1230-x100, loca-th-1500-escudos, loca-th-1430-escudos)",
+   "k": "repe-2026-12-28-1575586|Total - Home|Over 0.5"
+  },
   {
    "hora": "2026-12-28T08:05",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1530-escudos, pick-seguro-2, loca-th-1600-escudos)",
@@ -592,46 +676,6 @@
    "hora": "2026-12-27T13:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026122713"
-  },
-  {
-   "hora": "2026-12-27T12:55",
-   "t": "⏰ No ha salido en threads (12:30): 💶 RETO: DE 1€ A 288€ 💶 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-27-loca-th-1230-reto-threads"
-  },
-  {
-   "hora": "2026-12-27T12:24",
-   "t": "⏰ No ha salido en threads (12:00): 🚩 CÓRNERS DEL DÍA 🚩 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-27-loca-th-1200-lista-corners-threads"
-  },
-  {
-   "hora": "2026-12-27T12:03",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122712"
-  },
-  {
-   "hora": "2026-12-27T12:03",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
-   "k": "bucle-cuotas_frescas-2026122712"
-  },
-  {
-   "hora": "2026-12-27T11:53",
-   "t": "⏰ No ha salido en threads (11:30): 🤑💸 LA LOCURA DE x220 🤑💸 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-27-loca-th-1130-x500-threads"
-  },
-  {
-   "hora": "2026-12-27T11:23",
-   "t": "⏰ No ha salido en threads ni instagram (11:00): 🪜 Reto escalera · Día 1/7 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-27-escalera-threads-instagram"
-  },
-  {
-   "hora": "2026-12-27T11:02",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122711"
-  },
-  {
-   "hora": "2026-12-27T11:02",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora",
-   "k": "bucle-cuotas_frescas-2026122711"
   }
  ]
 }
