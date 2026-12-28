@@ -13837,5 +13837,27 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-28-escalera",
+    "fecha": "2026-12-28T11:00",
+    "texto": "🪜 Reto escalera · Día 2/7\n\n⚽ FC Porto – Nacional · 21:45 (Primeira Liga)\n🍀 El Porto no gana por 3 o más goles (Nacional +2,5 hándicap asiático)\n\n🔎 Por qué: el Porto solo ganó por 3+ en 2 de sus 10 últimos en casa y en ninguno de sus 5 últimos partidos (sin Santi Giménez). El Nacional no perdió por 3+ en ninguno de sus 10 últimos fuera (lo peor, 0-2) y en los 6 últimos Porto–Nacional solo hubo un 3-0\n\n📈 Cuota @1,98\n💶 36,00€ → 71,28€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1575584|Asian Handicap|Away +2.5"
+    ],
+    "cuotas": [
+      1.98
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "requiere_ok": true,
+    "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
+    "nota": "proponer_escalera.py 28/12 09:39",
+    "prob_estimada": 0.7
   }
 ]

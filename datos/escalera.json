@@ -79019,7 +79019,152 @@
    ]
   }
  ],
- "actual": null,
+ "actual": {
+  "dia": "2026-12-28",
+  "escalon": 2,
+  "stake": 36.0,
+  "cuota": 1.98,
+  "hora": "11:00",
+  "manual": true,
+  "picks": [
+   {
+    "partido_id": 1575584,
+    "fecha": "2026-12-28T21:45",
+    "liga_id": 94,
+    "competicion": "Primeira Liga",
+    "local": "FC Porto",
+    "visitante": "Nacional",
+    "mercado": "Asian Handicap",
+    "opcion": "Away +2.5",
+    "cuota": 1.98,
+    "texto": "El Porto no gana por 3 o más goles (Nacional +2,5 hándicap asiático)",
+    "detalle": "el Porto solo ganó por 3+ en 2 de sus 10 últimos en casa y en ninguno de sus 5 últimos partidos (sin Santi Giménez). El Nacional no perdió por 3+ en ninguno de sus 10 últimos fuera (lo peor, 0-2) y en los 6 últimos Porto–Nacional solo hubo un 3-0",
+    "manual": true
+   }
+  ],
+  "anterior": {
+   "dia": "2026-12-27",
+   "escalon": 1,
+   "stake": 20.0,
+   "cuota": 1.8,
+   "picks": [
+    {
+     "partido_id": 1557529,
+     "fecha": "2026-12-27T20:00",
+     "liga_id": 39,
+     "competicion": "Premier League",
+     "local": "Crystal Palace",
+     "visitante": "Arsenal",
+     "por_datos": true,
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "cuota": 1.8,
+     "texto": "Ambos marcan en Crystal Palace–Arsenal",
+     "tipo": "equipo",
+     "detalle": "Crystal Palace 9/10 · Arsenal 9/10",
+     "frecuencia": 0.9,
+     "minimo": 0.9,
+     "fuerza": 0.858,
+     "prob_aprendida": 0.858
+    }
+   ],
+   "hora": null,
+   "anterior": {
+    "dia": "2026-12-26",
+    "escalon": 1,
+    "stake": 20.0,
+    "cuota": 1.8,
+    "picks": [
+     {
+      "partido_id": 1557535,
+      "fecha": "2026-12-26T21:00",
+      "liga_id": 39,
+      "competicion": "Premier League",
+      "local": "Newcastle",
+      "visitante": "Manchester City",
+      "por_datos": true,
+      "mercado": "Double Chance",
+      "opcion": "Home/Draw",
+      "cuota": 1.8,
+      "texto": "Newcastle o empate",
+      "tipo": "equipo",
+      "detalle": "Newcastle 7/10 · Manchester City 7/10",
+      "frecuencia": 0.7,
+      "minimo": 0.7,
+      "fuerza": 0.692,
+      "prob_aprendida": 0.692
+     }
+    ],
+    "hora": null,
+    "anterior": {
+     "dia": "2026-12-21",
+     "escalon": 1,
+     "stake": 20.0,
+     "cuota": 1.91,
+     "hora": "11:00",
+     "manual": true,
+     "picks": [
+      {
+       "partido_id": 1570494,
+       "fecha": "2026-12-21T21:00",
+       "liga_id": 140,
+       "competicion": "La Liga",
+       "local": "Athletic Club",
+       "visitante": "Real Betis",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "cuota": 1.91,
+       "texto": "Betis o empate",
+       "detalle": "el Betis solo ha perdido 1 de sus últimos 10 partidos fuera de casa y lleva 7 seguidos sin perder como visitante. El Athletic no ha ganado 7 de sus últimos 10 en San Mamés.",
+       "manual": true
+      }
+     ],
+     "anterior": {
+      "dia": "2026-12-20",
+      "escalon": 2,
+      "stake": 37.0,
+      "cuota": 1.95,
+      "hora": "11:00",
+      "manual": true,
+      "picks": [
+       {
+        "partido_id": 1550242,
+        "fecha": "2026-12-20T18:00",
+        "liga_id": 135,
+        "competicion": "Serie A",
+        "local": "Genoa",
+        "visitante": "Udinese",
+        "mercado": "Both Teams Score",
+        "opcion": "Yes",
+        "cuota": 1.95,
+        "texto": "Ambos marcan",
+        "manual": true
+       }
+      ],
+      "resultado": "roja",
+      "aciertos": [
+       false
+      ],
+      "nota": "la publicada de verdad (2026-12-20-escalera-r1, mensaje 946): Genoa 0-2 Udinese"
+     },
+     "nota": "propuesta de Claude (proponer_escalera.py), en espera de OK",
+     "resultado": "roja",
+     "aciertos": [
+      false
+     ]
+    },
+    "resultado": "roja",
+    "aciertos": [
+     false
+    ]
+   },
+   "resultado": "verde",
+   "aciertos": [
+    true
+   ]
+  },
+  "nota": "propuesta de Claude (proponer_escalera.py), en espera de OK"
+ },
  "correccion_manual": {
   "fecha": "2026-10-25",
   "motivo": "Continuar el reto manual ganado de Marcos; no reiniciar desde 20",
