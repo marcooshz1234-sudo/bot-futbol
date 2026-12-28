@@ -1,270 +1,4 @@
 {
-  "2026-11-28": {
-    "dia": "2026-11-28",
-    "total": 41,
-    "cuentas": {
-      "verde": 8,
-      "rojo": 31,
-      "pendiente": 2,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 2
-    },
-    "combis": [
-      {
-        "id": "2026-11-28-ganadores-laliga",
-        "titulo": "🏆 LALIGA - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-0020-x100",
-        "titulo": "🧨 COMBI POR 38,42 🧨",
-        "estado": "rojo",
-        "cuota": 38.42
-      },
-      {
-        "id": "2026-11-28-loca-th-0040-ganaambos",
-        "titulo": "⚽🏆 GANA Y AMBOS MARCAN ⚽🏆",
-        "estado": "rojo",
-        "cuota": 32.5
-      },
-      {
-        "id": "2026-11-28-ganadores-premier",
-        "titulo": "🏆 PREMIER LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-ganadores-resto",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-0300-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-0400-duelo",
-        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "rojo",
-        "cuota": 3.15
-      },
-      {
-        "id": "2026-11-28-loca-th-0500-x50",
-        "titulo": "💰🚀 COMBI x45,75 💰🚀",
-        "estado": "rojo",
-        "cuota": 45.75
-      },
-      {
-        "id": "2026-11-28-loca-th-0600-hora",
-        "titulo": "⏳ TODO A LAS 20:45 ⏳",
-        "estado": "rojo",
-        "cuota": 10.23
-      },
-      {
-        "id": "2026-11-28-loca-th-0700-tapados",
-        "titulo": "🐶 LA DE LOS TAPADOS 🐶",
-        "estado": "rojo",
-        "cuota": 11.55
-      },
-      {
-        "id": "2026-11-28-loca-th-0800-x500",
-        "titulo": "🤑💸 COMBI x47,65 🤑💸",
-        "estado": "rojo",
-        "cuota": 47.65
-      },
-      {
-        "id": "2026-11-28-loca-th-0900-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-0920-empates",
-        "titulo": "😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨",
-        "estado": "rojo",
-        "cuota": 40.84
-      },
-      {
-        "id": "2026-11-28-loca-th-1000-escudos",
-        "titulo": "⚡ COMBI FSV MAINZ 05 – UNION BERLIN ⚡",
-        "estado": "rojo",
-        "cuota": 2.73
-      },
-      {
-        "id": "2026-11-28-pick-seguro",
-        "titulo": "Malaga marca",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-28-escalera",
-        "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-pick-extra-hamburgo",
-        "titulo": "Más de 1,5 goles en la 2.ª parte",
-        "estado": "rojo",
-        "cuota": 1.53
-      },
-      {
-        "id": "2026-11-28-combi-500",
-        "titulo": "Vamos con la combi del día familia 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-pick-seguro-3",
-        "titulo": "Le Mans marca",
-        "estado": "pendiente",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-28-pick-extra-frosinone",
-        "titulo": "Gana el Frosinone",
-        "estado": "verde",
-        "cuota": 1.48
-      },
-      {
-        "id": "2026-11-28-pick-seguro-4",
-        "titulo": "Gana el Leeds",
-        "estado": "verde",
-        "cuota": 1.45
-      },
-      {
-        "id": "2026-11-28-loca-th-1400-escudos",
-        "titulo": "💥 COMBI ANGERS – LENS 💥",
-        "estado": "rojo",
-        "cuota": 4.35
-      },
-      {
-        "id": "2026-11-28-loca-th-1420-escudos",
-        "titulo": "🔥 COMBI VFB STUTTGART – EINTRACHT FRANKFURT 🔥",
-        "estado": "verde",
-        "cuota": 4.91
-      },
-      {
-        "id": "2026-11-28-loca-th-1440-escudos",
-        "titulo": "🔥 COMBI IPSWICH – ASTON VILLA 🔥",
-        "estado": "rojo",
-        "cuota": 8.39
-      },
-      {
-        "id": "2026-11-28-estrella-1575235",
-        "titulo": "Hoy hay partidazo: Hamburger SV 🆚 Bayern München 🇩🇪⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-1520-reto",
-        "titulo": "💶 RETO: DE 1€ A 482€ 💶",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-1540-tiros",
-        "titulo": "🎯 COMBI DE TIROS · MALAGA vs ATHLETIC CLUB 🎯",
-        "estado": "rojo",
-        "cuota": 2.78
-      },
-      {
-        "id": "2026-11-28-loca-th-1620-duelo",
-        "titulo": "🤺 EL DUELO DE TIROS 🤺",
-        "estado": "rojo",
-        "cuota": 2.24
-      },
-      {
-        "id": "2026-11-28-loca-th-1640-escudos",
-        "titulo": "💥 COMBI LE HAVRE – STRASBOURG 💥",
-        "estado": "verde",
-        "cuota": 3.38
-      },
-      {
-        "id": "2026-11-28-loca-th-1700-x100",
-        "titulo": "🧨 COMBI POR 70,35 🧨",
-        "estado": "rojo",
-        "cuota": 70.35
-      },
-      {
-        "id": "2026-11-28-loca-th-1740-x50",
-        "titulo": "🤑💸 COMBI x45,15 🤑💸",
-        "estado": "rojo",
-        "cuota": 45.15
-      },
-      {
-        "id": "2026-11-28-estrella-1575231",
-        "titulo": "Hoy hay partidazo: VfB Stuttgart 🆚 Eintracht Frankfurt 🇩🇪⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-pick-seguro-2",
-        "titulo": "Gana el Nice",
-        "estado": "verde",
-        "cuota": 1.73
-      },
-      {
-        "id": "2026-11-28-loca-th-1820-x500",
-        "titulo": "🎰 COMBI x561 🎰",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-1840-x1000",
-        "titulo": "🧨 COMBI x1.862 🧨",
-        "estado": "rojo",
-        "cuota": 1.862
-      },
-      {
-        "id": "2026-11-28-loca-th-1900-x100",
-        "titulo": "🤑 COMBI POR 245 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-28-loca-th-2000-x50",
-        "titulo": "🤑💸 LA DE x51,20 🤑💸",
-        "estado": "rojo",
-        "cuota": 51.2
-      },
-      {
-        "id": "2026-11-28-pick-extra-huijsen",
-        "titulo": "Huijsen comete 1+ falta",
-        "estado": "rojo",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-29-loca-th-noche-2100-x100",
-        "titulo": "🤑💸 LA CENTENARIA x44,48 🤑💸",
-        "estado": "pendiente",
-        "cuota": 44.48
-      },
-      {
-        "id": "2026-11-29-loca-th-noche-2200-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-noche-2330-escudos",
-        "titulo": "💥 COMBI SC FREIBURG – RB LEIPZIG 💥",
-        "estado": "verde",
-        "cuota": 9.44
-      }
-    ],
-    "picks": {
-      "verde": 64,
-      "rojo": 56,
-      "total": 122
-    },
-    "texto": "📊 BALANCE DEL SÁBADO: 8 DE 39 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🧨 COMBI POR 38,42 🧨 · 38,42\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 32,50\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 3,15\n❌ 💰🚀 COMBI x45,75 💰🚀 · 45,75\n❌ ⏳ TODO A LAS 20:45 ⏳ · 10,23\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 11,55\n❌ 🤑💸 COMBI x47,65 🤑💸 · 47,65\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 😮‍💨 LA COMBI DE LOS EMPATES 😮‍💨 · 40,84\n❌ ⚡ COMBI FSV MAINZ 05 – UNION BERLIN ⚡ · 2,73\n✅ Malaga marca · 1,50\n✅ 🪜 Reto escalera · Día 1/7\n❌ Más de 1,5 goles en la 2.ª parte · 1,53\n❌ Vamos con la combi del día familia 🔥\n⏳ Le Mans marca · 1,50 · pendiente\n✅ Gana el Frosinone · 1,48\n✅ Gana el Leeds · 1,45\n❌ 💥 COMBI ANGERS – LENS 💥 · 4,35\n✅ 🔥 COMBI VFB STUTTGART – EINTRACHT FRANKFURT 🔥 · 4,91\n❌ 🔥 COMBI IPSWICH – ASTON VILLA 🔥 · 8,39\n❌ Hoy hay partidazo: Hamburger SV 🆚 Bayern München 🇩🇪⭐\n❌ 💶 RETO: DE 1€ A 482€ 💶\n❌ 🎯 COMBI DE TIROS · MALAGA vs ATHLETIC CLUB 🎯 · 2,78\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,24\n✅ 💥 COMBI LE HAVRE – STRASBOURG 💥 · 3,38\n❌ 🧨 COMBI POR 70,35 🧨 · 70,35\n❌ 🤑💸 COMBI x45,15 🤑💸 · 45,15\n❌ Hoy hay partidazo: VfB Stuttgart 🆚 Eintracht Frankfurt 🇩🇪⭐\n✅ Gana el Nice · 1,73\n❌ 🎰 COMBI x561 🎰\n❌ 🧨 COMBI x1.862 🧨 · 1,86\n❌ 🤑 COMBI POR 245 🤑\n❌ 🤑💸 LA DE x51,20 🤑💸 · 51,20\n❌ Huijsen comete 1+ falta · 1,50\n⏳ 🤑💸 LA CENTENARIA x44,48 🤑💸 · 44,48 · pendiente\n❌ ⚽ AMBOS MARCAN MAÑANA ⚽\n✅ 💥 COMBI SC FREIBURG – RB LEIPZIG 💥 · 9,44\n\n✅ 8 acertadas · ❌ 31 falladas · ⏳ 2 sin resolver"
-  },
   "2026-11-29": {
     "dia": "2026-11-29",
     "total": 43,
@@ -5920,5 +5654,31 @@
       "total": 0
     },
     "texto": "📊 BALANCE DEL LUNES: 1 DE 2 EN VERDE 📊\n\n⏳ 🎰 COMBI x31,99 🎰 · 31,99 · pendiente\n⏳ 🧨 LA LOCURA DE x399 🧨 · pendiente\n⏳ 💰🚀 COMBI x49,00 💰🚀 · 49,00 · pendiente\n⏳ 💰🚀 COMBI x302 💰🚀 · pendiente\n⏳ 🤑 COMBI x505 🤑 · pendiente\n⏳ 🤑💸 COMBI POR 108 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 683€ 💶 · pendiente\n⏳ 💰🚀 COMBI POR 187 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x29,95 💰🚀 · 29,95 · pendiente\n⏳ 🎰 COMBI x399 🎰 · pendiente\n⏳ 🎰 COMBI x52,35 🎰 · 52,35 · pendiente\n⏳ Miguel Baeza: 1+ tiro · 1,67 · pendiente\n⏳ 🧨 COMBI x272 🧨 · pendiente\n⏳ 🧨 COMBI x505 🧨 · pendiente\n⏳ 🧨 COMBI POR 125 🧨 · pendiente\n⏳ Sergio Barcia: 1+ tiro · 1,57 · pendiente\n⏳ 🎰 LA CENTENARIA x154 🎰 · pendiente\n⏳ 🎰 COMBI x29,95 🎰 · 29,95 · pendiente\n⏳ 🧨 COMBI x438 🧨 · pendiente\n⏳ 🎰 LA DE x52,35 🎰 · 52,35 · pendiente\n⏳ 🚨 COMBI MARITIMO – SC BRAGA 🚨 · 9,51 · pendiente\n⏳ 💥 COMBI MARITIMO – SC BRAGA 💥 · 9,51 · pendiente\n⏳ 🚨 COMBI GIL VICENTE – AROUCA 🚨 · 3,45 · pendiente\n⏳ 💰🚀 COMBI x251 💰🚀 · pendiente\n⏳ 🤑 LA MILLONARIA x818 🤑 · pendiente\n✅ Arouca marca · 1,40\n❌ 🤑 LA CENTENARIA x109 🤑\n⏳ 🧨 COMBI x25,14 🧨 · 25,14 · pendiente\n\n✅ 1 acertadas · ❌ 1 falladas · ⏳ 26 sin resolver"
+  },
+  "2026-12-29": {
+    "dia": "2026-12-29",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-29-loca-th-0030-x50",
+        "titulo": "🎰 LA DE x24,81 🎰",
+        "estado": "pendiente",
+        "cuota": 24.81
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 6
+    },
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
