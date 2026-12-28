@@ -12545,5 +12545,25 @@
    "cuota_bet365": 1.65,
    "prob_cuota": 0.606
   }
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48519",
+  "dia": "2026-12-29",
+  "local": "Casa Pia",
+  "visitante": "Famalicao",
+  "partido_id": 1575582,
+  "texto": "Gana el Casa Pia",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Primeira Liga",
+   "cuota_bet365": 3.1,
+   "prob_cuota": 0.323
+  }
  }
 ]

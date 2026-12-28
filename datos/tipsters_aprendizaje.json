@@ -19,7 +19,7 @@
    "prob_cuota": 0.311
   },
   "Tipster Pérez": {
-   "n": 40,
+   "n": 41,
    "verdes": 10,
    "rojos": 8,
    "nulos": 0,
@@ -276,7 +276,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 78,
+   "n": 79,
    "verdes": 52,
    "rojos": 21,
    "nulos": 0,
@@ -2518,11 +2518,18 @@
    "unidades": 0.95,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.513
+  },
+  "Casa Pia": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 288,
+   "n": 289,
    "verdes": 129,
    "rojos": 64,
    "nulos": 0,
@@ -2632,7 +2639,7 @@
    "prob_cuota": 29.862
   },
   "?": {
-   "n": 47,
+   "n": 48,
    "verdes": 27,
    "rojos": 10,
    "nulos": 0,
@@ -2766,6 +2773,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.552
   },
+  "Primeira Liga": {
+   "n": 3,
+   "verdes": 2,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.03,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.325
+  },
   "League Cup": {
    "n": 3,
    "verdes": 1,
@@ -2792,15 +2808,6 @@
    "unidades": -2.0,
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.456
-  },
-  "Primeira Liga": {
-   "n": 2,
-   "verdes": 2,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.03,
-   "resueltos_con_cuota": 2,
-   "prob_cuota": 1.325
   },
   "Liga I": {
    "n": 2,
@@ -2848,7 +2855,7 @@
    "prob_cuota": 44.911
   },
   "local": {
-   "n": 127,
+   "n": 128,
    "verdes": 82,
    "rojos": 36,
    "nulos": 0,
@@ -2868,7 +2875,7 @@
  },
  "por_que": {
   "—": {
-   "n": 393,
+   "n": 394,
    "verdes": 132,
    "rojos": 77,
    "nulos": 0,
@@ -2942,7 +2949,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 450,
+   "n": 451,
    "verdes": 164,
    "rojos": 84,
    "nulos": 0,
