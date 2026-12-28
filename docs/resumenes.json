@@ -5735,14 +5735,14 @@
   },
   "2026-12-28": {
     "dia": "2026-12-28",
-    "total": 19,
+    "total": 20,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 19,
+      "pendiente": 20,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 19
+      "sin_resolver": 20
     },
     "combis": [
       {
@@ -5858,13 +5858,19 @@
         "titulo": "🧨 COMBI x438 🧨",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-28-loca-th-1400-x50",
+        "titulo": "🎰 LA DE x52,35 🎰",
+        "estado": "pendiente",
+        "cuota": 52.35
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 24
+      "total": 5
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI x31,99 🎰 · 31,99 · pendiente\n⏳ 🧨 LA LOCURA DE x399 🧨 · pendiente\n⏳ 💰🚀 COMBI x49,00 💰🚀 · 49,00 · pendiente\n⏳ 💰🚀 COMBI x302 💰🚀 · pendiente\n⏳ 🤑 COMBI x505 🤑 · pendiente\n⏳ 🤑💸 COMBI POR 108 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 683€ 💶 · pendiente\n⏳ 💰🚀 COMBI POR 187 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x29,95 💰🚀 · 29,95 · pendiente\n⏳ 🎰 COMBI x399 🎰 · pendiente\n⏳ 🎰 COMBI x52,35 🎰 · 52,35 · pendiente\n⏳ Miguel Baeza: 1+ tiro · 1,67 · pendiente\n⏳ 🧨 COMBI x272 🧨 · pendiente\n⏳ 🧨 COMBI x505 🧨 · pendiente\n⏳ 🧨 COMBI POR 125 🧨 · pendiente\n⏳ Sergio Barcia: 1+ tiro · 1,57 · pendiente\n⏳ 🎰 LA CENTENARIA x154 🎰 · pendiente\n⏳ 🎰 COMBI x29,95 🎰 · 29,95 · pendiente\n⏳ 🧨 COMBI x438 🧨 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI x31,99 🎰 · 31,99 · pendiente\n⏳ 🧨 LA LOCURA DE x399 🧨 · pendiente\n⏳ 💰🚀 COMBI x49,00 💰🚀 · 49,00 · pendiente\n⏳ 💰🚀 COMBI x302 💰🚀 · pendiente\n⏳ 🤑 COMBI x505 🤑 · pendiente\n⏳ 🤑💸 COMBI POR 108 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 683€ 💶 · pendiente\n⏳ 💰🚀 COMBI POR 187 💰🚀 · pendiente\n⏳ 💰🚀 COMBI x29,95 💰🚀 · 29,95 · pendiente\n⏳ 🎰 COMBI x399 🎰 · pendiente\n⏳ 🎰 COMBI x52,35 🎰 · 52,35 · pendiente\n⏳ Miguel Baeza: 1+ tiro · 1,67 · pendiente\n⏳ 🧨 COMBI x272 🧨 · pendiente\n⏳ 🧨 COMBI x505 🧨 · pendiente\n⏳ 🧨 COMBI POR 125 🧨 · pendiente\n⏳ Sergio Barcia: 1+ tiro · 1,57 · pendiente\n⏳ 🎰 LA CENTENARIA x154 🎰 · pendiente\n⏳ 🎰 COMBI x29,95 🎰 · 29,95 · pendiente\n⏳ 🧨 COMBI x438 🧨 · pendiente\n⏳ 🎰 LA DE x52,35 🎰 · 52,35 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
   }
 }
