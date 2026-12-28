@@ -1,10 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 27/12/2026 23:12 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 28/12/2026 05:21 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Domingo 27/12
-- 21:30 · Segunda Liga · [Farense – Portimonense](informes/2026-12-27_farense-vs-portimonense.md) · 1X2: 2.20 / 3.00 / 3.10
 
 ## Lunes 28/12
 - 19:00 · Primeira Liga · [Maritimo – SC Braga](informes/2026-12-28_maritimo-vs-sc-braga.md) · 1X2: 5.00 / 3.80 / 1.65
