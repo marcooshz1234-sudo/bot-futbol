@@ -13859,5 +13859,16 @@
     "aviso": "🪜 Escalera de hoy. Sale cuando le des a ✅ Publicar.",
     "nota": "proponer_escalera.py 28/12 09:39",
     "prob_estimada": 0.7
+  },
+  {
+    "id": "2026-12-28-verde-auto-2026-12-28-pick-seguro-2",
+    "fecha": "2026-12-28T20:21",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Arouca marca\n\n📈 Cuota @1,40",
+    "foto": "publicaciones/media/2026-12-28-verde-auto-2026-12-28-pick-seguro-2.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-28-pick-seguro-2"
   }
 ]
