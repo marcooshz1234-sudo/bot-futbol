@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-28",
  "vistos": {
-  "claves-2026-12-20": "2026-12-26T00:43",
   "redes-2026-12-26-loca-th-0030-x100-threads": "2026-12-26T00:53",
   "bucle-avisos-2026122601": "2026-12-26T01:04",
   "bucle-combis_semana-2026122601": "2026-12-26T01:04",
@@ -255,7 +254,8 @@
   "bucle-avisos-2026122822": "2026-12-28T22:09",
   "bucle-avisos-2026122823": "2026-12-28T23:00",
   "repe-2026-12-29-1557542|Total - Home|Over 0.5": "2026-12-29T00:02",
-  "bucle-avisos-2026122900": "2026-12-29T00:02"
+  "bucle-avisos-2026122900": "2026-12-29T00:02",
+  "redes-2026-12-29-loca-th-0030-x50-threads": "2026-12-29T00:52"
  },
  "abiertos": [
   {
@@ -267,6 +267,10 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Os dejo el pick, familia 👇"
   },
   {
+   "clave": "redes-2026-12-29-loca-th-0030-x50-threads",
+   "t": "⏰ No ha salido en threads (00:30): 🎰 LA DE x24,81 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+  },
+  {
    "clave": "bucle-avisos-2026122900",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
@@ -275,8 +279,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T00:43",
+ "revisado": "2026-12-29T00:52",
  "historial": [
+  {
+   "hora": "2026-12-29T00:52",
+   "t": "⏰ No ha salido en threads (00:30): 🎰 LA DE x24,81 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-29-loca-th-0030-x50-threads"
+  },
   {
    "hora": "2026-12-29T00:02",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-noche-2100-x50, loca-th-0030-x50)",
@@ -571,11 +580,6 @@
    "hora": "2026-12-28T04:00",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122804"
-  },
-  {
-   "hora": "2026-12-28T03:20",
-   "t": "⏰ No ha salido en threads (03:00): 💰🚀 COMBI x302 💰🚀 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-28-loca-th-0300-x500-threads"
   }
  ]
 }
