@@ -5735,14 +5735,14 @@
   },
   "2026-12-28": {
     "dia": "2026-12-28",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5774,13 +5774,19 @@
         "titulo": "🤑 COMBI x505 🤑",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-28-loca-th-0500-x100",
+        "titulo": "🤑💸 COMBI POR 108 🤑💸",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 18
+      "total": 20
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI x31,99 🎰 · 31,99 · pendiente\n⏳ 🧨 LA LOCURA DE x399 🧨 · pendiente\n⏳ 💰🚀 COMBI x49,00 💰🚀 · 49,00 · pendiente\n⏳ 💰🚀 COMBI x302 💰🚀 · pendiente\n⏳ 🤑 COMBI x505 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI x31,99 🎰 · 31,99 · pendiente\n⏳ 🧨 LA LOCURA DE x399 🧨 · pendiente\n⏳ 💰🚀 COMBI x49,00 💰🚀 · 49,00 · pendiente\n⏳ 💰🚀 COMBI x302 💰🚀 · pendiente\n⏳ 🤑 COMBI x505 🤑 · pendiente\n⏳ 🤑💸 COMBI POR 108 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
