@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-28",
  "vistos": {
-  "bucle-avisos-2026122522": "2026-12-25T22:00",
-  "bucle-combis_semana-2026122522": "2026-12-25T22:00",
-  "bucle-cuotas_frescas-2026122522": "2026-12-25T22:00",
   "redes-2026-12-26-loca-th-noche-2200-x50-threads": "2026-12-25T22:20",
   "redes-2026-12-26-loca-th-noche-2230-hora-threads": "2026-12-25T22:52",
   "prensa-1557532-4c4b1c99": "2026-12-25T23:01",
@@ -287,7 +284,8 @@
   "bucle-avisos-2026122819": "2026-12-28T19:06",
   "bucle-avisos-2026122820": "2026-12-28T20:07",
   "bucle-avisos-2026122821": "2026-12-28T21:10",
-  "redes-2026-12-29-loca-th-noche-2100-x50-threads": "2026-12-28T21:20"
+  "redes-2026-12-29-loca-th-noche-2100-x50-threads": "2026-12-28T21:20",
+  "bucle-avisos-2026122822": "2026-12-28T22:09"
  },
  "abiertos": [
   {
@@ -307,16 +305,21 @@
    "t": "📏 Regla (estrella): Match Winner|Away: a ese equipo le falta su estrella · «Os dejo el pick, familia 👇» (10:30)"
   },
   {
-   "clave": "bucle-avisos-2026122821",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2026122822",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T21:59",
+ "revisado": "2026-12-28T22:09",
  "historial": [
+  {
+   "hora": "2026-12-28T22:09",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122822"
+  },
   {
    "hora": "2026-12-28T21:20",
    "t": "⏰ No ha salido en threads (21:00): 🧨 COMBI x25,14 🧨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -611,11 +614,6 @@
    "hora": "2026-12-28T02:08",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122802"
-  },
-  {
-   "hora": "2026-12-28T01:29",
-   "t": "⏰ No ha salido en threads (01:00): 🧨 LA LOCURA DE x399 🧨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-28-loca-th-0100-x500-threads"
   }
  ]
 }
