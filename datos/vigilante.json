@@ -331,12 +331,12 @@
    "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos, loca-th-1830-escudos)"
   },
   {
-   "clave": "repe-2026-12-28-1575585|Total - Away|Over 0.5",
-   "t": "🔁 28/12: el mismo pronóstico en 5 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos, pick-seguro-2, loca-th-1830-escudos)"
-  },
-  {
    "clave": "repe-2026-12-28-1575585|Home Player Shots|Santiago Garcia - 2",
    "t": "🔁 28/12: el mismo pronóstico en 4 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos, loca-th-1830-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-28-1575585|Total - Away|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 5 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos, pick-seguro-2, loca-th-1830-escudos)"
   },
   {
    "clave": "bucle-avisos-2026122815",
@@ -347,7 +347,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T15:23",
+ "revisado": "2026-12-28T15:32",
  "historial": [
   {
    "hora": "2026-12-28T15:23",
