@@ -1,7 +1,7 @@
 # Birmingham – Cardiff
 **Championship** · Regular Season - 24 · 29/12/2026 21:00 (hora España) · St. Andrew's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 17:45._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
 
 ## Cuotas Bet365
 _Actualizadas: 28/12 13:51_

@@ -1,11 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 28/12/2026 17:45 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 29/12/2026 00:02 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Lunes 28/12
-- 19:00 · Primeira Liga · [Maritimo – SC Braga](informes/2026-12-28_maritimo-vs-sc-braga.md) · 1X2: 5.00 / 3.80 / 1.65
-- 19:45 · Primeira Liga · [GIL Vicente – Arouca](informes/2026-12-28_gil-vicente-vs-arouca.md) · 1X2: 2.05 / 3.40 / 3.60
 - 21:45 · Primeira Liga · [FC Porto – Nacional](informes/2026-12-28_fc-porto-vs-nacional.md) · 1X2: 1.10 / 10.00 / 17.00
 
 ## Martes 29/12
@@ -131,3 +129,13 @@ _Actualizado el 28/12/2026 17:45 (hora España). Partidos guardados en la base d
 - 19:00 · Segunda Liga · [Vizela – Leixoes](informes/2027-01-04_vizela-vs-leixoes.md)
 - 21:00 · LaLiga · [Real Betis – Alaves](informes/2027-01-04_real-betis-vs-alaves.md)
 - 21:15 · Primeira Liga · [Estoril – Maritimo](informes/2027-01-04_estoril-vs-maritimo.md)
+
+## Martes 05/01
+- 18:30 · Serie A · [Genoa – Monza](informes/2027-01-05_genoa-vs-monza.md)
+- 18:30 · Serie A · [Venezia – AS Roma](informes/2027-01-05_venezia-vs-as-roma.md)
+- 20:30 · Premier League · [Arsenal – Brentford](informes/2027-01-05_arsenal-vs-brentford.md)
+- 20:30 · Premier League · [Everton – Aston Villa](informes/2027-01-05_everton-vs-aston-villa.md)
+- 20:30 · Premier League · [Brighton – Bournemouth](informes/2027-01-05_brighton-vs-bournemouth.md)
+- 20:30 · Premier League · [Nottingham Forest – Hull City](informes/2027-01-05_nottingham-forest-vs-hull-city.md)
+- 20:45 · Serie A · [AC Milan – Fiorentina](informes/2027-01-05_ac-milan-vs-fiorentina.md)
+- 21:15 · Premier League · [Sunderland – Liverpool](informes/2027-01-05_sunderland-vs-liverpool.md)

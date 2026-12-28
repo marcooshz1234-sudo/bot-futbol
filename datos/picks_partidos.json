@@ -1,129 +1,4 @@
 {
- "2026-12-27": [
-  {
-   "partido_id": 1557534,
-   "fecha": "2026-12-27T17:30",
-   "local": "Manchester United",
-   "visitante": "Nottingham Forest",
-   "liga": "Premier",
-   "datos": [
-    "Los partidos del Manchester United llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Nottingham Forest llevan 2,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1557534|Total Corners (1st Half)|Over 3.5",
-     "texto": "Más de 3,5 córners en la 1ª parte en Manchester United–Nottingham Forest",
-     "cuota": 1.4,
-     "prob": 0.54
-    },
-    {
-     "sel": "1557534|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Manchester United–Nottingham Forest",
-     "cuota": 1.8,
-     "prob": 0.51
-    },
-    {
-     "sel": "1557534|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Manchester United–Nottingham Forest",
-     "cuota": 1.44,
-     "prob": 0.48
-    },
-    {
-     "sel": "1557534|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Manchester United–Nottingham Forest",
-     "cuota": 1.5,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1576579,
-   "fecha": "2026-12-27T19:00",
-   "local": "Felgueiras 1932",
-   "visitante": "Academica",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Academica ha marcado en 7 de sus últimos 10.",
-    "El Felgueiras 1932 ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Felgueiras 1932 llevan 3,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576579|Total - Away|Over 0.5",
-     "texto": "Academica marca",
-     "cuota": 1.4,
-     "prob": 0.51
-    }
-   ]
-  },
-  {
-   "partido_id": 1557529,
-   "fecha": "2026-12-27T20:00",
-   "local": "Crystal Palace",
-   "visitante": "Arsenal",
-   "liga": "Premier",
-   "datos": [
-    "El Crystal Palace ha marcado en sus 10 últimos.",
-    "El Arsenal ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Crystal Palace llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).",
-    "El Arsenal ha marcado 2 o más en 6 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1557529|Total - Home|Over 0.5",
-     "texto": "Crystal Palace marca",
-     "cuota": 1.66,
-     "prob": 0.6
-    },
-    {
-     "sel": "1557529|Home Corners Over/Under|Over 2.5",
-     "texto": "Crystal Palace hace más de 2,5 córners",
-     "cuota": 1.44,
-     "prob": 0.58
-    },
-    {
-     "sel": "1557529|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Crystal Palace–Arsenal",
-     "cuota": 1.8,
-     "prob": 0.44
-    },
-    {
-     "sel": "1557529|Total - Away|Over 1.5",
-     "texto": "Arsenal marca 2 o más",
-     "cuota": 1.44,
-     "prob": 0.39
-    }
-   ]
-  },
-  {
-   "partido_id": 1576582,
-   "fecha": "2026-12-27T21:30",
-   "local": "Farense",
-   "visitante": "Portimonense",
-   "liga": "Segunda Liga",
-   "datos": [
-    "El Portimonense ha marcado en 4 de sus últimos 10.",
-    "El Farense ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Farense llevan 1,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1576582|Total - Away|Over 0.5",
-     "texto": "Portimonense marca",
-     "cuota": 1.44,
-     "prob": 0.48
-    },
-    {
-     "sel": "1576582|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Farense–Portimonense",
-     "cuota": 1.73,
-     "prob": 0.47
-    }
-   ]
-  }
- ],
  "2026-12-29": [
   {
    "partido_id": 1563370,
@@ -154,7 +29,7 @@
     {
      "sel": "1563370|Total - Away|Over 0.5",
      "texto": "Blackburn marca",
-     "cuota": 1.57,
+     "cuota": 1.61,
      "prob": 0.47
     }
    ]
@@ -273,7 +148,7 @@
      "sel": "1557542|Total - Home|Over 0.5",
      "texto": "Hull City marca",
      "cuota": 1.53,
-     "prob": 0.6
+     "prob": 0.61
     },
     {
      "sel": "1557542|Corners 1x2|Away",
@@ -333,8 +208,7 @@
     "El Derby ha marcado en 6 de sus últimos 10.",
     "El Sheffield Utd ha encajado en 7 de sus últimos 10.",
     "Los partidos del Derby llevan 2,1 goles de media (últimos 8).",
-    "El Derby no ha perdido en 6 de sus últimos 10.",
-    "El Sheffield Utd solo ha ganado 1 de sus últimos 5."
+    "Los partidos del Sheffield Utd llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -342,18 +216,6 @@
      "texto": "Derby marca",
      "cuota": 1.4,
      "prob": 0.64
-    },
-    {
-     "sel": "1563362|Home Corners Over/Under|Over 3.5",
-     "texto": "Derby hace más de 3,5 córners",
-     "cuota": 1.36,
-     "prob": 0.6
-    },
-    {
-     "sel": "1563362|Double Chance|Home/Draw",
-     "texto": "Derby o empate",
-     "cuota": 1.66,
-     "prob": 0.47
     },
     {
      "sel": "1563362|Both Teams Score|Yes",
@@ -372,7 +234,9 @@
    "datos": [
     "El West Brom ha ganado 6 de sus últimos 10.",
     "El Preston no ha ganado en 8 de sus últimos 10.",
-    "El West Brom no ha perdido en casa en sus últimos 6 partidos (4V 2E)."
+    "El West Brom no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
+    "El Preston ha marcado en 8 de sus últimos 10.",
+    "El West Brom ha encajado en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -390,8 +254,14 @@
     {
      "sel": "1563369|Match Winner|Home",
      "texto": "Gana el West Brom",
-     "cuota": 1.38,
+     "cuota": 1.44,
      "prob": 0.5
+    },
+    {
+     "sel": "1563369|Total - Away|Over 0.5",
+     "texto": "Preston marca",
+     "cuota": 1.8,
+     "prob": 0.45
     }
    ]
   },
@@ -402,11 +272,11 @@
    "visitante": "Bolton",
    "liga": "Championship",
    "datos": [
-    "Un futbolista inglés, suspendido con efecto inmediato tras ser acusado de violación (Lente Desportiva)",
+    "El Middlesbrough ha marcado 2 o más en 5 de sus últimos 10.",
+    "El Bolton ha encajado 2 o más en 5 de sus últimos 10.",
+    "Los partidos del Middlesbrough llevan 2,0 goles de media (últimos 8).",
     "El Middlesbrough ha ganado 6 de sus últimos 10.",
-    "El Bolton no ha ganado en 5 de sus últimos 10.",
-    "El Middlesbrough no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
-    "El Bolton ha marcado en sus 10 últimos."
+    "El Bolton no ha ganado en 5 de sus últimos 10."
    ],
    "picks": [
     {
@@ -414,6 +284,12 @@
      "texto": "Bolton hace más de 2,5 córners",
      "cuota": 1.36,
      "prob": 0.6
+    },
+    {
+     "sel": "1563363|Total - Home|Over 1.5",
+     "texto": "Middlesbrough marca 2 o más",
+     "cuota": 1.36,
+     "prob": 0.54
     },
     {
      "sel": "1563363|Match Winner|Home",
@@ -424,7 +300,7 @@
     {
      "sel": "1563363|Total - Away|Over 0.5",
      "texto": "Bolton marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "prob": 0.48
     }
    ]
@@ -466,7 +342,9 @@
    "datos": [
     "El Lincoln no ha ganado fuera en sus últimos 6 partidos.",
     "El Lincoln solo ha ganado 1 de sus últimos 5.",
-    "El Burnley no ha perdido en 7 de sus últimos 10."
+    "El Lincoln ha marcado en 6 de sus últimos 10.",
+    "El Burnley ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Burnley llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -482,8 +360,8 @@
      "prob": 0.55
     },
     {
-     "sel": "1563361|Double Chance|Home/Draw",
-     "texto": "Burnley o empate",
+     "sel": "1563361|Total - Away|Over 0.5",
+     "texto": "Lincoln marca",
      "cuota": 1.36,
      "prob": 0.5
     },
@@ -516,8 +394,8 @@
     {
      "sel": "1563364|Total - Away|Over 0.5",
      "texto": "Portsmouth marca",
-     "cuota": 1.44,
-     "prob": 0.48
+     "cuota": 1.5,
+     "prob": 0.47
     }
    ]
   },
@@ -541,16 +419,16 @@
      "prob": 0.53
     },
     {
+     "sel": "1563359|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Birmingham–Cardiff",
+     "cuota": 1.44,
+     "prob": 0.52
+    },
+    {
      "sel": "1563359|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Birmingham–Cardiff",
      "cuota": 1.66,
      "prob": 0.52
-    },
-    {
-     "sel": "1563359|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Birmingham–Cardiff",
-     "cuota": 1.44,
-     "prob": 0.51
     }
    ]
   },
@@ -585,6 +463,12 @@
      "texto": "Manchester City hace más córners",
      "cuota": 1.5,
      "prob": 0.47
+    },
+    {
+     "sel": "1557540|Total - Away|Over 1.5",
+     "texto": "Manchester City marca 2 o más",
+     "cuota": 1.57,
+     "prob": 0.38
     }
    ]
   },
@@ -731,5 +615,6 @@
  ],
  "2026-12-30": [],
  "2026-12-31": [],
- "2027-01-01": []
+ "2027-01-01": [],
+ "2027-01-02": []
 }

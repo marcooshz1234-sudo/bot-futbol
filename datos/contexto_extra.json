@@ -1,4 +1,29 @@
 {
+ "1576576": {
+  "local": {
+   "nombre": "Benfica B",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 9,
+   "siguiente_europa": null,
+   "puesto": 2,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Sporting CP B",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 11,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.2,
+   "temperatura": 14.2
+  }
+ },
  "1557546": {
   "local": {
    "nombre": "Tottenham",
@@ -20,13 +45,17 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 19.1,
+   "viento_kmh": 19.4,
    "temperatura": 10.3
   },
   "cuotas": {
    "Home": [
     2.45,
     2.9
+   ],
+   "Away": [
+    2.62,
+    2.4
    ]
   }
  },
@@ -50,9 +79,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
+   "lluvia_mm": 0.0,
    "viento_kmh": 18.4,
-   "temperatura": 11.1
+   "temperatura": 11.0
   }
  },
  "1575582": {
@@ -76,8 +105,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.5,
-   "temperatura": 13.0
+   "viento_kmh": 1.9,
+   "temperatura": 13.2
   }
  },
  "1563368": {
@@ -101,8 +130,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 21.2,
-   "temperatura": 9.2
+   "viento_kmh": 20.9,
+   "temperatura": 9.6
+  }
+ },
+ "1575583": {
+  "local": {
+   "nombre": "Estoril",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Alverca",
+   "dias_desde": 11,
+   "ultimo_europa": null,
+   "dias_hasta": 10,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.6,
+   "temperatura": 14.2
   }
  },
  "1563359": {
@@ -145,9 +199,34 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 6.2,
-   "viento_kmh": 20.5,
+   "lluvia_mm": 2.9,
+   "viento_kmh": 18.4,
    "temperatura": 9.6
+  }
+ },
+ "1557539": {
+  "local": {
+   "nombre": "Crystal Palace",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Bournemouth",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.1,
+   "viento_kmh": 15.8,
+   "temperatura": 6.5
   }
  },
  "1557542": {
@@ -170,15 +249,35 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.5,
-   "viento_kmh": 17.3,
-   "temperatura": 8.3
+   "lluvia_mm": 1.4,
+   "viento_kmh": 14.0,
+   "temperatura": 8.0
   },
   "cuotas": {
    "Away": [
     1.7,
-    1.85
+    1.9
    ]
+  }
+ },
+ "1576580": {
+  "local": {
+   "nombre": "Lusitânia Lourosa",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 10,
+   "siguiente_europa": null,
+   "puesto": 1,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "União de Leiria",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 11,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 18
   }
  },
  "1575581": {
@@ -202,8 +301,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.1,
-   "temperatura": 12.5
+   "viento_kmh": 3.3,
+   "temperatura": 12.7
+  }
+ },
+ "1557544": {
+  "local": {
+   "nombre": "Manchester United",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 20,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Sunderland",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 16,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.3,
+   "viento_kmh": 16.6,
+   "temperatura": 4.3
   }
  },
  "1563365": {
@@ -227,8 +351,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 24.5,
-   "temperatura": 10.3
+   "viento_kmh": 23.4,
+   "temperatura": 10.2
+  }
+ },
+ "1557543": {
+  "local": {
+   "nombre": "Ipswich",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 19,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Chelsea",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 11,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 14.8,
+   "temperatura": 5.1
   }
  },
  "1563367": {
@@ -251,34 +400,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 2.3,
-   "viento_kmh": 32.8,
-   "temperatura": 10.5
-  }
- },
- "1575584": {
-  "local": {
-   "nombre": "FC Porto",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 12,
-   "siguiente_europa": null,
-   "puesto": 1,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "Nacional",
-   "dias_desde": 8,
-   "ultimo_europa": null,
-   "dias_hasta": 12,
-   "siguiente_europa": null,
-   "puesto": 11,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 11.5
+   "lluvia_mm": 1.5,
+   "viento_kmh": 33.1,
+   "temperatura": 10.6
   }
  },
  "1563362": {
@@ -301,34 +425,54 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 2.7,
-   "viento_kmh": 22.0,
-   "temperatura": 9.9
+   "lluvia_mm": 5.8,
+   "viento_kmh": 15.8,
+   "temperatura": 9.6
   }
  },
- "1575585": {
+ "1557537": {
   "local": {
-   "nombre": "GIL Vicente",
-   "dias_desde": 9,
+   "nombre": "Aston Villa",
+   "dias_desde": 4,
    "ultimo_europa": null,
-   "dias_hasta": 5,
+   "dias_hasta": 2,
    "siguiente_europa": null,
-   "puesto": 5,
-   "de": 18
+   "puesto": 7,
+   "de": 20
   },
   "visitante": {
-   "nombre": "Arouca",
-   "dias_desde": 8,
+   "nombre": "Liverpool",
+   "dias_desde": 4,
    "ultimo_europa": null,
-   "dias_hasta": 12,
+   "dias_hasta": 2,
    "siguiente_europa": null,
-   "puesto": 6,
-   "de": 18
+   "puesto": 4,
+   "de": 20
+  }
+ },
+ "1557545": {
+  "local": {
+   "nombre": "Newcastle",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 8,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Nottingham Forest",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 14,
+   "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 11.9
+   "lluvia_mm": 0.3,
+   "viento_kmh": 24.5,
+   "temperatura": 3.0
   }
  },
  "1563369": {
@@ -351,9 +495,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 23.4,
-   "temperatura": 9.5
+   "lluvia_mm": 0.0,
+   "viento_kmh": 20.2,
+   "temperatura": 9.7
   }
  },
  "1557540": {
@@ -377,8 +521,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.4,
-   "viento_kmh": 12.2,
-   "temperatura": 9.2
+   "viento_kmh": 16.9,
+   "temperatura": 9.0
   }
  },
  "1563363": {
@@ -402,8 +546,58 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 8.3
+   "viento_kmh": 12.2,
+   "temperatura": 8.6
+  }
+ },
+ "1557538": {
+  "local": {
+   "nombre": "Coventry",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 15,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Brentford",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 6,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 11.9,
+   "temperatura": 3.8
+  }
+ },
+ "1557541": {
+  "local": {
+   "nombre": "Fulham",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Arsenal",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null,
+   "puesto": 1,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.1,
+   "viento_kmh": 15.8,
+   "temperatura": 6.5
   }
  },
  "1563360": {
@@ -426,34 +620,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.8,
-   "viento_kmh": 22.0,
-   "temperatura": 10.3
-  }
- },
- "1575586": {
-  "local": {
-   "nombre": "Maritimo",
-   "dias_desde": 8,
-   "ultimo_europa": null,
-   "dias_hasta": 7,
-   "siguiente_europa": null,
-   "puesto": 17,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "SC Braga",
-   "dias_desde": 5,
-   "ultimo_europa": null,
-   "dias_hasta": 6,
-   "siguiente_europa": null,
-   "puesto": 8,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 2.3,
-   "temperatura": 17.0
+   "lluvia_mm": 0.2,
+   "viento_kmh": 19.4,
+   "temperatura": 10.4
   }
  },
  "1576581": {
@@ -477,8 +646,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.8,
-   "temperatura": 9.6
+   "viento_kmh": 3.4,
+   "temperatura": 10.2
+  }
+ },
+ "1576578": {
+  "local": {
+   "nombre": "Feirense",
+   "dias_desde": 10,
+   "ultimo_europa": null,
+   "dias_hasta": 10,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Tondela",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 10,
+   "siguiente_europa": null,
+   "puesto": 6,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.3,
+   "viento_kmh": 2.5,
+   "temperatura": 11.5
   }
  },
  "1563361": {
@@ -501,9 +695,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.4,
-   "viento_kmh": 16.6,
-   "temperatura": 7.8
+   "lluvia_mm": 1.1,
+   "viento_kmh": 18.7,
+   "temperatura": 8.5
   }
  },
  "1563364": {
@@ -527,7 +721,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 19.1,
+   "viento_kmh": 19.4,
    "temperatura": 10.3
   }
  }
