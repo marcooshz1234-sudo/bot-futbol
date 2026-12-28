@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 17:44",
+ "actualizado": "2026-12-28 17:54",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -23,8 +23,8 @@
    "serie": []
   },
   "telegram": {
-   "seguidores": 580,
-   "hoy": -2,
+   "seguidores": 579,
+   "hoy": -3,
    "serie": [
     590,
     587,
@@ -32,17 +32,17 @@
     584,
     585,
     582,
-    580
+    579
    ]
   }
  },
- "total": 580,
- "total_hoy": -2,
+ "total": 579,
+ "total_hoy": -3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "18:00",
+  "hora": "17:56",
   "dia": "2026-12-28",
-  "titulo": "Vamos con otro pick"
+  "titulo": "Reto escalera · día 2/7"
  },
  "ayer": {
   "aciertos": 2,
@@ -432,7 +432,7 @@
    "telegram": 582
   },
   "2026-12-28": {
-   "telegram": 580
+   "telegram": 579
   }
  },
  "tipos_instagram": {}
