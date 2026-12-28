@@ -1,30 +1,6 @@
 {
  "informe": "2026-12-28",
  "vistos": {
-  "repe-2026-12-26-1557536|To Win Either Half|Home": "2026-12-26T00:03",
-  "repe-2026-12-26-1557531|Away Corners Over/Under|Over 4.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557531|Double Chance|Home/Draw": "2026-12-26T00:03",
-  "repe-2026-12-26-1557535|Goals Over/Under - Second Half|Over 1.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557527|Away Corners Over/Under|Over 3.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557533|Total - Away|Over 1.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557536|Away Corners Over/Under|Over 3.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557533|Corners Over Under|Over 8.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557535|Home Corners Over/Under|Over 3.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557532|Total - Home|Over 0.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557527|Corners Over Under|Over 8.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557532|Corners Over Under|Over 9.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557536|Corners Over Under|Over 9.5": "2026-12-26T00:03",
-  "repe-2026-12-26-1557530|Double Chance|Draw/Away": "2026-12-26T00:03",
-  "repe-2026-12-26-1557527|To Win Either Half|Away": "2026-12-26T00:03",
-  "repe-2026-12-26-1557535|To Win Either Half|Home": "2026-12-26T00:03",
-  "repe-2026-12-26-1557536|Match Winner|Home": "2026-12-26T00:03",
-  "repe-2026-12-26-1557532|Double Chance|Home/Draw": "2026-12-26T00:03",
-  "repe-2026-12-26-1557530|Both Teams Score|Yes": "2026-12-26T00:03",
-  "repe-2026-12-26-1557533|To Score In Both Halves By Teams|Away": "2026-12-26T00:03",
-  "repe-2026-12-26-1557531|To Win Either Half|Home": "2026-12-26T00:03",
-  "repe-2026-12-26-1557535|Total - Home|Over 1.5": "2026-12-26T00:03",
-  "bucle-avisos-2026122600": "2026-12-26T00:03",
-  "bucle-combis_semana-2026122600": "2026-12-26T00:03",
   "bucle-cuotas_frescas-2026122600": "2026-12-26T00:23",
   "claves-2026-12-20": "2026-12-26T00:43",
   "redes-2026-12-26-loca-th-0030-x100-threads": "2026-12-26T00:53",
@@ -292,14 +268,6 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Os dejo el pick, familia 👇"
   },
   {
-   "clave": "redes-2026-12-29-loca-th-noche-2100-x50-threads",
-   "t": "⏰ No ha salido en threads (21:00): 🧨 COMBI x25,14 🧨 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-noche-2100-x50, loca-th-0030-x50)"
-  },
-  {
    "clave": "bucle-avisos-2026122900",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
@@ -308,7 +276,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T00:02",
+ "revisado": "2026-12-29T00:12",
  "historial": [
   {
    "hora": "2026-12-29T00:02",
