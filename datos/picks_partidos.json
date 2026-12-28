@@ -126,6 +126,40 @@
  ],
  "2026-12-29": [
   {
+   "partido_id": 1563370,
+   "fecha": "2026-12-29T19:00",
+   "local": "Wrexham",
+   "visitante": "Blackburn",
+   "liga": "Championship",
+   "datos": [
+    "El Wrexham no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
+    "El Wrexham ha ganado 3 de sus últimos 5 partidos.",
+    "El Blackburn solo ha ganado 1 de sus últimos 5.",
+    "El Wrexham ha ganado 5 de sus últimos 10.",
+    "El Blackburn no ha ganado en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563370|Corners 1x2|Home",
+     "texto": "Wrexham hace más córners",
+     "cuota": 1.5,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563370|Match Winner|Home",
+     "texto": "Gana el Wrexham",
+     "cuota": 1.75,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563370|Total - Away|Over 0.5",
+     "texto": "Blackburn marca",
+     "cuota": 1.57,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
    "partido_id": 1576581,
    "fecha": "2026-12-29T19:00",
    "local": "Penafiel",
@@ -209,15 +243,15 @@
    ],
    "picks": [
     {
-     "sel": "1557546|Home Player Shots|James Maddison - 2",
-     "texto": "James Maddison: 2+ tiros",
-     "cuota": 1.8,
-     "prob": 0.58
+     "sel": "1557546|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Tottenham–Brighton",
+     "cuota": 1.44,
+     "prob": 0.48
     },
     {
      "sel": "1557546|Double Chance|Home/Draw",
      "texto": "Tottenham o empate",
-     "cuota": 1.44,
+     "cuota": 1.53,
      "prob": 0.47
     }
    ]
@@ -231,14 +265,292 @@
    "datos": [
     "El Hull City ha marcado en 8 de sus últimos 10.",
     "El Leeds ha encajado en 5 de sus últimos 10.",
-    "Los partidos del Hull City llevan 2,6 goles de media (últimos 8)."
+    "Los partidos del Hull City llevan 2,6 goles de media (últimos 8).",
+    "El Leeds ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
      "sel": "1557542|Total - Home|Over 0.5",
      "texto": "Hull City marca",
-     "cuota": 1.62,
+     "cuota": 1.53,
      "prob": 0.6
+    },
+    {
+     "sel": "1557542|Corners 1x2|Away",
+     "texto": "Leeds hace más córners",
+     "cuota": 1.57,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1563365,
+   "fecha": "2026-12-29T20:45",
+   "local": "Norwich",
+   "visitante": "Charlton",
+   "liga": "Championship",
+   "datos": [
+    "El Norwich ha ganado 5 de sus últimos 10.",
+    "El Charlton no ha ganado en 7 de sus últimos 10.",
+    "El Charlton no ha ganado fuera en sus últimos 6 partidos.",
+    "El Charlton ha marcado en 6 de sus últimos 10.",
+    "El Norwich ha encajado en 8 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563365|Away Corners Over/Under|Over 2.5",
+     "texto": "Charlton hace más de 2,5 córners",
+     "cuota": 1.4,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563365|Match Winner|Home",
+     "texto": "Gana el Norwich",
+     "cuota": 1.5,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563365|Total - Away|Over 0.5",
+     "texto": "Charlton marca",
+     "cuota": 1.5,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563365|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Norwich–Charlton",
+     "cuota": 1.66,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563362,
+   "fecha": "2026-12-29T20:45",
+   "local": "Derby",
+   "visitante": "Sheffield Utd",
+   "liga": "Championship",
+   "datos": [
+    "El Derby ha marcado en 6 de sus últimos 10.",
+    "El Sheffield Utd ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Derby llevan 2,1 goles de media (últimos 8).",
+    "El Derby no ha perdido en 6 de sus últimos 10.",
+    "El Sheffield Utd solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1563362|Total - Home|Over 0.5",
+     "texto": "Derby marca",
+     "cuota": 1.4,
+     "prob": 0.64
+    },
+    {
+     "sel": "1563362|Home Corners Over/Under|Over 3.5",
+     "texto": "Derby hace más de 3,5 córners",
+     "cuota": 1.36,
+     "prob": 0.6
+    },
+    {
+     "sel": "1563362|Double Chance|Home/Draw",
+     "texto": "Derby o empate",
+     "cuota": 1.66,
+     "prob": 0.47
+    },
+    {
+     "sel": "1563362|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Derby–Sheffield Utd",
+     "cuota": 1.8,
+     "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1563369,
+   "fecha": "2026-12-29T20:45",
+   "local": "West Brom",
+   "visitante": "Preston",
+   "liga": "Championship",
+   "datos": [
+    "El West Brom ha ganado 6 de sus últimos 10.",
+    "El Preston no ha ganado en 8 de sus últimos 10.",
+    "El West Brom no ha perdido en casa en sus últimos 6 partidos (4V 2E)."
+   ],
+   "picks": [
+    {
+     "sel": "1563369|Away Corners Over/Under|Over 2.5",
+     "texto": "Preston hace más de 2,5 córners",
+     "cuota": 1.44,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563369|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en West Brom–Preston",
+     "cuota": 1.53,
+     "prob": 0.54
+    },
+    {
+     "sel": "1563369|Match Winner|Home",
+     "texto": "Gana el West Brom",
+     "cuota": 1.38,
+     "prob": 0.5
+    }
+   ]
+  },
+  {
+   "partido_id": 1563363,
+   "fecha": "2026-12-29T20:45",
+   "local": "Middlesbrough",
+   "visitante": "Bolton",
+   "liga": "Championship",
+   "datos": [
+    "Un futbolista inglés, suspendido con efecto inmediato tras ser acusado de violación (Lente Desportiva)",
+    "El Middlesbrough ha ganado 6 de sus últimos 10.",
+    "El Bolton no ha ganado en 5 de sus últimos 10.",
+    "El Middlesbrough no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
+    "El Bolton ha marcado en sus 10 últimos."
+   ],
+   "picks": [
+    {
+     "sel": "1563363|Away Corners Over/Under|Over 2.5",
+     "texto": "Bolton hace más de 2,5 córners",
+     "cuota": 1.36,
+     "prob": 0.6
+    },
+    {
+     "sel": "1563363|Match Winner|Home",
+     "texto": "Gana el Middlesbrough",
+     "cuota": 1.36,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563363|Total - Away|Over 0.5",
+     "texto": "Bolton marca",
+     "cuota": 1.5,
+     "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1563360,
+   "fecha": "2026-12-29T20:45",
+   "local": "Bristol City",
+   "visitante": "Stoke City",
+   "liga": "Championship",
+   "datos": [
+    "El Bristol City ha marcado en 5 de sus últimos 10.",
+    "El Stoke City ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Bristol City llevan 3,2 goles de media (últimos 8).",
+    "El Stoke City no ha perdido en 8 de sus últimos 10.",
+    "El Bristol City no ha ganado en casa en sus últimos 6 partidos."
+   ],
+   "picks": [
+    {
+     "sel": "1563360|Total - Home|Over 0.5",
+     "texto": "Bristol City marca",
+     "cuota": 1.4,
+     "prob": 0.63
+    },
+    {
+     "sel": "1563360|Double Chance|Draw/Away",
+     "texto": "Stoke City o empate",
+     "cuota": 1.36,
+     "prob": 0.43
+    }
+   ]
+  },
+  {
+   "partido_id": 1563361,
+   "fecha": "2026-12-29T20:45",
+   "local": "Burnley",
+   "visitante": "Lincoln",
+   "liga": "Championship",
+   "datos": [
+    "El Lincoln no ha ganado fuera en sus últimos 6 partidos.",
+    "El Lincoln solo ha ganado 1 de sus últimos 5.",
+    "El Burnley no ha perdido en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563361|Corners 1x2|Home",
+     "texto": "Burnley hace más córners",
+     "cuota": 1.57,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563361|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Burnley–Lincoln",
+     "cuota": 1.36,
+     "prob": 0.55
+    },
+    {
+     "sel": "1563361|Double Chance|Home/Draw",
+     "texto": "Burnley o empate",
+     "cuota": 1.36,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563361|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Burnley–Lincoln",
+     "cuota": 1.36,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563361|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Burnley–Lincoln",
+     "cuota": 1.72,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1563364,
+   "fecha": "2026-12-29T20:45",
+   "local": "Millwall",
+   "visitante": "Portsmouth",
+   "liga": "Championship",
+   "datos": [
+    "El Portsmouth ha marcado en 5 de sus últimos 10.",
+    "El Millwall ha encajado en sus 10 últimos.",
+    "Los partidos del Millwall llevan 2,4 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563364|Total - Away|Over 0.5",
+     "texto": "Portsmouth marca",
+     "cuota": 1.44,
+     "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1563359,
+   "fecha": "2026-12-29T21:00",
+   "local": "Birmingham",
+   "visitante": "Cardiff",
+   "liga": "Championship",
+   "datos": [
+    "El Birmingham ha marcado 2 o más en 6 de sus últimos 10.",
+    "El Cardiff ha encajado 2 o más en 7 de sus últimos 10.",
+    "Los partidos del Birmingham llevan 3,0 goles de media (últimos 8).",
+    "Los partidos del Cardiff llevan 4,5 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563359|Total - Home|Over 1.5",
+     "texto": "Birmingham marca 2 o más",
+     "cuota": 1.53,
+     "prob": 0.53
+    },
+    {
+     "sel": "1563359|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Birmingham–Cardiff",
+     "cuota": 1.66,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563359|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Birmingham–Cardiff",
+     "cuota": 1.44,
+     "prob": 0.51
     }
    ]
   },
@@ -259,32 +571,59 @@
     {
      "sel": "1557540|Total - Home|Over 0.5",
      "texto": "Everton marca",
-     "cuota": 1.4,
-     "prob": 0.64
-    },
-    {
-     "sel": "1557540|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Everton–Manchester City",
-     "cuota": 1.8,
-     "prob": 0.53
+     "cuota": 1.44,
+     "prob": 0.63
     },
     {
      "sel": "1557540|Both Teams Score|Yes",
      "texto": "Ambos marcan en Everton–Manchester City",
-     "cuota": 1.62,
-     "prob": 0.48
+     "cuota": 1.66,
+     "prob": 0.47
     },
     {
-     "sel": "1557540|To Win Either Half|Away",
-     "texto": "Manchester City gana alguna de las dos partes",
-     "cuota": 1.36,
-     "prob": 0.43
+     "sel": "1557540|Corners 1x2|Away",
+     "texto": "Manchester City hace más córners",
+     "cuota": 1.5,
+     "prob": 0.47
     },
     {
      "sel": "1557540|Total - Away|Over 1.5",
      "texto": "Manchester City marca 2 o más",
      "cuota": 1.57,
      "prob": 0.38
+    }
+   ]
+  },
+  {
+   "partido_id": 1563366,
+   "fecha": "2026-12-29T21:15",
+   "local": "Southampton",
+   "visitante": "West Ham",
+   "liga": "Championship",
+   "datos": [
+    "Los partidos del Southampton llevan 3,0 goles de media (últimos 8).",
+    "Los partidos del West Ham llevan 1,9 goles de media (últimos 8).",
+    "El Southampton no ha perdido en 7 de sus últimos 10.",
+    "El Southampton no ha perdido en casa en sus últimos 6 partidos (4V 2E)."
+   ],
+   "picks": [
+    {
+     "sel": "1563366|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Southampton–West Ham",
+     "cuota": 1.72,
+     "prob": 0.51
+    },
+    {
+     "sel": "1563366|Double Chance|Home/Draw",
+     "texto": "Southampton o empate",
+     "cuota": 1.53,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563366|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Southampton–West Ham",
+     "cuota": 1.5,
+     "prob": 0.47
     }
    ]
   },

@@ -43085,239 +43085,9 @@
     "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
-    "id": "2026-12-28-pick-seguro",
-    "fecha": "2026-12-28T10:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇵🇹 FC Porto – Nacional · 21:45\n\n🍀 Miguel Baeza: 1+ tiro @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575584|Away Player Shots|Miguel Baeza - 1"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-28-pick-seguro-3",
-    "fecha": "2026-12-28T12:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇵🇹 Maritimo – SC Braga · 19:00\n\n🍀 Sergio Barcia: 1+ tiro @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575586|Away Player Shots|Sergio Barcia - 1"
-    ],
-    "cuotas": [
-      1.57
-    ]
-  },
-  {
-    "id": "2026-12-28-loca-th-1530-escudos",
-    "fecha": "2026-12-28T15:30",
-    "texto": "🚨 COMBI GIL VICENTE – AROUCA 🚨\n\n⭐ GIL Vicente vs Arouca · 19:45\n\n✅ ⚽ Arouca marca\n✅ 🎳 Santiago Garcia: 2+ tiros\n✅ 🥇 Arouca gana una parte\n\n🎯 CUOTA 3,45 aprox. 💎 10€ → 34,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575585|Total - Away|Over 0.5",
-      "1575585|Home Player Shots|Santiago Garcia - 2",
-      "1575585|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      2.2
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "GIL Vicente",
-      "visitante": "Arouca",
-      "id_l": 762,
-      "id_v": 240,
-      "logo_l": "https://media.api-sports.io/football/teams/762.png",
-      "logo_v": "https://media.api-sports.io/football/teams/240.png",
-      "fecha": "2026-12-28T19:45",
-      "liga": "Primeira Liga"
-    },
-    "cuota_total": 3.45,
-    "cuota_calculada": true,
-    "cuota_bet365": 3.45,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-pick-seguro-2",
-    "fecha": "2026-12-28T18:00",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇵🇹 GIL Vicente – Arouca · 19:45\n\n🍀 Arouca marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Arouca ha marcado en 8 de sus últimos 10.\n👨‍💻 El GIL Vicente ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575585|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-29-pick-seguro",
-    "fecha": "2026-12-29T10:30",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Diego Gomez: 2+ tiros @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557546|Away Player Shots|Diego Gomez - 2"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-29-pick-seguro-3",
-    "fecha": "2026-12-29T12:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Más de 1,5 goles en Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n👨‍💻 Más de 1,5 goles en 8 de los últimos 10 partidos del Hull City.\n👨‍💻 Y en 7 de los últimos 10 del Leeds.\n👨‍💻 Los partidos del Hull City llevan 2,6 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557542|Goals Over/Under|Over 1.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-29-combi-tres",
-    "fecha": "2026-12-29T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 James Maddison (Tottenham): 2+ tiros\n\n📈 Cuota @2,92",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557542|Total - Home|Over 0.5",
-      "1557546|Home Player Shots|James Maddison - 2"
-    ],
-    "cuotas": [
-      1.62,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-29-pick-seguro-2",
-    "fecha": "2026-12-29T18:00",
-    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n\n🍀 Everton marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Everton ha marcado en 9 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557540|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-29-estrella-1557546",
-    "fecha": "2026-12-29T19:55",
-    "texto": "Hoy hay partidazo: Tottenham 🆚 Brighton 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (20:30) 🔥\n\n🍀 Diego Gomez: 2+ tiros\n🍀 James Maddison: 1+ tiros a puerta\n🍀 Tottenham o empate\n\n📈 Cuota @4,61 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557546|Away Player Shots|Diego Gomez - 2",
-      "1557546|Home Player Shots On Target Total|James Maddison - 1",
-      "1557546|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.5,
-      2.0,
-      1.44
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Tottenham",
-      "visitante": "Brighton",
-      "id_l": 47,
-      "id_v": 51,
-      "logo_l": "https://media.api-sports.io/football/teams/47.png",
-      "logo_v": "https://media.api-sports.io/football/teams/51.png",
-      "fecha": "2026-12-29T20:30",
-      "liga": "Premier"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.61,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-28-loca-th-0900-x50",
-    "fecha": "2026-12-28T09:00",
-    "texto": "💰🚀 COMBI x29,95 💰🚀\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ Martin Tejon: 2+ tiros\n✅ Maritimo +2,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Arouca gana una parte\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Gabriel Veiga marca\n✅ Nacional marca\n\n💰 CUOTA 29,95 aprox. · 10€ → 300€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1575586|Home Player Shots|Martin Tejon - 2",
-      "1575586|Home Corners Over/Under|Over 2.5",
-      "1575585|To Win Either Half|Away",
-      "1575584|Anytime Goal Scorer|Gabriel Veiga",
-      "1575584|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.62,
-      1.62,
-      2.2,
-      2.3,
-      2.38
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 29.95,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-0930-x500",
-    "fecha": "2026-12-28T09:30",
-    "texto": "🎰 COMBI x399 🎰\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ +8 córners\n➡️ SC Braga marca 2+\n➡️ +1,5 goles en la 2ª parte\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ Arouca +3,5 córners\n➡️ Arouca gana una parte\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Nacional marca\n➡️ Gabriel Veiga marca\n➡️ Nacional gana una parte\n\n💰 CUOTA 399 aprox. · 10€ → 3.985€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575586|Corners Over Under|Over 8",
-      "1575586|Total - Away|Over 1.5",
-      "1575586|Goals Over/Under - Second Half|Over 1.5",
-      "1575585|Away Corners Over/Under|Over 3.5",
-      "1575585|To Win Either Half|Away",
-      "1575584|Total - Away|Over 0.5",
-      "1575584|Anytime Goal Scorer|Gabriel Veiga",
-      "1575584|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.82,
-      1.8,
-      2.1,
-      1.83,
-      2.2,
-      2.38,
-      2.3,
-      8.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 399.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1000-x50",
-    "fecha": "2026-12-28T10:00",
-    "texto": "🎰 COMBI x52,35 🎰\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ Martin Tejon: 2+ tiros\n✅ SC Braga +4,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Gana el Arouca\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional marca\n✅ Gabriel Veiga marca\n\n💰 CUOTA 52,35 aprox. · 10€ → 524€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "id": "2026-12-28-loca-th-1400-x50",
+    "fecha": "2026-12-28T14:00",
+    "texto": "🎰 LA DE x52,35 🎰\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ Martin Tejon: 2+ tiros\n✅ SC Braga +4,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Gana el Arouca\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional marca\n✅ Gabriel Veiga marca\n\n💰 CUOTA 52,35 aprox. · 10€ → 524€\n💚 ¡A POR EL VERDE! 💚",
     "sel": [
       "1575586|Home Player Shots|Martin Tejon - 2",
       "1575586|Away Corners Over/Under|Over 4.5",
@@ -43344,152 +43114,51 @@
     "enlace_telegram": false
   },
   {
-    "id": "2026-12-28-loca-th-1030-x500",
-    "fecha": "2026-12-28T10:30",
-    "texto": "🧨 COMBI x272 🧨\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ +8,5 córners\n➡️ SC Braga marca 2+\n➡️ +1,5 goles en la 2ª parte\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ Arouca +3,5 córners\n➡️ Gana el Arouca\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Nacional o empate\n\n💰 CUOTA 272 aprox. · 10€ → 2.721€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "id": "2026-12-28-escalera",
+    "fecha": "2026-12-28T14:03",
+    "texto": "🪜 Reto escalera · Día 2/7\n🧠 Pensada con calma, sin prisas\n\n✅ Día 1 superado: 20,00€ → 36,00€\n\n🇵🇹 El Porto no gana por 3 o más goles (Nacional +2,5 hándicap asiático)\n\n📈 Cuota @1,98\n💶 36,00€ → 71,28€",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1575586|Corners Over Under|Over 8.5",
-      "1575586|Total - Away|Over 1.5",
-      "1575586|Goals Over/Under - Second Half|Over 1.5",
-      "1575585|Away Corners Over/Under|Over 3.5",
-      "1575585|Match Winner|Away",
-      "1575584|Double Chance|Draw/Away"
+      "1575584|Asian Handicap|Away +2.5"
     ],
     "cuotas": [
-      2.0,
-      1.8,
-      2.1,
-      1.83,
-      3.6,
-      7.0
+      1.98
     ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 272.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
+    "excepcion_cuota": true
   },
   {
-    "id": "2026-12-28-loca-th-1100-x1000",
-    "fecha": "2026-12-28T11:00",
-    "texto": "🧨 COMBI x505 🧨\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ +8,5 córners\n✅ +1,5 goles en la 2ª parte\n✅ SC Braga marca en las dos partes\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Gana el GIL Vicente y ambos marcan\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional +2,5 córners\n✅ Nacional o empate\n\n💰 CUOTA 505 aprox. · 10€ → 5.052€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "id": "2026-12-28-loca-th-1430-escudos",
+    "fecha": "2026-12-28T14:30",
+    "texto": "🚨 COMBI MARITIMO – SC BRAGA 🚨\n\n⭐ Maritimo vs SC Braga · 19:00\n\n🔫 Martin Tejon: 2+ tiros\n🔫 Diogo Travassos: 1+ tiros\n🎯 Maritimo marca\n👑 Gana el SC Braga\n\n🎯 CUOTA 9,51 aprox. 💎 10€ → 95,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
     "sel": [
-      "1575586|Corners Over Under|Over 8.5",
-      "1575586|Goals Over/Under - Second Half|Over 1.5",
-      "1575586|To Score In Both Halves By Teams|Away",
-      "1575585|Results/Both Teams Score|Home/Yes",
-      "1575584|Away Corners Over/Under|Over 2.5",
-      "1575584|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      2.0,
-      2.1,
-      2.62,
-      4.5,
-      2.1,
-      7.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 505.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1130-x100",
-    "fecha": "2026-12-28T11:30",
-    "texto": "🧨 COMBI POR 125 🧨\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ Gana el SC Braga\n➡️ Maritimo +2,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ +8,5 córners\n➡️ Gana el Arouca\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Nacional gana una parte\n\n💰 CUOTA 125 aprox. · 10€ → 1.247€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1575586|Match Winner|Away",
-      "1575586|Home Corners Over/Under|Over 2.5",
-      "1575585|Corners Over Under|Over 8.5",
-      "1575585|Match Winner|Away",
-      "1575584|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.65,
-      1.62,
-      1.73,
-      3.6,
-      8.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 125.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1200-reto",
-    "fecha": "2026-12-28T12:00",
-    "texto": "💶 RETO: DE 1€ A 683€ 💶\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ +8,5 córners\n✅ Maritimo gana una parte\n✅ Maritimo marca 2+\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Gana el GIL Vicente y ambos marcan\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional +2,5 córners\n✅ Nacional o empate\n\n💰 CUOTA 683 aprox. · 1€ → 683€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1575586|Corners Over Under|Over 8.5",
-      "1575586|To Win Either Half|Home",
-      "1575586|Total - Home|Over 1.5",
-      "1575585|Results/Both Teams Score|Home/Yes",
-      "1575584|Away Corners Over/Under|Over 2.5",
-      "1575584|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      2.0,
-      2.75,
-      4.0,
-      4.5,
-      2.1,
-      7.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 683.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1230-x100",
-    "fecha": "2026-12-28T12:30",
-    "texto": "🎰 LA CENTENARIA x154 🎰\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ SC Braga +4,5 córners\n➡️ Maritimo marca\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ +8,5 córners\n➡️ Gana el GIL Vicente y ambos marcan\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Nacional gana una parte\n\n💰 CUOTA 154 aprox. · 10€ → 1.543€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575586|Away Corners Over/Under|Over 4.5",
+      "1575586|Home Player Shots|Martin Tejon - 2",
+      "1575586|Away Player Shots|Diogo Travassos - 1",
       "1575586|Total - Home|Over 0.5",
-      "1575585|Corners Over Under|Over 8.5",
-      "1575585|Results/Both Teams Score|Home/Yes",
-      "1575584|To Win Either Half|Away"
+      "1575586|Match Winner|Away"
     ],
     "cuotas": [
-      1.67,
       1.62,
-      1.73,
-      4.5,
-      8.0
+      1.4,
+      1.62,
+      1.65
     ],
-    "solo_en": [
-      "threads"
-    ],
+    "solo_redes": true,
     "origen": "threads_locas",
-    "cuota_bet365": 154.0,
-    "sin_foto": true,
-    "sin_porque": true,
+    "tarjeta": {
+      "local": "Maritimo",
+      "visitante": "SC Braga",
+      "id_l": 214,
+      "id_v": 217,
+      "logo_l": "https://media.api-sports.io/football/teams/214.png",
+      "logo_v": "https://media.api-sports.io/football/teams/217.png",
+      "fecha": "2026-12-28T19:00",
+      "liga": "Primeira Liga"
+    },
+    "cuota_total": 9.51,
+    "cuota_calculada": true,
+    "cuota_bet365": 9.51,
     "fijo": true,
     "directo": true,
     "enlace_telegram": true
@@ -43530,6 +43199,39 @@
     "enlace_telegram": false
   },
   {
+    "id": "2026-12-28-loca-th-1530-escudos",
+    "fecha": "2026-12-28T15:30",
+    "texto": "🚨 COMBI GIL VICENTE – AROUCA 🚨\n\n⭐ GIL Vicente vs Arouca · 19:45\n\n✅ ⚽ Arouca marca\n✅ 🎳 Santiago Garcia: 2+ tiros\n✅ 🥇 Arouca gana una parte\n\n🎯 CUOTA 3,45 aprox. 💎 10€ → 34,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575585|Total - Away|Over 0.5",
+      "1575585|Home Player Shots|Santiago Garcia - 2",
+      "1575585|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "GIL Vicente",
+      "visitante": "Arouca",
+      "id_l": 762,
+      "id_v": 240,
+      "logo_l": "https://media.api-sports.io/football/teams/762.png",
+      "logo_v": "https://media.api-sports.io/football/teams/240.png",
+      "fecha": "2026-12-28T19:45",
+      "liga": "Primeira Liga"
+    },
+    "cuota_total": 3.45,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.45,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
     "id": "2026-12-28-loca-th-1600-escudos",
     "fecha": "2026-12-28T16:00",
     "texto": "🚨 COMBI GIL VICENTE – AROUCA 🚨\n\n⭐ GIL Vicente vs Arouca · 19:45\n\n☄️ Arouca marca\n💨 Santiago Garcia: 2+ tiros\n🥇 Arouca gana una parte\n\n🎯 CUOTA 3,45 aprox. 💎 10€ → 34,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -43561,134 +43263,6 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1300-x50",
-    "fecha": "2026-12-28T13:00",
-    "texto": "🎰 COMBI x29,95 🎰\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ Martin Tejon: 2+ tiros\n✅ Maritimo +2,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Arouca gana una parte\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional marca\n✅ Gabriel Veiga marca\n\n💰 CUOTA 29,95 aprox. · 10€ → 300€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575586|Home Player Shots|Martin Tejon - 2",
-      "1575586|Home Corners Over/Under|Over 2.5",
-      "1575585|To Win Either Half|Away",
-      "1575584|Total - Away|Over 0.5",
-      "1575584|Anytime Goal Scorer|Gabriel Veiga"
-    ],
-    "cuotas": [
-      1.62,
-      1.62,
-      2.2,
-      2.38,
-      2.3
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 29.95,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1330-x500",
-    "fecha": "2026-12-28T13:30",
-    "texto": "🧨 COMBI x438 🧨\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ SC Braga marca 2+\n➡️ +8,5 córners\n➡️ +1,5 goles en la 2ª parte\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ Arouca +3,5 córners\n➡️ Arouca gana una parte\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Gabriel Veiga marca\n➡️ Nacional marca\n➡️ Nacional gana una parte\n\n💰 CUOTA 438 aprox. · 10€ → 4.380€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1575586|Total - Away|Over 1.5",
-      "1575586|Corners Over Under|Over 8.5",
-      "1575586|Goals Over/Under - Second Half|Over 1.5",
-      "1575585|Away Corners Over/Under|Over 3.5",
-      "1575585|To Win Either Half|Away",
-      "1575584|Anytime Goal Scorer|Gabriel Veiga",
-      "1575584|Total - Away|Over 0.5",
-      "1575584|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.8,
-      2.0,
-      2.1,
-      1.83,
-      2.2,
-      2.3,
-      2.38,
-      8.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 438.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1400-x50",
-    "fecha": "2026-12-28T14:00",
-    "texto": "🎰 LA DE x52,35 🎰\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ Martin Tejon: 2+ tiros\n✅ SC Braga +4,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Gana el Arouca\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional marca\n✅ Gabriel Veiga marca\n\n💰 CUOTA 52,35 aprox. · 10€ → 524€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575586|Home Player Shots|Martin Tejon - 2",
-      "1575586|Away Corners Over/Under|Over 4.5",
-      "1575585|Match Winner|Away",
-      "1575584|Total - Away|Over 0.5",
-      "1575584|Anytime Goal Scorer|Gabriel Veiga"
-    ],
-    "cuotas": [
-      1.62,
-      1.67,
-      3.6,
-      2.38,
-      2.3
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 52.35,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-1430-escudos",
-    "fecha": "2026-12-28T14:30",
-    "texto": "🚨 COMBI MARITIMO – SC BRAGA 🚨\n\n⭐ Maritimo vs SC Braga · 19:00\n\n🔫 Martin Tejon: 2+ tiros\n🔫 Diogo Travassos: 1+ tiros\n🎯 Maritimo marca\n👑 Gana el SC Braga\n\n🎯 CUOTA 9,51 aprox. 💎 10€ → 95,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575586|Home Player Shots|Martin Tejon - 2",
-      "1575586|Away Player Shots|Diogo Travassos - 1",
-      "1575586|Total - Home|Over 0.5",
-      "1575586|Match Winner|Away"
-    ],
-    "cuotas": [
-      1.62,
-      1.4,
-      1.62,
-      1.65
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Maritimo",
-      "visitante": "SC Braga",
-      "id_l": 214,
-      "id_v": 217,
-      "logo_l": "https://media.api-sports.io/football/teams/214.png",
-      "logo_v": "https://media.api-sports.io/football/teams/217.png",
-      "fecha": "2026-12-28T19:00",
-      "liga": "Primeira Liga"
-    },
-    "cuota_total": 9.51,
-    "cuota_calculada": true,
-    "cuota_bet365": 9.51,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
   },
   {
     "id": "2026-12-28-loca-th-1630-escudos",
@@ -43786,6 +43360,20 @@
     "enlace_telegram": false
   },
   {
+    "id": "2026-12-28-pick-seguro-2",
+    "fecha": "2026-12-28T18:00",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇵🇹 GIL Vicente – Arouca · 19:45\n\n🍀 Arouca marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Arouca ha marcado en 8 de sus últimos 10.\n👨‍💻 El GIL Vicente ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575585|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
     "id": "2026-12-28-loca-th-1800-x100",
     "fecha": "2026-12-28T18:00",
     "texto": "🤑 LA CENTENARIA x109 🤑\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ Gana el SC Braga\n➡️ Maritimo +2,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ +8,5 córners\n➡️ Gana el Arouca\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Nacional o empate\n\n💰 CUOTA 109 aprox. · 10€ → 1.091€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -43846,5 +43434,64 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-29-pick-seguro",
+    "fecha": "2026-12-29T10:30",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n\n🍀 Gana el Manchester City @1,61\n🧠 Stake 3/10\n\n👨‍💻 El Manchester City ha ganado 3 de sus últimos 10.\n👨‍💻 El Everton no ha ganado en 6 de sus últimos 10.\n👨‍💻 El Everton solo ha ganado 1 de sus últimos 5.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557540|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.61
+    ]
+  },
+  {
+    "id": "2026-12-29-pick-seguro-3",
+    "fecha": "2026-12-29T12:30",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Leeds · 20:30\n\n🍀 Menos de 11,5 córners en Hull City–Leeds @1,36\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557542|Corners Over Under|Under 11.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-29-combi-tres",
+    "fecha": "2026-12-29T13:30",
+    "texto": "Vamos con la combi del martes familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton marca\n\n📈 Cuota @2,20",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557542|Total - Home|Over 0.5",
+      "1557540|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.53,
+      1.44
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-29-pick-seguro-2",
+    "fecha": "2026-12-29T18:00",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Tottenham–Brighton @1,44\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Tottenham llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Brighton llevan 2,2 goles de media (últimos 8).\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557546|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
   }
 ]

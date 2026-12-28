@@ -1,7 +1,7 @@
 # Le Mans – Lyon
 **Ligue 1** · Regular Season - 15 · 03/01/2027 15:00 (hora España) · Stade Marie-Marvingt
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 07:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 13:51._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

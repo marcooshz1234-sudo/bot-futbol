@@ -1,7 +1,7 @@
 # Desenzano Calvina – PRO Vercelli
 **Serie C** · Girone A - 20 · 03/01/2027 17:30 (hora España) · Stadio Tre Stelle-Francesco Ghizzi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 07:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 13:51._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
