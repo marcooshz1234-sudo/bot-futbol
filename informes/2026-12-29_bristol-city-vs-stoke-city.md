@@ -1,10 +1,88 @@
 # Bristol City – Stoke City
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · Ashton Gate Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 13:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 17:45._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 28/12 13:51_
+
+- **1X2:** 2 **2.30**  ·  1 **3.10**  ·  X **3.30**
+- **Doble oportunidad:** X2 **1.36**  ·  1X **1.57**  ·  12 **1.33**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.10** · menos **1.72**
+    - 3,5: más **3.75** · menos **1.28**
+    - 4,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.37** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **81.00**
+    - 5,5: más **1.04** · menos **13.00**
+    - 6,5: más **1.08** · menos **8.00**
+    - 7,5: más **1.18** · menos **4.50**
+    - 8,5: más **1.33** · menos **3.25**
+    - 9,5: más **1.57** · menos **2.25**
+    - 10,5: más **1.90** · menos **1.82**
+    - 11,5: más **2.50** · menos **1.50**
+    - 12,5: más **3.40** · menos **1.30**
+    - 13,5: más **4.50** · menos **1.18**
+    - 14,5: más **7.00** · menos **1.10**
+    - 15,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** 1 **2.00**  ·  X **8.00**  ·  2 **2.00**
+- **1X2 descanso:** 1 **3.75**  ·  X **2.10**  ·  2 **3.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Both Teams Score - First Half:** No **1.16**  ·  Sí **5.00**
+- **Both Teams To Score - Second Half:** No **1.28**  ·  Sí **3.50**
+- **To Win Either Half:** 1 **2.00**  ·  2 **1.72**
+- **To Score In Both Halves By Teams:** 2 **3.75**  ·  1 **4.50**
+- **Win Both Halves:** 1 **13.00**  ·  2 **8.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.10** · menos **6.00**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.61** · menos **2.20**
+    - 5,5: más **2.20** · menos **1.61**
+    - 6,5: más **3.10** · menos **1.33**
+    - 7,5: más **4.75** · menos **1.16**
+    - 8,5: más **7.50** · menos **1.07**
+    - 9,5: más **12.00** · menos **1.04**
+    - 11,5: más **23.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.10** · menos **6.00**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.61** · menos **2.20**
+    - 5,5: más **2.20** · menos **1.61**
+    - 6,5: más **3.10** · menos **1.33**
+    - 7,5: más **4.75** · menos **1.16**
+    - 8,5: más **7.50** · menos **1.07**
+    - 9,5: más **12.00** · menos **1.04**
+    - 11,5: más **23.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.11** · menos **6.00**
+    - 3,5: más **1.33** · menos **3.20**
+    - 4,5: más **1.75** · menos **2.05**
+    - 5,5: más **2.50** · menos **1.50**
+    - 6,5: más **3.75** · menos **1.25**
+    - 7,5: más **6.50** · menos **1.10**
+    - 8,5: más **11.00** · menos **1.04**
+    - 10,5: más **26.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Bristol City (total) | Bristol City en casa | Stoke City (total) | Stoke City fuera |

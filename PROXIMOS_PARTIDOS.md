@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 28/12/2026 13:51 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 28/12/2026 17:45 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Lunes 28/12
@@ -9,23 +9,23 @@ _Actualizado el 28/12/2026 13:51 (hora España). Partidos guardados en la base d
 - 21:45 · Primeira Liga · [FC Porto – Nacional](informes/2026-12-28_fc-porto-vs-nacional.md) · 1X2: 1.10 / 10.00 / 17.00
 
 ## Martes 29/12
-- 19:00 · Championship · [Wrexham – Blackburn](informes/2026-12-29_wrexham-vs-blackburn.md)
+- 19:00 · Championship · [Wrexham – Blackburn](informes/2026-12-29_wrexham-vs-blackburn.md) · 1X2: 4.75 / 1.75 / 3.60
 - 19:00 · Segunda Liga · [Penafiel – Amarante](informes/2026-12-29_penafiel-vs-amarante.md) · 1X2: 2.15 / 3.00 / 3.10
 - 19:45 · Primeira Liga · [Casa Pia – Famalicao](informes/2026-12-29_casa-pia-vs-famalicao.md) · 1X2: 3.10 / 3.40 / 2.25
-- 20:30 · Premier League · [Tottenham – Brighton](informes/2026-12-29_tottenham-vs-brighton.md) · 1X2: 2.45 / 3.50 / 2.62
-- 20:30 · Premier League · [Hull City – Leeds](informes/2026-12-29_hull-city-vs-leeds.md) · 1X2: 5.00 / 3.50 / 1.70
+- 20:30 · Premier League · [Tottenham – Brighton](informes/2026-12-29_tottenham-vs-brighton.md) · 1X2: 3.30 / 2.90 / 2.45
+- 20:30 · Premier League · [Hull City – Leeds](informes/2026-12-29_hull-city-vs-leeds.md) · 1X2: 4.50 / 3.50 / 1.85
 - 20:45 · Championship · [Watford – Wolves](informes/2026-12-29_watford-vs-wolves.md)
-- 20:45 · Championship · [Burnley – Lincoln](informes/2026-12-29_burnley-vs-lincoln.md)
-- 20:45 · Championship · [Bristol City – Stoke City](informes/2026-12-29_bristol-city-vs-stoke-city.md)
-- 20:45 · Championship · [Millwall – Portsmouth](informes/2026-12-29_millwall-vs-portsmouth.md)
-- 20:45 · Championship · [West Brom – Preston](informes/2026-12-29_west-brom-vs-preston.md)
-- 20:45 · Championship · [Derby – Sheffield Utd](informes/2026-12-29_derby-vs-sheffield-utd.md)
-- 20:45 · Championship · [Middlesbrough – Bolton](informes/2026-12-29_middlesbrough-vs-bolton.md)
-- 20:45 · Championship · [Norwich – Charlton](informes/2026-12-29_norwich-vs-charlton.md)
+- 20:45 · Championship · [Burnley – Lincoln](informes/2026-12-29_burnley-vs-lincoln.md) · 1X2: 3.40 / 3.10 / 2.25
+- 20:45 · Championship · [Bristol City – Stoke City](informes/2026-12-29_bristol-city-vs-stoke-city.md) · 1X2: 2.30 / 3.10 / 3.30
+- 20:45 · Championship · [Millwall – Portsmouth](informes/2026-12-29_millwall-vs-portsmouth.md) · 1X2: 2.05 / 3.60 / 3.30
+- 20:45 · Championship · [West Brom – Preston](informes/2026-12-29_west-brom-vs-preston.md) · 1X2: 5.00 / 1.38 / 8.00
+- 20:45 · Championship · [Derby – Sheffield Utd](informes/2026-12-29_derby-vs-sheffield-utd.md) · 1X2: 2.20 / 3.40 / 3.20
+- 20:45 · Championship · [Middlesbrough – Bolton](informes/2026-12-29_middlesbrough-vs-bolton.md) · 1X2: 5.00 / 1.36 / 7.50
+- 20:45 · Championship · [Norwich – Charlton](informes/2026-12-29_norwich-vs-charlton.md) · 1X2: 4.33 / 1.50 / 6.00
 - 20:45 · Championship · [Swansea – QPR](informes/2026-12-29_swansea-vs-qpr.md)
-- 21:00 · Championship · [Birmingham – Cardiff](informes/2026-12-29_birmingham-vs-cardiff.md)
-- 21:15 · Premier League · [Everton – Manchester City](informes/2026-12-29_everton-vs-manchester-city.md) · 1X2: 4.50 / 4.00 / 1.65
-- 21:15 · Championship · [Southampton – West Ham](informes/2026-12-29_southampton-vs-west-ham.md)
+- 21:00 · Championship · [Birmingham – Cardiff](informes/2026-12-29_birmingham-vs-cardiff.md) · 1X2: 3.90 / 1.80 / 4.00
+- 21:15 · Premier League · [Everton – Manchester City](informes/2026-12-29_everton-vs-manchester-city.md) · 1X2: 4.75 / 4.20 / 1.61
+- 21:15 · Championship · [Southampton – West Ham](informes/2026-12-29_southampton-vs-west-ham.md) · 1X2: 3.75 / 2.45 / 2.60
 - 21:45 · Primeira Liga · [Benfica – Sporting CP](informes/2026-12-29_benfica-vs-sporting-cp.md) · 1X2: 1.70 / 3.90 / 4.33
 
 ## Miércoles 30/12

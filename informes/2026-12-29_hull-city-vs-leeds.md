@@ -1,48 +1,88 @@
 # Hull City – Leeds
 **Premier League** · Regular Season - 18 · 29/12/2026 20:30 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 13:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 17:45._
 
 ## Cuotas Bet365
-_Actualizadas: 23/12 06:08_
+_Actualizadas: 28/12 13:51_
 
-- **1X2:** 1 **5.00**  ·  X **3.50**  ·  2 **1.70**
-- **Doble oportunidad:** 1X **2.10**  ·  12 **1.28**  ·  X2 **1.17**
-- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **1X2:** 1 **4.50**  ·  X **3.50**  ·  2 **1.85**
+- **Doble oportunidad:** X2 **1.20**  ·  1X **1.90**  ·  12 **1.30**
+- **Ambos marcan:** Sí **1.90**  ·  No **1.90**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.36** · menos **3.20**
-    - 2,5: más **2.10** · menos **1.73**
+    - 1,5: más **1.33** · menos **3.40**
+    - 2,5: más **2.10** · menos **1.72**
     - 3,5: más **3.75** · menos **1.28**
-    - 4,5: más **8.00** · menos **1.08**
+    - 4,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
-    - 0,5: más **1.62** · menos **2.20**
-    - 1,5: más **4.00** · menos **1.22**
-    - 2,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.53** · menos **2.37**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **10.00** · menos **1.06**
-- **1X2 descanso:** 1 **5.50**  ·  X **2.20**  ·  2 **2.30**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.72**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.05** · menos **11.00**
+    - 6,5: más **1.12** · menos **6.00**
+    - 7,5: más **1.25** · menos **3.75**
+    - 8,5: más **1.44** · menos **2.62**
+    - 9,5: más **1.72** · menos **2.00**
+    - 10: más **2.00** · menos **1.80**
+    - 10,5: más **2.20** · menos **1.61**
+    - 11,5: más **3.00** · menos **1.36**
+    - 12,5: más **4.00** · menos **1.22**
+    - 13,5: más **6.00** · menos **1.12**
+    - 14,5: más **9.00** · menos **1.07**
+- **Córners 1X2:** X **8.50**  ·  1 **2.75**  ·  2 **1.57**
+- **1X2 descanso:** X **2.10**  ·  2 **2.50**  ·  1 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
-- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **2.75**  ·  2 **1.44**
-- **To Score In Both Halves By Teams:** 1 **7.00**  ·  2 **3.00**
-- **Win Both Halves:** 1 **21.00**  ·  2 **5.00**
-- **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **4.00**  ·  Home/No **8.00**  ·  Draw/No **9.00**  ·  Away/No **2.62**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.20**
-- **Away Player Shots On Target Total:** Hidemasa Morita **101.00**  ·  Lucas Gourna-Douath **41.00**  ·  Gabriel Gudmundsson **81.00**  ·  Nico Elvedi **17.00**  ·  Joe Rodon **15.00**  ·  Sorba Thomas **51.00**  ·  Paddy McNair **29.00**  ·  Ao Tanaka **23.00**  ·  Semi Ajayi **23.00**  ·  Daniel James **34.00**  ·  Jayden Bogle **51.00**  ·  John Egan **23.00**  ·  Mohamed-Ali Cho **17.00**  ·  Melvin Bard **29.00**  ·  Mohamed Belloumi **34.00**  ·  Regan Slater **81.00**  ·  Ryan Giles **126.00**  ·  Lewie Coyle **126.00**  ·  Charlie Hughes **29.00**  ·  Ilyas Ansah **21.00**  ·  Tarik Muharemovic **15.00**  ·  Christos Mouzakitis **126.00**  ·  Jean-Matteo Bahoya **34.00**  ·  Elliot Stroud **41.00**  ·  Jens Hjerto-Dahl **23.00**  ·  Matt Crooks **26.00**  ·  Alfie Cresswell **17.00**  ·  Oliver McBurnie **19.00**  ·  Dominic Calvert-Lewin **4.00**  ·  Lucas Herrington **34.00**  ·  James Justin **51.00**  ·  Noah Okafor **15.00**  ·  Anton Stach **51.00**  ·  Nobel Mendy **15.00**  ·  Matt Targett **51.00**  ·  Sean Longstaff **51.00**  ·  Brooke Norton-Cuffy **126.00**  ·  Harry Wilson **29.00**  ·  Jaka Bijol **15.00**  ·  Lukas Nmecha **10.00**  ·  Ethan Ampadu **26.00**  ·  Ilia Gruev **51.00**  ·  Robinio Vaz **17.00**
-- **Anytime Goal Scorer:** Hidemasa Morita **12.00**  ·  Lucas Gourna-Douath **9.50**  ·  Gabriel Gudmundsson **10.00**  ·  Nico Elvedi **10.00**  ·  Joe Rodon **12.00**  ·  Sorba Thomas **5.50**  ·  Paddy McNair **13.00**  ·  Ao Tanaka **5.00**  ·  Semi Ajayi **17.00**  ·  Daniel James **3.60**  ·  Jayden Bogle **7.00**  ·  John Egan **17.00**  ·  Mohamed-Ali Cho **4.75**  ·  Melvin Bard **12.00**  ·  Mohamed Belloumi **5.50**  ·  Regan Slater **9.50**  ·  Ryan Giles **13.00**  ·  Lewie Coyle **13.00**  ·  Charlie Hughes **17.00**  ·  Ilyas Ansah **5.50**  ·  Tarik Muharemovic **10.00**  ·  Christos Mouzakitis **13.00**  ·  Jean-Matteo Bahoya **4.33**  ·  Elliot Stroud **7.00**  ·  Jens Hjerto-Dahl **7.50**  ·  Matt Crooks **7.00**  ·  Alfie Cresswell **8.50**  ·  Oliver McBurnie **4.00**  ·  Dominic Calvert-Lewin **2.00**  ·  Lucas Herrington **17.00**  ·  James Justin **10.00**  ·  Noah Okafor **2.88**  ·  Anton Stach **5.50**  ·  Nobel Mendy **12.00**  ·  Matt Targett **13.00**  ·  Sean Longstaff **5.50**  ·  Brooke Norton-Cuffy **13.00**  ·  Harry Wilson **3.10**  ·  Jaka Bijol **8.50**  ·  Lukas Nmecha **2.75**  ·  Ethan Ampadu **12.00**  ·  Ilia Gruev **10.00**  ·  Robinio Vaz **4.75**
-- **Player to Score or Assist:** Hidemasa Morita **6.00**  ·  Lucas Gourna-Douath **6.00**  ·  Gabriel Gudmundsson **5.00**  ·  Nico Elvedi **6.50**  ·  Joe Rodon **8.50**  ·  Sorba Thomas **3.20**  ·  Paddy McNair **9.50**  ·  Ao Tanaka **3.00**  ·  Semi Ajayi **12.00**  ·  Daniel James **2.40**  ·  Jayden Bogle **4.00**  ·  John Egan **12.00**  ·  Mohamed-Ali Cho **3.25**  ·  Melvin Bard **5.00**  ·  Mohamed Belloumi **3.60**  ·  Regan Slater **5.00**  ·  Ryan Giles **5.50**  ·  Lewie Coyle **8.50**  ·  Charlie Hughes **12.00**  ·  Ilyas Ansah **3.75**  ·  Tarik Muharemovic **6.00**  ·  Christos Mouzakitis **6.00**  ·  Jean-Matteo Bahoya **2.62**  ·  Elliot Stroud **4.50**  ·  Jens Hjerto-Dahl **5.00**  ·  Matt Crooks **4.75**  ·  Alfie Cresswell **5.00**  ·  Oliver McBurnie **3.00**  ·  Dominic Calvert-Lewin **1.73**  ·  Lucas Herrington **12.00**  ·  James Justin **5.00**  ·  Noah Okafor **2.10**  ·  Anton Stach **3.00**  ·  Nobel Mendy **8.00**  ·  Matt Targett **8.00**  ·  Sean Longstaff **2.62**  ·  Brooke Norton-Cuffy **6.50**  ·  Harry Wilson **2.10**  ·  Jaka Bijol **6.50**  ·  Lukas Nmecha **2.20**  ·  Ethan Ampadu **7.00**  ·  Ilia Gruev **4.75**  ·  Robinio Vaz **3.25**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** No **1.16**  ·  Sí **5.00**
+- **Both Teams To Score - Second Half:** No **1.25**  ·  Sí **3.75**
+- **To Win Either Half:** 2 **1.50**  ·  1 **2.50**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **3.25**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.50**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.06** · menos **8.00**
+    - 2,5: más **1.25** · menos **3.75**
+    - 3,5: más **1.57** · menos **2.25**
+    - 4,5: más **2.20** · menos **1.61**
+    - 5,5: más **3.40** · menos **1.30**
+    - 6,5: más **5.00** · menos **1.14**
+    - 7,5: más **8.50** · menos **1.06**
+    - 9,5: más **19.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.06** · menos **7.50**
+    - 3,5: más **1.22** · menos **4.00**
+    - 4,5: más **1.50** · menos **2.50**
+    - 5,5: más **1.83** · menos **1.83**
+    - 6,5: más **2.60** · menos **1.44**
+    - 7,5: más **3.75** · menos **1.25**
+    - 8,5: más **5.50** · menos **1.12**
+    - 9,5: más **9.00** · menos **1.05**
+    - 11,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.14** · menos **5.50**
+    - 3,5: más **1.40** · menos **2.87**
+    - 4,5: más **1.90** · menos **1.90**
+    - 5,5: más **2.75** · menos **1.40**
+    - 6,5: más **4.33** · menos **1.20**
+    - 7,5: más **7.50** · menos **1.07**
+    - 9,5: más **19.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Hull City (total) | Hull City en casa | Leeds (total) | Leeds fuera |

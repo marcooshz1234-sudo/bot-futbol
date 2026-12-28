@@ -1,10 +1,92 @@
 # Southampton – West Ham
 **Championship** · Regular Season - 24 · 29/12/2026 21:15 (hora España) · St. Mary's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 13:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 17:45._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 28/12 13:51_
+
+- **1X2:** X **3.75**  ·  2 **2.45**  ·  1 **2.60**
+- **Doble oportunidad:** 1X **1.53**  ·  X2 **1.50**  ·  12 **1.25**
+- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
+- **Goles más/menos:**
+    - 1,5: más **1.16** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.37**
+    - 3,5: más **2.37** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.72**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.90** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **101.00**
+    - 6,5: más **1.06** · menos **10.00**
+    - 7,5: más **1.14** · menos **5.50**
+    - 8,5: más **1.25** · menos **3.75**
+    - 9,5: más **1.44** · menos **2.62**
+    - 10,5: más **1.72** · menos **2.00**
+    - 11: más **2.00** · menos **1.80**
+    - 11,5: más **2.20** · menos **1.61**
+    - 12,5: más **2.75** · menos **1.40**
+    - 13,5: más **3.75** · menos **1.25**
+    - 14,5: más **5.50** · menos **1.14**
+    - 15,5: más **8.00** · menos **1.08**
+    - 16,5: más **12.00** · menos **1.04**
+- **Córners 1X2:** 2 **1.90**  ·  X **8.50**  ·  1 **2.10**
+- **1X2 descanso:** 1 **3.00**  ·  X **2.40**  ·  2 **3.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.16** · menos **5.00**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **To Win Either Half:** 1 **1.72**  ·  2 **1.72**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **3.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **8.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.09** · menos **6.50**
+    - 3,5: más **1.28** · menos **3.50**
+    - 4,5: más **1.57** · menos **2.25**
+    - 5,5: más **2.10** · menos **1.66**
+    - 6,5: más **3.00** · menos **1.36**
+    - 7,5: más **4.33** · menos **1.20**
+    - 8,5: más **6.50** · menos **1.09**
+    - 9,5: más **11.00** · menos **1.04**
+    - 11,5: más **21.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.07** · menos **7.00**
+    - 3,5: más **1.25** · menos **3.75**
+    - 4,5: más **1.50** · menos **2.50**
+    - 5,5: más **1.90** · menos **1.80**
+    - 6,5: más **2.75** · menos **1.44**
+    - 7,5: más **4.00** · menos **1.22**
+    - 8,5: más **6.00** · menos **1.11**
+    - 9,5: más **9.50** · menos **1.05**
+    - 11,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.08** · menos **6.50**
+    - 3,5: más **1.28** · menos **3.50**
+    - 4,5: más **1.61** · menos **2.20**
+    - 5,5: más **2.25** · menos **1.57**
+    - 6,5: más **3.40** · menos **1.28**
+    - 7,5: más **5.50** · menos **1.12**
+    - 8,5: más **9.50** · menos **1.05**
+    - 10,5: más **23.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Southampton (total) | Southampton en casa | West Ham (total) | West Ham fuera |

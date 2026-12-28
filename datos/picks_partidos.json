@@ -585,12 +585,6 @@
      "texto": "Manchester City hace más córners",
      "cuota": 1.5,
      "prob": 0.47
-    },
-    {
-     "sel": "1557540|Total - Away|Over 1.5",
-     "texto": "Manchester City marca 2 o más",
-     "cuota": 1.57,
-     "prob": 0.38
     }
    ]
   },

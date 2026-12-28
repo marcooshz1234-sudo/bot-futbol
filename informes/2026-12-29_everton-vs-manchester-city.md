@@ -1,49 +1,89 @@
 # Everton – Manchester City
 **Premier League** · Regular Season - 18 · 29/12/2026 21:15 (hora España) · Hill Dickinson Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 13:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 17:45._
 
 ## Cuotas Bet365
-_Actualizadas: 21/12 22:30_
+_Actualizadas: 28/12 13:51_
 
-- **1X2:** 1 **4.50**  ·  X **4.00**  ·  2 **1.65**
-- **Doble oportunidad:** 1X **2.20**  ·  12 **1.22**  ·  X2 **1.18**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **4.75**  ·  X **4.20**  ·  2 **1.61**
+- **Doble oportunidad:** 12 **1.22**  ·  X2 **1.18**  ·  1X **2.25**
+- **Ambos marcan:** Sí **1.66**  ·  No **2.10**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.38**
-    - 3,5: más **2.50** · menos **1.53**
-    - 4,5: más **4.33** · menos **1.22**
-    - 5,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.20** · menos **4.50**
+    - 2,5: más **1.61** · menos **2.30**
+    - 3,5: más **2.62** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.37** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
     - 0,5: más **1.11** · menos **6.50**
     - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
-- **1X2 descanso:** 1 **4.75**  ·  X **2.50**  ·  2 **2.20**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **101.00**
+    - 6,5: más **1.07** · menos **9.00**
+    - 7,5: más **1.16** · menos **5.00**
+    - 8,5: más **1.28** · menos **3.50**
+    - 9,5: más **1.50** · menos **2.50**
+    - 10,5: más **1.85** · menos **1.83**
+    - 11,5: más **2.25** · menos **1.57**
+    - 12,5: más **3.25** · menos **1.33**
+    - 13,5: más **4.33** · menos **1.20**
+    - 14,5: más **6.00** · menos **1.12**
+    - 15,5: más **9.00** · menos **1.07**
+- **Córners 1X2:** X **9.00**  ·  2 **1.50**  ·  1 **3.10**
+- **1X2 descanso:** X **2.40**  ·  2 **2.10**  ·  1 **5.00**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **2.50**  ·  2 **1.36**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.25**
-- **Win Both Halves:** 1 **19.00**  ·  2 **4.33**
-- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.10**  ·  Home/No **10.00**  ·  Draw/No **17.00**  ·  Away/No **3.25**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.00**
-- **Away Player Shots On Target Total:** Allan Andrade **26.00**  ·  Ayyoub Bouaddi **34.00**  ·  Vitor Reis **26.00**  ·  Jeremy Doku **34.00**  ·  Marc Guehi **19.00**  ·  Rayan Ait Nouri **51.00**  ·  Ruben Dias **17.00**  ·  Enzo Fernandez **17.00**  ·  Hayden Hackney **67.00**  ·  Carlos Alcaraz **51.00**  ·  Ryan McAidoo **21.00**  ·  Rayan Cherki **29.00**  ·  Ainsley Maitland-Niles **81.00**  ·  Abduqodir Khusanov **29.00**  ·  Matheus Nunes **51.00**  ·  Merlin Rohl **67.00**  ·  Vitaliy Mykolenko **101.00**  ·  Christian Norgaard **41.00**  ·  Braiden Graham **21.00**  ·  Floyd Samba **11.00**  ·  Elliot Anderson **51.00**  ·  Kiernan Dewsbury-Hall **41.00**  ·  Erling Haaland **5.50**  ·  Jack Grealish **41.00**  ·  Josko Gvardiol **17.00**  ·  Mateo Kovacic **67.00**  ·  Phil Foden **34.00**  ·  Rico Lewis **101.00**  ·  Antoine Semenyo **26.00**  ·  Jake O'Brien **19.00**  ·  James Garner **67.00**  ·  James Tarkowski **13.00**  ·  Jarrad Branthwaite **17.00**  ·  Michael Keane **13.00**  ·  Tyler Dibling **41.00**  ·  Brennan Johnson **29.00**  ·  Tyrique George **26.00**  ·  Thierno Barry **7.50**  ·  Harrison Armstrong **51.00**  ·  Iliman-Cheikh Ndiaye **34.00**  ·  Nico O'Reilly **23.00**
-- **Anytime Goal Scorer:** Allan Andrade **3.60**  ·  Ayyoub Bouaddi **9.50**  ·  Vitor Reis **11.00**  ·  Jeremy Doku **4.33**  ·  Marc Guehi **11.00**  ·  Rayan Ait Nouri **6.00**  ·  Ruben Dias **11.00**  ·  Enzo Fernandez **4.33**  ·  Hayden Hackney **7.00**  ·  Carlos Alcaraz **6.50**  ·  Ryan McAidoo **4.33**  ·  Rayan Cherki **3.40**  ·  Ainsley Maitland-Niles **9.50**  ·  Abduqodir Khusanov **11.00**  ·  Matheus Nunes **11.00**  ·  Merlin Rohl **7.00**  ·  Vitaliy Mykolenko **11.00**  ·  Christian Norgaard **12.00**  ·  Braiden Graham **4.33**  ·  Floyd Samba **2.38**  ·  Elliot Anderson **9.00**  ·  Kiernan Dewsbury-Hall **5.00**  ·  Erling Haaland **1.73**  ·  Jack Grealish **5.00**  ·  Josko Gvardiol **9.50**  ·  Mateo Kovacic **7.00**  ·  Phil Foden **3.10**  ·  Rico Lewis **11.00**  ·  Antoine Semenyo **3.00**  ·  Jake O'Brien **11.00**  ·  James Garner **8.00**  ·  James Tarkowski **9.50**  ·  Jarrad Branthwaite **11.00**  ·  Michael Keane **9.50**  ·  Tyler Dibling **6.50**  ·  Brennan Johnson **5.00**  ·  Tyrique George **4.33**  ·  Thierno Barry **2.75**  ·  Harrison Armstrong **9.00**  ·  Iliman-Cheikh Ndiaye **3.60**  ·  Nico O'Reilly **7.00**
-- **Player to Score or Assist:** Allan Andrade **2.20**  ·  Ayyoub Bouaddi **3.60**  ·  Vitor Reis **7.50**  ·  Jeremy Doku **2.20**  ·  Marc Guehi **6.50**  ·  Rayan Ait Nouri **2.75**  ·  Ruben Dias **7.50**  ·  Enzo Fernandez **2.50**  ·  Hayden Hackney **4.00**  ·  Carlos Alcaraz **3.60**  ·  Ryan McAidoo **2.60**  ·  Rayan Cherki **1.73**  ·  Ainsley Maitland-Niles **4.75**  ·  Abduqodir Khusanov **7.50**  ·  Matheus Nunes **4.33**  ·  Merlin Rohl **4.00**  ·  Vitaliy Mykolenko **7.00**  ·  Christian Norgaard **6.50**  ·  Braiden Graham **3.40**  ·  Floyd Samba **1.80**  ·  Elliot Anderson **3.75**  ·  Kiernan Dewsbury-Hall **3.20**  ·  Erling Haaland **1.50**  ·  Jack Grealish **2.75**  ·  Josko Gvardiol **4.50**  ·  Mateo Kovacic **3.60**  ·  Phil Foden **2.05**  ·  Rico Lewis **4.00**  ·  Antoine Semenyo **2.00**  ·  Jake O'Brien **8.00**  ·  James Garner **4.00**  ·  James Tarkowski **7.50**  ·  Jarrad Branthwaite **8.50**  ·  Michael Keane **7.50**  ·  Tyler Dibling **4.00**  ·  Brennan Johnson **3.60**  ·  Tyrique George **3.10**  ·  Thierno Barry **2.40**  ·  Harrison Armstrong **5.00**  ·  Iliman-Cheikh Ndiaye **2.10**  ·  Nico O'Reilly **4.00**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
+- **To Win Either Half:** 2 **1.33**  ·  1 **2.62**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.25**
+- **Win Both Halves:** 2 **4.00**  ·  1 **19.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.05** · menos **8.50**
+    - 2,5: más **1.22** · menos **4.00**
+    - 3,5: más **1.53** · menos **2.37**
+    - 4,5: más **2.10** · menos **1.66**
+    - 5,5: más **3.00** · menos **1.36**
+    - 6,5: más **4.50** · menos **1.18**
+    - 7,5: más **7.50** · menos **1.07**
+    - 10,5: más **26.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 1,5: más **–** · menos **21.00**
+    - 2,5: más **1.04** · menos **10.00**
+    - 3,5: más **1.14** · menos **5.50**
+    - 4,5: más **1.33** · menos **3.25**
+    - 5,5: más **1.61** · menos **2.20**
+    - 6,5: más **2.10** · menos **1.66**
+    - 7,5: más **2.87** · menos **1.40**
+    - 8,5: más **4.00** · menos **1.20**
+    - 9,5: más **6.00** · menos **1.11**
+    - 10,5: más **9.50** · menos **1.05**
+    - 12,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.09** · menos **6.50**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.66** · menos **2.10**
+    - 5,5: más **2.30** · menos **1.57**
+    - 6,5: más **3.50** · menos **1.28**
+    - 7,5: más **5.50** · menos **1.12**
+    - 8,5: más **9.50** · menos **1.05**
+    - 10,5: más **23.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Everton (total) | Everton en casa | Manchester City (total) | Manchester City fuera |
