@@ -1,11 +1,10 @@
 {
- "actualizado": "2026-12-28 23:52",
+ "actualizado": "2026-12-29 00:01",
  "redes": {
   "instagram": {
    "seguidores": null,
    "hoy": null,
    "serie": [
-    66,
     66
    ]
   },
@@ -13,7 +12,6 @@
    "seguidores": null,
    "hoy": null,
    "serie": [
-    4603,
     4605
    ]
   },
@@ -24,30 +22,27 @@
   },
   "telegram": {
    "seguidores": 577,
-   "hoy": -5,
+   "hoy": 0,
    "serie": [
-    590,
     587,
     584,
     584,
     585,
     582,
+    577,
     577
    ]
   }
  },
  "total": 577,
- "total_hoy": -5,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
   "hora": "10:30",
   "dia": "2026-12-29",
   "titulo": "Os dejo el pick, familia"
  },
- "ayer": {
-  "aciertos": 2,
-  "total": 2
- },
+ "ayer": null,
  "escalera": {
   "dia": 2,
   "de": 7,
@@ -432,6 +427,9 @@
    "telegram": 582
   },
   "2026-12-28": {
+   "telegram": 577
+  },
+  "2026-12-29": {
    "telegram": 577
   }
  },
