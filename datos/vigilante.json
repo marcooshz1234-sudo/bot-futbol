@@ -289,7 +289,8 @@
   "redes-2026-12-28-loca-th-1800-x100-threads": "2026-12-28T18:25",
   "redes-2026-12-28-loca-th-1830-escudos-threads-instagram": "2026-12-28T18:55",
   "bucle-avisos-2026122819": "2026-12-28T19:06",
-  "bucle-avisos-2026122820": "2026-12-28T20:07"
+  "bucle-avisos-2026122820": "2026-12-28T20:07",
+  "bucle-avisos-2026122821": "2026-12-28T21:10"
  },
  "abiertos": [
   {
@@ -309,7 +310,7 @@
    "t": "📏 Regla (estrella): Match Winner|Away: a ese equipo le falta su estrella · «Os dejo el pick, familia 👇» (10:30)"
   },
   {
-   "clave": "bucle-avisos-2026122820",
+   "clave": "bucle-avisos-2026122821",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -317,8 +318,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T20:59",
+ "revisado": "2026-12-28T21:10",
  "historial": [
+  {
+   "hora": "2026-12-28T21:10",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122821"
+  },
   {
    "hora": "2026-12-28T20:07",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -613,11 +619,6 @@
    "hora": "2026-12-28T01:08",
    "t": "📰 FC Porto–Nacional: «Santiago Giménez no levanta en Portugal y su futuro con el Porto está en duda» (vanguardia.com.mx) · tenemos 7 post(s) de este partido: pick-seguro, loca-th-0200-x50, loca-th-0300-x500, loca-th-0400-x1000, loca-th-0500-x100, loca-th-0600-reto, loca-th-0700-x100",
    "k": "prensa-1575584-1ac20e00"
-  },
-  {
-   "hora": "2026-12-28T01:08",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122801"
   }
  ]
 }
