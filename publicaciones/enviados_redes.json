@@ -12569,5 +12569,16 @@
    "threads": "caducado: no salió a tiempo",
    "instagram": "caducado: no salió a tiempo"
   }
+ },
+ "2026-12-29-loca-th-noche-2100-x50": {
+  "redes": {
+   "instagram": null,
+   "instagram_reel": null,
+   "instagram_story": null,
+   "facebook": null
+  },
+  "errores_redes": {
+   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Monday, 28-Dec-26 12:00:43 PST."
+  }
  }
 }

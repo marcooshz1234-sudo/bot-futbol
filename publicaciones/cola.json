@@ -13869,6 +13869,13 @@
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-12-28-pick-seguro-2"
+    "verde_de": "2026-12-28-pick-seguro-2",
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
