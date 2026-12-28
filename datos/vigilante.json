@@ -305,15 +305,15 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0030-x50, loca-th-0200-x50)"
   },
   {
+   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
+  },
+  {
    "clave": "repe-2026-12-28-1575585|To Win Either Half|Away",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-1530-escudos)"
   },
   {
    "clave": "repe-2026-12-28-1575584|Anytime Goal Scorer|Gabriel Veiga",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
-  },
-  {
-   "clave": "repe-2026-12-28-1575584|Total - Away|Over 0.5",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0030-x50, loca-th-0100-x500, loca-th-0200-x50)"
   },
   {
@@ -329,10 +329,6 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0200-x50, loca-th-0300-x500, loca-th-0500-x100)"
   },
   {
-   "clave": "repe-2026-12-28-1575584|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
-  },
-  {
    "clave": "repe-2026-12-28-1575584|Double Chance|Draw/Away",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
@@ -341,19 +337,23 @@
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
   },
   {
+   "clave": "repe-2026-12-28-1575584|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x1000, loca-th-0600-reto)"
+  },
+  {
    "clave": "repe-2026-12-28-1575585|Results/Both Teams Score|Home/Yes",
    "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-0400-x1000, loca-th-0600-reto, loca-th-0700-x100)"
   },
   {
    "clave": "bucle-avisos-2026122802",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T02:29",
+ "revisado": "2026-12-28T02:40",
  "historial": [
   {
    "hora": "2026-12-28T02:29",
