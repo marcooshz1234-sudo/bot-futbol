@@ -1,7 +1,7 @@
 # Sporting CP – Santa Clara
 **Primeira Liga** · Regular Season - 17 · 02/01/2027 21:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 05:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/12 07:17._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

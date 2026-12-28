@@ -43085,66 +43085,6 @@
     "cuotas_revisadas": "2026-12-22T18:00"
   },
   {
-    "id": "2026-12-28-loca-th-0600-reto",
-    "fecha": "2026-12-28T06:00",
-    "texto": "💶 RETO: DE 1€ A 683€ 💶\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n✅ +8,5 córners\n✅ Maritimo gana una parte\n✅ Maritimo marca 2+\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n✅ Gana el GIL Vicente y ambos marcan\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n✅ Nacional +2,5 córners\n✅ Nacional o empate\n\n💰 CUOTA 683 aprox. · 1€ → 683€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575586|Corners Over Under|Over 8.5",
-      "1575586|To Win Either Half|Home",
-      "1575586|Total - Home|Over 1.5",
-      "1575585|Results/Both Teams Score|Home/Yes",
-      "1575584|Away Corners Over/Under|Over 2.5",
-      "1575584|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      2.0,
-      2.75,
-      4.0,
-      4.5,
-      2.1,
-      7.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 683.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-28-loca-th-0700-x100",
-    "fecha": "2026-12-28T07:00",
-    "texto": "💰🚀 COMBI POR 187 💰🚀\n\n🇵🇹 MARITIMO – SC BRAGA · 19:00\n➡️ Gana el SC Braga\n➡️ SC Braga +4,5 córners\n\n🇵🇹 GIL VICENTE – AROUCA · 19:45\n➡️ Arouca +3,5 córners\n➡️ Gana el GIL Vicente y ambos marcan\n\n🇵🇹 FC PORTO – NACIONAL · 21:45\n➡️ Nacional gana una parte\n\n💰 CUOTA 187 aprox. · 10€ → 1.868€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575586|Match Winner|Away",
-      "1575586|Away Corners Over/Under|Over 4.5",
-      "1575585|Away Corners Over/Under|Over 3.5",
-      "1575585|Results/Both Teams Score|Home/Yes",
-      "1575584|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.65,
-      1.67,
-      1.83,
-      4.5,
-      8.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 187.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
     "id": "2026-12-28-pick-seguro",
     "fecha": "2026-12-28T10:30",
     "texto": "Pick de hoy, con datos detrás 📊\n\n🇵🇹 FC Porto – Nacional · 21:45\n\n🍀 Miguel Baeza: 1+ tiro @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
