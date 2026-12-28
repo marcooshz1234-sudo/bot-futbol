@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 09:35",
+ "actualizado": "2026-12-28 09:46",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -48,7 +48,13 @@
   "aciertos": 2,
   "total": 2
  },
- "escalera": null,
+ "escalera": {
+  "dia": 2,
+  "de": 7,
+  "stake": 36.0,
+  "objetivo": 71.28,
+  "fecha": "2026-12-28"
+ },
  "historial": {
   "2026-10-23": {
    "threads": 836,
