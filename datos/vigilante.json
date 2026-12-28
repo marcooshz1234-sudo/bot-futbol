@@ -293,10 +293,6 @@
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-28-loca-th-1800-x100-threads",
-   "t": "⏰ No ha salido en threads (18:00): 🤑 LA CENTENARIA x109 🤑 · error: caducado: no salió a tiempo"
-  },
-  {
    "clave": "redes-2026-12-28-loca-th-1830-escudos-threads-instagram",
    "t": "⏰ No ha salido en threads ni instagram (18:30): 🚨 COMBI GIL VICENTE – AROUCA 🚨 · error: caducado: no salió a tiempo"
   },
@@ -321,7 +317,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-28T20:49",
+ "revisado": "2026-12-28T20:59",
  "historial": [
   {
    "hora": "2026-12-28T20:07",
