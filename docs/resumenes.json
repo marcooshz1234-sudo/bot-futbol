@@ -5657,14 +5657,14 @@
   },
   "2026-12-29": {
     "dia": "2026-12-29",
-    "total": 12,
+    "total": 13,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 12,
+      "pendiente": 13,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -5738,6 +5738,12 @@
         "titulo": "🧨 LA DE x44,46 🧨",
         "estado": "pendiente",
         "cuota": 44.46
+      },
+      {
+        "id": "2026-12-29-loca-th-1730-x50",
+        "titulo": "🎰 LA DE x44,46 🎰",
+        "estado": "pendiente",
+        "cuota": 44.46
       }
     ],
     "picks": {
@@ -5745,6 +5751,6 @@
       "rojo": 0,
       "total": 6
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n⏳ 🎰 LA DE x44,46 🎰 · 44,46 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
   }
 }
