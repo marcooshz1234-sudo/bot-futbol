@@ -13425,20 +13425,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17213",
-   "fecha": "2026-12-16T02:13",
-   "texto": "FIORENTINA 9/10 VERDES",
-   "foto": false,
-   "visto": "2026-12-16T02:21"
-  },
-  {
-   "id": "-1001393609245/17214",
-   "fecha": "2026-12-16T02:16",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-16T02:21"
-  },
-  {
    "id": "-1001393609245/17215",
    "fecha": "2026-12-16T02:17",
    "texto": "MI APUESTA DEL MIERCOLES 🇮🇹🇮🇹",
@@ -14902,6 +14888,22 @@
    "texto": "💔💔💔💔💔💔💔💔💔💔💔",
    "foto": false,
    "visto": "2026-12-29T07:22"
+  },
+  {
+   "id": "-1001393609245/17419",
+   "fecha": "2026-12-29T22:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T22:21",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17419.jpg"
+  },
+  {
+   "id": "-1001393609245/17420",
+   "fecha": "2026-12-29T22:20",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T22:21",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17420.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -26600,20 +26602,6 @@
  ],
  "ICARDI | PICKS": [
   {
-   "id": "-1002192352571/5471",
-   "fecha": "2026-11-29T11:44",
-   "texto": "A las 12:00h🇪🇸 abro plazas",
-   "foto": false,
-   "visto": "2026-11-29T11:51"
-  },
-  {
-   "id": "-1002192352571/5472",
-   "fecha": "2026-11-29T12:00",
-   "texto": "❗HASTA QUE BAJE LA CUOTA❗\n\n*mismo precio que estos días\n\nPINCHA AQUÍ PARA ACCEDER\n\nenlace de venta\n\nhttps://premiumpay.pro/o/vip_icardi_domingo_2911_28a9df",
-   "foto": false,
-   "visto": "2026-11-29T12:01"
-  },
-  {
    "id": "-1002192352571/5473",
    "fecha": "2026-11-29T12:16",
    "texto": "Sigue a misma cuota🙏🏽",
@@ -28121,6 +28109,22 @@
    "foto": true,
    "visto": "2026-12-29T22:08",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5676.jpg"
+  },
+  {
+   "id": "-1002192352571/5677",
+   "fecha": "2026-12-29T22:08",
+   "texto": "Ahora si\n\nCuota 1.72✅",
+   "foto": true,
+   "visto": "2026-12-29T22:21",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5677.jpg"
+  },
+  {
+   "id": "-1002192352571/5678",
+   "fecha": "2026-12-29T22:16",
+   "texto": "Segundo remate\n\nCuota 4✅",
+   "foto": true,
+   "visto": "2026-12-29T22:21",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5678.jpg"
   }
  ],
  "Messi apuestas": [
