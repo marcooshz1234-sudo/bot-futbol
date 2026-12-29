@@ -5661,8 +5661,8 @@
     "cuentas": {
       "verde": 0,
       "rojo": 2,
-      "pendiente": 16,
-      "sin_datos": 0,
+      "pendiente": 15,
+      "sin_datos": 1,
       "no_jugo": 0,
       "sin_resolver": 16
     },
@@ -5760,7 +5760,7 @@
       {
         "id": "2026-12-29-pick-claude-everton-marca",
         "titulo": "Para el partidazo de la noche 🌙",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.44
       },
       {
@@ -5777,10 +5777,10 @@
       }
     ],
     "picks": {
-      "verde": 1,
+      "verde": 0,
       "rojo": 2,
       "total": 4
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 2 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n⏳ 🎰 LA DE x44,46 🎰 · 44,46 · pendiente\n❌ 🪜 Reto escalera · Día 2/7\n❌ Martes de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽ · 1,53\n⏳ Para el partidazo de la noche 🌙 · 1,44 · pendiente\n⏳ 🤑💸 COMBI x44,46 🤑💸 · 44,46 · pendiente\n⏳ 🤑 LA DE x44,46 🤑 · 44,46 · pendiente\n\n✅ 0 acertadas · ❌ 2 falladas · ⏳ 16 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 2 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n⏳ 🎰 LA DE x44,46 🎰 · 44,46 · pendiente\n❌ 🪜 Reto escalera · Día 2/7\n❌ Martes de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽ · 1,53\n❔ Para el partidazo de la noche 🌙 · 1,44 · faltan datos\n⏳ 🤑💸 COMBI x44,46 🤑💸 · 44,46 · pendiente\n⏳ 🤑 LA DE x44,46 🤑 · 44,46 · pendiente\n\n✅ 0 acertadas · ❌ 2 falladas · ⏳ 16 sin resolver"
   }
 }
