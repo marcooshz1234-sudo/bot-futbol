@@ -11937,14 +11937,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45314",
-   "fecha": "2026-12-09T14:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-09T14:08",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45314.jpg"
-  },
-  {
    "id": "-1001299202120/45315",
    "fecha": "2026-12-09T14:08",
    "texto": "",
@@ -13422,6 +13414,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-29T13:25"
+  },
+  {
+   "id": "-1001299202120/45535",
+   "fecha": "2026-12-29T19:45",
+   "texto": "Atentos todos 🔥 Voy a entrar en LIVE\nSolo 100€ ( lo mínimo ) Ojo a Portugal 👀",
+   "foto": false,
+   "visto": "2026-12-29T19:52"
   }
  ],
  "PABLO ANALISTA": [
