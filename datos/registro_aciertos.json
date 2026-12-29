@@ -20164,7 +20164,8 @@
   "movimiento": null,
   "ventaja": 0.194,
   "prob_aprendida": 0.58,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-0"
  },
  "1557532|Away Player Shots|Alexis Mac Allister - 1": {
   "partido_id": 1557532,

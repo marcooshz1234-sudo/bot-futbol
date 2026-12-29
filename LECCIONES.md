@@ -1,5 +1,24 @@
 # Lecciones del bot
 
+## 2026-12-29
+
+```
+🧠 LECCIONES DEL 29/12
+Picks del bot: 0 ✅ · 1 ❌
+
+❌ Lo que falló en lo publicado:
+• Everton marca → 0 de 1 gol
+• Hull City marca → 0 de 1 gol
+• Más de 8,5 córners en Tottenham–Brighton → 7 de 9 córners
+
+❌ Fallos de los picks del bot y por qué:
+• Más de 1,5 goles en la 2ª parte del Everton–Manchester City — sin marcador
+
+📐 Modelo: 542/878 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 68% de la cuota.
+Peso de la estadística frente a la cuota: 0.30 (antes 0.30)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-27
 
 ```

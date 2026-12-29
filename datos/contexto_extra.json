@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.9,
-   "temperatura": 13.8
+   "viento_kmh": 4.7,
+   "temperatura": 13.5
   }
  },
  "1575583": {
@@ -45,8 +45,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.0,
-   "temperatura": 13.5
+   "viento_kmh": 5.1,
+   "temperatura": 13.1
   }
  },
  "1557539": {
@@ -69,9 +69,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.2,
+   "lluvia_mm": 0.0,
    "viento_kmh": 18.4,
-   "temperatura": 7.4
+   "temperatura": 7.5
   }
  },
  "1576580": {
@@ -114,9 +114,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.7,
-   "viento_kmh": 10.1,
-   "temperatura": 4.0
+   "lluvia_mm": 0.1,
+   "viento_kmh": 17.3,
+   "temperatura": 4.2
   }
  },
  "1557543": {
@@ -139,9 +139,30 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 14.8,
+   "lluvia_mm": 0.1,
+   "viento_kmh": 10.1,
    "temperatura": 5.7
+  }
+ },
+ "1651280": {
+  "local": {
+   "nombre": "Felgueiras 1932",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 10,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Estrela",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 11,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 9.4,
+   "temperatura": 8.7
   }
  },
  "1557537": {
@@ -185,8 +206,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 2.4
+   "viento_kmh": 12.2,
+   "temperatura": 2.6
   }
  },
  "1557538": {
@@ -210,8 +231,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 15.1,
-   "temperatura": 4.6
+   "viento_kmh": 18.0,
+   "temperatura": 4.8
   }
  },
  "1557541": {
@@ -234,9 +255,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.2,
+   "lluvia_mm": 0.0,
    "viento_kmh": 18.4,
-   "temperatura": 7.4
+   "temperatura": 7.5
   }
  },
  "1576578": {
@@ -259,9 +280,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 1.4,
-   "viento_kmh": 4.5,
-   "temperatura": 11.9
+   "lluvia_mm": 0.5,
+   "viento_kmh": 4.6,
+   "temperatura": 11.5
   }
  }
 }

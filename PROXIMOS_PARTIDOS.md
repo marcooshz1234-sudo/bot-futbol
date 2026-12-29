@@ -1,24 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 29/12/2026 22:07 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 30/12/2026 00:32 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 29/12
-- 19:45 · Primeira Liga · [Casa Pia – Famalicao](informes/2026-12-29_casa-pia-vs-famalicao.md) · 1X2: 3.10 / 3.40 / 2.25
-- 20:30 · Premier League · [Tottenham – Brighton](informes/2026-12-29_tottenham-vs-brighton.md) · 1X2: 2.30 / 3.10 / 3.40
-- 20:30 · Premier League · [Hull City – Leeds](informes/2026-12-29_hull-city-vs-leeds.md) · 1X2: 4.33 / 3.50 / 1.90
-- 20:45 · Championship · [Watford – Wolves](informes/2026-12-29_watford-vs-wolves.md)
-- 20:45 · Championship · [Burnley – Lincoln](informes/2026-12-29_burnley-vs-lincoln.md) · 1X2: 2.15 / 3.40 / 3.25
-- 20:45 · Championship · [Bristol City – Stoke City](informes/2026-12-29_bristol-city-vs-stoke-city.md) · 1X2: 2.30 / 3.10 / 3.30
-- 20:45 · Championship · [Millwall – Portsmouth](informes/2026-12-29_millwall-vs-portsmouth.md) · 1X2: 3.40 / 1.95 / 3.90
-- 20:45 · Championship · [West Brom – Preston](informes/2026-12-29_west-brom-vs-preston.md) · 1X2: 1.44 / 4.75 / 7.00
-- 20:45 · Championship · [Derby – Sheffield Utd](informes/2026-12-29_derby-vs-sheffield-utd.md) · 1X2: 3.30 / 3.40 / 2.15
-- 20:45 · Championship · [Middlesbrough – Bolton](informes/2026-12-29_middlesbrough-vs-bolton.md) · 1X2: 5.00 / 1.36 / 7.50
-- 20:45 · Championship · [Norwich – Charlton](informes/2026-12-29_norwich-vs-charlton.md) · 1X2: 4.33 / 1.50 / 6.00
-- 20:45 · Championship · [Swansea – QPR](informes/2026-12-29_swansea-vs-qpr.md)
-- 21:00 · Championship · [Birmingham – Cardiff](informes/2026-12-29_birmingham-vs-cardiff.md) · 1X2: 3.90 / 1.80 / 4.00
-- 21:15 · Premier League · [Everton – Manchester City](informes/2026-12-29_everton-vs-manchester-city.md) · 1X2: 1.57 / 4.33 / 5.00
-- 21:15 · Championship · [Southampton – West Ham](informes/2026-12-29_southampton-vs-west-ham.md) · 1X2: 2.45 / 3.75 / 2.60
 - 21:45 · Primeira Liga · [Benfica – Sporting CP](informes/2026-12-29_benfica-vs-sporting-cp.md) · 1X2: 1.70 / 3.90 / 4.33
 
 ## Miércoles 30/12

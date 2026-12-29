@@ -533,88 +533,26 @@
    ]
   }
  ],
- "2026-12-28": [
-  {
-   "partido_id": 1575586,
-   "fecha": "2026-12-28T19:00",
-   "local": "Maritimo",
-   "visitante": "SC Braga",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El Maritimo ha marcado en 7 de sus últimos 10.",
-    "El SC Braga ha encajado en 5 de sus últimos 10.",
-    "Los partidos del Maritimo llevan 3,1 goles de media (últimos 8).",
-    "El Maritimo solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1575586|Total - Home|Over 0.5",
-     "texto": "Maritimo marca",
-     "cuota": 1.62,
-     "prob": 0.61
-    },
-    {
-     "sel": "1575586|Total Corners (1st Half)|Over 3.5",
-     "texto": "Más de 3,5 córners en la 1ª parte en Maritimo–SC Braga",
-     "cuota": 1.75,
-     "prob": 0.54
-    },
-    {
-     "sel": "1575586|Corners 1x2|Away",
-     "texto": "SC Braga hace más córners",
-     "cuota": 1.44,
-     "prob": 0.5
-    },
-    {
-     "sel": "1575586|To Win Either Half|Away",
-     "texto": "SC Braga gana alguna de las dos partes",
-     "cuota": 1.36,
-     "prob": 0.44
-    },
-    {
-     "sel": "1575586|Match Winner|Away",
-     "texto": "Gana el SC Braga",
-     "cuota": 1.65,
-     "prob": 0.4
-    }
-   ]
-  },
-  {
-   "partido_id": 1575585,
-   "fecha": "2026-12-28T19:45",
-   "local": "GIL Vicente",
-   "visitante": "Arouca",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El Arouca ha marcado en 8 de sus últimos 10.",
-    "El GIL Vicente ha encajado en 8 de sus últimos 10.",
-    "Los partidos del GIL Vicente llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Arouca llevan 1,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1575585|Total - Away|Over 0.5",
-     "texto": "Arouca marca",
-     "cuota": 1.4,
-     "prob": 0.5
-    },
-    {
-     "sel": "1575585|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en GIL Vicente–Arouca",
-     "cuota": 1.73,
-     "prob": 0.48
-    },
-    {
-     "sel": "1575585|Both Teams Score|Yes",
-     "texto": "Ambos marcan en GIL Vicente–Arouca",
-     "cuota": 1.8,
-     "prob": 0.45
-    }
-   ]
-  }
- ],
  "2026-12-30": [],
  "2026-12-31": [],
  "2027-01-01": [],
- "2027-01-02": []
+ "2027-01-02": [],
+ "2027-01-03": [
+  {
+   "partido_id": 1570508,
+   "fecha": "2027-01-03T18:30",
+   "local": "Racing Santander",
+   "visitante": "Athletic Club",
+   "liga": "LaLiga",
+   "datos": [],
+   "picks": [
+    {
+     "sel": "1570508|Home Corners Over/Under|Over 2.5",
+     "texto": "Racing Santander hace 3+ córners",
+     "cuota": 1.37,
+     "prob": 0.57
+    }
+   ]
+  }
+ ]
 }

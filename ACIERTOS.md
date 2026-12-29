@@ -1,13 +1,13 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 877 · aciertos: 542 (62%) · beneficio a 1 € por pick: -77.63 €
+Picks ya jugados: 878 · aciertos: 542 (62%) · beneficio a 1 € por pick: -78.63 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | jugador | 167 | 259 | 64% | -28.82 € |
-| goles | 177 | 279 | 63% | -23.48 € |
+| goles | 177 | 280 | 63% | -24.48 € |
 | corners | 47 | 77 | 61% | +0.65 € |
 | tarjetas | 35 | 58 | 60% | -2.20 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
@@ -33,7 +33,6 @@ Picks ya jugados: 877 · aciertos: 542 (62%) · beneficio a 1 € por pick: -77.
 | Double Chance · Home/Draw | 18 | 26 | 69% |
 | Home Team Total Cards · Over 1.5 | 27 | 39 | 69% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Goals Over/Under - Second Half · Over 1.5 | 14 | 21 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Dominic Calvert-Lewin - 1 | 2 | 3 | 67% |
@@ -41,6 +40,7 @@ Picks ya jugados: 877 · aciertos: 542 (62%) · beneficio a 1 € por pick: -77.
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
 | Shots.1x2 · Away | 7 | 11 | 64% |
+| Goals Over/Under - Second Half · Over 1.5 | 14 | 22 | 64% |
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Total - Home · Over 0.5 | 18 | 31 | 58% |
@@ -65,6 +65,9 @@ Picks ya jugados: 877 · aciertos: 542 (62%) · beneficio a 1 € por pick: -77.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-29 · 0/1
+- ❌ Más de 1,5 goles en la 2ª parte del Everton–Manchester City · 1.80 (0-0)
 
 ### 2026-12-27 · 2/2
 - ✅ Crystal Palace marca · 1.62 (1-1)
@@ -111,9 +114,4 @@ Picks ya jugados: 877 · aciertos: 542 (62%) · beneficio a 1 € por pick: -77.
 ### 2026-12-17 · 1/2
 - ❌ Inter Club d'Escaldes marca · 1.62 (0-0)
 - ✅ Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë · 1.67 (4-2)
-
-### 2026-12-16 · 2/3
-- ✅ Gana el Granad. Tenerife W · 1.80 (1-0)
-- ✅ Crystal Palace ve más de 1,5 tarjetas · 1.67 (1-0)
-- ❌ Servette Chênois W marca · 1.53 (0-1)
 
