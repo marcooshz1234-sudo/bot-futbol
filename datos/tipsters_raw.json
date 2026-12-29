@@ -11938,13 +11938,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45336",
-   "fecha": "2026-12-10T23:00",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-10T23:05"
-  },
-  {
    "id": "-1001299202120/45338",
    "fecha": "2026-12-10T23:06",
    "texto": "",
@@ -13422,6 +13415,14 @@
    "texto": "¿ OTRA ? ✅✅ MyMatch Benfica \n👉 😘 Sigo haciendo historia con todos 🔥\n\nY ojo que ahora falta la Premium EH 😎\n!!! Esto es increíble !!!",
    "foto": false,
    "visto": "2026-12-29T22:42"
+  },
+  {
+   "id": "-1001299202120/45552",
+   "fecha": "2026-12-29T22:52",
+   "texto": "La Premium la tenemos así 😬",
+   "foto": true,
+   "visto": "2026-12-29T22:52",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45552.jpg"
   }
  ],
  "PABLO ANALISTA": [
