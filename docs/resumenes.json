@@ -5657,14 +5657,14 @@
   },
   "2026-12-29": {
     "dia": "2026-12-29",
-    "total": 13,
+    "total": 16,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 13,
+      "pendiente": 16,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 13
+      "sin_resolver": 16
     },
     "combis": [
       {
@@ -5744,13 +5744,31 @@
         "titulo": "🎰 LA DE x44,46 🎰",
         "estado": "pendiente",
         "cuota": 44.46
+      },
+      {
+        "id": "2026-12-29-escalera",
+        "titulo": "🪜 Reto escalera · Día 2/7",
+        "estado": "pendiente",
+        "cuota": null
+      },
+      {
+        "id": "2026-12-29-pick-claude-hull-marca",
+        "titulo": "Martes de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽",
+        "estado": "pendiente",
+        "cuota": 1.53
+      },
+      {
+        "id": "2026-12-29-pick-claude-everton-marca",
+        "titulo": "Para el partidazo de la noche 🌙",
+        "estado": "pendiente",
+        "cuota": 1.44
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 6
+      "total": 8
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n⏳ 🎰 LA DE x44,46 🎰 · 44,46 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n⏳ 🎰 LA DE x44,46 🎰 · 44,46 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ Martes de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽ · 1,53 · pendiente\n⏳ Para el partidazo de la noche 🌙 · 1,44 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 16 sin resolver"
   }
 }
