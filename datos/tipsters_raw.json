@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48334",
-   "fecha": "2026-12-19T15:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-19T15:05"
-  },
-  {
    "id": "-1001468963672/48335",
    "fecha": "2026-12-19T15:07",
    "texto": "",
@@ -2976,6 +2969,13 @@
    "texto": "📍TENEMOS ESTA APUESTA PENDIENTE",
    "foto": false,
    "visto": "2026-12-29T15:24"
+  },
+  {
+   "id": "-1001468963672/48542",
+   "fecha": "2026-12-29T19:25",
+   "texto": "⏰… ¡En una hora comienza nuestra apuesta!",
+   "foto": false,
+   "visto": "2026-12-29T19:27"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -21073,14 +21073,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/226",
-   "fecha": "2026-12-11T00:39",
-   "texto": "PELICANS VS NETS (NBA)\n\n➡️ Más 222.5 puntos 🏀\n\n➡️ Michael Porter Jr 3+ triples 3️⃣\n\n📊 CUOTA 1.90\n\n🔞 JUEGO RESPONSABLE",
-   "foto": true,
-   "visto": "2026-12-11T00:41",
-   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__226.jpg"
-  },
-  {
    "id": "-1003548284566/227",
    "fecha": "2026-12-11T00:41",
    "texto": "ROCKETS VS CLIPPERS (NBA)\n\n➡️ Rockets -5.5 handicap ✅\n\n➡️ Fred VanVleet 2+ triples 3️⃣\n\n📊 CUOTA 2.00\n\n🔞 JUEGO RESPONSABLE",
@@ -22588,6 +22580,14 @@
    "texto": "BUENOS DÍAS FAMILIA ☀️\n\nUna pena ayer que solo marcamos 1/3 y nos quedamos cerca en las otras, las lecturas eran muy buenas pero pues no se dio 🫠🫠\n\nHoy tenemos premier League y NBA 🫡🫡\n\nVAMOS A POR EL DÍA DE HOY 💪🏻💪🏻💪🏻",
    "foto": false,
    "visto": "2026-12-29T09:46"
+  },
+  {
+   "id": "-1003548284566/428",
+   "fecha": "2026-12-29T19:22",
+   "texto": "TOTTENHAM VS BRIGHTON (PREMIER LEAGUE)\n\n➡️ Empate o Brighton en 1ª mitad ✅\n\n➡️ Más 3.5 tarjetas 🪓\n\n➡️ Pascal Gross +0.5 remates 🥅\n\n📊 CUOTA 2.00\n\n🔞 JUEGO RESPONSABLE",
+   "foto": true,
+   "visto": "2026-12-29T19:28",
+   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__428.jpg"
   }
  ],
  "OC TIPSTER": [
@@ -26602,13 +26602,6 @@
  ],
  "ICARDI | PICKS": [
   {
-   "id": "-1002192352571/5469",
-   "fecha": "2026-11-29T11:31",
-   "texto": "Ayer el VIP bajó en 10 minutos y tuve que borrar, esperemos que hoy no baje tanto\n\nDejo mas información en 15 minutos",
-   "foto": false,
-   "visto": "2026-11-29T11:38"
-  },
-  {
    "id": "-1002192352571/5470",
    "fecha": "2026-11-29T11:43",
    "texto": "Apuesta VIP del DOMINGO\n\n👉🏽 APUESTA PRINCIPAL CUOTA 2.20\n\n👉🏽 COMBI CUOTA 10\n\n👉🏽 FUNBET CUOTA 121\n\n🎁 CUOTA 7 Y 272\n\n❗PLAZAS LIMITADAS❗",
@@ -28122,6 +28115,14 @@
    "foto": true,
    "visto": "2026-12-29T13:04",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5673.jpg"
+  },
+  {
+   "id": "-1002192352571/5675",
+   "fecha": "2026-12-29T19:23",
+   "texto": "Pruebo esto, parece que va de extremo",
+   "foto": true,
+   "visto": "2026-12-29T19:27",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5675.jpg"
   }
  ],
  "Messi apuestas": [
