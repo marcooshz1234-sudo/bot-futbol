@@ -1,7 +1,7 @@
 # Arsenal – Brentford
 **Premier League** · Regular Season - 20 · 05/01/2027 20:30 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 09:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 15:58._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

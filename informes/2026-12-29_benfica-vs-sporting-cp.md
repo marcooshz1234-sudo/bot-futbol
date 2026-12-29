@@ -1,7 +1,7 @@
 # Benfica – Sporting CP
 **Primeira Liga** · Regular Season - 16 · 29/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 09:21._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 15:58._
 
 ## Cuotas Bet365
 _Actualizadas: 21/12 22:30_

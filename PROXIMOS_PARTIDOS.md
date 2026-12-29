@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 29/12/2026 09:21 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 29/12/2026 15:58 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 29/12
@@ -136,3 +136,8 @@ _Actualizado el 29/12/2026 09:21 (hora España). Partidos guardados en la base d
 - 20:30 · Premier League · [Nottingham Forest – Hull City](informes/2027-01-05_nottingham-forest-vs-hull-city.md)
 - 20:45 · Serie A · [AC Milan – Fiorentina](informes/2027-01-05_ac-milan-vs-fiorentina.md)
 - 21:15 · Premier League · [Sunderland – Liverpool](informes/2027-01-05_sunderland-vs-liverpool.md)
+
+## Miércoles 06/01
+- 12:30 · Serie A · [Juventus – Torino](informes/2027-01-06_juventus-vs-torino.md)
+- 15:00 · Serie A · [Frosinone – Bologna](informes/2027-01-06_frosinone-vs-bologna.md)
+- 15:00 · Serie A · [Lecce – Parma](informes/2027-01-06_lecce-vs-parma.md)
