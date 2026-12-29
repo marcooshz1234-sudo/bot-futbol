@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 00:29",
+ "actualizado": "2026-12-30 00:39",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -34,7 +34,10 @@
  "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": null,
- "ayer": null,
+ "ayer": {
+  "aciertos": 0,
+  "total": 1
+ },
  "escalera": {
   "dia": 2,
   "de": 7,
