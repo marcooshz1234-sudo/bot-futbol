@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-29",
  "vistos": {
-  "redes-2026-12-26-loca-th-1200-lista-corners-threads": "2026-12-26T12:27",
   "redes-2026-12-26-combi-larga-b-threads-instagram": "2026-12-26T12:57",
   "redes-2026-12-26-loca-th-1230-x500-threads": "2026-12-26T12:57",
   "bucle-avisos-2026122613": "2026-12-26T13:07",
@@ -240,10 +239,6 @@
    "t": "⏰ No ha salido en threads (09:30): 💰🚀 LA DE x24,81 💰🚀 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "prohibido-2026-12-29-pick-seguro-3",
-   "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Vamos con otro pick 🍀"
-  },
-  {
    "clave": "prohibido-2026-12-29-pick-seguro-2",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Os dejo el pick, familia 👇"
   },
@@ -264,11 +259,7 @@
    "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
+   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
    "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
   },
   {
@@ -276,7 +267,11 @@
    "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
+   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
+   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
    "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
   },
   {
@@ -292,7 +287,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T12:25",
+ "revisado": "2026-12-29T12:36",
  "historial": [
   {
    "hora": "2026-12-29T12:05",
