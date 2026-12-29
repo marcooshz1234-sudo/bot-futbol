@@ -64,7 +64,7 @@
    "prob_cuota": 8.034
   },
   "TipsPro🤙": {
-   "n": 24,
+   "n": 25,
    "verdes": 13,
    "rojos": 3,
    "nulos": 0,
@@ -363,6 +363,15 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Total - Away Over 0.5": {
+   "n": 5,
+   "verdes": 3,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -0.33,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 3.129
+  },
   "Goals Over/Under Under 3.5": {
    "n": 5,
    "verdes": 2,
@@ -380,15 +389,6 @@
    "unidades": 1.79,
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.159
-  },
-  "Total - Away Over 0.5": {
-   "n": 4,
-   "verdes": 3,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -0.33,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 3.129
   },
   "Goals Over/Under Over 5.5": {
    "n": 4,
@@ -1700,7 +1700,7 @@
  },
  "equipo": {
   "—": {
-   "n": 293,
+   "n": 294,
    "verdes": 73,
    "rojos": 36,
    "nulos": 0,
@@ -2529,7 +2529,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 289,
+   "n": 290,
    "verdes": 129,
    "rojos": 64,
    "nulos": 0,
@@ -2639,7 +2639,7 @@
    "prob_cuota": 29.862
   },
   "?": {
-   "n": 48,
+   "n": 49,
    "verdes": 27,
    "rojos": 10,
    "nulos": 0,
@@ -2693,7 +2693,7 @@
    "prob_cuota": 17.352
   },
   "Premier League": {
-   "n": 39,
+   "n": 40,
    "verdes": 11,
    "rojos": 5,
    "nulos": 0,
@@ -2864,7 +2864,7 @@
    "prob_cuota": 61.393
   },
   "visitante": {
-   "n": 75,
+   "n": 76,
    "verdes": 42,
    "rojos": 25,
    "nulos": 0,
@@ -2875,7 +2875,7 @@
  },
  "por_que": {
   "—": {
-   "n": 394,
+   "n": 395,
    "verdes": 132,
    "rojos": 77,
    "nulos": 0,
@@ -2949,7 +2949,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 451,
+   "n": 452,
    "verdes": 164,
    "rojos": 84,
    "nulos": 0,
