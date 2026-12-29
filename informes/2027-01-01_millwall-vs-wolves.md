@@ -1,7 +1,7 @@
 # Millwall – Wolves
 **Championship** · Regular Season - 25 · 01/01/2027 13:30 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 09:21._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
