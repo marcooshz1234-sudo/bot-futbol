@@ -221,7 +221,8 @@
   "redes-2026-12-29-loca-th-1630-x50-threads": "2026-12-29T16:50",
   "repe-2026-12-29-1557546|Away Corners Over/Under|Over 5.5": "2026-12-29T17:01",
   "bucle-avisos-2026122917": "2026-12-29T17:01",
-  "redes-2026-12-29-loca-th-1700-x50-threads": "2026-12-29T17:22"
+  "redes-2026-12-29-loca-th-1700-x50-threads": "2026-12-29T17:22",
+  "redes-2026-12-29-loca-th-1730-x50-threads": "2026-12-29T17:52"
  },
  "abiertos": [
   {
@@ -238,47 +239,52 @@
   },
   {
    "clave": "redes-2026-12-29-loca-th-1700-x50-threads",
-   "t": "⏰ No ha salido en threads (17:00): 🧨 LA DE x44,46 🧨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads (17:00): 🧨 LA DE x44,46 🧨 · error: caducado: no salió a tiempo"
+  },
+  {
+   "clave": "redes-2026-12-29-loca-th-1730-x50-threads",
+   "t": "⏰ No ha salido en threads (17:30): 🎰 LA DE x44,46 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
   },
   {
    "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (escalera, loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (pick-claude-hull-marca, loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 5.5",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
+   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
+   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
+   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
+   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50)"
   },
   {
    "clave": "bucle-avisos-2026122917",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
-  },
-  {
-   "clave": "escalera-2026-12-29",
-   "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T17:44",
+ "revisado": "2026-12-29T17:52",
  "historial": [
+  {
+   "hora": "2026-12-29T17:52",
+   "t": "⏰ No ha salido en threads (17:30): 🎰 LA DE x44,46 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-29-loca-th-1730-x50-threads"
+  },
   {
    "hora": "2026-12-29T17:22",
    "t": "⏰ No ha salido en threads (17:00): 🧨 LA DE x44,46 🧨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -573,11 +579,6 @@
    "hora": "2026-12-28T16:03",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122816"
-  },
-  {
-   "hora": "2026-12-28T15:53",
-   "t": "⏰ No ha salido en threads ni instagram (15:30): 🚨 COMBI GIL VICENTE – AROUCA 🚨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-28-loca-th-1530-escudos-threads-instagram"
   }
  ]
 }
