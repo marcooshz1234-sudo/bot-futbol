@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-29",
  "vistos": {
-  "bucle-avisos-2026122617": "2026-12-26T17:02",
   "prensa-1557528-57e2c9b2": "2026-12-26T17:43",
   "bucle-avisos-2026122618": "2026-12-26T18:04",
   "bucle-avisos-2026122619": "2026-12-26T19:04",
@@ -246,11 +245,11 @@
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
+   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
+   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
   },
   {
@@ -258,11 +257,11 @@
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
+   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
+   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)"
   },
   {
@@ -278,7 +277,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T17:01",
+ "revisado": "2026-12-29T17:11",
  "historial": [
   {
    "hora": "2026-12-29T17:01",
