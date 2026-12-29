@@ -13933,5 +13933,73 @@
       "threads": "caducado: no salió a tiempo",
       "instagram": "caducado: no salió a tiempo"
     }
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 29/12 17:44 «Súbelas»",
+    "fecha": "2026-12-29T17:44",
+    "id": "2026-12-29-escalera",
+    "sel": [
+      "1557540|Home Corners Over/Under|Over 3.5",
+      "1557546|Corners Over Under|Over 8.5"
+    ],
+    "cuotas": [
+      1.53,
+      1.44
+    ],
+    "prob_estimada": 0.6,
+    "texto": "🪜 Reto escalera · Día 2/7\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Brighton · 20:30\n🍀 Más de 8,5 córners en el partido\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Manchester City · 21:15\n🍀 Everton hace 4 o más córners\n\n🔎 Por qué: hubo 9+ córners en 7 de los 10 últimos del Tottenham en casa y en 7 de los 10 del Brighton fuera. El Everton sacó 4+ en 9 de sus 10 últimos en casa y al City le sacan 4+ en 8 de 10 fuera.\n\n📈 Cuota @2,20\n💶 36,00€ → 79,20€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 29/12 17:44 «Súbelas»",
+    "fecha": "2026-12-29T17:44",
+    "id": "2026-12-29-pick-claude-hull-marca",
+    "sel": [
+      "1557542|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "prob_estimada": 0.8,
+    "texto": "Martes de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽\n\nHull City – Leeds · 20:30\n\n🍀 Marca el Hull @1,53\n\n📊 Por qué:\n✔️ El Hull ha marcado en 9 de sus 10 últimos partidos en casa.\n✔️ El Leeds ha encajado en 7 de sus 10 últimos fuera.\n\n🧠 Stake 5/10"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 29/12 17:44 «Súbelas»",
+    "fecha": "2026-12-29T17:44",
+    "id": "2026-12-29-pick-claude-everton-marca",
+    "sel": [
+      "1557540|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "prob_estimada": 0.78,
+    "texto": "Para el partidazo de la noche 🌙\n\n⚽ Everton – Manchester City · 21:15\n\n🍀 Marca el Everton @1,44\n\n🔎 Por qué:\n• El Everton ha marcado en 8 de sus 10 últimos en casa.\n• El City ha encajado en 7 de sus 10 últimos fuera.\n\n🧠 Stake 4/10"
   }
 ]
