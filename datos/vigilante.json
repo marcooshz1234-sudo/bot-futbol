@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-29",
  "vistos": {
-  "bucle-avisos-2026122622": "2026-12-26T22:07",
-  "bucle-cuotas_frescas-2026122622": "2026-12-26T22:07",
   "redes-2026-12-27-loca-th-noche-2200-reto-threads": "2026-12-26T22:28",
   "prensa-1557529-57b786bb": "2026-12-26T22:59",
   "escalera-2026-12-26": "2026-12-26T22:59",
@@ -224,63 +222,15 @@
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-29-loca-th-1630-x50-threads",
-   "t": "⏰ No ha salido en threads (16:30): 💰🚀 COMBI x44,46 💰🚀 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1700-x50-threads",
-   "t": "⏰ No ha salido en threads (17:00): 🧨 LA DE x44,46 🧨 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1730-x50-threads",
-   "t": "⏰ No ha salido en threads (17:30): 🎰 LA DE x44,46 🎰 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1830-x50-threads",
-   "t": "⏰ No ha salido en threads (18:30): 🤑💸 COMBI x44,46 🤑💸 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1930-x50-threads",
-   "t": "⏰ No ha salido en threads (19:30): 🤑 LA DE x44,46 🤑 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-2000-x50-threads",
-   "t": "⏰ No ha salido en threads (20:00): 💰🚀 COMBI x44,46 💰🚀 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 7 posts (escalera, loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50, loca-th-1930-x50, loca-th-2000-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 7 posts (pick-claude-hull-marca, loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50, loca-th-1930-x50, loca-th-2000-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
-   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50, loca-th-1930-x50, loca-th-2000-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
-   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50, loca-th-1930-x50, loca-th-2000-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
-   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50, loca-th-1930-x50, loca-th-2000-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 5.5",
-   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50, loca-th-1830-x50, loca-th-1930-x50, loca-th-2000-x50)"
-  },
-  {
    "clave": "bucle-avisos-2026122922",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T22:06",
+ "revisado": "2026-12-29T22:17",
  "historial": [
   {
    "hora": "2026-12-29T22:06",
