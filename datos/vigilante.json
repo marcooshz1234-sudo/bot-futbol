@@ -266,7 +266,7 @@
   },
   {
    "clave": "redes-2026-12-29-loca-th-0030-x50-threads",
-   "t": "⏰ No ha salido en threads (00:30): 🎰 LA DE x24,81 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads (00:30): 🎰 LA DE x24,81 🎰 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "bucle-avisos-2026122901",
@@ -277,7 +277,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T01:13",
+ "revisado": "2026-12-29T01:23",
  "historial": [
   {
    "hora": "2026-12-29T01:02",
