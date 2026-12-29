@@ -10438,42 +10438,6 @@
  ],
  "TipsPro🤙": [
   {
-   "id": "-1001262785423/10293",
-   "fecha": "2026-12-03T23:22",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-03T23:26"
-  },
-  {
-   "id": "-1001262785423/10292",
-   "fecha": "2026-12-03T23:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T23:26",
-   "foto_ruta": "datos/tipsters_fotos/TipsPro__10292.jpg"
-  },
-  {
-   "id": "-1001262785423/10291",
-   "fecha": "2026-12-03T23:22",
-   "texto": "✖️Gol Amorebieta. Osasuna ha rotado pero esperaba más de los locales. Mal análisis!",
-   "foto": false,
-   "visto": "2026-12-03T23:26"
-  },
-  {
-   "id": "-1001262785423/10295",
-   "fecha": "2026-12-04T12:26",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-04T12:33"
-  },
-  {
-   "id": "-1001262785423/10297",
-   "fecha": "2026-12-04T12:27",
-   "texto": "🇩🇪Combi 🇮🇹\n\n🍀 Bayern gana y gol en la 1ª en Italia.\n\nBayern le ha marcado a este rival 3 o más goles en sus últimos 5 encuentros además en casa Bayern ha marcado 2 o más en 18 de sus últimos 20 partidos.\n\nEn los últimos 5 partidos como local de Bolonia hubo gol en la 1ª y en los 5 últimos como visitante de Roma. Además Roma lo ha visto en 9 de sus últimos 10 como visitante.",
-   "foto": false,
-   "visto": "2026-12-04T12:33"
-  },
-  {
    "id": "-1001262785423/10296",
    "fecha": "2026-12-04T12:27",
    "texto": "",
@@ -11932,32 +11896,47 @@
    "foto": true,
    "visto": "2026-12-29T14:01",
    "foto_ruta": "datos/tipsters_fotos/TipsPro__10492.jpg"
+  },
+  {
+   "id": "-1001262785423/10494",
+   "fecha": "2026-12-29T23:48",
+   "texto": "✖️ El City se nos va por aquí. No han sido mejores y no han merecido ganar. Mal análisis.",
+   "foto": false,
+   "visto": "2026-12-29T23:51"
+  },
+  {
+   "id": "-1001262785423/10498",
+   "fecha": "2026-12-29T23:49",
+   "texto": "✅ En PREMIUM nos la volvemos a sacar con una cuota 2 brutal para seguir reventando el cierre de año 🚀",
+   "foto": false,
+   "visto": "2026-12-29T23:51"
+  },
+  {
+   "id": "-1001262785423/10497",
+   "fecha": "2026-12-29T23:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T23:51",
+   "foto_ruta": "datos/tipsters_fotos/TipsPro__10497.jpg"
+  },
+  {
+   "id": "-1001262785423/10496",
+   "fecha": "2026-12-29T23:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T23:51",
+   "foto_ruta": "datos/tipsters_fotos/TipsPro__10496.jpg"
+  },
+  {
+   "id": "-1001262785423/10495",
+   "fecha": "2026-12-29T23:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T23:51",
+   "foto_ruta": "datos/tipsters_fotos/TipsPro__10495.jpg"
   }
  ],
  "INSIDER": [
-  {
-   "id": "-1001299202120/45338",
-   "fecha": "2026-12-10T23:06",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-10T23:18"
-  },
-  {
-   "id": "-1001299202120/45341",
-   "fecha": "2026-12-10T23:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-10T23:18",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45341.jpg"
-  },
-  {
-   "id": "-1001299202120/45340",
-   "fecha": "2026-12-10T23:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-10T23:18",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45340.jpg"
-  },
   {
    "id": "-1001299202120/45339",
    "fecha": "2026-12-10T23:07",
@@ -13421,6 +13400,28 @@
    "foto": true,
    "visto": "2026-12-29T22:52",
    "foto_ruta": "datos/tipsters_fotos/INSIDER_45552.jpg"
+  },
+  {
+   "id": "-1001299202120/45555",
+   "fecha": "2026-12-29T23:42",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T23:51",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45555.jpg"
+  },
+  {
+   "id": "-1001299202120/45554",
+   "fecha": "2026-12-29T23:42",
+   "texto": "¡ BOOM ! 🥂TODO GANADO OTRA VEZ\n3 MÁS A COBRAR 💴 + pasta a la cuenta ⚽️\n✅ MyMatch Benfica - Sporting CP\n✅ MyMatch Casa Pia - Famalicäo\n✅ Pronóstico Premium\n\n🤑 Seguimos ganando todo ❤️ DISFRUTAR!\n👉 ME GANÉ CON MUCHO TRABAJO SER REFERENCIA A NIVEL MUNDIAL 👑 👑",
+   "foto": false,
+   "visto": "2026-12-29T23:51"
+  },
+  {
+   "id": "-1001299202120/45553",
+   "fecha": "2026-12-29T23:42",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-29T23:51"
   }
  ],
  "PABLO ANALISTA": [
@@ -21074,20 +21075,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/234",
-   "fecha": "2026-12-11T22:35",
-   "texto": "Nos salva el Auxerre-Toulouse, vamos con la final de la NBA cup 💪🏻💪🏻💪🏻",
-   "foto": false,
-   "visto": "2026-12-11T22:46"
-  },
-  {
-   "id": "-1003548284566/235",
-   "fecha": "2026-12-11T22:38",
-   "texto": "Quieren que soltemos combinaditas para esta final??? 👀",
-   "foto": false,
-   "visto": "2026-12-11T22:46"
-  },
-  {
    "id": "-1003548284566/236",
    "fecha": "2026-12-11T23:05",
    "texto": "SPURS VS CELTICS (NBA CUP)\n\n➡️ Jayson Tatum 20+ puntos 🏀\n\n➡️ Stephon Castle 15+ puntos 🏀\n\n📊 CUOTA 1.83\n\nAUMENTO 30% 👀\n\n➡️ Dylan Harper 15+ puntos 🏀\n\n➡️ Devin Vassell 3+ asistencias 🅰️\n\n➡️ Jayson Tatum 7+ rebotes 🛡️\n\n➡️ Derrick White 2+ triples 3️⃣\n\n📊 CUOTA 6.25\n\nRIESGO ALTO 👀\n\n➡️ Victor Wembanyama 30+ puntos 🏀\n\n➡️ Jayson Tatum 25+ puntos 🏀\n\n➡️ Stephon Castle 3+ triples 3️⃣\n\n➡️ Payton Pritchard 2+ triples 3️⃣\n\n📊 CUOTA 9.25\n\nSOÑADORA 👀\n\n➡️ Gana Spurs ✅\n\n➡️ Victor Wembanyama 30+ puntos 🏀\n\n➡️ Neemias Queta 10+ puntos 🏀\n\n➡️ Jayson Tatum 5+ asistencias 🅰️\n\n➡️ Jayson Tatum 7+ rebotes 🛡️\n\n➡️ Jayson Tatum 3+ triples 3️⃣\n\n➡️ Paul George 3+ triples 3️⃣\n\n➡️ Devin Vassell 2+ triples 3️⃣\n\n📊 CUOTA 51.00\n\n🔞 JUEGO RESPONSABLE",
@@ -22589,6 +22576,20 @@
    "foto": true,
    "visto": "2026-12-29T23:40",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__435.jpg"
+  },
+  {
+   "id": "-1003548284566/436",
+   "fecha": "2026-12-29T23:42",
+   "texto": "GENTE TENGO UN ÚLTIMO PICK DE NBA 🔥🔥🔥",
+   "foto": false,
+   "visto": "2026-12-29T23:51"
+  },
+  {
+   "id": "-1003548284566/437",
+   "fecha": "2026-12-29T23:43",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-29T23:51"
   }
  ],
  "OC TIPSTER": [
