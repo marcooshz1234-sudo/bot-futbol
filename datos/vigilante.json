@@ -246,22 +246,14 @@
   },
   {
    "clave": "redes-2026-12-29-loca-th-1100-x50-threads",
-   "t": "⏰ No ha salido en threads (11:00): 🧨 COMBI x24,81 🧨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
-   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50)"
+   "t": "⏰ No ha salido en threads (11:00): 🧨 COMBI x24,81 🧨 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50)"
   },
   {
@@ -273,6 +265,14 @@
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50)"
   },
   {
+   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
+   "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
+   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50)"
+  },
+  {
    "clave": "bucle-avisos-2026122911",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
@@ -281,7 +281,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T11:35",
+ "revisado": "2026-12-29T11:45",
  "historial": [
   {
    "hora": "2026-12-29T11:24",
