@@ -73,7 +73,7 @@
    "prob_cuota": 9.209
   },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 24,
+   "n": 25,
    "verdes": 17,
    "rojos": 6,
    "nulos": 0,
@@ -321,7 +321,7 @@
    "prob_cuota": 7.529
   },
   "Double Chance Draw/Away": {
-   "n": 14,
+   "n": 15,
    "verdes": 10,
    "rojos": 4,
    "nulos": 0,
@@ -2030,6 +2030,15 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.741
   },
+  "Brighton": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.95,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.513
+  },
   "Aston Villa": {
    "n": 2,
    "verdes": 2,
@@ -2501,15 +2510,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.602
   },
-  "Brighton": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.95,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.513
-  },
   "Arsenal": {
    "n": 1,
    "verdes": 1,
@@ -2529,7 +2529,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 290,
+   "n": 291,
    "verdes": 129,
    "rojos": 64,
    "nulos": 0,
@@ -2630,7 +2630,7 @@
    "prob_cuota": 43.662
   },
   "1,80-2,20": {
-   "n": 75,
+   "n": 76,
    "verdes": 41,
    "rojos": 16,
    "nulos": 0,
@@ -2693,7 +2693,7 @@
    "prob_cuota": 17.352
   },
   "Premier League": {
-   "n": 40,
+   "n": 41,
    "verdes": 11,
    "rojos": 5,
    "nulos": 0,
@@ -2864,7 +2864,7 @@
    "prob_cuota": 61.393
   },
   "visitante": {
-   "n": 76,
+   "n": 77,
    "verdes": 42,
    "rojos": 25,
    "nulos": 0,
@@ -2875,7 +2875,7 @@
  },
  "por_que": {
   "—": {
-   "n": 395,
+   "n": 396,
    "verdes": 132,
    "rojos": 77,
    "nulos": 0,
@@ -2949,7 +2949,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 452,
+   "n": 453,
    "verdes": 164,
    "rojos": 84,
    "nulos": 0,

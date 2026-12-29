@@ -1,43 +1,12 @@
 {
  "dia": "2026-12-29",
- "generado": "2026-12-29T19:33+01:00",
+ "generado": "2026-12-29T20:04+01:00",
  "rango": [
   "2026-12-29",
   "2027-01-01"
  ],
  "combis": [],
- "equipos": [
-  {
-   "equipo": "Tottenham",
-   "liga": "Premier League",
-   "partido": "Tottenham–Brighton",
-   "hora": "2026-12-29T20:30",
-   "logo": "https://media.api-sports.io/football/teams/47.png",
-   "patas": [
-    {
-     "sel": "1557546|Home Corners Over/Under|Over 4.5",
-     "texto": "Tottenham: más de 4,5 córners",
-     "cuota": 1.57,
-     "p": 0.759,
-     "dato": "Tottenham saca 8,3 córners y el rival concede 4,4",
-     "nota": 0.8409361220660292,
-     "partido": "Tottenham–Brighton",
-     "hora": "2026-12-29T20:30"
-    },
-    {
-     "sel": "1557546|Double Chance|Home/Draw",
-     "texto": "Tottenham o empate",
-     "cuota": 1.53,
-     "p": 0.684,
-     "dato": "Tottenham: EEVVV en sus últimos 5",
-     "nota": 0.7013708301121601,
-     "partido": "Tottenham–Brighton",
-     "hora": "2026-12-29T20:30"
-    }
-   ],
-   "cuota": 2.4
-  }
- ],
+ "equipos": [],
  "destacadas": [],
  "otras_ligas": false,
  "subidas": [],

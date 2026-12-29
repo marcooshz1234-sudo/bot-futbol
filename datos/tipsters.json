@@ -12583,5 +12583,25 @@
   "analisis": {
    "liga": "Premier League"
   }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11920",
+  "dia": "2026-12-29",
+  "local": "Tottenham",
+  "visitante": "Brighton",
+  "partido_id": 1557546,
+  "texto": "Brighton o empate",
+  "mercado": "Double Chance",
+  "opcion": "Draw/Away",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.36,
+   "prob_cuota": 0.526
+  }
  }
 ]
