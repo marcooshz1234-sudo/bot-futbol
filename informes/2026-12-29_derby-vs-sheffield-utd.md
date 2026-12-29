@@ -1,27 +1,28 @@
 # Derby – Sheffield Utd
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · Pride Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
-- **1X2:** 2 **2.20**  ·  X **3.40**  ·  1 **3.20**
-- **Doble oportunidad:** X2 **1.36**  ·  12 **1.30**  ·  1X **1.66**
+- **1X2:** 1 **3.30**  ·  X **3.40**  ·  2 **2.15**
+- **Doble oportunidad:** X2 **1.33**  ·  12 **1.30**  ·  1X **1.66**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.90**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.30** · menos **3.50**
     - 2,5: más **2.00** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.30**
+    - 3,5: más **3.40** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
     - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **2.75** · menos **1.40**
+    - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.25** · menos **3.75**
@@ -41,8 +42,8 @@ _Actualizadas: 28/12 13:51_
     - 12,5: más **4.00** · menos **1.22**
     - 13,5: más **5.50** · menos **1.14**
     - 14,5: más **9.00** · menos **1.07**
-- **Córners 1X2:** 2 **2.00**  ·  X **8.00**  ·  1 **2.05**
-- **1X2 descanso:** X **2.20**  ·  2 **2.87**  ·  1 **3.75**
+- **Córners 1X2:** X **8.00**  ·  2 **1.95**  ·  1 **2.05**
+- **1X2 descanso:** 2 **2.75**  ·  1 **3.75**  ·  X **2.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.10** · menos **1.66**
@@ -50,28 +51,28 @@ _Actualizadas: 28/12 13:51_
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** No **1.30**  ·  Sí **3.40**
-- **To Win Either Half:** 2 **1.66**  ·  1 **2.10**
-- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **3.50**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.66**
+- **To Score In Both Halves By Teams:** 2 **3.50**  ·  1 **4.50**
 - **Win Both Halves:** 1 **13.00**  ·  2 **7.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **29.00**
-    - 2,5: más **1.14** · menos **5.50**
-    - 3,5: más **1.36** · menos **3.00**
-    - 4,5: más **1.72** · menos **2.00**
-    - 5,5: más **2.40** · menos **1.53**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.36** · menos **2.87**
+    - 4,5: más **1.80** · menos **1.90**
+    - 5,5: más **2.40** · menos **1.50**
     - 6,5: más **3.50** · menos **1.28**
-    - 7,5: más **5.50** · menos **1.14**
+    - 7,5: más **5.50** · menos **1.12**
     - 8,5: más **8.50** · menos **1.05**
     - 10,5: más **19.00** · menos **–**
 - **Away Corners Over/Under:**
-    - 0,5: más **–** · menos **29.00**
+    - 0,5: más **–** · menos **34.00**
     - 2,5: más **1.12** · menos **5.50**
-    - 3,5: más **1.36** · menos **3.00**
+    - 3,5: más **1.33** · menos **3.10**
     - 4,5: más **1.72** · menos **2.00**
-    - 5,5: más **2.37** · menos **1.53**
-    - 6,5: más **3.40** · menos **1.28**
+    - 5,5: más **2.30** · menos **1.57**
+    - 6,5: más **3.40** · menos **1.30**
     - 7,5: más **5.00** · menos **1.14**
-    - 8,5: más **8.50** · menos **1.06**
+    - 8,5: más **8.00** · menos **1.06**
     - 11,5: más **26.00** · menos **–**
 - **Total Corners (1st Half):**
     - 0,5: más **–** · menos **34.00**

@@ -1,21 +1,21 @@
 # Birmingham – Cardiff
 **Championship** · Regular Season - 24 · 29/12/2026 21:00 (hora España) · St. Andrew's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
 - **1X2:** 2 **3.90**  ·  1 **1.80**  ·  X **4.00**
-- **Doble oportunidad:** X2 **1.90**  ·  12 **1.22**  ·  1X **1.25**
+- **Doble oportunidad:** X2 **1.95**  ·  12 **1.22**  ·  1X **1.25**
 - **Ambos marcan:** No **2.62**  ·  Sí **1.44**
 - **Goles más/menos:**
-    - 1,5: más **1.14** · menos **5.50**
-    - 2,5: más **1.44** · menos **2.75**
-    - 3,5: más **2.10** · menos **1.72**
-    - 4,5: más **3.50** · menos **1.30**
-    - 5,5: más **6.00** · menos **1.12**
-    - 6,5: más **13.00** · menos **1.04**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **3.00**
+    - 3,5: más **1.98** · menos **1.88**
+    - 4,5: más **3.20** · menos **1.36**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.66**
@@ -44,18 +44,18 @@ _Actualizadas: 28/12 13:51_
     - 14,5: más **5.50** · menos **1.14**
     - 15,5: más **9.00** · menos **1.07**
     - 16,5: más **12.00** · menos **1.04**
-- **Córners 1X2:** 2 **2.75**  ·  X **8.50**  ·  1 **1.57**
-- **1X2 descanso:** 1 **2.30**  ·  X **2.60**  ·  2 **3.75**
+- **Córners 1X2:** X **8.50**  ·  2 **2.75**  ·  1 **1.57**
+- **1X2 descanso:** 1 **2.30**  ·  2 **4.00**  ·  X **2.60**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.66** · menos **2.10**
     - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **6.50** · menos **1.11**
 - **Both Teams Score - First Half:** No **1.30**  ·  Sí **3.40**
-- **Both Teams To Score - Second Half:** No **1.50**  ·  Sí **2.50**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.10**
-- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **3.50**
-- **Win Both Halves:** 2 **13.00**  ·  1 **5.00**
+- **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
+- **To Win Either Half:** 2 **2.20**  ·  1 **1.40**
+- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **3.75**
+- **Win Both Halves:** 1 **5.00**  ·  2 **13.00**
 - **Home Corners Over/Under:**
     - 1,5: más **–** · menos **21.00**
     - 2,5: más **1.05** · menos **9.50**

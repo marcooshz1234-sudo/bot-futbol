@@ -1,14 +1,14 @@
 # Middlesbrough – Bolton
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · Riverside Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
 - **1X2:** X **5.00**  ·  1 **1.36**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.16**  ·  X2 **3.00**
-- **Ambos marcan:** No **2.10**  ·  Sí **1.66**
+- **Ambos marcan:** Sí **1.66**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.44** · menos **2.75**
@@ -23,12 +23,12 @@ _Actualizadas: 28/12 13:51_
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del local:**
     - 0,5: más **1.06** · menos **10.00**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.00** · menos **1.72**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.66**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.50** · menos **2.50**
+    - 0,5: más **1.53** · menos **2.37**
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
@@ -44,18 +44,18 @@ _Actualizadas: 28/12 13:51_
     - 14,5: más **5.50** · menos **1.14**
     - 15,5: más **8.00** · menos **1.08**
     - 16,5: más **12.00** · menos **1.04**
-- **Córners 1X2:** 1 **1.25**  ·  2 **4.33**  ·  X **10.00**
-- **1X2 descanso:** 1 **1.80**  ·  2 **6.50**  ·  X **2.75**
+- **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.33**
+- **1X2 descanso:** X **2.75**  ·  2 **6.50**  ·  1 **1.80**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.66** · menos **2.10**
     - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **1.20**  ·  2 **3.40**
 - **To Score In Both Halves By Teams:** 1 **1.83**  ·  2 **6.00**
-- **Win Both Halves:** 1 **3.25**  ·  2 **26.00**
+- **Win Both Halves:** 2 **26.00**  ·  1 **3.25**
 - **Home Corners Over/Under:**
     - 1,5: más **–** · menos **29.00**
     - 3,5: más **1.08** · menos **8.00**

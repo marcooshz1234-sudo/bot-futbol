@@ -1,13 +1,13 @@
 # Hull City – Leeds
 **Premier League** · Regular Season - 18 · 29/12/2026 20:30 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
-- **1X2:** 1 **4.50**  ·  X **3.50**  ·  2 **1.85**
-- **Doble oportunidad:** X2 **1.20**  ·  1X **1.90**  ·  12 **1.30**
+- **1X2:** 1 **4.33**  ·  X **3.50**  ·  2 **1.90**
+- **Doble oportunidad:** 1X **1.90**  ·  X2 **1.20**  ·  12 **1.28**
 - **Ambos marcan:** Sí **1.90**  ·  No **1.90**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
@@ -47,12 +47,11 @@ _Actualizadas: 28/12 13:51_
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.61**
     - 2,5: más **5.00** · menos **1.16**
-    - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** No **1.16**  ·  Sí **5.00**
 - **Both Teams To Score - Second Half:** No **1.25**  ·  Sí **3.75**
-- **To Win Either Half:** 2 **1.50**  ·  1 **2.50**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.50**
 - **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **3.25**
-- **Win Both Halves:** 1 **17.00**  ·  2 **5.50**
+- **Win Both Halves:** 1 **19.00**  ·  2 **5.50**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **23.00**
     - 1,5: más **1.06** · menos **8.00**

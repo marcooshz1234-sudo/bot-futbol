@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29 00:03",
+ "generado": "2026-12-29 02:50",
  "picks_usados": 877,
  "aciertos": 542,
  "prometido_medio": 0.706,
@@ -847,10 +847,10 @@
    "cuota_implicita": 0.594
   },
   "Match Winner": {
-   "ajuste": -0.0267,
-   "n": 516,
-   "aciertos": 295,
-   "cuota_implicita": 0.596
+   "ajuste": -0.0272,
+   "n": 514,
+   "aciertos": 294,
+   "cuota_implicita": 0.597
   },
   "Home Team Total Cards|Over": {
    "ajuste": -0.1161,
@@ -865,9 +865,9 @@
    "cuota_implicita": 0.676
   },
   "Total - Away|Over 0.5": {
-   "ajuste": 0.0091,
-   "n": 129,
-   "aciertos": 82,
+   "ajuste": 0.006,
+   "n": 128,
+   "aciertos": 81,
    "cuota_implicita": 0.643
   },
   "Away Corners Over/Under|Over": {
@@ -907,16 +907,16 @@
    "cuota_implicita": 0.477
   },
   "To Win Either Half": {
-   "ajuste": -0.0033,
-   "n": 211,
+   "ajuste": -0.0002,
+   "n": 210,
    "aciertos": 114,
    "cuota_implicita": 0.541
   },
   "Double Chance|Draw/Away": {
-   "ajuste": -0.0659,
-   "n": 132,
+   "ajuste": -0.0651,
+   "n": 131,
    "aciertos": 59,
-   "cuota_implicita": 0.526
+   "cuota_implicita": 0.529
   },
   "Shots.1x2|Home": {
    "ajuste": 0.0137,
@@ -967,9 +967,9 @@
    "cuota_implicita": 0.556
   },
   "Home Corners Over/Under|Over": {
-   "ajuste": -0.0211,
-   "n": 98,
-   "aciertos": 60,
+   "ajuste": -0.027,
+   "n": 97,
+   "aciertos": 59,
    "cuota_implicita": 0.628
   },
   "Goals Over/Under First Half|Over 0.5": {
@@ -997,10 +997,10 @@
    "cuota_implicita": 0.645
   },
   "Corners Over Under|Over": {
-   "ajuste": -0.036,
-   "n": 124,
-   "aciertos": 62,
-   "cuota_implicita": 0.551
+   "ajuste": -0.0409,
+   "n": 123,
+   "aciertos": 61,
+   "cuota_implicita": 0.55
   },
   "Corners 1x2|Home": {
    "ajuste": 0.095,
@@ -2767,8 +2767,8 @@
    "aciertos": 0
   },
   "equipo|Arouca|To Win Either Half|gana": {
-   "ajuste": -0.0343,
-   "n": 2,
+   "ajuste": 0.0149,
+   "n": 1,
    "aciertos": 1
   },
   "equipo|Sevilla|Double Chance|o empate": {
@@ -3287,8 +3287,8 @@
    "aciertos": 0
   },
   "equipo|Arouca|Match Winner|gana": {
-   "ajuste": -0.0259,
-   "n": 3,
+   "ajuste": 0.0022,
+   "n": 2,
    "aciertos": 1
   },
   "jugador|Rafiki Said|tiros": {
@@ -3552,9 +3552,9 @@
    "aciertos": 3
   },
   "equipo|SC Braga|Match Winner|gana": {
-   "ajuste": 0.0871,
-   "n": 5,
-   "aciertos": 5
+   "ajuste": 0.059,
+   "n": 4,
+   "aciertos": 4
   },
   "equipo|Monaco|Match Winner|gana": {
    "ajuste": -0.0244,
@@ -7042,9 +7042,9 @@
    "aciertos": 1
   },
   "equipo|Maritimo|Corners Over/Under|Over 2.5": {
-   "ajuste": 0.0709,
-   "n": 2,
-   "aciertos": 2
+   "ajuste": 0.0356,
+   "n": 1,
+   "aciertos": 1
   },
   "equipo|Toulouse|Total|Over 1.5": {
    "ajuste": -0.0241,
@@ -8870,16 +8870,6 @@
    "ajuste": 0.0785,
    "n": 1,
    "aciertos": 1
-  },
-  "equipo|Arouca|Total|Over 0.5": {
-   "ajuste": 0.0313,
-   "n": 1,
-   "aciertos": 1
-  },
-  "equipo|Nacional|Double Chance|o empate": {
-   "ajuste": -0.0157,
-   "n": 1,
-   "aciertos": 0
   },
   "jugador|Maximilian Eggestein|tiros": {
    "ajuste": -0.0248,

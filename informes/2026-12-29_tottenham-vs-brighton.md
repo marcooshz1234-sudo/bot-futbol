@@ -1,14 +1,14 @@
 # Tottenham – Brighton
 **Premier League** · Regular Season - 18 · 29/12/2026 20:30 (hora España) · Tottenham Hotspur Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
-- **1X2:** X **3.30**  ·  1 **2.90**  ·  2 **2.45**
-- **Doble oportunidad:** 12 **1.33**  ·  X2 **1.40**  ·  1X **1.53**
-- **Ambos marcan:** No **2.20**  ·  Sí **1.61**
+- **1X2:** X **3.30**  ·  1 **2.90**  ·  2 **2.40**
+- **Doble oportunidad:** X2 **1.40**  ·  12 **1.33**  ·  1X **1.53**
+- **Ambos marcan:** No **2.10**  ·  Sí **1.66**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **4.00**
@@ -17,12 +17,12 @@ _Actualizadas: 28/12 13:51_
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.33** · menos **3.25**
+    - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.37** · menos **1.53**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
     - 0,5: más **1.25** · menos **3.75**
@@ -46,14 +46,14 @@ _Actualizadas: 28/12 13:51_
 - **1X2 descanso:** 2 **3.00**  ·  X **2.25**  ·  1 **3.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.90** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
+    - 1,5: más **2.00** · menos **1.72**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
-- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
-- **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
-- **To Win Either Half:** 1 **1.83**  ·  2 **1.72**
+- **Both Teams Score - First Half:** No **1.20**  ·  Sí **4.33**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 2 **1.72**  ·  1 **1.83**
 - **To Score In Both Halves By Teams:** 2 **3.50**  ·  1 **3.75**
-- **Win Both Halves:** 2 **8.00**  ·  1 **10.00**
+- **Win Both Halves:** 1 **10.00**  ·  2 **8.00**
 - **Home Corners Over/Under:**
     - 0,5: más **–** · menos **41.00**
     - 2,5: más **1.08** · menos **6.50**

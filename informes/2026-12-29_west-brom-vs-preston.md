@@ -1,14 +1,14 @@
 # West Brom – Preston
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · The Hawthorns
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
-- **1X2:** X **5.00**  ·  1 **1.38**  ·  2 **8.00**
-- **Doble oportunidad:** 1X **1.08**  ·  12 **1.16**  ·  X2 **3.00**
-- **Ambos marcan:** Sí **2.10**  ·  No **1.66**
+- **1X2:** 1 **1.44**  ·  X **4.75**  ·  2 **7.00**
+- **Doble oportunidad:** 12 **1.18**  ·  X2 **2.62**  ·  1X **1.10**
+- **Ambos marcan:** No **1.72**  ·  Sí **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **12.00**
     - 1,5: más **1.25** · menos **4.00**
@@ -21,14 +21,14 @@ _Actualizadas: 28/12 13:51_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.53** · menos **2.37**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
     - 4,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
-    - 0,5: más **1.83** · menos **1.83**
-    - 1,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.80** · menos **1.90**
+    - 1,5: más **5.00** · menos **1.16**
 - **Córners más/menos:**
     - 1,5: más **–** · menos **101.00**
     - 6,5: más **1.06** · menos **10.00**
@@ -44,17 +44,17 @@ _Actualizadas: 28/12 13:51_
     - 15,5: más **7.00** · menos **1.10**
     - 16,5: más **11.00** · menos **1.05**
 - **Córners 1X2:** X **11.00**  ·  1 **1.20**  ·  2 **5.50**
-- **1X2 descanso:** 2 **8.00**  ·  X **2.40**  ·  1 **1.83**
+- **1X2 descanso:** 1 **1.90**  ·  X **2.40**  ·  2 **7.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.72**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** No **1.14**  ·  Sí **5.50**
-- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
-- **To Win Either Half:** 2 **4.00**  ·  1 **1.22**
-- **To Score In Both Halves By Teams:** 2 **10.00**  ·  1 **2.20**
-- **Win Both Halves:** 2 **34.00**  ·  1 **3.25**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.25**  ·  2 **3.50**
+- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **9.00**
+- **Win Both Halves:** 2 **29.00**  ·  1 **3.50**
 - **Home Corners Over/Under:**
     - 1,5: más **–** · menos **34.00**
     - 3,5: más **1.06** · menos **10.00**
@@ -78,13 +78,13 @@ _Actualizadas: 28/12 13:51_
     - 8,5: más **21.00** · menos **–**
 - **Total Corners (1st Half):**
     - 0,5: más **–** · menos **41.00**
-    - 2,5: más **1.06** · menos **8.00**
+    - 2,5: más **1.06** · menos **7.50**
     - 3,5: más **1.22** · menos **4.00**
-    - 4,5: más **1.53** · menos **2.40**
-    - 5,5: más **2.05** · menos **1.72**
+    - 4,5: más **1.53** · menos **2.37**
+    - 5,5: más **2.10** · menos **1.66**
     - 6,5: más **3.00** · menos **1.36**
     - 7,5: más **4.75** · menos **1.16**
-    - 8,5: más **7.50** · menos **1.06**
+    - 8,5: más **8.00** · menos **1.06**
     - 10,5: más **19.00** · menos **–**
 
 ## Estadísticas de equipo

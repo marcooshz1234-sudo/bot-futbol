@@ -1,10 +1,10 @@
 # Norwich – Charlton
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · Carrow Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 00:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 02:49._
 
 ## Cuotas Bet365
-_Actualizadas: 28/12 13:51_
+_Actualizadas: 29/12 00:02_
 
 - **1X2:** X **4.33**  ·  1 **1.50**  ·  2 **6.00**
 - **Doble oportunidad:** X2 **2.50**  ·  1X **1.12**  ·  12 **1.20**
@@ -42,7 +42,7 @@ _Actualizadas: 28/12 13:51_
     - 14,5: más **6.50** · menos **1.11**
     - 15,5: más **10.00** · menos **1.06**
 - **Córners 1X2:** X **10.00**  ·  2 **4.33**  ·  1 **1.25**
-- **1X2 descanso:** X **2.50**  ·  2 **5.50**  ·  1 **2.00**
+- **1X2 descanso:** 1 **2.00**  ·  X **2.50**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.16** · menos **5.00**
     - 1,5: más **1.80** · menos **1.90**
@@ -50,9 +50,9 @@ _Actualizadas: 28/12 13:51_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** No **1.22**  ·  Sí **4.00**
 - **Both Teams To Score - Second Half:** No **1.36**  ·  Sí **3.00**
-- **To Win Either Half:** 2 **3.00**  ·  1 **1.28**
-- **To Score In Both Halves By Teams:** 2 **5.50**  ·  1 **2.20**
-- **Win Both Halves:** 1 **3.75**  ·  2 **21.00**
+- **To Win Either Half:** 1 **1.28**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 2 **6.00**  ·  1 **2.10**
+- **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
 - **Home Corners Over/Under:**
     - 1,5: más **–** · menos **26.00**
     - 3,5: más **1.10** · menos **7.00**
