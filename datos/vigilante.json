@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-29",
  "vistos": {
-  "bucle-avisos-2026122616": "2026-12-26T16:00",
   "bucle-avisos-2026122617": "2026-12-26T17:02",
   "prensa-1557528-57e2c9b2": "2026-12-26T17:43",
   "bucle-avisos-2026122618": "2026-12-26T18:04",
@@ -232,60 +231,8 @@
    "t": "⏰ No ha salido en threads ni instagram (12:30): 💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "redes-2026-12-29-combi-tres-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del martes familia 🔥 · error: caducado: no salió a tiempo"
-  },
-  {
    "clave": "prohibido-2026-12-29-pick-seguro-2",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Os dejo el pick, familia 👇"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1100-x50-threads",
-   "t": "⏰ No ha salido en threads (11:00): 🧨 COMBI x24,81 🧨 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1130-x50-threads",
-   "t": "⏰ No ha salido en threads (11:30): 💰🚀 LA DE x24,81 💰🚀 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1230-x50-threads",
-   "t": "⏰ No ha salido en threads (12:30): 🤑💸 COMBI x24,81 🤑💸 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1400-x50-threads",
-   "t": "⏰ No ha salido en threads (14:00): 🤑 LA DE x24,81 🤑 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1430-x50-threads",
-   "t": "⏰ No ha salido en threads (14:30): 🤑 LA DE x24,81 🤑 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-1500-x50-threads",
-   "t": "⏰ No ha salido en threads (15:00): 🤑💸 LA DE x24,81 🤑💸 · error: caducado: no salió a tiempo"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
-   "t": "🔁 29/12: el mismo pronóstico en 8 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50, loca-th-1600-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 8 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50, loca-th-1600-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
-   "t": "🔁 29/12: el mismo pronóstico en 8 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50, loca-th-1600-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 9 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50, loca-th-1600-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
-   "t": "🔁 29/12: el mismo pronóstico en 8 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50, loca-th-1600-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 8 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50, loca-th-1600-x50)"
   },
   {
    "clave": "bucle-avisos-2026122916",
@@ -300,7 +247,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T16:00",
+ "revisado": "2026-12-29T16:08",
  "historial": [
   {
    "hora": "2026-12-29T16:00",
