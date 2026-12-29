@@ -12587,10 +12587,11 @@
    "instagram": null,
    "instagram_reel": null,
    "instagram_story": null,
-   "facebook": null
+   "facebook": null,
+   "threads": null
   },
   "errores_redes": {
-   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Monday, 28-Dec-26 16:14:41 PST."
+   "threads": "caducado: no salió a tiempo"
   }
  }
 }
