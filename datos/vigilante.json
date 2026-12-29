@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-29",
  "vistos": {
-  "bucle-avisos-2026122613": "2026-12-26T13:07",
-  "bucle-combis_semana-2026122613": "2026-12-26T13:07",
-  "bucle-cuotas_frescas-2026122613": "2026-12-26T13:07",
   "redes-2026-12-26-loca-th-1300-x100-threads": "2026-12-26T13:27",
   "prohibido-2026-12-26-pick-seguro-5": "2026-12-26T13:37",
   "prohibido-2026-12-27-pick-seguro-3": "2026-12-26T13:37",
@@ -237,7 +234,7 @@
   },
   {
    "clave": "redes-2026-12-29-combi-larga-b-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (12:30): 💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+   "t": "⏰ No ha salido en threads ni instagram (12:30): 💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "redes-2026-12-29-loca-th-0930-x50-threads",
@@ -257,23 +254,7 @@
   },
   {
    "clave": "redes-2026-12-29-loca-th-1230-x50-threads",
-   "t": "⏰ No ha salido en threads (12:30): 🤑💸 COMBI x24,81 🤑💸 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
-   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+   "t": "⏰ No ha salido en threads (12:30): 🤑💸 COMBI x24,81 🤑💸 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
@@ -282,6 +263,22 @@
   {
    "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
    "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
+   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
   },
   {
    "clave": "bucle-avisos-2026122913",
@@ -296,7 +293,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T13:06",
+ "revisado": "2026-12-29T13:16",
  "historial": [
   {
    "hora": "2026-12-29T13:06",
