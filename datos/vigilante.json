@@ -1,5 +1,5 @@
 {
- "informe": "2026-12-28",
+ "informe": "2026-12-29",
  "vistos": {
   "bucle-cuotas_frescas-2026122609": "2026-12-26T09:03",
   "bucle-avisos-2026122609": "2026-12-26T09:03",
@@ -237,7 +237,8 @@
   "repe-2026-12-29-1557546|Double Chance|Home/Draw": "2026-12-29T08:30",
   "repe-2026-12-29-1557542|Match Winner|Home": "2026-12-29T08:30",
   "repe-2026-12-29-1557540|Both Teams Score|Yes": "2026-12-29T08:30",
-  "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5": "2026-12-29T08:30"
+  "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5": "2026-12-29T08:30",
+  "bucle-avisos-2026122909": "2026-12-29T09:02"
  },
  "abiertos": [
   {
@@ -247,10 +248,6 @@
   {
    "clave": "prohibido-2026-12-29-pick-seguro-2",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Os dejo el pick, familia 👇"
-  },
-  {
-   "clave": "redes-2026-12-29-loca-th-0300-x50-threads",
-   "t": "⏰ No ha salido en threads (03:00): 🤑 LA DE x24,81 🤑 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
@@ -265,7 +262,7 @@
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0900-x50, loca-th-0930-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
+   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0900-x50, loca-th-0930-x50)"
   },
   {
@@ -273,11 +270,11 @@
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0900-x50, loca-th-0930-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
+   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0900-x50, loca-th-0930-x50)"
   },
   {
-   "clave": "bucle-avisos-2026122908",
+   "clave": "bucle-avisos-2026122909",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -285,8 +282,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T08:51",
+ "revisado": "2026-12-29T09:02",
  "historial": [
+  {
+   "hora": "2026-12-29T09:02",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026122909"
+  },
   {
    "hora": "2026-12-29T08:30",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0900-x50, loca-th-0930-x50)",
@@ -581,11 +583,6 @@
    "hora": "2026-12-28T09:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122809"
-  },
-  {
-   "hora": "2026-12-28T08:45",
-   "t": "🔁 28/12: el mismo pronóstico en 3 posts (loca-th-1530-escudos, loca-th-1600-escudos, loca-th-1630-escudos)",
-   "k": "repe-2026-12-28-1575585|Home Player Shots|Santiago Garcia - 2"
   }
  ]
 }
