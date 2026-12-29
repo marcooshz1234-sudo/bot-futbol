@@ -13426,29 +13426,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17203",
-   "fecha": "2026-12-15T22:55",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-15T23:08",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17203.jpg"
-  },
-  {
-   "id": "-1001393609245/17205",
-   "fecha": "2026-12-15T22:56",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-15T23:08"
-  },
-  {
-   "id": "-1001393609245/17206",
-   "fecha": "2026-12-15T22:57",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-15T23:08",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17206.jpg"
-  },
-  {
    "id": "-1001393609245/17207",
    "fecha": "2026-12-16T02:09",
    "texto": "",
@@ -14907,6 +14884,28 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-28T21:42"
+  },
+  {
+   "id": "-1001393609245/17412",
+   "fecha": "2026-12-29T05:50",
+   "texto": "LIVE STAKE 1 NIKOLA JOKIC 30🏀",
+   "foto": false,
+   "visto": "2026-12-29T05:53"
+  },
+  {
+   "id": "-1001393609245/17411",
+   "fecha": "2026-12-29T05:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T05:53",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17411.jpg"
+  },
+  {
+   "id": "-1001393609245/17410",
+   "fecha": "2026-12-29T05:50",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-29T05:53"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
