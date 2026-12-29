@@ -43359,5 +43359,36 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-29-loca-th-1600-x50",
+    "fecha": "2026-12-29T16:00",
+    "texto": "🎰 COMBI x24,81 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – LEEDS · 20:30\n✅ Hull City marca\n✅ Gana el Hull City\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 TOTTENHAM – BRIGHTON · 20:30\n✅ Tottenham o empate\n✅ Brighton +3,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 EVERTON – MAN. CITY · 21:15\n✅ Everton +3,5 córners\n✅ Ambos marcan\n\n💰 CUOTA 24,81 aprox. · 10€ → 248€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1557542|Total - Home|Over 0.5",
+      "1557542|Match Winner|Home",
+      "1557546|Double Chance|Home/Draw",
+      "1557546|Away Corners Over/Under|Over 3.5",
+      "1557540|Home Corners Over/Under|Over 3.5",
+      "1557540|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.53,
+      4.33,
+      1.53,
+      1.5,
+      1.53,
+      1.66
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 24.81,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
