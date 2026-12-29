@@ -251,28 +251,28 @@
    "t": "⏰ No ha salido en threads (11:30): 💰🚀 LA DE x24,81 💰🚀 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
-   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
-  },
-  {
-   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
-  },
-  {
    "clave": "repe-2026-12-29-1557542|Match Winner|Home",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
   },
   {
    "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
   },
   {
    "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
-   "t": "🔁 29/12: el mismo pronóstico en 4 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50)"
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/12: el mismo pronóstico en 5 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
+  },
+  {
+   "clave": "repe-2026-12-29-1557542|Total - Home|Over 0.5",
+   "t": "🔁 29/12: el mismo pronóstico en 6 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50)"
   },
   {
    "clave": "bucle-avisos-2026122912",
@@ -287,7 +287,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T12:36",
+ "revisado": "2026-12-29T12:45",
  "historial": [
   {
    "hora": "2026-12-29T12:05",
