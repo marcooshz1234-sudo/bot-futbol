@@ -235,9 +235,14 @@
   "repe-2026-12-29-1557540|Both Teams Score|Yes": "2026-12-29T08:30",
   "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5": "2026-12-29T08:30",
   "bucle-avisos-2026122909": "2026-12-29T09:02",
-  "redes-2026-12-29-loca-th-0900-x50-threads": "2026-12-29T09:21"
+  "redes-2026-12-29-loca-th-0900-x50-threads": "2026-12-29T09:21",
+  "redes-2026-12-29-loca-th-0930-x50-threads": "2026-12-29T09:52"
  },
  "abiertos": [
+  {
+   "clave": "redes-2026-12-29-loca-th-0930-x50-threads",
+   "t": "⏰ No ha salido en threads (09:30): 💰🚀 LA DE x24,81 💰🚀 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
+  },
   {
    "clave": "prohibido-2026-12-29-pick-seguro-3",
    "t": "🚫 Lleva un mercado prohibido (Corners Over Under|Under 11.5): Vamos con otro pick 🍀"
@@ -255,8 +260,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-29T09:41",
+ "revisado": "2026-12-29T09:52",
  "historial": [
+  {
+   "hora": "2026-12-29T09:52",
+   "t": "⏰ No ha salido en threads (09:30): 💰🚀 LA DE x24,81 💰🚀 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
+   "k": "redes-2026-12-29-loca-th-0930-x50-threads"
+  },
   {
    "hora": "2026-12-29T09:21",
    "t": "⏰ No ha salido en threads (09:00): 🧨 LA DE x24,81 🧨 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -551,11 +561,6 @@
    "hora": "2026-12-28T09:57",
    "t": "⏰ No ha salido en threads (09:30): 🎰 COMBI x399 🎰 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
    "k": "redes-2026-12-28-loca-th-0930-x500-threads"
-  },
-  {
-   "hora": "2026-12-28T09:27",
-   "t": "⏰ No ha salido en threads (09:00): 💰🚀 COMBI x29,95 💰🚀 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-28-loca-th-0900-x50-threads"
   }
  ]
 }
