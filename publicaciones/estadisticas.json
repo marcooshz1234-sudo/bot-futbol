@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 19:33",
+ "actualizado": "2026-12-29 19:44",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -37,7 +37,11 @@
  "total": 576,
  "total_hoy": -1,
  "likes_hoy": 0,
- "proximo": null,
+ "proximo": {
+  "hora": "20:00",
+  "dia": "2026-12-29",
+  "titulo": "Combi x44,46"
+ },
  "ayer": null,
  "escalera": {
   "dia": 2,
