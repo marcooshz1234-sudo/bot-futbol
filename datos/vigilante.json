@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-29",
  "vistos": {
-  "redes-2026-12-26-loca-th-1430-picks-threads": "2026-12-26T15:00",
-  "bucle-cuotas_frescas-2026122615": "2026-12-26T15:00",
-  "bucle-avisos-2026122615": "2026-12-26T15:00",
   "redes-2026-12-26-loca-th-1500-x50-threads": "2026-12-26T15:29",
   "redes-2026-12-26-loca-th-1530-hora-threads": "2026-12-26T15:50",
   "bucle-avisos-2026122616": "2026-12-26T16:00",
@@ -221,7 +218,8 @@
   "redes-2026-12-29-combi-tres-threads-instagram": "2026-12-29T13:57",
   "bucle-avisos-2026122914": "2026-12-29T14:08",
   "redes-2026-12-29-loca-th-1400-x50-threads": "2026-12-29T14:26",
-  "redes-2026-12-29-loca-th-1430-x50-threads": "2026-12-29T14:57"
+  "redes-2026-12-29-loca-th-1430-x50-threads": "2026-12-29T14:57",
+  "bucle-avisos-2026122915": "2026-12-29T15:08"
  },
  "abiertos": [
   {
@@ -265,7 +263,7 @@
    "t": "⏰ No ha salido en threads (14:30): 🤑 LA DE x24,81 🤑 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0"
   },
   {
-   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
+   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
    "t": "🔁 29/12: el mismo pronóstico en 7 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50)"
   },
   {
@@ -277,6 +275,10 @@
    "t": "🔁 29/12: el mismo pronóstico en 8 posts (loca-th-0930-x50, combi-tres, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50)"
   },
   {
+   "clave": "repe-2026-12-29-1557540|Both Teams Score|Yes",
+   "t": "🔁 29/12: el mismo pronóstico en 7 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50)"
+  },
+  {
    "clave": "repe-2026-12-29-1557546|Double Chance|Home/Draw",
    "t": "🔁 29/12: el mismo pronóstico en 7 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50)"
   },
@@ -285,12 +287,8 @@
    "t": "🔁 29/12: el mismo pronóstico en 7 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-29-1557542|Match Winner|Home",
-   "t": "🔁 29/12: el mismo pronóstico en 7 posts (loca-th-0930-x50, loca-th-1100-x50, loca-th-1130-x50, loca-th-1230-x50, loca-th-1400-x50, loca-th-1430-x50, loca-th-1500-x50)"
-  },
-  {
-   "clave": "bucle-avisos-2026122914",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "clave": "bucle-avisos-2026122915",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-20",
@@ -301,8 +299,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-29T14:57",
+ "revisado": "2026-12-29T15:08",
  "historial": [
+  {
+   "hora": "2026-12-29T15:08",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026122915"
+  },
   {
    "hora": "2026-12-29T14:57",
    "t": "⏰ No ha salido en threads (14:30): 🤑 LA DE x24,81 🤑 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
@@ -597,11 +600,6 @@
    "hora": "2026-12-28T14:02",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Os dejo el pick, familia 👇",
    "k": "prohibido-2026-12-29-pick-seguro-2"
-  },
-  {
-   "hora": "2026-12-28T14:02",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122814"
   }
  ]
 }
