@@ -1,13 +1,11 @@
 # Próximos partidos
 
-_Actualizado el 29/12/2026 15:58 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 29/12/2026 22:07 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Martes 29/12
-- 19:00 · Championship · [Wrexham – Blackburn](informes/2026-12-29_wrexham-vs-blackburn.md) · 1X2: 1.75 / 3.60 / 4.75
-- 19:00 · Segunda Liga · [Penafiel – Amarante](informes/2026-12-29_penafiel-vs-amarante.md) · 1X2: 2.15 / 3.00 / 3.10
 - 19:45 · Primeira Liga · [Casa Pia – Famalicao](informes/2026-12-29_casa-pia-vs-famalicao.md) · 1X2: 3.10 / 3.40 / 2.25
-- 20:30 · Premier League · [Tottenham – Brighton](informes/2026-12-29_tottenham-vs-brighton.md) · 1X2: 3.30 / 2.90 / 2.40
+- 20:30 · Premier League · [Tottenham – Brighton](informes/2026-12-29_tottenham-vs-brighton.md) · 1X2: 2.30 / 3.10 / 3.40
 - 20:30 · Premier League · [Hull City – Leeds](informes/2026-12-29_hull-city-vs-leeds.md) · 1X2: 4.33 / 3.50 / 1.90
 - 20:45 · Championship · [Watford – Wolves](informes/2026-12-29_watford-vs-wolves.md)
 - 20:45 · Championship · [Burnley – Lincoln](informes/2026-12-29_burnley-vs-lincoln.md) · 1X2: 2.15 / 3.40 / 3.25
@@ -141,3 +139,17 @@ _Actualizado el 29/12/2026 15:58 (hora España). Partidos guardados en la base d
 - 12:30 · Serie A · [Juventus – Torino](informes/2027-01-06_juventus-vs-torino.md)
 - 15:00 · Serie A · [Frosinone – Bologna](informes/2027-01-06_frosinone-vs-bologna.md)
 - 15:00 · Serie A · [Lecce – Parma](informes/2027-01-06_lecce-vs-parma.md)
+- 18:00 · Serie A · [Atalanta – Como](informes/2027-01-06_atalanta-vs-como.md)
+- 20:30 · Premier League · [Fulham – Tottenham](informes/2027-01-06_fulham-vs-tottenham.md)
+- 20:30 · Premier League · [Crystal Palace – Chelsea](informes/2027-01-06_crystal-palace-vs-chelsea.md)
+- 20:30 · Premier League · [Ipswich – Coventry](informes/2027-01-06_ipswich-vs-coventry.md)
+- 20:45 · Serie A · [Lazio – Inter](informes/2027-01-06_lazio-vs-inter.md)
+- 21:00 · Copa del Rey · [Athletic Club – Deportivo La Coruna](informes/2027-01-06_athletic-club-vs-deportivo-la-coruna.md)
+- 21:00 · Copa del Rey · [Valencia – Alaves](informes/2027-01-06_valencia-vs-alaves.md)
+- 21:00 · Copa del Rey · [Europa Fc – Real Madrid](informes/2027-01-06_europa-fc-vs-real-madrid.md)
+- 21:00 · Copa del Rey · [Tenerife – Sevilla](informes/2027-01-06_tenerife-vs-sevilla.md)
+- 21:00 · Copa del Rey · [Sporting Gijon – Barcelona](informes/2027-01-06_sporting-gijon-vs-barcelona.md)
+- 21:00 · Copa del Rey · [Rayo Majadahonda – Atletico Madrid](informes/2027-01-06_rayo-majadahonda-vs-atletico-madrid.md)
+- 21:00 · Copa del Rey · [Castellón – Real Betis](informes/2027-01-06_castellon-vs-real-betis.md)
+- 21:00 · Copa del Rey · [Antequera – Real Sociedad](informes/2027-01-06_antequera-vs-real-sociedad.md)
+- 21:15 · Premier League · [Leeds – Manchester City](informes/2027-01-06_leeds-vs-manchester-city.md)

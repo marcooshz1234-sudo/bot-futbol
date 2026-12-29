@@ -1,7 +1,7 @@
 # Norwich – Charlton
 **Championship** · Regular Season - 24 · 29/12/2026 20:45 (hora España) · Carrow Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 15:58._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 22:07._
 
 ## Cuotas Bet365
 _Actualizadas: 29/12 00:02_

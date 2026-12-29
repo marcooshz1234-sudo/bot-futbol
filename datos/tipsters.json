@@ -12564,7 +12564,12 @@
    "liga": "Primeira Liga",
    "cuota_bet365": 3.1,
    "prob_cuota": 0.323
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   2
+  ]
  },
  {
   "tipster": "TipsPro🤙",

@@ -1,7 +1,7 @@
 # Lens – Paris Saint Germain
 **Ligue 1** · Regular Season - 15 · 03/01/2027 20:45 (hora España) · Stade Bollaert-Delelis
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 15:58._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/12 22:07._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

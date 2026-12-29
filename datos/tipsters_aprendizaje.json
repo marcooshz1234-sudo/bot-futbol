@@ -21,7 +21,7 @@
   "Tipster Pérez": {
    "n": 41,
    "verdes": 10,
-   "rojos": 8,
+   "rojos": 9,
    "nulos": 0,
    "unidades": -3.89,
    "resueltos_con_cuota": 18,
@@ -278,7 +278,7 @@
   "Match Winner Home": {
    "n": 79,
    "verdes": 52,
-   "rojos": 21,
+   "rojos": 22,
    "nulos": 0,
    "unidades": 15.17,
    "resueltos_con_cuota": 64,
@@ -2522,7 +2522,7 @@
   "Casa Pia": {
    "n": 1,
    "verdes": 0,
-   "rojos": 0,
+   "rojos": 1,
    "nulos": 0,
    "unidades": 0.0
   }
@@ -2531,7 +2531,7 @@
   "sin razón": {
    "n": 291,
    "verdes": 129,
-   "rojos": 64,
+   "rojos": 65,
    "nulos": 0,
    "unidades": 34.72,
    "resueltos_con_cuota": 160,
@@ -2641,7 +2641,7 @@
   "?": {
    "n": 49,
    "verdes": 27,
-   "rojos": 10,
+   "rojos": 11,
    "nulos": 0,
    "unidades": 0.0
   }
@@ -2776,7 +2776,7 @@
   "Primeira Liga": {
    "n": 3,
    "verdes": 2,
-   "rojos": 0,
+   "rojos": 1,
    "nulos": 0,
    "unidades": 1.03,
    "resueltos_con_cuota": 2,
@@ -2857,7 +2857,7 @@
   "local": {
    "n": 128,
    "verdes": 82,
-   "rojos": 36,
+   "rojos": 37,
    "nulos": 0,
    "unidades": 29.69,
    "resueltos_con_cuota": 101,
@@ -2877,7 +2877,7 @@
   "—": {
    "n": 396,
    "verdes": 132,
-   "rojos": 77,
+   "rojos": 78,
    "nulos": 0,
    "unidades": 27.6,
    "resueltos_con_cuota": 184,
@@ -2951,7 +2951,7 @@
   "?": {
    "n": 453,
    "verdes": 164,
-   "rojos": 84,
+   "rojos": 85,
    "nulos": 0,
    "unidades": 29.14,
    "resueltos_con_cuota": 213,
