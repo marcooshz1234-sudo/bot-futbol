@@ -11937,13 +11937,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45308",
-   "fecha": "2026-12-09T10:32",
-   "texto": "¡ Buenos Días ! Estáis todos a full y con ganas 🤑 no paran de entrar mensajes siempre 🔥 \n⚽️Atentos que seguimos",
-   "foto": false,
-   "visto": "2026-12-09T10:36"
-  },
-  {
    "id": "-1001299202120/45307",
    "fecha": "2026-12-09T10:32",
    "texto": "",
@@ -13422,6 +13415,13 @@
    "foto": true,
    "visto": "2026-12-28T22:12",
    "foto_ruta": "datos/tipsters_fotos/INSIDER_45525.jpg"
+  },
+  {
+   "id": "-1001299202120/45526",
+   "fecha": "2026-12-29T12:12",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-29T12:12"
   }
  ],
  "PABLO ANALISTA": [
