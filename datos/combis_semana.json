@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-29",
- "generado": "2026-12-29T17:31+01:00",
+ "generado": "2026-12-29T18:01+01:00",
  "rango": [
   "2026-12-29",
   "2027-01-01"
@@ -36,36 +36,6 @@
     }
    ],
    "cuota": 2.4
-  },
-  {
-   "equipo": "Everton",
-   "liga": "Premier League",
-   "partido": "Everton–Manchester City",
-   "hora": "2026-12-29T21:15",
-   "logo": "https://media.api-sports.io/football/teams/45.png",
-   "patas": [
-    {
-     "sel": "1557540|Total - Home|Over 0.5",
-     "texto": "Everton marca",
-     "cuota": 1.44,
-     "p": 0.832,
-     "dato": "marca 1,7 por partido y el rival encaja 1,3",
-     "nota": 0.9186079870182368,
-     "partido": "Everton–Manchester City",
-     "hora": "2026-12-29T21:15"
-    },
-    {
-     "sel": "1557540|Home Corners Over/Under|Over 3.5",
-     "texto": "Everton: más de 3,5 córners",
-     "cuota": 1.53,
-     "p": 0.698,
-     "dato": "Everton saca 5,0 córners y el rival concede 4,5",
-     "nota": 0.726171945294342,
-     "partido": "Everton–Manchester City",
-     "hora": "2026-12-29T21:15"
-    }
-   ],
-   "cuota": 2.2
   }
  ],
  "destacadas": [],
