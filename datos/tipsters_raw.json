@@ -1490,21 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48321",
-   "fecha": "2026-12-19T13:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-19T13:15"
-  },
-  {
-   "id": "-1001468963672/48325",
-   "fecha": "2026-12-19T13:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T13:15",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48325.jpg"
-  },
-  {
    "id": "-1001468963672/48324",
    "fecha": "2026-12-19T13:06",
    "texto": "",
@@ -2978,6 +2963,21 @@
    "foto": true,
    "visto": "2026-12-28T22:57",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48530.jpg"
+  },
+  {
+   "id": "-1001468963672/48531",
+   "fecha": "2026-12-29T07:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-29T07:12",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48531.jpg"
+  },
+  {
+   "id": "-1001468963672/48532",
+   "fecha": "2026-12-29T07:11",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-29T07:12"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
