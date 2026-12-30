@@ -38,6 +38,11 @@ class CuotasOddsPapi(unittest.TestCase):
             self.assertEqual(C.convertir({"markets": {k: {"outcomes": {oid: o(1.9)}}}}, DEFS), {})
 
 
+    def test_partidos_por_torneo(self):
+        src = (Path(C.__file__)).read_text(encoding="utf-8")
+        self.assertIn("tournamentId=inverso[lg]", src)
+
+
 class Espn(unittest.TestCase):
     def test_parecido_de_nombres(self):
         self.assertGreaterEqual(E.parecido("Brighton", "Brighton & Hove Albion"), 0.6)

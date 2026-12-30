@@ -182,11 +182,20 @@ def main(forzar=False):
     if not partidos or not queda():
         return
     defs = leer(MERCADOS, {}) or {}
-    fx = bajar("fixtures", clave, sportId=10, **{"from": ahora.strftime("%Y-%m-%d"),
-                                                 "to": (ahora + VENTANA).strftime("%Y-%m-%d")})
-    usadas_hoy += 1
-    uso["total"] += 1
-    fixtures = fx if isinstance(fx, list) else (fx or {}).get("data") or []
+    # 30/12: la lista general de partidos viene recortada y en días llenos no traía la Premier («sin partido en
+    # OddsPapi» en los 7 del 30/12): se pide por torneo, solo los de las ligas que hacen falta
+    rango = {"from": ahora.strftime("%Y-%m-%d"), "to": (ahora + VENTANA).strftime("%Y-%m-%d")}
+    inverso = {}
+    for t, lg in TORNEOS.items():
+        inverso.setdefault(lg, t)
+    fixtures = []
+    for lg in sorted({f["league"]["id"] for f in partidos}):
+        if lg not in inverso or not queda():
+            continue
+        fx = bajar("fixtures", clave, sportId=10, tournamentId=inverso[lg], **rango)
+        usadas_hoy += 1
+        uso["total"] += 1
+        fixtures += fx if isinstance(fx, list) else (fx or {}).get("data") or []
     hechos = 0
     PROXIMOS.mkdir(parents=True, exist_ok=True)
     prioridad = [39, 140, 2, 3, 135, 78, 61, 143, 848]   # con pocas peticiones, primero Premier, LaLiga y Europa
