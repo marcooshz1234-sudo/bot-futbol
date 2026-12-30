@@ -46,7 +46,7 @@
    "prob_cuota": 4.51
   },
   "MERIDIANPICKS 🌐": {
-   "n": 33,
+   "n": 34,
    "verdes": 18,
    "rojos": 14,
    "nulos": 0,
@@ -303,7 +303,7 @@
    "prob_cuota": 15.406
   },
   "Double Chance Home/Draw": {
-   "n": 28,
+   "n": 29,
    "verdes": 21,
    "rojos": 7,
    "nulos": 0,
@@ -2525,11 +2525,18 @@
    "rojos": 1,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Newcastle": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 292,
+   "n": 293,
    "verdes": 130,
    "rojos": 66,
    "nulos": 0,
@@ -2630,7 +2637,7 @@
    "prob_cuota": 43.662
   },
   "1,80-2,20": {
-   "n": 77,
+   "n": 78,
    "verdes": 42,
    "rojos": 16,
    "nulos": 0,
@@ -2693,7 +2700,7 @@
    "prob_cuota": 17.352
   },
   "Premier League": {
-   "n": 42,
+   "n": 43,
    "verdes": 12,
    "rojos": 6,
    "nulos": 0,
@@ -2855,7 +2862,7 @@
    "prob_cuota": 44.911
   },
   "local": {
-   "n": 128,
+   "n": 129,
    "verdes": 82,
    "rojos": 37,
    "nulos": 0,
@@ -2875,7 +2882,7 @@
  },
  "por_que": {
   "—": {
-   "n": 397,
+   "n": 398,
    "verdes": 133,
    "rojos": 79,
    "nulos": 0,
@@ -2949,7 +2956,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 454,
+   "n": 455,
    "verdes": 165,
    "rojos": 86,
    "nulos": 0,

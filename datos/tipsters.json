@@ -12637,5 +12637,24 @@
    "liga": "Premier League",
    "prob_cuota": 0.526
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/446",
+  "dia": "2026-12-30",
+  "local": "Newcastle",
+  "visitante": "Nottingham Forest",
+  "partido_id": 1557545,
+  "texto": "Newcastle o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 2.05,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.488
+  }
  }
 ]
