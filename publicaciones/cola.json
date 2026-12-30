@@ -14186,5 +14186,19 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
+  },
+  {
+    "id": "2026-12-30-verde-auto-2026-12-30-pick-claude-fulham-marca",
+    "fecha": "2026-12-30T21:05",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Marca el Fulham\n\n📈 Cuota @1,70",
+    "foto": "publicaciones/media/2026-12-30-verde-auto-2026-12-30-pick-claude-fulham-marca.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-30-pick-claude-fulham-marca",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
