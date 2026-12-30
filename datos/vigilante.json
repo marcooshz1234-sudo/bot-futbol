@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-30",
  "vistos": {
-  "redes-2026-12-27-loca-th-1130-x500-threads": "2026-12-27T11:53",
   "bucle-avisos-2026122712": "2026-12-27T12:03",
   "bucle-cuotas_frescas-2026122712": "2026-12-27T12:03",
   "redes-2026-12-27-loca-th-1200-lista-corners-threads": "2026-12-27T12:24",
@@ -172,11 +171,13 @@
   "bucle-avisos-2026123008": "2026-12-30T08:08",
   "bucle-avisos-2026123009": "2026-12-30T09:09",
   "bucle-avisos-2026123010": "2026-12-30T10:10",
-  "bucle-avisos-2026123011": "2026-12-30T11:01"
+  "bucle-avisos-2026123011": "2026-12-30T11:01",
+  "bucle-avisos-2026123012": "2026-12-30T12:03",
+  "escalera-2026-12-30": "2026-12-30T12:03"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026123011",
+   "clave": "bucle-avisos-2026123012",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -186,10 +187,24 @@
   {
    "clave": "claves-2026-12-20",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
+  },
+  {
+   "clave": "escalera-2026-12-30",
+   "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-30T11:52",
+ "revisado": "2026-12-30T12:03",
  "historial": [
+  {
+   "hora": "2026-12-30T12:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026123012"
+  },
+  {
+   "hora": "2026-12-30T12:03",
+   "t": "🪜 Son más de las 12:00 y no hay escalera de hoy",
+   "k": "escalera-2026-12-30"
+  },
   {
    "hora": "2026-12-30T11:01",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -479,16 +494,6 @@
    "hora": "2026-12-29T04:08",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122904"
-  },
-  {
-   "hora": "2026-12-29T03:47",
-   "t": "📰 Hull City–Leeds: «Hull City llega a Leeds United con 11 bajas o en duda y sin laterales disponibles» (懂球帝) · tenemos 2 post(s) de este partido: pick-seguro-3, combi-tres",
-   "k": "prensa-1557542-35ffa912"
-  },
-  {
-   "hora": "2026-12-29T03:25",
-   "t": "⏰ No ha salido en threads (03:00): 🤑 LA DE x24,81 🤑 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
-   "k": "redes-2026-12-29-loca-th-0300-x50-threads"
   }
  ]
 }
