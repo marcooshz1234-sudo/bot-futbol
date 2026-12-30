@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.7,
-   "temperatura": 13.5
+   "viento_kmh": 7.5,
+   "temperatura": 14.0
   }
  },
  "1575583": {
@@ -45,8 +45,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.1,
-   "temperatura": 13.1
+   "viento_kmh": 5.2,
+   "temperatura": 13.2
   }
  },
  "1557539": {
@@ -70,8 +70,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 18.4,
-   "temperatura": 7.5
+   "viento_kmh": 14.0,
+   "temperatura": 7.3
   }
  },
  "1576580": {
@@ -114,9 +114,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 17.3,
-   "temperatura": 4.2
+   "lluvia_mm": 0.0,
+   "viento_kmh": 12.6,
+   "temperatura": 3.8
   }
  },
  "1557543": {
@@ -139,9 +139,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 10.1,
-   "temperatura": 5.7
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.8,
+   "temperatura": 4.6
   }
  },
  "1651280": {
@@ -161,7 +161,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.4,
+   "viento_kmh": 7.2,
    "temperatura": 8.7
   }
  },
@@ -206,8 +206,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.2,
-   "temperatura": 2.6
+   "viento_kmh": 9.0,
+   "temperatura": 3.2
   }
  },
  "1557538": {
@@ -231,7 +231,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 18.0,
+   "viento_kmh": 14.8,
    "temperatura": 4.8
   }
  },
@@ -256,8 +256,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 18.4,
-   "temperatura": 7.5
+   "viento_kmh": 14.0,
+   "temperatura": 7.3
   }
  },
  "1576578": {
@@ -280,9 +280,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.5,
-   "viento_kmh": 4.6,
-   "temperatura": 11.5
+   "lluvia_mm": 0.3,
+   "viento_kmh": 5.2,
+   "temperatura": 11.6
   }
  }
 }

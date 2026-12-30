@@ -1,10 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 30/12/2026 00:32 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 30/12/2026 06:36 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Martes 29/12
-- 21:45 · Primeira Liga · [Benfica – Sporting CP](informes/2026-12-29_benfica-vs-sporting-cp.md) · 1X2: 1.70 / 3.90 / 4.33
 
 ## Miércoles 30/12
 - 19:00 · Segunda Liga · [Feirense – Tondela](informes/2026-12-30_feirense-vs-tondela.md)
