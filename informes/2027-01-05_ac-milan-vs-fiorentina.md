@@ -1,7 +1,7 @@
 # AC Milan – Fiorentina
 **Serie A** · Regular Season - 18 · 05/01/2027 20:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/12 14:45._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/12 15:15._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
