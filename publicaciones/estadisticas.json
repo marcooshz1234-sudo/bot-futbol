@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 14:55",
+ "actualizado": "2026-12-30 15:04",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -17,8 +17,8 @@
    "serie": []
   },
   "telegram": {
-   "seguidores": 576,
-   "hoy": 0,
+   "seguidores": 575,
+   "hoy": -1,
    "serie": [
     584,
     584,
@@ -26,14 +26,18 @@
     582,
     577,
     576,
-    576
+    575
    ]
   }
  },
- "total": 576,
- "total_hoy": 0,
+ "total": 575,
+ "total_hoy": -1,
  "likes_hoy": 0,
- "proximo": null,
+ "proximo": {
+  "hora": "15:45",
+  "dia": "2026-12-30",
+  "titulo": "Reto escalera · día 1/7"
+ },
  "ayer": {
   "aciertos": 0,
   "total": 1
@@ -428,7 +432,7 @@
    "telegram": 576
   },
   "2026-12-30": {
-   "telegram": 576
+   "telegram": 575
   }
  },
  "tipos_instagram": {}
