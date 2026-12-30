@@ -5507,14 +5507,14 @@
   },
   "2026-12-30": {
     "dia": "2026-12-30",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5522,13 +5522,19 @@
         "titulo": "🪜 Reto escalera · Día 1/7",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-30-pick-claude-palace-ambos",
+        "titulo": "Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "estado": "pendiente",
+        "cuota": 1.62
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 2
+      "total": 3
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,62 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
