@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-30",
  "vistos": {
-  "bucle-cuotas_frescas-2026122714": "2026-12-27T14:06",
-  "bucle-avisos-2026122714": "2026-12-27T14:06",
   "redes-2026-12-27-loca-th-1430-x500-threads": "2026-12-27T14:57",
   "bucle-avisos-2026122715": "2026-12-27T15:08",
   "bucle-avisos-2026122716": "2026-12-27T16:09",
@@ -173,7 +171,7 @@
  "abiertos": [
   {
    "clave": "bucle-avisos-2026123014",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "escalon-2026-12-28",
@@ -188,7 +186,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-30T14:04",
+ "revisado": "2026-12-30T14:14",
  "historial": [
   {
    "hora": "2026-12-30T14:04",
