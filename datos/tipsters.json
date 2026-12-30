@@ -12618,5 +12618,24 @@
    1,
    1
   ]
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/445",
+  "dia": "2026-12-30",
+  "local": "Fulham",
+  "visitante": "Arsenal",
+  "partido_id": 1557541,
+  "texto": "Gana el Arsenal",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.526
+  }
  }
 ]

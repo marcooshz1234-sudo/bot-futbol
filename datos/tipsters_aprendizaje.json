@@ -46,7 +46,7 @@
    "prob_cuota": 4.51
   },
   "MERIDIANPICKS 🌐": {
-   "n": 32,
+   "n": 33,
    "verdes": 18,
    "rojos": 14,
    "nulos": 0,
@@ -294,7 +294,7 @@
    "prob_cuota": 18.432
   },
   "Match Winner Away": {
-   "n": 35,
+   "n": 36,
    "verdes": 18,
    "rojos": 16,
    "nulos": 0,
@@ -2039,6 +2039,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.039
   },
+  "Arsenal": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.95,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.513
+  },
   "Aston Villa": {
    "n": 2,
    "verdes": 2,
@@ -2510,15 +2519,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.602
   },
-  "Arsenal": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.95,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.513
-  },
   "Casa Pia": {
    "n": 1,
    "verdes": 0,
@@ -2529,7 +2529,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 291,
+   "n": 292,
    "verdes": 130,
    "rojos": 66,
    "nulos": 0,
@@ -2630,7 +2630,7 @@
    "prob_cuota": 43.662
   },
   "1,80-2,20": {
-   "n": 76,
+   "n": 77,
    "verdes": 42,
    "rojos": 16,
    "nulos": 0,
@@ -2693,7 +2693,7 @@
    "prob_cuota": 17.352
   },
   "Premier League": {
-   "n": 41,
+   "n": 42,
    "verdes": 12,
    "rojos": 6,
    "nulos": 0,
@@ -2864,7 +2864,7 @@
    "prob_cuota": 61.393
   },
   "visitante": {
-   "n": 77,
+   "n": 78,
    "verdes": 43,
    "rojos": 26,
    "nulos": 0,
@@ -2875,7 +2875,7 @@
  },
  "por_que": {
   "—": {
-   "n": 396,
+   "n": 397,
    "verdes": 133,
    "rojos": 79,
    "nulos": 0,
@@ -2949,7 +2949,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 453,
+   "n": 454,
    "verdes": 165,
    "rojos": 86,
    "nulos": 0,
