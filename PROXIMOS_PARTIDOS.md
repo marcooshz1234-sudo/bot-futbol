@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 30/12/2026 15:15 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 30/12/2026 21:53 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Miércoles 30/12
@@ -135,3 +135,8 @@ _Actualizado el 30/12/2026 15:15 (hora España). Partidos guardados en la base d
 - 21:00 · Copa del Rey · [Castellón – Real Betis](informes/2027-01-06_castellon-vs-real-betis.md)
 - 21:00 · Copa del Rey · [Antequera – Real Sociedad](informes/2027-01-06_antequera-vs-real-sociedad.md)
 - 21:15 · Premier League · [Leeds – Manchester City](informes/2027-01-06_leeds-vs-manchester-city.md)
+
+## Jueves 07/01
+- 18:30 · Serie A · [Sassuolo – Udinese](informes/2027-01-07_sassuolo-vs-udinese.md)
+- 20:45 · Serie A · [Napoli – Cagliari](informes/2027-01-07_napoli-vs-cagliari.md)
+- 21:00 · Premier League · [Manchester United – Newcastle](informes/2027-01-07_manchester-united-vs-newcastle.md)
