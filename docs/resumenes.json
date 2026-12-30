@@ -5507,14 +5507,14 @@
   },
   "2026-12-30": {
     "dia": "2026-12-30",
-    "total": 2,
+    "total": 3,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 2,
+      "pendiente": 3,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -5528,13 +5528,19 @@
         "titulo": "Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "estado": "pendiente",
         "cuota": 1.62
+      },
+      {
+        "id": "2026-12-30-pick-claude-ipswich-marca",
+        "titulo": "Marca el Ipswich",
+        "estado": "pendiente",
+        "cuota": 1.53
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 3
+      "total": 4
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,62 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,62 · pendiente\n⏳ Marca el Ipswich · 1,53 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
