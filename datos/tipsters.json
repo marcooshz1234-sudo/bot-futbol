@@ -12592,7 +12592,12 @@
   "auto": true,
   "analisis": {
    "liga": "Premier League"
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -12636,7 +12641,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.526
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -12655,7 +12665,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.488
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   2
+  ]
  },
  {
   "tipster": "PABLO ANALISTA",
@@ -12674,7 +12689,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.602
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "ENZO TIPSTER🇦🇷",
@@ -12693,7 +12713,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.654
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -12712,6 +12737,11 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.513
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  }
 ]

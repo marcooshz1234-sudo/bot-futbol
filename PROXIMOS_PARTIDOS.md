@@ -1,20 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 30/12/2026 21:53 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 31/12/2026 00:36 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Miércoles 30/12
-- 19:00 · Segunda Liga · [Feirense – Tondela](informes/2026-12-30_feirense-vs-tondela.md)
-- 19:00 · Segunda Liga · [Benfica B – Sporting CP B](informes/2026-12-30_benfica-b-vs-sporting-cp-b.md)
-- 20:30 · Premier League · [Manchester United – Sunderland](informes/2026-12-30_manchester-united-vs-sunderland.md)
-- 20:30 · Premier League · [Newcastle – Nottingham Forest](informes/2026-12-30_newcastle-vs-nottingham-forest.md)
-- 20:30 · Premier League · [Fulham – Arsenal](informes/2026-12-30_fulham-vs-arsenal.md)
-- 20:30 · Premier League · [Crystal Palace – Bournemouth](informes/2026-12-30_crystal-palace-vs-bournemouth.md)
-- 20:30 · Premier League · [Coventry – Brentford](informes/2026-12-30_coventry-vs-brentford.md)
-- 21:15 · Premier League · [Ipswich – Chelsea](informes/2026-12-30_ipswich-vs-chelsea.md)
-- 21:15 · Premier League · [Aston Villa – Liverpool](informes/2026-12-30_aston-villa-vs-liverpool.md)
-- 21:15 · Primeira Liga · [Estoril – Alverca](informes/2026-12-30_estoril-vs-alverca.md)
-- 21:15 · Segunda Liga · [Lusitânia Lourosa – União de Leiria](informes/2026-12-30_lusitania-lourosa-vs-uniao-de-leiria.md)
 
 ## Jueves 31/12
 - 12:00 · Taça de Portugal · [Felgueiras 1932 – Estrela](informes/2026-12-31_felgueiras-1932-vs-estrela.md)

@@ -1,7 +1,7 @@
 # Nottingham Forest – Hull City
 **Premier League** · Regular Season - 20 · 05/01/2027 20:30 (hora España) · City Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/12 21:53._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 00:36._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
