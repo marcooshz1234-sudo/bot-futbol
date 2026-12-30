@@ -196,11 +196,12 @@
   "bucle-avisos-2026123001": "2026-12-30T01:00",
   "bucle-avisos-2026123002": "2026-12-30T02:02",
   "bucle-avisos-2026123003": "2026-12-30T03:03",
-  "escalon-2026-12-28": "2026-12-30T03:53"
+  "escalon-2026-12-28": "2026-12-30T03:53",
+  "bucle-avisos-2026123004": "2026-12-30T04:03"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026123003",
+   "clave": "bucle-avisos-2026123004",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -212,8 +213,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-30T03:53",
+ "revisado": "2026-12-30T04:03",
  "historial": [
+  {
+   "hora": "2026-12-30T04:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026123004"
+  },
   {
    "hora": "2026-12-30T03:53",
    "t": "🪜 El escalón del 28/12 lleva más de 30 h sin resultado de alguna pata: hay que mirarlo a mano (datos/escalera.json)",
@@ -508,11 +514,6 @@
    "hora": "2026-12-29T00:02",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026122900"
-  },
-  {
-   "hora": "2026-12-28T23:00",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122823"
   }
  ]
 }
