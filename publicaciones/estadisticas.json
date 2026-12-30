@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 18:39",
+ "actualizado": "2026-12-30 18:49",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -33,11 +33,7 @@
  "total": 574,
  "total_hoy": -2,
  "likes_hoy": 0,
- "proximo": {
-  "hora": "18:45",
-  "dia": "2026-12-30",
-  "titulo": "Uno más para la noche"
- },
+ "proximo": null,
  "ayer": {
   "aciertos": 0,
   "total": 1
