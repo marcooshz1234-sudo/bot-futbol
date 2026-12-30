@@ -5,33 +5,15 @@ permissions:
 jobs:
   probar:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Prueba real sin guardar nada en el repo (3 peticiones de OddsPapi)
+      - name: Partidos de Premier en OddsPapi (1 petición)
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
-          ODDSPAPI_VENTANA_H: "90"
-          ODDSPAPI_TOPE_DIA: "3"
         run: |
-          python -u cuotas_oddspapi.py
-          python - <<'P'
-          import json,glob
-          for f in glob.glob('datos/proximos/*.json'):
-              d=json.load(open(f))
-              if d.get('cuotas_fuente')=='oddspapi-bet365':
-                  p=d['partido']; print(p['teams']['home']['name'],'-',p['teams']['away']['name'])
-                  for k in ('Match Winner','Both Teams Score','Goals Over/Under','Home Corners Over/Under','Corners Over Under','Double Chance'):
-                      print('  ',k,d['cuotas'].get(k))
-          P
-          python - <<'P'
-          import fuente_espn as E
-          from bot import recortar_partido
-          a=E.ApiEspn()
-          for r in a.get('fixtures', ids='1557520-1557521'):
-              p=recortar_partido(r); print(p['local']['nombre'],p['visitante']['nombre'],p['estado'],p['goles'],p['descanso'],{k:v.get('corners') for k,v in p['stats'].items()})
-          print('peticiones ESPN', a.usadas)
-          P
+          curl -s -m 30 "https://api.oddspapi.io/v4/fixtures?sportId=10&tournamentId=17&from=2026-12-30&to=2026-12-31&apiKey=$ODDSPAPI_KEY" -o r.json
+          head -c 300 r.json; echo
+          python3 -c "
+          import json;d=json.load(open('r.json'));l=d if isinstance(d,list) else d.get('data',[])
+          print(len(l))
+          for x in l[:12]: print(x.get('fixtureId'),x.get('tournamentId'),x.get('startTime'),x.get('participant1Name'),'-',x.get('participant2Name'),x.get('hasOdds'),x.get('statusId'))"
