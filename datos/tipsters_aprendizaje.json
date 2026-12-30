@@ -154,7 +154,7 @@
    "prob_cuota": 5.161
   },
   "PABLO ANALISTA": {
-   "n": 9,
+   "n": 10,
    "verdes": 4,
    "rojos": 2,
    "nulos": 0,
@@ -312,7 +312,7 @@
    "prob_cuota": 15.686
   },
   "Goals Over/Under Over 1.5": {
-   "n": 17,
+   "n": 18,
    "verdes": 14,
    "rojos": 1,
    "nulos": 0,
@@ -1700,7 +1700,7 @@
  },
  "equipo": {
   "—": {
-   "n": 294,
+   "n": 295,
    "verdes": 73,
    "rojos": 36,
    "nulos": 0,
@@ -2536,7 +2536,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 293,
+   "n": 294,
    "verdes": 130,
    "rojos": 66,
    "nulos": 0,
@@ -2610,7 +2610,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 171,
+   "n": 172,
    "verdes": 61,
    "rojos": 34,
    "nulos": 0,
@@ -2700,7 +2700,7 @@
    "prob_cuota": 17.352
   },
   "Premier League": {
-   "n": 43,
+   "n": 44,
    "verdes": 12,
    "rojos": 6,
    "nulos": 0,
@@ -2853,7 +2853,7 @@
  },
  "lado": {
   "partido": {
-   "n": 270,
+   "n": 271,
    "verdes": 57,
    "rojos": 28,
    "nulos": 0,
@@ -2882,7 +2882,7 @@
  },
  "por_que": {
   "—": {
-   "n": 398,
+   "n": 399,
    "verdes": 133,
    "rojos": 79,
    "nulos": 0,
@@ -2956,7 +2956,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 455,
+   "n": 456,
    "verdes": 165,
    "rojos": 86,
    "nulos": 0,

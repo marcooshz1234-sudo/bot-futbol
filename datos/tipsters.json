@@ -12656,5 +12656,24 @@
    "liga": "Premier League",
    "prob_cuota": 0.488
   }
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/17434",
+  "dia": "2026-12-30",
+  "local": "Fulham",
+  "visitante": "Arsenal",
+  "partido_id": 1557541,
+  "texto": "Más de 1,5 goles en Fulham–Arsenal",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.602
+  }
  }
 ]
