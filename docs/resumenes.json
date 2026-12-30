@@ -1,282 +1,4 @@
 {
-  "2026-11-29": {
-    "dia": "2026-11-29",
-    "total": 43,
-    "cuentas": {
-      "verde": 8,
-      "rojo": 33,
-      "pendiente": 2,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 2
-    },
-    "combis": [
-      {
-        "id": "2026-11-29-ganadores-laliga",
-        "titulo": "🏆 LALIGA - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-0020-x100",
-        "titulo": "🤑💸 LA CENTENARIA x85,43 🤑💸",
-        "estado": "rojo",
-        "cuota": 85.43
-      },
-      {
-        "id": "2026-11-29-loca-th-0040-ganaambos",
-        "titulo": "⚽🏆 GANA Y AMBOS MARCAN ⚽🏆",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-ganadores-premier",
-        "titulo": "🏆 PREMIER LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-ganadores-resto",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-0300-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-0400-duelo",
-        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "verde",
-        "cuota": 2.38
-      },
-      {
-        "id": "2026-11-29-loca-th-0600-hora",
-        "titulo": "⏰ TODO A LAS 15:05 ⏰",
-        "estado": "rojo",
-        "cuota": 4.57
-      },
-      {
-        "id": "2026-11-29-loca-th-0700-tapados",
-        "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "rojo",
-        "cuota": 12.27
-      },
-      {
-        "id": "2026-11-29-loca-th-0800-escudos",
-        "titulo": "💥 COMBI UDINESE – FIORENTINA 💥",
-        "estado": "rojo",
-        "cuota": 4.34
-      },
-      {
-        "id": "2026-11-29-loca-th-0900-x500",
-        "titulo": "🎰 COMBI x52,07 🎰",
-        "estado": "rojo",
-        "cuota": 52.07
-      },
-      {
-        "id": "2026-11-29-loca-th-0920-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1000-tiros",
-        "titulo": "🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯",
-        "estado": "rojo",
-        "cuota": 17.82
-      },
-      {
-        "id": "2026-11-29-pick-seguro",
-        "titulo": "Deportivo La Coruna marca",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-29-escalera",
-        "titulo": "🪜 Reto escalera · Día 2/7",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1100-escudos",
-        "titulo": "💥 COMBI CRYSTAL PALACE – HULL CITY 💥",
-        "estado": "rojo",
-        "cuota": 3.64
-      },
-      {
-        "id": "2026-11-29-pick-extra-osasuna",
-        "titulo": "Osasuna marca",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-29-pick-seguro-3",
-        "titulo": "Gana el Brighton",
-        "estado": "rojo",
-        "cuota": 1.55
-      },
-      {
-        "id": "2026-11-29-loca-th-1300-escudos",
-        "titulo": "🔥 COMBI ARSENAL – MANCHESTER CITY 🔥",
-        "estado": "rojo",
-        "cuota": 9.53
-      },
-      {
-        "id": "2026-11-29-pick-seguro-4",
-        "titulo": "AS Roma marca 3 o más",
-        "estado": "verde",
-        "cuota": 1.67
-      },
-      {
-        "id": "2026-11-29-combi-partido-1550213",
-        "titulo": "Combi de 3 picks",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1420-escudos",
-        "titulo": "💥 COMBI CELTA VIGO – VILLARREAL 💥",
-        "estado": "rojo",
-        "cuota": 5.92
-      },
-      {
-        "id": "2026-11-29-pick-extra-friburgo",
-        "titulo": "Más de 2,5 goles",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-29-loca-th-1440-escudos",
-        "titulo": "🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨",
-        "estado": "rojo",
-        "cuota": 8.81
-      },
-      {
-        "id": "2026-11-29-pick-seguro-5",
-        "titulo": "Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg",
-        "estado": "rojo",
-        "cuota": 1.44
-      },
-      {
-        "id": "2026-11-29-loca-th-1520-duelo",
-        "titulo": "🤺 EL DUELO DE TIROS 🤺",
-        "estado": "verde",
-        "cuota": 2.39
-      },
-      {
-        "id": "2026-11-29-pick-extra-arsenal",
-        "titulo": "Arsenal hace más tiros a puerta",
-        "estado": "rojo",
-        "cuota": 1.67
-      },
-      {
-        "id": "2026-11-29-pick-extra-tamari",
-        "titulo": "Otro que nos gusta 🔥",
-        "estado": "verde",
-        "cuota": 1.44
-      },
-      {
-        "id": "2026-11-29-loca-th-1640-escudos",
-        "titulo": "🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨",
-        "estado": "rojo",
-        "cuota": 7.51
-      },
-      {
-        "id": "2026-11-29-estrella-1557477",
-        "titulo": "Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1740-x500",
-        "titulo": "🤑 COMBI x140 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1820-x100",
-        "titulo": "🎰 COMBI POR 119 🎰",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1840-tiros",
-        "titulo": "🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯",
-        "estado": "verde",
-        "cuota": 7.25
-      },
-      {
-        "id": "2026-11-29-estrella-1575230",
-        "titulo": "Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-1920-x100",
-        "titulo": "🧨 COMBI POR 78,16 🧨",
-        "estado": "rojo",
-        "cuota": 78.16
-      },
-      {
-        "id": "2026-11-29-loca-th-1940-x500",
-        "titulo": "🤑 LA LOCURA DE x217 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-29-loca-th-2020-x100",
-        "titulo": "🤑 LA CENTENARIA x39,99 🤑",
-        "estado": "rojo",
-        "cuota": 39.99
-      },
-      {
-        "id": "2026-11-30-loca-th-noche-2100-x100",
-        "titulo": "🧨 LA CENTENARIA x55,41 🧨",
-        "estado": "rojo",
-        "cuota": 55.41
-      },
-      {
-        "id": "2026-11-30-loca-th-noche-2130-lista-corners",
-        "titulo": "🚩 CÓRNERS DE MAÑANA 🚩",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-noche-2200-x50",
-        "titulo": "💰🚀 COMBI x63,60 💰🚀",
-        "estado": "rojo",
-        "cuota": 63.6
-      },
-      {
-        "id": "2026-11-30-loca-th-noche-2230-x500",
-        "titulo": "🤑💸 LA LOCURA DE x570 🤑💸",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-noche-2300-reto",
-        "titulo": "💶 RETO: DE 1€ A 2.002€ 💶",
-        "estado": "rojo",
-        "cuota": 2.002
-      },
-      {
-        "id": "2026-11-30-loca-th-noche-2330-escudos",
-        "titulo": "💥 COMBI ESPANYOL – GETAFE 💥",
-        "estado": "rojo",
-        "cuota": 5.73
-      }
-    ],
-    "picks": {
-      "verde": 68,
-      "rojo": 60,
-      "total": 129
-    },
-    "texto": "📊 BALANCE DEL DOMINGO: 8 DE 41 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38\n❌ ⏰ TODO A LAS 15:05 ⏰ · 4,57\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 12,27\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n❌ 🎰 COMBI x52,07 🎰 · 52,07\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82\n✅ Deportivo La Coruna marca · 1,50\n❌ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64\n✅ Osasuna marca · 1,50\n❌ Gana el Brighton · 1,55\n❌ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53\n✅ AS Roma marca 3 o más · 1,67\n❌ Combi de 3 picks\n❌ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92\n✅ Más de 2,5 goles · 1,50\n❌ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81\n❌ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,39\n❌ Arsenal hace más tiros a puerta · 1,67\n✅ Otro que nos gusta 🔥 · 1,44\n❌ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n❌ 🤑 COMBI x140 🤑\n❌ 🎰 COMBI POR 119 🎰\n✅ 🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯 · 7,25\n❌ Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐\n❌ 🧨 COMBI POR 78,16 🧨 · 78,16\n❌ 🤑 LA LOCURA DE x217 🤑\n❌ 🤑 LA CENTENARIA x39,99 🤑 · 39,99\n❌ 🧨 LA CENTENARIA x55,41 🧨 · 55,41\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n❌ 💰🚀 COMBI x63,60 💰🚀 · 63,60\n❌ 🤑💸 LA LOCURA DE x570 🤑💸\n❌ 💶 RETO: DE 1€ A 2.002€ 💶 · 2,00\n❌ 💥 COMBI ESPANYOL – GETAFE 💥 · 5,73\n\n✅ 8 acertadas · ❌ 33 falladas · ⏳ 2 sin resolver"
-  },
   "2026-11-30": {
     "dia": "2026-11-30",
     "total": 19,
@@ -5782,5 +5504,31 @@
       "total": 4
     },
     "texto": "📊 BALANCE DEL MARTES: 0 DE 3 EN VERDE 📊\n\n⏳ 🎰 LA DE x24,81 🎰 · 24,81 · pendiente\n⏳ 🤑 LA DE x24,81 🤑 · 24,81 · pendiente\n⏳ 🧨 LA DE x24,81 🧨 · 24,81 · pendiente\n⏳ 💰🚀 LA DE x24,81 💰🚀 · 24,81 · pendiente\n⏳ Gana el Manchester City · 1,57 · pendiente\n⏳ 🧨 COMBI x24,81 🧨 · 24,81 · pendiente\n⏳ 🤑💸 COMBI x24,81 🤑💸 · 24,81 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🤑💸 LA DE x24,81 🤑💸 · 24,81 · pendiente\n⏳ 🎰 COMBI x24,81 🎰 · 24,81 · pendiente\n⏳ 💰🚀 COMBI x44,46 💰🚀 · 44,46 · pendiente\n⏳ 🧨 LA DE x44,46 🧨 · 44,46 · pendiente\n⏳ 🎰 LA DE x44,46 🎰 · 44,46 · pendiente\n❌ 🪜 Reto escalera · Día 2/7\n❌ Martes de Premier 🏴󠁧󠁢󠁥󠁮󠁧󠁿⚽ · 1,53\n❌ Para el partidazo de la noche 🌙 · 1,44\n⏳ 🤑💸 COMBI x44,46 🤑💸 · 44,46 · pendiente\n⏳ 🤑 LA DE x44,46 🤑 · 44,46 · pendiente\n\n✅ 0 acertadas · ❌ 3 falladas · ⏳ 15 sin resolver"
+  },
+  "2026-12-30": {
+    "dia": "2026-12-30",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-30-escalera",
+        "titulo": "🪜 Reto escalera · Día 1/7",
+        "estado": "pendiente",
+        "cuota": null
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 2
+    },
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
