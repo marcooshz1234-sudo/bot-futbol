@@ -1,7 +1,7 @@
 # GIL Vicente – SC Braga
 **Taça de Portugal** · Round of 16 · 03/01/2027 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/12 06:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/12 07:13._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
