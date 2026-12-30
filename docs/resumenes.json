@@ -5509,12 +5509,12 @@
     "dia": "2026-12-30",
     "total": 4,
     "cuentas": {
-      "verde": 0,
+      "verde": 1,
       "rojo": 0,
       "pendiente": 1,
-      "sin_datos": 3,
+      "sin_datos": 2,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -5538,15 +5538,15 @@
       {
         "id": "2026-12-30-pick-claude-fulham-marca",
         "titulo": "Uno más para la noche 🌙",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.7
       }
     ],
     "picks": {
-      "verde": 0,
+      "verde": 1,
       "rojo": 0,
       "total": 5
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❔ Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,62 · faltan datos\n⏳ Marca el Ipswich · 1,53 · pendiente\n❔ Uno más para la noche 🌙 · 1,70 · faltan datos\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 1 DE 1 EN VERDE 📊\n\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❔ Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,62 · faltan datos\n⏳ Marca el Ipswich · 1,53 · pendiente\n✅ Uno más para la noche 🌙 · 1,70\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
