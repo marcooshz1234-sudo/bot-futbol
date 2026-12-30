@@ -1,81 +1,307 @@
 {
- "1576576": [
+ "1557537": [
   {
-   "titulo": "Gustavo Varela seduce a LaLiga",
-   "fuente": "Fichajes.net",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYlFRMnBzbk5lUlkxRmlCYmhYampQZElQQjlqNVpkOFhjTGZZZmJsb0pFVlZVT1hhUENoaHpqYjBGY1dGOFI4bHpxSm9oZk10UXpfdGwxVE5Na01BanB4eGxUU25ZZjFXdnBPQVBWOWRUbXQzTDVZT1JwUjRUR3poV1F3?oc=5",
-   "fecha": "2026-12-30T01:00",
-   "equipo": "Benfica B",
+   "titulo": "Van Dijk, casi fuera ante Aston Villa; Barcola y Gakpo, en duda para el Liverpool",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5WEpxMS1mMG4yVVVxZ1ZrLUREbTZvZlBWVEsxMmx3YXZxNVV6TjBkd2hFZUlieWRjOXlEeWJkYllPcWpOa2Q1RDB5R3NxczA?oc=5",
+   "fecha": "2026-12-29T21:10",
+   "equipo": "Aston Villa",
+   "tipos": [
+    "duda"
+   ]
+  },
+  {
+   "titulo": "Santa Fe presenta dos bajas inesperadas para 2027",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0ZPbWNXVWd0aVBKSFdiTWt2T29LYnR1dzhJdXh0MTdFaU1xd0owOUI5OXJEZHRkWmxmcXZ0NDQ2T3FETEZNUTE0a2dycnR5dE5SRzV1SGlzc3FKRTVEQVN5bktVamJxSTdDXzlPdXBadXlIV1J6RF9wN2NlTGF4dWViajB6SVg2cUMwMS1vN1JsTlA5bkUtM05qd05kaVQxeW9adkV3bFFYSEdr?oc=5",
+   "fecha": "2026-12-29T17:01",
+   "equipo": "Aston Villa",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Las decisiones de José Luis Palma: Liverpool confirmó a Emiliano Alfaro como secretario técnico y anunció a Federico Nieves como nuevo entrenador",
+   "fuente": "El Observador",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNOTdiVGlOU212LWpNVTlHMHhneTdOUEQ5UmgzeU9md2lPalA1a013c3Y0ZGx0UWZ0WDdiY1ZLZlltSFlxeTRuSU1ETTdWR1VHLWN2c2NiZ0RMYlYzRlV3NjIySHFUWk9TTS1YTVZnMXZTTXlES3c2aFFTTC1xZk81b09SZl9MN0g4MThHdWJrQ0RPby1jeklLU3dHTGdCTU9ScDVqbmZHd2ZZQ2ZzVXQxR21scC1LVjdkYS1rckdXUkxad3VMWk9fNEFLTFM2ckJGYkVtcTFNbzNnb2JhYldYd0xUeTB1WnpScUhDdXdZaHM4ZlZnRVoyUnpYTUFVR0dGNmh6aG9zV0pGYlItWV9LMmNfZTE3Z9IBmwJBVV95cUxOaS1TRHF2Nms3UmpQWXNkTGtwN2laVllfYVNtTFNETGI0cEs3VnY5VGdLREpfZ3RFYTVSQURacFJwMXRDTVdTWnhya0VmaDNhVmxPbmFEbVJTUlBEUTZjSmdjaHc4VW5neHBtTFJKRUhVRUZxY25ENnR1ZFFJWG5CNXp1UF92RzAzRW9KXy1CdkRjbUlWc2dfbTdoTl9USW5CRGVza0wzOFBIWU1XbUF2R21YT0lpM0xEczVjV3FDZl9yUUo3RTN4OF9rRG9zVkNPcVlva25YQVB3RDN1NVJCaGE2Y25yYVM5ZkIxVDNZZ05YZWFacGNVanlzdHJ6eHQ5V2RhYXBqdmh4bERZcm1XbHA3Z1lsaER2UjZJ?oc=5",
+   "fecha": "2026-12-28T14:57",
+   "equipo": "Liverpool",
+   "tipos": [
+    "entrenador"
+   ]
+  },
+  {
+   "titulo": "Ex-CEO del Catania admite inventar interés de Real Madrid y Liverpool para inflar el precio de Vargas",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6NnpjQ3Nrb3JVMWUyTGhiMkFwZFlwM1ByeHF1OVp1MU80Znl6ZkV0VFpZWjBURnlKemlndjFWa0ZMV3U5OUM3OVI1ZkJhUURkMFF5N3htTQ?oc=5",
+   "fecha": "2026-12-30T02:15",
+   "equipo": "Liverpool",
    "tipos": []
   },
   {
-   "titulo": "futebol-formacao-benfica-b-antevisao-sporting-b-liga-2-16-jornada-joao-fonseca",
-   "fuente": "Site Oficial do Sport Lisboa e Benfica",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYWhkaUYwRXNla2lRSmMyMkdlUVVrdkhIcE5QU1JrdWpJWUFCTm40YmVOTGdnaExYZjZYZWtSSXZSemxfdzJmVHZfVkhGbzNyX2UzakExeDk2T3lENDJIaGlka2cwczFZbW53ZFJLVzh0bnhjZk5XU0h6V1FkSFVCb0J6aW9hVVM3NVI0VHJvbzlIcEd3SmluSWJCaHlXMk1FMTkzUDQ5RXBNRzdTV3hHa2U4WDZ6T1FKVW1idnNBVm5GU3B1azJaSkE4Y2xwMnNCSDRDY0RPM1BTXzhr?oc=5",
-   "fecha": "2026-12-29T11:40",
-   "equipo": "Benfica B",
+   "titulo": "Arsenal pregunta por Johan Manzambi, con 3 goles y 8 asistencias en 14 partidos de Premier League",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2tURjBSZmtqZGlPMTVjOW5aOE0xT3E4Y3pzWHJ5SDhnWWV1ZnlZMjZrMXE2WmdTY2pZU0VuRkRPX1l5SVNmYWxKbGl1WkE?oc=5",
+   "fecha": "2026-12-30T01:42",
+   "equipo": "Aston Villa",
    "tipos": []
   },
   {
-   "titulo": "El Monza negocia con el Benfica por el central João Fonseca",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqUEhhZklCTjN4X1VYMVljUm1pT3NrYXZOcW1aSnhQWWFyeGFFSUN3VGF0REFrN1dRdk94N2J1ZjBIQnkySzg5T1RVZ08?oc=5",
-   "fecha": "2026-12-29T11:09",
-   "equipo": "Benfica B",
+   "titulo": "Liverpool y Chelsea van por Louis Page en enero; Manchester United esperaría hasta el verano",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1weXBpZmdVQnl2cjM5LUltMGdWRzhmVnJVenJQQUhTTkY3VjdyZkdDczZ2RVlHRXIzQ2NkWk5DWk5BQzBXYjBOUlBHeWk4UWM?oc=5",
+   "fecha": "2026-12-30T01:35",
+   "equipo": "Liverpool",
    "tipos": []
   },
   {
-   "titulo": "El Monza sondea al Benfica por Joao Fonseca, central de 2006",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVM5dEZ1SDRhV2Y2Mm84ZTBwQXY0V20tM29TOGFHYXFqU2cxUDNyX1J3QnBuWGVYRnM1SDVlMGZrTG9lZzNPLUpCbXhvckdoZW9xU1lfZU1XeG1jek1aaUs4MWxNMEZBUEhCZjZNVjMxbXA0RlRHdmhNSnhIbEV6NlI3eVJnamhGanQ5RWlKRl92YXdBTXZ4Vmt0a3RLU2ZXMjBSZUFMYw?oc=5",
-   "fecha": "2026-12-29T09:24",
-   "equipo": "Benfica B",
+   "titulo": "Cascarino: Szoboszlai podría ir al Real Madrid; Liverpool tiene a Nyoni",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zcWkxNHlyMFNDM3ItemNfdUxNLUc2ZjBoUm5hamNyT29sZHNhTkdieGFDVlRCa3lESDRGV1IxVU1DLXA2NXJLVkRUdDAyNzczaEN3NmFiWQ?oc=5",
+   "fecha": "2026-12-30T01:19",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Aston Villa vs Liverpool: análisis y desglose previo al partido, historial, forma y estadísticas",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeFV2eUFIX25QN3JsWTNCQ3hSaHZtVDd2b3VoOTRPVUU0RmpCd2tqcm5kVlFlTXJfS1hwdUk4bEppdWxxUm1FRzdGWEgtRTR0Q2UxZm5R?oc=5",
+   "fecha": "2026-12-30T01:08",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Konaté habla de su salida del Liverpool: \"No es lo que piensan\"",
+   "fuente": "Betsuites",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vLVZ6a0lRTFE1SGlYdFk0VHRZb0RFbXlpTXoyMEhCNkxDdTBMTGRhQUVSWlpNM1RrLXZhUlFWbVRhNlh2WDc0M0ZlN2JjZldiWEM5RmZBXzQ3UG92aXljLXU1MWxXVXRZaHF0aklqLWlkM1huZmc?oc=5",
+   "fecha": "2026-12-30T00:57",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Todo Fútbol - Para Alexis, Boca es como el Liverpool y River como el Manchester United",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4QVpVM2FEM3RXcFNlR2twcnN6N2hPTlpZX2xGZHJOVFA0Z2pUMmVEOGZVdmlqbkZTVEtv?oc=5",
+   "fecha": "2026-12-30T00:53",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Dominik Szoboszlai: \"Tenemos que ganar y seguir adelante\"; Liverpool no contará con Milos Kerkez",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjeWhrTWNiQjFxbVFaVGNEcFZvZC1MUXJOZ21OOWhRYk1tQjhMcXp3cnFRd0xSWlNvcTIwbVQ1R1UtTzJaS1JrWlM4dkZ6NW5UbGQ4M3ZXcw?oc=5",
+   "fecha": "2026-12-30T00:40",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos se parecen a Liverpool y Manchester United",
+   "fuente": "La Nación",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdkRuV3gxZ2hZZ1dKVFJwOWxGMVE0M0F0VkFvQjZOb0xYamZpalpJN01PREFRSG9KWmhsOXZSckgxRl85RlVHczhCQ3ZuTVdoeVExUnFxWUJsOVZYTUQ5bjUxY1dLQzZjUHAtWElnV1JiSlFHUFVMTXNSd0JsUm9uRXZkM2xRQ1dPRTBSUElhajdJTnFSUjctZVg5NEd2TnZHRVdmLUpZcnRVV3dXaEVTZ2pvbVJnS3ltUWRGOGt2MG1qVWdKNmo1UTlqTjN6b0NjcW10YjN4TlRRMGxxWld1OVNR?oc=5",
+   "fecha": "2026-12-29T23:43",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Alexis Mac Allister: \"Boca es Liverpool y River es Manchester United\"",
+   "fuente": "Diario Popular",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFRBcDlldzgzY3VTLU1CdWQ3Vl8wT3dJVHQ0RnlBMXA2X216NDJ1SVRTTXEwM2ZiaXBjOXF1MnNqOFVtY20yLWd0SmExYVMwYmx5Z3VIMFZ0Zm1raW03QlFFWG85T1FFNzdPRTBZazNYczVUUkJPN3VJRmNXSWJhcFFkeTMtd0pzaF9CeWRJOUNMcmxjQ0lGN1NkYkN1cUVCNmpPMGJyQnZDX29RU1p6MHROaFLSAbQBQVVfeXFMTXBUQXA5ZXc4M2N1Uy1NQnVkN1ZfME93SVR0NEZ5QTFwNl9tejQydUlUU01xMDNmYmlwYzlxdTJzajhVbWNtMi1ndEphMWFTMGJseWd1SDBWdGZta2ltN0JRRVhvOU9RRTc3T0UwWWszWHM1VFJCTzd1SUZjV0liYXBRZHkzLXdKc2hfQnlkSTlDTHJsY0NJRjdTZGJDdXFFQjZqTzBickJ2Q19vUVNaejB0TmhS?oc=5",
+   "fecha": "2026-12-29T23:11",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Konate sobre su salida de Liverpool: \"No es lo que piensan los fans\" y quiere ser el mejor del mundo",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56Q2ttYkhQaXYwUnM5bi1CMGVkVTFlbDYzaWJodDlaOWdmRmtUZGhFVXB6STB0WXFTOG1JcTQ5ZFJZUTBtOTdpUWI2T3pGbms?oc=5",
+   "fecha": "2026-12-29T22:10",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Isak: \"Queremos competir en todos los frentes y ganar títulos en 2027\"",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jS0hJSkNBV0tSemV6QmwzWkNwUGtnT2NmSWZZeExOVUNVVE1PVVJUdm1HX0k1QS1NZDJqeU8zRHRFQ3BJWHROUk5HcTk1VDZrc19JZUxMTQ?oc=5",
+   "fecha": "2026-12-29T22:10",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Matías de los Santos firmó por histórico club de la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS1DWF9scGYxWDlvVkh0ak5JelR4SkRzMWdLTHZnOUxYT0ZlVkRZOWJiQnR2Nk9nTFlndmxHeVlFSlBHTmVrdFFyUENPNWpPY2VPQXNFSmZFc0ZPS3VBUEdpUE1oLXhQUDVZeXljdmk5a1NzY19TNk52WjlzRHJ4VEp3VzNUVjVTNUhRc2RFTVlGRHowN2QxeHNnMHA3VE55SS1YZmdNMFN1dUl5dE9nZmQ0ZWN1blFETXczRVNwM08?oc=5",
+   "fecha": "2026-12-29T21:57",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Mac Allister comparó al Liverpool con Boca y eligió a un equipo cómo \"el River de Inglaterra\"",
+   "fuente": "Minutouno",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFk0TXZ1emVacDYwQ09KSWJEamdTOGNBQmdaUUN6SUtjTE5IN0p6RzhQUUdBUkt3cVdjcVQ1QkFJMV9TZFp5X1BrOTl0Y0xYeXNtNVFYS2tTY29lVEFEYVpYalJNQzRReWpka3NwUnJwMXZkUEZVWGExOHFrWmd3elJ0VjZNb1NLVHdsU002X3RhamJsazZvZDJrcmdkZ2ZxT1d1MFF3eS1qTW11cXEwUnROV2R0bDdoVVNEcVE5U1lITlJV0gHEAUFVX3lxTE5sWTRNdnV6ZVpwNjBDT0pJYkRqZ1M4Y0FCZ1pRQ3pJS2NMTkg3SnpHOFBRR0FSS3dxV2NxVDVCQUkxX1NkWnlfUGs5OXRjTFh5c201UVhLa1Njb2VUQURhWlhqUk1DNFF5amRrc3BScnAxdmRQRlVYYTE4cWtaZ3d6UnRWNk1vU0tUd2xTTTZfdGFqYmxrNm9kMmtyZ2RnZnFPV3UwUXd5LWpNbXVxcTBSdE5XZHRsN2hVU0RxUTlTWUhOUlU?oc=5",
+   "fecha": "2026-12-29T21:33",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Konaté explica su salida del Liverpool",
+   "fuente": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXdkRWcweFE2UmhiNDA4NW52SVowNEZrODA1TElaODlyUE5UbWkwWEJ1emtCWmxONlM3d2tJLVpKeFBDdEZKM241RUFSSnFEVXREUEFEa2VINVM5cXIwTUVheHdEUl9VLTI3Z2xLSFhrOGxKUFpmc19TYmtzck1oazhCdGdOMUg4TnR6V1NfMWxXZHUtN3JWODd4VjBnbUhHRV9EdVdrUlJIS3JieXhfZjJ5QzRYWjdobTlz?oc=5",
+   "fecha": "2026-12-29T21:08",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "El Liverpool prepara la llegada de Djylian N'Guessan",
+   "fuente": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODFLTXNINWV6cjRKRDJsTmV0LURpQVdJSTNCclZLdTVtVERTR0VRU0VvMDNqcVhCblRYck1QWWkzQUh6YWRQVHFqSFcwY3pMOGtUbkxfQ1RZWndJV2h2ekNDdnpYNW1LQmZ3b0lOcW1UTk94UzJzNkFQenkzNkVmdkJJNHRHRTdpbThGYmdWLVQ5Yk9oaEhsd0hMTTdKenJYclpRcHlDMEwxR2hTbGU1QXNQazFlVkw4YXc4?oc=5",
+   "fecha": "2026-12-29T21:08",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Campeón con Bucaramanga regresaría a la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzBiWUVhaEVqVC1QTFZCX0hHeV9vc2dReTRPbkw1WktreHRKQk5wR195LTltLU9RNjlwNW1yTlZzLW0zbkgyRGlQYzNoWE9Fekg1Qjh2djdrTjJBbnlFbFZ5V1JwQ2FhLVdETTE3ZW1JZi0xX3g2aEJJQzFTcGlIb1Y1RDY3QXF4MTRRYWVkdFNsNUJYUmc3Sl9tTzZKVGxyMWdhNlJLVEJtRUpTOFY2bw?oc=5",
+   "fecha": "2026-12-29T20:25",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Iraola visita mañana a Emery con un Liverpool mermado por la gripe",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkxYeUxOVGJNekpVN1J4ODA3SlRMQUZQQ1pvRVIxYllFbk15WlloZlFaLVhfWHZzVHQ2dW44TFlNcnhtWkRWMGd0NlJJdVZaOEJFajdUMFNqRlJwQndSXzhJcXNma29fTkM0SGdRNW5JdzVndFhPLWNzYnJjOG5BVGhHME9zU0dKRllxcNIBmgFBVV95cUxNWWJ0b2FRUXZrUmZac3hIaEpiWm5KQ2V6R0QxZXZjRTVQNW5hbmVsTjRkMWxqWEMxeExrWHdsMk1NR2NwUTE2WjltUUwxdHFVQXJ3TkIybEowd29tR3RKRVZzb3JkcUpucURIZXVMdXF5MVJkbTMyR1FxUkthRnBHZ1RZb0VCbEYyZUpZYnBMcUU3WHNTM2s0TEFR?oc=5",
+   "fecha": "2026-12-29T19:55",
+   "equipo": "Liverpool",
+   "tipos": []
+  },
+  {
+   "titulo": "Internacional de Bogotá anunció el fichaje de canterano de Santa Fe",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQUNaWUpCanQzdzY0RVBpTDdvbHM2VVNpT21jTXpFQkNaZGx6MGIwT3NMSzZObjFsVHNhb0daeC0yS2FFMW1NRi1BWVlUWGRVNkdVTlpRbDFWb3BVQklVLThiV2Qyc25uY0ZWU2xBVlhTOU9LN0FyQUxpd2ZpQVUxSHl0MmRQU21QTEtrbDVPRWlCR3ViMmh4WFEwT193cEszQnBBZlNVVEFMQ2pFQkMzZDZPS2FiX3E4MkpjcWx5V2dyNl92?oc=5",
+   "fecha": "2026-12-29T18:55",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "Aston Villa - Liverpool Convocatoria & Alineación: Premier League Fútbol",
+   "fuente": "Eurosport",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM21DTEFad1JqZVNoTmtobE0tN3RKdDM1amRjTVJmWGNwcEZnRkpHVk81dmRjMWtGVW01ci1wbF9BTlg3T3o3SmJjdlZvNDlpTjlXSjBBZHNqY29fcThsaUgyZnBfdWtFRlJCLVdTaVZEY3N2R3JLZVE3YXdaOGw3RTU4MGdETUxybDUzd1RrNVlEWHFHLXhLZmhiU1JNcm05T3VJNHkwOVJzWlJW?oc=5",
+   "fecha": "2026-12-29T18:08",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
+   "titulo": "¡Polémica! Yerry Mina queda fuera de planes en Cagliari",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYi1xbnBWOVU0Zl9qa1B1NzVCVmYtOFVCVTNUYXVEaTdjSlg2UHB5Y2VjOFRNSTE3eFFsTGxQUVdvYkZnTUpudmVWbE5GUk9NVkRWX0wybTBaTmMzTHYzZ3lQcDZySmFDLU05c2FMZi03bDZKekRvMjJVTUdSYTBQY0xTUGI3NUZiYVhwYWYzSEY4Y0ZsXzZ1b3hyM0hyb1BtZXhZMmVCd1hEaUhBc2lGaUc0TWt1dw?oc=5",
+   "fecha": "2026-12-29T16:28",
+   "equipo": "Aston Villa",
    "tipos": []
   }
  ],
- "1575583": [
+ "1557544": [
   {
-   "titulo": "Raphael Guzzo, de vuelta y castigado: se pierde el Estoril",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzFBUkxMZWlYZnRkOTlRVzN1M0JUSmtfVkRRN1gzS09ZSlFvNFJqdFJITGZlWGdMU3NpNlpoVzcwZGFZaVVWYjJaQm5YclFhaHYwaWY5Qzd4RnVxR05YUkkwUU42Q3AzSHV4VVJNNWZmS3ByejZPeW1Eb0Rqend3NHAtNFptUDRuQmI5REFWMC1CaGpvaFBTbk14RGpXb2pvNXgw?oc=5",
-   "fecha": "2026-12-29T22:45",
-   "equipo": "Estoril",
+   "titulo": "Pochettino pide al Manchester United mantener la fe para alejarse del descenso",
+   "fuente": "Diario Las Américas",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2pXTnJqS1k3OThJR2ZselFMWEVOc3NGM0dLVUk5Sko5dlRLOU5rTXl5WU5TLTBoWE5HZWlpLXRFbUVOdjQ0SFlwQk51Q1JIWUFQdG9jeERTR0lhYUZsU3R0R0s3NUlSX2lNTW5PSFY1dXZnUkVFcFRBb1JqWlFaajh1WUs5TEcyUzAtVXNCaVlHalZRUC12QmJvVU5QaTRCR2ZNNmtvMFBkRHdzNlJCOE9FcGJTdjMwZ1RUSjJNLVYwTTjSAcgBQVVfeXFMT0RHMTJDSHpXMzBka0VvRUM0NVVJeUdodkx1d2ZYcHRnak5qNWxiOVNrT05MbDExSUxleVpXSjMxYV9jUERTNldYc3c4Mlp6QU5aMkZHbklYUlpEaUxnLVVqWVlncmtFTmFxY0xWM3c1T1VlbVBhQS1ja09Rczdyb28yc2V6aXd5V3ZQWlFFSE04ekJBcGxuaFJkR2FNWTNfWTQ0QUlnZ0xXWHViYXJlTnVUejEteF85VjFKWXFCVHNhdktUM19zZDY?oc=5",
+   "fecha": "2026-12-29T17:27",
+   "equipo": "Manchester United",
    "tipos": [
-    "baja"
+    "motivacion"
    ]
   },
   {
-   "titulo": "Hamza Abdelkarim, lesionado, se pierde el entreno abierto del Barça",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92UEUzLWZPbzBRVl9sRWtYeU9iTkNCalRic1FFTjZQSXBPVjhEN3FyTzJ4d0wtNGxyQ0JtRE1jcjVoMzAzNWNnQ0RVRng?oc=5",
-   "fecha": "2026-12-29T15:30",
-   "equipo": "Estoril",
+   "titulo": "El Manchester United incluirá cláusulas de descenso en sus fichajes del mercado de enero",
+   "fuente": "Líder en deportes",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejRzSWNJS3JhYzQteExqZGlvTi1jeE5Jd0ljMG01X0VNZnpBMWRKYVVfcENhcVpreE42NjRLakJ3cVF0b2hIbElUME5LMXpjTm5fRGJqU3I3eWEwTDZyOGcyNXJ2TmppQ1YxalZvXzdBWWdiQUJmS1pDd1F0Njl6cUpLOGxQUzMtdjRESmJGS1NvSmVCVGUwbTVGMXNqVExXRExqdXJTd1dhTklwMGotTmh5M0VUaGxHVjVjTHR5Mi11b0c4bUJ1cE9BVmNCX0YxTjVzUEcwOW9sWVU?oc=5",
+   "fecha": "2026-12-29T17:00",
+   "equipo": "Manchester United",
    "tipos": [
-    "baja"
+    "motivacion"
    ]
   },
   {
-   "titulo": "Estoril-Alverca, miércoles: el Estoril, 18.º con 6 puntos",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSk93dUVGdjZwZXVhZ0YwdGVqVTFCcGJfOW5YSDhaejNKLVFaQnhJZnpHX3dkSEZ3VEdwTlVjWDJrbGg5SzBHVThZS0tjV1VPa3Z4NmdVcndOWTZiOHdja0QxYmRmQmk5STZsaGtxMVVINWQzQklVTGRiSjZhWVpqZ2lhTWpmd1d4S3hfeS03alR3QThlWnRKR1F4SHoyemFa?oc=5",
-   "fecha": "2026-12-29T23:26",
-   "equipo": "Estoril",
-   "tipos": []
+   "titulo": "Resultados y calendario de fútbol del 28 de diciembre: el Manchester United escapa de la zona de descenso, el Arsenal pierde puntos.",
+   "fuente": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejNEUzBGMU9zX3lUN3U2Y1R1TnFTeVZMRktsUmMwdGRsM2ZJNldHeksybTVlR2RqNDkwQXRFbEFWMW5nVVVJTzQ4Wl9KQlZ6b253aGIyQ1NNaGl6T3BiM0JOTDRZX2ZGbTJiaHFCakJoWkJTRzd4aTNQdFkwdHBhZVJHcks1U2htU2IwY2N2Y0dDQkd6X01kbm1obWxfd2pjYmVHNnVRYldaS00?oc=5",
+   "fecha": "2026-12-29T03:38",
+   "equipo": "Manchester United",
+   "tipos": [
+    "motivacion"
+   ]
   },
   {
-   "titulo": "Idrissa Doumbia, ex del Sporting, llega libre al Marítimo hasta final de temporada",
+   "titulo": "Manchester United sale del descenso con Rashford y Pochettino: ¿se acabó la crisis?",
+   "fuente": "Soy Futbol",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd0sxcW0zSnk5c2FLc1Zoakc1NW1uaUNWS3d6SnNtYk9nT1RoLXJaYlNMQ2FrQWVMQS11Vk5tLXdncjNXTVFDS1FuZ0lEaFh3Zkh5RE1ObnJSRTB6b0plU09PTzBMakdxMUtfSXJidVYzTklmNEVfMmp4bTUzbE1qLVVndFdFTGVPMW9UQ2xlaVlPUTJGM1F1dWtPdVlPQnd2SkM5T3ZvSlFPSkpCLUpFRzJzeXBHcWR6ZWQydlg5cUVNWHgtTnAtN2pCUQ?oc=5",
+   "fecha": "2026-12-29T02:11",
+   "equipo": "Manchester United",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
+   "titulo": "Michael Carrick, candidato en Fulham: el club suma nueve partidos sin ganar y es 18º",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94S05WaFVYZUZxOE9KdkRIZjFGNGh4Q29iZlZNSjJnV0xmN0Jiell0SnBBR2FxaHJyd2RwUDh4UnBSOWdscWhJd3YyLUhGMjQ?oc=5",
-   "fecha": "2026-12-29T23:06",
-   "equipo": "Estoril",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PaTRzUjcyWlNrVDBiUGRYVlpLMTVCYV8taUdNRjJuT0ZSeDgzR3M1Q01aX0p1MTVUcURfWWxGT29CaWRSck1xXy1jNklnY1E?oc=5",
+   "fecha": "2026-12-30T01:51",
+   "equipo": "Manchester United",
    "tipos": []
   },
   {
-   "titulo": "Kike Salas, único 'intruso' en el once ideal de 2026 | Zona Mixta",
+   "titulo": "El Manchester United aún no ha anunciado sus planes para la gira de verano de 2027 por una razón especial.",
+   "fuente": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXJINHd0NUpUNXFqQmQ2TlJWaXFabjFqWGdWenlaTnRHanhfTGFDSVltbDJNOFRtMl9uMlJoUHhkd3FhRnNJVkdjNklObFJZbi1HWEgwcHlkbkRYY0hXQzFWR254TFY5SnhnemJUaFl1X25wQ2FLUExhVTRqRlhiRmhrTFp2eU5CR21iMzZpZ1haM0lnaHpjTkFrYw?oc=5",
+   "fecha": "2026-12-30T01:39",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "Rashford 'no lo pensaría dos veces' para dejar al Manchester United y fichar por el Bayern Munich",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41clZfbDZWUHVmZFBZSDhrS0Noc052a0xld2h5cmxySWRNTTA3TXpkek9GQ3NkWnpvT2FUTlI4RURwbkxNVG15cXNaMTQ5SlU?oc=5",
+   "fecha": "2026-12-30T01:36",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "Liverpool y Chelsea van por Louis Page en enero; Manchester United esperaría hasta el verano",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1weXBpZmdVQnl2cjM5LUltMGdWRzhmVnJVenJQQUhTTkY3VjdyZkdDczZ2RVlHRXIzQ2NkWk5DWk5BQzBXYjBOUlBHeWk4UWM?oc=5",
+   "fecha": "2026-12-30T01:35",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "Todo Fútbol - Para Alexis, Boca es como el Liverpool y River como el Manchester United",
    "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZLVlnVkxpSW5WNUcxeFZER0ZNbVFyZlRPVVloY1N2a1hqUExURFlkX0VhZG54WWdjdHZz?oc=5",
-   "fecha": "2026-12-29T21:59",
-   "equipo": "Estoril",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4QVpVM2FEM3RXcFNlR2twcnN6N2hPTlpZX2xGZHJOVFA0Z2pUMmVEOGZVdmlqbkZTVEtv?oc=5",
+   "fecha": "2026-12-30T00:53",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "Alexis Mac Allister enciende la polémica tras comparar al Liverpool con Boca Jr. y al Manchester United con River Plate",
+   "fuente": "Tribuna.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM05xMGxhTEs5NnRJV0lheHJYdnNaWm1DbFlLWWpTbENCRmFfVzZUVkZWdDVRTjVmMVlnT3U4MHNndjRYclkzWHFtb0tZQXhlN09wajlCN2R3aUJZWkhrcGRYdk84c1RrR1ZOY0lXNURmTWV6MWhEVk5VelR0TUJUYWZSX2Z5MkhNWW1QbkFNdXFKNE0wNjM5dUZvWU1iaV9UUVNfUHR0ZUFrUmRNdzJkX09NWnM0VnBhU19udjl6QmdjVWJUOHctX9IBzgFBVV95cUxQcXhxTWEyeVhDcTV2VVo5UnZsb2RWSk1DazN2MHFaZzFHYUxEN09CazY3ODZLQ0t5TXhybHduTWxCRC1BTG16VUg5RF9HX1l4VGtKRWZFckpISlFHWC1zTHRXRG5aSlpDRGd5bWprcmRnZ0tmNmlKTk1vN0Y1cE80OVlaMmY0bnMzbWx5VjNZU3RrdmVzTUpTbUE0QkR4OUJVOVBBZTczT2dfSGpDSWtxa3ptbVhiVnppb2J0ekR1MDFlQzVHb0xYMjZ2ckVCQQ?oc=5",
+   "fecha": "2026-12-30T00:03",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "Cuando la grandeza no alcanza: cinco clubes gigantes en crisis o que buscan volver a ser :: Olé - ole.com.ar",
+   "fuente": "Olé",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1lxTFVDVzhJODZxMDBIelhhRUpoNGZya2x6WTVkTG80RGVzalFHcUU5WnNiNjlHMDh5TnU0M3RDZWFnejNxOHM1RWhlRTl5T0hLdFFkNDhMekluUE5mamlaOHdyWkZWTEx1VlNKemdxeE5QSjBKN1hWbmZpYTlvenlpZ25hcmFyeTNHdTlDWWNmUi1JajIyWDdKSUpaTXgyUlRDcF9PLVYzbFk1ZmE0UDY4RG5jOTRkUElsSDV2a1l1eV82TFA0Z2tEX0JvRjk2b1lGeURaLXQ1QQ?oc=5",
+   "fecha": "2026-12-29T23:55",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "Pogba pide frenar los ataques de las leyendas al Manchester United",
+   "fuente": "Betsuites",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QbVBGOW1JczViV3cwOVZsdzBvV01mZkxwSl9YNzgtWVFpbHhoSWJ1ZEJ0RzB5bTBhNnlzdXZsVEtDWGZ6RUUxcWpBM1AwMTQtb3NJd05rNzdRdkFhUV9Jdks4MzdJY0t0c0JQTGQ2TE1iX2N2T2pqOUxOdHc?oc=5",
+   "fecha": "2026-12-29T23:48",
+   "equipo": "Manchester United",
    "tipos": []
   },
   {
@@ -83,63 +309,442 @@
    "fuente": "Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvQUJiVnUzUTV1Z1FVWjJIbVhSOUt5QnhJcllPM1hQVGM4NXJpOERDT0h6R09MMVZkYTZZ?oc=5",
    "fecha": "2026-12-29T20:59",
-   "equipo": "Estoril",
+   "equipo": "Sunderland",
    "tipos": []
   },
   {
-   "titulo": "Acuña cierra 2026 en su mejor nivel con River Plate",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tcFJuX0tVRWRtZzBORnZCRGt5Nk1QRWJLWWFLSGZ1NmhoU0lfaDd4VzgtaHQtT1pmSWt1QTU2ZXBFWFE0bmhLdjNwVV8?oc=5",
-   "fecha": "2026-12-29T16:10",
-   "equipo": "Estoril",
+   "titulo": "Pochettino insta a «seguir creyendo» en el Manchester United",
+   "fuente": "Diario El Salvador",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHBUa1VRUHdXV0tkNWRjWnNfb1o2aFpUYUdsdHA4RnRHUktneVo5dnI5OE95ZXBpTENxeWJlMHFzclpxMkpFWlFFLUJPUndvaDlKbEU3UDNnRkk5U1A3LUlJN2NKNHVsdDI5NV85MkstREY3Z3VETDRWcDNOTkhKRWFUNEJ4Z0FkMElwUVhsQ2Zsc1l2Z2xnTTZIYm5zTkVSbG9LUUZ2ZTI?oc=5",
+   "fecha": "2026-12-29T18:26",
+   "equipo": "Sunderland",
    "tipos": []
   },
   {
-   "titulo": "Theo Zidane no cierra la puerta a jugar en Francia",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FQ2NsYVZGeXdCQ3VoSXBJcU9JN1p2UVFqUkR1dXRmSmU1MUNVM0UyMmM0ZENPMWxyTVFCLTdtZlV4OGlWbUFFRzVEQUk?oc=5",
-   "fecha": "2026-12-29T15:55",
-   "equipo": "Estoril",
+   "titulo": "Pochettino mantiene su plan ante un Sunderland mermado",
+   "fuente": "Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalBfYnhHLUNtUTF0MHdyMFhUa1EyMjR2cWVqUFBDRUpwS3lvVU42TU5LUkxaMXp0WG44RUtIclBBMktBRTR1Y05KU0NmYW54b0xxZXl4V0V3M3lJa2p0SmJfS3BtSnVpeXVobmx3cV9MNlRWSV9OWk5GR3RHbl9HUlNPVl9kVlJ3N2FTcVVVUEY4WnM?oc=5",
+   "fecha": "2026-12-29T16:47",
+   "equipo": "Sunderland",
    "tipos": []
   },
   {
-   "titulo": "El técnico del Estoril confía ante el Alverca tras caer en Alvalade",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LRk00emZHNm1WQU5XLVZxUmVfdHJUVHc0YjFYdDZsTXBOekQ1OXhkZmFwb184M1NCZXNqWWhGYlJxYTd2VUQwZWhmcmk?oc=5",
-   "fecha": "2026-12-29T15:41",
-   "equipo": "Estoril",
+   "titulo": "Premier League: Manchester United se enfrentará ante Sunderland por la fecha 18",
+   "fuente": "RPP Noticias",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZGRUaEtFb1N1d3FjVkVOWmlzMlJtdFBBS1dBLTJaUEdZSng3WjBiNzV2OEluNFFKcHJiQlJmN0hCZi1fMTd3UGV0a3BvVjNDNzdqWWljaFhKNGl0MHZEUkdzT3VVTDJXTnBpd2w3dXJUVkxwOHdhVGlwbmlpVkJQWGF5X21ialRMTE5zQ3JXRE5jWUpMcVlGZmhnREJSWV83bHJZTUNMcGI4U001Y3p0bi11UmZqZWJ0ZnFmcjV4aWlLanR5STB6S3hjSzhUaWlTcEZBRA?oc=5",
+   "fecha": "2026-12-29T15:39",
+   "equipo": "Sunderland",
    "tipos": []
   },
   {
-   "titulo": "Benfica vs. Sporting CP hoy, por la Primeira Liga de Portugal: todo lo que tenés que saber",
+   "titulo": "Los partidos de la fecha 18 de la Premier League: Moisés Caicedo, Piero Hincapié y Nilson Angulo tendrán actividad este miércoles 30 de diciembre",
+   "fuente": "El Universo",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQN01USFNLbC1wb1duX2ZRcm5RMnFhSU16TFFwM1BBWUhGYm9BeklKLS0yWVpYZUYtX20zTERGZmZyT1lpNW9rTDM0aTR6d2E5S3gzZnB3NUUzVnRhTktFZWtfbHlpeWloM0tpMHNVX21IdkpxUUhWQjFnMm1RRmRRbk9RVy1iNkRUY3NoS1dXTWYwOUVHM294RTd1aXZPQWtZczk4UHhkMFpfSWRlLS1OSEV4WE9sR0E1a2owVjhpQXYzVi1xcXFTaGZhV3JvSUZWNVZRTWtNS1VicVNqVzFiR0d1QU9reFF3VktpMVNCUFJtZ2oyeFV6WnRYbEd0NjRZMTloSV83UkFVTFBGM2tybjhGVHliV1lURTNtdNIBsAJBVV95cUxQY3VfZ0pmOFBVWGRRM0ZOaGhnUTlMZEtubVJoQnV3cXpWZ0pmT3YzVm9xdVNtZDU1R3Vqdk40WHFmcXlQQ2hsYlFjdGw5NWhxOFJ2QTN4SzlYeGJ0U21NV0poOWpRbUxTdU5ESmNUaURtVDg0RU1EMHFPQW5tckR5b0ZvcHZVdGNjNnRxcnhaNEZnX25rMFU3OTI4VHA2c1drTHhQb1kyOEtsRDdYazNmdUlVUnVMSVNPaWlIZEhBdG4tNnpET2RQMXhTcnZubzFLWmEwOTR6RmpDdVJKc3pjcG1HMFk0X1hpMHdfRzdoQkM5Z2hlREN2YTZfZnZPNkZxMGctSVFxS01wRHA5QnhGREJ3cUlqM0UySzR4dF9tVDlkeEJRSVk0Mmp1eVhMR0xX?oc=5",
+   "fecha": "2026-12-29T15:19",
+   "equipo": "Sunderland",
+   "tipos": []
+  },
+  {
+   "titulo": "'Imposible sen ti': ABANCA calienta el Celta-Dépor con un spot que toca la fibra de cualquier futbolero",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1c4b3NuVWkzZXZMLXRLTEpwRVlpZ3NiSDRnci1oQ2oyNGEyVmR4ZFMySUdZOWRJYVhPTGR4REpVZWhzeDZJclpKcWJmbDUtQlNOWTIwcFBTZko0QUIzQWVNOXlsUVBhQ0lZaFhQaE1RdjRYZkVxaERSX2R0cWJ0R002a1BKN1h3VEVrOTRaa0Vxa1ZMRmpSMElvMDlaenU1NW1CNHUtZHhOMUI1MVFFMWxyM29KVTJm?oc=5",
+   "fecha": "2026-12-29T15:14",
+   "equipo": "Sunderland",
+   "tipos": []
+  },
+  {
+   "titulo": "Sunderland vs Liverpool",
+   "fuente": "TV Azteca",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczFVTTF4VzJFeTNaM2lFeERZUWpXVGw5VGxENkdmcXVIM3FSNXpyT09PUmdjX092aDJ1cFFaQzA2VzlxQmNERnRYZUR0b1o2WXVXQjk5eFE1YTFoX25ranFSYnVteVB0RVdsdXFwNGpkckxONTdldFZrRG9rVHBjWGhVR2Z3ZnhxMnljR1Q0bWpRWXc5akJHam9HYmF5X0tTWFR5WVRwX3piYWlwVHpF?oc=5",
+   "fecha": "2026-12-29T13:15",
+   "equipo": "Sunderland",
+   "tipos": []
+  },
+  {
+   "titulo": "Osorio: Chile ve la luz",
+   "fuente": "Diario AS",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VENScEtpcFVvTm9QcTJYb3pZRndvWWVDUjlKaFRuczR3N3kycUo0Z0NuTmhKVmxfS181VUp4ZlpFaUxGN0xPYUZVNFI5UU9fZmlXdHIybXAwNDItWFFfNVF6RlVSdkxYVEVzakwyRW1qQTVSaUpST9IBjAFBVV95cUxQc3VfVm9idVpEMkNaMkZUWUFnUzFqQ1pqX1h4em5hMloydXNFMWV5WmtNWTZZNnVVZkVJbGVjTkw1RkctZUtwelktMmJMU2R1aU9uU0Q0UGY3cjk2Z0ZsNmRFRFMwNlFtUHljbVNVVTBoTWRYQVdKaDluUlZLQVlJczFxY0NlWWFXWG1Pbg?oc=5",
+   "fecha": "2026-12-29T12:31",
+   "equipo": "Sunderland",
+   "tipos": []
+  },
+  {
+   "titulo": "Manchester United vs. Sunderland, todo lo que tenés que saber del duelo de la Premier League",
    "fuente": "dsports",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYVp6ZDR3T0dRS1YxdVBIZEt2TDl3TmZISi10WjFMdVJ5UlpaV01NeHZGMXQzUWthcTJ2RFdQbDkxR0hLTGprcE5FbXFvTlpGT3lCcEp6MkszdTJSeFRQdFd3R1FScklUVUFFN0U1VmVVbEsxV200eGlOLUxQMTNLX1A2VUlYcGZvNmZ2LW0xVVhPU3lkMWhURnF2dTV3MFE2RU5pTTNPQ2pqNWZUb1ROVFNLSXBzNmxRV0dXSDdNRXRPNkVaak00VHIzaGhXdFBNRWY4Rkk5XzEwQ0JK0gHiAUFVX3lxTE5sY21KY042UEFub0RuZTJyUnA4anpUMldSaUtnNHhHV0piVHEzZWhDZm5FLUtLdDQwZnhKOUs5Nm4zenlLOF9rQk1yQ2IzaENfUzVydzhobFZFeHlkT3o1UEMxYjV0SnVOYnNRWVRhYmYzaTVPZnZKcVF6TThSeDhlaU9Vc0FBSUcyRGlTQ1RvekpBR0kxWjNzRm80MlNEZmJuS2Vxc0hBX0RqMEp4b0kzSU1tMG9LQklnbzM2VzlOamlieUdqT3Y4djdmOVZUWk1FZDZOODNVQkJHSjF1MDJrX3c?oc=5",
-   "fecha": "2026-12-29T12:02",
-   "equipo": "Estoril",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjV4VWdnUUZVTlBwU0IyVE1uNWdkRENfWGNNRTBLX0ZMZ3ByS0xYVGVfR2NSU1EzY0YzM0JuSVoxdU9oZnFqa0ZLeFNGeGJyVEZod0JPanptTFdod1dLQkVvVnk2eWoyWUJCdk90Y3c4Zmg4RGpDNmNIZmpLanNCQnVyYlNhNHR0bTRVNVY1OFNjQVVjWTFfWlY1YmZOMTN3MmJaQnpEaWxRRkF4aFFjZllFM2g3RXVnbVIzd2lCNU01N3ZBXzFXOU5zM1l3RWVBcFBYa3U1ejRPelh4c19wQtIB5gFBVV95cUxNT2V4bm9sNS1nYnk4ci1zaUZ0YUZXWmN2MUhJQmZPckRBNTBnRi1FVFJVbFYtaVdGNXFTRWdYVnpyRVI4eXg1V3JxVG5lTFRnV2ZqOWJpZ3pDTWZGWWhfTmNhVWo0SlJYNWZfZ3U1ZGdkeTZzTTNIdHdmN0d4aDJvNUxvZWVybXpfNUtPWHFjYVMxa2JwUEpNOFpNdUZ0dkF3cU9HYm9HdGU2ajN6ZUpUQjltSmFYQVZDM3BHVFhXdldJbFRTajkwT1RmdjlmNnBudW9TQVBoeE9IUUpTSXp0U2dPc2tXUQ?oc=5",
+   "fecha": "2026-12-29T10:55",
+   "equipo": "Sunderland",
    "tipos": []
   },
   {
-   "titulo": "Estoril vs Alverca | Fútbol de Primera",
-   "fuente": "FDP Radio",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IT1N4R09BLUJ3MzN3ZkxLNGVUaWUyd0VTeER6c3QxUjRBbHNkcThkWEJFZzh1aVg0eGtLbGVhUEZvNTljcy1Xb1BYcnA0RnM?oc=5",
-   "fecha": "2026-12-29T06:13",
-   "equipo": "Estoril",
+   "titulo": "Inglaterra - Premier League de Inglaterra - 2026/2027",
+   "fuente": "Bolivia.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUFtVzE4LU9qeDFYY2NQNkdfWVlhanBNb3l1Y3J4VXRDU3laWV9CbDlNNDJTTFdzMktpaTE3RFpnM25uQU5BdVQycXoxVWFKTjl4MHpKUUVBNzdJSHhaWV9Scm5JMVZTZzBsT1ZNUjRQU0trd3pGdmlULVF2dldPTkdR?oc=5",
+   "fecha": "2026-12-29T09:56",
+   "equipo": "Sunderland",
    "tipos": []
   },
   {
-   "titulo": "Goiás acuerda con Patrick de Paula, tricampeón de la Copa Libertadores",
+   "titulo": "Estadísticas Sunderland - Hull: Resultados Fútbol",
+   "fuente": "Eurosport",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXdMX2NveUp6UmNhVTNuNmd5ZkZ5aDEzUk1LSjBpeWlPU2JhNUJnTzdLSGY1RzJyLTFMUnRGdEU2UlJOSzZKbmlRNS1oVFpHM1lmdG9KVDk0TTNBLXEzeGQzTVdwZUZLSEV0aUlON3JlV0ZiZ0VoV0V5XzNZYXdRb0draDFJU1gxeTlYMlZNVWlGaXNDdFo4WlFNMFNtbnozSWF3?oc=5",
+   "fecha": "2026-12-29T08:57",
+   "equipo": "Sunderland",
+   "tipos": []
+  },
+  {
+   "titulo": "Resultados de Sunderland vs Jagiellonia, historial de enfrentamientos (H2H) | Fútbol",
+   "fuente": "Flashscore.pe",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWJDVU1YSU00TXZzUWdFbHhvNXh1M2lyYXF0M1ZjeFdCbkVQczNoNHA4T1I4WEotaGRUSy1OZ1JyakR1bVk3OENWNHgzOUVxSnVUcVlfWnlXSHpLbDVwMk9xU3hxWnM2a2tNaHphaTZTZjdpZkp1VUhFalpaOHRVMjZyZW5ldGRwWmc?oc=5",
+   "fecha": "2026-12-29T05:29",
+   "equipo": "Sunderland",
+   "tipos": []
+  }
+ ],
+ "1576580": [
+  {
+   "titulo": "Lesionados y bajas Uniao Leiria: quién está fuera y fechas de regreso",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUG1JbVdUaXhaM1VCckpkZUMwYl9RZVdFdVRldE5sWUNYSV9CSHBOTEFIZGtOdXIxelk1MG9BbldTWE5mb0MzWURvTEgyTTA?oc=5",
-   "fecha": "2026-12-29T05:09",
-   "equipo": "Estoril",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xWi1PRnJJRVd1bHJKUWZNci1ER3JwM1RHZFNhWHZpTDZFUGt2cHgxS191MVFsY0VuSHZlNlpWT2FuS2U2UGtFUjA2cGEtcDFfOEVWdEtDRQ?oc=5",
+   "fecha": "2026-12-29T17:02",
+   "equipo": "Lusitânia Lourosa",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Vinicius apunta a seguir en el Real Madrid: Arsenal descarta enero",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMmoxYkdmUFMxczRfRmtlQjdJR0xiQmJ0SzBMclBzMmU2OHVvYy1nd0NFOFFyZFlJQ2ZWbS11MWRnZHhNNlE3M0U3M1c?oc=5",
+   "fecha": "2026-12-28T16:37",
+   "equipo": "Lusitânia Lourosa",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Mendes asegura que Lamine Yamal acabará su carrera en el Barça",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rVkhHd1VoNDcxbUVGYVpxbDVGbGxobDROUUpLc0x0MHQ2Y2FpXy1Id281VUlZOW5sa281UmU4VUw5X2t4TFdZTVBOZ28?oc=5",
+   "fecha": "2026-12-28T16:55",
+   "equipo": "Lusitânia Lourosa",
    "tipos": []
   },
   {
-   "titulo": "Alverca Resultados 2026",
-   "fuente": "ESPN Colombia",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oTFJKaXhDWThCN3FmbUFFNUFLRjBjc0tfdjNTSkxoQ1dSSDgxNXA5TzhqRTJnUTFPOWwwaGJ3a1c1aF9TRXZUMFB4ZXdwRHNmSDFETXN6UWxBYl9XZnNESUc5aGJsNXR5RjQzV2tFUDJ5SldX?oc=5",
-   "fecha": "2026-12-28T13:30",
-   "equipo": "Alverca",
+   "titulo": "Mastantuono en la Fiorentina: cuatro goles y ninguna asistencia",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfSElCLWQ4LUowY3d3b0o5aHR1VmRRZ1pPR1psczBlZS13WHZwTWN6NWY3Z3ZlOHRma043dTZVOG1mMGdxV2JudXRnQm0?oc=5",
+   "fecha": "2026-12-28T16:23",
+   "equipo": "Lusitânia Lourosa",
+   "tipos": []
+  },
+  {
+   "titulo": "Ayman El Ramady sale del National Bank: detalles y su indemnización",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RWmpCSnNmX2pMME1OX2hZNjlZOXdtbG95TlI5bmJDcVBXZ0VnbEE1NHEyMjI1dDhQVmxIVnVVZUZHblVURXZORW5rNjM?oc=5",
+   "fecha": "2026-12-28T14:53",
+   "equipo": "Lusitânia Lourosa",
+   "tipos": []
+  }
+ ],
+ "1651280": [
+  {
+   "titulo": "Santa Clara, expedientado por sus protestas contra el arbitraje",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09TaXBCSkZ1SWstNm1hX3gtckZDZmdNekRPbG8wMlZsVndkZFh2VDVPNno1Z1E4MTdpQURxSVZDMHB5RlNHcGFYVHVUNnBvemhOQ0QyaWZzWnJ3T0hORldzemZZOG9wSEFnYS1kcGtYRFZMVlcyZURxVVZGYkNrV19Bc1N1UnRIa2RISktDYkpUNVFwTXJZbWo3alItbHRxbkctcmFtVmw?oc=5",
+   "fecha": "2026-12-28T19:58",
+   "equipo": "Estrela",
+   "tipos": [
+    "crisis"
+   ]
+  },
+  {
+   "titulo": "Necaxa anuncia a dos refuerzos: uno proviene del futbol de Inglaterra",
+   "fuente": "Mediotiempo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnI2NDlYSnB3bHdOd2UtVi1hYW1GSEE1M0tNc2QyTlRfRXM0cnZBVWp5TGY1X3JXdjlVd0taVjVDUUxfdEpzUkh0dVBNbkxEMzJJZFgyWXNGR1puOF9ZQnl5a21SSlU5aWpVOS01eFBYNkNYd1ZwZ2IySS13NUhnZmY2czJEVERfQmNPZ3RQTHNscXNkVXNaa1pB0gGaAUFVX3lxTE5Rcnk0VnhsMDRyblBlZktBWDRoUWd3OTlEZEExTk1fY0RWS3RsYnpweTRjMGRMUHd6cy0wS2NoYi1Id1lTYjVCMGxJTGFxQ3drZmg2d2RxNl9jN0J0NnJmOVAzRHh5XzJzM2t1MEJCN2xpdFkyZmJYNFZ0dEwtOHpjQlY1c0ZQSnBUMGptcDNldFJnS29aRDhMaEE?oc=5",
+   "fecha": "2026-12-30T00:12",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Idrissa Doumbia, cerca del Marítimo: vuelve a la Primeira Liga",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnJSS2xENzZ6bmo1X1A0VXBUTnlNWk9sRVpHSXBZUG1mY3hRQlRfcUwxb2U3cUY2ZlhiRVE0UFZLcVNWVlRaVjZwVUtDcWxNSThWZXRyaEF3QkNKcXlPZ2pNN1RBZkhtRHpTMUZaRFlxSFYxN0ROc0U2UkRGMGc1bkNEV0RsU0s3WFdwV3R1NUZqVWhTRTJRTThjdjQ1WERpdVBHNVZZcl8?oc=5",
+   "fecha": "2026-12-29T18:59",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Pedro Ferreira estrena su gol en la Liga con el Santa Clara",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXNYLW1NRXFpcGxTQXM2Y3B6M0ZLcHhHdVI2TFN3U0Z4Y2Z6YndBLVhWQ05ZWDdCclQ1QkNjQXpCZk1OS0JUeUlRRGlnUHlQR2JFemt3RXBTbm1DNEtrekxyWElIVW1QRnFtV0NEckltc3d0YmlreXJuRjBmb2lHdko3Yk1DTkJITV91U2xGWnZPd1RyeVVXTHVSbHBhMkRMdTBzaFJ0aw?oc=5",
+   "fecha": "2026-12-29T18:30",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Ronald Pereira es nuevo refuerzo de Necaxa",
+   "fuente": "El Heraldo de Aguascalientes",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUbHpQcVcyZmozUmFwd1NoTy1jQzJWdmtURGpmbFhMSFdJbXNoZnhFVGtjNVR5TjRWd3BfU0U4Q1RhOXlvcDRZdXE4Tk1qeHU1NG9ISjhHOFJaN04yMVJjY3I2d3hTa0UzMVFyZmhib2hUcTdR?oc=5",
+   "fecha": "2026-12-29T07:19",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Necaxa anuncia la contratación del brasileño Ronald Pereira",
+   "fuente": "XEVT",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2YtSW1DVXdzTnd1VllBZWFoUjlfQ1BQM0R5eVVIR2YxZFJlTEhvZmhjb0ttY3prdm1TT3h4ZkFfaEh1dUFHSGUwWkZkelFOdDg5eFZXbzZ0aThIRlpvQlRoVHV2TzZ4andmcGp5aVJzRGtGUV81b0tRcEtFZk1weXVGQ3I1andudUN6MkJMRGhLek9hMmZRSEc3U08?oc=5",
+   "fecha": "2026-12-29T04:43",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Un año bien aprovechado para el Ontime",
+   "fuente": "La Región",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHEwVFJ6N1ZKUWNJYWk1akUwTkpfXzM1eDc1YWZieDBmYjRtX0dhTkRvVFdQWkNETmp4SG9oUHlKbXVPSUQ3NTVHWkVkcXBTbmdCRzBILXItX2hOcFo5OWlCMWlybmo1Y3ZEXy1MdGo5b2pyVmNrWHZfOXJsRnZHb3JJUk5CVElTbnZyZA?oc=5",
+   "fecha": "2026-12-29T03:30",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Del Swansea City a la Liga MX: Ronald Pereira es nuevo jugador de Necaxa",
+   "fuente": "emsavalles.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGktRGJPbTJIVnZKbGRkeGVnWXVXeEVVRk9TNDg0WGNScmhkb1RWLXQ2YTROUXV2QlR1LXBUeEtkdkVFR3hfQ2RpMS1JcFlXem41SUxZX2NrclhnUDluRmxnR2djS2RCTXprcFFYeTBiZ2VSbFlCY1haY1lXZFk0djRlWTJEdFJ4LUIzM0daNU5pWk1qR2JXSlZQQlpJZUN5YXMzVTRFajVjUQ?oc=5",
+   "fecha": "2026-12-29T02:30",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Equipo de Club Foot Estrela - Plantillas y estadísticas | Amistoso Clubs 2023",
+   "fuente": "Las Provincias",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUVRQlE3aUp5UlJUa09Dd2FkYlVKS3BpZTh2ZElsTDJWaGxyMU9yVnk1Z1Q2Z2k1S3RZd3JrUlV6TzBUSm84LXpudDZsYmVxTTRDY2d1UlFSSm9WYm92NGlGeTJPWmQ1aElPQVBHNEZMUmp3N013ODlpN2Q2V2VqY0RKMERucXFUQURPTldVV21SZmNSbHN2Q2psUTR1TU1LbjMxZVY1UGdzUEhOZEpwQ0VycDUtQmR4?oc=5",
+   "fecha": "2026-12-29T01:00",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Nacional en la clasificación: 11.º en Liga Portugal",
+   "fuente": "Footboom",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TMVc1Njlhb0Nvd3VhQVpqZWdUVjBNc1lrNTlMckNkd2d2U1pVT2dGTDlTd21fV1RVZU41NWRPbUJiUGV1bHlnYWVQWVpjcmtyeW1sSW02cmJIMVZOdkcweWxETzhtMjZmRENHRVBzMXFXOU9MaUtHVTNR?oc=5",
+   "fecha": "2026-12-29T00:45",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Ronald Pereira es nuevo jugador del Necaxa: El extremo brasileño refuerza proyecto de Juan Reynoso",
+   "fuente": "Diario de México",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYVY4Y1kwbGdOUUxDWnFrMlVyWkFRVWlHYVZMVk9PQzdZMmlHUDdmSHdyRUR5QXo2M0g2UC1fdjdmLUZ4RWh2S3JnQ0xVb01IRlVod0hUYjdGRDYyLVNJSkcxQ2o2R09BNGxWRkVNODdTSXJvenRNV3phLUtvS1dRa000MkpKbkxzcGVFOS1mT21vblJTdU5hYklZcHJ0VUd3ellTYjg2MHBmeHlmc1Roc3ZVUU42UkNuLVF0bVYtWE91NVlTSVBkZUItcXBraVXSAdQBQVVfeXFMTXFrd3JSdHV2UHhwam5jTHU0WV9FM0VPXzQ0b0xNQzBDaG1VWlVuajU0QnJTTHpmN3FUX1R0VXlyNEtaR21XTF91amNzNXU2cFpGVE9VVFFKVGhrampVWXFLSVNSNmV6d1dkTkpuVzR4dnRGMjUwQWpJTTJWQnY5NmVzZW54eHB4MVlkelMwb0p6SlU1dHNKalVkSm5WZTZ2WnRsM1ZnMllZSWJIWjI2c1VtNGNXYTZleS0zampWYmVaLW9VMktsTzRTcDc0VXlkcVpESXg?oc=5",
+   "fecha": "2026-12-28T21:49",
+   "equipo": "Estrela",
+   "tipos": []
+  },
+  {
+   "titulo": "Desde Gales, llega nuevo refuerzo del Necaxa",
+   "fuente": "Plano Informativo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbGZrc01RQUwxZk1hQ3lXbUVmVDRUanZrSVV5ZmV4RHZ3X1ZfaVJDVEx3TWRuZUthZkdKMWxOQjBEUkhFYWNjYmtTWVhMZVdVTFpNQVQwQTZzUFQ1NWVuV2EwdnVJREMxdjRpU2lTSENTTldoTWN4QU1mX3hkZ0xWQ2R4UDVCU2ktNTZMekRVVVJJMFhyNDJNdHhB?oc=5",
+   "fecha": "2026-12-28T19:21",
+   "equipo": "Estrela",
+   "tipos": []
+  }
+ ],
+ "1557543": [
+  {
+   "titulo": "El DT interino de Ipswich luego de sacar del once a Enciso: \"Quería que esté enojado conmigo\"",
+   "fuente": "VS Sports",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHVjNHJhNnNmNkNSZEYtUzFZZTZaMkVMbmlYM3VqS0xjdUFMZHk2bDRXRWozMWtYWktCZ2FmeVlVekVuX3V0d2VUaENIaTJnSGRpaEhMT3lTZlQtV25Sb01VdVlfX2hPWTRVMHNhMWdOUXYzRHJkeURzOHhxa3NsSFJKMDZyRm1ybkhQSmNEekxUNmgwTkk2U2U5R1g5WjR0Vm11NkZlbDFyQ3ppbTRFUW5UMWJOMDZkRThubDFwMzVhd0Q2UU5XVnhnTGlwQUxtTWc?oc=5",
+   "fecha": "2026-12-30T00:17",
+   "equipo": "Ipswich",
+   "tipos": [
+    "entrenador"
+   ]
+  },
+  {
+   "titulo": "Joao Pedro evita una lesión grave, pero es duda ante el Ipswich",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yUHV4VWFPT1Q4UThpVGVNc1BsVk1UMEdkUGxjQ3ZaNlhwUFNZNDhkNWJQNmxfaUJPdXY2eXBtejFMaS1aZE1yX1RFTG0?oc=5",
+   "fecha": "2026-12-29T10:37",
+   "equipo": "Ipswich",
+   "tipos": [
+    "baja",
+    "duda"
+   ]
+  },
+  {
+   "titulo": "¿Descenderá el Chelsea? Probabilidad de descenso 0.0% (2026-27)",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hS1VvWG44dWpwSERqWVkybHY4VmZDZlpOZlczNzR5RG9fLTYwUmNNUW5RY2tKZkxmMjJrWWNLOGlCdHN6TnBVRFBhMDAtZkZsaEktb3RrS2RfN05ZV2ZBeUtMZ1lfR28?oc=5",
+   "fecha": "2026-12-29T01:07",
+   "equipo": "Chelsea",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
+   "titulo": "Xabi Alonso: Marco Palestra, fuera varias semanas; Reece James y Jorrel Hato, cerca de volver en Año Nuevo",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Wb0FOUTJQSk51MjBGcm41czlYZEw0NEVMbEhiQ0pJbFNEU2J2UnB2RlpNQjV0cnJzQU9xaDEwa2dQS0RadFFTN2RVa0xjYVN0akVXQ1RkYw?oc=5",
+   "fecha": "2026-12-30T01:36",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Premier League: Chelsea publica estadísticas previas al viaje a Ipswich Town; Pedro Neto, en riesgo de suspensión",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uNDRfRVpYMWd1bDFzb1B4bUpTUmlER0w1YjFEM1diUHRPdkY0dUNJNTUxZmxvMks1OWdLSGNiVWtUM0JWUE1hNnAzN3I1cDdPTmxsVWVYSQ?oc=5",
+   "fecha": "2026-12-30T01:35",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Liverpool y Chelsea van por Louis Page en enero; Manchester United esperaría hasta el verano",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1weXBpZmdVQnl2cjM5LUltMGdWRzhmVnJVenJQQUhTTkY3VjdyZkdDczZ2RVlHRXIzQ2NkWk5DWk5BQzBXYjBOUlBHeWk4UWM?oc=5",
+   "fecha": "2026-12-30T01:35",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Tottenham quiere cortar el préstamo de Mykhaylo Mudryk en enero, pero Chelsea no está dispuesto a recuperarlo",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ma2ppS1lRellKQlRJN2xkejZYcmhMT3VsYWF5M2JxVjdxd3g3ZWpoc2wyWUFibG5KcWd2bEVQUDV6SUxHQXlVUHB1TEs1ei1TXzJHN3o3OA?oc=5",
+   "fecha": "2026-12-30T01:23",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Ipswich Town vs Chelsea: análisis y desglose previo al partido, historial, forma y estadísticas",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BOXd4WWpNWkowTVJkTXA4VkdYYk1uaEd0V29DREJPd0N2cjRTcnA1WkZxd3EyQnI0OElZT0VMOUtwV0dJUno0ZHk0NkRVck1XTmhDX2t3?oc=5",
+   "fecha": "2026-12-30T01:08",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Joao Pedro marca hat-trick en su regreso y Chelsea de Xabi Alonso sufre tres derrotas en casa",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pTS1wOWcydEJEdmJvUGxDNjFFTE9MbXlSUTRyVjgwMWNya1VRa3hHem8zTjU1TV9fUEpfZVpfbV83Y3A5eFl4cldLN29rVUk?oc=5",
+   "fecha": "2026-12-30T01:08",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Geovany Quenda, con una sola titularidad en Chelsea, evalúa irse en enero; Strasbourg, opción de préstamo",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QbTJyeXdDWmNWNkNtc2JxTG9XRHR5QXQ1U1ZsckpUa2VVd2pmVG5UZEFFMFozeVhieWxRUlJSbUtJdktYVXI1SWJIdVNBYlU?oc=5",
+   "fecha": "2026-12-29T22:26",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Premier League: Con Carlos Corberán a punto de llegar, ¿cómo debería jugar el Ipswich Town?",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tWGN5WkE0N09NWWlXR2s0a3JEN3pTX211MW9tTWhNSnphNTc0UE1LdFZnQ1FkMDhiNDRhMXBoa1B1VEFfMlV1aW9pRWRBWEV5MTVESkFmQQ?oc=5",
+   "fecha": "2026-12-29T22:25",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Valencia e Ipswich acuerdan cerrar la cesión de Van Oevelen en enero",
+   "fuente": "Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFBRN3lEVlVPX2dBSDJlSFc0dFhiNmZlQlIxZzZLc2pkT3ctV2I4eE1mMEVoODN5U0dfNl9IOXlOcl9ld0Q4QlZlNGo1TFE4QmpyZ0R1djlQYS1YUnRGc3NBX2ZabkwzQkNQOEJTRmJxQ1JxNk0wUGg0ZjEwOWNFOEJVUFU1RnlMdHdib0FQOWhTck9aa3AxYkw4bmEybDNsdmVQZFNtc3lacXBQU29BeA?oc=5",
+   "fecha": "2026-12-29T21:16",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Wesley Fofana pide disculpas al Chelsea y su afición tras dar a entender que solo está allí por dinero",
+   "fuente": "La Razón",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVUyVkRRNHh1OXNoUGxERURYZW9TNldqOXRYa2NvRXM5RjBfUi1UYmVQa2N1ZExULUowbWJJck1hM0VSSlNCakpsUkw3d21OVFFfekFxcUVRbm5IT1NPTUdnMWNLcDZobnhNMWpkNWVmYXlEOG5Lci14QnBGZ2Q3eUY5ckNVckNIYW9kbjNza2dwbGw0ZlFhVjBac19RdDg0dURqV0NjTFJ0MG41SEJYcXdpcFJlaEhvS042VXhucUpWLVlvSWx4Z0hRcVJKdkpzRUtZdVFjLTktTUdQeWRiclNHRHlXOXRweFM2MWh1LUd5eFhlM2c40gGLAkFVX3lxTFA4bi1JVGVtd1lTb0dUdERtd1Qwb1U4V0o3ZHZZbUxvbUdkeWQ5YXVNQ3NaXzA0LUxGWGJQa3E2TlNQM3pabXh0dEtXSlZFSm9fck5SV2VFZmxXZ1pRYzhHQVZpLVVoUjFpR2h0U1dhZWFUa0tNaWRBbEF2cklaVnZHckUyUGt4R1Q4eUFmUmNFbEgwOUVWaV9tX0RRZW95OGowVmFnM0pCWEpMTFotMnRlcVpSU1RBQ3Bfc0o0UThfa3FOdWxkdkdLQ0Y4a1RKOWJzVk9sMlBPR2JRYVNQZVl0M0Y1Z2lPaS1fTUlGUF8ydWtRdE5nWmRGWk9WWkw3ZnVZVzRkcE8tb0tVOA?oc=5",
+   "fecha": "2026-12-29T20:09",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Fofana pide perdón por bromear sobre eliminación del Chelsea en Copa de la Liga",
+   "fuente": "VS Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTjRVRkJXUEMtQVB5VFNWc1VTWVZPVkMwcmY3RHBtRjNwQzM5bDF2MjJrdGNBVzIxYWRtM2lYOHRzZkp2OHFoZnR0cmZTOUtKT19SLVdGUXpWamhuYzBHdDNfWG1pZE9VWWp6a2VqOGRKYUpOTkd6emxlblQydW5wV0ZicmFOeUFfTkxsdjN4elV2azZCS2RzTTVIMXhfMWFiMzhGSGZQdVMwajkwWHNPN3V3cFZhWndaUG05T05UZlhkYjg?oc=5",
+   "fecha": "2026-12-29T20:00",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "\"Lo da todo\": Xabi Alonso responde a las críticas de los aficionados a Morgan Rogers",
+   "fuente": "Tribuna.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2JOR3RJRE8tc1E5MzFtYkI0NFZmd3U5dElMX0VSaVNzUW5sMUU5TEFEaUxxYl91SGR0cUh4OFFnOXp4cE1JMWZucGdQT3RVRWtiV1BuWUsyT29EX29rVXFQbmZUZWVCMXlVb2pucEZwbldVcUlNQlpTajN2SlJJelpicXo5blk0Mmk0N01hdUVvdXF5aUpJcFByQ01jeDVXV01tRWxzWVBmZWQ1NnNUdHFrcUZvOTFCN001YXNB0gHDAUFVX3lxTFBZb3lYemRhVzg2ODR0MVkxekRhTERrS3hhMlpibVlOdU1GU2tqZTdSMmIzSm9HVGYxX3h5TUtQZUdWWUZ0STRFaWtxSmRaajFmU2s0NGt3azNLWi03cDNIZFl3TFpOeW9uOUYxOTlzRVB1MWRqWFZTckhhY25uTGNITUVWbWxaR2pQTEV2amtpX3hJckctX0VHZ2thS3BkRndJZ1hWWGYyTExVUlo4TmVZdXlKS3RXbGYzcko2MzVDVnQwWQ?oc=5",
+   "fecha": "2026-12-29T18:06",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Percassi: el proyecto Sub-23 del Atalanta es fundamental y Bernasconi y Palestra son motivo de orgullo",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JZzlGV25KbkRDZ2NFemtLLXZGb19oMlR5N2JxejU0dHdLWG54QWVOc2JvNEVrb2FxMzVTWjNocG1DckdBR1B1ZXhpeDFPU0E?oc=5",
+   "fecha": "2026-12-29T16:50",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "João Félix elogia al Chelsea y su contrato apunta a 2029",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QNkFuQlEyaVRiazVsZ2FuTXFpcG9ENFFCdlNYME9JMHpkM1RUcEttZ05JREVhd3VsYVo4em01YzhySnd3alRHUk16cHE?oc=5",
+   "fecha": "2026-12-29T16:23",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Premier League: Ipswich Town busca retomar el camino y salir del fondo de la tabla",
+   "fuente": "RPP Noticias",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNME5ielRFRXpHcmM3a05ob1c0VTZETlg4LVk4YnQzUXRsNUJ4M0hSb2hCWkFvV2wzUjQ0YTNBbUJLZ0NxSFZ2RldVanhaY1pWVkxuX2hoQXdzZm9UYk1hRjJ3ZWxYem11cW5NX3BxcENMNlVyX3pZR3k0SzRGLTE2S1BBOHNkZmVlYUFMSzV2aTN1Q05Xc1U0VXVyVEV5MTdIZUtzNnVyUUJRSUxRY1dubzlJb2k5VF83NXRRYTRRMTVQZ05FdXNwb0hMVWsxcTF5TmRPeksxb0E?oc=5",
+   "fecha": "2026-12-29T16:19",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Chelsea busca un nuevo equipo para ceder a Kendry Páez en la segunda división de Inglaterra",
+   "fuente": "Ecuavisa",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2l3dmsta3JoWnN1NkRXQldCUUc1aUkxNjVNR1JiRnJCSVFpSzhwTDhyYnh1RG1yemhwVHpBMmN6cEM2V1RPX3pLcUo0LXBucWlGSDhqa2hwOEJTS1NuX2lHM0RZdW1Pc1dfVXZoNThXT0VOSTNxVXhvSWwwTlRIdFQtdFp3d3g2WmRzSTY0aEJ4Z05FSGlBZEhBQXlrb2hHM1J4UHFkSklvV2N4bU9wcUZPcG9uMkJOblh6Q0Z2LU9pLTI5cEZfYVJwcmNGVHBSTW1n0gHYAUFVX3lxTFBUMFBoUFl1QkUwQ0pOV1dRckhJSHp5SUdJeVVhZnpvcndoTUpKRnZHTWl3VkpDQUtZam5lNzhVeHo1RGhuTjNUbU0wbGhnVWhhTDlyd1JSZ0EzUDVtR0NhTFZha0c2Yjk5bjRoal9ZeUVhWnNOMGFzcEY1bmxIUlI3cEVPNjFyZXRBamtXTkZLN1dBQXYydzdZYTZacGY4ZXVZdjkyMUxMTkMyTWIzNnJpcGVPNzd3eWFOUlNjQ29ubnhBajZfajg5bjB4NUxNbXE3QURYbVhWTQ?oc=5",
+   "fecha": "2026-12-29T15:42",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Cómo comprar entradas para el Ipswich Town en 2026/27: próximos partidos, precios y abonos",
+   "fuente": "Goal.com",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZkJtY0tBbTNiUlZMXzNUakVPZ0RybW5kVS0xcmk0OTZlVUdaQmg1UGhuNE9meUUwZ1lqUXpyMm5tT3FMcEFhb2ZXeUFWZTJyd1VjU0Y3aVBibE1VakFvSnYtZGtTV01RLXJiOGt0bXVyaXIzVk85aVFnTk1MMEpxV2h5eWo3dEh1blJ6X25MeF93TjM2OWdEUVlYdTFjTFZKaTdFdjk1OUVqMy1uNnJGMExYYUtrZHZ3a3ZuWVdQRUlqeXdMU2wwWndBTFdORmI2SjZydnpFOHl1d0M5eTlrVHkzeUNjNnpZSS1oMkZn?oc=5",
+   "fecha": "2026-12-29T15:14",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "'Imposible sen ti': ABANCA calienta el Celta-Dépor con un spot que toca la fibra de cualquier futbolero",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1c4b3NuVWkzZXZMLXRLTEpwRVlpZ3NiSDRnci1oQ2oyNGEyVmR4ZFMySUdZOWRJYVhPTGR4REpVZWhzeDZJclpKcWJmbDUtQlNOWTIwcFBTZko0QUIzQWVNOXlsUVBhQ0lZaFhQaE1RdjRYZkVxaERSX2R0cWJ0R002a1BKN1h3VEVrOTRaa0Vxa1ZMRmpSMElvMDlaenU1NW1CNHUtZHhOMUI1MVFFMWxyM29KVTJm?oc=5",
+   "fecha": "2026-12-29T15:14",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Real Madrid pide 50 millones de euros por Alvaro Carreras y rechaza su salida en enero",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PdVd2VGVfSnFlUmZFcVhVMG8zUGtrbW9sdWZmdWR2ekh2LVBHWVdxbWhyeWcySkdJbmRScVcxbHlXNG1fZkJ2Y2hZQ1NUeG8?oc=5",
+   "fecha": "2026-12-29T15:03",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Tenía 18 años, deslumbró al Chelsea y su sueño de jugar en Boca duró apenas 74 minutos",
+   "fuente": "El Intransigente",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGZYOTRIMkpKd1dXNHZTOUVwTEhERUdqNU45MTVPaDJFNWRaMm8wdGo5Zm5TazRhLXJrTnR2d0hqaVdhbm44a3ZVQnVNdmpkUUNvd2xibkt4dV9neXZjcWtGdkxPV0c2Yk9ZTldzMFZ4TUxSN0luR1lxWHlSeDZYVktHVGtXd0E0S1A2dWJwdm9SQlBCTUllZzg2UVVfWWdVQmJUTG45VXN1SE1KaXRfTQ?oc=5",
+   "fecha": "2026-12-29T14:06",
+   "equipo": "Chelsea",
+   "tipos": []
+  },
+  {
+   "titulo": "Marcelino Núñez está cerca de tener a un exayudante de Marcelo Bielsa como nuevo DT en Ipswich",
+   "fuente": "En Cancha",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVg0V01Wd05uWWZZcnBHRXI1VFVLdElKYVVyTVktYjFuVGRPMnc3a25YZHIxY211Rnd3X0MtZHFETEFHOGhLdUxOaXBJR0hLUnZidlF3ZEJXQS1UMEE2U0prU2JONFdZdFVZS1RkQ0IxQ3lKYkdtdEh2QlMwRTVER2F0VGp6NFdYRUdZYkFmaDgwRUI4SWVVdjJTeDVRR2tBM2tka3B3eDY3enh3cVdWNlpPVk5TVThTbzZYV2xBMFJYbjR6?oc=5",
+   "fecha": "2026-12-29T12:36",
+   "equipo": "Ipswich",
    "tipos": []
   }
  ],
@@ -165,21 +770,19 @@
    ]
   },
   {
-   "titulo": "“Mano clara”: DT de Osorio criticó al VAR por polémico gol en empate del Crystal Palace ante Arsenal",
-   "fuente": "www.triunfo.cl",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTZqb0diNFJQeUhxMmdLM290VU1HbFlmczgzUzhUNm5rOEZhVnNrV3M0dTMxcjJFNURHc3NrbU1KYXpuYzZLRndCcHJRVndrS19VRFZCVkhSbkpTR3ljQXRsU2Jicml4dWhkMmY3RXA3dVJ4MzdfR01zbF9DUTRMZldWMFZheGtNRnRFazdfWW5XT3RoaEZEMW82Qm1uLUdOZm9OdERuWUsxNHFuMmpqejNDVFpid1VLbWE3bQ?oc=5",
-   "fecha": "2026-12-28T14:03",
+   "titulo": "Premier League: Tottenham dispuesto a dejar salir a Gallagher en enero; Man United y Crystal Palace, interesados",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSakpqOC1rWkRzUGd0SHdJSXM0QXF3TnVDN1VHVTViMlRHbW82dTFBdHQzTV90ZEt6RVhxMWF3czloUGZPQnZOVUtGb0JkNERQZERkdDczdw?oc=5",
+   "fecha": "2026-12-30T02:23",
    "equipo": "Crystal Palace",
-   "tipos": [
-    "arbitro"
-   ]
+   "tipos": []
   },
   {
    "titulo": "Crystal Palace vs Bournemouth: análisis y desglose previo al partido, historial, forma y estadísticas",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00S2pSOTJYc2FXNWdndHdlQk01ZWdYQm1fc21oa1hVSjIwYnBzcU9zUlFkMXJRSUQzQnBnZWlacnM1R081UU9CTm1HZkxkcmRnMlkwanlR?oc=5",
    "fecha": "2026-12-30T01:08",
-   "equipo": "Bournemouth",
+   "equipo": "Crystal Palace",
    "tipos": []
   },
   {
@@ -187,6 +790,14 @@
    "fuente": "KarloBag.eu",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmNMT2ZqcE9ObVg5aE9NUnlSOFNRVnlGdm8xZURnM0VDcTkxa0VjX0ZLSEI0OHN6YlAwSXhaUjhTSjJvREJaaXNTM2U5MFlEOWRFNGVNQUxJanBjVlJCSGQ3ajhYTlZQVHgwS3NZZ3hNMnN0RWRMLUItdmptU1RsXzhzT25LeUxkWXdIRThoSzBOcDlXdWstREswLUxUM21aTXJIYmJobWpvM2RVMnEtR28wTFItajB4WkE?oc=5",
    "fecha": "2026-12-30T00:27",
+   "equipo": "Bournemouth",
+   "tipos": []
+  },
+  {
+   "titulo": "Matías de los Santos firmó por histórico club de la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS1DWF9scGYxWDlvVkh0ak5JelR4SkRzMWdLTHZnOUxYT0ZlVkRZOWJiQnR2Nk9nTFlndmxHeVlFSlBHTmVrdFFyUENPNWpPY2VPQXNFSmZFc0ZPS3VBUEdpUE1oLXhQUDVZeXljdmk5a1NzY19TNk52WjlzRHJ4VEp3VzNUVjVTNUhRc2RFTVlGRHowN2QxeHNnMHA3VE55SS1YZmdNMFN1dUl5dE9nZmQ0ZWN1blFETXczRVNwM08?oc=5",
+   "fecha": "2026-12-29T21:57",
    "equipo": "Bournemouth",
    "tipos": []
   },
@@ -295,6 +906,14 @@
    "tipos": []
   },
   {
+   "titulo": "El Tottenham sigue soñando con la Champions a costa del Crystal Palace",
+   "fuente": "TUDN",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0hwU09TcmU5b2pyU1E3S3VkX3hvTmZhV3BRb1JnN0pZeE04WjU4Mk9VSWJwdENMSU9PYjlndkdwVk5jVGVMdm1aRTdtcDVwQ3ZxZ3dWd3BOM1ZXMWlMUENCZ0FqNE8xQnZpVjc5eGZfNU5ZaWJDa2dJa3N1dWxBa29tT1lHamUwSW82b0JRbnNFa2c4LXZHMzJEZG9UNzBrZ2RyRjZLLUJ1MFA1cGdj?oc=5",
+   "fecha": "2026-12-29T11:12",
+   "equipo": "Crystal Palace",
+   "tipos": []
+  },
+  {
    "titulo": "Inglaterra - Premier League de Inglaterra - 2026/2027",
    "fuente": "Bolivia.com",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUFtVzE4LU9qeDFYY2NQNkdfWVlhanBNb3l1Y3J4VXRDU3laWV9CbDlNNDJTTFdzMktpaTE3RFpnM25uQU5BdVQycXoxVWFKTjl4MHpKUUVBNzdJSHhaWV9Scm5JMVZTZzBsT1ZNUjRQU0trd3pGdmlULVF2dldPTkdR?oc=5",
@@ -325,1016 +944,39 @@
    "fecha": "2026-12-29T02:13",
    "equipo": "Crystal Palace",
    "tipos": []
-  },
-  {
-   "titulo": "Ver Por qué se rompen tantos cruzados en el fútbol Online | DAZN ES",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTURiTU5GS0txWXExTTRHeFNwaEwxVzhxWmtmZTc2c2JxOUtoNFBFMjdFcVRBT19TbUpFR3ZxcUItOXg0YmNWd2ZkRDVoLXYyRGVqQXR2SjVqVzRLV05SRUtkZnN5U1JrWk5iT1ZnMXJmRnM1dkJIaG1GT2ZPc3V5SUlGclQ4MlNuOHp4R0t1SUdnaFNGT0ZiUGlyWQ?oc=5",
-   "fecha": "2026-12-29T01:00",
-   "equipo": "Crystal Palace",
-   "tipos": []
-  },
-  {
-   "titulo": "Las 3 reglas de Camacho para no arruinar tu salud ni tu dinero después del fútbol Los Fulanos",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGI4Mm9hZjZCdGVpYXRfUWN6ajBkekZkY1cwT3dLNXludlN5WFJQR2lGYjZfQkdRRTA5YWtWYTdnUHlqc3NFT3lCQUt6b2lJUHFmSUFJZ2VRem5ZRTlrWHdkQ1NDcUhRZElmdzBTTXF1eGlQTHduWUd4VVc0aHlfVnJfS0d1U1d1N0Q4d3VUTThhNGZoTEFMdDhwcw?oc=5",
-   "fecha": "2026-12-29T01:00",
-   "equipo": "Crystal Palace",
-   "tipos": []
   }
  ],
- "1576580": [
+ "1576576": [
   {
-   "titulo": "Lesionados y bajas Uniao Leiria: quién está fuera y fechas de regreso",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xWi1PRnJJRVd1bHJKUWZNci1ER3JwM1RHZFNhWHZpTDZFUGt2cHgxS191MVFsY0VuSHZlNlpWT2FuS2U2UGtFUjA2cGEtcDFfOEVWdEtDRQ?oc=5",
-   "fecha": "2026-12-29T17:02",
-   "equipo": "Lusitânia Lourosa",
-   "tipos": [
-    "baja"
-   ]
+   "titulo": "Gustavo Varela seduce a LaLiga",
+   "fuente": "Fichajes.net",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYlFRMnBzbk5lUlkxRmlCYmhYampQZElQQjlqNVpkOFhjTGZZZmJsb0pFVlZVT1hhUENoaHpqYjBGY1dGOFI4bHpxSm9oZk10UXpfdGwxVE5Na01BanB4eGxUU25ZZjFXdnBPQVBWOWRUbXQzTDVZT1JwUjRUR3poV1F3?oc=5",
+   "fecha": "2026-12-30T01:00",
+   "equipo": "Benfica B",
+   "tipos": []
   },
   {
-   "titulo": "Vinicius apunta a seguir en el Real Madrid: Arsenal descarta enero",
+   "titulo": "futebol-formacao-benfica-b-antevisao-sporting-b-liga-2-16-jornada-joao-fonseca",
+   "fuente": "Site Oficial do Sport Lisboa e Benfica",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYWhkaUYwRXNla2lRSmMyMkdlUVVrdkhIcE5QU1JrdWpJWUFCTm40YmVOTGdnaExYZjZYZWtSSXZSemxfdzJmVHZfVkhGbzNyX2UzakExeDk2T3lENDJIaGlka2cwczFZbW53ZFJLVzh0bnhjZk5XU0h6V1FkSFVCb0J6aW9hVVM3NVI0VHJvbzlIcEd3SmluSWJCaHlXMk1FMTkzUDQ5RXBNRzdTV3hHa2U4WDZ6T1FKVW1idnNBVm5GU3B1azJaSkE4Y2xwMnNCSDRDY0RPM1BTXzhr?oc=5",
+   "fecha": "2026-12-29T11:40",
+   "equipo": "Benfica B",
+   "tipos": []
+  },
+  {
+   "titulo": "El Monza negocia con el Benfica por el central João Fonseca",
    "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMmoxYkdmUFMxczRfRmtlQjdJR0xiQmJ0SzBMclBzMmU2OHVvYy1nd0NFOFFyZFlJQ2ZWbS11MWRnZHhNNlE3M0U3M1c?oc=5",
-   "fecha": "2026-12-28T16:37",
-   "equipo": "Lusitânia Lourosa",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Porto II vs Torreense: estadísticas y datos del partido",
-   "fuente": "BetMines",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43RTFfOTNCOGpjUzBxZnM2MXFkZzY0UURadkRpczBQbW1QeUhLX0l6RExLcGxUaWQ5cm9CREJPUEtLSDB6aUUzTGxfLVRkMlZvOVVpTVJURHZpMnJ0TjdmMS14VXM4SFR6WWpiVkw4aTItSlBlOEZQdEdkVXo?oc=5",
-   "fecha": "2026-12-29T19:48",
-   "equipo": "União de Leiria",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqUEhhZklCTjN4X1VYMVljUm1pT3NrYXZOcW1aSnhQWWFyeGFFSUN3VGF0REFrN1dRdk94N2J1ZjBIQnkySzg5T1RVZ08?oc=5",
+   "fecha": "2026-12-29T11:09",
+   "equipo": "Benfica B",
    "tipos": []
   },
   {
-   "titulo": "Benfica II vs Sporting CP II: estadísticas y datos del partido",
-   "fuente": "BetMines",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORkxUWHBQaS0zYjl6LVdtWTBhcG14cGlpaWkyWHBHVGlaMnZpYzVCTU9SQi1MNDVEcTdqT3h0T09HZk5uMFBmUzNwTlZ6NmxDTlhteHQzSmZDMWJ5R3ZuZHZOV0NvNmtDQ283bTZjUlltMWhKVnhSbWd2OHBOX1ZGeVJnZEV1UQ?oc=5",
-   "fecha": "2026-12-29T15:43",
-   "equipo": "União de Leiria",
-   "tipos": []
-  },
-  {
-   "titulo": "Lusitania FC Lourosa vs União de Leiria: estadísticas y datos del partido",
-   "fuente": "BetMines",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkoxSkJnejNMYjhSMlI2N3h3LWx4R0JCRG1OZFFoS3lMS0pVUVBRYkc1OENONmZjR0RsS1p4Qjg5cGdGXzlhVHB5X1JOd2VQdzNpOGJzalJjSkJyV0Vqc3gzZGZQRVoyUmtJZmxqWVVfS2w1SXdpa0RMYW5xNUNPcENCOFNoRXludTB4VGdYMHJub3Yy?oc=5",
-   "fecha": "2026-12-29T14:35",
-   "equipo": "União de Leiria",
-   "tipos": []
-  },
-  {
-   "titulo": "Samu Aghehowa vuelve a rugir tras siete meses de calvario",
-   "fuente": "SPORT",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmFxUW5vWjhnUERkWGtSUmVEYzdtaFNieDNZVklFSTFUM054VjZEU1dxY21fUmJ1bGx1Sjlab1lkaDRjS3FlTnU2bG9WUDI3VVdGc2FvZlNQaTBLcXhIWG0tOFBVaUViY1JaN2JBaVhvdjF1aDNSV1lvR1JrMnAzV0RadnZUaXRnRWtmSEMxYTNaVlJiYS14cVdZU1HSAZwBQVVfeXFMTmh4Uzc3YzlMbFNnejhLYndmd1RnWnVoWWd6NkxhREtYNldIdS12R0ZyUEpSMkhrSVJuR1JzUXBzUjQ3RWNpcVpyRkM0NERsdjNlY1FVdkpUaUZpZG9pQ3hENm5sLUIwY0ExalZiMHJRekM2eDktT2I2aGxVWTRyZHlOQzhvcGFPUk41UE04cWREV2dnamVyNkRfYzEz?oc=5",
-   "fecha": "2026-12-29T07:53",
-   "equipo": "União de Leiria",
-   "tipos": []
-  },
-  {
-   "titulo": "Feirense vs Tondela: estadísticas y datos del partido",
-   "fuente": "BetMines",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iWjEwelpJclEyMUlMNkxJMzl1RTZQSkNZV0owMzFFZEctRkJlUUMwamREUFpvVndTSGNHbTRkcklJSVhBMVd1MTI4NlF1NDUyTHd0RFpxazM4Ti12dU95WVA2dWl2Q1RaOXBHaVpmb0N1MFpzdzdtNXhR?oc=5",
-   "fecha": "2026-12-29T00:24",
-   "equipo": "União de Leiria",
-   "tipos": []
-  },
-  {
-   "titulo": "Mendes asegura que Lamine Yamal acabará su carrera en el Barça",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rVkhHd1VoNDcxbUVGYVpxbDVGbGxobDROUUpLc0x0MHQ2Y2FpXy1Id281VUlZOW5sa281UmU4VUw5X2t4TFdZTVBOZ28?oc=5",
-   "fecha": "2026-12-28T16:55",
-   "equipo": "Lusitânia Lourosa",
-   "tipos": []
-  },
-  {
-   "titulo": "Mastantuono en la Fiorentina: cuatro goles y ninguna asistencia",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfSElCLWQ4LUowY3d3b0o5aHR1VmRRZ1pPR1psczBlZS13WHZwTWN6NWY3Z3ZlOHRma043dTZVOG1mMGdxV2JudXRnQm0?oc=5",
-   "fecha": "2026-12-28T16:23",
-   "equipo": "Lusitânia Lourosa",
-   "tipos": []
-  },
-  {
-   "titulo": "Ayman El Ramady sale del National Bank: detalles y su indemnización",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RWmpCSnNmX2pMME1OX2hZNjlZOXdtbG95TlI5bmJDcVBXZ0VnbEE1NHEyMjI1dDhQVmxIVnVVZUZHblVURXZORW5rNjM?oc=5",
-   "fecha": "2026-12-28T14:53",
-   "equipo": "Lusitânia Lourosa",
-   "tipos": []
-  }
- ],
- "1557544": [
-  {
-   "titulo": "Pochettino pide al Manchester United mantener la fe para alejarse del descenso",
-   "fuente": "Diario Las Américas",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2pXTnJqS1k3OThJR2ZselFMWEVOc3NGM0dLVUk5Sko5dlRLOU5rTXl5WU5TLTBoWE5HZWlpLXRFbUVOdjQ0SFlwQk51Q1JIWUFQdG9jeERTR0lhYUZsU3R0R0s3NUlSX2lNTW5PSFY1dXZnUkVFcFRBb1JqWlFaajh1WUs5TEcyUzAtVXNCaVlHalZRUC12QmJvVU5QaTRCR2ZNNmtvMFBkRHdzNlJCOE9FcGJTdjMwZ1RUSjJNLVYwTTjSAcgBQVVfeXFMT0RHMTJDSHpXMzBka0VvRUM0NVVJeUdodkx1d2ZYcHRnak5qNWxiOVNrT05MbDExSUxleVpXSjMxYV9jUERTNldYc3c4Mlp6QU5aMkZHbklYUlpEaUxnLVVqWVlncmtFTmFxY0xWM3c1T1VlbVBhQS1ja09Rczdyb28yc2V6aXd5V3ZQWlFFSE04ekJBcGxuaFJkR2FNWTNfWTQ0QUlnZ0xXWHViYXJlTnVUejEteF85VjFKWXFCVHNhdktUM19zZDY?oc=5",
-   "fecha": "2026-12-29T17:27",
-   "equipo": "Manchester United",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "El Manchester United incluirá cláusulas de descenso en sus fichajes del mercado de enero",
-   "fuente": "Líder en deportes",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOejRzSWNJS3JhYzQteExqZGlvTi1jeE5Jd0ljMG01X0VNZnpBMWRKYVVfcENhcVpreE42NjRLakJ3cVF0b2hIbElUME5LMXpjTm5fRGJqU3I3eWEwTDZyOGcyNXJ2TmppQ1YxalZvXzdBWWdiQUJmS1pDd1F0Njl6cUpLOGxQUzMtdjRESmJGS1NvSmVCVGUwbTVGMXNqVExXRExqdXJTd1dhTklwMGotTmh5M0VUaGxHVjVjTHR5Mi11b0c4bUJ1cE9BVmNCX0YxTjVzUEcwOW9sWVU?oc=5",
-   "fecha": "2026-12-29T17:00",
-   "equipo": "Manchester United",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Resultados y calendario de fútbol del 28 de diciembre: el Manchester United escapa de la zona de descenso, el Arsenal pierde puntos.",
-   "fuente": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejNEUzBGMU9zX3lUN3U2Y1R1TnFTeVZMRktsUmMwdGRsM2ZJNldHeksybTVlR2RqNDkwQXRFbEFWMW5nVVVJTzQ4Wl9KQlZ6b253aGIyQ1NNaGl6T3BiM0JOTDRZX2ZGbTJiaHFCakJoWkJTRzd4aTNQdFkwdHBhZVJHcks1U2htU2IwY2N2Y0dDQkd6X01kbm1obWxfd2pjYmVHNnVRYldaS00?oc=5",
-   "fecha": "2026-12-29T03:38",
-   "equipo": "Manchester United",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Manchester United sale del descenso con Rashford y Pochettino: ¿se acabó la crisis?",
-   "fuente": "Soy Futbol",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd0sxcW0zSnk5c2FLc1Zoakc1NW1uaUNWS3d6SnNtYk9nT1RoLXJaYlNMQ2FrQWVMQS11Vk5tLXdncjNXTVFDS1FuZ0lEaFh3Zkh5RE1ObnJSRTB6b0plU09PTzBMakdxMUtfSXJidVYzTklmNEVfMmp4bTUzbE1qLVVndFdFTGVPMW9UQ2xlaVlPUTJGM1F1dWtPdVlPQnd2SkM5T3ZvSlFPSkpCLUpFRzJzeXBHcWR6ZWQydlg5cUVNWHgtTnAtN2pCUQ?oc=5",
-   "fecha": "2026-12-29T02:11",
-   "equipo": "Manchester United",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Todo Fútbol - Para Alexis, Boca es como el Liverpool y River como el Manchester United",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4QVpVM2FEM3RXcFNlR2twcnN6N2hPTlpZX2xGZHJOVFA0Z2pUMmVEOGZVdmlqbkZTVEtv?oc=5",
-   "fecha": "2026-12-30T00:53",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "La fuerte crítica de Evra para un titular del Manchester United: \"Soy directo y puedo decirle a la cara que...\"",
-   "fuente": "Olé",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWVJSjRacG5vc2F1VVlUNDFKdDI3T1RuMWJEWFUtSXlQcm9maEZkOGhEWUdiYTI5LVN3Z09uNExaZ0U4eXRKNVEtLXF4Wi1lSVAxMHVyaXdPaG43UUttYXA0dVV5dGZNRHdjdkVfZFpWc1BXZWZ1QjJkZG9pVEYwYnVtcURRNWxydFJJNTRoSV9fT1pqR2ZJV2xqbEVvQjcwMHBJSXREQ21DZk5aQ2h3d2FNQmk4R18zbUZnaE5OcFJCUXFqa2JMaFZNQlkzUFJaOVBEUXFBUUFFXzNrbl92Rg?oc=5",
-   "fecha": "2026-12-30T00:33",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Alexis Mac Allister enciende la polémica tras comparar al Liverpool con Boca Jr. y al Manchester United con River Plate",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM05xMGxhTEs5NnRJV0lheHJYdnNaWm1DbFlLWWpTbENCRmFfVzZUVkZWdDVRTjVmMVlnT3U4MHNndjRYclkzWHFtb0tZQXhlN09wajlCN2R3aUJZWkhrcGRYdk84c1RrR1ZOY0lXNURmTWV6MWhEVk5VelR0TUJUYWZSX2Z5MkhNWW1QbkFNdXFKNE0wNjM5dUZvWU1iaV9UUVNfUHR0ZUFrUmRNdzJkX09NWnM0VnBhU19udjl6QmdjVWJUOHctX9IBzgFBVV95cUxQcXhxTWEyeVhDcTV2VVo5UnZsb2RWSk1DazN2MHFaZzFHYUxEN09CazY3ODZLQ0t5TXhybHduTWxCRC1BTG16VUg5RF9HX1l4VGtKRWZFckpISlFHWC1zTHRXRG5aSlpDRGd5bWprcmRnZ0tmNmlKTk1vN0Y1cE80OVlaMmY0bnMzbWx5VjNZU3RrdmVzTUpTbUE0QkR4OUJVOVBBZTczT2dfSGpDSWtxa3ptbVhiVnppb2J0ekR1MDFlQzVHb0xYMjZ2ckVCQQ?oc=5",
-   "fecha": "2026-12-30T00:03",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Cuando la grandeza no alcanza: cinco clubes gigantes en crisis o que buscan volver a ser :: Olé - ole.com.ar",
-   "fuente": "Olé",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1lxTFVDVzhJODZxMDBIelhhRUpoNGZya2x6WTVkTG80RGVzalFHcUU5WnNiNjlHMDh5TnU0M3RDZWFnejNxOHM1RWhlRTl5T0hLdFFkNDhMekluUE5mamlaOHdyWkZWTEx1VlNKemdxeE5QSjBKN1hWbmZpYTlvenlpZ25hcmFyeTNHdTlDWWNmUi1JajIyWDdKSUpaTXgyUlRDcF9PLVYzbFk1ZmE0UDY4RG5jOTRkUElsSDV2a1l1eV82TFA0Z2tEX0JvRjk2b1lGeURaLXQ1QQ?oc=5",
-   "fecha": "2026-12-29T23:55",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Pogba pide frenar los ataques de las leyendas al Manchester United",
-   "fuente": "Betsuites",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QbVBGOW1JczViV3cwOVZsdzBvV01mZkxwSl9YNzgtWVFpbHhoSWJ1ZEJ0RzB5bTBhNnlzdXZsVEtDWGZ6RUUxcWpBM1AwMTQtb3NJd05rNzdRdkFhUV9Jdks4MzdJY0t0c0JQTGQ2TE1iX2N2T2pqOUxOdHc?oc=5",
-   "fecha": "2026-12-29T23:48",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "El PSG busca recambio en el Manchester United: Amad Diallo en la mira",
-   "fuente": "Betsuites",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wWHpENkUwbmpyRE0taVAyVDZ0MGFER1JFMWNDYXpraEpFZGNXNjlOWlZCdUY5bW1wNzFGR3NJZmdnbGJiMF9OVHJuWGx1d0xoc3NienUxRmhQaGxPM3hPalRmdS1DZXE4TUlrUi10Vy14YlpLdGhVdUpQRlg0dw?oc=5",
-   "fecha": "2026-12-29T23:12",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Alexis Mac Allister: \"Boca es Liverpool y River es Manchester United\"",
-   "fuente": "Diario Popular",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFRBcDlldzgzY3VTLU1CdWQ3Vl8wT3dJVHQ0RnlBMXA2X216NDJ1SVRTTXEwM2ZiaXBjOXF1MnNqOFVtY20yLWd0SmExYVMwYmx5Z3VIMFZ0Zm1raW03QlFFWG85T1FFNzdPRTBZazNYczVUUkJPN3VJRmNXSWJhcFFkeTMtd0pzaF9CeWRJOUNMcmxjQ0lGN1NkYkN1cUVCNmpPMGJyQnZDX29RU1p6MHROaFLSAbQBQVVfeXFMTXBUQXA5ZXc4M2N1Uy1NQnVkN1ZfME93SVR0NEZ5QTFwNl9tejQydUlUU01xMDNmYmlwYzlxdTJzajhVbWNtMi1ndEphMWFTMGJseWd1SDBWdGZta2ltN0JRRVhvOU9RRTc3T0UwWWszWHM1VFJCTzd1SUZjV0liYXBRZHkzLXdKc2hfQnlkSTlDTHJsY0NJRjdTZGJDdXFFQjZqTzBickJ2Q19vUVNaejB0TmhS?oc=5",
-   "fecha": "2026-12-29T23:11",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Elon Musk y el Manchester United: ¿El hombre más rico del mundo se acerca a Old Trafford?",
-   "fuente": "Excélsior",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFhGNk1vR0dmZlozdlVnb0xhVnh5eVZVd1R4bkZUNGdHUUJhZmg1Vy01WUpBRGlGdlo1OGdJVzR6bjg3VFFPa3Q1SzV0LTdZNm1LbEQ4V3k1SmowS1hiQ0JZSnZRdDhmdEZFaDZWWmFUV1RmZk1fRXgzdXdJakhzTzRvendaY3hzOW5iR3gxRXJVMjRJcmhoZWkyd29SREdoN3NhQk5Idm05VEk4enfSAbMBQVVfeXFMTXNmRS1xSE56d1BwdmRXM2VJb3NmejdqVlktLWlmRzdpSkViQkRvLXJGN2ZOV0thLWlOSUs0dFpFQ1puR2FpWjFBOElGYzZ6SjVIeDZyaHhVbFhMU0J2ZV9GdU1iNXdUVFU4bXI2OU1iS083OVhYQmdZei1nMHpiTDFkQW1BSnFqQ1NMMFNDY0tJWFJZR09TOFJkeHFtVU9TWkZRMDBNaXV4cUYxa01zVkhxQWs?oc=5",
-   "fecha": "2026-12-29T23:11",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Kike Salas, único 'intruso' en el once ideal de 2026 | Zona Mixta",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZLVlnVkxpSW5WNUcxeFZER0ZNbVFyZlRPVVloY1N2a1hqUExURFlkX0VhZG54WWdjdHZz?oc=5",
-   "fecha": "2026-12-29T21:59",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "La Federación de Fútbol Chilena asegura que no se ha realizado ninguna oferta formal a Pellegrini | Zona Mixta",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvQUJiVnUzUTV1Z1FVWjJIbVhSOUt5QnhJcllPM1hQVGM4NXJpOERDT0h6R09MMVZkYTZZ?oc=5",
-   "fecha": "2026-12-29T20:59",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Pochettino insta a «seguir creyendo» en el Manchester United",
-   "fuente": "Diario El Salvador",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHBUa1VRUHdXV0tkNWRjWnNfb1o2aFpUYUdsdHA4RnRHUktneVo5dnI5OE95ZXBpTENxeWJlMHFzclpxMkpFWlFFLUJPUndvaDlKbEU3UDNnRkk5U1A3LUlJN2NKNHVsdDI5NV85MkstREY3Z3VETDRWcDNOTkhKRWFUNEJ4Z0FkMElwUVhsQ2Zsc1l2Z2xnTTZIYm5zTkVSbG9LUUZ2ZTI?oc=5",
-   "fecha": "2026-12-29T18:26",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Pochettino mantiene su plan ante un Sunderland mermado",
-   "fuente": "Daily Beirut",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalBfYnhHLUNtUTF0MHdyMFhUa1EyMjR2cWVqUFBDRUpwS3lvVU42TU5LUkxaMXp0WG44RUtIclBBMktBRTR1Y05KU0NmYW54b0xxZXl4V0V3M3lJa2p0SmJfS3BtSnVpeXVobmx3cV9MNlRWSV9OWk5GR3RHbl9HUlNPVl9kVlJ3N2FTcVVVUEY4WnM?oc=5",
-   "fecha": "2026-12-29T16:47",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Manchester United se enfrentará ante Sunderland por la fecha 18",
-   "fuente": "RPP Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZGRUaEtFb1N1d3FjVkVOWmlzMlJtdFBBS1dBLTJaUEdZSng3WjBiNzV2OEluNFFKcHJiQlJmN0hCZi1fMTd3UGV0a3BvVjNDNzdqWWljaFhKNGl0MHZEUkdzT3VVTDJXTnBpd2w3dXJUVkxwOHdhVGlwbmlpVkJQWGF5X21ialRMTE5zQ3JXRE5jWUpMcVlGZmhnREJSWV83bHJZTUNMcGI4U001Y3p0bi11UmZqZWJ0ZnFmcjV4aWlLanR5STB6S3hjSzhUaWlTcEZBRA?oc=5",
-   "fecha": "2026-12-29T15:39",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Los partidos de la fecha 18 de la Premier League: Moisés Caicedo, Piero Hincapié y Nilson Angulo tendrán actividad este miércoles 30 de diciembre",
-   "fuente": "El Universo",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQN01USFNLbC1wb1duX2ZRcm5RMnFhSU16TFFwM1BBWUhGYm9BeklKLS0yWVpYZUYtX20zTERGZmZyT1lpNW9rTDM0aTR6d2E5S3gzZnB3NUUzVnRhTktFZWtfbHlpeWloM0tpMHNVX21IdkpxUUhWQjFnMm1RRmRRbk9RVy1iNkRUY3NoS1dXTWYwOUVHM294RTd1aXZPQWtZczk4UHhkMFpfSWRlLS1OSEV4WE9sR0E1a2owVjhpQXYzVi1xcXFTaGZhV3JvSUZWNVZRTWtNS1VicVNqVzFiR0d1QU9reFF3VktpMVNCUFJtZ2oyeFV6WnRYbEd0NjRZMTloSV83UkFVTFBGM2tybjhGVHliV1lURTNtdNIBsAJBVV95cUxQY3VfZ0pmOFBVWGRRM0ZOaGhnUTlMZEtubVJoQnV3cXpWZ0pmT3YzVm9xdVNtZDU1R3Vqdk40WHFmcXlQQ2hsYlFjdGw5NWhxOFJ2QTN4SzlYeGJ0U21NV0poOWpRbUxTdU5ESmNUaURtVDg0RU1EMHFPQW5tckR5b0ZvcHZVdGNjNnRxcnhaNEZnX25rMFU3OTI4VHA2c1drTHhQb1kyOEtsRDdYazNmdUlVUnVMSVNPaWlIZEhBdG4tNnpET2RQMXhTcnZubzFLWmEwOTR6RmpDdVJKc3pjcG1HMFk0X1hpMHdfRzdoQkM5Z2hlREN2YTZfZnZPNkZxMGctSVFxS01wRHA5QnhGREJ3cUlqM0UySzR4dF9tVDlkeEJRSVk0Mmp1eVhMR0xX?oc=5",
-   "fecha": "2026-12-29T15:19",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Matías de los Santos estaría cerca de un sorprendente regreso a la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLW1xa1Z3MGpXeE5JN3FrNVdvdXo3ajlIQjFVTGE4My1leUpqanhGUFFGbkUyQ3MxT25IeWJpNUc2bDRPU2tSOTRHQ1AxaTRHYXJWdUQ0aFE1emcydVhWOGduTnRWUk5abWloYTZCcnY2SVgwYlpTRnhNVHFwczBWbkhYVjl2RGZPZGwtZkczN25FT0o3aXpudzZHelN6bWwyT3VxT3VkQmlrdFZhWU44eXlMa3ZYWWJxUXFtZDhMY3pjLUk2cC1uU1BoSnF3NjhxRy02dg?oc=5",
-   "fecha": "2026-12-29T14:30",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Sunderland vs Liverpool",
-   "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczFVTTF4VzJFeTNaM2lFeERZUWpXVGw5VGxENkdmcXVIM3FSNXpyT09PUmdjX092aDJ1cFFaQzA2VzlxQmNERnRYZUR0b1o2WXVXQjk5eFE1YTFoX25ranFSYnVteVB0RVdsdXFwNGpkckxONTdldFZrRG9rVHBjWGhVR2Z3ZnhxMnljR1Q0bWpRWXc5akJHam9HYmF5X0tTWFR5WVRwX3piYWlwVHpF?oc=5",
-   "fecha": "2026-12-29T13:15",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Osorio: Chile ve la luz",
-   "fuente": "Diario AS",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40VENScEtpcFVvTm9QcTJYb3pZRndvWWVDUjlKaFRuczR3N3kycUo0Z0NuTmhKVmxfS181VUp4ZlpFaUxGN0xPYUZVNFI5UU9fZmlXdHIybXAwNDItWFFfNVF6RlVSdkxYVEVzakwyRW1qQTVSaUpST9IBjAFBVV95cUxQc3VfVm9idVpEMkNaMkZUWUFnUzFqQ1pqX1h4em5hMloydXNFMWV5WmtNWTZZNnVVZkVJbGVjTkw1RkctZUtwelktMmJMU2R1aU9uU0Q0UGY3cjk2Z0ZsNmRFRFMwNlFtUHljbVNVVTBoTWRYQVdKaDluUlZLQVlJczFxY0NlWWFXWG1Pbg?oc=5",
-   "fecha": "2026-12-29T12:31",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Vinicius, desgastado por los pitos del Bernabéu: su salida del Real Madrid en verano gana fuerza",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTB5c2kyLW90bzN4eUdydDg4b3JjeHZIZmRueDVpTHNTWjdKN3N0T1daUVNJTzNNZ0N4MXA2TFhPV0FJYjBCUzRla2RDMjBMbjBhZHc3ZE9JTk9SZjZkSG5XRGhJSnZkZWlpY1pjQTZaNkVURC1DWGxzdjRYQ052M0dyQlZrUnlkMHdwdUJKbUpLSnVHNFhXcXo5VWF4SG5DNGk4T3YxanQ5eXRTYXlNb3VsSml5VWdjQkcwb3JaenRDdk5vQXV3dzNuNzJISHk1cFFIdmxkbUNyZw?oc=5",
-   "fecha": "2026-12-29T12:13",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Manchester United vs. Sunderland, todo lo que tenés que saber del duelo de la Premier League",
-   "fuente": "dsports",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjV4VWdnUUZVTlBwU0IyVE1uNWdkRENfWGNNRTBLX0ZMZ3ByS0xYVGVfR2NSU1EzY0YzM0JuSVoxdU9oZnFqa0ZLeFNGeGJyVEZod0JPanptTFdod1dLQkVvVnk2eWoyWUJCdk90Y3c4Zmg4RGpDNmNIZmpLanNCQnVyYlNhNHR0bTRVNVY1OFNjQVVjWTFfWlY1YmZOMTN3MmJaQnpEaWxRRkF4aFFjZllFM2g3RXVnbVIzd2lCNU01N3ZBXzFXOU5zM1l3RWVBcFBYa3U1ejRPelh4c19wQtIB5gFBVV95cUxNT2V4bm9sNS1nYnk4ci1zaUZ0YUZXWmN2MUhJQmZPckRBNTBnRi1FVFJVbFYtaVdGNXFTRWdYVnpyRVI4eXg1V3JxVG5lTFRnV2ZqOWJpZ3pDTWZGWWhfTmNhVWo0SlJYNWZfZ3U1ZGdkeTZzTTNIdHdmN0d4aDJvNUxvZWVybXpfNUtPWHFjYVMxa2JwUEpNOFpNdUZ0dkF3cU9HYm9HdGU2ajN6ZUpUQjltSmFYQVZDM3BHVFhXdldJbFRTajkwT1RmdjlmNnBudW9TQVBoeE9IUUpTSXp0U2dPc2tXUQ?oc=5",
-   "fecha": "2026-12-29T10:55",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Estadísticas Sunderland - Hull: Resultados Fútbol",
-   "fuente": "Eurosport",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXdMX2NveUp6UmNhVTNuNmd5ZkZ5aDEzUk1LSjBpeWlPU2JhNUJnTzdLSGY1RzJyLTFMUnRGdEU2UlJOSzZKbmlRNS1oVFpHM1lmdG9KVDk0TTNBLXEzeGQzTVdwZUZLSEV0aUlON3JlV0ZiZ0VoV0V5XzNZYXdRb0draDFJU1gxeTlYMlZNVWlGaXNDdFo4WlFNMFNtbnozSWF3?oc=5",
-   "fecha": "2026-12-29T08:57",
-   "equipo": "Sunderland",
-   "tipos": []
-  }
- ],
- "1557543": [
-  {
-   "titulo": "El DT interino de Ipswich luego de sacar del once a Enciso: \"Quería que esté enojado conmigo\"",
-   "fuente": "VS Sports",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSHVjNHJhNnNmNkNSZEYtUzFZZTZaMkVMbmlYM3VqS0xjdUFMZHk2bDRXRWozMWtYWktCZ2FmeVlVekVuX3V0d2VUaENIaTJnSGRpaEhMT3lTZlQtV25Sb01VdVlfX2hPWTRVMHNhMWdOUXYzRHJkeURzOHhxa3NsSFJKMDZyRm1ybkhQSmNEekxUNmgwTkk2U2U5R1g5WjR0Vm11NkZlbDFyQ3ppbTRFUW5UMWJOMDZkRThubDFwMzVhd0Q2UU5XVnhnTGlwQUxtTWc?oc=5",
-   "fecha": "2026-12-30T00:17",
-   "equipo": "Ipswich",
-   "tipos": [
-    "entrenador"
-   ]
-  },
-  {
-   "titulo": "Joao Pedro evita una lesión grave, pero es duda ante el Ipswich",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yUHV4VWFPT1Q4UThpVGVNc1BsVk1UMEdkUGxjQ3ZaNlhwUFNZNDhkNWJQNmxfaUJPdXY2eXBtejFMaS1aZE1yX1RFTG0?oc=5",
-   "fecha": "2026-12-29T10:37",
-   "equipo": "Ipswich",
-   "tipos": [
-    "baja",
-    "duda"
-   ]
-  },
-  {
-   "titulo": "¿Descenderá el Chelsea? Probabilidad de descenso 0.0% (2026-27)",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hS1VvWG44dWpwSERqWVkybHY4VmZDZlpOZlczNzR5RG9fLTYwUmNNUW5RY2tKZkxmMjJrWWNLOGlCdHN6TnBVRFBhMDAtZkZsaEktb3RrS2RfN05ZV2ZBeUtMZ1lfR28?oc=5",
-   "fecha": "2026-12-29T01:07",
-   "equipo": "Chelsea",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Tottenham quiere cortar el préstamo de Mykhaylo Mudryk en enero, pero Chelsea no está dispuesto a recuperarlo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ma2ppS1lRellKQlRJN2xkejZYcmhMT3VsYWF5M2JxVjdxd3g3ZWpoc2wyWUFibG5KcWd2bEVQUDV6SUxHQXlVUHB1TEs1ei1TXzJHN3o3OA?oc=5",
-   "fecha": "2026-12-30T01:23",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Ipswich Town vs Chelsea: análisis y desglose previo al partido, historial, forma y estadísticas",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BOXd4WWpNWkowTVJkTXA4VkdYYk1uaEd0V29DREJPd0N2cjRTcnA1WkZxd3EyQnI0OElZT0VMOUtwV0dJUno0ZHk0NkRVck1XTmhDX2t3?oc=5",
-   "fecha": "2026-12-30T01:08",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Joao Pedro marca hat-trick en su regreso y Chelsea de Xabi Alonso sufre tres derrotas en casa",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pTS1wOWcydEJEdmJvUGxDNjFFTE9MbXlSUTRyVjgwMWNya1VRa3hHem8zTjU1TV9fUEpfZVpfbV83Y3A5eFl4cldLN29rVUk?oc=5",
-   "fecha": "2026-12-30T01:08",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Pep Chavarría, del Real Zaragoza a Stamford Bridge: su nueva vida con Moisés Caicedo como profesor de inglés",
-   "fuente": "Sport Aragón",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUZramxYT1ZNVjhjX3F1R0VsSnQ1b1g1UmtTWmdSU1oza09BNGxDbnFPaXdUb05YRFFvaVVrcjQtNVpYeURNQUVwMkJlSHJSSEtpajNaeFJXRVRvWmtRdS1kbkVCZDRDUFA1ZTRrY0REZk9XU2lkdWNNcGhmNW51Wm95N0xybGpYUTVPQndhZ3FkREJRcmMwbVBUZGlHWGJjdVpScUFRdWlWcEl4a2ZNTnVBM3hLUHB5RHZV?oc=5",
-   "fecha": "2026-12-29T23:26",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Geovany Quenda, con una sola titularidad en Chelsea, evalúa irse en enero; Strasbourg, opción de préstamo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QbTJyeXdDWmNWNkNtc2JxTG9XRHR5QXQ1U1ZsckpUa2VVd2pmVG5UZEFFMFozeVhieWxRUlJSbUtJdktYVXI1SWJIdVNBYlU?oc=5",
-   "fecha": "2026-12-29T22:26",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Con Carlos Corberán a punto de llegar, ¿cómo debería jugar el Ipswich Town?",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tWGN5WkE0N09NWWlXR2s0a3JEN3pTX211MW9tTWhNSnphNTc0UE1LdFZnQ1FkMDhiNDRhMXBoa1B1VEFfMlV1aW9pRWRBWEV5MTVESkFmQQ?oc=5",
-   "fecha": "2026-12-29T22:25",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Valencia e Ipswich acuerdan cerrar la cesión de Van Oevelen en enero",
-   "fuente": "Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFBRN3lEVlVPX2dBSDJlSFc0dFhiNmZlQlIxZzZLc2pkT3ctV2I4eE1mMEVoODN5U0dfNl9IOXlOcl9ld0Q4QlZlNGo1TFE4QmpyZ0R1djlQYS1YUnRGc3NBX2ZabkwzQkNQOEJTRmJxQ1JxNk0wUGg0ZjEwOWNFOEJVUFU1RnlMdHdib0FQOWhTck9aa3AxYkw4bmEybDNsdmVQZFNtc3lacXBQU29BeA?oc=5",
-   "fecha": "2026-12-29T21:16",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "La Federación de Fútbol Chilena asegura que no se ha realizado ninguna oferta formal a Pellegrini | Zona Mixta",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvQUJiVnUzUTV1Z1FVWjJIbVhSOUt5QnhJcllPM1hQVGM4NXJpOERDT0h6R09MMVZkYTZZ?oc=5",
-   "fecha": "2026-12-29T20:59",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League noticias | Fofana pide perdón por bromear sobre eliminación del Chelsea en Copa de la Liga",
-   "fuente": "Tvn Panamá",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVUxVFg1RmZxeHp2VEY1MFJGRHM1c0RRaVlIVmFJUDVkcGtZcDlydmVjUVBDS0xub212VHR1dDYzMGp4OTc1Slo1V3haNXN5S1FKRnhDdWwyMmg0aUFrdjJyWHhQMzdzSXcwN3FSdlhOLWRNSm5MajZVUkI5eGJCd0dSRVZoU0Joc0ZCbTYxeE1mSW1xQ1I0ZFp6M3RzZEZTQlFyRTFZaHU1Q3prQklpOVZ5V252SnJzc3l6cU1B0gHDAUFVX3lxTE5UOHRoVmRucEtlNGxmbWJHWXpZSU9wLUFqZEZKQ09Rc2JaMF9RdHZ5N1h5UmxmUXNKbVZSdUhyd0hKZG9HV2wweUdsdTk0NW1jaVBZNmxiREl5dGVuWmpsV2JhWlJFS0pGN2xDeXQ0cHRUVjlINlZ5YWpNMkNqV2wyUldZYTZOVEVQU081eFFPMDVpSjBzN01XdDRKT2lpSHdrXzJsTnpvanhJdy12MUFYSTA1aGRuYm5EYUhHQ1FTdWFSMA?oc=5",
-   "fecha": "2026-12-29T20:53",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Wesley Fofana pide disculpas al Chelsea y su afición tras dar a entender que solo está allí por dinero",
-   "fuente": "La Razón",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVUyVkRRNHh1OXNoUGxERURYZW9TNldqOXRYa2NvRXM5RjBfUi1UYmVQa2N1ZExULUowbWJJck1hM0VSSlNCakpsUkw3d21OVFFfekFxcUVRbm5IT1NPTUdnMWNLcDZobnhNMWpkNWVmYXlEOG5Lci14QnBGZ2Q3eUY5ckNVckNIYW9kbjNza2dwbGw0ZlFhVjBac19RdDg0dURqV0NjTFJ0MG41SEJYcXdpcFJlaEhvS042VXhucUpWLVlvSWx4Z0hRcVJKdkpzRUtZdVFjLTktTUdQeWRiclNHRHlXOXRweFM2MWh1LUd5eFhlM2c40gGLAkFVX3lxTFA4bi1JVGVtd1lTb0dUdERtd1Qwb1U4V0o3ZHZZbUxvbUdkeWQ5YXVNQ3NaXzA0LUxGWGJQa3E2TlNQM3pabXh0dEtXSlZFSm9fck5SV2VFZmxXZ1pRYzhHQVZpLVVoUjFpR2h0U1dhZWFUa0tNaWRBbEF2cklaVnZHckUyUGt4R1Q4eUFmUmNFbEgwOUVWaV9tX0RRZW95OGowVmFnM0pCWEpMTFotMnRlcVpSU1RBQ3Bfc0o0UThfa3FOdWxkdkdLQ0Y4a1RKOWJzVk9sMlBPR2JRYVNQZVl0M0Y1Z2lPaS1fTUlGUF8ydWtRdE5nWmRGWk9WWkw3ZnVZVzRkcE8tb0tVOA?oc=5",
-   "fecha": "2026-12-29T20:09",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "El fútbol no para en Inglaterra: la Premier League tienen este martes y miércoles los últimos partidos del 2026",
-   "fuente": "El País",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT0NESENQR1k1SVE5d3BQcFFva2x6TnJxdV82UUphWjhiY0lUWTVyY212bm9tYXJpRVBfX2RmTjRBamtsbU9vMTF0TFVfcU9faTNkeXdXZFdkWUZpSVhReWZHRXVJQkFmbTJ5T0YtZGhKRUNfcFJaU2VzYWlLQ2NwbWVma0V3emRlalVNeWlGRk5QcmFOaVM3bjhZdmlYRFpQNFRNMXo1dHZKR3Jfb1lRaXdFTXBXT0MyVUFNcnR6c0hDQ1ltaXdkQnZyT0dBeDVvR1NqRnh3LWNqNzdTSzFSckFWTDNMQUpVTzRz0gHwAUFVX3lxTE9xNUZPTnpTVVFrR09vNjQ5eGJMbGw5bkowMEtjbU16bHV4N25RYnEwWlBwZFdRdU1XSlpINHN1dlhpNjRlcUhkUU9NU2stQkgwaXJxczB3eDhnNjlhelU2NEQ5TlVVX3pERWxQV0F4R2k5S2t2QS1RaW9HbzgxaTVnWXRSQzY4eHEzN0dKRExxcTNOMFVhS0dHbDFkaTc0d2w1N242d1RmRUpsUmJWT3NNdnROYWhMV2FVYndRTWtOWEtCYV90cVZnRWc1bDE2aTlOUWpUXzA3NkpDSWFhanZ1dWswN2Vrbm53bkpMcmNkdw?oc=5",
-   "fecha": "2026-12-29T19:24",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "\"Lo da todo\": Xabi Alonso responde a las críticas de los aficionados a Morgan Rogers",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2JOR3RJRE8tc1E5MzFtYkI0NFZmd3U5dElMX0VSaVNzUW5sMUU5TEFEaUxxYl91SGR0cUh4OFFnOXp4cE1JMWZucGdQT3RVRWtiV1BuWUsyT29EX29rVXFQbmZUZWVCMXlVb2pucEZwbldVcUlNQlpTajN2SlJJelpicXo5blk0Mmk0N01hdUVvdXF5aUpJcFByQ01jeDVXV01tRWxzWVBmZWQ1NnNUdHFrcUZvOTFCN001YXNB0gHDAUFVX3lxTFBZb3lYemRhVzg2ODR0MVkxekRhTERrS3hhMlpibVlOdU1GU2tqZTdSMmIzSm9HVGYxX3h5TUtQZUdWWUZ0STRFaWtxSmRaajFmU2s0NGt3azNLWi03cDNIZFl3TFpOeW9uOUYxOTlzRVB1MWRqWFZTckhhY25uTGNITUVWbWxaR2pQTEV2amtpX3hJckctX0VHZ2thS3BkRndJZ1hWWGYyTExVUlo4TmVZdXlKS3RXbGYzcko2MzVDVnQwWQ?oc=5",
-   "fecha": "2026-12-29T18:06",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Percassi: el proyecto Sub-23 del Atalanta es fundamental y Bernasconi y Palestra son motivo de orgullo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JZzlGV25KbkRDZ2NFemtLLXZGb19oMlR5N2JxejU0dHdLWG54QWVOc2JvNEVrb2FxMzVTWjNocG1DckdBR1B1ZXhpeDFPU0E?oc=5",
-   "fecha": "2026-12-29T16:50",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "João Félix elogia al Chelsea y su contrato apunta a 2029",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QNkFuQlEyaVRiazVsZ2FuTXFpcG9ENFFCdlNYME9JMHpkM1RUcEttZ05JREVhd3VsYVo4em01YzhySnd3alRHUk16cHE?oc=5",
-   "fecha": "2026-12-29T16:23",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Ipswich Town busca retomar el camino y salir del fondo de la tabla",
-   "fuente": "RPP Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNME5ielRFRXpHcmM3a05ob1c0VTZETlg4LVk4YnQzUXRsNUJ4M0hSb2hCWkFvV2wzUjQ0YTNBbUJLZ0NxSFZ2RldVanhaY1pWVkxuX2hoQXdzZm9UYk1hRjJ3ZWxYem11cW5NX3BxcENMNlVyX3pZR3k0SzRGLTE2S1BBOHNkZmVlYUFMSzV2aTN1Q05Xc1U0VXVyVEV5MTdIZUtzNnVyUUJRSUxRY1dubzlJb2k5VF83NXRRYTRRMTVQZ05FdXNwb0hMVWsxcTF5TmRPeksxb0E?oc=5",
-   "fecha": "2026-12-29T16:19",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Chelsea busca un nuevo equipo para ceder a Kendry Páez en la segunda división de Inglaterra",
-   "fuente": "Ecuavisa",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2l3dmsta3JoWnN1NkRXQldCUUc1aUkxNjVNR1JiRnJCSVFpSzhwTDhyYnh1RG1yemhwVHpBMmN6cEM2V1RPX3pLcUo0LXBucWlGSDhqa2hwOEJTS1NuX2lHM0RZdW1Pc1dfVXZoNThXT0VOSTNxVXhvSWwwTlRIdFQtdFp3d3g2WmRzSTY0aEJ4Z05FSGlBZEhBQXlrb2hHM1J4UHFkSklvV2N4bU9wcUZPcG9uMkJOblh6Q0Z2LU9pLTI5cEZfYVJwcmNGVHBSTW1n0gHYAUFVX3lxTFBUMFBoUFl1QkUwQ0pOV1dRckhJSHp5SUdJeVVhZnpvcndoTUpKRnZHTWl3VkpDQUtZam5lNzhVeHo1RGhuTjNUbU0wbGhnVWhhTDlyd1JSZ0EzUDVtR0NhTFZha0c2Yjk5bjRoal9ZeUVhWnNOMGFzcEY1bmxIUlI3cEVPNjFyZXRBamtXTkZLN1dBQXYydzdZYTZacGY4ZXVZdjkyMUxMTkMyTWIzNnJpcGVPNzd3eWFOUlNjQ29ubnhBajZfajg5bjB4NUxNbXE3QURYbVhWTQ?oc=5",
-   "fecha": "2026-12-29T15:42",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Cómo comprar entradas para el Ipswich Town en 2026/27: próximos partidos, precios y abonos",
-   "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZkJtY0tBbTNiUlZMXzNUakVPZ0RybW5kVS0xcmk0OTZlVUdaQmg1UGhuNE9meUUwZ1lqUXpyMm5tT3FMcEFhb2ZXeUFWZTJyd1VjU0Y3aVBibE1VakFvSnYtZGtTV01RLXJiOGt0bXVyaXIzVk85aVFnTk1MMEpxV2h5eWo3dEh1blJ6X25MeF93TjM2OWdEUVlYdTFjTFZKaTdFdjk1OUVqMy1uNnJGMExYYUtrZHZ3a3ZuWVdQRUlqeXdMU2wwWndBTFdORmI2SjZydnpFOHl1d0M5eTlrVHkzeUNjNnpZSS1oMkZn?oc=5",
-   "fecha": "2026-12-29T15:14",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Real Madrid pide 50 millones de euros por Alvaro Carreras y rechaza su salida en enero",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PdVd2VGVfSnFlUmZFcVhVMG8zUGtrbW9sdWZmdWR2ekh2LVBHWVdxbWhyeWcySkdJbmRScVcxbHlXNG1fZkJ2Y2hZQ1NUeG8?oc=5",
-   "fecha": "2026-12-29T15:03",
-   "equipo": "Chelsea",
-   "tipos": []
-  },
-  {
-   "titulo": "Matías de los Santos estaría cerca de un sorprendente regreso a la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLW1xa1Z3MGpXeE5JN3FrNVdvdXo3ajlIQjFVTGE4My1leUpqanhGUFFGbkUyQ3MxT25IeWJpNUc2bDRPU2tSOTRHQ1AxaTRHYXJWdUQ0aFE1emcydVhWOGduTnRWUk5abWloYTZCcnY2SVgwYlpTRnhNVHFwczBWbkhYVjl2RGZPZGwtZkczN25FT0o3aXpudzZHelN6bWwyT3VxT3VkQmlrdFZhWU44eXlMa3ZYWWJxUXFtZDhMY3pjLUk2cC1uU1BoSnF3NjhxRy02dg?oc=5",
-   "fecha": "2026-12-29T14:30",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Marcelino Núñez está cerca de tener a un exayudante de Marcelo Bielsa como nuevo DT en Ipswich",
-   "fuente": "En Cancha",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVg0V01Wd05uWWZZcnBHRXI1VFVLdElKYVVyTVktYjFuVGRPMnc3a25YZHIxY211Rnd3X0MtZHFETEFHOGhLdUxOaXBJR0hLUnZidlF3ZEJXQS1UMEE2U0prU2JONFdZdFVZS1RkQ0IxQ3lKYkdtdEh2QlMwRTVER2F0VGp6NFdYRUdZYkFmaDgwRUI4SWVVdjJTeDVRR2tBM2tka3B3eDY3enh3cVdWNlpPVk5TVThTbzZYV2xBMFJYbjR6?oc=5",
-   "fecha": "2026-12-29T12:36",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Vinicius, desgastado por los pitos del Bernabéu: su salida del Real Madrid en verano gana fuerza",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTB5c2kyLW90bzN4eUdydDg4b3JjeHZIZmRueDVpTHNTWjdKN3N0T1daUVNJTzNNZ0N4MXA2TFhPV0FJYjBCUzRla2RDMjBMbjBhZHc3ZE9JTk9SZjZkSG5XRGhJSnZkZWlpY1pjQTZaNkVURC1DWGxzdjRYQ052M0dyQlZrUnlkMHdwdUJKbUpLSnVHNFhXcXo5VWF4SG5DNGk4T3YxanQ5eXRTYXlNb3VsSml5VWdjQkcwb3JaenRDdk5vQXV3dzNuNzJISHk1cFFIdmxkbUNyZw?oc=5",
-   "fecha": "2026-12-29T12:13",
-   "equipo": "Ipswich",
-   "tipos": []
-  }
- ],
- "1651280": [
-  {
-   "titulo": "Santa Clara, expedientado por sus protestas contra el arbitraje",
+   "titulo": "El Monza sondea al Benfica por Joao Fonseca, central de 2006",
    "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09TaXBCSkZ1SWstNm1hX3gtckZDZmdNekRPbG8wMlZsVndkZFh2VDVPNno1Z1E4MTdpQURxSVZDMHB5RlNHcGFYVHVUNnBvemhOQ0QyaWZzWnJ3T0hORldzemZZOG9wSEFnYS1kcGtYRFZMVlcyZURxVVZGYkNrV19Bc1N1UnRIa2RISktDYkpUNVFwTXJZbWo3alItbHRxbkctcmFtVmw?oc=5",
-   "fecha": "2026-12-28T19:58",
-   "equipo": "Estrela",
-   "tipos": [
-    "crisis"
-   ]
-  },
-  {
-   "titulo": "Necaxa anuncia a dos refuerzos: uno proviene del futbol de Inglaterra",
-   "fuente": "Mediotiempo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnI2NDlYSnB3bHdOd2UtVi1hYW1GSEE1M0tNc2QyTlRfRXM0cnZBVWp5TGY1X3JXdjlVd0taVjVDUUxfdEpzUkh0dVBNbkxEMzJJZFgyWXNGR1puOF9ZQnl5a21SSlU5aWpVOS01eFBYNkNYd1ZwZ2IySS13NUhnZmY2czJEVERfQmNPZ3RQTHNscXNkVXNaa1pB0gGaAUFVX3lxTE5Rcnk0VnhsMDRyblBlZktBWDRoUWd3OTlEZEExTk1fY0RWS3RsYnpweTRjMGRMUHd6cy0wS2NoYi1Id1lTYjVCMGxJTGFxQ3drZmg2d2RxNl9jN0J0NnJmOVAzRHh5XzJzM2t1MEJCN2xpdFkyZmJYNFZ0dEwtOHpjQlY1c0ZQSnBUMGptcDNldFJnS29aRDhMaEE?oc=5",
-   "fecha": "2026-12-30T00:12",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Idrissa Doumbia, cerca del Marítimo: vuelve a la Primeira Liga",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnJSS2xENzZ6bmo1X1A0VXBUTnlNWk9sRVpHSXBZUG1mY3hRQlRfcUwxb2U3cUY2ZlhiRVE0UFZLcVNWVlRaVjZwVUtDcWxNSThWZXRyaEF3QkNKcXlPZ2pNN1RBZkhtRHpTMUZaRFlxSFYxN0ROc0U2UkRGMGc1bkNEV0RsU0s3WFdwV3R1NUZqVWhTRTJRTThjdjQ1WERpdVBHNVZZcl8?oc=5",
-   "fecha": "2026-12-29T18:59",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Pedro Ferreira estrena su gol en la Liga con el Santa Clara",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXNYLW1NRXFpcGxTQXM2Y3B6M0ZLcHhHdVI2TFN3U0Z4Y2Z6YndBLVhWQ05ZWDdCclQ1QkNjQXpCZk1OS0JUeUlRRGlnUHlQR2JFemt3RXBTbm1DNEtrekxyWElIVW1QRnFtV0NEckltc3d0YmlreXJuRjBmb2lHdko3Yk1DTkJITV91U2xGWnZPd1RyeVVXTHVSbHBhMkRMdTBzaFJ0aw?oc=5",
-   "fecha": "2026-12-29T18:30",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Ronald Pereira es nuevo refuerzo de Necaxa",
-   "fuente": "El Heraldo de Aguascalientes",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUbHpQcVcyZmozUmFwd1NoTy1jQzJWdmtURGpmbFhMSFdJbXNoZnhFVGtjNVR5TjRWd3BfU0U4Q1RhOXlvcDRZdXE4Tk1qeHU1NG9ISjhHOFJaN04yMVJjY3I2d3hTa0UzMVFyZmhib2hUcTdR?oc=5",
-   "fecha": "2026-12-29T07:19",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Necaxa anuncia la contratación del brasileño Ronald Pereira",
-   "fuente": "XEVT",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2YtSW1DVXdzTnd1VllBZWFoUjlfQ1BQM0R5eVVIR2YxZFJlTEhvZmhjb0ttY3prdm1TT3h4ZkFfaEh1dUFHSGUwWkZkelFOdDg5eFZXbzZ0aThIRlpvQlRoVHV2TzZ4andmcGp5aVJzRGtGUV81b0tRcEtFZk1weXVGQ3I1andudUN6MkJMRGhLek9hMmZRSEc3U08?oc=5",
-   "fecha": "2026-12-29T04:43",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Un año bien aprovechado para el Ontime",
-   "fuente": "La Región",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHEwVFJ6N1ZKUWNJYWk1akUwTkpfXzM1eDc1YWZieDBmYjRtX0dhTkRvVFdQWkNETmp4SG9oUHlKbXVPSUQ3NTVHWkVkcXBTbmdCRzBILXItX2hOcFo5OWlCMWlybmo1Y3ZEXy1MdGo5b2pyVmNrWHZfOXJsRnZHb3JJUk5CVElTbnZyZA?oc=5",
-   "fecha": "2026-12-29T03:30",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Del Swansea City a la Liga MX: Ronald Pereira es nuevo jugador de Necaxa",
-   "fuente": "emsavalles.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGktRGJPbTJIVnZKbGRkeGVnWXVXeEVVRk9TNDg0WGNScmhkb1RWLXQ2YTROUXV2QlR1LXBUeEtkdkVFR3hfQ2RpMS1JcFlXem41SUxZX2NrclhnUDluRmxnR2djS2RCTXprcFFYeTBiZ2VSbFlCY1haY1lXZFk0djRlWTJEdFJ4LUIzM0daNU5pWk1qR2JXSlZQQlpJZUN5YXMzVTRFajVjUQ?oc=5",
-   "fecha": "2026-12-29T02:30",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Equipo de Club Foot Estrela - Plantillas y estadísticas | Amistoso Clubs 2023",
-   "fuente": "Las Provincias",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUVRQlE3aUp5UlJUa09Dd2FkYlVKS3BpZTh2ZElsTDJWaGxyMU9yVnk1Z1Q2Z2k1S3RZd3JrUlV6TzBUSm84LXpudDZsYmVxTTRDY2d1UlFSSm9WYm92NGlGeTJPWmQ1aElPQVBHNEZMUmp3N013ODlpN2Q2V2VqY0RKMERucXFUQURPTldVV21SZmNSbHN2Q2psUTR1TU1LbjMxZVY1UGdzUEhOZEpwQ0VycDUtQmR4?oc=5",
-   "fecha": "2026-12-29T01:00",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Nacional en la clasificación: 11.º en Liga Portugal",
-   "fuente": "Footboom",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TMVc1Njlhb0Nvd3VhQVpqZWdUVjBNc1lrNTlMckNkd2d2U1pVT2dGTDlTd21fV1RVZU41NWRPbUJiUGV1bHlnYWVQWVpjcmtyeW1sSW02cmJIMVZOdkcweWxETzhtMjZmRENHRVBzMXFXOU9MaUtHVTNR?oc=5",
-   "fecha": "2026-12-29T00:45",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Ronald Pereira es nuevo jugador del Necaxa: El extremo brasileño refuerza proyecto de Juan Reynoso",
-   "fuente": "Diario de México",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYVY4Y1kwbGdOUUxDWnFrMlVyWkFRVWlHYVZMVk9PQzdZMmlHUDdmSHdyRUR5QXo2M0g2UC1fdjdmLUZ4RWh2S3JnQ0xVb01IRlVod0hUYjdGRDYyLVNJSkcxQ2o2R09BNGxWRkVNODdTSXJvenRNV3phLUtvS1dRa000MkpKbkxzcGVFOS1mT21vblJTdU5hYklZcHJ0VUd3ellTYjg2MHBmeHlmc1Roc3ZVUU42UkNuLVF0bVYtWE91NVlTSVBkZUItcXBraVXSAdQBQVVfeXFMTXFrd3JSdHV2UHhwam5jTHU0WV9FM0VPXzQ0b0xNQzBDaG1VWlVuajU0QnJTTHpmN3FUX1R0VXlyNEtaR21XTF91amNzNXU2cFpGVE9VVFFKVGhrampVWXFLSVNSNmV6d1dkTkpuVzR4dnRGMjUwQWpJTTJWQnY5NmVzZW54eHB4MVlkelMwb0p6SlU1dHNKalVkSm5WZTZ2WnRsM1ZnMllZSWJIWjI2c1VtNGNXYTZleS0zampWYmVaLW9VMktsTzRTcDc0VXlkcVpESXg?oc=5",
-   "fecha": "2026-12-28T21:49",
-   "equipo": "Estrela",
-   "tipos": []
-  },
-  {
-   "titulo": "Desde Gales, llega nuevo refuerzo del Necaxa",
-   "fuente": "Plano Informativo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbGZrc01RQUwxZk1hQ3lXbUVmVDRUanZrSVV5ZmV4RHZ3X1ZfaVJDVEx3TWRuZUthZkdKMWxOQjBEUkhFYWNjYmtTWVhMZVdVTFpNQVQwQTZzUFQ1NWVuV2EwdnVJREMxdjRpU2lTSENTTldoTWN4QU1mX3hkZ0xWQ2R4UDVCU2ktNTZMekRVVVJJMFhyNDJNdHhB?oc=5",
-   "fecha": "2026-12-28T19:21",
-   "equipo": "Estrela",
-   "tipos": []
-  }
- ],
- "1557537": [
-  {
-   "titulo": "Van Dijk, casi fuera ante Aston Villa; Barcola y Gakpo, en duda para el Liverpool",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5WEpxMS1mMG4yVVVxZ1ZrLUREbTZvZlBWVEsxMmx3YXZxNVV6TjBkd2hFZUlieWRjOXlEeWJkYllPcWpOa2Q1RDB5R3NxczA?oc=5",
-   "fecha": "2026-12-29T21:10",
-   "equipo": "Aston Villa",
-   "tipos": [
-    "duda"
-   ]
-  },
-  {
-   "titulo": "Santa Fe presenta dos bajas inesperadas para 2027",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0ZPbWNXVWd0aVBKSFdiTWt2T29LYnR1dzhJdXh0MTdFaU1xd0owOUI5OXJEZHRkWmxmcXZ0NDQ2T3FETEZNUTE0a2dycnR5dE5SRzV1SGlzc3FKRTVEQVN5bktVamJxSTdDXzlPdXBadXlIV1J6RF9wN2NlTGF4dWViajB6SVg2cUMwMS1vN1JsTlA5bkUtM05qd05kaVQxeW9adkV3bFFYSEdr?oc=5",
-   "fecha": "2026-12-29T17:01",
-   "equipo": "Aston Villa",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Las decisiones de José Luis Palma: Liverpool confirmó a Emiliano Alfaro como secretario técnico y anunció a Federico Nieves como nuevo entrenador",
-   "fuente": "El Observador",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNOTdiVGlOU212LWpNVTlHMHhneTdOUEQ5UmgzeU9md2lPalA1a013c3Y0ZGx0UWZ0WDdiY1ZLZlltSFlxeTRuSU1ETTdWR1VHLWN2c2NiZ0RMYlYzRlV3NjIySHFUWk9TTS1YTVZnMXZTTXlES3c2aFFTTC1xZk81b09SZl9MN0g4MThHdWJrQ0RPby1jeklLU3dHTGdCTU9ScDVqbmZHd2ZZQ2ZzVXQxR21scC1LVjdkYS1rckdXUkxad3VMWk9fNEFLTFM2ckJGYkVtcTFNbzNnb2JhYldYd0xUeTB1WnpScUhDdXdZaHM4ZlZnRVoyUnpYTUFVR0dGNmh6aG9zV0pGYlItWV9LMmNfZTE3Z9IBmwJBVV95cUxOaS1TRHF2Nms3UmpQWXNkTGtwN2laVllfYVNtTFNETGI0cEs3VnY5VGdLREpfZ3RFYTVSQURacFJwMXRDTVdTWnhya0VmaDNhVmxPbmFEbVJTUlBEUTZjSmdjaHc4VW5neHBtTFJKRUhVRUZxY25ENnR1ZFFJWG5CNXp1UF92RzAzRW9KXy1CdkRjbUlWc2dfbTdoTl9USW5CRGVza0wzOFBIWU1XbUF2R21YT0lpM0xEczVjV3FDZl9yUUo3RTN4OF9rRG9zVkNPcVlva25YQVB3RDN1NVJCaGE2Y25yYVM5ZkIxVDNZZ05YZWFacGNVanlzdHJ6eHQ5V2RhYXBqdmh4bERZcm1XbHA3Z1lsaER2UjZJ?oc=5",
-   "fecha": "2026-12-28T14:57",
-   "equipo": "Liverpool",
-   "tipos": [
-    "entrenador"
-   ]
-  },
-  {
-   "titulo": "Cascarino: Szoboszlai podría ir al Real Madrid; Liverpool tiene a Nyoni",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zcWkxNHlyMFNDM3ItemNfdUxNLUc2ZjBoUm5hamNyT29sZHNhTkdieGFDVlRCa3lESDRGV1IxVU1DLXA2NXJLVkRUdDAyNzczaEN3NmFiWQ?oc=5",
-   "fecha": "2026-12-30T01:19",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Konaté habla de su salida del Liverpool: \"No es lo que piensan\"",
-   "fuente": "Betsuites",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vLVZ6a0lRTFE1SGlYdFk0VHRZb0RFbXlpTXoyMEhCNkxDdTBMTGRhQUVSWlpNM1RrLXZhUlFWbVRhNlh2WDc0M0ZlN2JjZldiWEM5RmZBXzQ3UG92aXljLXU1MWxXVXRZaHF0aklqLWlkM1huZmc?oc=5",
-   "fecha": "2026-12-30T00:57",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Todo Fútbol - Para Alexis, Boca es como el Liverpool y River como el Manchester United",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4QVpVM2FEM3RXcFNlR2twcnN6N2hPTlpZX2xGZHJOVFA0Z2pUMmVEOGZVdmlqbkZTVEtv?oc=5",
-   "fecha": "2026-12-30T00:53",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Dominik Szoboszlai: \"Tenemos que ganar y seguir adelante\"; Liverpool no contará con Milos Kerkez",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjeWhrTWNiQjFxbVFaVGNEcFZvZC1MUXJOZ21OOWhRYk1tQjhMcXp3cnFRd0xSWlNvcTIwbVQ1R1UtTzJaS1JrWlM4dkZ6NW5UbGQ4M3ZXcw?oc=5",
-   "fecha": "2026-12-30T00:40",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos se parecen a Liverpool y Manchester United",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdkRuV3gxZ2hZZ1dKVFJwOWxGMVE0M0F0VkFvQjZOb0xYamZpalpJN01PREFRSG9KWmhsOXZSckgxRl85RlVHczhCQ3ZuTVdoeVExUnFxWUJsOVZYTUQ5bjUxY1dLQzZjUHAtWElnV1JiSlFHUFVMTXNSd0JsUm9uRXZkM2xRQ1dPRTBSUElhajdJTnFSUjctZVg5NEd2TnZHRVdmLUpZcnRVV3dXaEVTZ2pvbVJnS3ltUWRGOGt2MG1qVWdKNmo1UTlqTjN6b0NjcW10YjN4TlRRMGxxWld1OVNR?oc=5",
-   "fecha": "2026-12-29T23:43",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Alexis Mac Allister: \"Boca es Liverpool y River es Manchester United\"",
-   "fuente": "Diario Popular",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFRBcDlldzgzY3VTLU1CdWQ3Vl8wT3dJVHQ0RnlBMXA2X216NDJ1SVRTTXEwM2ZiaXBjOXF1MnNqOFVtY20yLWd0SmExYVMwYmx5Z3VIMFZ0Zm1raW03QlFFWG85T1FFNzdPRTBZazNYczVUUkJPN3VJRmNXSWJhcFFkeTMtd0pzaF9CeWRJOUNMcmxjQ0lGN1NkYkN1cUVCNmpPMGJyQnZDX29RU1p6MHROaFLSAbQBQVVfeXFMTXBUQXA5ZXc4M2N1Uy1NQnVkN1ZfME93SVR0NEZ5QTFwNl9tejQydUlUU01xMDNmYmlwYzlxdTJzajhVbWNtMi1ndEphMWFTMGJseWd1SDBWdGZta2ltN0JRRVhvOU9RRTc3T0UwWWszWHM1VFJCTzd1SUZjV0liYXBRZHkzLXdKc2hfQnlkSTlDTHJsY0NJRjdTZGJDdXFFQjZqTzBickJ2Q19vUVNaejB0TmhS?oc=5",
-   "fecha": "2026-12-29T23:11",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Isak: \"Queremos competir en todos los frentes y ganar títulos en 2027\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jS0hJSkNBV0tSemV6QmwzWkNwUGtnT2NmSWZZeExOVUNVVE1PVVJUdm1HX0k1QS1NZDJqeU8zRHRFQ3BJWHROUk5HcTk1VDZrc19JZUxMTQ?oc=5",
-   "fecha": "2026-12-29T22:10",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Konate sobre su salida de Liverpool: \"No es lo que piensan los fans\" y quiere ser el mejor del mundo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56Q2ttYkhQaXYwUnM5bi1CMGVkVTFlbDYzaWJodDlaOWdmRmtUZGhFVXB6STB0WXFTOG1JcTQ5ZFJZUTBtOTdpUWI2T3pGbms?oc=5",
-   "fecha": "2026-12-29T22:10",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Matías de los Santos firmó por histórico club de la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS1DWF9scGYxWDlvVkh0ak5JelR4SkRzMWdLTHZnOUxYT0ZlVkRZOWJiQnR2Nk9nTFlndmxHeVlFSlBHTmVrdFFyUENPNWpPY2VPQXNFSmZFc0ZPS3VBUEdpUE1oLXhQUDVZeXljdmk5a1NzY19TNk52WjlzRHJ4VEp3VzNUVjVTNUhRc2RFTVlGRHowN2QxeHNnMHA3VE55SS1YZmdNMFN1dUl5dE9nZmQ0ZWN1blFETXczRVNwM08?oc=5",
-   "fecha": "2026-12-29T21:57",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Mac Allister comparó al Liverpool con Boca y eligió a un equipo cómo \"el River de Inglaterra\"",
-   "fuente": "Minutouno",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFk0TXZ1emVacDYwQ09KSWJEamdTOGNBQmdaUUN6SUtjTE5IN0p6RzhQUUdBUkt3cVdjcVQ1QkFJMV9TZFp5X1BrOTl0Y0xYeXNtNVFYS2tTY29lVEFEYVpYalJNQzRReWpka3NwUnJwMXZkUEZVWGExOHFrWmd3elJ0VjZNb1NLVHdsU002X3RhamJsazZvZDJrcmdkZ2ZxT1d1MFF3eS1qTW11cXEwUnROV2R0bDdoVVNEcVE5U1lITlJV0gHEAUFVX3lxTE5sWTRNdnV6ZVpwNjBDT0pJYkRqZ1M4Y0FCZ1pRQ3pJS2NMTkg3SnpHOFBRR0FSS3dxV2NxVDVCQUkxX1NkWnlfUGs5OXRjTFh5c201UVhLa1Njb2VUQURhWlhqUk1DNFF5amRrc3BScnAxdmRQRlVYYTE4cWtaZ3d6UnRWNk1vU0tUd2xTTTZfdGFqYmxrNm9kMmtyZ2RnZnFPV3UwUXd5LWpNbXVxcTBSdE5XZHRsN2hVU0RxUTlTWUhOUlU?oc=5",
-   "fecha": "2026-12-29T21:33",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Konaté explica su salida del Liverpool",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXdkRWcweFE2UmhiNDA4NW52SVowNEZrODA1TElaODlyUE5UbWkwWEJ1emtCWmxONlM3d2tJLVpKeFBDdEZKM241RUFSSnFEVXREUEFEa2VINVM5cXIwTUVheHdEUl9VLTI3Z2xLSFhrOGxKUFpmc19TYmtzck1oazhCdGdOMUg4TnR6V1NfMWxXZHUtN3JWODd4VjBnbUhHRV9EdVdrUlJIS3JieXhfZjJ5QzRYWjdobTlz?oc=5",
-   "fecha": "2026-12-29T21:08",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "El Liverpool prepara la llegada de Djylian N'Guessan",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODFLTXNINWV6cjRKRDJsTmV0LURpQVdJSTNCclZLdTVtVERTR0VRU0VvMDNqcVhCblRYck1QWWkzQUh6YWRQVHFqSFcwY3pMOGtUbkxfQ1RZWndJV2h2ekNDdnpYNW1LQmZ3b0lOcW1UTk94UzJzNkFQenkzNkVmdkJJNHRHRTdpbThGYmdWLVQ5Yk9oaEhsd0hMTTdKenJYclpRcHlDMEwxR2hTbGU1QXNQazFlVkw4YXc4?oc=5",
-   "fecha": "2026-12-29T21:08",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Campeón con Bucaramanga regresaría a la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzBiWUVhaEVqVC1QTFZCX0hHeV9vc2dReTRPbkw1WktreHRKQk5wR195LTltLU9RNjlwNW1yTlZzLW0zbkgyRGlQYzNoWE9Fekg1Qjh2djdrTjJBbnlFbFZ5V1JwQ2FhLVdETTE3ZW1JZi0xX3g2aEJJQzFTcGlIb1Y1RDY3QXF4MTRRYWVkdFNsNUJYUmc3Sl9tTzZKVGxyMWdhNlJLVEJtRUpTOFY2bw?oc=5",
-   "fecha": "2026-12-29T20:25",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Iraola visita mañana a Emery con un Liverpool mermado por la gripe",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkxYeUxOVGJNekpVN1J4ODA3SlRMQUZQQ1pvRVIxYllFbk15WlloZlFaLVhfWHZzVHQ2dW44TFlNcnhtWkRWMGd0NlJJdVZaOEJFajdUMFNqRlJwQndSXzhJcXNma29fTkM0SGdRNW5JdzVndFhPLWNzYnJjOG5BVGhHME9zU0dKRllxcNIBmgFBVV95cUxNWWJ0b2FRUXZrUmZac3hIaEpiWm5KQ2V6R0QxZXZjRTVQNW5hbmVsTjRkMWxqWEMxeExrWHdsMk1NR2NwUTE2WjltUUwxdHFVQXJ3TkIybEowd29tR3RKRVZzb3JkcUpucURIZXVMdXF5MVJkbTMyR1FxUkthRnBHZ1RZb0VCbEYyZUpZYnBMcUU3WHNTM2s0TEFR?oc=5",
-   "fecha": "2026-12-29T19:55",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Alexis Mac Allister y su comparación entre Liverpool y Boca: \"Tienen un sentido de pertenencia muy grande\"",
-   "fuente": "Perfil",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdTAtQVBpZHhSUXA5R2hkellKdEhDUWJmbm9sVEVpTUExWUNFbVotMWUyS0c4dDQ3eEFsTzBXVk83ZldhaXdnWkk0OUtJcmhYbzZnRWF6Mzc1SVFiOHJyeHhuMHpaV2l0SkhaSE0xeXNLOWlFRWxNTEpPTHpMQkNMMHdqRm9GcFV2Z3JMMEI0clRuTHlNQ3lScWU2djcyUFZWT2dzMWpyNG1TQW1NSmxCZ3NKRmJhTDI0SGF3b0cyb3p5Mkl4aVRCdFJNNVdKQzl3eEZaUVk3X1NiTjhUdm5BSjFR0gHnAUFVX3lxTE9xbUhpVWdGdnI1aHFjS3Y2czY2Rkd0OGtMQVZ4UWR5U0RnZ1ZCVXpEaDZBOVNOZnYxY1pyVVN0bDh6czZZZFplRmQtckQ1LV9ZX05IWElyWmpTTkw5cmlYT0plMUstLW5zWndNODJVX3B2ckl3N3I3MGNUQ0JiUmFBSGxWeUVLRFZzRDktRHVBQnB4OWctQm40Nll2OTVIRjJYLUFsS0lDcXV0UVpaOXFHclk0WmRBNGVzdTJrSzU3TkY2NHBneWt4V0tYaHFiVUJoZVdNRThUQnd1azl4Nl8td1N5cC11Zw?oc=5",
-   "fecha": "2026-12-29T19:40",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Djylian N'Guessan llegará al Liverpool en enero tras su paso por Brest",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oVS11VmdoVVlXZDBpTzBRX09NMGtaZ3hMYVRJTkFrbmlWWUpVQ0trbmw5ZWtoLWd5eUhuZE1HYXBaSmZZNVRNOS0xRFM?oc=5",
-   "fecha": "2026-12-29T18:56",
-   "equipo": "Liverpool",
-   "tipos": []
-  },
-  {
-   "titulo": "Internacional de Bogotá anunció el fichaje de canterano de Santa Fe",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQUNaWUpCanQzdzY0RVBpTDdvbHM2VVNpT21jTXpFQkNaZGx6MGIwT3NMSzZObjFsVHNhb0daeC0yS2FFMW1NRi1BWVlUWGRVNkdVTlpRbDFWb3BVQklVLThiV2Qyc25uY0ZWU2xBVlhTOU9LN0FyQUxpd2ZpQVUxSHl0MmRQU21QTEtrbDVPRWlCR3ViMmh4WFEwT193cEszQnBBZlNVVEFMQ2pFQkMzZDZPS2FiX3E4MkpjcWx5V2dyNl92?oc=5",
-   "fecha": "2026-12-29T18:55",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Chará y Yairo Moreno estarían en la mira de club del FPC",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjJ3S2FMTzIteVBrSjgzYXRrZXBTT2tEeGdfVnVuZ09nT2pxdnRGcm5nT2hmVGtjLXo0Nm9RY1FCY01GOGRkUllSZmljcjhSMWJJMExXbWxyLU8zcmVYZGp0NWVfdGhNaWsxQTd2TmVjUnhENXNiY1U5VGdhRzlJcVI3TllvLUZ6aGZxdFhfZ2w2Y0JMdG1ZTEtmc2g5c2hSZTlkRHZQaXh3Z244a2hUZEZXT0xTZw?oc=5",
-   "fecha": "2026-12-29T17:55",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "¡Polémica! Yerry Mina queda fuera de planes en Cagliari",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYi1xbnBWOVU0Zl9qa1B1NzVCVmYtOFVCVTNUYXVEaTdjSlg2UHB5Y2VjOFRNSTE3eFFsTGxQUVdvYkZnTUpudmVWbE5GUk9NVkRWX0wybTBaTmMzTHYzZ3lQcDZySmFDLU05c2FMZi03bDZKekRvMjJVTUdSYTBQY0xTUGI3NUZiYVhwYWYzSEY4Y0ZsXzZ1b3hyM0hyb1BtZXhZMmVCd1hEaUhBc2lGaUc0TWt1dw?oc=5",
-   "fecha": "2026-12-29T16:28",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Aston Villa quiere seguir su racha positiva ante Liverpool",
-   "fuente": "RPP Noticias",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVEo5VWQzSWRoQkZaWUtuNHpyaFZScnh1bXhVOG5KbnJZLXdncG9NMWNVSzNleVl1SWt0M053em53ZGFYTVNwcmdoa3J3b2Z1WnBrbWxjb3NlTm50RkxqM0YxNlY1OWtubFhaVHNmNmhJNkdiTHR0VlU0YXJweFlobGIyZ3hCVXJjYTBYTjZYZHlCZUlFYWJDTE5WR1BnY3ZqRDdiX1NkSVVKakduQWVGMnFlOWNuUW85aGtXTUFsdXdhY1MwakV0VmEzMEJHUQ?oc=5",
-   "fecha": "2026-12-29T16:19",
-   "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Estrella del fútbol australiano muere en un accidente en barco en un río",
-   "fuente": "Teletrece",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWxZQjAxbEluNS0wS1IxRTM4NmE3Z2pKN19SdmN1eGE5bnVNTjZaUEdyV0hIbXItd1dZRGlWZVp6RVRtVFdMVUZmbW5kOS1XRnp0YjVoU29ybXN0WGpSZVZWZUFsMGVGb192Z0Ztb200b1lkemJuS084YzYzWWcxTUQwRDNxcWlEUnp1bDFuWER0OFhyMC01UHo0eVB2cDQxUWFPRmlxV0JPdw?oc=5",
-   "fecha": "2026-12-29T15:58",
-   "equipo": "Aston Villa",
-   "tipos": []
-  }
- ],
- "1557545": [
-  {
-   "titulo": "Donnarumma, con tres errores graves en un mes, en duda para el duelo del City ante Everton",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5weFlod0NYZlN4MkZhX0dJVDlqTmpMbm9nWEo2RjF0MkRZT3pDbktiQm9DZ2hRTUwySmNfR2pjMkhIbW9RdUxycTU2ekRTeG8?oc=5",
-   "fecha": "2026-12-29T22:10",
-   "equipo": "Newcastle",
-   "tipos": [
-    "duda"
-   ]
-  },
-  {
-   "titulo": "Santa Fe presenta dos bajas inesperadas para 2027",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0ZPbWNXVWd0aVBKSFdiTWt2T29LYnR1dzhJdXh0MTdFaU1xd0owOUI5OXJEZHRkWmxmcXZ0NDQ2T3FETEZNUTE0a2dycnR5dE5SRzV1SGlzc3FKRTVEQVN5bktVamJxSTdDXzlPdXBadXlIV1J6RF9wN2NlTGF4dWViajB6SVg2cUMwMS1vN1JsTlA5bkUtM05qd05kaVQxeW9adkV3bFFYSEdr?oc=5",
-   "fecha": "2026-12-29T17:01",
-   "equipo": "Nottingham Forest",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Pochettino evita mirar la tabla mientras el Man Utd lucha por salir de la zona de descenso",
-   "fuente": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3Ntc3ZPVHFKUk16TURxZ3NPMnRVMnIyYzd3M05sRndhcVdXa2V0T1JEanNUZXB4aGJtb0tQSkZLYzVhQkVad1BWOGcyTUdBdUtVbXpwR3plbWFQX3J6MEMwdlJZUnJkenQ0R19sd29WcEQxTzBoMEpoaDJkTUR6bi1YWWtYbEpUcE5rZkpCMnhDeWM?oc=5",
-   "fecha": "2026-12-29T16:51",
-   "equipo": "Nottingham Forest",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Resultados y calendario de fútbol del 28 de diciembre: el Manchester United escapa de la zona de descenso, el Arsenal pierde puntos.",
-   "fuente": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejNEUzBGMU9zX3lUN3U2Y1R1TnFTeVZMRktsUmMwdGRsM2ZJNldHeksybTVlR2RqNDkwQXRFbEFWMW5nVVVJTzQ4Wl9KQlZ6b253aGIyQ1NNaGl6T3BiM0JOTDRZX2ZGbTJiaHFCakJoWkJTRzd4aTNQdFkwdHBhZVJHcks1U2htU2IwY2N2Y0dDQkd6X01kbm1obWxfd2pjYmVHNnVRYldaS00?oc=5",
-   "fecha": "2026-12-29T03:38",
-   "equipo": "Nottingham Forest",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Arsenal empata 1-1 con Crystal Palace y su ventaja en la Premier League baja a 4 puntos",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5TmE5a1B4TVlzNVhfaUZOdE44SHRDbThMYVptTXd4MDlqS0ZURzRucGpEY25aMjBwYnVvdVhFMFlUUTQ5THdmYjJkRjZNMDg?oc=5",
-   "fecha": "2026-12-28T21:18",
-   "equipo": "Newcastle",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Manchester United sale de la zona de descenso tras victoria",
-   "fuente": "El Mañana de Reynosa",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlMtSEpTRmlzNFlyVXFQZDRxWEhSYjR5Y2dSLWVCX0ZhSTVqVEhxLWlIRFdva2F3dkpfWWhFbjZYMWdGZTFUc0ViQ2NtUkpQSW11QmZqRHRjbElwVlZwU3NjNDItTHdNY0Q5M2g4LVg5MUpRMG91a3VrZ0FWUmpDZ1ZKSWtJRHpOb3ZhWmk0VlN0Y3I4X2FJZ29FcWJ5c0xtQ3AxNU5n0gGrAUFVX3lxTFA0dzdqNV9ZV25BS1JXTFI2cVg3RDJlU0ZaY1Y2QjVQd2tHS0VHek1XN3VDZmRjN0JFXzFuQmRhVGVETWJHYTh5T2VBWmpTMDkxNFlvVWtTUWlpcHhiU1p1czNqRG5qTV91MndYemUybnJGMVlWMzlzalBoVGlkRFNQUzZoRkNpX25XUXRxOEU3cnlJX3k4dF9JR2JHWUFWSXZiWGRLSVQ4X0xPTQ?oc=5",
-   "fecha": "2026-12-28T14:07",
-   "equipo": "Nottingham Forest",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "Gazzetta: Donnarumma da el sí al Inter, pero debería bajarse el sueldo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QeW9KdDR6d2dCUWRYSlk0SmpZdXhObGZGWDhsWVN6YkpZS21FRUNnVFE4VEI5NlhnMFh3b1NaLXp4dTFoalRkc0l5M19fN1hPRndHZ3Fjcw?oc=5",
-   "fecha": "2026-12-30T01:05",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Gazzetta: Benfica y Nottingham Forest intentan robar el fichaje, pero André cumple su promesa con Nápoles",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DUlcxV0pRVVpWd0lvLVAyeEpjaXVTWklVX21TYW5lQWVLNklZdzg5SEhqa2UzZ3lZTVlYb2Jsb3NLRU9BbVloMFlzQjdDWUpWcEFSTVBJUQ?oc=5",
-   "fecha": "2026-12-29T22:26",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "Kike Salas, único 'intruso' en el once ideal de 2026 | Zona Mixta",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZLVlnVkxpSW5WNUcxeFZER0ZNbVFyZlRPVVloY1N2a1hqUExURFlkX0VhZG54WWdjdHZz?oc=5",
-   "fecha": "2026-12-29T21:59",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Maresca cumplió su advertencia y borró de la titularidad a Donnarumma",
-   "fuente": "En Cancha",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGFLejRVWE1BQ3Y1dDBlYWY2OElpODAxR0ctZjRFZmJlejdIN2NqOHVoZEo1Z2pUemhfSmw4N095TjExWHVSbVlTcXRKV0U1b182X2NhTTRFb0VqbjNycWtiY1hxREtwdzRlaXFJRlBNQTRsZDcyNGJGb3pfUFpXN1JqeUR1SFk4WmJhZ1NYeDJ4MF9IcVdjcUtkMG51MXVubUh4U1hmeWhpR3JD?oc=5",
-   "fecha": "2026-12-29T21:40",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "La Federación de Fútbol Chilena asegura que no se ha realizado ninguna oferta formal a Pellegrini | Zona Mixta",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvQUJiVnUzUTV1Z1FVWjJIbVhSOUt5QnhJcllPM1hQVGM4NXJpOERDT0h6R09MMVZkYTZZ?oc=5",
-   "fecha": "2026-12-29T20:59",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Campeón con Bucaramanga regresaría a la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzBiWUVhaEVqVC1QTFZCX0hHeV9vc2dReTRPbkw1WktreHRKQk5wR195LTltLU9RNjlwNW1yTlZzLW0zbkgyRGlQYzNoWE9Fekg1Qjh2djdrTjJBbnlFbFZ5V1JwQ2FhLVdETTE3ZW1JZi0xX3g2aEJJQzFTcGlIb1Y1RDY3QXF4MTRRYWVkdFNsNUJYUmc3Sl9tTzZKVGxyMWdhNlJLVEJtRUpTOFY2bw?oc=5",
-   "fecha": "2026-12-29T20:25",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "\"Todo es posible\": el mensaje de Pochettino tras el triunfo del Manchester United",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLNEUtTmxTRnhPa3hwZW8xcDgzc0trdld2eWZkeTRkS1JDNW9ORzJ6VkVJOUE3S1pUMFc4?oc=5",
-   "fecha": "2026-12-29T20:21",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "El Manchester United pone fin a su mala racha defensiva con la victoria ante el Nottingham Forest",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFRfRHNucUVpVzFrM094V19HNnRDMmlMX1d4WEdkaHA3cHBWV1o0U3lybmo5ZUhoRmJXb19odGtNcmp0dzUtcXlHTHA2UlpYbmNVOUxrT0xRV293TnVqaEtoLXBKYUhsdHo0OG9PNjRsVDlaNkpRdTNzYkh3T2VfWjE0Q2prYnhDNWNrYzY3MWlEUkpFeXhFRzJPSFhCOUh2YTlURENLdUZlZ3Z6WWw1RjM2WE5aeXpNbUlRR1dQRUdfZGIxSDRjM9IBzgFBVV95cUxQaDJxZWlNMFVsYkNUZzZmZW1MM0dUVHROUk1GQ2dON1dkZ2xwaWtxRnNhamhoczVTRlM2dHl1dVAwZDJBLUgtX3FjbkRSa3JDY3NublNSRUZfTS1Lb05YcG1VX3ZjMGNUd01TcDRYbmZvN2pxX1hJSDRTbWxfVmdSWGxhV1RfVU1YcjhJZnN3bHNVYWx4dTU4UjFoVHZxRjBBbGdGZE4tQ3BCTlhiNjNLVlRUVEpRblFhdUs4OENWU2dPcHJ1cUVWaUdfNTRUUQ?oc=5",
-   "fecha": "2026-12-29T20:05",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "Chará y Yairo Moreno estarían en la mira de club del FPC",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjJ3S2FMTzIteVBrSjgzYXRrZXBTT2tEeGdfVnVuZ09nT2pxdnRGcm5nT2hmVGtjLXo0Nm9RY1FCY01GOGRkUllSZmljcjhSMWJJMExXbWxyLU8zcmVYZGp0NWVfdGhNaWsxQTd2TmVjUnhENXNiY1U5VGdhRzlJcVI3TllvLUZ6aGZxdFhfZ2w2Y0JMdG1ZTEtmc2g5c2hSZTlkRHZQaXh3Z244a2hUZEZXT0xTZw?oc=5",
-   "fecha": "2026-12-29T17:55",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Everton y Man City por la Premier League: formaciones confirmadas",
-   "fuente": "Bolavip México",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjBoaHMxRWlpNzdvV1UzZ1U4azgwQjJWZVRkMjhOSnRXLWVRVDRFNHFEQzgyZkp4bGZrRkJacHJDZFFEQzh4YmM4Qy12bG1IT1c3TXV3QjRfUVBaV2JJWmxGMHJlQkQxSEVJYW9yVUdpSkJHWnp5bFVvSVNmelZsZl9LSHpDMm1WZXlJcFA3YlNGUEhxRWxpdWhOMDJpUVFNcWltdGlmTzlZOERwMW9rMEc5bGpROXNpLXdXX214RdIBxAFBVV95cUxOSVU1OU4wZ25jbUVYZXJaNzBmVHFHS1BhS09ldWxmZmU5MjNZV0Fjc2plNy1JdHM5VEtPekVITllJRVpBSDB0WmRqcnRNcUdGd2oyRHpzRjFETmVuNi1PVC1hWDNEWnJfUnJjRFFRVDdWQVFtT0luT1l6YVdfNTlPeDUzVmlpYjc4eEhyaTNUYlpCNW9sT2dMRXltX05uX1FLbDlQUVdKc0pUWVlVVndXVThUYV9FNTNPSVdzZl92dkxEeTEt?oc=5",
-   "fecha": "2026-12-29T16:21",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Everton y Man City por la Premier League: formaciones probables",
-   "fuente": "Bolavip Chile",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRG5PUFJvX2V4VmxVZHpMcFJPZ1FQRTBPeks3dmVMb0JIdjhfWjlJN1BVSzV2bDFINGRQTXliUWpBRXJJUWkzMWZTVFdHYU9fVlB3WVAzbVpoTXVQcVdHa0gyUFBkd1BGZGNDdS1mbGZLNkJ5SVlPOE9aUVpnRE96c05uODRzZmxBVThQellVeHVBMjNwdnY0X2FrYnpCQkhtZTRaRTVRZ0RwNUEwZUEtakFpc21nd9IBuwFBVV95cUxPR0dSMTJOeExBd0l4N0Q0bjJyclo3d09EaUYzbGg0OTNReTVIeGNfZmhWc09YRzdnc3ZkNHhBaEZHbTNKdHJkb1JkbWJiMmFIZjFoak5vTUpUb3Y5TUFaQzg0ZHZjemVQOEdyN3gxNlk2ZFdlaS1TM2k1VTE2QTRhanN5ZlY0cEhRLXF4cUY5QWpjUEoyTTR0ZHhHTHpRaFdtekltRVVuVEpfbjFBU1MwZlAtd0FOUTRqRzMw?oc=5",
-   "fecha": "2026-12-29T16:21",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Fabián Sambueza sería esperado por su nuevo club de la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR1hWYi0xRHU1TU8tNlBNZ3Y4cHZKMXE0UlJYd3dTaDRMclFIamFfYzVaOE9YY3pXQnZRRUthRkstelkxV1g5T25kd1ViNTlHSWJ6bjZuM1ZTbDY4a2NyZ1pJWTgyck1IcEJwZkxXMUwxUGxZMWhCSFQ1SllpODB2MnNHWDJSNkVFbFE2QUhkbGlTUFREbzZDU1UzanN1SHNqdkhCOFRBUFhlbDFlZ0Jna0VJQWp0eEZvLW1Da3NNX0YxTlU2?oc=5",
-   "fecha": "2026-12-29T16:00",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "River llamó a Nicolás Domínguez y el jugador del Nottingham Forest brindó una respuesta",
-   "fuente": "Soy del Millo",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWdXTm1xY1BOWUVFUllwdVdxVmFwWHpvQWxCOXN6b0lfS1E4Q0hpMjZoM3M2d21hcFY5bFdqWVdPcVpPX1ByZEFVZzBYQkcwcWR5RUdPRHdJWDhDaGxGRmY4SjNXMzZRb2tDZ2ZZeWZmMmZhMVdfTWVBU2xNRDFYdmk0QjR5c2hDNlQzUG1Bcm9maTlXTWNPdjZIWm5HeWpLcnFLMUw2dmk3NFFsVWFiSTRHMzlUOE51RGk1aTJDVkhxYnc?oc=5",
-   "fecha": "2026-12-29T15:41",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Nottingham Forest se enfrentará a Newcastle United por la fecha 18",
-   "fuente": "RPP Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUHY5WEZ4RmxkaldIdDg1QzdoVm0yZGtXQkZGeXlXNDA0akRTWmN2TlR1dVBreGpaNTZtUlUtUDVLS1RMaXBhbXJ6dXAzRzNISlhHV3hRQU5laFVFLXI5OENOa0YyclF0dUNMZUVJSjVoQ2NTUUNHdkVEeVJmcTBObEZ5c3l4M3VXclQ2Sy1aNWVJamNIdjRtUlNTM1JCVFBiVk5hY093Ri1STksxQVVpRFowN2hQVXNtZmsyaUVqVkNxQmduTXozdUZyYXJuOXF6TmpGdGdNaTQ?oc=5",
-   "fecha": "2026-12-29T15:39",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Newcastle - Nottingham Forest",
-   "fuente": "Flashscore.es",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnFJNkNfUTZoMnFNbVNaaVVOT0QydkxmSGFodkI2U0tOLWZpWUVKOWtSRGJGY1VycUJfUWpYOG9JMEtZSWcwMTNsV3J1X3ExLUM1QXVpOWZxZHFMbE5XQVh4OG5xaGpIZWJuNkUwMERtV1drdmppUXE0enRwNUJRNHlXQ3QxVDg?oc=5",
-   "fecha": "2026-12-29T15:13",
-   "equipo": "Newcastle",
-   "tipos": []
-  },
-  {
-   "titulo": "Kevin Londoño fue presentado en su nuevo club tras salir de Bucaramanga",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0RNSGNscmgzU1dGMEZ4aHNMZXNsU2hDS0hYbDdkdzJhTXBBTU9BTmpGV2l1djVSalFETWg4Sm1GY3R2WXZYMEQxaFJmdERJYmJyaktTWS1ua3NOV1VkTnBfcUFMTnBqUzdlUmh6NXhtc1Z6ZnduZlRoX2dFUk9mZTNsbkgyUHdVMGVvaHR3emUwd3lvOFF5TjBtUG5kX1pPVEE1Z2M4UFpMN3gzSkptMUswYU1xWC1ocTlKTTBBN0E4cGxma2RQSHVB?oc=5",
-   "fecha": "2026-12-29T15:02",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "Matías de los Santos estaría cerca de un sorprendente regreso a la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLW1xa1Z3MGpXeE5JN3FrNVdvdXo3ajlIQjFVTGE4My1leUpqanhGUFFGbkUyQ3MxT25IeWJpNUc2bDRPU2tSOTRHQ1AxaTRHYXJWdUQ0aFE1emcydVhWOGduTnRWUk5abWloYTZCcnY2SVgwYlpTRnhNVHFwczBWbkhYVjl2RGZPZGwtZkczN25FT0o3aXpudzZHelN6bWwyT3VxT3VkQmlrdFZhWU44eXlMa3ZYWWJxUXFtZDhMY3pjLUk2cC1uU1BoSnF3NjhxRy02dg?oc=5",
-   "fecha": "2026-12-29T14:30",
-   "equipo": "Nottingham Forest",
-   "tipos": []
-  },
-  {
-   "titulo": "\"Me llamaron de River\", juega en la Premier League, lo quiere como refuerzo River y confirmó contactos",
-   "fuente": "El Crack Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeGZPdmV5a1Z3cGwzSW5OTGwwUGtDYVg3aWlhYUlFVnkwVExrU0VWNzYyTmt6V3lTOGxzaG1RXzdVQi1ybTA4QVYxNU93N3RQaHFpWkVSRjFRb3FUN2k0RVRoNWFqNmktMk9CMkVSeWRVdXBhc1Y5ZV9LR01fUzJva1JlN0ZXUjRodGU1MWdyMk9uOWU2bkh0WDR4UXF0SWdZaTl1NDY2cGcyN0xxUVJsaE8zajBnSkxMNzhkcGRZc0pOanFNeENYUTFKZU50VHc2NDgtNkdheHM1WjBrbk1ObHpFYXRGMjJ5LTBr?oc=5",
-   "fecha": "2026-12-29T13:49",
-   "equipo": "Nottingham Forest",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVM5dEZ1SDRhV2Y2Mm84ZTBwQXY0V20tM29TOGFHYXFqU2cxUDNyX1J3QnBuWGVYRnM1SDVlMGZrTG9lZzNPLUpCbXhvckdoZW9xU1lfZU1XeG1jek1aaUs4MWxNMEZBUEhCZjZNVjMxbXA0RlRHdmhNSnhIbEV6NlI3eVJnamhGanQ5RWlKRl92YXdBTXZ4Vmt0a3RLU2ZXMjBSZUFMYw?oc=5",
+   "fecha": "2026-12-29T09:24",
+   "equipo": "Benfica B",
    "tipos": []
   }
  ],
@@ -1344,7 +986,7 @@
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0ZPbWNXVWd0aVBKSFdiTWt2T29LYnR1dzhJdXh0MTdFaU1xd0owOUI5OXJEZHRkWmxmcXZ0NDQ2T3FETEZNUTE0a2dycnR5dE5SRzV1SGlzc3FKRTVEQVN5bktVamJxSTdDXzlPdXBadXlIV1J6RF9wN2NlTGF4dWViajB6SVg2cUMwMS1vN1JsTlA5bkUtM05qd05kaVQxeW9adkV3bFFYSEdr?oc=5",
    "fecha": "2026-12-29T17:01",
-   "equipo": "Coventry",
+   "equipo": "Brentford",
    "tipos": [
     "baja"
    ]
@@ -1401,6 +1043,14 @@
    "tipos": []
   },
   {
+   "titulo": "Vinculan con el Sevilla al jugador que marcó el mejor gol del último Mundial",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1B6Ylkyd0J2TjFQbHdJckpuMTlHTk1ZWWhZRzhyQ1Z4aTNjR0t1TDQ4UTFGOWdRb2hiOFRYWEdHdFVaSXBWeGhkTDZtWkRLcGtvR0ZGSS14YWxwNllTbmRMR2szNmQ4bmRDUG1jT1pHR3hTV2hRYzFnYk1taHgyTzk0SGQ2bWpTOVotTzdPc0QzbHhzX2Riekp3V2VjdVY3bkZkNDRFd1VlSU1XaEFJM0FLZXBDQ1EwdjhwaFhtX3Q?oc=5",
+   "fecha": "2026-12-29T20:40",
+   "equipo": "Brentford",
+   "tipos": []
+  },
+  {
    "titulo": "Campeón con Bucaramanga regresaría a la Liga BetPlay",
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzBiWUVhaEVqVC1QTFZCX0hHeV9vc2dReTRPbkw1WktreHRKQk5wR195LTltLU9RNjlwNW1yTlZzLW0zbkgyRGlQYzNoWE9Fekg1Qjh2djdrTjJBbnlFbFZ5V1JwQ2FhLVdETTE3ZW1JZi0xX3g2aEJJQzFTcGlIb1Y1RDY3QXF4MTRRYWVkdFNsNUJYUmc3Sl9tTzZKVGxyMWdhNlJLVEJtRUpTOFY2bw?oc=5",
@@ -1413,30 +1063,6 @@
    "fuente": "Goal.com",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNak5HUEE3YUY4aUJwaVNXV2JGMmVZVjcydGkzR0lUODdNZDNuRlR0NlNfMGN0M093N1NrVlgyRjFiNWNQWUFieFZEc1pBU2thUnRweWJ6YTV4Q0pYTmZGTUFQVk9qaXVfdGJPVDJka2xySmxIS1BWbDctNk56TDMwRjBPZlN6akEwcnZ6N0V5di10bkxxQ2RhdjRNdkVLdUZHSlplbjk1MkpHb2I3RnJwY0t6ZDVMSzV2UWFXN0wyN0p2alJQZzhkZWdIa3V5Zl9qcXVUYktXaU1mSHpXN3I2bDhMbm91QUx4blZLZzgxT0FYaFQwd2JpaTltWVJza19zUlJYdmtoYw?oc=5",
    "fecha": "2026-12-29T19:53",
-   "equipo": "Coventry",
-   "tipos": []
-  },
-  {
-   "titulo": "Independiente Medellín anunció la renuncia de su presidente",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXBOUnRMZjN2NjZJbjE5V0Q0WFdNU3Y5SVEwY1Y5MlVyYnMyeWRhakQ4d0xkUkRRZG1XdlRBcDc3YTAyc2RLSTNmVDU1ODFHUkJsVmxEUmUzT3c5VmFtX185ak9mdl9hckZWNHByUG5weWNwNXVaLW1hcnRGU09UdWNwS3FwbHJ6WWtkMDJOeXFieDhqeEFpLWU4bHVMYlE4OXJJRzlrM3FSaERJNjJONTlEWWpqTWxBZmc?oc=5",
-   "fecha": "2026-12-29T19:47",
-   "equipo": "Brentford",
-   "tipos": []
-  },
-  {
-   "titulo": "Independiente Santa Fe abre la venta de nuevos abonos",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY19JVlhYWUhIWThuQ1pudFBjM2g0WVF4Tzc3NWFGVGdILXJQVkFGd2pVeEdOc01VWGFmZkp3TlRRQ3VYNGl4R2Z5WEU5Smp1SDh0YzZ0X3hHWFI3ZDhZSE56bUc3UVhLeDdUY3Bhb0JYXzBDYm1oZkFpT1Vvd0N5Vk9kNmlVVndYR3hxM1l2dWlCYU5JMDY3OERZeUZybEtiWkU0aXhzSjhiUHJUNGpZalZn?oc=5",
-   "fecha": "2026-12-29T19:28",
-   "equipo": "Brentford",
-   "tipos": []
-  },
-  {
-   "titulo": "Internacional de Bogotá anunció el fichaje de canterano de Santa Fe",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQUNaWUpCanQzdzY0RVBpTDdvbHM2VVNpT21jTXpFQkNaZGx6MGIwT3NMSzZObjFsVHNhb0daeC0yS2FFMW1NRi1BWVlUWGRVNkdVTlpRbDFWb3BVQklVLThiV2Qyc25uY0ZWU2xBVlhTOU9LN0FyQUxpd2ZpQVUxSHl0MmRQU21QTEtrbDVPRWlCR3ViMmh4WFEwT193cEszQnBBZlNVVEFMQ2pFQkMzZDZPS2FiX3E4MkpjcWx5V2dyNl92?oc=5",
-   "fecha": "2026-12-29T18:55",
    "equipo": "Coventry",
    "tipos": []
   },
@@ -1473,6 +1099,22 @@
    "tipos": []
   },
   {
+   "titulo": "El Racing toca a la puerta del Real Madrid por Endrick y su agente insiste en el principal obstáculo para su salida",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2lrbjUzN3E5TXpJTHN0TEw0UlFaS005bW5QNFF5b2dyOUl3RlNPQ1ZWZ0ZBUWFET3B4VWlKaldKNmhwa0h4cHo0N0xzZmh1bnF2alFZMnJNWTlXbmp3RU9DNEN5N3d0YU9zcktuWFBOM3hrTXRKRWp4MnZtLXdna2xnV2pua0JmWDlJUWtzdllGYUJ0akJlVEN2TnlPNjl1b1hkZkt4dXRPSG4ySWJSdDI0MU13dVdrSjl6YmI1dnFRcm1vamY0NVYyQy1tRU4tdTN5bG9vYU5sVDNLRWpjOUhrNkQ?oc=5",
+   "fecha": "2026-12-29T15:36",
+   "equipo": "Brentford",
+   "tipos": []
+  },
+  {
+   "titulo": "'Imposible sen ti': ABANCA calienta el Celta-Dépor con un spot que toca la fibra de cualquier futbolero",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1c4b3NuVWkzZXZMLXRLTEpwRVlpZ3NiSDRnci1oQ2oyNGEyVmR4ZFMySUdZOWRJYVhPTGR4REpVZWhzeDZJclpKcWJmbDUtQlNOWTIwcFBTZko0QUIzQWVNOXlsUVBhQ0lZaFhQaE1RdjRYZkVxaERSX2R0cWJ0R002a1BKN1h3VEVrOTRaa0Vxa1ZMRmpSMElvMDlaenU1NW1CNHUtZHhOMUI1MVFFMWxyM29KVTJm?oc=5",
+   "fecha": "2026-12-29T15:14",
+   "equipo": "Coventry",
+   "tipos": []
+  },
+  {
    "titulo": "Kevin Londoño fue presentado en su nuevo club tras salir de Bucaramanga",
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0RNSGNscmgzU1dGMEZ4aHNMZXNsU2hDS0hYbDdkdzJhTXBBTU9BTmpGV2l1djVSalFETWg4Sm1GY3R2WXZYMEQxaFJmdERJYmJyaktTWS1ua3NOV1VkTnBfcUFMTnBqUzdlUmh6NXhtc1Z6ZnduZlRoX2dFUk9mZTNsbkgyUHdVMGVvaHR3emUwd3lvOFF5TjBtUG5kX1pPVEE1Z2M4UFpMN3gzSkptMUswYU1xWC1ocTlKTTBBN0E4cGxma2RQSHVB?oc=5",
@@ -1497,6 +1139,30 @@
    "tipos": []
   },
   {
+   "titulo": "Cómo conseguir entradas para el Coventry City en 2026-27: próximos partidos, precios y abonos",
+   "fuente": "Goal.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOVd3RkROSXJMdm5vUkpiMDk3R04zZFlfaFlfOG40dGN0RTl3R1ZuRVJCTFFkRTIyZG5sTnU2Rl82bHZPSC12c3Q5R0h1Snp0c3lvZG1KWi1sdnhTZ281cHVIUEZpZ3VrNHd1a3BPbzdMT05GcGRfbl80VFp6UjV5aU9nV21BNlRidXg1R0ZjRUF6VTdTbFZtMlN5RkhEeXZLTkNDZmZSaHJoWUVUVDVZaVc3MmhGTm95dksxemx4cWtJVVppWklfbjdENVQ5N2MwRTJuYmctUTNZRUZHX2lXUHFMa3NEZGdkR2lpNXZnVVV6UFFPRkE?oc=5",
+   "fecha": "2026-12-29T13:37",
+   "equipo": "Coventry",
+   "tipos": []
+  },
+  {
+   "titulo": "Héctor Bellerín toma partido en el ataque de EEUU a Cuba: \"Trump sí es una amenaza\"",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXpfWHdJUFdwVGpEcXEzc3N3WUpQSHZVLUE3UVcycml4OHhHR1JEeF8xaGZMMFhNMG9jcUxSbnRwcDRLSXM3Q3dkNENnRjhfZTJEOHJQQ21OVEJ6OVZob1VHMWhnc25vcE9iNzVORWl6cG5yS0tCbjl3aGdnVGJCTzlOeTdQTko1ZkJlSm1pY3BrbUE3Qzd6TkVzTV9qTXNIUmg0b3NMTUU3N2FvYXhzQzhtVkk0azN3MHh0QUt0N21GZw?oc=5",
+   "fecha": "2026-12-29T12:22",
+   "equipo": "Brentford",
+   "tipos": []
+  },
+  {
+   "titulo": "Vinicius, desgastado por los pitos del Bernabéu: su salida del Real Madrid en verano gana fuerza",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTB5c2kyLW90bzN4eUdydDg4b3JjeHZIZmRueDVpTHNTWjdKN3N0T1daUVNJTzNNZ0N4MXA2TFhPV0FJYjBCUzRla2RDMjBMbjBhZHc3ZE9JTk9SZjZkSG5XRGhJSnZkZWlpY1pjQTZaNkVURC1DWGxzdjRYQ052M0dyQlZrUnlkMHdwdUJKbUpLSnVHNFhXcXo5VWF4SG5DNGk4T3YxanQ5eXRTYXlNb3VsSml5VWdjQkcwb3JaenRDdk5vQXV3dzNuNzJISHk1cFFIdmxkbUNyZw?oc=5",
+   "fecha": "2026-12-29T12:13",
+   "equipo": "Brentford",
+   "tipos": []
+  },
+  {
    "titulo": "Fernando Soriano valora dos escenarios por el último fichaje del Deportivo en el mercado",
    "fuente": "El Desmarque",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2hkV0pQSUtLOHRSVkF1TEQ4SjFxTXlDT3E2UUNtMmVEbXYweUJxQ21yWjlBSGowS25JT1hoblRXdF80S3VLN0pYd1hrRGpBRGcxaFg4RE5CVTJZQ0NoM1VWT0JmTC1RSGJLMnl6MVZ6REtvZHBJYl9qTnJadWNTdXdfNDd0LXotemxRSHVaMzZwTjdFdW9lUG8wMnZhTTdYZnlNOFNndWZtNFRaM1VlRnV3d1JWSjNZVnJRS2Fvazg4T1BpQVpUOEpQbUJEZmdLMEh6UHN2ajRCOWIxeXY5Q1l2ZTN4OF81eXFIRFZKN3o5dw?oc=5",
@@ -1505,35 +1171,113 @@
    "tipos": []
   },
   {
-   "titulo": "58 meetings without a top-flight clash: Coventry and Brentford open their Premier League chapter",
-   "fuente": "alsaudinews.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON3ZENUVoSWhpUE5XN0ZhbE9DUmZwQ2xHSndzRG9XQkMxNE9EVXFmaEMyMElLVml0U2VjOFpwVDNOS1VUdnZQeGNBUEVaekpmUjZ0cV9YSTJaM2FyYzVGLS1VenJ3T2pYclFUUENncWdHY0tLcEpKYllwbnpnX1kwa2cwczg0QXBQUlJUWHNOX01KRzl5YzJ2T3psazM1TkNOUmlpY3c5VEpqcXR2Z1hGNmxNZUE2elpsZFJJOXp0QzhKNnlhdk9odExxS3FWcWtfR09JZQ?oc=5",
-   "fecha": "2026-12-29T04:54",
+   "titulo": "Coventry, con 33 goles en 9 partidos de local, recibe a Brentford el 30 de diciembre",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2R2xfckt6V0dfTjFmaUN3V185dGtWSnRwSFRjZEJGNmRrMGZ1Q2hyNjRmaGpZNVlRYmFkbXNjUHBfeEloT2xjUlRKRlRZMVE?oc=5",
+   "fecha": "2026-12-29T11:39",
    "equipo": "Brentford",
+   "tipos": []
+  }
+ ],
+ "1575583": [
+  {
+   "titulo": "Raphael Guzzo, de vuelta y castigado: se pierde el Estoril",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzFBUkxMZWlYZnRkOTlRVzN1M0JUSmtfVkRRN1gzS09ZSlFvNFJqdFJITGZlWGdMU3NpNlpoVzcwZGFZaVVWYjJaQm5YclFhaHYwaWY5Qzd4RnVxR05YUkkwUU42Q3AzSHV4VVJNNWZmS3ByejZPeW1Eb0Rqend3NHAtNFptUDRuQmI5REFWMC1CaGpvaFBTbk14RGpXb2pvNXgw?oc=5",
+   "fecha": "2026-12-29T22:45",
+   "equipo": "Estoril",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Hamza Abdelkarim, lesionado, se pierde el entreno abierto del Barça",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92UEUzLWZPbzBRVl9sRWtYeU9iTkNCalRic1FFTjZQSXBPVjhEN3FyTzJ4d0wtNGxyQ0JtRE1jcjVoMzAzNWNnQ0RVRng?oc=5",
+   "fecha": "2026-12-29T15:30",
+   "equipo": "Estoril",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Estoril-Alverca, miércoles: el Estoril, 18.º con 6 puntos",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSk93dUVGdjZwZXVhZ0YwdGVqVTFCcGJfOW5YSDhaejNKLVFaQnhJZnpHX3dkSEZ3VEdwTlVjWDJrbGg5SzBHVThZS0tjV1VPa3Z4NmdVcndOWTZiOHdja0QxYmRmQmk5STZsaGtxMVVINWQzQklVTGRiSjZhWVpqZ2lhTWpmd1d4S3hfeS03alR3QThlWnRKR1F4SHoyemFa?oc=5",
+   "fecha": "2026-12-29T23:26",
+   "equipo": "Estoril",
    "tipos": []
   },
   {
-   "titulo": "¿Cuáles fueron los 10 jugadores colombianos más influyentes de 2026?",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTBSTWZWUlNMMTl0OXlJSEtZcllGVDhRVzZRcjdDU3JadEc3NWNpdnJtbFg4U2F4ZHhKZEo2ckVpdXlQbWpkRmdTX3lnSDMyU3RMZXp0MllyU3NkY0dpVy11b1IxbnI3QU00cmszVDk1Zjh3Sm5ySVhycFdOT3gzdmtBNmtPVHJRNEw4amVSVU85WlBRTDFMRm81eG1HMjZBS3VLWkFmRzlxaVJRTjNRRW83b0ZwcjhIbUlVU2VYYVU5TDQ?oc=5",
-   "fecha": "2026-12-29T00:46",
-   "equipo": "Brentford",
+   "titulo": "Idrissa Doumbia, ex del Sporting, llega libre al Marítimo hasta final de temporada",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94S05WaFVYZUZxOE9KdkRIZjFGNGh4Q29iZlZNSjJnV0xmN0Jiell0SnBBR2FxaHJyd2RwUDh4UnBSOWdscWhJd3YyLUhGMjQ?oc=5",
+   "fecha": "2026-12-29T23:06",
+   "equipo": "Estoril",
    "tipos": []
   },
   {
-   "titulo": "Santiago Arias continuaría su carrera en la ciudad de Medellín",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1hteW5ZMVhkR3pCNGt6YzlYbjVqV0xBSll3NG9XVDRoOGtXZ3R2XzlTOC1NeDQtd0FCSWdHSkRuUWp1U05ZYjg3NXBvTk41UWZnbmtrU05USTdfZWQxejVKMXVTWEtwQnZqMlJvYzAwcEtjRU5BdEcyV21IbkxZcnVfZGxaVEdDejlhcElaZ25yclZaUXM4aDNBSkdTX2Z6T2VLcGV4SDlvUzVZcHMwRlMxWTA3S1RacGJhR0F3?oc=5",
-   "fecha": "2026-12-29T00:14",
-   "equipo": "Brentford",
+   "titulo": "Kike Salas, único 'intruso' en el once ideal de 2026 | Zona Mixta",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZLVlnVkxpSW5WNUcxeFZER0ZNbVFyZlRPVVloY1N2a1hqUExURFlkX0VhZG54WWdjdHZz?oc=5",
+   "fecha": "2026-12-29T21:59",
+   "equipo": "Estoril",
    "tipos": []
   },
   {
-   "titulo": "Falleció Ana Gabriela, esposa del delantero Julián Quiñónes",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWpPTThCdHAwTU5lMmxCQ2dtelhlZkFtZEpXaXp4N3J1aEQxaDQ2VFlWeEdYazZzeFdYVUxicnk3QUpDd2RFZXkxTkpQR09lUjYxanlfa2tFSkhGSm83SG1sVVdUWjhOQXV1NFlXbXhiaUZWWGdmMUhTMFl0cXdEbXRoSnc3QlIyNG4xYjJtV1l3QmI1Mk9Nc2UxZkJJekg3bEEwSlJZSFFqUkp4X3hob2xObw?oc=5",
-   "fecha": "2026-12-28T23:48",
-   "equipo": "Brentford",
+   "titulo": "La Federación de Fútbol Chilena asegura que no se ha realizado ninguna oferta formal a Pellegrini | Zona Mixta",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvQUJiVnUzUTV1Z1FVWjJIbVhSOUt5QnhJcllPM1hQVGM4NXJpOERDT0h6R09MMVZkYTZZ?oc=5",
+   "fecha": "2026-12-29T20:59",
+   "equipo": "Estoril",
+   "tipos": []
+  },
+  {
+   "titulo": "Acuña cierra 2026 en su mejor nivel con River Plate",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tcFJuX0tVRWRtZzBORnZCRGt5Nk1QRWJLWWFLSGZ1NmhoU0lfaDd4VzgtaHQtT1pmSWt1QTU2ZXBFWFE0bmhLdjNwVV8?oc=5",
+   "fecha": "2026-12-29T16:10",
+   "equipo": "Estoril",
+   "tipos": []
+  },
+  {
+   "titulo": "Theo Zidane no cierra la puerta a jugar en Francia",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FQ2NsYVZGeXdCQ3VoSXBJcU9JN1p2UVFqUkR1dXRmSmU1MUNVM0UyMmM0ZENPMWxyTVFCLTdtZlV4OGlWbUFFRzVEQUk?oc=5",
+   "fecha": "2026-12-29T15:55",
+   "equipo": "Estoril",
+   "tipos": []
+  },
+  {
+   "titulo": "El técnico del Estoril confía ante el Alverca tras caer en Alvalade",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LRk00emZHNm1WQU5XLVZxUmVfdHJUVHc0YjFYdDZsTXBOekQ1OXhkZmFwb184M1NCZXNqWWhGYlJxYTd2VUQwZWhmcmk?oc=5",
+   "fecha": "2026-12-29T15:41",
+   "equipo": "Estoril",
+   "tipos": []
+  },
+  {
+   "titulo": "Benfica vs. Sporting CP hoy, por la Primeira Liga de Portugal: todo lo que tenés que saber",
+   "fuente": "dsports",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYVp6ZDR3T0dRS1YxdVBIZEt2TDl3TmZISi10WjFMdVJ5UlpaV01NeHZGMXQzUWthcTJ2RFdQbDkxR0hLTGprcE5FbXFvTlpGT3lCcEp6MkszdTJSeFRQdFd3R1FScklUVUFFN0U1VmVVbEsxV200eGlOLUxQMTNLX1A2VUlYcGZvNmZ2LW0xVVhPU3lkMWhURnF2dTV3MFE2RU5pTTNPQ2pqNWZUb1ROVFNLSXBzNmxRV0dXSDdNRXRPNkVaak00VHIzaGhXdFBNRWY4Rkk5XzEwQ0JK0gHiAUFVX3lxTE5sY21KY042UEFub0RuZTJyUnA4anpUMldSaUtnNHhHV0piVHEzZWhDZm5FLUtLdDQwZnhKOUs5Nm4zenlLOF9rQk1yQ2IzaENfUzVydzhobFZFeHlkT3o1UEMxYjV0SnVOYnNRWVRhYmYzaTVPZnZKcVF6TThSeDhlaU9Vc0FBSUcyRGlTQ1RvekpBR0kxWjNzRm80MlNEZmJuS2Vxc0hBX0RqMEp4b0kzSU1tMG9LQklnbzM2VzlOamlieUdqT3Y4djdmOVZUWk1FZDZOODNVQkJHSjF1MDJrX3c?oc=5",
+   "fecha": "2026-12-29T12:02",
+   "equipo": "Estoril",
+   "tipos": []
+  },
+  {
+   "titulo": "Estoril vs Alverca | Fútbol de Primera",
+   "fuente": "FDP Radio",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IT1N4R09BLUJ3MzN3ZkxLNGVUaWUyd0VTeER6c3QxUjRBbHNkcThkWEJFZzh1aVg0eGtLbGVhUEZvNTljcy1Xb1BYcnA0RnM?oc=5",
+   "fecha": "2026-12-29T06:13",
+   "equipo": "Estoril",
+   "tipos": []
+  },
+  {
+   "titulo": "Goiás acuerda con Patrick de Paula, tricampeón de la Copa Libertadores",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUG1JbVdUaXhaM1VCckpkZUMwYl9RZVdFdVRldE5sWUNYSV9CSHBOTEFIZGtOdXIxelk1MG9BbldTWE5mb0MzWURvTEgyTTA?oc=5",
+   "fecha": "2026-12-29T05:09",
+   "equipo": "Estoril",
    "tipos": []
   }
  ],
@@ -1579,6 +1323,30 @@
    ]
   },
   {
+   "titulo": "Michael Carrick, candidato en Fulham: el club suma nueve partidos sin ganar y es 18º",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PaTRzUjcyWlNrVDBiUGRYVlpLMTVCYV8taUdNRjJuT0ZSeDgzR3M1Q01aX0p1MTVUcURfWWxGT29CaWRSck1xXy1jNklnY1E?oc=5",
+   "fecha": "2026-12-30T01:51",
+   "equipo": "Fulham",
+   "tipos": []
+  },
+  {
+   "titulo": "Arsenal pregunta por Johan Manzambi, con 3 goles y 8 asistencias en 14 partidos de Premier League",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2tURjBSZmtqZGlPMTVjOW5aOE0xT3E4Y3pzWHJ5SDhnWWV1ZnlZMjZrMXE2WmdTY2pZU0VuRkRPX1l5SVNmYWxKbGl1WkE?oc=5",
+   "fecha": "2026-12-30T01:42",
+   "equipo": "Arsenal",
+   "tipos": []
+  },
+  {
+   "titulo": "Arnautovic ve a Rice en el Real Madrid junto a Bellingham: \"Le dije que dejara de jugar hacia atrás\"",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3YjYwRFVzTmR0LWVTUHlvRVpNaFhPVGVfcEpTRW9NWGgwU3ZLeFhuaXJvV0NDSS1kcnZOZUUyMVBBUnRHNTJIWGk2QXAzaDQ?oc=5",
+   "fecha": "2026-12-30T01:40",
+   "equipo": "Arsenal",
+   "tipos": []
+  },
+  {
    "titulo": "Arteta busca relevo para Saka",
    "fuente": "Fichajes.net",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02cWZUS2x1ZE1zdWpibkJGRWdxTGdNcGRRQVAtY2FiNi1tejdZY0xENE82T0FOdW05OHFVRzJpMHdDdHlzY2d3WjFuRTItUWl4cExVOF9pM2NpV3BGQ1U4dnAzUGw1T0NjN1loTzg5ZGxGUnNJN0l6Sm5VOWg?oc=5",
@@ -1591,6 +1359,22 @@
    "fuente": "El Universo",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmt4VS1OdzhPV3h2OWYtQ1JpY2hXa2kxaWdXRFA4WDloYmNyVF9FZVJhTGJ2d2dmRUxQMlBLZWN3RFU4dXpJVmtkN3JaS0stZ005VDhtaTRFNld6QmFCRW5BWFZjSkZjYk5mQnFRMHh3dnFqblZtZXpWNXhOTUJBYlFFaDVCTWdsN2Z0VUdxVndEMFJNVHpNZzBJMlRsSzVkLVQxRW9SV0RZSVFIX3fSAcIBQVVfeXFMTzBsbnFCVTVDX3RLV05rUnhYVU14OHpIa213cUNON09xWS1Sa2R5WU44N1FGbjJuY2xKaXVfUXgwM1pyZ29MdDIyc3dTZE80YlI0UUF3MWI5QzZOTWRZRWdMNnZ6MFBza3g3MnNzc3pZWU9iVm5LZ3pCVzNxU2J6N0VDSlBpTzFrSG91N01lX0R1MEtRcVg4X3M2Mk5ZMmpJMlFzZTNyY3FtTHZpVVl0VEplLUhZUmk4OVpZZFFYa1FzWXc?oc=5",
    "fecha": "2026-12-29T23:25",
+   "equipo": "Fulham",
+   "tipos": []
+  },
+  {
+   "titulo": "Entre puntos perdidos y una posible sanción: ¿cómo cerró Manchester City su año 2026 en la Premier League?",
+   "fuente": "365Scores",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QV1pnZGhXWl9YUXNHQm5sa21XYlFZQnZwV0NONmhIR2JXOHRuRmxtcEo0SDExaHRYMmU2Q1VZM3ZRTnM2ZldZZEhYMV90bkh1RFREbFdYbmU0N2FkdGxRUDdLT3JKNHNtcUxFMWFITEhOS3E5bWhfdzJqR250Y3c?oc=5",
+   "fecha": "2026-12-29T23:08",
+   "equipo": "Arsenal",
+   "tipos": []
+  },
+  {
+   "titulo": "Matías de los Santos firmó por histórico club de la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS1DWF9scGYxWDlvVkh0ak5JelR4SkRzMWdLTHZnOUxYT0ZlVkRZOWJiQnR2Nk9nTFlndmxHeVlFSlBHTmVrdFFyUENPNWpPY2VPQXNFSmZFc0ZPS3VBUEdpUE1oLXhQUDVZeXljdmk5a1NzY19TNk52WjlzRHJ4VEp3VzNUVjVTNUhRc2RFTVlGRHowN2QxeHNnMHA3VE55SS1YZmdNMFN1dUl5dE9nZmQ0ZWN1blFETXczRVNwM08?oc=5",
+   "fecha": "2026-12-29T21:57",
    "equipo": "Fulham",
    "tipos": []
   },
@@ -1635,6 +1419,14 @@
    "tipos": []
   },
   {
+   "titulo": "Internacional de Bogotá anunció el fichaje de canterano de Santa Fe",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQUNaWUpCanQzdzY0RVBpTDdvbHM2VVNpT21jTXpFQkNaZGx6MGIwT3NMSzZObjFsVHNhb0daeC0yS2FFMW1NRi1BWVlUWGRVNkdVTlpRbDFWb3BVQklVLThiV2Qyc25uY0ZWU2xBVlhTOU9LN0FyQUxpd2ZpQVUxSHl0MmRQU21QTEtrbDVPRWlCR3ViMmh4WFEwT193cEszQnBBZlNVVEFMQ2pFQkMzZDZPS2FiX3E4MkpjcWx5V2dyNl92?oc=5",
+   "fecha": "2026-12-29T18:55",
+   "equipo": "Fulham",
+   "tipos": []
+  },
+  {
    "titulo": "El Reims quiere la cesión de Ife Ibrahim, mediocentro del Arsenal",
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Fa21mUzVrckR5RGVRSDRqZG1QLWlRcC1zZGZPb1pqQWN0bnJTQ3VROHZTVnJnMEdSV3RjSzQxcklaeTZyYlV4X2FKVEE?oc=5",
@@ -1647,6 +1439,14 @@
    "fuente": "La Vanguardia",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2NHNm13M3JvM0RBd0lHR1RoZExEeWM1LU1mVmk1MFpvdW1Rb2ZOLVdQZWVvM2k0YmZSbmt4cXdvR1I0S3dnYTJncGNJVlQ2ZlZKZWNIUGFfTGJ0Q1JIcDEwQkxlLWlqTGZMQm1QNXFRMjNYSUJING1ObVJ4R3ZnME5uRmVKczVpMzFLQzZRamNINGc1ZERrUFNYb1lxTVNUY3ZPTnhjQXJlblJOaUZ0eXFnR241c1Qz0gG-AUFVX3lxTE5qbEZxUy12ZUlKSll0ZDFrTG8xY0l2Qk82TjVKS0tyX1M4dEhhNmtiUVczQTVzQ3A3LXpMUGdaZnVjTHFyOXJNUWV4WW9fTm13aVQwN2tBYk92QUxYQjRON0FYTUQxTWRua0JDZnI0NVZBMUZTcmNwczdGc0JVaFAzSkIwejQ4a3VyRjNuTXppek1Yb2ZvbU55TDB5SkVKTlEtdkh4SG1RbUJlYVVTOFItVVlwcjNyQkFSRmtERHc?oc=5",
    "fecha": "2026-12-29T18:36",
+   "equipo": "Fulham",
+   "tipos": []
+  },
+  {
+   "titulo": "Chará y Yairo Moreno estarían en la mira de club del FPC",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjJ3S2FMTzIteVBrSjgzYXRrZXBTT2tEeGdfVnVuZ09nT2pxdnRGcm5nT2hmVGtjLXo0Nm9RY1FCY01GOGRkUllSZmljcjhSMWJJMExXbWxyLU8zcmVYZGp0NWVfdGhNaWsxQTd2TmVjUnhENXNiY1U5VGdhRzlJcVI3TllvLUZ6aGZxdFhfZ2w2Y0JMdG1ZTEtmc2g5c2hSZTlkRHZQaXh3Z244a2hUZEZXT0xTZw?oc=5",
+   "fecha": "2026-12-29T17:55",
    "equipo": "Fulham",
    "tipos": []
   },
@@ -1675,11 +1475,181 @@
    "tipos": []
   },
   {
+   "titulo": "Arsenal y Tottenham siguen a Roberto Fernández y el Everton acelera",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BakRWSC1kUmw5czhnNXE1TUg0QXh1cGJzR1hZQUs1TTdJcUhOVVNJOWtvVVNQNTNVVlh1YWpaaTBGMElabl9zTW1zRmg?oc=5",
+   "fecha": "2026-12-29T14:57",
+   "equipo": "Arsenal",
+   "tipos": []
+  }
+ ],
+ "1557545": [
+  {
+   "titulo": "Donnarumma, con tres errores graves en un mes, en duda para el duelo del City ante Everton",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5weFlod0NYZlN4MkZhX0dJVDlqTmpMbm9nWEo2RjF0MkRZT3pDbktiQm9DZ2hRTUwySmNfR2pjMkhIbW9RdUxycTU2ekRTeG8?oc=5",
+   "fecha": "2026-12-29T22:10",
+   "equipo": "Newcastle",
+   "tipos": [
+    "duda"
+   ]
+  },
+  {
+   "titulo": "Pochettino evita mirar la tabla mientras el Man Utd lucha por salir de la zona de descenso",
+   "fuente": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3Ntc3ZPVHFKUk16TURxZ3NPMnRVMnIyYzd3M05sRndhcVdXa2V0T1JEanNUZXB4aGJtb0tQSkZLYzVhQkVad1BWOGcyTUdBdUtVbXpwR3plbWFQX3J6MEMwdlJZUnJkenQ0R19sd29WcEQxTzBoMEpoaDJkTUR6bi1YWWtYbEpUcE5rZkpCMnhDeWM?oc=5",
+   "fecha": "2026-12-29T16:51",
+   "equipo": "Nottingham Forest",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
+   "titulo": "Resultados y calendario de fútbol del 28 de diciembre: el Manchester United escapa de la zona de descenso, el Arsenal pierde puntos.",
+   "fuente": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejNEUzBGMU9zX3lUN3U2Y1R1TnFTeVZMRktsUmMwdGRsM2ZJNldHeksybTVlR2RqNDkwQXRFbEFWMW5nVVVJTzQ4Wl9KQlZ6b253aGIyQ1NNaGl6T3BiM0JOTDRZX2ZGbTJiaHFCakJoWkJTRzd4aTNQdFkwdHBhZVJHcks1U2htU2IwY2N2Y0dDQkd6X01kbm1obWxfd2pjYmVHNnVRYldaS00?oc=5",
+   "fecha": "2026-12-29T03:38",
+   "equipo": "Nottingham Forest",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
+   "titulo": "Arsenal empata 1-1 con Crystal Palace y su ventaja en la Premier League baja a 4 puntos",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5TmE5a1B4TVlzNVhfaUZOdE44SHRDbThMYVptTXd4MDlqS0ZURzRucGpEY25aMjBwYnVvdVhFMFlUUTQ5THdmYjJkRjZNMDg?oc=5",
+   "fecha": "2026-12-28T21:18",
+   "equipo": "Newcastle",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Chelsea vs Newcastle: análisis y desglose previo al partido, historial, forma y estadísticas",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkc1NibDFaTVFpWmg2V2o2aUN5LWVMcS1sTC1TS2dUWGh4MG0xRmZrVnZSeFBKV1NJRzlrX3Q3SlpvYmVJN3JGbTRQd2VJY0tKUThBNWNR?oc=5",
+   "fecha": "2026-12-30T01:08",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "Newcastle vs Nottingham Forest: análisis y desglose previo al partido, historial, forma y estadísticas",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pOTdCMHNGY2VWMFRUZlZyR3BRaEpwVVplVGZTN212SmhrUU9pM0lUQmZMZ0laQkZDMm0zZHl0Q1pNcURiOGtKQ2JGbXZzeHBEeExVTWx3?oc=5",
+   "fecha": "2026-12-30T01:08",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "Gazzetta: Donnarumma da el sí al Inter, pero debería bajarse el sueldo",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QeW9KdDR6d2dCUWRYSlk0SmpZdXhObGZGWDhsWVN6YkpZS21FRUNnVFE4VEI5NlhnMFh3b1NaLXp4dTFoalRkc0l5M19fN1hPRndHZ3Fjcw?oc=5",
+   "fecha": "2026-12-30T01:05",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "Gazzetta: Benfica y Nottingham Forest intentan robar el fichaje, pero André cumple su promesa con Nápoles",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DUlcxV0pRVVpWd0lvLVAyeEpjaXVTWklVX21TYW5lQWVLNklZdzg5SEhqa2UzZ3lZTVlYb2Jsb3NLRU9BbVloMFlzQjdDWUpWcEFSTVBJUQ?oc=5",
+   "fecha": "2026-12-29T22:26",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
+   "titulo": "Kike Salas, único 'intruso' en el once ideal de 2026 | Zona Mixta",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZLVlnVkxpSW5WNUcxeFZER0ZNbVFyZlRPVVloY1N2a1hqUExURFlkX0VhZG54WWdjdHZz?oc=5",
+   "fecha": "2026-12-29T21:59",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "Matías de los Santos firmó por histórico club de la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSS1DWF9scGYxWDlvVkh0ak5JelR4SkRzMWdLTHZnOUxYT0ZlVkRZOWJiQnR2Nk9nTFlndmxHeVlFSlBHTmVrdFFyUENPNWpPY2VPQXNFSmZFc0ZPS3VBUEdpUE1oLXhQUDVZeXljdmk5a1NzY19TNk52WjlzRHJ4VEp3VzNUVjVTNUhRc2RFTVlGRHowN2QxeHNnMHA3VE55SS1YZmdNMFN1dUl5dE9nZmQ0ZWN1blFETXczRVNwM08?oc=5",
+   "fecha": "2026-12-29T21:57",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
+   "titulo": "Maresca cumplió su advertencia y borró de la titularidad a Donnarumma",
+   "fuente": "En Cancha",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGFLejRVWE1BQ3Y1dDBlYWY2OElpODAxR0ctZjRFZmJlejdIN2NqOHVoZEo1Z2pUemhfSmw4N095TjExWHVSbVlTcXRKV0U1b182X2NhTTRFb0VqbjNycWtiY1hxREtwdzRlaXFJRlBNQTRsZDcyNGJGb3pfUFpXN1JqeUR1SFk4WmJhZ1NYeDJ4MF9IcVdjcUtkMG51MXVubUh4U1hmeWhpR3JD?oc=5",
+   "fecha": "2026-12-29T21:40",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "La Federación de Fútbol Chilena asegura que no se ha realizado ninguna oferta formal a Pellegrini | Zona Mixta",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvQUJiVnUzUTV1Z1FVWjJIbVhSOUt5QnhJcllPM1hQVGM4NXJpOERDT0h6R09MMVZkYTZZ?oc=5",
+   "fecha": "2026-12-29T20:59",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "Campeón con Bucaramanga regresaría a la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbzBiWUVhaEVqVC1QTFZCX0hHeV9vc2dReTRPbkw1WktreHRKQk5wR195LTltLU9RNjlwNW1yTlZzLW0zbkgyRGlQYzNoWE9Fekg1Qjh2djdrTjJBbnlFbFZ5V1JwQ2FhLVdETTE3ZW1JZi0xX3g2aEJJQzFTcGlIb1Y1RDY3QXF4MTRRYWVkdFNsNUJYUmc3Sl9tTzZKVGxyMWdhNlJLVEJtRUpTOFY2bw?oc=5",
+   "fecha": "2026-12-29T20:25",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
+   "titulo": "\"Todo es posible\": el mensaje de Pochettino tras el triunfo del Manchester United",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLNEUtTmxTRnhPa3hwZW8xcDgzc0trdld2eWZkeTRkS1JDNW9ORzJ6VkVJOUE3S1pUMFc4?oc=5",
+   "fecha": "2026-12-29T20:21",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
+   "titulo": "El Manchester United pone fin a su mala racha defensiva con la victoria ante el Nottingham Forest",
+   "fuente": "Tribuna.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFRfRHNucUVpVzFrM094V19HNnRDMmlMX1d4WEdkaHA3cHBWV1o0U3lybmo5ZUhoRmJXb19odGtNcmp0dzUtcXlHTHA2UlpYbmNVOUxrT0xRV293TnVqaEtoLXBKYUhsdHo0OG9PNjRsVDlaNkpRdTNzYkh3T2VfWjE0Q2prYnhDNWNrYzY3MWlEUkpFeXhFRzJPSFhCOUh2YTlURENLdUZlZ3Z6WWw1RjM2WE5aeXpNbUlRR1dQRUdfZGIxSDRjM9IBzgFBVV95cUxQaDJxZWlNMFVsYkNUZzZmZW1MM0dUVHROUk1GQ2dON1dkZ2xwaWtxRnNhamhoczVTRlM2dHl1dVAwZDJBLUgtX3FjbkRSa3JDY3NublNSRUZfTS1Lb05YcG1VX3ZjMGNUd01TcDRYbmZvN2pxX1hJSDRTbWxfVmdSWGxhV1RfVU1YcjhJZnN3bHNVYWx4dTU4UjFoVHZxRjBBbGdGZE4tQ3BCTlhiNjNLVlRUVEpRblFhdUs4OENWU2dPcHJ1cUVWaUdfNTRUUQ?oc=5",
+   "fecha": "2026-12-29T20:05",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
+   "titulo": "Alineaciones de Everton y Man City por la Premier League: formaciones confirmadas",
+   "fuente": "Bolavip México",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjBoaHMxRWlpNzdvV1UzZ1U4azgwQjJWZVRkMjhOSnRXLWVRVDRFNHFEQzgyZkp4bGZrRkJacHJDZFFEQzh4YmM4Qy12bG1IT1c3TXV3QjRfUVBaV2JJWmxGMHJlQkQxSEVJYW9yVUdpSkJHWnp5bFVvSVNmelZsZl9LSHpDMm1WZXlJcFA3YlNGUEhxRWxpdWhOMDJpUVFNcWltdGlmTzlZOERwMW9rMEc5bGpROXNpLXdXX214RdIBxAFBVV95cUxOSVU1OU4wZ25jbUVYZXJaNzBmVHFHS1BhS09ldWxmZmU5MjNZV0Fjc2plNy1JdHM5VEtPekVITllJRVpBSDB0WmRqcnRNcUdGd2oyRHpzRjFETmVuNi1PVC1hWDNEWnJfUnJjRFFRVDdWQVFtT0luT1l6YVdfNTlPeDUzVmlpYjc4eEhyaTNUYlpCNW9sT2dMRXltX05uX1FLbDlQUVdKc0pUWVlVVndXVThUYV9FNTNPSVdzZl92dkxEeTEt?oc=5",
+   "fecha": "2026-12-29T16:21",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "Alineaciones de Everton y Man City por la Premier League: formaciones probables",
+   "fuente": "Bolavip Chile",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRG5PUFJvX2V4VmxVZHpMcFJPZ1FQRTBPeks3dmVMb0JIdjhfWjlJN1BVSzV2bDFINGRQTXliUWpBRXJJUWkzMWZTVFdHYU9fVlB3WVAzbVpoTXVQcVdHa0gyUFBkd1BGZGNDdS1mbGZLNkJ5SVlPOE9aUVpnRE96c05uODRzZmxBVThQellVeHVBMjNwdnY0X2FrYnpCQkhtZTRaRTVRZ0RwNUEwZUEtakFpc21nd9IBuwFBVV95cUxPR0dSMTJOeExBd0l4N0Q0bjJyclo3d09EaUYzbGg0OTNReTVIeGNfZmhWc09YRzdnc3ZkNHhBaEZHbTNKdHJkb1JkbWJiMmFIZjFoak5vTUpUb3Y5TUFaQzg0ZHZjemVQOEdyN3gxNlk2ZFdlaS1TM2k1VTE2QTRhanN5ZlY0cEhRLXF4cUY5QWpjUEoyTTR0ZHhHTHpRaFdtekltRVVuVEpfbjFBU1MwZlAtd0FOUTRqRzMw?oc=5",
+   "fecha": "2026-12-29T16:21",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
    "titulo": "Fabián Sambueza sería esperado por su nuevo club de la Liga BetPlay",
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR1hWYi0xRHU1TU8tNlBNZ3Y4cHZKMXE0UlJYd3dTaDRMclFIamFfYzVaOE9YY3pXQnZRRUthRkstelkxV1g5T25kd1ViNTlHSWJ6bjZuM1ZTbDY4a2NyZ1pJWTgyck1IcEJwZkxXMUwxUGxZMWhCSFQ1SllpODB2MnNHWDJSNkVFbFE2QUhkbGlTUFREbzZDU1UzanN1SHNqdkhCOFRBUFhlbDFlZ0Jna0VJQWp0eEZvLW1Da3NNX0YxTlU2?oc=5",
    "fecha": "2026-12-29T16:00",
-   "equipo": "Fulham",
+   "equipo": "Newcastle",
+   "tipos": []
+  },
+  {
+   "titulo": "River llamó a Nicolás Domínguez y el jugador del Nottingham Forest brindó una respuesta",
+   "fuente": "Soy del Millo",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWdXTm1xY1BOWUVFUllwdVdxVmFwWHpvQWxCOXN6b0lfS1E4Q0hpMjZoM3M2d21hcFY5bFdqWVdPcVpPX1ByZEFVZzBYQkcwcWR5RUdPRHdJWDhDaGxGRmY4SjNXMzZRb2tDZ2ZZeWZmMmZhMVdfTWVBU2xNRDFYdmk0QjR5c2hDNlQzUG1Bcm9maTlXTWNPdjZIWm5HeWpLcnFLMUw2dmk3NFFsVWFiSTRHMzlUOE51RGk1aTJDVkhxYnc?oc=5",
+   "fecha": "2026-12-29T15:41",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
+   "titulo": "Premier League: Nottingham Forest se enfrentará a Newcastle United por la fecha 18",
+   "fuente": "RPP Noticias",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUHY5WEZ4RmxkaldIdDg1QzdoVm0yZGtXQkZGeXlXNDA0akRTWmN2TlR1dVBreGpaNTZtUlUtUDVLS1RMaXBhbXJ6dXAzRzNISlhHV3hRQU5laFVFLXI5OENOa0YyclF0dUNMZUVJSjVoQ2NTUUNHdkVEeVJmcTBObEZ5c3l4M3VXclQ2Sy1aNWVJamNIdjRtUlNTM1JCVFBiVk5hY093Ri1STksxQVVpRFowN2hQVXNtZmsyaUVqVkNxQmduTXozdUZyYXJuOXF6TmpGdGdNaTQ?oc=5",
+   "fecha": "2026-12-29T15:39",
+   "equipo": "Newcastle",
    "tipos": []
   },
   {
@@ -1687,15 +1657,7 @@
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0RNSGNscmgzU1dGMEZ4aHNMZXNsU2hDS0hYbDdkdzJhTXBBTU9BTmpGV2l1djVSalFETWg4Sm1GY3R2WXZYMEQxaFJmdERJYmJyaktTWS1ua3NOV1VkTnBfcUFMTnBqUzdlUmh6NXhtc1Z6ZnduZlRoX2dFUk9mZTNsbkgyUHdVMGVvaHR3emUwd3lvOFF5TjBtUG5kX1pPVEE1Z2M4UFpMN3gzSkptMUswYU1xWC1ocTlKTTBBN0E4cGxma2RQSHVB?oc=5",
    "fecha": "2026-12-29T15:02",
-   "equipo": "Fulham",
-   "tipos": []
-  },
-  {
-   "titulo": "Arsenal y Tottenham siguen a Roberto Fernández y el Everton acelera",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BakRWSC1kUmw5czhnNXE1TUg0QXh1cGJzR1hZQUs1TTdJcUhOVVNJOWtvVVNQNTNVVlh1YWpaaTBGMElabl9zTW1zRmg?oc=5",
-   "fecha": "2026-12-29T14:57",
-   "equipo": "Arsenal",
+   "equipo": "Nottingham Forest",
    "tipos": []
   },
   {
@@ -1703,39 +1665,23 @@
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLW1xa1Z3MGpXeE5JN3FrNVdvdXo3ajlIQjFVTGE4My1leUpqanhGUFFGbkUyQ3MxT25IeWJpNUc2bDRPU2tSOTRHQ1AxaTRHYXJWdUQ0aFE1emcydVhWOGduTnRWUk5abWloYTZCcnY2SVgwYlpTRnhNVHFwczBWbkhYVjl2RGZPZGwtZkczN25FT0o3aXpudzZHelN6bWwyT3VxT3VkQmlrdFZhWU44eXlMa3ZYWWJxUXFtZDhMY3pjLUk2cC1uU1BoSnF3NjhxRy02dg?oc=5",
    "fecha": "2026-12-29T14:30",
-   "equipo": "Fulham",
+   "equipo": "Nottingham Forest",
    "tipos": []
   },
   {
-   "titulo": "Vinculado con el FC Barcelona: el Arsenal quiere robarle una joya al PSG",
-   "fuente": "Fichajes.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0NwNjVDV2dySEFVd1Uwa2xxRlBGSms0a1ZhcUg2eWxyaHJCUC1jbkFvVnZtNFpQaGx0cEJjSnFaUU55VmZycm9acnhfemtqUjdlSTBxMXlJQ2s4YlVIdkU1b2QxVkNWd3JjSWVEUk9NaVN5Y09sT2MtWGw1dmc2SzhWdVhWMVM2V2ZUblJHTDNjRXVBZDB3NXF5RDdIR25Qak15WURIamJIalVjMS1kUGpxQXdwRF9a?oc=5",
-   "fecha": "2026-12-29T13:44",
-   "equipo": "Arsenal",
+   "titulo": "\"Me llamaron de River\", juega en la Premier League, lo quiere como refuerzo River y confirmó contactos",
+   "fuente": "El Crack Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeGZPdmV5a1Z3cGwzSW5OTGwwUGtDYVg3aWlhYUlFVnkwVExrU0VWNzYyTmt6V3lTOGxzaG1RXzdVQi1ybTA4QVYxNU93N3RQaHFpWkVSRjFRb3FUN2k0RVRoNWFqNmktMk9CMkVSeWRVdXBhc1Y5ZV9LR01fUzJva1JlN0ZXUjRodGU1MWdyMk9uOWU2bkh0WDR4UXF0SWdZaTl1NDY2cGcyN0xxUVJsaE8zajBnSkxMNzhkcGRZc0pOanFNeENYUTFKZU50VHc2NDgtNkdheHM1WjBrbk1ObHpFYXRGMjJ5LTBr?oc=5",
+   "fecha": "2026-12-29T13:49",
+   "equipo": "Nottingham Forest",
    "tipos": []
   },
   {
-   "titulo": "El Arsenal entra en la puja por David Boly, del PSG",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDZ1BZZ2RaMVpGMDhfcVhmS3NEMTJQSVlfZHdmdXRQZE4wV2hyekpUczF6THlGVVhoM3h0MERWTlhUdS1UMVdyM1RGVWw?oc=5",
-   "fecha": "2026-12-29T12:25",
-   "equipo": "Arsenal",
-   "tipos": []
-  },
-  {
-   "titulo": "Andrea Berta, el arquitecto del nuevo Arsenal que colecciona premios",
-   "fuente": "MARCA",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3MxazJISmpnemI1WTRKRmZhb3dqTno0TllzWlJqMlJoZkZ0R0ctSElJMkZPNEVDN1BRODh3RVU4bnJxMjBVWUFVRXhUNDBScWVySmFLWDkyWmxVNWR1UlhkNTE0NlF4YTZtVXJXYUlzVzluakZ1Z01lMk9WclBsNlRHV0c0bE5hQmM0N3ljd0RXeU1YdWhJSzYzTDJtYkxWQ05xcGpTTFkxXzUxbmdkRFZOa3lqU03SAbcBQVVfeXFMTzVsSF9neEcwSWVoNG51SXJxbTBvNkFCa3MyaFRXclh1SDBvUlZxN19scE1ZeTg1dDdOS1pKcHNMVWJCcFBSOTBzdEJxUjBsMklVZDlPQlAyVVhQZkJ5Wkg3Yk9WZWRRTVROYTNhUmNKdXI2M1lIbURvdVpseUxGVWtTcEttbnlCZ2V2YWJkeEZpbDZvYVpDenpEMnFTNHpyaGxoTmtFNjJmTUp0YWJmSlJYWmctZ2Jr?oc=5",
-   "fecha": "2026-12-29T12:18",
-   "equipo": "Arsenal",
-   "tipos": []
-  },
-  {
-   "titulo": "Fulham vs. Arsenal, todo lo que tenés que saber del duelo de la Premier League",
-   "fuente": "dsports",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjl4UzNELTZjd0F2aEdFUzBjbVJfY1N6VGIzRXp3VXQ5YmlvM1BiSENPQlZZSWx5R04yd3V4SkRNd2t1aWRXRmpxcDhyUVprRVZyUlJCbmFWZFZYWkJiYXVTRGdzV2JtNlQyaXpBaDkzaTBhMUVKTkMzcXo0OVUtX0MzRktocS10YURfdzMzM2pLNjFWeDlXQVBWMmRWaGotdkpfRWpLZG1BakZyamVaTnZoOG1hM0R0dV9ETEE1Z3lLdDlPZFUwVGwxbWxLZ9IB0wFBVV95cUxPRzdXbTRzRkpydzFncWZoaTVPaE9HeS1IVW9MS1JNd2c5UXN4M0l6YzliOFl1dFkza0p6UlNjUjRiQlpjczlWQk5MVHVUMzlrdWY0ejJDRkl0S25WOHFEalBRYklKcl9seWNFMEtZTXhnci1XMDBvVXF0Z3JBaTlmMmZ6RXlPOTBseXdTQXBqcVNKZS0tOS0zRXEzamF6WFNjZ2JtVWRSaTZuUkxMVlNjOWUxamY3dlZ4OVRqbTZNLS1tRE4wUEphM1piWWZoWjZEeC1z?oc=5",
-   "fecha": "2026-12-29T11:02",
-   "equipo": "Fulham",
+   "titulo": "Juventus propone intercambio por Dorgu a cambio de Kelly",
+   "fuente": "Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGszc25jY1RqbzJJdXV5X1lxb2dUMWxuSFNtZDdvQ3R6OWZ4ZTRjTkhOWWwyTW1lWkw1WFk3a0FLZWd1eUloRFJTRG9IUjVXUGN1VEdJMGlWVmUtX1JIejNQU2k2dnBsaTMyTThQcThodWZMTTVHa3UxRFpoSllqcmZpalgwUVRGUko3ZWxpYjk0Y29rZHc?oc=5",
+   "fecha": "2026-12-29T10:37",
+   "equipo": "Nottingham Forest",
    "tipos": []
   }
  ],
