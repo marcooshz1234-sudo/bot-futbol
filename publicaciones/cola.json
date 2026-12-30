@@ -14164,5 +14164,24 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
+  },
+  {
+    "id": "2026-12-30-pick-tip-2",
+    "fecha": "2026-12-30T18:08",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Gana el Manchester United @1,53\n\n⚽ Manchester United – Sunderland · hoy 20:30",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1557544|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "🧐 Copia que NO pasa nuestro filtro (sin datos para estimar la probabilidad). Solo sale si le das a Publicar."
   }
 ]

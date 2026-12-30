@@ -12675,5 +12675,24 @@
    "liga": "Premier League",
    "prob_cuota": 0.602
   }
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7602",
+  "dia": "2026-12-30",
+  "local": "Manchester United",
+  "visitante": "Sunderland",
+  "partido_id": 1557544,
+  "texto": "Gana el Manchester United",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.53,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.654
+  }
  }
 ]
