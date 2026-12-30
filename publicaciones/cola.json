@@ -14030,5 +14030,110 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "origen": "aviso",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 30/12 14:53: «esas las subes, pero no todas a la vez, poquito a poco»",
+    "id": "2026-12-30-aviso-buenas-tardes",
+    "fecha": "2026-12-30T14:55",
+    "texto": "Buenas tardes, familia 👋☀️\n\nAyer no fue nuestro día, no entró ninguna 😤 Pasa, y aquí no se borra nada.\n\nHoy vamos fuerte: 7 partidos de Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥\n\nDurante la tarde iremos soltando los picks uno a uno, con sus datos 📊\n\n🔔 Atentos a las notificaciones 👀"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 30/12 14:53: «esas las subes, pero no todas a la vez, poquito a poco»",
+    "id": "2026-12-30-escalera",
+    "fecha": "2026-12-30T15:45",
+    "sel": [
+      "1557545|Total - Away|Over 0.5",
+      "1557537|Corners Over Under|Over 9.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.48
+    ],
+    "prob_estimada": 0.6,
+    "texto": "🪜 Reto escalera · Día 1/7\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle – Nottingham Forest · 20:30\n🍀 Marca el Forest\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa – Liverpool · 21:15\n🍀 Más de 9,5 córners en el partido\n\n🔎 Por qué: el Newcastle ha encajado en sus 10 últimos partidos en casa y el Forest ha marcado en 7 de sus 10 últimos fuera. En el Villa–Liverpool hubo 10+ córners en 8 de los 10 últimos del Villa en casa y en 8 de los 10 del Liverpool fuera.\n\n📈 Cuota @2,07\n💶 20,00€ → 41,40€\n\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 30/12 14:53: «esas las subes, pero no todas a la vez, poquito a poco»",
+    "id": "2026-12-30-pick-claude-palace-ambos",
+    "fecha": "2026-12-30T16:45",
+    "sel": [
+      "1557539|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "prob_estimada": 0.72,
+    "texto": "Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿\n\nCrystal Palace – Bournemouth · 20:30\n\n🍀 Ambos marcan @1,62\n\n📊 Por qué:\n✔️ Marcaron los dos en 7 de los 10 últimos del Palace en casa.\n✔️ Y en 8 de los 10 últimos del Bournemouth fuera.\n✔️ Cada uno ha marcado en 9 de esos 10 partidos.\n\n🧠 Stake 5/10"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 30/12 14:53: «esas las subes, pero no todas a la vez, poquito a poco»",
+    "id": "2026-12-30-pick-claude-ipswich-marca",
+    "fecha": "2026-12-30T17:45",
+    "sel": [
+      "1557543|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "prob_estimada": 0.72,
+    "texto": "Seguimos con la Premier 🔥\n\n⚽ Ipswich – Chelsea · 21:15\n\n🍀 Marca el Ipswich @1,53\n\n🔎 Por qué:\n• El Chelsea ha encajado en 9 de sus 10 últimos partidos fuera.\n• El Ipswich ha marcado en 7 de sus 10 últimos en casa.\n\n🧠 Stake 4/10"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "ok_marcos": true,
+    "pedida": true,
+    "cuota_comprobada": true,
+    "nota": "Marcos 30/12 14:53: «esas las subes, pero no todas a la vez, poquito a poco»",
+    "id": "2026-12-30-pick-claude-fulham-marca",
+    "fecha": "2026-12-30T18:45",
+    "sel": [
+      "1557541|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.7
+    ],
+    "prob_estimada": 0.7,
+    "texto": "Uno más para la noche 🌙\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham – Arsenal · 20:30\n\n🍀 Marca el Fulham @1,70\n\n📊 Por qué:\n✔️ El Arsenal ha encajado en 8 de sus 10 últimos fuera.\n✔️ El Fulham ha marcado en 7 de sus 10 últimos en casa.\n\n🧠 Stake 3/10"
   }
 ]
