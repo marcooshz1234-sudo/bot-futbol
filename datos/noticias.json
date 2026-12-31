@@ -113,14 +113,6 @@
    "tipos": []
   },
   {
-   "titulo": "Leeds United vence 5-0 a Hull City en la Premier",
-   "fuente": "El Periódico Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnlWcE5lV0lhVzhjOXI2QVphQ2V1U3BGa0g4UUd0QXBneHM1S2ZGSWVYT0paVXdYRFE5a0NNMTJHUWNkM0JJemVQU05CeHpQMHNLQXFzSlU5Y0l1aWlHUUVuVFNSOGh3VGVBZ3dnUVpDTDY4RGgtdXFFYkpEQmJ4amxGT0o1UnlzeERqemwzMDZZWFBfYWU1UHZZVmRmdjRXR0E?oc=5",
-   "fecha": "2026-12-30T14:50",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
    "titulo": "Una tragedia sacude al Santos de Brasil, rival de Everton en la Copa",
    "fuente": "AS Chile",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3l3cEFNbXAwQldkWXFDd0ttMmxhZDVZcVVNanZmSzdRWFVUOEl0d0UxcmVldGJZU3lJbHJxc3NFaHpfTHN6Y1JyTDNtQ21PODN4Zy1jMmtOMTVBblZyb1NPR1ZBWDBVVThIRl9IMjV2X2ctZVlGMWpBRDNFeVZoa2FPRG9PQ21VREt6T0RMMlZQRlhRYUpPR0VjNEotY3BDN1dhU0NtWngxUdIBvgFBVV95cUxPc0M0eTlXN1h6Y3NQUllxT3BMNWx2MlktN1RBa29VaXM4SlduMWdTLWpkcUhwMzdKVGN2MDZvOERLc05TS1Y1dDFpaDV1REc3b2hpX19LTUVQNHBnQjFhb3lBMDJ6clVBUkVOb09HaXR1Mkxzam5Jb25ETGdhdGhtcmFNNWVIYmlpU2V3bEtudUtUVG9uYnJvX0hPTU5qREwteDZLZElYSUxLVUFlN0RrWktzekxfY0xDUlJhUkxn?oc=5",
@@ -185,18 +177,26 @@
    "tipos": []
   },
   {
-   "titulo": "Jakirović explica la derrota del Hull City por 0-5 ante Leeds",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMk0yTVB6TEUwV19kTElmLVlTZXplOXVMWUFaUjBjRzUta2dEZlRmUFFib2RDZUVQdTBTWmZhUE1zc0I0Z0hCbDNGQW5xUWE3QkV0LWx4YlZzOVBtcU40a1p0MkhfWnpZOVVwUTR6QVVObDZVQ2NQNXF1aDhZa0o3R1ZsSUxCRWc4amJRTG1tYVdPZnRXQkxhaDEzUnVlNU4tMXdKUE9xS2xSaTJjZXd4MXNsOXFUdXVlMFY4?oc=5",
-   "fecha": "2026-12-30T09:36",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
    "titulo": "Arsenal y Leeds United son los únicos dos equipos de la Premier League invictos en casa esta temporada",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FUlRKLUlxVDV4c0wtcFc2VWFGRkxuNFdpRHFLVjZBNlpCWEpobGhGS2hXTTA4dTl3bmZXa25Mdm82aWk2ZUxvT1hQcHJPX1RyNGYxUXhfTQ?oc=5",
    "fecha": "2026-12-30T06:45",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "Leeds United golea 5-0 a Hull City y sube al cuarto lugar; Manchester City y Tottenham empatan",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqQnQ5d2NjeEZmQjNYSUlFbHRmY24wRmJSS19uc3ZaLXFOSkN3Wk5LeVNNeHpmVThnVHZoUHp3SHh1dFZLSzJmV2t1YnFrRkU?oc=5",
+   "fecha": "2026-12-30T06:34",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "Bentancur jugó en el 1-1 de Tottenham con Brighton; City empató 0-0 y Leeds goleó 5-0 al Hull",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94LW82bDBId3ZTVzJIdi1TYk9WczhjbHhkeVZDdGZzVk5Gdk1mbDB5RUZKRlZTVjZ1YjVza0tGVDN6VFpESHB6NHFENFlEZTA?oc=5",
+   "fecha": "2026-12-30T06:34",
    "equipo": "Leeds",
    "tipos": []
   }
@@ -217,6 +217,14 @@
    "fuente": "El Futbolero Ecuador",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOHBuUVpPZW5CWHliU1JUaDR0SlNZNWgxQjlRNjBjOFcxX2k1YzZCX3FVSkNGLU9fMGNrODVCWVdYRFRxeTNRME04cm41TG1qeF9vOUFpY1hudUh4WEZmUUlyRERJQS0xbjhNUk50YzRRaThPTWJZVFNXRHJNb0VhbEgwbDJUOTY5cGJJMHNMTXFYY24yMzVCQ1VrSzBuWkRXa3doV2FDWnRla0xpRm02eGRjRmxWUkJoekl2Nnp4Qk1yVjQ3Umpnb1Z5ZUNSc2FUcEdoMkgzWm9Tel83Qlc1X19GdlctMkFMMnBrbHFn?oc=5",
    "fecha": "2026-12-31T04:05",
+   "equipo": "Burnley",
+   "tipos": []
+  },
+  {
+   "titulo": "Mark McGuinness FC 27: valoración 70, estadísticas y estilos de juego",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pbXdLU184RU91Yl8yby1pcG5EMXpWOUljSTVkNlhNTjAzVWpNUXp4SUZEVTRka1lGSUh3aG94R1NtM1B2SnlDTFlwSTJtVXZHSHNOcUtoVFRfcUJSRmJicTdxM0dNaUtnSE10QzJB?oc=5",
+   "fecha": "2026-12-30T23:25",
    "equipo": "Sheffield Utd",
    "tipos": []
   },
@@ -233,14 +241,6 @@
    "fuente": "El Futbolero Ecuador",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlpnTGFHUWF2VG4xS2JqNHVyVHo3RHAzVmtfSnBxWEg3U1F6RWplcjhOaFVEYnJEandNOVpSM3V1SHNtZy03dVgyd3YyMXVYck45cjZmY0RtbnJXZkQ4Qk5tTEQ3NjVVbmE0NkpQSEhLd2tDQVVwYlRKNHJZREJZZm41UVg3eXBJVER0RDhfcjBiNGRndnpwN2lNal9SME0yQU1YeGVwSHZLVFZJaTY0UmxEdWFRSkJYcktBZy1UanVRVFZtZ2dMZXAzOVFVcEpERkM0WVJtSWdnbE9aMnFNUkpGdklCdw?oc=5",
    "fecha": "2026-12-30T20:20",
-   "equipo": "Burnley",
-   "tipos": []
-  },
-  {
-   "titulo": "Liga de Quito ya pagó un abono por Agustín Campana, pero falta definir su contrato",
-   "fuente": "El Futbolero Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNckFJVzRXb2xTMy1PNC03TEY2MjcxTUJ2M0pQSTJUQ1NDNXRicXpVeFJJUU9pN1ZNSHFUUi1tQ0M2d3U5cndqOFVnNGJBdWtGT0o3eWo2QnpGRVVOUUNFQWUtUEFoeUNpY0piSjJRSU1VaV9SYzl1WkJveTFxdEhFR2tXYmY4UGFzVXp4NWtPX3V5Z2MyLUJ0azZtaElnVzNMaFU3S2dPZllENVVZdENITElDaHZnMm1iQmpoV2lIc0V6c2RmSVBUM0MyRWhBbGNSSVh6b3JtektRa21NaVlraEo1SGoyUQ?oc=5",
-   "fecha": "2026-12-30T17:29",
    "equipo": "Sheffield Utd",
    "tipos": []
   },
@@ -343,6 +343,16 @@
  ],
  "1563382": [
   {
+   "titulo": "El Leyma Coruña hace historia y gana su primer derbi gallego en la Liga Endesa",
+   "fuente": "MARCA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLTJXRzZCLUgwQlVNaWpSQjZrVXVCX1hVSVVwcjRCdUU5RE4xc2NhSklrZnU5QmcydWNydUhHcllIQ3VtQjl0ZmNZWHktR3k0ZnV6RExrRTBYOXZua05CcmVleGlXcWhSa01aNWFqODZKOVpONm9KSDEyWTRkalJXZHMzU3FZZklvZ0NpaGtlclI5R1M5V0ZaN1hzUEtTUWZabS1XemdIdzlUVXE4eGxMVWZn0gGyAUFVX3lxTE9rUThSLVoxckVCb1ZqTUZzLTViZjI1aEhiY3hucHAzOU9MeUhZcWwxT1dFMXI3Z2h3TVZTMDdtei1PZGFPZjF2d19raFFDNHVxMkNmVk5LNWpFcHdzYmRuV190b1VIUW56UTc0NGZQUzNsX2VtVW1LMjhYLU1BZm9LYzZDOGRORUpIUjlhNmJFOVRiUUtsbkoxaHlGeHFKOXN3czRuSFZ3UEMyMmRIZUZCdnc?oc=5",
+   "fecha": "2026-12-30T21:08",
+   "equipo": "Bolton",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
    "titulo": "Middlesbrough vs Bolton Wanderers (3-2): Doblete de Chris Forino",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQU2Q0RXB5ekVvdEJwQkpudUkyVm9nNmpUMjJEWFh1V24ydndMVmRkampLVzdib2lFWlM0ckRQaHNBQjhlTExteUN4d012Q3pzSHlV?oc=5",
@@ -413,22 +423,6 @@
    "fecha": "2026-12-29T22:29",
    "equipo": "Wrexham",
    "tipos": []
-  },
-  {
-   "titulo": "Middlesboro vs. Bolton (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN Argentina",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1Bqc0Y2elZVRTlQa29aS3FLS1hEY2VqT3dEY0t2RkN3N1Jzc2F5OHBrRVpNbkxuWkNUTnl1QzltOGpJemVUSFlqak13dWhQdWFIMXJBbUZqOTFadHFXNnRCV3o1UC1qSjZ4cmM4UUVKTHRaeHNleERKcnFNWVZ1STlfVy11cThKQmc?oc=5",
-   "fecha": "2026-12-29T20:48",
-   "equipo": "Bolton",
-   "tipos": []
-  },
-  {
-   "titulo": "Middlesboro 3-2 Bolton (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN México",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGI0QTk1V1JCZi00VE9xSHdrMVFQemJVVWtVUXhMbm9VQzNCRGQ2TGQ5TUlIX1dXQkctVXM1WG1DSm56SDlUUmRSaHpXQWJmZUNRakoxcTlWeGhyR2dMMTM4bzZRbUdGSDU0Mm1iUE8xejZWSGw3eW4yaEpWeVlteTlXeUZ0eUQzbmc?oc=5",
-   "fecha": "2026-12-29T20:40",
-   "equipo": "Bolton",
-   "tipos": []
   }
  ],
  "1563379": [
@@ -446,14 +440,6 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY01HdlhiM2ZuUi1Xc3V0bmZUdVgzV0ZDNEhJOXNjbFFBOUlhblRScmlUV3JZX3hjTnNHLThPZHg3Y1ItZkRQM2lNV214UlBEZkpKSm5pYzlOLTQwcUhUbFZ6VnhSd2RsQ2tfTzE4bXJuclJzdzRVWmxHQzZKRmpWMkRtODRmeEw3VHV0ME9oNA?oc=5",
    "fecha": "2026-12-30T23:03",
    "equipo": "Charlton",
-   "tipos": []
-  },
-  {
-   "titulo": "Jakub Nowak Swansea City U21 Goalkeeper, perfil y estadísticas",
-   "fuente": "Premier League",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51VThyR2Z1MmlNTWRHQ0JMbmNubHRfakEtMzh6Ri1pbTF3QmZvd3lSS2JrTzFZX0NFVkVwdl9xZGhVMDkxNVpvSUNXb2c3R2ZxcC1ReE1mbjdtVld5Ym1tRkFBb3VTT0lFMG5Fa3U0SkJVeEpCMGI0?oc=5",
-   "fecha": "2026-12-30T20:08",
-   "equipo": "Swansea",
    "tipos": []
   },
   {
@@ -537,6 +523,14 @@
    "tipos": []
   },
   {
+   "titulo": "Norwich 1-0 Charlton: gol de Anthony Musaba en el min. 36",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaV9UbXJnVnhaajM3M2RWWDhSdFdhSDZ5WVktOW1zNmo4bkhLbFkxcFNhajdRZDdyQUhaV2JKV3JvM0tBU3FNaFBrNWZ6blFxTXcxRXQ4UWxTUVhPTUlpc0RaOHJsbGhjYXRlbTI0VjZORjc1MXhldDAzRjF5c3BVdEdBWEYxZUNNOUVEaUNobXYxTmVKaDRpSVpiaV9ZOFl2bkE?oc=5",
+   "fecha": "2026-12-30T00:10",
+   "equipo": "Charlton",
+   "tipos": []
+  },
+  {
    "titulo": "Norwich vs. Charlton (29 de Dic., 2026) Estadísticas de jugadores - ESPN (AR)",
    "fuente": "ESPN Argentina",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfT3hPVnlUc3k1UlRxalV6TmpFZzZLamFETXZ4NUUydDRPMVlXNENacEg0MXQwZUdwY2Q1aWh2OG1nSTV4MVE3akYyQVhibTE0TU5FTGhrUHB6VHQ2N2dBb2Z5NkpoNndZenVXX0I4dS0zTHIzNW9RVFlNNA?oc=5",
@@ -567,14 +561,6 @@
    "fecha": "2026-12-29T21:09",
    "equipo": "Charlton",
    "tipos": []
-  },
-  {
-   "titulo": "¿Quién es Ronald Pereira, el brasileño que Necaxa fichó del Championship de Inglaterra?",
-   "fuente": "vanguardia.com.mx",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdFpVMnhPU3VhUU5QelFtZ3J5Y2tLLUg2eDJVdDAxWkFuSjBlTnNodDNDU0x1ZlY0dmVYcjB5TWdJaWdYeHhrNWV2RlQwMGpzejRwbjVGcTVTdDIxTWtDa0N1REIwMWJCWUQwVklUN3FraXZ5UXJyclFxYjFHcWdBeTUzMzNJS04teENfVTFRZE5qVDZ5RVlNRHhGSGhpbUFhdG9TVVBmMjV3Rk0yeE5Mc3o4NWRwZ2lhbmdNQ1VrWkVsaUZrbmhJWm1yc2x0a2xtcXc0?oc=5",
-   "fecha": "2026-12-29T21:01",
-   "equipo": "Swansea",
-   "tipos": []
   }
  ],
  "1563378": [
@@ -587,14 +573,6 @@
    "tipos": [
     "entrenador"
    ]
-  },
-  {
-   "titulo": "Southampton 0-3 West Ham (29 de Dic., 2026) Estadísticas del jugador",
-   "fuente": "ESPN Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zQUE3cW5hMjZaTk5kMWNKOUV4V3JObXZKblA3REZvdEdlMFc4T1NHMUtYb2VaMUUxb1EtcnNmNGY3aHZ5NVFWRFlOcWFzanhKVktnSXBJdzY1VGF3SVk0SlpSTTgydnRvanJfR3VZOVZic3NMY044VzRvYmNGUQ?oc=5",
-   "fecha": "2026-12-31T00:51",
-   "equipo": "Southampton",
-   "tipos": []
   },
   {
    "titulo": "Aaron Ramsey recibe un MBE en los honores de 2027",
@@ -725,6 +703,14 @@
    "tipos": []
   },
   {
+   "titulo": "Exjugador de Pumas estaría a un paso de dirigir en el futbol inglés",
+   "fuente": "La Silla Rota",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRjM5ZS0xX2RmYXVraGg0OWIyUjljRDJZUE1EY3FZaFI0UXlWT2hvZEVrSVpRWmJBc1k4OVQ4bENsU1VvamhZR2YtZUVsOTJOSi1OY2FScm1lQTZiT21BamJQa2g3OWo5UHFDb2UyZVN4S2toaHd2azJISHZDbXBycm1MMW5oeVE2NElDS01XTTNIZWhTNkRtbUlPWG1rczFlVDhuQnA5a2FGbkMwTUU0VFVuWVBUcWZuQzRwNllEUnI?oc=5",
+   "fecha": "2026-12-29T23:43",
+   "equipo": "Cardiff",
+   "tipos": []
+  },
+  {
    "titulo": "Birmingham 3-4 Cardiff: triplete de Moylan y gol de Tanner",
    "fuente": "Tu Futbolero",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pzS3dsNkZOMnpfV3o0Z0ZUX3VBRS10YXR6OTlYQ1YwdTRiYVBoT0NHNEVVa0JhNEljcGFleXpRaElNVmVrbE5OMUVtR0NTTERPaXRJZGluS08xMS16bXBsazMwcmxzdTBvUTQ1T0NBMno0M0ZnenRtdk5xbl9EeURnUXR4ek5JclVIeVdtaVFzd1NEbGhCQVVJb3hiSDhFLVBUaw?oc=5",
@@ -757,18 +743,18 @@
    "tipos": []
   },
   {
-   "titulo": "Birmingham vs. Cardiff (29 de Dic., 2026) Estadísticas de jugadores - ESPN (AR)",
-   "fuente": "ESPN Argentina",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ValBYQmtWWXJOdGdQc3FhTEdKOUlNNnFhNFFUcDM5bFhySkpJUGZvSHU1Wlk4QUUtcEhtRzVuWHNLUHVTcVQ0SHhfQjVRRkpKOFIyS2VlaTdKZ2xmODdsQ0tWWk0zT21Hd3NzdDhubzdRTnAycnBuZFVJOA?oc=5",
-   "fecha": "2026-12-29T22:36",
-   "equipo": "Cardiff",
-   "tipos": []
-  },
-  {
    "titulo": "Southampton vs. West Ham (29 Dic., 2026) Estadísticas de jugadores",
    "fuente": "ESPN Ecuador",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem1wN3BYLTJROTRoVlhPMHF3QzcxbkpKMk5Xc2U4T0dFNVFZSkNNNGZIR0NtMzBxdERjdU1jWUFLNGwwQ0dMcmJsWkU3Q3RtRHBqQVB5eUpreUxpOVpNVGVtd1Z4ZlJRc2x6by00UVJyeWxQd1NwaTdSUWU?oc=5",
    "fecha": "2026-12-29T21:54",
+   "equipo": "Southampton",
+   "tipos": []
+  },
+  {
+   "titulo": "Southampton vs. West Ham (29 de Dic., 2026) Estadísticas de jugadores",
+   "fuente": "ESPN Deportes",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3ZBWmxJMERtSUJGYS1odm1vN2VyckpBeGl3X0dFUGh0S0ZWcERNNkxGSVdDcVZQTGtYVWdZN25rTDI2NGM0Wm44cGtxR3JGRFNic0tZTjVKV3ZOX216SmhnTS1VSWNaX3JsQnpIRHdPWDRjTjhPaktjYXNqeG1qVFRuY1pwdw?oc=5",
+   "fecha": "2026-12-29T21:24",
    "equipo": "Southampton",
    "tipos": []
   }
@@ -785,18 +771,20 @@
    ]
   },
   {
+   "titulo": "Estudio: sin VAR Jiménez y sus Wolves jugarían la Champions",
+   "fuente": "TUDN",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTg4d3RiVWlJVzByS1pkZVlnMXlpMGN4REZfakNHckdqeDNjR1NTQ1p2aGhOSVh6aW0zbXJ0dUJlaW9DS0xuZUtET3FsX0EwNHQzcDBxWnNLWXNER2lGME1yLWpjaElLLW9feUgxY3Z0cUZ0VDc4WEFXN3N4dHFFc255UlRGbUhRbEVrNGpyVHBjMnVHekpub0hFRkRCZjg?oc=5",
+   "fecha": "2026-12-30T07:13",
+   "equipo": "Wolves",
+   "tipos": [
+    "arbitro"
+   ]
+  },
+  {
    "titulo": "Raúl Jiménez publica imágenes reveladoras con Wolves, horas después de que se dieran interpretaciones por declaraciones de su entrenador en los Wolves, César Peixoto quien recalcó que la edad del jugador, es un obstáculo en su recuperación",
    "fuente": "TV Azteca",
    "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQU1UcFlHa20tb1BISVBoNDh0QmR3N0ppUWRkVXhzMGRRblBpdkpPM1lQcjRXSHpkZElXRHBlWFg4aDk2LV9UdlBEaUtsSFVWQ3pCcS1iamswZDlxQzBwYi10ZDdBX0t0RGhid3ltSWFDbHg5em5VVGRpdTRRRHlyM0hSWDdWSWxnN0Utb241Mi13cTFOaVcxUFhXRjY5V3NnNzJ3Z19VREoybTJkTjRsdkFhYjROd2ZNQkdSdTJVSDFPRGxhSThzQUxuaEF6eHBLQW1hTHNtTVBSVlZObGdabWtvWFR5V1VRY2ZRQ04wU0lNUm9xZG5PNzhMYTBhdjJSQ3hwWl83dzhDV3BTT0NRX0RSNVBwS0toRV90OGtSVnBncE02Vlp3RHdHNjh5ZS0wLXpVNDJ5S2RYb0NKLUZRMGRCQlllR0J6bkRwbmNFMWdLLTNHSWo0X3czRDVzYWRMRzlmNjVVdEI1c0ZVQ2tySGRuV3RWVXMyS3J2N2k1YWxpX2piZVUwX2hOSUdjVUp0MnB6VWllZS1kS0JiQ0J6a0thcFRxb1ZoeFpoSXRKcXRVNjNCaG8yYjA5ZWxCUQ?oc=5",
    "fecha": "2026-12-31T02:13",
-   "equipo": "Wolves",
-   "tipos": []
-  },
-  {
-   "titulo": "Video: Tensión en el partido de los Wolves por drone que sobrevolaba en el partido",
-   "fuente": "TUDN",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEp6Vjl2UV9zZDlhRGNzTDBqRDdYU09BbFlqVFlxT2pyaXhxMkdDdnRtMkRka1R4a0tzNFVGN1Z6cWtLR2NMN1cyeTNTN2NvaU9rUWo1UUg1N0RramwyVTBNMzJ3ckV2dFVhV0trMlFxZTYySGdXcVZnYTRCbG5EakJjMTlGb296MEp1dnhCZTJTUGlKb2pLQzctMEwtaDhCTlBrbVZwYk5qdm16UlpBeXZpbllPYWZqTzNKcFFZampSSzFJRjB0Vw?oc=5",
-   "fecha": "2026-12-31T01:05",
    "equipo": "Wolves",
    "tipos": []
   },
@@ -838,6 +826,14 @@
    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNdmtSMVk4N3ZWemFwNjB0QzBNb3BIUllPbndNb3hpc1QzTG9IcVZ1TFNqYXdFMDYtdmJmLUtMQ29lYjIxZnpwRzZocnpjT2gyemR6U0RTS0NNSmFLNTJfSER0MzdlQ2twZkNxZ3BKYXhiUmZDelVxWDNZSWZRVWk1VEhJVmJ3RE1KYTBqVklaT29vSk5lZGRtZHB6eVo5TnJVcGxMb0VLRkpyVlB5MGVCMXY5Y0I2Z2hpNkxNaU9EMlNHRktvc21xZDZ4d1QwSzhMNFY0UnhiMTlMbzR6VzFOMjlxdWZvYVhJZXlaOTZQTGJHNWpaMHFQN3dEbS1SUjFtSWYyZy1UTGwtbzZaN2xiUnd2LWU2NDN3OHcyYktkdy1DZ1lRc3A1cy1aYnM2VFFPVTcxU09kN2tEdw?oc=5",
    "fecha": "2026-12-30T15:33",
    "equipo": "Millwall",
+   "tipos": []
+  },
+  {
+   "titulo": "Raúl lo intentó así, falló, pero los Wolves vencieron al United",
+   "fuente": "TUDN",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjBSRjRIYXJIVG50SjlVT1JZUTUweUNRMzh4blk3bmhkcjRsUjU0RGR3XzZKd0V6RS1yeFk3eVNZa3UxOS1zZTVVNDRLemZRMC14bVJKUUdyUVQzVnVzRDZzSGVBUnhtWXpLQk5DMjB0eGdlUE1jRkpQSFVZaVdjbU1aUmh1NFpfRVRmTHBGdG5UVUdSZjNuZURKRnlmcTdYYXJJ?oc=5",
+   "fecha": "2026-12-30T14:20",
+   "equipo": "Wolves",
    "tipos": []
   },
   {
@@ -905,26 +901,10 @@
    "tipos": []
   },
   {
-   "titulo": "Wolverhampton añora a Raúl Jiménez: \"Lo necesitamos para el final del torneo\"",
-   "fuente": "Estadio Deportes",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPazlGZHBodDBsRHlkZVZZOFJrVllsSGlMZHc0bVlfajJ5cW5zN0RoUWR2bmQ1TDMxSHUwSHdldzFqZzRTa1dVQ3d1Ql9vSHdORnNDMmtJUzZDSzd2aFc3eTJZU2dhUmljZW5OZzBIZUk0dEcyQTdsRU51NnJjRHlqMU1JUEVmaUgwdkxhY2lQV0QxYjJ4T21IUXNKUFZ3bTBFSzZ1SzN3UXJBc3ZfLTlIYkRmdGpseWVlamNlbjcyWVhQLVhfMmxiMFE5WQ?oc=5",
-   "fecha": "2026-12-29T22:45",
-   "equipo": "Wolves",
-   "tipos": []
-  },
-  {
    "titulo": "Millwall vs. Portsmouth (29 Dic., 2026) Estadísticas del equipo",
    "fuente": "ESPN Ecuador",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODd5V3NlRTJGUGZXdkZkSFpBUmtMVmVCN0w3UHBGaU5WaFp2ekhHN2o0aFBSbnpmQzNvU2VrLTBsdG1faG9PRUVCWlJFampHdGZOSkVnZ21lNzZZamQ0T1NDX21vMVp1c0Jxcnk0akpwTTI0dUpURDhMYmFKbFNHV2xQSmhDbU1ZQlE?oc=5",
    "fecha": "2026-12-29T22:29",
-   "equipo": "Millwall",
-   "tipos": []
-  },
-  {
-   "titulo": "Millwall 4-2 Portsmouth (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN México",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXVkSDk3bHhxUUxPMHR3SGQwaEhaUG9aOVJoTlRfWUstUmE5bGxNeDc0dnhRRjVWZWZTM2l1ZlA4RHJlZm5mSF82cDA3enEyd2g4WWxTcTFELVhtZzZ1Y1lJcGdMSkNBWVBsb01WY3hZZm9abjFhRG5VS0ZMWWVmbndDRURISGExQ2c?oc=5",
-   "fecha": "2026-12-29T20:40",
    "equipo": "Millwall",
    "tipos": []
   }
@@ -975,6 +955,14 @@
    "fuente": "Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjRrdlY1RkN6LUhERzB4N2Qya05ndWdpUVc4UTNFRElzemxIWjczbk8wSS1ELWxvOWtvakVCV3N4WVg0MW9YOU15VnFTcnB5eXlBM3RmZDF4bllNR0Z0SzduU3VZRGt0RWFYTjJzY2xoVmVMWnFGcVFnVXg5akE3SHJWa21jYmJodm5ibWx4SEpXUTM1djQzMmRValI4MDlrVjRDdw?oc=5",
    "fecha": "2026-12-30T22:06",
+   "equipo": "Birmingham",
+   "tipos": []
+  },
+  {
+   "titulo": "VIDEO: así fue el gol de Pau Torres ante Liverpool",
+   "fuente": "365Scores",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kd2R1eXRsYjJDOWp3OE5zSF9SWmZUb2JXa0w0Smd2cHBpRzU5RGVVS19kbUl0aTR3aktGLVZ1M24zSXdPZFJEdHViM19HeE4zOXJQLWpMUEI2VGhHOUpVVzFaRnRrN3RybUQydUVPRTIyYkY0a3dBVVV4eVBTQQ?oc=5",
+   "fecha": "2026-12-30T21:47",
    "equipo": "Birmingham",
    "tipos": []
   },
@@ -1059,26 +1047,10 @@
    "tipos": []
   },
   {
-   "titulo": "MT: Birmingham City 1-2 Cardiff City, doblete de Moylan y golazo de Iwata",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5McmRvcG5LTWd3QVhob0RTblZ5eFFFM29PNUhzZGxsSmp4amNValVXRldzWXpsTmNUQkM2XzNmSW1IczA3bkJwQmRXQjNFVnpvUDY3Rml5bw?oc=5",
-   "fecha": "2026-12-30T03:32",
-   "equipo": "Birmingham",
-   "tipos": []
-  },
-  {
    "titulo": "Millwall vs. Portsmouth (29 Dic., 2026) Estadísticas del equipo",
    "fuente": "ESPN Ecuador",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQODd5V3NlRTJGUGZXdkZkSFpBUmtMVmVCN0w3UHBGaU5WaFp2ekhHN2o0aFBSbnpmQzNvU2VrLTBsdG1faG9PRUVCWlJFampHdGZOSkVnZ21lNzZZamQ0T1NDX21vMVp1c0Jxcnk0akpwTTI0dUpURDhMYmFKbFNHV2xQSmhDbU1ZQlE?oc=5",
    "fecha": "2026-12-29T22:29",
-   "equipo": "Portsmouth",
-   "tipos": []
-  },
-  {
-   "titulo": "Millwall 4-2 Portsmouth (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN Deportes",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1RnNjNrYmJ1cVJsMGJ3bEwyZk9Va3VGOUx4S2cycFBId0JLUnZqaWNvV2R4bm4zcjh1cWhxOVNubDNGNWZXOG5VVHR4Z2ZQNkRzenU2eWhaVVJzQTVpV3lFSzVSSHlaSGN2elFJNExBd2FOOVppT0tOMjEyV1RZT3hZdGRONVBOanNQaTNZUnY4QQ?oc=5",
-   "fecha": "2026-12-29T20:47",
    "equipo": "Portsmouth",
    "tipos": []
   }
@@ -1207,6 +1179,14 @@
    "tipos": []
   },
   {
+   "titulo": "Fue campeón con Jorge Fossati, queda libre el 31 de diciembre y LDU sondeó su fichaje",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOemkzcVNmMmZmSzZCUEgxdk5uOTJSQlB6TGJXbEJnNnNrQ0I2SFNYM2xheHgxRlBkSXBxcXJEN3pjQnpNREFQTUxhTU9HdmlwelBuTzUzSWRwQUIwLXM5WVBJbHc5YnNNUEFGWndZdGcyWGdEN3o3ZGhwc2llMFFIcXhkeXpvSVEyZDVJRU1yQkhWbkxzY3l4czFvclFPWGp3WGRRamZHRjBtcFM0VWVkYy0xb2stczBLOFQ4bC1sc0I4VXBTcEdPMEpvQWZacnJhSkNsRjZNWEl3YktoaERscnBLX0pwSTJjRlE?oc=5",
+   "fecha": "2026-12-31T00:00",
+   "equipo": "Felgueiras 1932",
+   "tipos": []
+  },
+  {
    "titulo": "Resultados de Fútbol",
    "fuente": "ESPN Argentina",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUDkzX1VkNnlUS2lXY0l2b2l3a1NKTWtFVFpha01ZWEVvUFNLZktHOXk1YWIwang2OXR6M3RsREFOWHJIbHF2VVZnbFBJT0ZQdUxrLUZLc2ZyUFhXaHRiWHF0VDh0Z19l?oc=5",
@@ -1227,14 +1207,6 @@
    "fuente": "El Futbolero Ecuador",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVEtCQUNvcVNHc0VKU0pMUkRiVmpKcEU3TExvc1gtVEZEU25fMlllRTFTYXRla21YMTZRWkEtVERlSFMteWdXdDNoTWl4czdqQUVRaVdCVGpPZWNIcHo5SUZ5bjJDcG14Wi05ZGRENlFBVDNfdEdhcE1KQV9jN1Z2ZXFrbldxUFBsX3FSLUdIa0xNUVJIZzVaNG9WZUJFby1Tay1GQzYzTmwwcndZcjdQd2hNZjlEYzRNbnhZQk40dXFvUWdfX05RLUZ0a3NVaWlYZVZBYnFtdnlPQ0ZjMFBteG91QXJkbzZpSlVTbnlR?oc=5",
    "fecha": "2026-12-30T21:00",
-   "equipo": "Felgueiras 1932",
-   "tipos": []
-  },
-  {
-   "titulo": "Fue campeón de América con Liga de Quito y hoy reclama 3 meses de sueldo en Delfín",
-   "fuente": "El Futbolero Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZGMxbThXODM3Sk1iQTJlNGpYQjBLbFJTbHBTWUdtdjh3TzI3LVNOT0tGdEhRM01PZXItQnQxZ1pvTnhyZHhmT0pGbURWU1d4cjc1VF9UQWp5bFI1cGpnUjVXdzRlYnJjT211cWF6Xy1JNGhrWTlWUkg4YW1BNmVoNmVrUS1wRTdFMEc2eVpYTHNFRDBPTzdmMC1rTzhjVFgtcjJhR0NaekxSNXFWeDJkNnNpeXExdS00OEh4VGlVSWdIUG5IWmw3Q0N0QjNxVFktR29PZGZpUXVYd1M0YzdPTHVnYnFZalE?oc=5",
-   "fecha": "2026-12-30T04:53",
    "equipo": "Felgueiras 1932",
    "tipos": []
   },
@@ -1289,11 +1261,27 @@
    "tipos": []
   },
   {
+   "titulo": "Luis Fernando León cedió casi 50% de su sueldo y Emelec negocia más continuidades",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0d1SGhsZ1ROVXRieTNEZ0dEM1hIbE1qcE1nWWxPbGw5NkdOZy1YZjVMNXVjWEdFTWlVYkZiQnBMSkVSSERHZGN0YVJnNlJCVW8waF9uRjRCN1Z4QUtDYV9ZTmJjM25lM0tnMzhRc0J6d0laNnowcVpvQ25oQ3RWcUJBVVF2eVg4Sy1sSnBWSWR2Y0FTWXVNRmJHZHFmODd5ekliZ1IwZU1URDlKWFBCalhOd3h6WGFrZjRjemkwQWJBU2F3dGo4c2NaSkphaXZaWHc?oc=5",
+   "fecha": "2026-12-30T19:40",
+   "equipo": "Middlesbrough",
+   "tipos": []
+  },
+  {
    "titulo": "West Brom 0-6 Preston (29 de Dic., 2026) Estadísticas del equipo",
    "fuente": "ESPN Venezuela",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGVmRVVXSkhySGNmN0FRRXpTSHYyMnkwQkFqcXByRWhxRk55amlneVB1MHc0YnB3U3N1eWtZWnU0LUQxNWNpVFQ4a2FBbmVJWmZSWDR0Q19LNnUtX0RULXVQZjZOYmp1SG9BNmtFb3ltUTRxakJybHNDMFJEdTN1YlQwTjFwTXZFSnc?oc=5",
    "fecha": "2026-12-30T18:36",
    "equipo": "Preston",
+   "tipos": []
+  },
+  {
+   "titulo": "Liga de Quito ya pagó un abono por Agustín Campana, pero falta definir su contrato",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNckFJVzRXb2xTMy1PNC03TEY2MjcxTUJ2M0pQSTJUQ1NDNXRicXpVeFJJUU9pN1ZNSHFUUi1tQ0M2d3U5cndqOFVnNGJBdWtGT0o3eWo2QnpGRVVOUUNFQWUtUEFoeUNpY0piSjJRSU1VaV9SYzl1WkJveTFxdEhFR2tXYmY4UGFzVXp4NWtPX3V5Z2MyLUJ0azZtaElnVzNMaFU3S2dPZllENVVZdENITElDaHZnMm1iQmpoV2lIc0V6c2RmSVBUM0MyRWhBbGNSSVh6b3JtektRa21NaVlraEo1SGoyUQ?oc=5",
+   "fecha": "2026-12-30T17:29",
+   "equipo": "Middlesbrough",
    "tipos": []
   },
   {
@@ -1377,42 +1365,10 @@
    "tipos": []
   },
   {
-   "titulo": "Middlesbrough 3-2 Bolton: Cozier-Duberry y Berhalter remontan",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXRDUlprbGVtTnhxTGU0ODVMTDhKZ3VyVVc1UW5VbDdTZjUwQnlzdVRjbHVLRXpqd2JrQlJEeDBuQm9heTdzYXlJcWZyb1ZlN3JkQzlkZk45VVVMS05WRmtsYTZkV2xGbm9FQVNBb1JiRE82Qkhid3gtVGxocnlfVTR4d0I4OWpYc2h5Rmk3Y3I4UDk0WUtrTWszc2ZFdlNNcHlEOENwR0I?oc=5",
-   "fecha": "2026-12-30T00:09",
-   "equipo": "Middlesbrough",
-   "tipos": []
-  },
-  {
    "titulo": "West Brom vs. Preston (29 Dic., 2026) Estadísticas del equipo",
    "fuente": "ESPN Ecuador",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzVzd2hnS3ZkM2xkZWxvNnQzOW1uMkN4VkZSS05Zc0R6NnEwTkNkN0dPV2t4THA5VVZ1MGRabVZRLTBpQkJ4cS11Y0JFRTJYVkwtbC1Dd0VQa3pQeHhpRWdyeGJhMm93UGd1Y3ZZUFc2SjF3RGI1bDNqVXlpSWhzazJLN2NXMWxTcUE?oc=5",
    "fecha": "2026-12-29T22:29",
-   "equipo": "Preston",
-   "tipos": []
-  },
-  {
-   "titulo": "Edson Álvarez: su regreso con West Ham apunta a 2027",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kZnJZbER2ZGQ5ZEFQaUI0NkxnUmFvbGwtcVpMSlpCWEJpS1B2RUN3bmhHTXEyNU1OZ01WN1JoYnV3ZlpzcnBmQkhuSWNWdzh4a3dfam53T0g2SlJOMnpBNHVLSG1zZEpmWnB4LU1SeEJqNThCR0xzTXJB?oc=5",
-   "fecha": "2026-12-29T21:12",
-   "equipo": "Middlesbrough",
-   "tipos": []
-  },
-  {
-   "titulo": "West Brom vs. Preston (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "espn.com.pe",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56S0ltdmJaMF9BYVFKYktSalFQOU1qWHYxMWE2MkZyWU5wQlN1REJPREdsV0tZM1RSOWZ2cmV4RFdXeUxIdWgzNXdsUUNEMjZsbHVWX29LOEYzeHN5NmEzazRjdTBmOU1HQm5wZnRZS1drYmk3aE43UHBTZw?oc=5",
-   "fecha": "2026-12-29T20:49",
-   "equipo": "Preston",
-   "tipos": []
-  },
-  {
-   "titulo": "Clasificación Championship: Resultados y partidos de Fútbol",
-   "fuente": "Eurosport",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkNQeE15UDdDVzRfX3piWWE4TjNQQXJIbjdQeXNYTlB3RGhZRk0wS3lVNm00VTY5d0RJdTlTUkRRX2hfbmtaakRFMWRGUFgxaXN1bDFVdEVWZmliSUlBVW40V05iS2pWZGRfSTE0Y2JJR0tDaDJrbjkyR1F2dUtaVllVaEQ5MlhLUDBybU83LWE3ak9UZEdEOFplWm5rZmhJaVo0MFhMbWxGcnlwU1ZmSFhFUjdEbDFwUEpUZXU3SQ?oc=5",
-   "fecha": "2026-12-29T20:45",
    "equipo": "Preston",
    "tipos": []
   }
@@ -1439,6 +1395,14 @@
    "fuente": "Sofascore",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmMxUy0tRDY4eGhfeDFvUjlVQ3l0elZ2MWVkUmpzYXFKR0p5S0V1UXBsMWtIOThYX1djVzV2N2hSX0U2bkMzN0s5aEwxVnhPYlBlbHY1LXNUbWZvcGFfWHNUcmlYNGh3NU9UZkJpRlROb05oZ1l2ZTMxeTRRQ21iV0Q1ekQ2UW9NRFBHTlNHY3ZkSklRRDlPY21WRlZ0WXRoMVRNZEpvb1V5RG1yT0FocjUwRy1qWDQxRXc?oc=5",
    "fecha": "2026-12-30T20:27",
+   "equipo": "West Brom",
+   "tipos": []
+  },
+  {
+   "titulo": "West Brom 0-6 Preston (29 de Dic., 2026) Estadísticas del equipo",
+   "fuente": "ESPN Venezuela",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGVmRVVXSkhySGNmN0FRRXpTSHYyMnkwQkFqcXByRWhxRk55amlneVB1MHc0YnB3U3N1eWtZWnU0LUQxNWNpVFQ4a2FBbmVJWmZSWDR0Q19LNnUtX0RULXVQZjZOYmp1SG9BNmtFb3ltUTRxakJybHNDMFJEdTN1YlQwTjFwTXZFSnc?oc=5",
+   "fecha": "2026-12-30T18:36",
    "equipo": "West Brom",
    "tipos": []
   },
@@ -1472,6 +1436,14 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCNmNNSl9OQ2JJcW9aMHdkNjEwLWQzZVJqZHBYQm9nSXlvSWE5RFpLbzd0VHdpc3VKU1RNUy0wbnppU3dqYUtUbmlXclJMbFk?oc=5",
    "fecha": "2026-12-30T06:17",
    "equipo": "West Brom",
+   "tipos": []
+  },
+  {
+   "titulo": "Calendario de fútbol de hoy, 30 de diciembre: Manchester United, Arsenal y Liverpool en acción.",
+   "fuente": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFNIT1dVT3JzaFEzNkNNRHBEbzhmbjVETV80U3BsNURLWFVmRU04S1F1ZFBCMU92OEltUEVYdTlGZ0d5NjE4TVFMWEV5MVZFSGhEVVBYbXpPZHhpdXhsejV1WGdGekJzcGxJZUZ2ZHdFZzlkUlByWEpsdUFWUzVabHJEVklRblk1TGNWQmZmVUJsenlVbnNDSjZn?oc=5",
+   "fecha": "2026-12-30T02:43",
+   "equipo": "Stoke City",
    "tipos": []
   },
   {
@@ -1513,87 +1485,95 @@
    "fecha": "2026-12-29T22:29",
    "equipo": "Stoke City",
    "tipos": []
-  },
-  {
-   "titulo": "Bristol City vs. Stoke (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN Argentina",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIWDVkY0p5blpacW8xemFlTS16dGZQV3FJbjhnTmIyMFo2bW1ZeV9kUWVNMnJPczVqSHNMVXprOWgxdEFZc2JkV0xMNUtweW9VQVd0Y2I2ZU9TZlVYQUZBdXVNaE9oZlFtTy1HX3pkSkZrTDA3SlRPY0hFZw?oc=5",
-   "fecha": "2026-12-29T21:03",
-   "equipo": "Stoke City",
-   "tipos": []
-  },
-  {
-   "titulo": "West Brom 0-6 Preston (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN México",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0ZSSEFKRmFWcFgwZE1vZWt3VWFDeXpyMWNnVEJpSnRQMWxFR2xQelRXYTh3Z1lQT2FjcjlpNFpGQXpfX1AzMHJ3LWdldDQwbVFPQ1ppZl9KaE05elNELVgzUDQ5OXg3WXJfUWU4ZnVqTlNURV9SSU1Fcm9GcWh0UWlneGZWMVNIQlE?oc=5",
-   "fecha": "2026-12-29T20:44",
-   "equipo": "West Brom",
-   "tipos": []
-  },
-  {
-   "titulo": "Bristol City 0-3 Stoke (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN México",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdDFYQ1pqUWxZa3RxSThwLTBlblZ6RC15UlpEaUt3aUZSNkRmV2hJR09rMWZwYnVZWkpmUDh6RDA3SXlZOER3ZExkWnJEWE5mejgwSGdlMGtrOFZCMzIwN0VoWjJsek54aE8xUmVCd1FFaU1iLUVCeDdwVWs1YlZNRGMxX290bnBhZUE?oc=5",
-   "fecha": "2026-12-29T20:40",
-   "equipo": "Stoke City",
-   "tipos": []
   }
  ],
  "1563380": [
   {
-   "titulo": "Watford vs Wolves (0-0): Empate sin goles y expulsión de Adam Armstrong",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxa0kwcjI5emFtWlpLcjRkekd4eGk1Nk11dkl6WXp3WlFjZDBvSjd5UHFVNjVhZUt5NVZKMTJSQmxJNVNObjFTWlZlM0RUbUdKeVJJ?oc=5",
-   "fecha": "2026-12-30T06:21",
-   "equipo": "Watford",
+   "titulo": "Real Madrid envía sus condolencias tras la muerte del portero del Santos Diógenes Vinicius",
+   "fuente": "El Gráfico",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYUlnQjk4aG4yaThSVVQ4UlF4VGx0QVpZVGJPYzNJQTh5dnkyZHFMeEdMTUc3OTliX0VtR25KeThyMzE5Uk1fQlZVWE8wZ3l5ZmNsNEttVzUtSHpaY0JFZVI1cWtPdmFWNzBtR1RXXzh6TW1CWVBkN3VKQ0FyOEphUHZXcVNSN1dzYjJwWXpnS1Y4WDJBUW5yUkxIaG1DRnJHTS04QXlnMHM2T2RzUmhwOTY0bFUxVjJ3SWxuaXh0UTlOeXJpRTZwMUd2MXE3ZG8yUFQ2NUs3Vjdxdw?oc=5",
+   "fecha": "2026-12-30T15:32",
+   "equipo": "QPR",
+   "tipos": [
+    "portero"
+   ]
+  },
+  {
+   "titulo": "Hallan sin vida al portero del Santos Diógenes Vinicius tras accidente marítimo en Brasil",
+   "fuente": "El Gráfico",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWGtIWE5JLXlVOG80Y1pvbEJhNUZpMWlxNmdqWXFnVzJYRnFaWGo5MGZwTTBMMUhPcDY4bXJScU01eHhScDBaUWEyc1Fxbm8tVWEzUFhMeF9EUmhEbk1oT2hkZU1jTENhNDNXSXJ4T3hKNEtlSXVxTTBteXJial94eXJ1bFdrVXoxSzVfODIzTlNISzhkOXR0dGswOU5ma05vaVFiUnhlc28yWnFLS3BtckUyeEhneUhWU3JwT3JScTYzNU81QlBLR2h1c09VNHpqUGl6SmQ4UVA?oc=5",
+   "fecha": "2026-12-30T15:12",
+   "equipo": "QPR",
+   "tipos": [
+    "portero"
+   ]
+  },
+  {
+   "titulo": "Santa Fe recupera a Jersson González: Eduardo Méndez confirma su regreso de Rusia - REVOLCÓN DEPORTIVO",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84UC1IRlFWZFRlQzEzVjJxUEI5YW1GNzl1c0pRT3o5b0Z5ZnRVOUl5VzFXdDE1Vk9uMHk4?oc=5",
+   "fecha": "2026-12-30T13:52",
+   "equipo": "QPR",
+   "tipos": [
+    "vuelve"
+   ]
+  },
+  {
+   "titulo": "Portero del Santos desaparece tras accidente en lancha en Brasil",
+   "fuente": "El Gráfico",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWmRHU2lCb09tSTRVYXRqbXlYZWpiaTdlX2JNamRZMXgwWGY3bVB3STFnempWQlBiZ2dSRG1VWEVmRmZhZlZacER5Y0RiOGc0NWc5SWw5V0hhVHlPeXVRVGg1Q2FrMHlNNlcwRFJFRmZlTzZRaFpaTG9rc0oyY0ZhRmoxOU9PY3gtaHpab25UdVFSeHhGZEpiWU5IZjlXbHhKVVlrd0pYN1U3WlFvR0RrQWdrN0drdzA?oc=5",
+   "fecha": "2026-12-30T03:51",
+   "equipo": "QPR",
+   "tipos": [
+    "portero"
+   ]
+  },
+  {
+   "titulo": "Santa Fe encamina la continuidad del Turro Olivera por un año más - REVOLCÓN DEPORTIVO",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10bTBrbUhiVThQUTFxUDZqajZ5TVNIbGhNb21UUE9XREJYeVRoMlBkbXJMVURMWTZiXzlF?oc=5",
+   "fecha": "2026-12-30T20:19",
+   "equipo": "QPR",
    "tipos": []
   },
   {
-   "titulo": "Watford 0-0 Wolves (29 de Dic., 2026) Resultado Final",
-   "fuente": "ESPN Deportes",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGTWduWkRuTlB3cEIzc2hGQ1paOFFPOHdrTEktQjZRaHF3TnExenE1Q0xmM3JkU2E3amM3OGhPZDRCWWpkWW1SYUZrWTVncDNqWDdCS0dwNEFmYU1IczZSSWN5RXl2bGx3ZjlIRnVaV3BOQQ?oc=5",
-   "fecha": "2026-12-30T00:37",
-   "equipo": "Watford",
-   "tipos": []
-  },
-  {
-   "titulo": "Watford 0-0 Wolves: sin goles y expulsión de Adam Armstrong",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTVTb0dkT0kzRDFJMmE3Y0FWcmZnNjJyakJpRXc1UGlJa2xTMmlWOThQeHpicVJCaW5UclJZaXJVMjAyZWhkSlNkbXpLWUQ3WG10dTdoVkxsc0FlVmVUdzN5bTRCUy1mQ2o3TU8wNTNtVUJKOFlBWkpkM0Rmam9GOWZVSjRuUWFOZkZ2ZkswQjM0d1Znbm1oY2haY1hsZEdWdThkM3l3?oc=5",
-   "fecha": "2026-12-29T23:24",
-   "equipo": "Watford",
-   "tipos": []
-  },
-  {
-   "titulo": "Expulsan a Adam Armstrong y Raúl Jiménez avanza en su regreso: ¿recuperará el puesto?",
-   "fuente": "Soy Futbol",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjRmdG92UHVlRnEzdjUyRDVjeGVFZ1ZnODNxd3JsdV9SczFpc2Fqc0s0ZTB2QjBYS1pMWEZMLUYtWG1hbVNzTDZtbUJfck9qclZYYWZlQWozY2NUdkFUY3FMR3JZLVJyNnZwb0Iyd040REtxb0gzX0N2MHItbXZjQzFpbXozOTZlMW9ueExFQmJmZ0NpM1Vvc3dJcHp3SE56elpfU3NrQXRaWHd4d25ZaU1XQ1dHVmdPdHgwRU5fbDhORHhCLTdEaE1nbjFUdw?oc=5",
-   "fecha": "2026-12-29T23:11",
-   "equipo": "Watford",
-   "tipos": []
-  },
-  {
-   "titulo": "Watford vs. Wolves (29 Dic., 2026) Estadísticas del equipo",
+   "titulo": "Stoke 1-0 QPR (5 Dic., 2026) Estadísticas del equipo",
    "fuente": "ESPN Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTU10Z01HS3VYMEdUY1U2UC1uUTlvZUtBaXkzVnRhN0hLUFFLTzdHbDlOanJzWGs3Vndfd0VMU0tNbWlNZDR6amJPcURnd0YtVGRsaVFlZGV0X0ticVdNUHhHVWRqRld6MkJJQVZNRko4WU5fcURGRks1OVZUWHVFUDBSQ1JtSUVsdWc?oc=5",
-   "fecha": "2026-12-29T22:29",
-   "equipo": "Watford",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEdPZ0JqSzFGVmFSLVZ5d2FEZzRxVVYxNHZXeW5udGRaY1JpOVZKMzVtVHhPRTgyTzN0UUNtVUxiTWJiX0o3dHlpb1ZDSUdaMGUwVHVWY0MzMkQzcmtySVRhZGNTcFBfQ3p5ckdyLVFtb0lQbGg4UlJ3TUs3WGUzTXZOU1dFaWs?oc=5",
+   "fecha": "2026-12-30T17:03",
+   "equipo": "QPR",
    "tipos": []
   },
   {
-   "titulo": "Watford vs. Wolves (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN Deportes",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0Fhc2R0MV9YVFZOdlhvUW1iWkR5ZjE5Um9kYWc2cDg3U1BmbGtOUWtsNnlrcTliakxxQnZjN3ZhUzRzTkdVQ2RocEcxR1pLdmFuTVN3M3BLNldUSTQwaHdDdHF1czVxWW5tdU95MnZLMkE2bFAxWXZYaV8ybk5pZnhEVTdIU3M4V21seGFLWHc?oc=5",
-   "fecha": "2026-12-29T20:43",
-   "equipo": "Watford",
+   "titulo": "Isak Alemayehu se estrenó como titular en la segunda división de Inglaterra",
+   "fuente": "La Prensa Gráfica",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWVBTc0o2bk80MjBFMkN6Uml0dzZSYkcyQmNJbDdORUxndjFibEgya0M3d2tMWW5zTGc2bVNmeUlkRnVZSkFIZ3hZcHFfOUl4bEN3NUVBMFh1SGpINmtyNDljVlpDZzZhLXVmMnNURDVsWlhTa3d6NTZ4TnpxNVIxNXpiRVRiaE9RMlVlVzdDSV9Bc01IU0RHNlphRXdfMHZjRlFDMDFCcWJHMWdBa3NhcGxUc1BaVDVuazdoZW9vcUVsajFWOFlDNjV1VktKa1VX?oc=5",
+   "fecha": "2026-12-30T03:42",
+   "equipo": "QPR",
    "tipos": []
   },
   {
-   "titulo": "Watford 0-0 Wolves (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN México",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDdXQ2k2SlMxLXR5UngyVlNSaWxkcEZvNGQyXzhpSEFsY2JpbFRrejRQVUQ3bFlEdWoyZmpsNnQ1VDQ0MmJDWFdzTUhmZGxWNEZaeS0zZHgtcTJQbmFqYlg0VnBoWEQ5aEhuNU1qQUl3dy1TYzMyS1ZKSUloWEtFNkgyWkZUOFgybVE?oc=5",
-   "fecha": "2026-12-29T20:40",
-   "equipo": "Watford",
+   "titulo": "Isak Alemayehu tuvo su primera titularidad con el Queens Park Rangers",
+   "fuente": "El Gráfico",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeGR0U3FELU9nVTh5cnNCaVV5N2k2ZWNzX2NpUTFMTDdUenVxdWhhRVAwVEcwZUZQSlB2TWFaeHRuRnJrdl9FcGk0TTJER1Fic3ozSzZ5eWxaY0RYdkRRYUt5YjhRdERzNDREUVlWa3V2UENTNjJ3OEJ2MDc2bmpZMm5najczellQc0t0VGlFLTZURm9oMHNhcm80WnNGRVlqSXByQ0FEZjg5enFDRE0tRU9yTU9CXzFfMTlXR3V3?oc=5",
+   "fecha": "2026-12-30T03:19",
+   "equipo": "QPR",
+   "tipos": []
+  },
+  {
+   "titulo": "Calendario de fútbol de hoy, 30 de diciembre: Manchester United, Arsenal y Liverpool en acción.",
+   "fuente": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFNIT1dVT3JzaFEzNkNNRHBEbzhmbjVETV80U3BsNURLWFVmRU04S1F1ZFBCMU92OEltUEVYdTlGZ0d5NjE4TVFMWEV5MVZFSGhEVVBYbXpPZHhpdXhsejV1WGdGekJzcGxJZUZ2ZHdFZzlkUlByWEpsdUFWUzVabHJEVklRblk1TGNWQmZmVUJsenlVbnNDSjZn?oc=5",
+   "fecha": "2026-12-30T02:43",
+   "equipo": "QPR",
+   "tipos": []
+  },
+  {
+   "titulo": "Swansea vs. QPR (29 Dic., 2026) Estadísticas de jugadores",
+   "fuente": "ESPN Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQVdhVjdrTlpNblVscnhPNFlSNmxsVW1HbkZPTE43bUZQU0VpRFptREVrbkxrQUVPa25WSjh0ODdQNlpFOHczTElRZHE4a1JvdEVsaDRfUDluMU9EZHlVZHk1Y2lOLUhkZ25SVjZKT1RrTDZDbFZsbWZsVjg?oc=5",
+   "fecha": "2026-12-29T21:56",
+   "equipo": "QPR",
    "tipos": []
   }
  ],
@@ -1606,6 +1586,16 @@
    "equipo": "Bristol City",
    "tipos": [
     "entrenador"
+   ]
+  },
+  {
+   "titulo": "El mundo del futbol está conmocionado por la muerte del portero Diógenes; Gianni Infantino y futbolistas expresan su solidaridad",
+   "fuente": "De10 Sports",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMktCcm5oenVLckQ2NVIzckx3S2R6UTVPNUZsRHpKbW0yUlFFSGQ4eHRXYUoxdWpRbkRfU1ZZSkU0NkZjWmlVYlZ5V0pSY05PMnJoaFVuWHgzRmd2dE95X0dSQ1FIVWlHaHZZMlVybFZaUHc4YzliWFFRbjFTSDlJcGtLYm5JMmFwVTZta3ZxSmstRDJBb0RIdmFvLW1kODBBWWp4MVAwVFpuemFsQXFQMmJkQzV1RDdEazRvWXc4a3F6SndBUUxKR1dHRjVQaXBnMnd5TXJ5dlZodE9LOWNKZ0U2b3JCV3FJbF91VzRFdVFtTm9vWC1vSnF6T3p4UE8xaEZr0gGXAkFVX3lxTE9sTG0teVpkeHVVOTRTQ0I3M2JOckNpRUhNSmpiZndTWXNBdkt0NWRtMmpfTEItRmNRVDZVZW1ESFBWNDZxc2NZSFNlWUM4Q3Y2YjQ2VTdtcVJLWElzOFBVWVBkRDlqellxY2E0YnJOWlE3WUhaX1E1RmZCUHluUFZvY3dzMzRseldYMFRfSlBCZUthNEQtclhXcmhUUmN6SVNadU1OYkhxN2hHLWRaTWhQVzFlTUM5Nm5OLUNKb1hZU1FBeW1Dbk9uOTRrLUlRaHJsUmxRc1ExTHQ3REx3X3pzZDZxQlpHNV9MVjl2ZmlKcTJKc1Y0ZDU3WkZMaTI5TnJWUmtTN3dqR3VKUjZFVjFLeU4zSUMxVQ?oc=5",
+   "fecha": "2026-12-31T02:51",
+   "equipo": "West Ham",
+   "tipos": [
+    "portero"
    ]
   },
   {
@@ -1670,20 +1660,18 @@
    ]
   },
   {
-   "titulo": "Cornet vuelve a jugar con el West Ham tras 979 días",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iT3JJVW1WZjJ1NHZMQ1VlQVZJOEc0cVIzNjBnWlotWW1NU21KNnhWQWstcEJnZjJMMTlXLUNNbHZmaDl4QktwZzVaSU4?oc=5",
-   "fecha": "2026-12-30T12:58",
-   "equipo": "West Ham",
-   "tipos": [
-    "vuelve"
-   ]
-  },
-  {
    "titulo": "Fallece esposa de Julián Quiñones; Al Qadsiah lo confirma",
    "fuente": "De10 Sports",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYl9DY1cxVnhEZmJ4TUVGR0VXb1Z1LTNyNkJoeS1jWWpTc1AxeVl1VGx2dTRoc1QtNmRtZEFIN1pzWGJsNzBfQXQzZTB1Y1N6N1IxOW5yUGhOSXRnb0UycGVoeUNpRWhlZXJ5NGlpYlJBRXNEMEdvQWhDZ1ZPT2FIV2hMb0piVkQ5cGdsOUk2bEg4dm1NSGs2eHJLbWpZa20zemt2NQ?oc=5",
    "fecha": "2026-12-31T07:13",
+   "equipo": "West Ham",
+   "tipos": []
+  },
+  {
+   "titulo": "Las tragedias que enlutaron al deporte en América; éstas fueron las ausencias inesperadas del 2026",
+   "fuente": "De10 Sports",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNakhsZVdQV0gxWE9EQkFycFBpQVJfbkVzTHJPVlMtelpqQnV5dGV1cFB3akhrZXZVY1huYzdEWGpDdkh1UDlPR2xrbHRPUS1CZDM1aVBpSlNQQy1CRDZXcEFuWk9kbWlVYW1oUGpVeXRDa3lGTG9WMG10XzJ6azRnal9QMGFNMXpXQjIyNm94Y1NmcVBIamtOOWRnMVB5YnJ3N1BtM1lnc3hxd04yYkJBNUtUd1BwcUQ3blZmeXJaemtzc1MtMS1NNmNuUEpCM3VIb1FFVXFEa9IB6wFBVV95cUxOdjE3QUdLZXFROE5RbUhjWGlYV2ZrdEJJUGRMcU1aa2Y1c3ptNXRBMVdaM1hLeDA4MXh0TDRfVWVTLVJVX2NtQUVQWm5Jc29vcDJrTFUtLXh1RHF0X2lEUGdMUk9aZktERDdpRzZTVDJCbjJxMUozY2ZFbl9weEg0bVFmdGRDcEp6MzRwbVhFMjNWQUE3eHBTbFY3cFdQR2l1XzdLOFkya2hhd2dlbzh1VUdoSzZOaWJxNlBKX0kzaFR4WGpZVk5xNkE0bjZ3SFJrNk9yNkJpXzFHY2RyVjVrbXNmWDk0dVdFYWpB?oc=5",
+   "fecha": "2026-12-31T05:30",
    "equipo": "West Ham",
    "tipos": []
   },
@@ -1704,10 +1692,10 @@
    "tipos": []
   },
   {
-   "titulo": "Southampton 0-3 West Ham (29 de Dic., 2026) Estadísticas del jugador",
-   "fuente": "ESPN Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zQUE3cW5hMjZaTk5kMWNKOUV4V3JObXZKblA3REZvdEdlMFc4T1NHMUtYb2VaMUUxb1EtcnNmNGY3aHZ5NVFWRFlOcWFzanhKVktnSXBJdzY1VGF3SVk0SlpSTTgydnRvanJfR3VZOVZic3NMY044VzRvYmNGUQ?oc=5",
-   "fecha": "2026-12-31T00:51",
+   "titulo": "Aaron Ramsey debutará como técnico del Bristol City este viernes ante el West Ham de Edson Álvarez",
+   "fuente": "De10 Sports",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObkpOSWxWaFFrRExlczdOQkxyT2NoZUthNHlHQ3dkLUVaRHBVY2ZsNUxUbzgtcnphQmYySE0yNkh6M0wtNFVhY1FaZzFFUHNWMHpndkpwSng4blZTVzc5dVRSMGtYbzRzOEVLUWg5c2RfYUhtQmVaRGdGaG5mT3pZYVJIVURyR3ZTNUg1WTZhbXcwQVEta1VoUGdZeWI2VjVnalNfeFliRzJKUC1Rdjd5Vk5QSG10cnZMUFFEX1hGQVhIckl0bnRmcGw5MGlmUkNwSFBQOW1uZ3hlQUtX0gHwAUFVX3lxTFAyTFBCRXJGdTduYkE0NU94ZlFkcUoyVnlkMWVLaDFTd215d3dta3J1YXRIYUpUa1VNS1FoSFBFeVhSUUo4bDRUWkU5S05jaUpTMi1hQU5GYXpybnhUNHZtUDRURGZlc0JlTy1yZ0tRWk5oNlI1SHVVUlUtQm9qVjhGYVEtdWlJbEtOUkNSdXN5VzV6ZmxRX0YyeXRvZmxNUHlkOEtWMERNYTNvbVF6T0liUDBjaEc3V1hDLUxsU3RzOVRJTHdZZjFRd1cyWnptVWZ6YnFGQlNkX0RaWHBCY2RBcE9MRWJsdWFJeEVRZ3lURg?oc=5",
+   "fecha": "2026-12-30T22:52",
    "equipo": "West Ham",
    "tipos": []
   },
@@ -1798,14 +1786,6 @@
    "fecha": "2026-12-30T06:22",
    "equipo": "West Ham",
    "tipos": []
-  },
-  {
-   "titulo": "Southampton vs West Ham (0-3): Doblete de Soucek",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TmU0NVVvYmFvTFVydVpsYldVblFLU2Ryd091c1BIcFQyNWdKMlBzanV1dndrckRkal9GX0ZnOGM2UTFaVGd3RF9OQTlua1ZkWnlZ?oc=5",
-   "fecha": "2026-12-30T06:21",
-   "equipo": "West Ham",
-   "tipos": []
   }
  ],
  "1563377": [
@@ -1820,6 +1800,22 @@
    ]
   },
   {
+   "titulo": "Alexander Domínguez sale de Liga de Quito y volverá en la Noche Blanca para su homenaje",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOHBuUVpPZW5CWHliU1JUaDR0SlNZNWgxQjlRNjBjOFcxX2k1YzZCX3FVSkNGLU9fMGNrODVCWVdYRFRxeTNRME04cm41TG1qeF9vOUFpY1hudUh4WEZmUUlyRERJQS0xbjhNUk50YzRRaThPTWJZVFNXRHJNb0VhbEgwbDJUOTY5cGJJMHNMTXFYY24yMzVCQ1VrSzBuWkRXa3doV2FDWnRla0xpRm02eGRjRmxWUkJoekl2Nnp4Qk1yVjQ3Umpnb1Z5ZUNSc2FUcEdoMkgzWm9Tel83Qlc1X19GdlctMkFMMnBrbHFn?oc=5",
+   "fecha": "2026-12-31T04:05",
+   "equipo": "Lincoln",
+   "tipos": []
+  },
+  {
+   "titulo": "Fue campeón de América con Liga de Quito y perdería su puesto tras llegar Agustín Campana",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeVhYTGpCdGNNSlZrdmR3em9fT2UwdVBSSEZMaUExY0pscG1QenRvWlc2RVBWOF9FXzFmWlg2LVhvWkEtX09GZzNReExlVmJjRGozbER4NUI3d25iRW11cnFoTzhJMDFrWFJXZFVVVXNpOXd6S3B5NFZsODVkWkJQU285anYycHlIMHJDTjl1VFROQ040SXRETzJFRUJ1OW1mZ0twUWItZlM1RDRob1Y2RkpFSkRDVXdvRWJQZTRSd2UyRE53Y2xzVDczTVRxOS0zR1NkajJKZmt0eFh0NnppYUhnV3RCZ25OZ0Nibll4VTA?oc=5",
+   "fecha": "2026-12-30T23:20",
+   "equipo": "Lincoln",
+   "tipos": []
+  },
+  {
    "titulo": "Vargas quiere llevar a 2 receptores de élite a Ohio State",
    "fuente": "AhoraMismo.com",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzRPMnZRcURQQWRLWmdYWU5tcm9VR0JFTUlhWEwyTXBCTGNEVW12b2llTXRqa2RlMVl0WlhOZWZUVkRBcmdvazJuX3o3ZGhoNnlNaXlhUG1wektIczFsdWFkbDc1SGY4SGplWGRQTk9adU1pOHdSOEVfNkNkV2x0bTdsQ2l2VDIyWFctajc4cjNXdGNHM0MyMkJ4eGYzaXdvY2lGSmJkQ1NvcEVMVFVoaW03T3ZYeFQ2Q1hrNkZZTzhwZXhJUmtjd0xNVlZBQ1ROMDZxTmFmOGY5aVR2?oc=5",
@@ -1828,27 +1824,11 @@
    "tipos": []
   },
   {
-   "titulo": "Hernán Galíndez rechazó a Liga de Quito por Gonzalo Valle y ahora sería su relevo",
-   "fuente": "El Futbolero Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlpnTGFHUWF2VG4xS2JqNHVyVHo3RHAzVmtfSnBxWEg3U1F6RWplcjhOaFVEYnJEandNOVpSM3V1SHNtZy03dVgyd3YyMXVYck45cjZmY0RtbnJXZkQ4Qk5tTEQ3NjVVbmE0NkpQSEhLd2tDQVVwYlRKNHJZREJZZm41UVg3eXBJVER0RDhfcjBiNGRndnpwN2lNal9SME0yQU1YeGVwSHZLVFZJaTY0UmxEdWFRSkJYcktBZy1UanVRVFZtZ2dMZXAzOVFVcEpERkM0WVJtSWdnbE9aMnFNUkpGdklCdw?oc=5",
-   "fecha": "2026-12-30T20:20",
-   "equipo": "Lincoln",
-   "tipos": []
-  },
-  {
    "titulo": "El verano del fútbol juninense ya tiene hoja de ruta: arranca el Nocturno 2027 y Matilda Montes salta al fútbol grande",
    "fuente": "Diario Junin",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ3BIYUw1ckhQLTlvMmFtSVBFdWw2OXJoZENRMEpKaDNqQ0N5UHlnTlNuY3B0eXo3dTVKc0E3Q0xFa2VnemxHdGxWelB5d0I0OEJuM1ctSHFWNnNSa0hpQW9weG5ERTNXNGU3czhDRmZfa3dnTGFOWWlfMGI2QWk0SmM2RDNxYWQwYUdSRjBqamlVa0U4WkNFUGI5Szh4MW1sWURreThHRlAyZ0VmYXdYM2tGeDRRbE9hQ19KU2RiTm13bGtTU2w2TTZzdjVhcjhTLXp2VEc4UXNqV3hDUGlTak0wdVVBREtTWHNpbzZTOGN3VnV0bXYw0gH8AUFVX3lxTE9kOHByZVJGbU1fOFJVaE5hakM1Q1d4MGJva2xIUTVlNV80R2djQVhUS0xzamU1dzN4cTFHMi1lYmxaM1oyZHpLZDVtQVNzcWVyMWFwX212dlpXRFBmRVdDUmxCWWcyYlVrdlJ1MU4wd3VnRG5rbGJTdDJHRXdydzBZYWhXRGVlRzFfajIyVzdmYTBGQjUzV1RyUkJNcHlxNGpWai1heW1tVG82ZzJfaW9EaDNNRmJkOVdqOEV1M2lvYjhKYkYtbE9pcjZBT1NpZFA3YjNrNFJIQUVEeGFUeTB6VURsTm5PcHU5Q2UxMmVWQ1B6bUlWQ0Z3TmZrSg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYzFmQ2RwSzZKbmdVS2dRYUVZZVFJdjJzMFlQOEd0OVd0VjZzVTVCdEVXSS1sVHlaR0gzamtDVjNsLWh2dWF6eDB0bGdndE1HWVBBbU1xeG5vQ3ktLVJTcFZhZmFlRWNKWVV0YnNtUHltRW1YbzFSX2pLNXNDZkpobWVtYTNsYkhTUHMtUEhFV0t6YTY1V1dQeWR4VFhjNUNTWFNyRUFTRTFZd2xHN1FURWp2azNON3JFTXFaaS01RWNfc0VTMDQ4ZjByRWpBTTRnNkpadDlqb1dSZXVBaVloaEVldjZUaFkxalAzTnpIQm9QNDI0c24tWF84ajc5UXfSAf8BQVVfeXFMTWMxZkNkcEs2Sm5nVUtnUWFFWWVRSXYyczBZUDhHdDlXdFY2c1U1QnRFV0ktbFR5WkdIM2prQ1YzbC1odnVhengwdGxnZ3RNR1lQQW1NcXhub0N5LS1SU3BWYWZhZUVjSllVdGJzbVB5bUVtWG8xUl9qSzVzQ2ZKaG1lbWEzbGJIU1BzLVBIRVdLemE2NVdXUHlkeFRYYzVDU1hTckVBU0UxWXdsRzdRVEVqdmszTjdyRU1xWmktNUVjX3NFUzA0OGYwckVqQU00ZzZKWnQ5am9XUmV1QWlZaGhFZXY2VGhZMWpQM056SEJvUDQyNHNuLVhfOGo3OVF3?oc=5",
    "fecha": "2026-12-30T19:15",
    "equipo": "Lincoln",
-   "tipos": []
-  },
-  {
-   "titulo": "Norwich 1-0 Charlton (29 de Dic., 2026) Estadísticas del equipo",
-   "fuente": "ESPN Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVBjSFMxZGg5ZWtacS1KalFpbW1WSFBsb1lFMmZzN1JHYkxhdEZFUnFsd1p3c25IVDZQVUtDQnZqNmdlb3FNRnBMRjNDaURXQk16LVp0VWw1WWJBYXNRM3Z1aUlxWkNzLXBJZ0pVUkg3SEJrLWdEVDh1MEJvanpIenFnZ0U3aGRkdVE?oc=5",
-   "fecha": "2026-12-30T19:12",
-   "equipo": "Norwich",
    "tipos": []
   },
   {
@@ -1888,14 +1868,6 @@
    "fuente": "Diario Democracia",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1g1X0lpRXdRTDNPeUpBRVZFVUZ2V1RZcUgzdEViZlJ0Z1FTSmhVT2hxVUdXaHVoSjlHZllleVBhbU1MUHZkZ3ljOERFelo5MkI3cDRlUjJGbHlTcFktemthOVBNd3BkWjJBSGRza3g4cEUxazlrVDVxQ1U2WFNQQ1NhN3M1VnRQbTdQSTNKOHlhbEJtYlpIQm54LTg1TUI1a2NMOFAzZkU5ZXd0VHcxWFJn?oc=5",
    "fecha": "2026-12-30T12:45",
-   "equipo": "Lincoln",
-   "tipos": []
-  },
-  {
-   "titulo": "D.J. Howard",
-   "fuente": "ESPN Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xNFo5VTBpSFltUmFVR2NuZU91d0RYVmFRVVJZUVdHWHJ4MkYxcWdjSEZ0MTVoT1d5RkYyY3JZeGdBNXRweXBQQW9UN0NnbTRFQzVMOWlZVWgtS01ORHlVc01vN3JKQmpTZHpTR2ZwM0E3cGZGbEE?oc=5",
-   "fecha": "2026-12-30T12:36",
    "equipo": "Lincoln",
    "tipos": []
   },
