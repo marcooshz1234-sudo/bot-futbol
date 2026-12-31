@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31 23:53",
+ "actualizado": "2027-01-01 00:04",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -18,20 +18,20 @@
   },
   "telegram": {
    "seguidores": 573,
-   "hoy": -1,
+   "hoy": 0,
    "serie": [
-    584,
     585,
     582,
     577,
     576,
     574,
+    573,
     573
    ]
   }
  },
  "total": 573,
- "total_hoy": -1,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": null,
  "ayer": null,
@@ -428,6 +428,9 @@
    "telegram": 574
   },
   "2026-12-31": {
+   "telegram": 573
+  },
+  "2027-01-01": {
    "telegram": 573
   }
  },
