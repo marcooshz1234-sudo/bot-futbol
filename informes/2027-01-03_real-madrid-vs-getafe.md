@@ -1,7 +1,7 @@
 # Real Madrid – Getafe
 **LaLiga** · Regular Season - 18 · 03/01/2027 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 07:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 14:02._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

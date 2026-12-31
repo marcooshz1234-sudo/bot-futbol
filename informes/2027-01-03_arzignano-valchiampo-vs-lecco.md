@@ -1,7 +1,7 @@
 # Arzignano Valchiampo – Lecco
 **Serie C** · Girone A - 20 · 03/01/2027 14:30 (hora España) · Tommaso Dal Molin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 07:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 14:02._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
