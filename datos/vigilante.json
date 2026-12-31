@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-31",
  "vistos": {
-  "bucle-avisos-2026122817": "2026-12-28T17:05",
   "redes-2026-12-28-loca-th-1700-x500-threads": "2026-12-28T17:23",
   "bucle-avisos-2026122818": "2026-12-28T18:04",
   "redes-2026-12-28-loca-th-1800-x100-threads": "2026-12-28T18:25",
@@ -112,11 +111,12 @@
   "bucle-avisos-2026123113": "2026-12-31T13:01",
   "bucle-avisos-2026123114": "2026-12-31T14:01",
   "bucle-avisos-2026123115": "2026-12-31T15:03",
-  "bucle-avisos-2026123116": "2026-12-31T16:04"
+  "bucle-avisos-2026123116": "2026-12-31T16:04",
+  "bucle-avisos-2026123117": "2026-12-31T17:06"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2026123116",
+   "clave": "bucle-avisos-2026123117",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -132,8 +132,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-31T16:55",
+ "revisado": "2026-12-31T17:06",
  "historial": [
+  {
+   "hora": "2026-12-31T17:06",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026123117"
+  },
   {
    "hora": "2026-12-31T16:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -428,11 +433,6 @@
    "hora": "2026-12-29T17:01",
    "t": "🔁 29/12: el mismo pronóstico en 3 posts (loca-th-1630-x50, loca-th-1700-x50, loca-th-1730-x50)",
    "k": "repe-2026-12-29-1557546|Away Corners Over/Under|Over 5.5"
-  },
-  {
-   "hora": "2026-12-29T17:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122917"
   }
  ]
 }
