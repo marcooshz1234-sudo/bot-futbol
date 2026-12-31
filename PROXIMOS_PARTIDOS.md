@@ -1,10 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 31/12/2026 14:02 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 31/12/2026 15:27 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Jueves 31/12
-- 12:00 · Taça de Portugal · [Felgueiras 1932 – Estrela](informes/2026-12-31_felgueiras-1932-vs-estrela.md)
 
 ## Viernes 01/01
 - 13:30 · Championship · [Millwall – Wolves](informes/2027-01-01_millwall-vs-wolves.md)
