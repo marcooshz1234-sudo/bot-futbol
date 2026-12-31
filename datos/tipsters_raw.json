@@ -1490,22 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48344",
-   "fecha": "2026-12-19T18:38",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T18:45",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48344.jpg"
-  },
-  {
-   "id": "-1001468963672/48343",
-   "fecha": "2026-12-19T18:38",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T18:45",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48343.jpg"
-  },
-  {
    "id": "-1001468963672/48346",
    "fecha": "2026-12-19T18:43",
    "texto": "🔥… ¡RACHA DE 11 EDICIONES SEGUIDAS!",
@@ -2974,6 +2958,20 @@
    "foto": true,
    "visto": "2026-12-31T13:04",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48549.jpg"
+  },
+  {
+   "id": "-1001468963672/48552",
+   "fecha": "2027-01-01T00:04",
+   "texto": "¡FELIZ AÑO! \nOs quiero mucho, por un año lleno abundancia.",
+   "foto": false,
+   "visto": "2027-01-01T00:10"
+  },
+  {
+   "id": "-1001468963672/48551",
+   "fecha": "2027-01-01T00:04",
+   "texto": "",
+   "foto": false,
+   "visto": "2027-01-01T00:10"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
