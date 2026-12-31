@@ -1,7 +1,7 @@
 # Lecce – Parma
 **Serie A** · Regular Season - 18 · 06/01/2027 15:00 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 31/12 21:40._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

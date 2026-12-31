@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 31/12/2026 15:27 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 31/12/2026 21:40 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Viernes 01/01
@@ -124,3 +124,12 @@ _Actualizado el 31/12/2026 15:27 (hora España). Partidos guardados en la base d
 - 18:30 · Serie A · [Sassuolo – Udinese](informes/2027-01-07_sassuolo-vs-udinese.md)
 - 20:45 · Serie A · [Napoli – Cagliari](informes/2027-01-07_napoli-vs-cagliari.md)
 - 21:00 · Premier League · [Manchester United – Newcastle](informes/2027-01-07_manchester-united-vs-newcastle.md)
+
+## Viernes 08/01
+- 20:00 · Eredivisie · [Twente – Fortuna Sittard](informes/2027-01-08_twente-vs-fortuna-sittard.md)
+- 20:30 · Bundesliga · [Borussia Dortmund – FSV Mainz 05](informes/2027-01-08_borussia-dortmund-vs-fsv-mainz-05.md)
+- 20:30 · FA Cup · [Wolves – Everton](informes/2027-01-08_wolves-vs-everton.md)
+- 20:30 · FA Cup · [Southampton – Millwall](informes/2027-01-08_southampton-vs-millwall.md)
+- 20:45 · FA Cup · [Bradford – Arsenal](informes/2027-01-08_bradford-vs-arsenal.md)
+- 21:00 · LaLiga · [Elche – Getafe](informes/2027-01-08_elche-vs-getafe.md)
+- 21:15 · Segunda Liga · [Academica – Farense](informes/2027-01-08_academica-vs-farense.md)
