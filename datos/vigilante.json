@@ -122,7 +122,7 @@
  "abiertos": [
   {
    "clave": "bucle-avisos-2026123115",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "escalon-2026-12-28",
@@ -137,7 +137,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2026-12-31T15:13",
+ "revisado": "2026-12-31T15:23",
  "historial": [
   {
    "hora": "2026-12-31T15:03",
