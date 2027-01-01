@@ -1,4 +1,3 @@
-2026-11-05 01:42:23 arranca el bot del móvil
 2026-11-05 02:12:31 getUpdates falló: RuntimeError('Telegram 502: Bad Gateway')
 2026-11-05 07:56:16 arranca el bot del móvil
 2026-11-05 13:51:47 arranca el bot del móvil
@@ -299,3 +298,4 @@
 2026-12-31 14:50:16 arranca el bot del móvil
 2027-01-01 00:06:07 arranca el bot del móvil
 2027-01-01 02:14:04 getUpdates falló: RuntimeError('Telegram 502: Bad Gateway')
+2027-01-01 03:13:11 getUpdates falló: RuntimeError('Telegram 502: Bad Gateway')
