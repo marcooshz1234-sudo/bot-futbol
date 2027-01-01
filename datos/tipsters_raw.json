@@ -13427,29 +13427,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17270",
-   "fecha": "2026-12-19T21:48",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T21:50",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17270.jpg"
-  },
-  {
-   "id": "-1001393609245/17269",
-   "fecha": "2026-12-19T21:48",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T21:50",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17269.jpg"
-  },
-  {
-   "id": "-1001393609245/17271",
-   "fecha": "2026-12-19T21:49",
-   "texto": "🇦🇷TROFEO CAMPEONES ARG 🇦🇷\n\n🇦🇷 Belgrano vs River 🇦🇷\n\n➡️River plate resultado final\n\n📊 CUOTA 1.70 💰 STAKE 1\n\n🔞Juega con responsabilidad.",
-   "foto": false,
-   "visto": "2026-12-19T21:50"
-  },
-  {
    "id": "-1001393609245/17273",
    "fecha": "2026-12-19T21:50",
    "texto": "BELGRANO VS RIVER PLATE 🇦🇷",
@@ -14909,6 +14886,28 @@
    "texto": "🏀 NBA 🏀\n\n🏀 Wizards vs San Antonio Spurs🏀\n\n➡️Más de 214.5 totales\n\n📊 CUOTA 1.70 💰 STAKE 1\n\n🔞Juega con responsabilidad.",
    "foto": false,
    "visto": "2027-01-01T19:00"
+  },
+  {
+   "id": "-1001393609245/17470",
+   "fecha": "2027-01-01T19:03",
+   "texto": "",
+   "foto": true,
+   "visto": "2027-01-01T19:10",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17470.jpg"
+  },
+  {
+   "id": "-1001393609245/17472",
+   "fecha": "2027-01-01T19:05",
+   "texto": "PRIMERA APUESTA DE 2027 🏀",
+   "foto": false,
+   "visto": "2027-01-01T19:10"
+  },
+  {
+   "id": "-1001393609245/17471",
+   "fecha": "2027-01-01T19:05",
+   "texto": "",
+   "foto": false,
+   "visto": "2027-01-01T19:10"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -21090,22 +21089,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/268",
-   "fecha": "2026-12-15T00:54",
-   "texto": "RAPTORS VS HORNETS (NBA)\n\n➡️ Scottie Barnes 20+ puntos 🏀\n\n➡️ Immanuel Quickley 7+ asistencias 🅰️\n\n📊 CUOTA 1.95\n\n🔞 JUEGO RESPONSABLE",
-   "foto": true,
-   "visto": "2026-12-15T01:05",
-   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__268.jpg"
-  },
-  {
-   "id": "-1003548284566/269",
-   "fecha": "2026-12-15T00:57",
-   "texto": "KNICKS VS ROCKETS (NBA)\n\n➡️ Alperen Sengun 25+ puntos y asistencias 🔥\n\n➡️ OG Anunoby 15+ puntos y rebotes 🔥\n\n📊 CUOTA 1.83\n\n🔞 JUEGO RESPONSABLE",
-   "foto": true,
-   "visto": "2026-12-15T01:05",
-   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__269.jpg"
-  },
-  {
    "id": "-1003548284566/270",
    "fecha": "2026-12-15T00:58",
    "texto": "PELICANS VS LAKERS (NBA)\n\n➡️ Zion Williamson 20+ puntos 🏀\n\n➡️Michael Porter Jr 2+ triples 3️⃣\n\n📊 CUOTA 1.95\n\n🔞 JUEGO RESPONSABLE",
@@ -22604,6 +22587,21 @@
    "foto": true,
    "visto": "2027-01-01T18:49",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__470.jpg"
+  },
+  {
+   "id": "-1003548284566/471",
+   "fecha": "2027-01-01T19:05",
+   "texto": "SPURS VS WIZARDS (NBA)\n\n➡️ Victor Wembanyama 25+ puntos 🏀\n\n➡️ Victor Wembanyama 10+ rebotes 🛡️\n\n➡️ Trae Young 8+ asistencias y rebotes 🔥\n\n📊 CUOTA 2.05\n\n🔞 JUEGO RESPONSABLE",
+   "foto": true,
+   "visto": "2027-01-01T19:10",
+   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__471.jpg"
+  },
+  {
+   "id": "-1003548284566/472",
+   "fecha": "2027-01-01T19:10",
+   "texto": "GENTE EN NADA ESTAMOS CON MÁS NBA 🫡🫡🫡",
+   "foto": false,
+   "visto": "2027-01-01T19:10"
   }
  ],
  "OC TIPSTER": [
