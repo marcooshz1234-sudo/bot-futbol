@@ -81,11 +81,12 @@
   "bucle-avisos-2027010117": "2027-01-01T17:03",
   "bucle-avisos-2027010118": "2027-01-01T18:02",
   "bucle-avisos-2027010119": "2027-01-01T19:04",
-  "bucle-avisos-2027010120": "2027-01-01T20:05"
+  "bucle-avisos-2027010120": "2027-01-01T20:05",
+  "bucle-avisos-2027010121": "2027-01-01T21:06"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2027010120",
+   "clave": "bucle-avisos-2027010121",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -101,8 +102,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2027-01-01T20:56",
+ "revisado": "2027-01-01T21:06",
  "historial": [
+  {
+   "hora": "2027-01-01T21:06",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2027010121"
+  },
   {
    "hora": "2027-01-01T20:05",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -397,11 +403,6 @@
    "hora": "2026-12-30T15:05",
    "t": "📰 Ipswich–Chelsea: «Joao Pedro evita una lesión grave, pero es duda ante el Ipswich» (jadwallive.com) · tenemos 1 post(s) de este partido: pick-claude-ipswich-marca",
    "k": "prensa-1557543-6d88a14f"
-  },
-  {
-   "hora": "2026-12-30T15:05",
-   "t": "📰 Fulham–Arsenal: «Arsenal lidera la carrera por Antonio Nusa mientras el Leipzig descarta su salida en enero – Romano» (Tribuna.com) · tenemos 1 post(s) de este partido: pick-claude-fulham-marca",
-   "k": "prensa-1557541-11d57ea5"
   }
  ]
 }
