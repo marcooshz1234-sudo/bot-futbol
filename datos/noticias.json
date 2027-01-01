@@ -33,14 +33,6 @@
    "tipos": []
   },
   {
-   "titulo": "Alineaciones Watford vs Queens Park Rangers, Championship Jornada 25",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY0xKcG9iU05Jd0c4SUVRT0R3SzZOOGR2b2Z6TlpDWlZ4SlpZZ0s1ZFlDTlFXNkVoRjh4aUd5MnBnMEF4QlRnVHM2YzBidkJ2d3VXSTJybXIxR2FQdkJqNjFvWUpCc0t2d1BqcEotNWQtMWZ6b1NaOFZNc0Z3RFhpZU5TaURvTldRN0VGUDRJdDJYQQ?oc=5",
-   "fecha": "2027-01-01T17:54",
-   "equipo": "Watford",
-   "tipos": []
-  },
-  {
    "titulo": "Watford vs. QPR (1 de Ene., 2027) Estadísticas del equipo",
    "fuente": "ESPN México",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzBOYnVtQjdvSDdTWkZEWlFsUWhlYkg1R2NOMGZQTkZ3UE9QMjZkNXpFSENUdkhPU0tKUjZENFRXcEdGVlNKR1h0R2pJbnBBMktseEJLQzRENGJCXzdIOUxUMUtKWnhkNVpxRngyRnJ5dl9sa2VYdFJDdERiRmZDaFNtTUVHZDFYcGc?oc=5",
@@ -109,6 +101,14 @@
    "fuente": "Tu Futbolero",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVDczY1pPeWp0Zl96RjAtOUZ5M0Znc2UxcHBlUXJFU09aOW1QbmxBNWJLMl81VkhEbG5ya2l6UG1oSzdFenBLVk93LTM3N3pfQ1cxTWhDdTdPUm9xU19lX2FfZEJrSVBCMnhhRjFkVlZWMmlyOU52YmdEdmJGQy1xSktpRnNsZjlIamJVSHNOemYwTk9saFRrN01LZXZVWkpXWkhNZTJPSWo?oc=5",
    "fecha": "2026-12-31T18:40",
+   "equipo": "Watford",
+   "tipos": []
+  },
+  {
+   "titulo": "Watford 0-1 QPR (1 de Ene., 2027) Resultado Final",
+   "fuente": "ESPN Argentina",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQ1hNbXpfWVpZbXBrUlBTcHlpNDFYdVplUndWWk5xdEZEd2FvSFJ5aExoOFZ2QnAwT21sNC1NTldnVWJvb0tzTmdGVTd2WGFDYk1rZVpVUmowWVhEUHA4WmRFQUg0eVFTZWc?oc=5",
+   "fecha": "2026-12-31T18:04",
    "equipo": "Watford",
    "tipos": []
   }
@@ -186,31 +186,34 @@
    ]
   },
   {
-   "titulo": "Osasuna recupera a los tocados antes de visitar a la Real pero tiene dos sancionados",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDBCdmtGVEV5NjNHRXRkX0thREFnVzJneUtXTE53S1hxbHR0Nk5xaDBmUGQ3aXpaMGtTRjExaXR5dVdyM2owenFXTUotcE9vSFFkWUJSbmdTLUlRUHJKNDdSYTBnM244U194RTVQdThhTUZZMlhEdU9qYWM5QkNqQVhiNzdnWXpzQ2hSLVVYLUlmcV9hcTU3N1VmSUt6MW1nOFEyRWFJTGdySFBVckxqSTd1cE5nVDUtOFd4bXNFTS1Od9IBzwFBVV95cUxNLVcteVBQMWpQZ1hVaGRLY3lWMS1sWV9EQTBleFFuQ0ZyT2I5ZmU2OEljMU95Y2lqYV96c1ByWjJuTXp3d1hBNHZiUnZFcDVnY3pQb2wyYmFFVHE4VzNydnFXaWRacVo3T09scUdqN2pPU2pQLU5DVVItNU00NjZHVmFDdEd3dWllblRSVVJDM0tXME8wdWJXRjRsckVyVF9uMzFtX2RaT2pnSllOcW5DN3RPZEswZU9oVHg5ZW8zdmZ2UG96dGVuWmJBSk5ndXM?oc=5",
-   "fecha": "2026-12-31T11:12",
-   "equipo": "Real Sociedad",
-   "tipos": [
-    "baja",
-    "vuelve"
-   ]
+   "titulo": "River negocia con Osasuna la salida de Arambarri y hay cifras sobre la mesa: la particular condición deportiva que activa el pago de 2,5 millones",
+   "fuente": "El Crack Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONndIVzRaTTljc0w3TUNvQjBJd0dlOW5kd1FwS0t4Q2lqR05IOWIwdnl4SmVmYkZTX0wzYmJCMzloaXhvOUZyZXFmaEx1aGI3M3BYVjZocUJ3Umh0eVVjTUQ2T2hlR0czMFhETXNGSkFBX2VNNTlxU29KTW05dnZtMkRabWhvUXAxY2FzX2d6blRiUnFSeHZNMEhYdHBCcDZBYlh4Z1lpcGNKcXM0cmNCbV8zVFNZaS1RVHlTNG02cHlSNUlERG5uSzhycU15Qld0NlV0YTg5U2o1QTRxdm9lMEJyNFZkUUVMYUdqSkdOd0JnSVVxR2lrZUZHU2trcEFtYTZ1b28xZWsxZlpkYllEUklnYk5pbmpjMHJDRG9WQzJ0ZkRjR0hz?oc=5",
+   "fecha": "2027-01-01T23:05",
+   "equipo": "Osasuna",
+   "tipos": []
   },
   {
-   "titulo": "Alineaciones probables del Real Sociedad-Osasuna: onces, bajas y dudas",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUkV2emZ0YWpGcmQzcU95OGk4cTFpbnR0MklLdkhvT1lReVQ0Z2Y2RWc4UDZlWmFRYXNEYVVRUmtXel82b2JRVnVFT0ktZEZHSkEyNERqQ1VQWmJOV0tpTkVvS1c4eWZsRXhnYVR4MFM1dm1FN0M5M0JCZWl3dXlXSzJFVmhoQTZLSGdQWlktZGhMSktMM2prcjA1WnlYemh2TjBvRg?oc=5",
-   "fecha": "2026-12-31T11:07",
-   "equipo": "Real Sociedad",
-   "tipos": [
-    "baja"
-   ]
+   "titulo": "Status de Jugadores del Osasuna | Liga Santander, Comunio, Biwenger y Futmondo.",
+   "fuente": "Comuniate",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoWVVOcVV3Q2diRXJydmd3MHA3LS0tV3ZmQmdCRTYxeERtaXJMQzlRQVB6bXRBdmU0c2NzRXp4aDVmOTlla0pMbXFJdjMybEFua08td01NT0puMkt2bGVST1M0UQ?oc=5",
+   "fecha": "2027-01-01T21:41",
+   "equipo": "Osasuna",
+   "tipos": []
   },
   {
    "titulo": "Real Sociedad - Osasuna | Duelo de propósitos para año nuevo",
    "fuente": "MARCA",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDc3QnBHcUdLam5MZ1lKeXNyeDVoeG1zTFdFRlBaZVRvTUVGQUpTTGNVZTRoMVFqbVc1a2dsUHdxMkswUjhZUjNZd3A0c2ZhUUFJZ25HaDNoVkZzVFhYWEExem1mNEVmMmxqZjBtYXpkX1dSWnA0VGNKbW5jbFh4dmJsRTU0REZLaVkxa2QwYmpzTzBHenYxc9IBmAFBVV95cUxNdU5BSk9BVkdkblBJbjBHNmlmUi1CZ0hBd1dpX0U2YmVqdWMwY2k4TlNMbEoteW5zeXVNTVkzRVJIU0lwWkdFd2hZREdCSWtfeTlDZUEzQlNDVy0wVEk3cWwwZ182SkoyYmMzSmFUQV9DQ1ZITmJSOE1MYTYxc25EYlJBNkVCOUh4RHk5YnA5dG1seWY0MWRkVQ?oc=5",
    "fecha": "2027-01-01T21:11",
+   "equipo": "Real Sociedad",
+   "tipos": []
+  },
+  {
+   "titulo": "Soler se cae de la convocatoria de la Real",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGFiMURFUjdJdDl5eW0tcFZkLV9GWHFBSUJHWjZfcUZKSzNSMzdxV0RaS1BMRHlKRjBQYXRLUmY0a1RrNVFLRlFtWFJaaE1wN25uS0RNWEdUazRaeTRub0ktLWFMTWMyaXlIcUdMb1B2elBrZThEcVpMbHd0ZTl5V1NBNFF4V3kycnA3QWc1MVBsdkE1b0JSVnJTVnNtaC1Rb25xNnhWY9IBtAFBVV95cUxOSlBwUGVFd2ZfSEJhbWFPbFM0cFp5b2s2RDV6dXo4NV9Nd1FVZHJ4VS1MaXlZYkNFcmlfTUxZaWs1OXB2NEcwY0ItejE2aTRFUkt1VjB4Ym1rTXl5dzEwRnNjbEl3UHZyWWo0SVpyOExTOVRCelJqc05xT3lyYmJXVXh6cGM0RVgzTEgzVVBRLXd3UUgtZGJmMC1OeFdkYmVBMzJ0bTh2b2hrWjBCLUNvaGFBRnc?oc=5",
+   "fecha": "2027-01-01T20:18",
    "equipo": "Real Sociedad",
    "tipos": []
   },
@@ -231,18 +234,18 @@
    "tipos": []
   },
   {
+   "titulo": "Matarazzo pide a la Real Sociedad dar un paso adelante en 2027",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yYllQVGF0QjNWMTFCX011MDE4c1VyS0pQOTF5Z2g5d3ZQbDQ1Nl96Y2xORHBXeEpCQzhGaXR6YUxwaTFtT3hTQ1R2RGI?oc=5",
+   "fecha": "2027-01-01T17:51",
+   "equipo": "Real Sociedad",
+   "tipos": []
+  },
+  {
    "titulo": "Arrasate destaca el ejemplo de Gorka Goñi, el joven navarro amputado: \"Se está encontrando una pared porque necesita más recursos\"",
    "fuente": "Diario de Navarra",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYUIzOG1NWmYxNTFrNXlxY1RKbDVJOTktZ2ZmXzBoRHd4dlRhdjB0WXppNklCUGxMNlc5RlhqYktPWVN1Z29fQmtMTmN2Z1pQVFJSclNqWVJUUW5MOHhsR3RiNW5SYUc3aDNtUXBZZzdyN1JyYWk5NXV5N01yVkJiRXktZkFmQlQ5anNpN1VCeGlpR2lBcXMxZVJ4N1dkc19RY0lTTG5GcGhzdFRsOXRZVzFFMVFKNmZ2NG5xdEkyemRvemtIZGViMmo1MGRYNG5feklWZDlIb3RtcVpIb1YwVzlRblZvclg1M1BvTmpzbkZNVXY1d2UwVVRNdEFGSkZkY3dycUdqSGpkbTlRQWZtcmN3?oc=5",
    "fecha": "2027-01-01T17:26",
-   "equipo": "Osasuna",
-   "tipos": []
-  },
-  {
-   "titulo": "Jagoba Arrasate: \"Necesitamos mejorar fuera de casa\"",
-   "fuente": "kirolakeitb.eus",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkpiX21vbkQ1NmM1Y094NklfeFR4Y0psZWdnMjdIcTVmcWtkaGdFRGVMZVNweFljLUctRTB5aXMwdm9XT0hncDlrNUd4dUxBWUVQOG40ajU2Nmp5UWI2YjlxNUJPa0dJdGdkMnpjRnJ1RXFWQS1xOW5GMmNGR0xUSmJ5TnI5bEllUFpkWWVZVzFZVGk0aWw3THZQRlAxUQ?oc=5",
-   "fecha": "2027-01-01T15:40",
    "equipo": "Osasuna",
    "tipos": []
   },
@@ -279,6 +282,14 @@
    "tipos": []
   },
   {
+   "titulo": "River y Osasuna acuerdan por Mauro Arambarri y definen detalles para el pase",
+   "fuente": "El Intransigente",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSnlsMVlhUFJDYU9WTmp3RVBVLW9JRmREWU1JMUlVYVNuQ25JWWIzUXp1Z3lEaG8wQWJJVEN1VTdjb2xyamQwUGRXZHpGbkg4cUI3R2Q5b3hqcThId0dud1FNMVVkQVA1Vk1BbVFaSmtOU245S2hvTzRldEJaZ0c0cndKUU1rS3FFZTJTZWNIYkZNUk51aVN5OWJUUHZNVV9JcHc?oc=5",
+   "fecha": "2027-01-01T11:10",
+   "equipo": "Osasuna",
+   "tipos": []
+  },
+  {
    "titulo": "Tras las huellas de los cinco futbolistas polacos de Osasuna: desde las playas del Báltico hasta las minas de Silesia",
    "fuente": "Diario de Navarra",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd1l5Q2FZd29DYS0tRy1uWGpDMFdqdXRKY1RPUUl0Y2JHVF9BZ0tvNHJDSG9wVUFJc25VMkpxMmxObzhVaVdSS0Q5ZF81WEtwN1p0ZjlUNDJqUXBKWl9EVVZxTnlsQnhBajZIbFFLazVLT1huVkRWUEk4M0RkQjZONy1fMzgtbU9sUE1selp4X21nckk1U0VKTHpCLTVNcUt1RFRRMFdFQkFMQlNlb1YyME10S2lWdkpqaXFsVXkwSVdjeVBCUHBSTHdDMWhDX2ZFSWE3b19aT3FseHJTclJIWUM5YW9LaUlLb2t1UjlUUVdqUQ?oc=5",
@@ -309,35 +320,9 @@
    "fecha": "2026-12-31T13:16",
    "equipo": "Osasuna",
    "tipos": []
-  },
-  {
-   "titulo": "R. Sociedad vs Osasuna: estadísticas previas y datos | LALIGA EA Sports 2026/2027",
-   "fuente": "EL PAÍS",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM3RkS3JOWGdFbWk2cTZEa21OTEVYMy0wOWNwUU5JNkZBcmdsSHRCTnA3MUZaY1NZbVN1NXNTenMxRXo5UGpuQXBXOHV3aHlaaFZLR1ZwWFZGSGhtY0tIQjlPbjloajdYZVEwS2oyOThWTUh3RERyZ1h2V0U5TDc2NzV2eHA2Z0R0N2p0RU16cE1vbThwcTZfaUJ5ODc1TjRNUUZJ?oc=5",
-   "fecha": "2026-12-31T12:02",
-   "equipo": "Osasuna",
-   "tipos": []
-  },
-  {
-   "titulo": "La última visita de Arrasate a Anoeta con Osasuna acabó en asalto rojillo",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaFBDbEdSbWxOajgwdzUxNHRGY2pyd1ZjVmNxUjNuLUhQeVJKVGYyQUdVMVdXUmJnbDVYbEhqMjBFbk5nMERhall5ZkctNmxxYlZ6ckZUVkVLdEVsRXJkRXZKNG9NSTU3QTBwd1BPLTFWdE5ZQ1h0QmJTY0FYYXZSSFhUTnprU1hGaWE5OHRJUWdMNnhWT0VfR1Y2REFGdlNMazJrakRhMFR3MlZ3NW9FYTFXc1o3NHk5SHVPeFVockdRY2xyeDFHNXN6V0hGWmNq0gHeAUFVX3lxTE1ibk42NmJLTEVWRFdKZU9oN1l1QVN5aFNlbHVTaGUwY0RQVzBaNUFOQnJPYTB2eU5idXVfYXEtd080bE5YVVhiZGVkbVg5d1Nsbk1hM1hjMktjRXRGYXlnRkM4aXQ4SXFVQWltOGlBUEZwQTNEdnhENXJfM2VvMkdUemRXMDZCTHJSS1dEMW9LbVN0bVNOaG5yc0F1QjRnNkdIcUZRZkFmS1JSeFJzcGs4REhZeThEZkNfejQ4TnNDRDFNSGRYUFFIa2h4RjZrckwtSTlZSzEzcXlWRmZvdw?oc=5",
-   "fecha": "2026-12-31T11:08",
-   "equipo": "Osasuna",
-   "tipos": []
   }
  ],
  "1563374": [
-  {
-   "titulo": "El palo le negó golazo a Cristiano Ronaldo en la derrota de Al-Nassr en el derbi frente a Al-Hilal",
-   "fuente": "Récord",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU1dsREVvem9xNTRneWNKbDZvaVpyQ19YTzU1YUNYc0p6ZGIwQUVEUDJfTUt6REYyVDZ1R3FkcVg1VFlFaWJoOGJSWnhxbGk2SW9DdV9CbF9oOHRSV3NyV08tb2NFNGlYV3ZiYWNEWE5xSW4yd01NNlJVQlJNWXVPeHIxS2M2NFU5UkRvSFRHZFRHODg2bUtqejYyQ1JubzdsOUotTl8tbHh6NnVDVVlVMnprMXhWZ1gxRWJHRkktbzZLRzF3akVTVU5ZS0szcVVxZEYzRzc1aGxOT0RMTEZHZTVzc2ZNWGhw?oc=5",
-   "fecha": "2027-01-01T19:43",
-   "equipo": "Derby",
-   "tipos": [
-    "motivacion"
-   ]
-  },
   {
    "titulo": "Hansi Flick: \"Eric, Joan y Lamine Yamal están disponibles para el derbi\"",
    "fuente": "FC Barcelona",
@@ -367,6 +352,22 @@
    "tipos": [
     "baja"
    ]
+  },
+  {
+   "titulo": "Cashin empata al 74' y Derby County rescata un 1-1 ante Blackburn Rovers",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54RXNiUHZlbHp0Sko2ek5IQ2M3NFZYSWxlQy1uZi1tTE94TDBOYlE1MlJHRUdLUndlWTZJa0dXYzhzSmtuNU55TkgwUTBLUWM?oc=5",
+   "fecha": "2027-01-01T23:26",
+   "equipo": "Derby",
+   "tipos": []
+  },
+  {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Derby",
+   "tipos": []
   },
   {
    "titulo": "OFICIAL: Real Madrid, profundamente consternado por el fallecimiento del jugador de Mamelodi Sundowns Arthur Sales",
@@ -457,14 +458,6 @@
    "tipos": []
   },
   {
-   "titulo": "How & Where to Watch Al Nassr vs. Al Hilal? Start Time, Live Streaming Online & TV Channels for Saudi Pro League",
-   "fuente": "Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXV0czZ2MjFQT2dpN2tyd21GTDlpT1NrTDVPeXRRSzhEcFV4bjVzWHY3dmVac3E2SVN4clExeGk4OG41Y0JaRC1NRTJrbDNiNERGUXdxWi01SGUyaldSejZISUdKbFR2aEhlMTlNQktfZVE2Tk1USi1zUU1FTG1lazVkd2VKdw?oc=5",
-   "fecha": "2027-01-01T16:51",
-   "equipo": "Derby",
-   "tipos": []
-  },
-  {
    "titulo": "Derby 1-1 Blackburn (1 de Ene., 2027) Estadísticas del equipo",
    "fuente": "ESPN Argentina",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzdTOFltTkhxS1lFRkRsV2NiOGt6Qk5DSURQVnN2eGJjTVl5c2wwZnltVjE0ZlhDMHdIcjUwcE5DMVczczdFcWUxNTVFUjFsdS1OSzlNSGgzVC04U3dsclVyMmVlT3pIRVp6bHFPdGxCZkdVdU01eUtLdVRNUDFjdlFOWW1oQmR5M1E?oc=5",
@@ -514,6 +507,16 @@
   }
  ],
  "1557550": [
+  {
+   "titulo": "Myles Lewis-Skelly, fuera de la convocatoria de Arsenal y considerando dejar el club",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yaVZoUE9yS2ZVRkE4R3JKUVZ2cjBIdjllc1E2TVpzVGI4NzdFTXRvZ2xnejVOVEstYXFFbjRpcVdmNlVpSVB2WTBHcEdEdEE?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Manchester United",
+   "tipos": [
+    "baja"
+   ]
+  },
   {
    "titulo": "Manchester United, 15º, visita al Brighton con Andrey Santos suspendido y cinco lesionados",
    "fuente": "懂球帝",
@@ -596,6 +599,14 @@
    ]
   },
   {
+   "titulo": "Myles Lewis-Skelly, fuera de tres convocatorias consecutivas y con Chelsea y Manchester United al acecho",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZ1FnQ2R6N0Y3cmp6RlhJamlxQzUzdURNN2VZVWtINWJCeTZsYU5BQ2JHVnBvUlVUNGhsOWxWWWM4ajdHTzdja0dVS2ZMdDg?oc=5",
+   "fecha": "2027-01-01T22:56",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
    "titulo": "Pochettino quiere fichajes para el Manchester United que sirvan en la pelea por la salvación y a largo plazo",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DcWJZWFNNM0FNTExrWlIyaDdCb2JCV0ZTQk1sZTBDSUpHR3JqbE5HcnJhZVdyUmNoQWpTOTJhQVlybEpGU2V1TkxYNjltU00?oc=5",
@@ -608,6 +619,14 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BMzc5NkNvVjJCVV9WbHZNbmFRRXdjX2VSMkNXWkJ1aEZLTmd4UHNHUlhYVzBNSDdZampmZC1RNXVTaDRKMXBRS1R1YjJNRVE?oc=5",
    "fecha": "2027-01-01T22:21",
+   "equipo": "Manchester United",
+   "tipos": []
+  },
+  {
+   "titulo": "En Europa aseguran que un gigante del fútbol mundial pagaría la cláusula de Leonel Flores",
+   "fuente": "TyC Sports",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMURITFVLZFE1NUhXSUUtWUVFNENtUUFsWkhOb2RMQWZKajZWVHp1NUxUOGIxNUItV1hHdHAyYnI5cF8zRmRBMDNjZmpLOVBxVlUwVWQ5UFR1MVIwaW9RbThsRFk1NkJvUXZoYkIxM255b2VWY2phLXdpRS13MnZVWDlJczNKRXhvR3E2U2tOVEFOcG1idzBKdW9XTTdDak43cHFyLVpfTy0ybkM5bmJpT2tIU2RTQzVoYnc?oc=5",
+   "fecha": "2027-01-01T22:18",
    "equipo": "Manchester United",
    "tipos": []
   },
@@ -696,30 +715,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mSGtEQ1BKOXQzenplb2g0Yk1hMkFFUDFmR0hDYW1nbTllaFJrbDZHNzNDUU1uOWhnNmRpejIycE53T1ZYMTd6TTZkY01uTkU?oc=5",
    "fecha": "2027-01-01T18:28",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Matthijs De Ligt, sin fecha de regreso: Pochettino dice que lo evalúan \"día a día\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDdGhiVEFYTmQ5MzlBYmlnaXBmdTNnWDJCNmVFNFdPd18zbzM3RTlZSEd5enJDYkhEX1lsRlFRVDAwS1pDS1Y4RWJ5RkZEQXM?oc=5",
-   "fecha": "2027-01-01T18:28",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "Pochettino exige fichajes para reconstruir el Manchester United",
-   "fuente": "Diario Las Américas",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPclcybUVCM005a3h3RWNYMzNfZWJSLWFLZW9CYlFEcHAwWlpob1U1VWxKdVZqZk9meDZ5OGlfQ1B2bDI0Z3RGVnRwaHlLMWQ0TFNJS183MGhkbjlzRGhmWThRekhfdnJ4MFZvQm1PZE45V2tENnE4X0J4bUY3dWNia1FGQUNuSFpQSXdDbDNSYmRUazBsT0p2d3VCRnpXamFxcXRaQ0hWd1pqYUJacVlF0gG0AUFVX3lxTE5TSWs2VkN3b21jZ1hQaXJsOVZCZ1F2Sml5aVBoQUt2WE5qUmdyTnJQNk1rVkhOMUh1WjBQZXhxeXAtSWlReS1WTHkzbU5PbFRsbnYwT0lsWk1IeHViWlpRS0ZVeFp1NGkyOGU1LVl5OThmbC1DM0cySDFIcHQxN01fN2hTOGJtNEpjbU1SdFU4aDllMHFpNVhUeWdndU1HcjB4UGtRaGtkTkZvVjk3UnFqeEhHeg?oc=5",
-   "fecha": "2027-01-01T17:58",
-   "equipo": "Manchester United",
-   "tipos": []
-  },
-  {
-   "titulo": "El Manchester United lidera la puja por Ruben van Bommel",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wb0tqNFNwcWF1VkZMRXVyUm5YRW83a29rYjFraEJQamRhRDNoUEtkNjV3TWxvbEV3Ry0zVF81ajNOUjlGRWFMZWQ5Q0M?oc=5",
-   "fecha": "2027-01-01T16:33",
    "equipo": "Manchester United",
    "tipos": []
   }
@@ -960,6 +955,37 @@
  ],
  "1557553": [
   {
+   "titulo": "Virgil van Dijk, capitán de Liverpool, en riesgo de perderse su séptimo partido por lesión de rodilla",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vc0xIY0RWVDBIbGcyNHB6QVhyb1k0Z3llNEhpTksya0Rjc0QxbjU4eVBOOC1sVWlRbm9VWlk4dTFSQy1NdnU3emtCNkhMbnM?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Liverpool",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Myles Lewis-Skelly, fuera de la convocatoria de Arsenal y considerando dejar el club",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yaVZoUE9yS2ZVRkE4R3JKUVZ2cjBIdjllc1E2TVpzVGI4NzdFTXRvZ2xnejVOVEstYXFFbjRpcVdmNlVpSVB2WTBHcEdEdEE?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Liverpool",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Liverpool vs. Coventry: Van Dijk no jugará y Onyeka está suspendido por tarjeta roja",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zZDlRQnNJcHR5anU3U2M1MllRbzQxN0lLSDNuQzBYVmJ1WWVaOTdIaUllMlpjWjBFbTRKZTh4YzBSbjVTMTg1MHpMb3FFZXM?oc=5",
+   "fecha": "2027-01-01T23:10",
+   "equipo": "Liverpool",
+   "tipos": [
+    "baja",
+    "aplazado"
+   ]
+  },
+  {
    "titulo": "Premier League: Liverpool avanza en la renovación de Alisson; el portero quiere quedarse",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wQW11REYzdWRtMmV5MS1tbkh1YlVmWmNFc2E4Rm90QmktdWFCTU9pRDhXSFlJZmVOUGgxTFBJNlRKdGdMVlZxZkRvSHpMZEljNHR1dnhZRQ?oc=5",
@@ -1008,6 +1034,16 @@
    "tipos": [
     "baja",
     "vuelve"
+   ]
+  },
+  {
+   "titulo": "Cómo conseguir entradas para el Liverpool-Everton: fecha del derbi de Merseyside, precios en enero, dónde comprarlas y más",
+   "fuente": "Goal.com",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOaEl4RFFSdm93YjFxQnJaU2pGLU9NOHpJM2lEbjgwakpuMW9qNUkzUTlzc2lFcGI3MmdUMTJ6NHdveHVJUVFHanB3SGpaN1JESHVodXF2bl9NS1BUNDljbFpCbDlVNmFrbURfWEpRVWx0N0w3dlk4UzFnSTN3WTVGTEtSbldfNGJnRnh1Sjl0NFhySVpxY2FKMG13a2lJOFVJUENIT3hpN2xDSkkyT2QyU3pvLXZaOW11cVF4Q2JWMnFoVmZBOTRjZ2RCWmxhLTlXQmdPUW43MHMxODMxTy01cGFPaUFrNXFia2pFdkU0OEkweUFXOG81N1BfX1R1OTFXMUdMcWo3WTh6eUZpbnk3WDBjai1kRTAzdkUycQ?oc=5",
+   "fecha": "2027-01-01T13:15",
+   "equipo": "Liverpool",
+   "tipos": [
+    "motivacion"
    ]
   },
   {
@@ -1061,39 +1097,27 @@
    ]
   },
   {
-   "titulo": "Emery cuestiona el VAR tras la expulsión de Mings en la derrota 5-2 del Aston Villa ante Liverpool",
+   "titulo": "Doug King critica a la afición del Everton por abuchear y salir antes en la derrota 0-2 ante Sunderland",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzaV9UMU03SE40RGN6UEtzaUxWLUEtUEFDSFJ4V2VrUlNIakhLelUtTTZyc2tLNW1sMlRzQWxBRjIwUGYyNjgzSERvbUhCSDQ?oc=5",
-   "fecha": "2027-01-01T00:57",
-   "equipo": "Liverpool",
-   "tipos": [
-    "arbitro"
-   ]
-  },
-  {
-   "titulo": "Barcola no sufre lesión muscular tras retirarse ante el Aston Villa",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSWGVKRGNxTElrb04xN2p3NGk1YzFMclk0YnYyY0JUNnhkSGNlc3luYjRPMlhfSDNIVXNYVUptLVozbXk5NGNGb3hTN2M?oc=5",
-   "fecha": "2026-12-31T17:37",
-   "equipo": "Liverpool",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Szoboszlai, máximo goleador húngaro en la Premier League con 18 goles",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QLV9SS0N6b1FPQ0ZxWDBwQ0piT0xSa3o2MzNTY0VxQzgyRjJCNWUyNGQyR1BJeVpzYVk3NlltcGNqaFdTQ3oybEg0NGpfaEE?oc=5",
-   "fecha": "2027-01-01T22:43",
-   "equipo": "Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjV1ZyTmkxQjNscl9qTGFPRXp0S0dOM0ZabzRvYUE0ZGloNEttcXBJbGVQaUtUOE1ISVZ4Wng4Z25qT3h3N3licUYxS3NQUTg?oc=5",
+   "fecha": "2027-01-01T23:33",
+   "equipo": "Coventry",
    "tipos": []
   },
   {
-   "titulo": "Iraola sobre Chiesa: \"Los jugadores que no tienen minutos en enero suelen querer irse\"",
+   "titulo": "El Barça mira a los agentes libres de 2027: Van Dijk (12 millones) y Ayari (50), en la lista",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15LWZydjlucUFWaGd1OUFoSzhnUktqcmVZU1NTa05lMktTVk9wWDAzbDZxc0pGNE10N0dCVmVXTmJVcDNOQW8zbWR3MXVvOFk?oc=5",
-   "fecha": "2027-01-01T22:21",
-   "equipo": "Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IcGZ0VHYzNFhLTXAtams3cUJ2eWJfSFMyenMxaExZZXZqQWgxV2Myc2hDZGRla0lNUlJ4c1lUY1oyNHhFRjVNdGxhQXlFeFE?oc=5",
+   "fecha": "2027-01-01T22:56",
+   "equipo": "Coventry",
+   "tipos": []
+  },
+  {
+   "titulo": "Cómo conseguir entradas para el Coventry City en 2026-27: próximos partidos, precios y abonos",
+   "fuente": "Goal.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRmhJQm53VU9kcGp6bHM5NXd6eTlDTDJzeHZYZG9TTkpKYjRhTFJBV2RZbjAyMENKT1FVb3RCSDFlQ25WRVFRR1JzUzY4SkxVdXR6NWZEaldtcmQ2cTlSVlVtX2xsaUhLRzZzNWRnNEk5TWZDUURDb3ZXcHFmcm9zM3J3MVlYOUtkQ0dyQ2JFMzVXVG5TNGZZeXU2TFJQMWdIUXl2ZXhpV2pHMlMtSEthQy1xTzJmNVduREJpTnZJRzNuQmNqNVliOTBOVjJVMl9QMTRzU29aV2VkVTJkTkZ5bHZUcHd1RHM3SlVLeHNKZjNXUVp4U1E?oc=5",
+   "fecha": "2027-01-01T21:37",
+   "equipo": "Coventry",
    "tipos": []
   },
   {
@@ -1137,14 +1161,6 @@
    "tipos": []
   },
   {
-   "titulo": "Premier League: Por la fecha 19, Liverpool recibirá a Coventry City",
-   "fuente": "https://geniostv.pe/",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2x1d0p0LU96Znh1bE9leU1JVXoycUxJYXgxN3pBTG5kb1JMNjVKTDBKeHYwT184V0pIM1dSRFk1MjQ2a1NZUkdNd2pEejR3WE5QYU5NbnROdW5xY1J4SnFpeFBrbmJaZWpvUl8tNGtUcFV4eXJyMzE3UVdKTm5xUDBCRXBzZmlVd05FSFd6NE5ETE93VWg0TlRfUllLTmY5S0VIb2xn?oc=5",
-   "fecha": "2027-01-01T11:20",
-   "equipo": "Coventry",
-   "tipos": []
-  },
-  {
    "titulo": "Liverpool vs. Coventry City, todo lo que tenés que saber del duelo de la Premier League",
    "fuente": "DSports",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSnhJYWotbGNVTmg5bE9fbFkzcHRFaHYxUk9XRXJTbzEtUVRtdHdFM1FFcjhUMVVfSjBrWTQtWHVCclVNZE51UVVsc3ZtOXJnUkZjVU9SSVZjSk1yYm9kTlB0ZmZmZW5uYjlXQjN4c2xLWVFfUXJCYXByekI1a2NKMVNtYlFFb09UVktGRzJEUjdKMld0dEYzWllUbEMtUEw3OVNjWnpHT0k2a3Eta1A4SlFXLVFXR0hVM0ZlY2JfdlREOWc2SVkxYWlERFBINkhJNGRpM3NUNi01QdIB3wFBVV95cUxOQVJDSmtNN3gtTFp0T0lsMk52ODE5R3ZmYVNSRjMxbTBINVlkNm5GZEMybXN5YVh0LW9sY0V2dUhVYTlvYi1RTkpuQVM5ZFNDNjM5aThhLXlvaHUwVkNLQ05TdFVxWVVGemVPaFZGcXRCeGtVWWJKQmlMTmR4RTVLOTRGZWMwSlZPRjU5Q3hWY1BpWThCNGhyblAweENJTlN0NkE4U2JCVkVqUTkxSmpCTUVmWlZ4OGx6b2RnYy0ydVFOZFZPMHB5U2FxamhBdVk0b0xxYlM5WlJHX0JyTjhr?oc=5",
@@ -1153,26 +1169,10 @@
    "tipos": []
   },
   {
-   "titulo": "Antonio Nusa, 10 goles y más de 84 millones de libras: Leipzig quiere retenerlo hasta verano",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3MzItWDJzekRzQzBZOElBS1FNTmVWa2FTWGRqV1ZCTTZrRVJZcFRiUG1ZUThKa2x1c1FhS08zZ3RINlhkNF9uV00tUThnRGc?oc=5",
-   "fecha": "2027-01-01T10:53",
-   "equipo": "Coventry",
-   "tipos": []
-  },
-  {
-   "titulo": "Brentford cierra 2026 en el top seis de la Premier League tras ganar 3-1 al Coventry",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNTjVraUtvcFdmXy1lcHJDcFJCS283cUZqdTZ6dll0YWZvenhVVXNHRWg5aERucVhnZ3VrNW1XbjB5S1hQV0dRdFhwVThnaXM?oc=5",
-   "fecha": "2027-01-01T05:04",
-   "equipo": "Coventry",
-   "tipos": []
-  },
-  {
-   "titulo": "Oficial: Coventry City renueva a Tatsuhiro Sakamoto, internacional japonés de 30 años",
-   "fuente": "AllFootball",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTBBUUVfWXFzQzFPY0hiWFRYV3lEcUhGMklDUGp0UU5rczJtS01OaFU4eFIzWmpZRktjVXhkS1d1YXZ5aTcxNG9GSWhTbkthZnA0WTV4OV9yOWdkU0lxU1VmYUpHU25jd21rN0FYak5ubUtfWnlaSXhDaHlNLTQ5Wkxid3ZIdlVJTENtNlRRU2VWVU1NaE1YZ2h3MEloNXNY?oc=5",
-   "fecha": "2027-01-01T03:34",
+   "titulo": "Premier League: Por la fecha 19, Liverpool recibirá a Coventry City",
+   "fuente": "RPP Noticias",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbkZBMzVONHpCaC16M1lTX3pLZ3pUQ2l4YmlUMVVrcUtfZ3dNSlpqYnlEdkRjZmpmN1JycFNmallnZEpqdXQydGtOa0RVSVVzX3BkT1Z5MDRldnVWSDNPT0VxcEd3TGJCdjdzMnY3UlNSVDZWcHJGOXRqbkNHOVZiTzk1NUhaaUkzTzdMTVdoejV4NjNidlJ3aFo1R1NpRXVJRnFwazk3cXhySUF5U3lzaElfN2hMYm1OcHFtTDkwa0lBZlE?oc=5",
+   "fecha": "2027-01-01T11:09",
    "equipo": "Coventry",
    "tipos": []
   }
@@ -1187,6 +1187,14 @@
    "tipos": [
     "motivacion"
    ]
+  },
+  {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Burnley",
+   "tipos": []
   },
   {
    "titulo": "Ben Brereton y Lawrence Vigouroux vieron acción en el primer día del 2027 con suerte dispar",
@@ -1229,14 +1237,6 @@
    "tipos": []
   },
   {
-   "titulo": "U. Católica sumó nuevo fichaje para 2027 proveniente de la MLS",
-   "fuente": "PrensaFútbol",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HdnBQa0JxOW1NYi1NU2xhMGtqRFNpZ3U3SHBkcy02Y1JHdjZrd0xxdnMxb1p5SnM2TFFyMVFPWnRfOEFpVDJCbHd5eUNNdy1oYWtya2o0TWVTVUlJbDJud3RmYml2SzZWNWdfbmtWdXByZmlBVl9GNDBB?oc=5",
-   "fecha": "2027-01-01T21:10",
-   "equipo": "Burnley",
-   "tipos": []
-  },
-  {
    "titulo": "Ben Brereton no pudo marcar gol en el inicio de 2027",
    "fuente": "PrensaFútbol",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lRjlTdWJ3ZXhBTU1vQzVQYU5qSGRSWHpoaTZiSWFWQklkUGQ5QTEyVEN6YUlQNTlIcW4xLU1ObnFWdXRkVGhJbVlGM1NvV1NGZ1pZMUVFcXZQdnJiZ3VoaGhyRkRlU2JiT0ItbmhQZzFZSUhsNE54OERJLWFhMVk?oc=5",
@@ -1249,6 +1249,14 @@
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82dkRzZ0VwcGZqaXBKT1BfOWRJcFFnQ3VBcGRpOF93VGthOGpvQnVJbXhJX1pONTVKZzRmNUJPMlk1all4aWRQMklRaXE?oc=5",
    "fecha": "2027-01-01T20:46",
+   "equipo": "Burnley",
+   "tipos": []
+  },
+  {
+   "titulo": "Posición del Al Hilal en la Liga Roshn saudí hoy, 1 de enero de 2027: distancia de seis puntos",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CVkNjOXlobXY5aXZOaW4wYVVyRjNUR3R4dS01aXVheXVmSW9DN3hHN1lBaVo0UVhPTDZCYndtdnZDdEpGemM0b3AzZWY?oc=5",
+   "fecha": "2027-01-01T20:42",
    "equipo": "Burnley",
    "tipos": []
   },
@@ -1269,14 +1277,6 @@
    "tipos": []
   },
   {
-   "titulo": "El Burnley remonta un 0-2 y vence por 4-2 al Sheffield United",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MMnVfMmt6TkFzTmlyQV9HSDBOVXdOSlVpQndnVklzcS02STc1S0sxeUVEN1ptVUwwUXozMUJ0anBVc0tiVG8wNmkySWU?oc=5",
-   "fecha": "2027-01-01T20:33",
-   "equipo": "Burnley",
-   "tipos": []
-  },
-  {
    "titulo": "José David Jiménez denunciará a exdirectivos de Emelec por bienes que faltan en el Capwell",
    "fuente": "El Futbolero Ecuador",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS09ScVpwRmlscThycExOejE0VjJBRWNGUDZFdEtIOHVYbUtzZEJwR2o4ZTF3c08yT0pYOEtqQzAtakpYX3E0QzdaY2FiNU5jdWZjd25HaDU2bnVHa1cwZkNYVVE1MnRiT0RSTlFicFRUUHZ1d2tzbGJQXzd3dVhWbElibTJFSXRkLWdvcWVpVS1PbFRvZkNscnFxQ01uZzlFTkFvc2VyUHpkMkhLQlk2bXpnalFhWXJROXVrVDZRUlFUb2QwSTdNTXhVeXVFSXdCT1lqODlPaVdJcmg5ZkF3?oc=5",
@@ -1285,10 +1285,26 @@
    "tipos": []
   },
   {
+   "titulo": "Agenda Deportiva del 1 de enero de 2027",
+   "fuente": "EL PAÍS Uruguay",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2hSS190emJpMUhwbFNBMHVXZnF4OUFUekZtN0hxQ0d5WnVFSGR6d05mUm45Sm96REMzOTVpVC1yN0duQjFkTFFXNGluTi0yeGhRVnRCSEtlMXc0azg2ejJkSHdqVVBhaEEzaWRNeGRsTVo2Q0dxZmJ2RG1SMDhzc0xaM0ptQVE?oc=5",
+   "fecha": "2027-01-01T08:02",
+   "equipo": "Sheffield Utd",
+   "tipos": []
+  },
+  {
    "titulo": "Fue campeón de Sudamericana con IDV, pasó por Emelec y hoy figura como DT sin club",
    "fuente": "El Futbolero Ecuador",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaDR5YktDNVh0X2FER0ZNdWpvUFptN1RHTDh6NF9DZXJCVEpFVGtGWkNnZncwVlhrOTJYYXR4dk5aY2V1aWZ2MHhXRXdhWGFqUEdMU3FuVzlQT3dnUUQycFh3c0pvM2tWOEVablAyaHVzOW8zZmJqT2t3cU9Cc002M25oY2FCTHdDbWNvRUUyMjctZDdxOEJRTmdZVVhQWFNrZWVmYW14Tjd6NkhHVHFYZzhkbk82YXZqTE50Z3g5R3JBZHBDM0FhcGlzckhoSnJNYW9V?oc=5",
    "fecha": "2026-12-31T23:00",
+   "equipo": "Sheffield Utd",
+   "tipos": []
+  },
+  {
+   "titulo": "Fue campeón con LDU, sonó como asistente para 2027 y se irá a Universidad Católica",
+   "fuente": "El Futbolero Ecuador",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYTRWdDdsdjhNdlQtaWY4RE5ybWphbGdWVnp6WmtYMlJYQ3N4aXR6aldUQ3FzYUpIaW4zMWI0bTNoMERIREZkclNNQUNkZUJXV0pBR3Y5TUNGY25ocG1Rc1ZJV2JOVlRFOG4tSmtReW1lVG5qbW9XLWVJdTFIMkpFS0lFeE5SSURCZU1nUWhCcGZzQ3ItbVRINzRucFN2RVNkTUg3cm1zV0xiVXJtMktsUkNQRzFPTjhJVlQ0Rm1FTWJHLTEzRkxVS0dDTUpZUlhtWG5tWG1feW9VajJtdmdUdk01QlVrQQ?oc=5",
+   "fecha": "2026-12-31T18:00",
    "equipo": "Sheffield Utd",
    "tipos": []
   },
@@ -1332,10 +1348,18 @@
    ]
   },
   {
-   "titulo": "Aucas renovó a Michael Carcelén para 2027 y Barcelona SC se queda sin ese fichaje",
-   "fuente": "El Futbolero Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMWpaQk9sMHJfblY0NjRUOHY0V0VWVjA3dFUyaDlBR2pqY3k5QzBRazZwam1EVjk1enh0WjdQa2ZmbTJFWnJqV0RqOHRYRlhZVGxJMW50LXI0ODFkaHNvOHFPVV9HTkRPSVpBOVpleVowMzJnS2FMWkU4VVBCaGRxdHIxRkNqRWdCdzVKTXJTUUdZdzkxWU1FMmg3ME9JbWIySUIyZWpRdkZYTXJyckJxVTd6cWZVNFNROTNtNGhDOWNLMVpSTXFtb0pid0MxVHNCOU1jNFNmeGFtbmN5YkR6QVg3MW8?oc=5",
-   "fecha": "2027-01-01T21:30",
+   "titulo": "Antes que todos: \"Taty\" Castellanos marcó el primer gol argentino de 2027 en Inglaterra",
+   "fuente": "La Gaceta",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGpxbENxR1dtS0psdC1xMThJZjBSVEFTQUUtek1KdXU0N0pTbXBfT0dIQjQxb3F6STVkMlNQbXNLNnU0NTg4cmQ1c1R1alBVM25XV0ZpRFVjSXVBSWtYZnhTcUQybEt4bmZSMDRHY1JjRlZhbzFQSlNOMTdCRmxhNTBsc1pEYzRoM3E2clMwSDVVVExySElSaGdwbl9CQ2hnUElHTDNvU3dldlVlNXowTzdUenhranYzWW9YSlROc3FWVGc30gHKAUFVX3lxTE1JNHlOdU1XVlJUVmQtSWlidFhKbWdja0NJNTE2bkZzemNqVmhRc3gtT29NUlIzTDZ3ajZ5UWlaWUhVTHJFV1ZRSmM0S0dlVzNJcXZhT0JQamZ1SDh4ZXQ1Q3Fab0dudDUxZ3RScEdpU25ndUF0cDVZNnYzX0NVLUFZb1VXSDhYTlN0X09Xcmo5M1l0elZFTDM3Um5qYTMxLXFkWlZqS0E3Y0N2cHR5OUg2RTd2dmVJcmJOb3pxa0JObmhOMzV5Tm01alE?oc=5",
+   "fecha": "2027-01-01T23:29",
+   "equipo": "Middlesbrough",
+   "tipos": []
+  },
+  {
+   "titulo": "El primer gol argentino del año, de Taty Castellanos en Inglaterra",
+   "fuente": "www.noticiero9.com.ar",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkZTS1dVZTV5SnZZQTF1QUt5RkhqZUhERGI4b2FtMTBpb3BVYXJRenN2dWtQWEdOSkRSdDNJYVRZTUw4WFRoOVIxamRFc3E5OVB6dEVkWTg3MWxkMXI1NE5mS3lkSjVtTDB5UmRUcjVKWXdEa3NvOUYta0NEdDVZMFBjLUVJRVJyaHYwSFVVekVieV9xdEN3ZThEU04xNUQ1dWNV?oc=5",
+   "fecha": "2027-01-01T23:15",
    "equipo": "Middlesbrough",
    "tipos": []
   },
@@ -1412,11 +1436,11 @@
    "tipos": []
   },
   {
-   "titulo": "José David Jiménez denunciará a exdirectivos de Emelec por bienes que faltan en el Capwell",
-   "fuente": "El Futbolero Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS09ScVpwRmlscThycExOejE0VjJBRWNGUDZFdEtIOHVYbUtzZEJwR2o4ZTF3c08yT0pYOEtqQzAtakpYX3E0QzdaY2FiNU5jdWZjd25HaDU2bnVHa1cwZkNYVVE1MnRiT0RSTlFicFRUUHZ1d2tzbGJQXzd3dVhWbElibTJFSXRkLWdvcWVpVS1PbFRvZkNscnFxQ01uZzlFTkFvc2VyUHpkMkhLQlk2bXpnalFhWXJROXVrVDZRUlFUb2QwSTdNTXhVeXVFSXdCT1lqODlPaVdJcmg5ZkF3?oc=5",
-   "fecha": "2027-01-01T18:30",
-   "equipo": "Middlesbrough",
+   "titulo": "Ben Whiteman, el jugador que no busca titulares en Wrexham: \"No me interesan los reflectores\"",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5McEREbjB1cFhVMS0xanJtMjNmalFqOGxoUlNzNS1PZWVmTk02SWhhMmJTeEx5UWpEbVBNWEpkMXRUaWM5ZEUyM3cwclN4cTQ?oc=5",
+   "fecha": "2027-01-01T18:11",
+   "equipo": "Preston",
    "tipos": []
   },
   {
@@ -1466,14 +1490,6 @@
    "fecha": "2026-12-31T14:01",
    "equipo": "Preston",
    "tipos": []
-  },
-  {
-   "titulo": "Premier League: La prioridad de Everton en enero es retener a Harrison Armstrong",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YR2szVWFBamR6Q2hOd2p6a2l6YW9GSlM5TFlFTTN1ZHhFMERQQ2F1cjVQbGE3VUtwNE9IUWYzTTVpWTRrRVgzR2x5S1htODFOcU10ZkwxZw?oc=5",
-   "fecha": "2026-12-31T10:54",
-   "equipo": "Preston",
-   "tipos": []
   }
  ],
  "1563377": [
@@ -1496,6 +1512,38 @@
    "tipos": [
     "motivacion"
    ]
+  },
+  {
+   "titulo": "Ivo Costantino se sumó al ataque de Estudiantes de Río Cuarto",
+   "fuente": "La Posta del Noroeste",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2FabEgzMzQyd0pNREVpdGRFalVZXzZpT2xra2hHVjlOSGZfNnpYR0FTN3JybWpSdzE3dl83VEdVT25WRzF2Zm4weXliQXRpYllQNHE0YWFYZkNwTVNQVV94aWhXclRVTVQyMW5rUVlfQ2hVclc5RkJTZmpXcWhEMnhYd3c1aF9fcTg4ZXdrZHZRRFh1SUtIbVJPLXI?oc=5",
+   "fecha": "2027-01-01T23:14",
+   "equipo": "Lincoln",
+   "tipos": []
+  },
+  {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Norwich",
+   "tipos": []
+  },
+  {
+   "titulo": "Quién fue el jugador que anotó el primer gol argentino de 2027",
+   "fuente": "Lmneuquen.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2xWYjAyUjl6eDlKb2VLY3dxUTdRcFpQSEQ3U2dxeUdBRTE0cElHZzdESGxXWnYzNnRGZi1lcHBVV3RFZnV1SXM3ZDdPbktFTTlocTZYaHlwMUowNUFzYm5Daks2Z3JaMkpWdHNtaS0wTXkzRFdOOHI1ZVJreHpWVmRnUDBLdmc2dmZpTVl4Q0tHZ3VvME04SFhJeFVVNnRzdldLR2J30gGrAUFVX3lxTFBNZi1DNk15LTd0Z2NvMFA5ZFBacXN0NmxCcWdhODViYmVXZ1VsaWQtcUtpVERnMmRianFveFoxUkpCXzNlNFUxOHZZcjdNSDV4bjEtQmltQ0lzbXZQNUxudDJiZWotUU5XRUxwVFZqeG9hTXRzenNoMTZGMkx2Mjl4VGNIYmQ4TmFiUmwwRnJWREhJT0FmXzN1SzRtUEVtM0xaNEVRazM1ak91Zw?oc=5",
+   "fecha": "2027-01-01T22:39",
+   "equipo": "Norwich",
+   "tipos": []
+  },
+  {
+   "titulo": "Norwich 3-0 Lincoln City (1 de Ene., 2027) Resultado Final",
+   "fuente": "ESPN Argentina",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvR0RGaUhGUFFzVFFXaTVKNkxuZG0yUTBzTHZaRnJzWXZMTnlVc2U3b0RfSFJRV2poMXFPRnM2WExNY3FVaVB5cmRXN05jUS1PWVpaLU1oQXlkb2tIQWxHbUFTS0FGaVZ5MWc?oc=5",
+   "fecha": "2027-01-01T22:05",
+   "equipo": "Lincoln",
+   "tipos": []
   },
   {
    "titulo": "José Paradela confesó que quiere volver a Gimnasia tras brillar en Cruz Azul: ¿se irá de México?",
@@ -1640,38 +1688,6 @@
    "fecha": "2027-01-01T16:01",
    "equipo": "Norwich",
    "tipos": []
-  },
-  {
-   "titulo": "Previa Norwich City vs Lincoln City, Championship Jornada 25",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUzNnNVdzeUt2RTMtakFncWROODAxUWdjbV9aZjQ1bmhFYmFqY3psN243WDZMUTJieTJUZms5bTlIb2xRLWxRdnR6TlFmMHlKSzY5V1RDU1RpczhWRlltSHpvUmgwaWQyUnM5Tmh0cGEwb29QU29wVFQtdUtYdkd1Y3hvNA?oc=5",
-   "fecha": "2027-01-01T15:32",
-   "equipo": "Norwich",
-   "tipos": []
-  },
-  {
-   "titulo": "Previa Bristol City vs West Ham, Championship Jornada 25",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcW85aUNmdDlQWVN0YjhNTjBWUlBsdUVXUGxYV2RabXRtWnQxa0VrMVhscmo4WXUzczZnS3BMWFVaTGppd1prZ0NoQ2J6WFBaZk11Nm5lUG1OcDV0SzMyenJ6ZFlCVkFjUDJzeFBXNGR1SmZmV0pZb2RzV01XRVBzUzlGM19CSUE?oc=5",
-   "fecha": "2027-01-01T15:24",
-   "equipo": "Norwich",
-   "tipos": []
-  },
-  {
-   "titulo": "Penn State: exquarterback entra al portal de transferencias",
-   "fuente": "AhoraMismo.com",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZlhNdUJnX2tCUHB5WFY5RHVVMEY3U3ZWZkFvRG1JRjE1X0loQ1hKV0FxMzNId3l2UTZKdkhzV3RwRDBWQ294THNKbGE0Y1ZxQzRvWnZ4RDdLeTVVVlJOQVNaRENDZDREMVptcTl6UUVEbk1OdmdPdERzRVlVSWk1eGhUWTJhRmpfQlZiZkJCQnNBU3lTLXpvSE9PNkN0OVlrVWx3Vm16bmlGbWk5c2hiWkZzcGJ2QXcxZlhQSmtYSVVZR1FPMV9ORmlXTHZPU2xBNXJKdk9NZjBSeld5cVBBbUVEVlQ?oc=5",
-   "fecha": "2027-01-01T14:33",
-   "equipo": "Lincoln",
-   "tipos": []
-  },
-  {
-   "titulo": "Brisbane Roar visita a Sydney FC en la jornada 10 con Petria Phillips cerca de debutar",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UTHhaNzJ5U0VJLW5vaXd5d0g1NXFsX2VMSkl6eEQtRVF5cDlhcEREX3pyeWxJRGNEUlVvQ3l1cHhYV01yU0xXU3dsNDRHR2c?oc=5",
-   "fecha": "2027-01-01T06:26",
-   "equipo": "Lincoln",
-   "tipos": []
   }
  ],
  "1552859": [
@@ -1760,26 +1776,10 @@
    "tipos": []
   },
   {
-   "titulo": "Victor Boniface, con solo 12 minutos en la Bundesliga, está abierto a ir a la Eredivisie",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nZU0wVVdUdG8xQ1gybGlBOFVERlRFMkh2UnNhUWRRek1Sa0hYbXpjT3dMTmhSRF9reW50R2NtVGNIYmhiVG83bmtXY2pZWEU?oc=5",
-   "fecha": "2027-01-01T13:44",
-   "equipo": "Nice",
-   "tipos": []
-  },
-  {
    "titulo": "Del banquillo del Barcelona a la historia: Torres sorprende a todos en 2026",
    "fuente": "Yahoo",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1c1M0J0aE9Ta1JqblFjNmR6aUNRQTBOeldxOFRSc1BOM0lHcEFXUnlXT0FQZzJZVkpGc01ld1k2eGViUS1YR2lUUWlMdDEyWWh3cnFNZU4zR1BIeU5DRjBmQ1FKV2p2bFQxLV9yREgtcnRQUjVMdlFwMGFNNFpzU0twbF9ZcGVOWkZHSnl1bDg1Z2JpNHpvcFNFQ01SSXEyeEZXVw?oc=5",
    "fecha": "2027-01-01T10:55",
-   "equipo": "Nice",
-   "tipos": []
-  },
-  {
-   "titulo": "Resultados de Lyon 2022/23: todos los partidos y marcadores",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93NVNNcUdBTE10NlpKQ3NoT3hCNFRabzZlYVBoeXc5YzJxTTA2S09aeGFCSjJuLWdlUnVwQTVTcVBNRG1QWEotZ1l4MzAwMDVqV29naDlIY0l0cHhK?oc=5",
-   "fecha": "2027-01-01T10:53",
    "equipo": "Nice",
    "tipos": []
   },
@@ -1874,6 +1874,16 @@
  ],
  "1557556": [
   {
+   "titulo": "Liverpool adopta un enfoque cauteloso con el regreso de Virgil van Dijk tras lesión de rodilla",
+   "fuente": "Hartford Courant",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzliWm1SeEtySS1RbU1hRTVWUTF3NnNYQ0pocmhrellDVHJ5UkFXLXZYdnN0VzhCT0dnUWIweUh6dm9QNWtPSzZ0N3FoUHhPekYwaE9HbG5uZlNfS2VMZFJkMmJUZHdyM1cySHVPS0RvcVNtUlI1ejdSUDJQeTRVMlZLX2FNU1lnU0djYmZ1TVBoNV9FVlppTXJMNzIwY19DVkEzTmx3WGVoT3hLdWZxMkhWbTlHNkNHRWZyRkV4a3RfbVctcThfSA?oc=5",
+   "fecha": "2027-01-01T22:30",
+   "equipo": "Hull City",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
    "titulo": "Pochettino evitó mirar la tabla: \"No quería verla\"; Manchester United sale del descenso",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DY2plclZjbEp4emxxNWI5amlyMjVFdXB3NzYtNFNINDIydFlUYWROYlV2UnR3OWRJZlphMU0xWF8wYTBUbWs0OE92TVBBVTQ?oc=5",
@@ -1892,6 +1902,30 @@
    "tipos": [
     "baja"
    ]
+  },
+  {
+   "titulo": "Doug King critica a la afición del Everton por abuchear y salir antes en la derrota 0-2 ante Sunderland",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjV1ZyTmkxQjNscl9qTGFPRXp0S0dOM0ZabzRvYUE0ZGloNEttcXBJbGVQaUtUOE1ISVZ4Wng4Z25qT3h3N3licUYxS3NQUTg?oc=5",
+   "fecha": "2027-01-01T23:33",
+   "equipo": "Sunderland",
+   "tipos": []
+  },
+  {
+   "titulo": "Hull City busca a Harvey Elliott, que solo suma 15 minutos de LaLiga desde el 24 de octubre",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zS094SWt1VlhnQ2JqMVJSMkZqS29LWlBUOTRTX0h1Rmx3QkF2aERHSnJScV9HQnptd2JTcHNTY3hGS3hTOXE3eDJmT1lldGM?oc=5",
+   "fecha": "2027-01-01T23:23",
+   "equipo": "Hull City",
+   "tipos": []
+  },
+  {
+   "titulo": "¿Dónde está Robinio Vaz? Misteriosa desaparición del futbolista del Hull City genera desconcierto en la Premier League",
+   "fuente": "El Tiempo",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPemlvcHhlaDRCUDVnNW0weDBYQkd3MjVsWnJYejkzdlF3c1F0am1GLXNCY3M2aDctZndpQUlGQXdXN01aeldUUXpmRWx6MER4S2JpS3dmUHVZNXFnRkRKbWhxODVMTFdlaFM1dk1TbEc3RkUxUVFfeGVWMVBJZkJPOENwcV9pUWhnV01RVUFyZXVZRFBYWjRMUUw5SjRrZElCdGhlVE5GaFJtaUI2Y2dRUzhEb3lwWUZFcEIzbWczeXAwbG41X2tmTGU5ellSTmNXdGN5ckhkY3NWTk1BYnpsVGlHTkl0MXFlMkVBOEpLRElJVGFmenFySFhEaUl3LUVMNUMwcFRtM3dXOEHSAZACQVVfeXFMTk1aWHlBTUpXbWZfdUlNRFItZVh0Wk04ZFVjN3RVQXBZdUNhcW5zR1A4NlgwSEl4dWdkUTVTZDRCMDJobHl1dlI2SnBQRXVKSnduLUJmbXNVVnNuUEdTeFdoTGlZZTRxMzFTNTFPNTNWR2tEcWttNF8wa3BmOGd3cHNoZWUxU1JpRHp4SGRQak4tNWdjS1VEN1BmRGdlTmp6andsaHNmc2ZONEFVT3Z6LTlwaFVOcU9QM0wzTUJWOVRqYzhUZ0gwLWEtZ3RMYlF0eGN4UzBRTnBSS0JoNHIzYkFHQ3ZFRDZTckpBeEFhcGZGVTZfenVoRmotOFZuNm1hRDdPbVBJM0UwV0FyMHFWekI?oc=5",
+   "fecha": "2027-01-01T22:57",
+   "equipo": "Hull City",
+   "tipos": []
   },
   {
    "titulo": "Ni su propio entrenador sabe dónde está: el Hull City vive una situación insólita con Robinio Vaz",
@@ -1966,35 +2000,11 @@
    "tipos": []
   },
   {
-   "titulo": "El delantero del Hull City desaparece y su entrenador confirma: \"No sé dónde está desde el 19 de diciembre\"",
-   "fuente": "Elbotola",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43Z1YzNFB2UmtkWUc1bFF6WHJ6clRjRzhJcXA3TndTNnNoTUZOQnZMaUgwa0d5OUozVUVwOC1MWHNHbU1VRUZHOTYxTm55cjVrNGZndDVLd19OUEY0ZldRdmtfZTNmYnAtLUh2b25n?oc=5",
-   "fecha": "2027-01-01T20:33",
-   "equipo": "Hull City",
-   "tipos": []
-  },
-  {
    "titulo": "Scott McCubbin dejará Sunderland este mes tras un año en el club",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4VXg3SlBDYXZPVVFhYVk0NXNFd1E5UmVrT2FyOXJBUlV1SS1nNFhCb2tmMFc5WnRwZ2tWSnA1OW5SM2xlMnE2U3piZkFRSms?oc=5",
    "fecha": "2027-01-01T20:12",
    "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "¡Alerta en la Premier League! Robinio Vaz, jugador del Hull City, lleva dos semanas desaparecido",
-   "fuente": "La Razón de México",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYVdzSzdWR0dIU3Nub0xSWTZua0x4ODFfZXF1Ul9CNFJ4UVIxQ21iV29ya2M4STg2RXJxdnN6Y0Y3QXZ6cVZneWdOQVBpVWMwSWwwUFg0MkFvUFNtVWNYRGh1VU5LdFRpdEFVS2ZlbmVBOHp3czg5QUZfbmNiV2R1ZDIzT1dwWXN2djZma0pORGQzejlwczlpRzFwOGpxYVh5LXBFMUtYclZKcHRPeWJKem5JYVVval9uWVZ4TThmQkw5SDU1ZlZRWTRnR2VFVzFHU2RLTNIB7wFBVV95cUxNbU51UUxtMWpRbldJVWQ5Y0NlREdsTVhjMFRISzg1MGRlRW5SVDRGQkp3YldwM0trVjFUZUtwOEN4TWdkX1ljdjB2cTIxQ3otTVkzdk5PYkdpUWJ1Njh3RF9JdkxFQnRkMHhjemxaMWFYQ09QMHIzcGNnZlhETW9nM1ZjR0lVMkx6SUVPS3FKUjdaSWpnbWFEQWpwVFpRc2RqZDkyU3pnZmNja3l2WmphZDF3a2hUR1ZKUUNHRVd1QXdjaHhSd25yYVppbTMzOTFvSExTcXctMlExS1cwVlgtUk1odVQ3OU5IRjRncU9fNA?oc=5",
-   "fecha": "2027-01-01T19:53",
-   "equipo": "Hull City",
-   "tipos": []
-  },
-  {
-   "titulo": "Jakirović sobre Robinio Vaz: \"No lo veo desde el 19 de diciembre\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04eHp0MTZSN080WnhLY2xSWVlTeVlFU2JCM1FMaUdzdnROZmFLc1NUUmtZeHh1WXlXRlJWU3BFQmlhLTV3OWt6VTUzVEJWNUk?oc=5",
-   "fecha": "2027-01-01T19:30",
-   "equipo": "Hull City",
    "tipos": []
   },
   {
@@ -2007,9 +2017,9 @@
   },
   {
    "titulo": "Premier League: Sunderland se enfrenta ante la visita Hull City por la fecha 19",
-   "fuente": "https://geniostv.pe/",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU5Mb3I4XzJOWndia3E3bXJtLTIwSzZJSDlUM2NBUklYVzJBM2dqN1hVVG1mWEhJTmJpZURjODVuTDV2VDJmOFY3dVJJZXBVWlI3MTl3Uk94eHFydzB6SV9lNUpDMUtKZ3FKUnFHb2JzT1hlNVRaaGt6QzduZUdZWE1LMFJndlA0bHZhMWFJd01DN01kYU5JcGJaRUpTWDJUWEM1ZXZNVFlucU9lRlhLTHpCNWVlSHZt?oc=5",
-   "fecha": "2027-01-01T11:25",
+   "fuente": "RPP Noticias",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmpfanRac1hURmJqZkc4YkpSUU9LeW9IMXprczRDOThpU1VfNnBncmFia3hZTGV5NUotYlo2QllieTl4UHpqUXAzSjkyQXlaaldiaGdvLWtqaWFGZWowVmVOajU2UXpIZndkQ3JNa1ZRT2pvWlRTejhxeTVOMG1WN1hlRnAyQ1ZwaV9sbHNIbXZqeC02emE2TlN3U3M1ZnVhQ3ZOTHRzLVRrbmpPeFZYcThGaHdQMHNnVVYzdkhRTmU1VzFLV3lKU29HQnBMa1dmcjQ5Xw?oc=5",
+   "fecha": "2027-01-01T11:09",
    "equipo": "Sunderland",
    "tipos": []
   },
@@ -2058,14 +2068,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzeDZVRUJiQzBRNW9WaVBkMy1qenloMHROd2k3c2JwVWZzajdqMHBsdHdoM3AzMDVRV2psOGhhaWUwVEk4c1g5UGJ3c29QMG8?oc=5",
    "fecha": "2027-01-01T03:33",
-   "equipo": "Sunderland",
-   "tipos": []
-  },
-  {
-   "titulo": "Sunderland recibe a Hull City en la jornada 19 tras caer 2-0 ante Manchester United y 0-5 ante Leeds",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Nd2lKT1Q3NW95UVRhRzRxaVlkSlM5dmhzZnFLMXZRWFZORlV4aDJhSnY0RVRKV1hxSHZVdEc0YnRsbmZNSTNGR25JaXd4b1E?oc=5",
-   "fecha": "2027-01-01T02:34",
    "equipo": "Sunderland",
    "tipos": []
   }
@@ -2132,11 +2134,27 @@
    ]
   },
   {
+   "titulo": "Doug King critica a la afición del Everton por abuchear y salir antes en la derrota 0-2 ante Sunderland",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjV1ZyTmkxQjNscl9qTGFPRXp0S0dOM0ZabzRvYUE0ZGloNEttcXBJbGVQaUtUOE1ISVZ4Wng4Z25qT3h3N3licUYxS3NQUTg?oc=5",
+   "fecha": "2027-01-01T23:33",
+   "equipo": "Brentford",
+   "tipos": []
+  },
+  {
    "titulo": "Crystal Palace U21 2026/27 (Premier League 2 de Inglaterra) – Adler Nascimento (4 goles)",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tZXFOSUw4UjJrNmxXM09NWTlNcS1neWJVeThMLUNMbm9fQ0x6OXpILXNlNkxEWTFUYTl5Wml4Wkg5NDBOaEtUREdIUWlIczdIQmZsNUpzckc0d3M?oc=5",
    "fecha": "2027-01-01T21:27",
    "equipo": "Crystal Palace",
+   "tipos": []
+  },
+  {
+   "titulo": "Liverpool recibe a Coventry City en la jornada 19 de la Premier League",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aQlNkaFIzTDBkSUdWeGNvRHBHLW84UVM3VFFEZzd3azJBSlgxanVpZW5wZm1Yallmdlk3NGpuc1ZnVnZCVFJOUUYzNzMtTWc?oc=5",
+   "fecha": "2027-01-01T21:18",
+   "equipo": "Brentford",
    "tipos": []
   },
   {
@@ -2160,14 +2178,6 @@
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWW94aVJJZnFDRDhpWktrSHhuclpUc2djUkJvX0F0UW5ZczlYbk9GNGJGel9BdkVUN19RN3hSS1JQUjNPM3J4VGM0UzlSVXhHZ0JQWmZBYkdMNjZWLVVoVVR3VDMxRXZ3VVJRS2Z3VDBYNjlDcnJYMEtiV2Z4ZDNvQzUzRFphXzFwYnZkd0dyV3RRc3BNcnI5MUNMUHY2aTZ0NDQ5NDU2cldKQWlsX0VXZjdmYWxzcTVpckE?oc=5",
    "fecha": "2027-01-01T20:30",
-   "equipo": "Brentford",
-   "tipos": []
-  },
-  {
-   "titulo": "Pedro Franco podría llegar a un nuevo club de la Liga BetPlay",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDlSOXBvdFd5dmhmWEhENDN5aXA0SkVjTklBQ1djNDhKUXhscEd6M1VVVWtBYmlDZE5ua2o4aE5jVW1vZ0w4ajlvMVc3clVPNi1KWHhqUUFVdWwxVEhXSkg1U0dKQi1idXZlQ09QT1pQRG1JMktYcV9QNWIzZ2FPM0puWV9WWHVZcFAzMS1NVXZjNmNLNFd0Q2ZXbEtpTzFzS2paTVRjZFVOZG9KcWxGZTRnN01TUUdCclJONw?oc=5",
-   "fecha": "2027-01-01T19:58",
    "equipo": "Brentford",
    "tipos": []
   },
@@ -2236,14 +2246,6 @@
    "tipos": []
   },
   {
-   "titulo": "Conor Gallagher, con \"gran demanda\" en enero: Crystal Palace ya pregunta por él",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4ya1FrRHJzcFVhaVZXcGlZRmpicWhTb0NqSlVvcTF6MkJJNU11Q24zQlJZc3I2akt4VnFHa3JMUFNKcFA4X0g1cVhZWkJ1S00?oc=5",
-   "fecha": "2027-01-01T13:50",
-   "equipo": "Crystal Palace",
-   "tipos": []
-  },
-  {
    "titulo": "Crystal Palace lidera la lista de necesidades: 41 goles en contra y solo una portería a cero",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OV2NNVThZTUNmclJrZW5QTDI4THJtMXVFeTdOSThEQ1lwVEM1a1VuRTlxT3VkTDBTTW5GVHNtbWgtN18xeDNqRFVmVlMzdmc?oc=5",
@@ -2268,11 +2270,11 @@
    "tipos": []
   },
   {
-   "titulo": "Brentford vs. Crystal Palace, por la Premier League 2026: día, hora y cómo seguir online",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOHRHZnpjSmdPM2ctUmpqNTcybTlmX0NlOFFJeTEwQUJtUnBFeGNRVnAxMnd5cXJ0U2k5RHZLUTZTRWhndGt0TWFKaDB4RTd5Q1J2VXF4aVFPNWY0YXJ0ZERuOXpnX0lKajBfOWNVaUp4TXNGLVk5UzllcW9TX0JtWFFMWjluaVAxNzRWRVNsRUxDWmJ4aWRGbERVQWsxYVRXZTlaVFVscXlLdUtDVUticUhOVl9UME9vNU9PV09wdm9ZdkpESVNBZUdkNzJvOHZDdDVYV0RJdkw?oc=5",
-   "fecha": "2027-01-01T06:00",
-   "equipo": "Brentford",
+   "titulo": "Bournemouth corta el invicto de Crystal Palace con dos goles en el cierre - REVOLCÓN DEPORTIVO",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05SDdMRGNzVXFGSWZnbHl2UGFBWWJTMjc0TmRYa0stYkZfYV8ycUp3ZTJNZ3NuRXZfeGRn?oc=5",
+   "fecha": "2027-01-01T03:48",
+   "equipo": "Crystal Palace",
    "tipos": []
   }
  ],
@@ -2296,6 +2298,14 @@
    "tipos": [
     "baja"
    ]
+  },
+  {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Stoke City",
+   "tipos": []
   },
   {
    "titulo": "Resultados de Fútbol",
@@ -2420,6 +2430,16 @@
  ],
  "1550249": [
   {
+   "titulo": "DT del Cagliari, Pisacane: Kevin Carlos se recupera de lesión, pero tampoco cumplió expectativas",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nd2g4aUtaTUpKUFZxZjdoWDAzcTdUWUtjV3lfX2xlN2txb2RmTkVEZjZwYUhPYzlJRWxhY3pvUzRVbENjRFYwZWN4NXk2aVZFbDFxaEVCYw?oc=5",
+   "fecha": "2027-01-01T23:05",
+   "equipo": "Cagliari",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
    "titulo": "Muere Arthur Sales a los 24 años: de la final de la Copa Intercontinental a una lesión en el entrenamiento",
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGb0JBckRIRFNhWmRWWDdwSVRmNXlDQzcyRUhnVDZxWUYyb1M3WnZsZGM4LVNYTVZhcnRfQW1hXzExUmtSbExIT3F1Rmc?oc=5",
@@ -2440,16 +2460,6 @@
    ]
   },
   {
-   "titulo": "TyC Sports: Boca Juniors arranca pretemporada con plantel completo y tres descartados fuera de las prácticas",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xT0FQcHJnUE9hYkpqaTlCV0JYNE1IZ0R3ZDVHdEljUDBmTnBSeXJ1TFBlaTJJSDBpXy1TMmRvejFwXzNoOFBpcWZHTmdPRlluaGF0SE1KYw?oc=5",
-   "fecha": "2027-01-01T14:00",
-   "equipo": "Cagliari",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
    "titulo": "Dimarco se lesiona con el Inter y Messias es baja con el Genoa para la jornada 17",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySm5wQnBlWDhMc0JoNElBRWtrZnpZQm54YU5DZU9pVEcxWUE1STdUOHFFRkg1UUJ2U3IxZ1ZBbHR0X0NFZFlPTzlMTHZDWGs?oc=5",
@@ -2458,6 +2468,30 @@
    "tipos": [
     "baja"
    ]
+  },
+  {
+   "titulo": "Auxerre, el mejor colocado para fichar a Zakaria Aboukhlal como cedido, con interés de Rennes y Cagliari",
+   "fuente": "Elbotola",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xdmhsV3c3ZzhydDJ3Si1DMWpnb2ozWmd2T0RHMlBDb2RQSnFyS0hqcUVydDZTQVdvRXlYelNRX1R1a2tRWWpiRnp3aFlpd1Zxb3h3M0sxcUVpdkZsd3BneVZENE9zTU5GN2pPR3pn?oc=5",
+   "fecha": "2027-01-01T23:17",
+   "equipo": "Cagliari",
+   "tipos": []
+  },
+  {
+   "titulo": "Pisacane defiende la exclusión de Yerry Mina y Nzola",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQmZkLUtDV1oxYnh3M05pQ291Z0RUajZWVTE1dEprYWZyYUlkbng3UlNhVFVob3RmaTE0TXQ0OTB0ck9ZVWVMN3RDbVVvOFNvZW5ORFdqRmZXQWJud1ctcHgwQ0pwd1lLaE1yczU1UEVSSUpLWWt2TC0ydkdZckR6X19ITmhNbjdCOU1uOE80YVNoMDk0Y0lwTHVveTZoZw?oc=5",
+   "fecha": "2027-01-01T23:14",
+   "equipo": "Cagliari",
+   "tipos": []
+  },
+  {
+   "titulo": "Sanna: el Cagliari de Gupta puede ir más allá del fútbol",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWNXUkRNS3RtN0ZIM1A4SjJGVjI1LUNlRkVnNW0tR3NaM1JjS2U3UUQ1OXhBR2ZGQUU0TUNma2xyRDhkSW5Ubnp5aURoQ0UxZEZBSzRTZUNqTUlPelgtMU5USGVrNVZwWTN2eHcxOTZOTG9fTW9sclpVUzNlUFQwck1DNUFaWGMyXzdBY1lUU0tGSFFTUHBDMnZucjFDUC1EX1E?oc=5",
+   "fecha": "2027-01-01T22:58",
+   "equipo": "Cagliari",
+   "tipos": []
   },
   {
    "titulo": "São Paulo negocia la salida de André Silva con Athletico-PR como posible destino",
@@ -2500,6 +2534,22 @@
    "tipos": []
   },
   {
+   "titulo": "El fútbol inicia el 2027 en luto tras el fallecimiento de Arthur Sales",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHFBNWFqVTFuMF9fWWRMd2hsNWpXZDJ6WXJfaDQ0TTZVV01hdFBqVjl1S3ZZd0xnU3dsTW4zN19UNHhYaGRTTEs2ZnZJNmozd01aMXdkQWpLemd5R3M3UThNdDZpSXVEdTNkTFkxeGMwSGZ6b3RXX3BkdXZMOUhoV1JkM2FVRnBFd0NPV3dWMUdjdzdmeFEyclFNYllib3VWbWNIYzRRWjRyVXR0bFhqa2JqLW9obUVXTlJXVTA5aHdWRE0?oc=5",
+   "fecha": "2027-01-01T19:23",
+   "equipo": "Cagliari",
+   "tipos": []
+  },
+  {
+   "titulo": "Pisacane convoca a 26 con el juvenil Enoch Mawassa en la lista",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGRfQlcwWEFxRl9oQzJwU2hvNGtLOHRqOUFuaFFMak1UaGVYWTVKNGUxTkoyRG4yd3pScjZOTmlTLThxRnQ0ZVI3QVJJNWtOSGxZamN5VnRIZmxCWDBQd1RPZzMwWjdFMXlnMktFUXVSZERuWnFBTXhwOS1JRUtlNG5OcE54eWFpTUVjMXFwYTQ0TmttUGtwbEFFMENPMDN2WjNNanJ5OVg?oc=5",
+   "fecha": "2027-01-01T19:00",
+   "equipo": "Cagliari",
+   "tipos": []
+  },
+  {
    "titulo": "Futbolistas mexicanos a seguir en 2027: Gilberto Mora, Obed Vargas, Armando González y más - esto",
    "fuente": "El Sol de México",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTEFFX1d1all3ZVVKVmpMMnNFUXZvNmptTVBoclp6dEVBdHBBRkFtNTROT3d5SFk3c21tVDVjMmhEencxTDFPNGdsVnJOMzNnYmw0N2twYWhtY1p6dWloZWNPQ3hBU25rcjJ1Y3F1VDhZS0tIb243SExjdGw0aE5FVFNTTGZueDFiUFJJVkRMaUtCTVUtRmQ1dlVlZUpFVU8xeFdYODZSTm5JWENRTkU2dnY4STZLdVBRdUduY05NR0lnaEtrYThkQ1lrOTh0d21wQ1FuZFRB?oc=5",
@@ -2528,46 +2578,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQLVdITjVWWGkwR2VYSVFtS2VRbGtKT2I3TUEzSGRNcTZCMENpX1l4bkYxNEMzdlNxUGh2RThGMWFCbm1yakxhVGZlSUwwNG8?oc=5",
    "fecha": "2027-01-01T16:29",
-   "equipo": "Cagliari",
-   "tipos": []
-  },
-  {
-   "titulo": "Cómo comprar entradas para el Juventus-Cagliari: precios de la Serie A, datos del partido, ventas de última hora y más",
-   "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNM2hvRTBnUE0zcTUtTFZqZUIwdEl4d3dwZDhlQWkwRGs4SXBtNkplN1JhcFZRWHFxWkNrVkVmVmF6dkY5UFY0THhjYWpoN0llTGNpTE80cW12RXVJNVVqTnlVc296U0cyMGdwbXBXOUJnTjdncmlYX1ljZmRkX2JMd0dfQ0pJbEl1SUlzUVp2Mm1La1pOVFBOOHgzaU1TbHdOMG9ETFFlN1VJeGVndjY3MVlaZVlobmJHal84NmZLcW80aEV3U0lOS0VBdGtCeTJ2WmYwODBPR2VaVmxnTXE3RkYtSWNpNkJFNTVBWExNVm1kZWt2Zzd6RzdpYnlQcTNyTFRvOEtKNmxqbWNDZ3RoUTRtdmtaZzQ?oc=5",
-   "fecha": "2027-01-01T14:35",
-   "equipo": "Cagliari",
-   "tipos": []
-  },
-  {
-   "titulo": "Liga de Quito e Independiente del Valle: lo que esperan sus hinchas para 2027",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiRlYwaEdPT2U3WVVDd3VrT2NqQW9fa1ZMNzN2ZllCQnk3YUIwREY5enA5eTlkMmdfbF9iZWVQVnRTXzNsejBhblhtVFAySG8?oc=5",
-   "fecha": "2027-01-01T13:52",
-   "equipo": "Cagliari",
-   "tipos": []
-  },
-  {
-   "titulo": "OFICIAL: Franjo Ivanović, delantero croata de 23 años, regresa al Benfica tras su préstamo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KYzUwTXc4N0I2M2pKTGVIcWc3SkpXTERab2tkV3NELVpzZDRrT29nZkdscXdxY1NUTFVvYU5NSzVfZVVxR1NjMmthV00tSzYtTzd5em1xbw?oc=5",
-   "fecha": "2027-01-01T13:52",
-   "equipo": "Cagliari",
-   "tipos": []
-  },
-  {
-   "titulo": "Erling Haaland revela que no hace press de banca desde hace 10 años",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14OXRqclQtbUFFLW4xNWpmVnFUS1R2S1VHQ2dYNVBzWTRBSEFmcHhFOGhEMF83MUtlbEpFYm0zQUhGWFFkbHFRWUlpbTBSQkE?oc=5",
-   "fecha": "2027-01-01T13:52",
-   "equipo": "Cagliari",
-   "tipos": []
-  },
-  {
-   "titulo": "Gençlerbirliği deja ir a Nhaga: \"Ya fichamos a Bjorlo, no hay otro jugador para esa posición\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wUW9aeFUwT3NSZWV6RzYxN0FHTWw5eHVVS3VrY0VFSzBfdWN0Y3NmeEpQQ05UOHNJc1lNNmRCNVVCX0hYbEZaV1hqcUxnM0k?oc=5",
-   "fecha": "2027-01-01T13:52",
    "equipo": "Cagliari",
    "tipos": []
   },
@@ -2612,10 +2622,10 @@
    "tipos": []
   },
   {
-   "titulo": "Pulisic: \"Me llevo muy bien con Amorim, hay gran sintonía; es un gran entrenador\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MdFVWakZsVTNlSFZGM2xzMlNCWFl0OWlmeW9WUEhfREFEbkdNZXZqTGxTeUtMNzFoeTQtR2hpZmgwdXdpOEZTY1dWYkxEd2s?oc=5",
-   "fecha": "2026-12-31T21:11",
+   "titulo": "Luis de la Fuente explica el éxito de España y avisa del reto ante Francia en marzo",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KWHZkQmdNYXRBZWJrSXJUSFA2X2d4Q0pmVmcybXpyNHFtbUl6YUZMR0RLSjJCMVNyMURUTVh5VzB4MGZYUDYtWnBUeUY?oc=5",
+   "fecha": "2026-12-31T22:12",
    "equipo": "Genoa",
    "tipos": []
   }
@@ -2706,18 +2716,18 @@
    "tipos": []
   },
   {
-   "titulo": "Resultados de Strasbourg 2025/26: todos los partidos y marcadores",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aelQ0NF96WEdEeG5tQ2F1NGlWcThwS3RWTHZRZFcxdnFwQXdxYzNHcjBHTlRFQnc1ak5xXzBoUW1Sb0MteWlTSk84MjFpdVQ3aGJobVdoNXJIWlZR?oc=5",
-   "fecha": "2027-01-01T11:49",
-   "equipo": "Stade Brestois 29",
-   "tipos": []
-  },
-  {
    "titulo": "Ligue 1+ emitirá 20 horas inéditas en el primer fin de semana de 2027, con Lens vs. PSG como cierre",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LbzVSM2N4cmNkb0lFSm9YRThRZnU2RERyR0RkNkFXenV6emxwLWV1S0FKUk5keUtadlg2akhac0lEOVBpQTFmYjhsMGJ3Y0U?oc=5",
    "fecha": "2027-01-01T10:53",
+   "equipo": "Stade Brestois 29",
+   "tipos": []
+  },
+  {
+   "titulo": "Djylian N´Guessan: del Saint Etienne al Stade Brestois 29 | Jadwal Live",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03cElrX1g4RncxTGhCR084UHRtNXp6ZDN4VXVtUkx3WXd0dy1kZUZiZFVxV0NWVzVsWDFsQktLbDhPSHVGUmZQbTl2NzE5cFl6?oc=5",
+   "fecha": "2027-01-01T10:16",
    "equipo": "Stade Brestois 29",
    "tipos": []
   },
@@ -2738,27 +2748,19 @@
    "tipos": []
   },
   {
+   "titulo": "Revive los mejores 100 goles de la Liga BetPlay en 2026",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0dNbmx0NXAxcFNWQlYzMmotQVhyU1l0SzZLOW1zYlRrd3R2eU9BNV9WY2t0YWdqN2JIUHlNU1ZpOHR1YU5WTVBySTR6YU9tY0NsNExOczg3Zkt3Rkw3MEpmczQ4c1pCY1hvankyd0R1QWJFNTUtLUNuS1RGa1lOc25wM0FJd2xtaUVkTVh4TDhPYUtCN2NmdlZkX0VmV3FieXJxWmNseUV3bUJGcGgwRDVSMFo?oc=5",
+   "fecha": "2026-12-31T23:51",
+   "equipo": "Marseille",
+   "tipos": []
+  },
+  {
    "titulo": "Himad Abdelli, del OM: \"Los stats, c’est peut-être ce qu’il me manque\"",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01NTdSRnpkeU5YdEpULVpFSUFiVWMtaGZvaElVai04SC1IWnRyVDNsYlVyaTZLcmRRNTNNUk53WWFNVHBkeGdKcGNvLUpkWnc?oc=5",
    "fecha": "2026-12-31T23:33",
    "equipo": "Stade Brestois 29",
-   "tipos": []
-  },
-  {
-   "titulo": "Goleadores de la Ligue 1 2020/21 – Mbappe (PSG) (27 goles)",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSeFp2OWF2NkJfSDhURUdoYU9YdmFvN2tyVDYySTdZRkZ6dThYSlNtck4tTktYbFI2c3hWcEc2QWtvbHRYbldhQWtoYl9kTnhYZUhjMnJJUQ?oc=5",
-   "fecha": "2026-12-31T23:09",
-   "equipo": "Stade Brestois 29",
-   "tipos": []
-  },
-  {
-   "titulo": "Dembélé firma un doblete en el 5-0 del PSG al Marsella",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWk9aZEFfU3ZDTENCYjFRd2ZoMXpMcUNPdC0xWmRsV3JpelRnS18tcmw0MlBjRjY5UFQ3emZCRjdrMHRWSXpHeFotNWlVT0t3aURwOTZ3bVBSX1pUZGxwNmhadDUybFBUdzFNdGVsQjVMYjdVZklLcU1nMTNQNElGMnJaU0lRVmJsYUxSb3lqSmNhMHhaSGRGWjhiS3pwcU0t?oc=5",
-   "fecha": "2026-12-31T20:55",
-   "equipo": "Marseille",
    "tipos": []
   },
   {
@@ -2771,6 +2773,16 @@
   }
  ],
  "1557547": [
+  {
+   "titulo": "Myles Lewis-Skelly, fuera de la convocatoria de Arsenal y considerando dejar el club",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yaVZoUE9yS2ZVRkE4R3JKUVZ2cjBIdjllc1E2TVpzVGI4NzdFTXRvZ2xnejVOVEstYXFFbjRpcVdmNlVpSVB2WTBHcEdEdEE?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Arsenal",
+   "tipos": [
+    "baja"
+   ]
+  },
   {
    "titulo": "Xabi Alonso descarta vender a Wesley Fofana en enero y dice que su disculpa fue \"un paso muy importante\"",
    "fuente": "懂球帝",
@@ -2832,6 +2844,22 @@
    ]
   },
   {
+   "titulo": "Arsenal, líder por 6 puntos, espera en enero la apelación del Man City y el fichaje de Nusa",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90MDJ2RW50MnJSUE0tNTVVMEt6Q2REVWpaMUFlMTdkcHhaM1YxcmpINVkwNTBPNnY3elZDdUFZNHlZU2tKbHFtS2EtTVVhd1E?oc=5",
+   "fecha": "2027-01-01T23:08",
+   "equipo": "Arsenal",
+   "tipos": []
+  },
+  {
+   "titulo": "Myles Lewis-Skelly, fuera de tres convocatorias consecutivas y con Chelsea y Manchester United al acecho",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZ1FnQ2R6N0Y3cmp6RlhJamlxQzUzdURNN2VZVWtINWJCeTZsYU5BQ2JHVnBvUlVUNGhsOWxWWWM4ajdHTzdja0dVS2ZMdDg?oc=5",
+   "fecha": "2027-01-01T22:56",
+   "equipo": "Arsenal",
+   "tipos": []
+  },
+  {
    "titulo": "The Athletic: Ipswich Town rechaza oferta de 20 mdd de Nottingham Forest por Leif Davis",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00N3pIYXlfdnh2WHEtTDNhb0NSSzhlUW8wd2lCdnBpQnNaVm1sUkNMRkh2ZXhJb0ZqampYQkhTMDRUbjdxbVNfRGRPdWhZV280QTdTaEYycw?oc=5",
@@ -2845,6 +2873,14 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfaGdHUW9ZejYwa1RxQzVMbzE3Nkd0dC1NWFk5em5uRHQ2LWg4OE9FQWJBOTVWVTRDRVRGclJQMzlDSDhmU3IxbERONXFqLXc?oc=5",
    "fecha": "2027-01-01T20:40",
    "equipo": "Arsenal",
+   "tipos": []
+  },
+  {
+   "titulo": "Chelsea cierra 2026 con dos triunfos y Xabi Alonso fija sus propósitos para 2027",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ud3p1TEtCNFhxQ25wUFlTckprSHR4NFpndXR4U3AzcDBUWm5OM0RMamNKOUFzRjcwS09IMzRhWThpeHBEek9EVUdsdmQ3enc?oc=5",
+   "fecha": "2027-01-01T20:14",
+   "equipo": "Ipswich",
    "tipos": []
   },
   {
@@ -2888,30 +2924,6 @@
    "tipos": []
   },
   {
-   "titulo": "Arsenal suma 10 partidos seguidos recibiendo gol y busca un extremo izquierdo en el mercado de invierno",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hNXZpbldyYXNxZGctQnJUcUdHc2FuS1c3NVhqVzJVUUpuQVI0VHhEdTU3ck5NT3I2VjZ1NVpPVlZOWlduOHcwRWIzM2RMMEE?oc=5",
-   "fecha": "2027-01-01T17:22",
-   "equipo": "Arsenal",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Arsenal ha ganado sus últimos cuatro enfrentamientos con Ipswich Town",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CVWl2bzZfbHB0bENMVzRNUF9lZXRsTk1RT0Y2RWstU0UxZkFqLVE5U0E4SGlPaHRwdUYzY3VWaG9IQnRrVTFtSGQydFI3dENfdHBrWEFsdw?oc=5",
-   "fecha": "2027-01-01T17:12",
-   "equipo": "Arsenal",
-   "tipos": []
-  },
-  {
-   "titulo": "Maduro, exinternacional de Holanda: Kodai Sano es completo, le vendría bien al Arsenal",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zZmVBejN4aDF6MV9fOE1JRHNwZGxxZG52TWlnOFNYcGZPRTlDQXZYTWs4UzhUbFVObXAxMmVpNkNmTmdqUkpyX3lfbkRNdUJWeTR2dVVkZw?oc=5",
-   "fecha": "2027-01-01T17:12",
-   "equipo": "Arsenal",
-   "tipos": []
-  },
-  {
    "titulo": "Xabi Alonso sobre Fofana: \"Es un paso muy importante\" y pide \"calma mental\" en Chelsea",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2UTlTRUVIUXo1YkFyVXUwR0x3OWhHX3RHWkVQeGU3Mm5kTXUxSVBaWjBfdVNxU0lKZjJXVjdHekkzVjJDRHlqeVRrTTJ5bXM?oc=5",
@@ -2920,10 +2932,26 @@
    "tipos": []
   },
   {
+   "titulo": "Arsenal vs. Ipswich Town, todo lo que tenés que saber del duelo de la Premier League",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSVU1WDRWQlFaSWotZ2p0Z05maWlsdW00N2Y2VGg4NU1rR0pmVTdvOW9mMlh3eG1YOHdJNFlTOFhjU0VrVzVYelladnZKaHp1azJDbmZRZkExZzdHSUJFT1lBc3hFRWdIWWRvMjlVdWc3SnFBM2dKOGlqU2FRTElzX3RxTFdzSmtVSElZeFZySUNfekVCa0tockVxLUUwYXp2Q2JuekhERXFhMWl0TUVlRFJvcXdXM3JHdm05R3hnT3EyNHN2Y0otc3lLcEcwUmlwV0ZrNnh30gHbAUFVX3lxTE1mclVvMjF0QlFDY19BM3hVcFRvS1BSdlJkSnY3ZmxJdWtCWExyQ0hfd1pnUGpsZ3RpTnJLVzgwWmZHdGlVQXBfbFEzcG53eFkyODNzTnVCaVNaNG1VckpqRWVkOGlDRWlHV1UxRXRTTWR2dnN5QVdfRkJGM1Z0Y1dHbXB3MWhuNVpuZkFDT1U4eHhPaUsteW1yT1BHbjd6MEFmUVNUbkZPWkVHbnFUY2gwM1Q1R21IZHlabTBYb3hybEY0VHVqekQ4b3BlR1R0blBvWTNBR21ja1I4RQ?oc=5",
+   "fecha": "2027-01-01T11:22",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
    "titulo": "Premier League: Ipswich Town enfrenta a Arsenal buscando salir del último puesto",
    "fuente": "RPP Noticias",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm80RGJVZVRKa1VlMkg1ZU1wWEN5QjVLbUdhNGJJeDJhSGlZX0xTNkdReEhQZVlfdC0xUUdYSGxTOWxFUWFzV3JEdnI3bGYxSjJzZGduTkJMS3FQV1RLX2xUci1lUThWSzhhQnlBRjk3TWQ4R3VPa0pZLVZaM3BLQ1N0NEkyeWhxc0hqSXFXaHp3QWZlSWt4T1BzNUsxbnhQTHVaUFZBcDQtbVN5R2YtaFBUWTlLdW9RWGxMNDJfQ05NbHpFeGFMQWxBZUw3bFFibjU0ZkZn?oc=5",
    "fecha": "2027-01-01T11:09",
+   "equipo": "Ipswich",
+   "tipos": []
+  },
+  {
+   "titulo": "Partido desigual: 10 victorias, 2 empates y 8 porterías a cero, Arsenal invicto en 12 partidos de la Premier League contra Ipswich Town",
+   "fuente": "AllFootball",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclQ5SVp1dUlhcy1EdVJwMXRsbFpUSXZxZHJUeDc3dmE3YllfUkh0cFJWVDRsczdKU2N3d0M0WGpRZ1Q4cUVneng5eGtuQWgxUG9JUjZnQS1YOTl4ZHk5TThDbmVGTUIyT21KWmI3WkZfSDBscTF0MjRoTEZfczJkUWg4Nm53RkFZcGhubGZUSVR4UXFa?oc=5",
+   "fecha": "2027-01-01T10:53",
    "equipo": "Ipswich",
    "tipos": []
   },
@@ -2948,30 +2976,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxN29DOWI4NnpiMXVSX1ZuYUluQ1duOTU0QVFhazN1LVU1dGJ3TzNhZTJWWVYyOUVNSVdRYWs4bW0xMWtnVkx2b19EZXdGVkVvb3ZyangwUQ?oc=5",
    "fecha": "2027-01-01T09:56",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Arsenal llega invicto a 12 duelos de Premier League ante Ipswich Town",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83TUxSYlRJZzA0UWNFNXlFdjB2MjlUR0JNcmRZczBJalE4ZlNVOVRGa2UxdkF5Rndyc1puSENhZ1hUX29LVmIzQzNwX2dJU3F5ZkhCb0p6WQ?oc=5",
-   "fecha": "2027-01-01T09:11",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Seyi Abiodun a Ezenwata: \"Si no representa a Nigeria, podría terminar como Dele Alli\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SVHhkUW9zdnlxdkRKT0Ixa3lNeWs2Y3RLSG9aYzhGdWg5NC1TVlF2cGRCdERBcGJnN05FeHd3amI0dC02Mzc0RE1FWjJnV1U?oc=5",
-   "fecha": "2027-01-01T02:21",
-   "equipo": "Ipswich",
-   "tipos": []
-  },
-  {
-   "titulo": "Aluko tras el 4-0 de Ipswich ante Chelsea: \"No creo que haya sido un partido de 4-0\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QeW9QZV9jeTRock1oVlVtZ2psQkVvaUM3RzdPcUF4U2xIaExJT1kwQ0QzWXlqaFBIT2ZNZmNqRThMcUtKZjlOLTByU2VScXc?oc=5",
-   "fecha": "2027-01-01T02:04",
    "equipo": "Ipswich",
    "tipos": []
   }
@@ -3008,6 +3012,14 @@
    ]
   },
   {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Birmingham",
+   "tipos": []
+  },
+  {
    "titulo": "¿Destino Serie A?: Un gigante italiano ya inició las conversaciones por Alejandro Garnacho",
    "fuente": "DSports",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUnJ3aXBLS1N6MzVwcVlWNXpWcEYtMWQ1aEktYkRPLXBRRTFGUHRNM0NqT1BLbUU4ZHgxd1loc0JzdnNHQzBNLXNUbElGOUZHMTNqZERDZmRLNV9UWWFrWU8wc0ZFUjBPa3RoZzBzbDJhSDJFcVpvZkFEOEMxbGc1UEpObFBxQnR4WFdVNllXLTlCS0t6VTRQaURmY2k1QmZrVUUyUEdyR3hITWw1VzBsZkFsUFp3bXpFUThwU3psb3Q2NWZpTjdIMHNoaGlhd2ZoTjNkZVVHN1N1VTjSAeABQVVfeXFMT0dWdlYxV1lkYzJEOHdDZGQ1UTNodUNVc2JYbTJKXzM2a2lIZUdtMzh0d1JfOGI3V2ZGcV8wWkxzS3poVnQ0UmxGbTJVbnI3Uk8yWTV0RHVocWdLNUIwcm92eWlVVmx5M1JtNllvUW1GeUNyTktNNzNOQ1YxeExnRzdoSGJLUnA0RDhvMVhZUnNLcVBwcG9kUzhWOFhDMlpVY09DWXVVS0NFbjJaWVRQeVJSNVkwXzRCR3lWS2NMTnEzWUNyeG41WEVEZ0FUY2NvODdqV3o5bGZwWTN3N3hiaEE?oc=5",
@@ -3036,14 +3048,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yZEt5YmdYYm1zR19xV2E5UFB6RXA1Z2ZFcHR4aHlaTGIzTkw0ZDctNUxSMXRITjZ4T1NBaWN4RlMyYjIxZElCSjVFNHZCSzg?oc=5",
    "fecha": "2027-01-01T17:38",
-   "equipo": "Birmingham",
-   "tipos": []
-  },
-  {
-   "titulo": "Jefferson Intriago tendría acuerdo de palabra con América de Cali y firmaría por un año",
-   "fuente": "El Futbolero Ecuador",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT0hiNTZPSDV5aWdWMXpZbjdSVlhQalA4a3lKRzJKeHBmZFFQR3FJUHJPS3FHUy02MmlTd1pXY1czVHRmLUNSMld1aEdjTFd0ZXU3MHJsRms0c3FvWjczMFNyNzRGQXIxeGhwc0M4V2hPQTU2RmZJd0kzSGZISTg5LU1jRkp1bUVIYnBUZDNNTnZmV3YwOWdqOFZXNlNsYm5tSExNR2d5bU9rMW5iVXg2LUdvNTRSY2RLM1htSkZIRUNEVTlFVkVQeEVIb0gtSU80WXpOUlN1R2VQSTlOdUVYaHZuQUduY1ZrUnZtRg?oc=5",
-   "fecha": "2027-01-01T17:30",
    "equipo": "Birmingham",
    "tipos": []
   },
@@ -3080,6 +3084,14 @@
    "tipos": []
   },
   {
+   "titulo": "Birmingham 2-1 Portsmouth (1 de Ene., 2027) Resultado Final",
+   "fuente": "ESPN Argentina",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QSFhSNWlNaGNxMlMyZmZMX1FVMEJ1cFU0Rmc3dU1fQ0lfV19vRVdZdDRSNjNCbXdacFV6cjdjRU5lalhoLWpNQjB4bzdnQ2o5eUhVWTZia1E5OWZyaEVhczhOYXNKTVRZMnc?oc=5",
+   "fecha": "2027-01-01T16:03",
+   "equipo": "Birmingham",
+   "tipos": []
+  },
+  {
    "titulo": "Birmingham vs. Portsmouth (1 de Ene., 2027) Estadísticas del equipo",
    "fuente": "ESPN Deportes",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnE4LTFYTnJ0cjFLLVdXcFdYeFBFYVNwd005V1JzQ3BaelRLaTY1eUx0dkxoeXN4cW9xNUJsMVJBWVF2NkFqRVN2bnJzSmVFRDBqbGJ1Y1J0ZnF3UUx0UGxBcjE0NFBRUjdaYnRjekpTcUdDTFd1NUJFcXJPWlVuRENjWmFCZ2hROVdnTkRBeXU?oc=5",
@@ -3104,14 +3116,6 @@
    "tipos": []
   },
   {
-   "titulo": "Championship: Seung-ho Paik se perdería varias semanas tras recibir una patada en la cara",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QUXY5ejhSdzNibHp2RF9OUDFfM2d2alNZZTVNNHJibjJaS19BU21Qb1NLemFrVUthVVFSc2g5S2tqMnQxaU81d0R2MUx6Z2k5VDZVQ0VWYw?oc=5",
-   "fecha": "2027-01-01T08:02",
-   "equipo": "Birmingham",
-   "tipos": []
-  },
-  {
    "titulo": "Cómo conseguir entradas para el Portsmouth-Burnley: precios, fecha, venta de última hora y más",
    "fuente": "Goal.com",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWHJRTV82eUVaYm1kS2MzRmtxeE9fLWJ1QkFSRXpTMHFjNXgtSjJ2clBBVml2RnhKWnNUOTZNRUlXT1lRM3JocW9ZZFMwdGtmTG4wX0phWEVhamlLS19Zemx3Y3puYlMzTndDa0tSQ1h6YWJrUlhoYjJSRVFsZ3lMT2hUcnZlbmc2c1BfQzMzc2pTZlBwbHNNdHZjVnpxejE1LTNBbzdKUEJHbVFmZDNJVFJWbDJzczhOYlZpMC1WcXVOUzdVbG1DeGVuaWkwN2xNazl3ZzcxV0YybHVmS2tfQ1JoRUEwUHNpdHE1ejFLN0FKZDg?oc=5",
@@ -3121,6 +3125,26 @@
   }
  ],
  "1557552": [
+  {
+   "titulo": "Leeds United 3-1 Everton: polémica mano de Calvert-Lewin tras revisión del VAR",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vdFZFTXZwV24wOHcxZWhoSllKbUNGYWhCZGxWV0NXS1h6allBVllETTQ5Unl5WklSNHNsVnZUUEZ3MEFYZXAtMmJ0VUZRVXExY1p1Z1pvOA?oc=5",
+   "fecha": "2027-01-01T23:37",
+   "equipo": "Leeds",
+   "tipos": [
+    "arbitro"
+   ]
+  },
+  {
+   "titulo": "Leeds 3-0 Everton al minuto 57: Okafor y Longstaff marcan y el VAR anula gol de DCL por mano",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsUGM1TkJsbTlDNHpmczJscmhfRVA2RTlwYnZNT3ozTlV6OWw0VHJiWExYdWlnNG9KTXRyZWZtSEJOSzhSRTM2Z3BOMnBqd1k?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Leeds",
+   "tipos": [
+    "arbitro"
+   ]
+  },
   {
    "titulo": "Premier League: Brenden Aaronson se pierde Leeds United vs Everton por fractura en el mediopié; volvería en marzo",
    "fuente": "懂球帝",
@@ -3142,6 +3166,16 @@
    ]
   },
   {
+   "titulo": "Farke, sobre Stach antes de Leeds vs Everton: \"Hoy, por precaución, no entrena con nosotros\"",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ta0Z4NGVGc09qNmtaSXllYnBMWldHWVFxTnpNTXJJcmhtdUR1MjV2YzhlZzBQSkpOc0lzZWpUeE5LelpwYjd6bjFwRnhPWHM?oc=5",
+   "fecha": "2027-01-01T10:11",
+   "equipo": "Leeds",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
    "titulo": "Exasesor del Man City: la amenaza del descenso perjudicaría la venta del Everton",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92bkVBbk5Ea1dpSzNsci1mNWd3SjFrcng2YmV0LWJTMHFEQ3c1RWVDeFJuR2xBVEFRMUhGUWl5TU5HZ294NHUteUdJLTNjUnl3aWJEa2twUQ?oc=5",
@@ -3152,6 +3186,86 @@
    ]
   },
   {
+   "titulo": "Premier League: Leeds United vence 3-1 a Everton en casa y logra su quinta victoria consecutiva como local",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PVmZxdlZaME12UllMQnRLR3NHQUxta21vZ01PRTNDcVhYUldDeEMwblUxdE41TzlIQVcxbVQ5b1N0NkUzMDNPS1c5UUlBU1NJMUtPdmMtQQ?oc=5",
+   "fecha": "2027-01-01T23:40",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "Leeds United vs Everton (3-1): Okafor, Sean Longstaff y compañía marcan",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JVmZ1QWhmQ1djZF9mMXNPb1VKTmkyNzNCS0dYSEZBMWRxY3cxSlljVGJjOEFBa0tmYzBGLXdoX0JtVExSMkhaTHpPb0Fxbi1WZ3dR?oc=5",
+   "fecha": "2027-01-01T23:39",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "Doug King critica a la afición del Everton por abuchear y salir antes en la derrota 0-2 ante Sunderland",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjV1ZyTmkxQjNscl9qTGFPRXp0S0dOM0ZabzRvYUE0ZGloNEttcXBJbGVQaUtUOE1ISVZ4Wng4Z25qT3h3N3licUYxS3NQUTg?oc=5",
+   "fecha": "2027-01-01T23:33",
+   "equipo": "Everton",
+   "tipos": []
+  },
+  {
+   "titulo": "Los de Elland Road derrotaron al Everton",
+   "fuente": "FDP Radio",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CWmZYdmtuakVnTl9oN2F1c01fRk9EcEZYUnBYYlFfcDBRNGFFUXJkekZ4NTV0aTR4aG5yeXNhUlktTTcyNG5CUk5aOUJ5WFhsWVFOc2hpNjMycG5VenVmOHBXcGNTTkhXTzc4b1VqNA?oc=5",
+   "fecha": "2027-01-01T23:32",
+   "equipo": "Everton",
+   "tipos": []
+  },
+  {
+   "titulo": "Leeds United 3-1 Everton: Calvert-Lewin, Okafor y Longstaff anotan",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JNFkySnpfV3dnbjV4Ul9nenowV2tXak5KMXpYWUZMbW5aNlAzVXVPTzVRLS00eUw1amRSVEVjMm9YblRVUnJ1Vm8wb0VsU0FmcE1xWFNmNA?oc=5",
+   "fecha": "2027-01-01T23:25",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "Leeds United 3-1 Everton: Okafor y Longstaff y DCL sentencian; Alcaraz descuenta",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93R2RQTDM0WEtzM2YxTXBRakVBWUNBdjRyVURVaEFWX0k1TFRhc0t6Q3dZR3Z5MEtLSVRjbWY1QWxvaWVwYXBVNjY2czc3Rms?oc=5",
+   "fecha": "2027-01-01T23:23",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "La Premier League no descansa: Leeds United superó al Everton y vuelve a zona de ’Champions’",
+   "fuente": "BioBioChile",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQMW9TRzRYS0dFcHM5Qnd6djdKVUxxY1lWdmVKX0VWcXBqZ1R5R1BEU1plVlpaZmJfNUs0U0wtdDlNb05qOWZTdzFIdV8tRkhYZFNUVktodUZ3cnltclQ5Z05wSF9CcU01STIyaFZNbWxuVVNlNElrZm13SlRwcUdqOEdXMHNrNC1zTU9PcU16VjVPZnViWDIzWUEtLWdKYXI1X0NPYXUwcktPNFl4WUtxVVpUSUpERVc0ck9QVWxqaXNMWlpnVDNCajNEY0hpLUZLZFRZY29oWmZsZGVMdlhFd1BmRElhbEJ2WGFxRm1EQl9iR0JKVzRyOHp4Q29PemFORTJ4aVBwUGhKaXR6eFEtYWw3ZXVrR0t3MmY1ZnVzZDN1QmdyYkE?oc=5",
+   "fecha": "2027-01-01T23:20",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "El Leeds duerme en puestos Champions tras pasar por encima del Everton",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmNTWjZPSnZ4QmdmY3k0X2o1Tm1KaW5fQ3lxUTI0MTZKRmMxbjI0LVFRZ2Fjekhrd0VnYWxXLXoyRmJpVUFkcW9JZVF2U0hfT3g2aHlPaEVnOTFGZnB4cHNBNmNNbjE1X2pQZjd2NFhTZ1ViWXgwZUlKdHlXR0JvOEM4Tjl0U05zbmVFdVhUMDAxLVNQblpIcVc5SVFMakMzZ1hlUFlaN0E5UnJfaFNBU3NCa3d6cUlHeUR6THpXbVhqaF9lbWVKUdIB1gFBVV95cUxOalAtQ0ZUOUlDSHBfdTdSNHdRTGpJSWwxMUVTQVgyQk1VZDNCX2lWRlpuWXA1a1RUaDR3ZzFXWjYzdzE0T0VIaUxSeVFTYWV3VkQtaG55aDd2ODQ4ZzNsWGtDV0RfQ3BlTXk0c3hOallveHVNM1E0SG1nSmNpMldhbkhFci05TExaZ0I5ZnRWaHpQQ3dBdVFwdlp2ZWozWGlsdE8tWmM1TVFXeTlzc21rY3ByamVRT05vTVhMQVY5X3VEazZ6b05UUkdaN3R5ei1LMzlBX1BR?oc=5",
+   "fecha": "2027-01-01T23:05",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "El Leeds estrena 2027 a lo grande: tres golpes al Everton y salto al cuarto puesto",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VcThkQVpDUzAyakRjNUdiY21vY2h4UUdabmkya1BaUnh2ejlhOXpLZjhZbDBrOVozWjh3SXpYZ2Y5SUhwZjhQRGVPaU4?oc=5",
+   "fecha": "2027-01-01T22:58",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
+   "titulo": "Leeds United venció por 3-1 a Everton, por la Premier League 2026",
+   "fuente": "La Nación",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX05Qa19CbHNOS1o1Zi1VeWNGYzJJaVlHUGg0eF93eEwzRklLQnJybjlZLUtOR3RITnBfRWlUVDN6VmhPZkxHWTA0SWdxbFFXbm55VV9rSDJBZ19sLUpFTzB2MDJ5RDdZbzBUN2Q5cUc0eUpsWFI0dFBRUTM1enlwTWxseVIwNXVSODVCY3NVNkU3ZGhTSTlyQmVNR29DNXJFV24zSVhqM3c1VGFXLTdoVGxNNzlCVHB3WGdNNWtqRnVoOUE1?oc=5",
+   "fecha": "2027-01-01T22:56",
+   "equipo": "Leeds",
+   "tipos": []
+  },
+  {
    "titulo": "Szoboszlai, máximo goleador húngaro en la Premier League con 18 goles",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QLV9SS0N6b1FPQ0ZxWDBwQ0piT0xSa3o2MzNTY0VxQzgyRjJCNWUyNGQyR1BJeVpzYVk3NlltcGNqaFdTQ3oybEg0NGpfaEE?oc=5",
@@ -3160,11 +3274,11 @@
    "tipos": []
   },
   {
-   "titulo": "Rob Green sobre Everton: “Es horrible” y señala a Jordan Pickford en el 0-2 ante Leeds",
+   "titulo": "David Moyes a la afición de Everton: \"Cuidado con lo que desean\" tras siete jornadas sin ganar",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ULXd3anFuaWxOblZxaWw5TVYyZWV1WHVERUNjbDU4TnBBTjhOQ3hjSFBQMHExWHgyazMwN2g0QUFlQXpfaFBzenJRV1lhYlk?oc=5",
-   "fecha": "2027-01-01T22:36",
-   "equipo": "Leeds",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zcm9fVElQM3BZTmVudDc0b25fZmJCbmh3eDlILU82OWpSVWwwVDFaZ2hnWFFJNDFfVnFxZkFnYnpkZENXWkxQcFo5aHVDNWs?oc=5",
+   "fecha": "2027-01-01T22:27",
+   "equipo": "Everton",
    "tipos": []
   },
   {
@@ -3172,23 +3286,7 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WR2tUeEJHNTFnVWN0dDdYOFhGaTVZbDZZTUxlNTBfVnZmMlh2bmk4RnBGQUJzbmg1UFZzUDZ4cmZPOVVMYWowTjRsNXNWYU0?oc=5",
    "fecha": "2027-01-01T22:27",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "David Moyes a la afición de Everton: \"Cuidado con lo que desean\" tras siete jornadas sin ganar",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zcm9fVElQM3BZTmVudDc0b25fZmJCbmh3eDlILU82OWpSVWwwVDFaZ2hnWFFJNDFfVnFxZkFnYnpkZENXWkxQcFo5aHVDNWs?oc=5",
-   "fecha": "2027-01-01T22:27",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "MT: Leeds United 3-0 Everton; marcan Calvert-Lewin, Okafor y Longstaff",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JWTlwaHVuTWo2ODJsNVd4ak9CeHVaRENJRmZwdFUzSTlqdjlMZWlFSC1ieTBWQzd0MHdvTWZMU1ozM2prQnRXOWlqeFF2RHFSYkhWTHRiYw?oc=5",
-   "fecha": "2027-01-01T22:17",
-   "equipo": "Leeds",
+   "equipo": "Everton",
    "tipos": []
   },
   {
@@ -3229,94 +3327,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWVWdnh0eE5nUDNWbVlXUlh1ZUZTOHpIX1dWb2JBUDNQRDN3bTZpZ0sxRkZ4QlU4R1NwcE80THQwWVhWYkJuLXc0SGJnS2FkTjBkMTAza0NTQklPSlRWdTVBSzF6ZzZEendSOVlCbzVCY3ZCc1JWcnl5WHFMVGI2OE1HOEFJNUFHb3NGdWdqeXdqdzBWWkh4SkxTYlFqM2QySUd1aXhVZnQyeFhzRDNwa1VRTXYtdEM2MXc?oc=5",
    "fecha": "2027-01-01T20:06",
    "equipo": "Everton",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones Leeds vs Everton, Premier League 2026/2027",
-   "fuente": "Diario AS",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUdITjFHX3pxa0NIYWJidlNRY2IwY1pRSVE4T2puRmd0ZnJoSlV4U0JQdTdidFBKSTZLRDJjSDlZbUhyRElEdnBTNDlneHJHMlFrdFcwR0NWMTZoc2NnRmRkSC1LcmY4WDdTbW9BNUFKbWlaNUp5WUNYMGlLVi1RVEU1Q3Vna0VFb29PRWJPbWV6bGZScGExR05HMG9wRTh4ZFlpdmJDTQ?oc=5",
-   "fecha": "2027-01-01T19:50",
-   "equipo": "Everton",
-   "tipos": []
-  },
-  {
-   "titulo": "Jérémy Jacquet, elegido jugador de octubre, y Thierno Barry con 7 goles: el balance francés en la Premier",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kbHlEOG9tb3BzNFZVYUxOR19mVHdoMWlOUlYxZTFMa3hCeGlpcmd5TEtISEhqTFZqRjRndXdqODdqSmZ2dlpaLWtCdGlxNk0?oc=5",
-   "fecha": "2027-01-01T19:11",
-   "equipo": "Everton",
-   "tipos": []
-  },
-  {
-   "titulo": "Qué canal pasa Leeds vs Everton: cómo mirar en TV y streaming la Premier League",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPN18zbkJPU2EzNWhuNU1Hc3NmMXRCbnF4YWE5TzZpNHZITDJzUXB4UnFQUEdJenBJV0lLTEM0QmxmM2RKTy0tWmtzRUw5SlZlMzBHRndIRzJuTG5JWjJCODN4SGRpZXJzNE9leFhINGRYUmFqZVplMlA5RkgzZw?oc=5",
-   "fecha": "2027-01-01T18:40",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "Mercado de Fichajes 2027: Everton de Viña del Mar se refuerza con un ex Colo Colo",
-   "fuente": "Bolavip Chile",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnVrODFJTlhHX3RqemwxUFl5bE04VzV4NFhDU0N2d0tCNzR5UDk4cXlpQ0ZLQ3FJUU1ldk1FM0FqUGlYMWZ1OUltT2ZQa0g4eEEwcm5YWGk1TWtmdmdZTUR2aEhocVJBbkR6RGZ5VkM4ZDFrclV1c25talpfcHo0bU45dHN4a3pmaWM5cG9RQV9RVjYzVzdhVmZlRDNXaUFXSE1BT0huWmwxYjRSbFdSOVZ6QWNSMklvYlZKS0p3eGpqZ9IBxwFBVV95cUxOaFNLZ25kVml0R1pyY3U5RUZUa01SYzJ6Q2tNNVdEay05cE1jY09SMzJUNU9wekptR0JqbzJUUE9iWE9JM2FlTnVmbERkY0thNUpRbmxsdG1oblEyT01RQ0ZqY1FNUllGbDZhWTliVnFVOXNWa1hEZlZNRjBkOFFKVERNYmNwQlJZY0pGRVNwQ1BxaEo2SUtadFhpNU4wQmRCUmZTN2E0Z0JJcko4ekNpV3NPNGRsdFhRaWZpQm9PdEJwd2p3V1Vj?oc=5",
-   "fecha": "2027-01-01T18:36",
-   "equipo": "Everton",
-   "tipos": []
-  },
-  {
-   "titulo": "Everton ficha a Steffan Pino para la temporada 2027",
-   "fuente": "Todofutbol.cl",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zT01MV2xqOU1jZXZnNmlmUzBhUTdyUEVwcVB4aXdBQ1k1LS0za2V6OG9LTldhTWdhMDVYRW11UnMyX2o1ek5ZcGV2d1J4NERmd1NBX25zZkRQWFlRNWFRRVQ1Zmk0czlpbUR4dmJNYUp4U1Z3b3huYjNtYw?oc=5",
-   "fecha": "2027-01-01T18:31",
-   "equipo": "Everton",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Leeds y Everton por la Premier League: formaciones confirmadas",
-   "fuente": "Bolavip México",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWxlcUpFblpiNEVkUjJRbWlRX245SXBPNmdRWTJjcVZKb0tTZno5MUVtTV90R1NpZ3RxWDZ6RHd6bDJKWjhlV3dGaDMxcUdSczN6WVhYVkw1N3E2a2I0R1BVRHhVcG5CRWdfX0NCSWRjenVQYnFsb3R4ampENWtfZDIyS1dwbjJWdXR2M2NsUWd3bG5NTU9xMjdSOVR4UXpTWEV2S1lURE1IQWI1RDAwYllIQ3B5eURYS01n0gHAAUFVX3lxTFBLcS1Lb2RrVGprd2ZVd1RFelRlT2VxdmtEU3JuVXMwN2tFR1o5NmU4THF3NmdoQXR6ZUR5MkFhS3U1N1dDdVVTTnY2b1pCaWlaazJ3NnVveWhXdXVpSVZCbEpkV2RPazRPUHRveURmQzRHcjh4SGxwMVVZM3NScWZkOUY5SEZSeG90NXZrT1o5bWhKLVFXRUZDbzNiRWJuaGlFY3I4ZWVtUVRhRE9sTkZSamJsbEZfZWp2UDlHZldTRw?oc=5",
-   "fecha": "2027-01-01T16:01",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Leeds y Everton por la Premier League: formaciones probables",
-   "fuente": "Bolavip Chile",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlczOVpvSGpkRXVyaVhLTXZjc3N1WmNYcHdhT0ZVUGhUdEZ6YlVsOFI2Si1RWi0wMVlrWG12YjhMZHVaMV9QYzZtY2I5R2QwRjZYV3FpMExBLWpFWkdlQjZxbl9rQ2xtSVJKenJCX0N1M2JVa2R2WjdibXdqc1hJaXUza0N1VjJKSW5NNnRnblFFX045NjF0WjkxS3R5RGtXNExiV1RBTTVIS2FORDJuRHBB0gG3AUFVX3lxTE92Z29DakFyMlJ2UEdVQVZVcUtzT2JWWmt0QllUVTN4TTZmbThjOEdZTFZHcXFhYlFyVk1rVG9oSWZPRUhNT2d4LTJGQWk4MWxwbC0ydVgzU0lyQlRjNFV6T3ZrS2hYalVILVVFZGVtNlZiZlJXbXY0Q2lOMHNOMUxabFVtR0FlNjFodEFzZDQzU2FBemxkQXoyLW1TanQyb1JOR1NfbDRvSGVkMW10bUl2S196Q1dQWQ?oc=5",
-   "fecha": "2027-01-01T16:00",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "Reporte: Leeds United recuperaría a Harry Gray, de 18 años, para otra cesión en League One",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sXzZ5X05JVkptVW5ka0F4dVp6Y3pQa2NBak9jXzVHaHh5N0NDS05tV0w5eU1BcHA1M05MY29FbFFrYTV2aWdXNUhkaVZtYVl5NWZlc3ZUNA?oc=5",
-   "fecha": "2027-01-01T15:50",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "Premier League: Chris Sutton respalda a David Moyes, pero pronostica Leeds United 1-0 Everton",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OcXNreFBBVU9nbDNmZENYZHpYWDRyZXZvR19obVY4cTZRS29TaVZEUDJKa1pfMFc0dkpnZEQ5TTNKUUI3ekVrWmFsN1lHX2VYeTdRVHBZVQ?oc=5",
-   "fecha": "2027-01-01T14:49",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "Resultados de Ipswich vs Leeds Utd, historial de enfrentamientos (H2H) | Fútbol",
-   "fuente": "Flashscore.pe",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CZFpKbjBWUm4yLXNKWElJQkd3UmdKaU13ajkwSk9LTkgzRC1vZ3VoTl9UNm1TU04zZHhqMXphMnNWV3VOQnp3ck1NNmdyRWZsMlZiT3RFbTlTYnBOU0pBMTVkRDM3TlV1aWR6NTM1YXFtc2FVbzBrV1VlMlQ3Zw?oc=5",
-   "fecha": "2027-01-01T10:35",
-   "equipo": "Leeds",
-   "tipos": []
-  },
-  {
-   "titulo": "Hull City, con 31.3% de posesión, recibe a Leeds United y su racha de nueve sin perder en casa",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vYVFaLUZvQldybTNFYzRZWmFwNFZRRmJlU0tXbERhV3RoRVFHbXdSTUZlUnlGekNsenhGbzhfNEE1Tmt5WVpWTklvZ1VGNFk?oc=5",
-   "fecha": "2027-01-01T08:00",
-   "equipo": "Leeds",
    "tipos": []
   }
  ],
@@ -3396,6 +3406,14 @@
    "tipos": []
   },
   {
+   "titulo": "Pedro Franco podría llegar a un nuevo club de la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDlSOXBvdFd5dmhmWEhENDN5aXA0SkVjTklBQ1djNDhKUXhscEd6M1VVVWtBYmlDZE5ua2o4aE5jVW1vZ0w4ajlvMVc3clVPNi1KWHhqUUFVdWwxVEhXSkg1U0dKQi1idXZlQ09QT1pQRG1JMktYcV9QNWIzZ2FPM0puWV9WWHVZcFAzMS1NVXZjNmNLNFd0Q2ZXbEtpTzFzS2paTVRjZFVOZG9KcWxGZTRnN01TUUdCclJONw?oc=5",
+   "fecha": "2027-01-01T19:58",
+   "equipo": "Nottingham Forest",
+   "tipos": []
+  },
+  {
    "titulo": "Premier League: Nottingham Forest insiste por Maxi Araújo; Fonseca dice que jugará mañana",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zS3dUd01LdVJ3R2xCaHlhbFJBMmtoU2dpREZid0NMUk5tbzFCZ0VNWEhzYzhXNXd5ODh5aVhZVmdqMjFyLWFVNFlNdDU2eDNQbWpBNHNacw?oc=5",
@@ -3460,6 +3478,14 @@
    "tipos": []
   },
   {
+   "titulo": "Álvaro Arbeloa confía en su Fulham: “Todo puede cambiar, merecemos más puntos de los que tenemos”",
+   "fuente": "Vermouth Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeFAyRlNPUl9pbV8zQlZ1NUpldE5DejBaMWhjSGFCUUZqS3F6aloycDVaMV9qXzhBNUUwMlVoaDV2aHZPYTdUZV9YMV9tcnM5TW9wYlVKRWJSM20zNVhmNkRLdnRtTjhMa190LVp1bVlLYk9vT3hEbDdRQkZmb0dnV1pFYnVOYVhTa2U5dUJMOWpkMTRUOWxYd3I5akZ5SUtqSnplUi05Q3ZKQUdKQ2xoZ2tqTmFEQlltMmkzOGJmMDJ4VzQ0TVk4UXZhSTI?oc=5",
+   "fecha": "2027-01-01T16:44",
+   "equipo": "Fulham",
+   "tipos": []
+  },
+  {
    "titulo": "OFICIAL: El gol de Rashford ante Nottingham Forest es el Gol del Mes de Man United",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yb3hzeHBpZ3QxMTJqMDA3OW91ZDlBcHN0R1R3ZE9kbml5MHZpUHd3eTRwbzBvS0pYeDVYXy0tU0wxelIxS3U3cURtLXlsU3VVSl9GRnZpQQ?oc=5",
@@ -3484,11 +3510,19 @@
    "tipos": []
   },
   {
-   "titulo": "Newcastle 2-2 Nottingham Forest: Delap aprovecha un rechazo de Burn y Hall falla un gol abierto",
+   "titulo": "Arteta: Lewis-Skelly y Cristhian Mosquera seguramente jugarán contra el Fulham",
+   "fuente": "AllFootball",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdFMwaXhocHA3UzlBa09rM3dTSjE2X2hDc0toaFpVS0Jtd3dGaENnQzE1RTBMclJ2QVV6RzExQ2l4djhVYWhlVUUybGZ3eWN6X0ROMDNIMm0wOVkyMjJKbFFiUmpqMUg2RFVlQ2F3MFR5eXIwLTJoMS1rVVdsQ2FQeGdTMC1SOTNwUlVMdmpLelZHWkYwT2c?oc=5",
+   "fecha": "2027-01-01T10:56",
+   "equipo": "Fulham",
+   "tipos": []
+  },
+  {
+   "titulo": "Resultados de Fulham 2025/26: todos los partidos y marcadores",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42RU9tOXBVSGZDOHp4RU5KQkV2QVc2TlJ1cFRVbkdWUXRuTGk1cTd2eldPeHBlcHo3RE9yS3FqSlJsZ2xqQUM3RGQ5Y0dWWUU?oc=5",
-   "fecha": "2027-01-01T11:50",
-   "equipo": "Nottingham Forest",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvbUlYS2lpVXVsWThOaDNWZzQzOW9zQTF5MkFlRkRFWnZ4R0VrRzZrQjJZcU55WnBpT1FSaHRwMllTakdWTFRtSFRJeC13UVBZMExvcDgtbGdCUW5V?oc=5",
+   "fecha": "2027-01-01T10:52",
+   "equipo": "Fulham",
    "tipos": []
   },
   {
@@ -3498,44 +3532,9 @@
    "fecha": "2027-01-01T09:51",
    "equipo": "Fulham",
    "tipos": []
-  },
-  {
-   "titulo": "Rechazan oferta verbal de 6.5 millones de euros del Fulham por Luka Stojković; Hull City también está interesado",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kNnd4MzFzZ3A2RzdTVHBydGdFUWRQRGg3V0cyb0NhVGplTDJfUEx3SnJ0OEVSYlhrR0JvR25QLVVYTjNEMnF6dlN4ZXJnMlV4NVY2N2xrQQ?oc=5",
-   "fecha": "2027-01-01T08:15",
-   "equipo": "Fulham",
-   "tipos": []
-  },
-  {
-   "titulo": "Reporte: Fulham quiere recuperar a Harvey Elliott; Liverpool está abierto a ofertas",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95ZG1lZ1h2MU92MnZDbDBndEYxT2ZSYVl4ZHJYU1l3aVlWY2RycHRVMktMcnBnejBIazd0YmR4ZWZrVzdLVUdiNkhlMHpOUWkzb20wV2tqRQ?oc=5",
-   "fecha": "2026-12-31T21:57",
-   "equipo": "Fulham",
-   "tipos": []
-  },
-  {
-   "titulo": "Informe: le niegan penal a Havertz por jalón de camiseta y Craig Pawson es criticado en Fulham vs Arsenal",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JODFRZnREa3JORHlWeFIwaVI0ckd5RUR0cGM3TjV4LTJwZlN0V0ttSjF5VkVoSkJ2VFE3Mlc5c3Z1YldaYzNvSkdMNlNzNjYxY2Q5amZvWQ?oc=5",
-   "fecha": "2026-12-31T19:41",
-   "equipo": "Fulham",
-   "tipos": []
   }
  ],
  "1550253": [
-  {
-   "titulo": "Serie A: Unos 2,000 aficionados de la Fiorentina protestan bajo fuerte lluvia y corean contra Paratici",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUWG5WdlpvX3c3eEFma0xPREhmQmwxNW9GNlc5aXJ4dDE0TWRwSkNIbEFLRHlGclR5RGZtWmY3clpzUFRSQk4tazl0OWg5MlJOUmpvUFczZw?oc=5",
-   "fecha": "2027-01-01T19:28",
-   "equipo": "Monza",
-   "tipos": [
-    "crisis",
-    "clima"
-   ]
-  },
   {
    "titulo": "DT de Lazio: Nicolò Rovella tiene un problema físico y se pierde el duelo ante Fiorentina",
    "fuente": "懂球帝",
@@ -3571,7 +3570,7 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10bUtGSjU3cGRSMGVTY2ttVXJCeHpNbExBTmczSlZveEZxZUNSZVY0NF9vQk1MaEttTVVTdHpWRDJDWExGRHgxRzBkTWF1NjQ?oc=5",
    "fecha": "2026-12-31T20:04",
-   "equipo": "Monza",
+   "equipo": "AC Milan",
    "tipos": [
     "baja"
    ]
@@ -3582,16 +3581,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sZEtkLXg0NUZIYkhMSktnUkxmVnlfUUxsWDdCTmpNaXZnNV9HOFRpb3J4T3B2LVhnRHBCQmhlM3NFRGV6Qll4T1Nyc1B1RHdXY25kRDAzVQ?oc=5",
    "fecha": "2026-12-31T14:19",
    "equipo": "AC Milan",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
-   "titulo": "Endrick y Trent Alexander-Arnold faltan al entrenamiento del Real Madrid; Courtois se lesiona",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIUWwxTHRrSVVnRUhabWhSYzV3MjRRVFR5WlZPelJEYWZMY2g4VXdfOGdmX2RUTjFKdnVFWG1MaWxIYk5HaXkzMmpvaXFXbDg?oc=5",
-   "fecha": "2026-12-31T12:44",
-   "equipo": "Monza",
    "tipos": [
     "baja"
    ]
@@ -3608,14 +3597,28 @@
    ]
   },
   {
-   "titulo": "Romano y Moretto: el pesimismo por la lesión de Endrick complica el ataque del Milan",
+   "titulo": "Periodista italiano: Milan necesita un lateral izquierdo fuerte en enero",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14X1ZGekNfSFpGZVEydlVhS1hkM1NLTUtkTnhjSU9ZQWxGaGV5SUVTa1dZajkwTDlsVVZ6NHNDNk9zdFdabVh6eFBCQVJlLWhYQmY4OUhVYw?oc=5",
-   "fecha": "2026-12-31T11:34",
-   "equipo": "AC Milan",
-   "tipos": [
-    "baja"
-   ]
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RdW16YXFBWXR4VDFOVU1nQUpaRS1IZ040cFBaLUNRd1RlaTR4enFWOUFJS2pNQ1l4YlZCRW03VDc2cmxrUlBDTmdmQl90NTdIdTFtRDIwQQ?oc=5",
+   "fecha": "2027-01-01T23:37",
+   "equipo": "Monza",
+   "tipos": []
+  },
+  {
+   "titulo": "Parma, último en la tabla, ficha a Zwarts y Zanotti y espera a Colpani",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wUmQ3NUp1V1RUNW1QWF9LUmhXVW9LN0dTSjFSV1dibmdWRG45b0ExODY1MU4yc20zQlU1emhac2NiVURUSWF3c3Uzd2FFVWM?oc=5",
+   "fecha": "2027-01-01T23:23",
+   "equipo": "Monza",
+   "tipos": []
+  },
+  {
+   "titulo": "Reporte: Pulisic es el único jugador actual del Milan que ha marcado al AC Monza",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FcS1XWlBPREFTcENtQUxyNmVVWk1XVFotSlVOaktNQkcwTXpKSXk4N0owVW1pemh4LUo1cFo4Zm82ZEc0Q1d0VmhlcmFpM1l3dWQzNTNzQQ?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Monza",
+   "tipos": []
   },
   {
    "titulo": "¿Luka Modric se retira en 2027? Esto dijo el croata",
@@ -3674,11 +3677,11 @@
    "tipos": []
   },
   {
-   "titulo": "AC Milan: Gonçalo Ramos, bajo la presión de su afición",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0JWckVGRnFMd1ZlNUFOZkJibU1MbENiTjVVNE5ZRUx4QnBJRjRfOXBqQng3T3BjaWItbXROd0cyQnBNSHM3Q1g1ZW1IZzdiNEN1ZVdTNXNoYTVzQ0MtelRpeG1HZFhVaVFDZ1pWM1c5QjRlMlhjcTk0S1hKbW1aU1FuR2hvWU03OTVNeE5LVUpSVnBqUWZNczZMd0NEb25XWGtRd1ZFNXpKTGFrSDZiZW8tMXUxVVQ0ZFIw?oc=5",
-   "fecha": "2027-01-01T20:22",
-   "equipo": "AC Milan",
+   "titulo": "Artem Dovbyk, acuerdo para ir al Valencia: visitas el lunes",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSkExdENJQkxxdTJpNVY0Y1ZucG5YOXhwWkNxUkQzbjVxUTRRZkhTSXFGTnBaOU91Mm1RREpWMFJ5MDBFYnNULVdfcnBOREdsLTJjd2d1RGZzWWY2U0o1aEZSOExXLUc2dUV3WkMxSXotV0NHSEZ0dlBvOTFiQzRaWkFPajlJaEJENjNHZS1mb283UDhPbGRURU5fYmFYVUloQ2Q3Vw?oc=5",
+   "fecha": "2027-01-01T20:31",
+   "equipo": "Monza",
    "tipos": []
   },
   {
@@ -3698,26 +3701,10 @@
    "tipos": []
   },
   {
-   "titulo": "Periodista italiano: Endrick es el último tipo de jugador que Milan necesita",
+   "titulo": "AS: Gonçalo Ramos, fichaje récord del Milan, recibe abucheos y la afición pierde la paciencia",
    "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aNWF6VGhSanJlZkc1RHVEOEEzM2lrbUdqMzc3N2daaUl6dG9MdVUyalM0b0Vwb19CWTB2cnVfclg0Y3VRb0R2bThwSDF1ZEtfR0taUnRjVQ?oc=5",
-   "fecha": "2027-01-01T18:36",
-   "equipo": "AC Milan",
-   "tipos": []
-  },
-  {
-   "titulo": "Monza – Milan: Rueda de prensa",
-   "fuente": "Milan Adictos",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmZ05NaVpRYmhYaG9ISnJXYVhERDNYWHphZG9GVHNzLU5adG5UakFBbDhpQ2N6bVhyaTZ2emZURVJYWjloLTZzQWpWZkxwa2RoMEo0LUVHLWdSaHJQM09EenJFLXJyV2xCbzJ3VmEtaEVXbTI0?oc=5",
-   "fecha": "2027-01-01T18:35",
-   "equipo": "Monza",
-   "tipos": []
-  },
-  {
-   "titulo": "Periodista italiano: bastante preocupación por el Inter; Milan es la mayor incógnita",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Kd0VaTldNTVJjUW1hWmdLVndyNTB0eGVHT0Jnb18xb0xQU1l2M1JWRGVQTlFmUTBQMGtHVmx0bDk5NVdNZjlMWFhnNUNtV1Y1T1ZDczhuYw?oc=5",
-   "fecha": "2027-01-01T17:09",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lc2Z5OWJSbWlQMkg0VEZfUTd0eVBpT05TeVdCWWFqbUdEVGg4VEhJaVRGbTVWMXk2UFBTTjl0RkdnckwtQ1p6Xy1tdFVVNHRleUFZWVJHNA?oc=5",
+   "fecha": "2027-01-01T14:49",
    "equipo": "AC Milan",
    "tipos": []
   },
@@ -3734,6 +3721,22 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MVVBwRnBvdFNUczdVRm1RM0FQdXZFV3Y0M1RzakpHaDZxbWtqVTB2NmN2MDdzOHk3RnplX25qYS1wRmVZM2FvZmoyR2RTODB3bThfOEstNA?oc=5",
    "fecha": "2027-01-01T10:37",
+   "equipo": "AC Milan",
+   "tipos": []
+  },
+  {
+   "titulo": "Serie A: Adrien Rabiot es el máximo goleador del Milan en 2026 ante la falta de un delantero confiable",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QdjFicnVOTWJYeWZRTHlWLWJjbkdGOXltN0VNbS1mdVJKc0NYOWdsdW1Vb1NMZFdJcmpjSFZFeWt0aTRnUmFGZlNoWUVMOE1zNEVqZDF0WQ?oc=5",
+   "fecha": "2027-01-01T08:41",
+   "equipo": "AC Milan",
+   "tipos": []
+  },
+  {
+   "titulo": "Pulisic: Vestir la camiseta del Milan significa aspirar a lo más alto",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IaGxpdzdKTGxTcFUzcGg0dUNsNHFTZ0tzZjhESjlBQTgtMG1GSUlOdGQ4MTZRdlpZamdZRVNuLWlfNUdxQ25mY2FBSkZtRWJCT0wtMS1rZw?oc=5",
+   "fecha": "2027-01-01T06:27",
    "equipo": "AC Milan",
    "tipos": []
   }
@@ -3782,14 +3785,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JaHBMUHcwcjN3Ni02VWFLNExkNF9vc2N5QnVlR3B5RkhCazhTa0U1Tm1qR0lyNzZuMkJFM2ludFVNQzNvVzYxaWJhS1hBWTF1SkZaOVFEUQ?oc=5",
    "fecha": "2027-01-01T20:04",
-   "equipo": "Santa Clara",
-   "tipos": []
-  },
-  {
-   "titulo": "Agenda Deportiva del sábado 2 de enero 2027",
-   "fuente": "El Dictamen",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90Y0xDMWtNZEk2R0F2QVlDZnRNcEp1M2gwa3ZIUXhJcnlod0lsUE0zQUVKek43dUM1QTNESjJvUWYyYVZ6ay1XSm9WMTAzRXVMRzVUd01hbHFkNHNyYkpyOVNqQVVLNlgwQW9YczgtR0NBQllBbUkyTUZB?oc=5",
-   "fecha": "2027-01-01T18:30",
    "equipo": "Santa Clara",
    "tipos": []
   },
@@ -3866,11 +3861,11 @@
    "tipos": []
   },
   {
-   "titulo": "El Sporting pide 50 millones al Forest por Maxi Araújo",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TNGQ1Q2tubnVKR05hM0JxdXNENGJqVkhva2pPelhETXQxN2xrWnFTalNUTEJodkF0R3EwbDRkdGw3elFpejREalkzRUU?oc=5",
-   "fecha": "2026-12-31T11:06",
-   "equipo": "Sporting CP",
+   "titulo": "Santa Clara U23 vs Academico Viseu U23",
+   "fuente": "Elbotola",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IS3kwZEVJXzEzU24tLUVmQnd5YkxOOGVXM3JNaFZodVNySE10YXprZ1pvTVg3dkQ5alV5ekR1WGY0VTE4Z2tZbVlibTBDejRRYXFGUW5pXzlnNElJN3doS1VWR1g3RGZXUmc3Zw?oc=5",
+   "fecha": "2026-12-31T20:36",
+   "equipo": "Santa Clara",
    "tipos": []
   }
  ],
@@ -3977,6 +3972,22 @@
    ]
   },
   {
+   "titulo": "Giovanni Mussa: Inter carece de hambre, Lazio puede pelear por el título hasta el final",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54STYxRkxIeGstQkRDNlVlcE5WVWdxcXp0X3dLbkNQT0NocHdTVElnSU1LdWhtN2E1MkQ5Y1NXWFRGSDd2akhLRXlZYTF0eXBYRXdxeVdPSQ?oc=5",
+   "fecha": "2027-01-01T23:40",
+   "equipo": "Lazio",
+   "tipos": []
+  },
+  {
+   "titulo": "Atalanta: siete partidos en 29 días y solo 3 días de descanso ante la Roma de Gasperini",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zemxPb0J1YnVyUTJCeVNHMHJnSUF3NS1mbHpHbFd5TkFuSkQwQ0g1dW1IellrdTM5YmFRcm44UHlDaFd1b2doMWJmcnZvNms?oc=5",
+   "fecha": "2027-01-01T23:37",
+   "equipo": "Fiorentina",
+   "tipos": []
+  },
+  {
    "titulo": "Serie A: Acciones de Lazio suben 120% en 2026; Juventus cae 35.8%",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51YkF4b3dfLTEtcmVwVmVmckU4REtQTi1uOHhZOTgwMlNKZGRmX0JGekpXNkgyNjMxMjZVNU5LWC1waVFoR0wwVzlza3BVWWZpRk5Nb0MxNA?oc=5",
@@ -4025,18 +4036,18 @@
    "tipos": []
   },
   {
-   "titulo": "La Fiorentina pone sus ojos en el Valencia: Guido Rodríguez podría marcharse a Italia en enero",
-   "fuente": "TODOmercadoWEB.es",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0JaZmJLZ2dPQ1I5R3Q2ZXVYa1FHMU50VC1tV1dDd1F3S25KLTA5OTk5WEpUMi1TM3Fod1V3T0NvbkVaUzc1akt4OGNuVl9Ea3pCVGJaUmNpWTZrRUUxUEhfMUlvVTVSV2ZlX2ZBX0h6dUVpSjFYT1kzdHZJM2JyUmFNajNHNkdSbXN2eGktWURvb2tpWTZOaWVLT1BKcVNkVU55T01JNFBLZ0NUM1R2OGNR?oc=5",
-   "fecha": "2027-01-01T17:00",
-   "equipo": "Fiorentina",
-   "tipos": []
-  },
-  {
    "titulo": "Serie A: Lazio vuelve como puntero y el Inter lo persigue a cinco puntos",
    "fuente": "El Argentino Diario",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN25pcnd3LVlXNHBPOVZTYkN4TFBUVjd2QnRodzhuSDNyZVhxbHgtYWVmczRBaXNPSV95dTRUT1JwSXBCRkYzZXZqSzFpM042aXIzU3ZYS3cxTzZaUS15SUNYTnBDZ0V4Y2JmRkxlWkE4Y3NJMTFyV3pIenNGT2hES29iUEtrTHdfOW9nS1Q2bFg5WGpjcUFqSTJJczlVY19fZVROcm96eHROUXVwMXd1VDFqV1E5eFc0U0lz?oc=5",
    "fecha": "2027-01-01T14:26",
+   "equipo": "Lazio",
+   "tipos": []
+  },
+  {
+   "titulo": "DT del Lazio: el club me prometió que no se irá ningún jugador en enero",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lSWJnWTBMajhNMHc4OC15MWRLTVpuTTVWY1JLZ0hGVHJRQzRLR1liYm9hU0xoRUMySV90Xzd6d0p2VW1jQ0N1UjB2c1FRWWxVdzdmQVRxSQ?oc=5",
+   "fecha": "2027-01-01T14:06",
    "equipo": "Lazio",
    "tipos": []
   },
@@ -4049,10 +4060,10 @@
    "tipos": []
   },
   {
-   "titulo": "Gennaro Gattuso dará conferencia el 1 de enero a las 12:45 antes del Fiorentina-Lazio",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13c09zYXJzU2JzamR4QW1TM3N3QW9JTWY3VktaOU04X0JlVXk1Ql9sdDVYeF9zY25KbjAwOUdJTC02bDdnYjFBQ0hpSzVMZEE?oc=5",
-   "fecha": "2027-01-01T10:54",
+   "titulo": "Torino 1-2 Lazio: resultado, resumen y goles",
+   "fuente": "Caracol Radio",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm91VEEtWGI1dXRVc00xYW00dGVteE9xMF9oa240ZHRNazY3Z05UVHR4cHkwRGU0LVk5TUVhOEZadjJ6ZGNxSFZLbjNtNjZTQndnWHNQOXVFb0NZNTFwRjBrOGoxdmRhSFdtb0hjT1h6aWt1dWNFRGVsUVNxekpSYmhmb2d3RnlXZWo1dFkzenMzX054NjJyOU5Maw?oc=5",
+   "fecha": "2027-01-01T11:07",
    "equipo": "Lazio",
    "tipos": []
   },
@@ -4071,25 +4082,19 @@
    "fecha": "2027-01-01T09:06",
    "equipo": "Lazio",
    "tipos": []
-  },
-  {
-   "titulo": "Predicción — Lazio vs Inter | 06/01/2027",
-   "fuente": "Muy Boca",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jN0N5T2lBTFdIOUJNa0hzZzBqbVh6aFduY2ttcE1BbWlZSEJnZ0NFLUVwZHNhTks1ajRmVXRoRi1lMFFfaE1DSXFrYzA5a01rejBEbGVrQ3JlaWZlTEdscXZITQ?oc=5",
-   "fecha": "2027-01-01T08:06",
-   "equipo": "Lazio",
-   "tipos": []
-  },
-  {
-   "titulo": "Serie A: Lazio lidera con 42 puntos y Milan visita a Monza el sábado a las 20:45",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96YVJtbGRoamdGQ1V0eEFTQzZwOUZzQXZ3N1pHb0ZZcnBHQWRsU3ZiSjh6YWtPUkdrdTh0dHNrdmFQSFJ2RVR5Z2kzX0dkSVE?oc=5",
-   "fecha": "2027-01-01T07:50",
-   "equipo": "Lazio",
-   "tipos": []
   }
  ],
  "1550247": [
+  {
+   "titulo": "Alvini pierde a Ilario Monterisi: dos bajas en la zaga del Frosinone",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSnNIbXpoVWhNdkdnTm5RN3MxcW12M29MZEJBZFpybDVNTXI3OXhYMmZBTmU0WmdTQzJCdDhLdy1NSnBqd0F3NmY4S1BCVXdjUER3X0VrWDRUNmdVVzA5MF9GNzI0dC0xYkRXTWlVN0hoV0xQaEtUSGYwVEpvWnJhSVFpTVltZTVQcWY5RHFUSWR5d0lybG9KMG8zMVdYdEFZSzE4Z2U3Y3Q?oc=5",
+   "fecha": "2027-01-01T18:31",
+   "equipo": "Frosinone",
+   "tipos": [
+    "baja"
+   ]
+  },
   {
    "titulo": "Fiorentina gastó más de 150 millones de euros y cerró 2026 en la zona baja",
    "fuente": "懂球帝",
@@ -4121,27 +4126,33 @@
    ]
   },
   {
-   "titulo": "Las molestias musculares de Mario Hermoso ponen en duda su presencia ante el Frosinone",
-   "fuente": "FútbolFantasy",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGdNUWFZT3F2MzgzbWhXU3pIN2NzMndkQlNfbXRzWXlUVEZwSWJ0bDZpc1A3WnkzMXBua3p4Zk14NGpweXJMeHdHczl6X29mb281NHluLUtYbkh2YjRucXlCNWVnNWcwU1R1eEtCWFppSmhjWFNqcHcyZHU4bF96M3F4ZVgtZ3psVjBDNlJWaXEybjBMWUZ3aVNrWlIwRU5PdTlwckhCSDNnYU1mdkNuQzlQdjRtMjVUNnMxNDZqZzhMSFg1aG9XZjJlUFJVWkItdFFjc3JWUdIB3AFBVV95cUxNSXVxQUVFSldfWm5kaDhYbFA4RWtDdC1tcVJYcjRzYXNSS2E3Uy1iNTRRUHpuWlAyTTFPS191cUZKWTJRS0N6aE9mdDNuaHBzNE9WTG42b1lLZEQ1Wk04QjZRZm1sOHozdGVXNmVhNHlOUkJWMnNjVWkyODlsSjU1UF9oWDZyaTByekF6MHR4MXNpOUVzakVDZTJLaFRuaFRidURGWXdZQlBYZWU0SFBBOVQzcElib1p4a3lhTUEwVjl1XzB1WG96Q1FISkZDMEd5QXUtbEZuQUlNdTRr?oc=5",
-   "fecha": "2026-12-31T11:33",
+   "titulo": "Chelsea exige a Roma pagar cerca de €50 millones por Garnacho si clasifica a Europa",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wWGhEYm8xU2I5RFpoaG1xakdjeFJfTloyLW1ScFZZd1NFYkRwVlN4ZzlDb3NnLUhJNGd3SEp1dXJqRkhTSlVHdFhyd1BmUXM?oc=5",
+   "fecha": "2027-01-01T23:12",
    "equipo": "Frosinone",
-   "tipos": [
-    "duda"
-   ]
+   "tipos": []
+  },
+  {
+   "titulo": "Roma apura el fichaje de Garnacho y Oosterwolde; Chelsea exige compra obligatoria",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RMHB3b3p6SXNKYTZ5R1ZSenJFQkpZbmJlLThSc3Z3Tkp6ZVpjSHpwWms0RWJqZXFNMjN3T1U5QlZmV0FCLVBlYnJiNkZDTmtKdXI1M0Q2dw?oc=5",
+   "fecha": "2027-01-01T23:08",
+   "equipo": "Frosinone",
+   "tipos": []
+  },
+  {
+   "titulo": "Viuda de Arthur Sales comparte doloroso mensaje tras la muerte del futbolista: \"El amor de mi vida me ha dejado\"",
+   "fuente": "Teletrece",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbER6TVZsbm5qRTB6bzl1OVF2STRtWmVDWTVSTVNHTzk5UVdrTnRpbXdQZVpYQnhhZDFFRkhnck9BLUE0bVlRbXJGYlVGeEdxbTZTVFhtM0lUR003aGxjamdHYndXMU0tdHRBYmE4YTRIT1ZsV1BPRDJMWGRfdW9xYzBIY1pSdGV4aHdkbHVWWnZfYU45dUZEY3NTWGRvRlg2QUdIYzZjMjNpYlB3Z29UaUY3eEdNNHQtdjlOYTZJWnR4NjRq?oc=5",
+   "fecha": "2027-01-01T22:49",
+   "equipo": "AS Roma",
+   "tipos": []
   },
   {
    "titulo": "Robinio Vaz desaparece del Hull City: Jakirović dice que no lo ve desde el 19 de diciembre",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45cGNzNXh2bm5WLVhIbjZIQ0c1NXBoUl92OVI3eG1DUmlXRHpOUmp2azZBaExHMmJaMDhBN2RTNFpuUmktMHh5c2NkYW5GYTA?oc=5",
-   "fecha": "2027-01-01T22:18",
-   "equipo": "AS Roma",
-   "tipos": []
-  },
-  {
-   "titulo": "Robinio Vaz, sin aparecer en el Hull City desde el 19 de diciembre: \"No sé dónde está\"",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rN1BGOVFlQWN4YWtESWVOV01DUno5eG9tQU9vX2pTR3lTcXl1ZnBqanRPY2dZZ0w3SjA5RHNxN1RpLVgxSHQ5X3pMNDUtOGc?oc=5",
    "fecha": "2027-01-01T22:18",
    "equipo": "AS Roma",
    "tipos": []
@@ -4187,14 +4198,6 @@
    "tipos": []
   },
   {
-   "titulo": "AC Monza lidera la tabla de edad promedio de la Serie A con 23.8; Nápoles e Inter, al fondo",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YY0VtY1VVTURPS25sODBlcVBJSDBHbnF0ZWQyeFNCS1I4NWZ2RjZqeGlFTFh1MXpaalM2VkxrVkEtSWRDNUdGTVFBSXNlUmt2RFo2b0dPYw?oc=5",
-   "fecha": "2027-01-01T19:11",
-   "equipo": "Frosinone",
-   "tipos": []
-  },
-  {
    "titulo": "Mourinho, de vuelta en el Real Madrid: \"Torno a casa, soy uno de ustedes\"",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MLTB2UGZZRi1RT0w1U05USHhwZ1NBdnBkUVRUTk1jNmVndEY1QkZaR1NnN2EwUXdLdzZsVlU0VzZxSHdLZDBZNUNvNGFlNWc?oc=5",
@@ -4235,14 +4238,6 @@
    "tipos": []
   },
   {
-   "titulo": "Muerte de Diógenes en Búzios: Piloto de la lancha entrega su versión de la tragedia y contradice a sobrevivientes",
-   "fuente": "Teletrece",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMnNrQm1YVFpZb0lxbENsUjdrbk01WlBZQUQxZUFDWGZDck9tazVSTVRoOG10WkJKQmlwVkg2SE41UkRWV3FRWlo1MXFwUHAwYVZFMUFVZmx1QlBqYUcwODZnZjhDeUlxVFByeWhCekFSeFdNQnhtTGlHQnh2NVMzR1BqN1NnMnotSTJYSVdUV3dFTEkyMkxvZzBWbWpkQ0dybmlNVHRLblV4MGw2VGxubDM2YUNQTU9tSWI0TDB2aTVNdw?oc=5",
-   "fecha": "2027-01-01T16:31",
-   "equipo": "AS Roma",
-   "tipos": []
-  },
-  {
    "titulo": "El Bologna FC da permiso a Artem Dovbyk para viajar a Valencia",
    "fuente": "dorsal16",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44U0Y4QUY5SXgzT1VDNlBmWG5fSTJPWXBDem1nc3J5Z1BGV2VDQkVtcXFwZVp3ZlBjeGZLX2R3MXY4WUM3V0E1ZGxIRGRGTjZ4Q05QYm9BdlBNS2M5bjVGMXlpTVhuM1NfTkVsUDc0T0dTT0t0OE1hUTRHNjJIekU?oc=5",
@@ -4256,14 +4251,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVHo0aDdheVVkclNmb0hjNmFDdzA1YmNGdmc3QS1OQUdKb1BTZDhSUWNaVEp5cGJHVTlPZGNHcjRHWnpOTWw0VXVlTk81ZThQcnpmakpNeFFDMGRPckY2NWxKVGlNZjV5MjBBd1lmZ2ZidE1lTWFMUmlJa0hRU1Ftank1elpCS3pwejNXTjdHLW85dG5fUmhtMmYtVmxGLUExeGExam5Ca0QyaTZlOW9z0gG0AUFVX3lxTE9nb1YtVFB1SnRTRjVYMzl1aWExZ0s5ZllyanVObl9qaVNpZWRaQjU2RW54eDNRdDR5NWdidV9VLWZIdkJ4STV4dGl2Q24wdUxadW1kclIzdDBrRVhMSVdFWFVsUG1hcFNlMGVuNEk4ZTFjMEwwdm1IWkZWc0x2SzFFVHdXM1VYR0JLdF9Xc0o1amM1cXNRc1pMcWoxamk0UXhZajMwYk0yZDNLQm1Ra3hqSGxmQg?oc=5",
    "fecha": "2027-01-01T13:57",
    "equipo": "AS Roma",
-   "tipos": []
-  },
-  {
-   "titulo": "Cómo comprar entradas para el Frosinone-AC Milan: precios de la Serie A, información del partido y venta de última hora",
-   "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRmhCMnNZMS0tZ0dhdkM1VWV4NHQ3YXZiRU5YTjJpSHM5MjczdUs0c3FXWjFCVkhmYzYySWhkWDUzVjU2SXh2MHZad2g5S2pkaXdTN2tpUkFoZ0ZzQlVtLVg3VTNILXZCT2NGelVyQkxmUy1mRThnc0t1ZUFyY0x0Z3BzOGNlOXg2eEVMME5KRml4bmdXV3VPeE53am41WUJIWHJ6VWlQYTJFS0FrSFJQOGJKVGtpVml2WUlUS1AzdWpfa0pFdXQxLWxWZUsyZE9GU1kySmtzTDJKWlIwX1BGQ2JlaWFoMzZVSm1FTWVleFpva3A2cFRUbDZMTjVLVWRKcVpHcURaSDk2NEFmNnNkcERUaE45QQ?oc=5",
-   "fecha": "2027-01-01T13:42",
-   "equipo": "Frosinone",
    "tipos": []
   },
   {
@@ -4289,9 +4276,27 @@
    "fecha": "2026-12-31T21:09",
    "equipo": "AS Roma",
    "tipos": []
+  },
+  {
+   "titulo": "Keny Arroyo interesa al Tottenham, Roma y Benfica: ¿dónde jugará en 2027?",
+   "fuente": "Diario Extra",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWhlVDVERHlzYlJGR2VyYXNhaUZTUWdWSVhMVFA5RVlXT3RPQk03OG0yZmJDdlpHN1BkelVBeXpxRnczbXdFZkV5XzRfOFotcnZTX1FFdGpHdWRMR2tFaEdVY0xWVXV3Q3BNMExxQzdDUEtNU3pPNTVUeVZqc0R2dHRCZHJKVFU1Y1JSTDE3dzlBNDdRX2pwb2VNNTVlQk9MUzg0WGVYVlbSAa4BQVVfeXFMTnFEU21LTXcteUhYNjFDSU1wZEtUWmdlVnFOMkhqLTZOS0ZaajJnMDJpWTIzRDVQRmtCYjJUeXl5NHhJTU5ON3RlM1FTTlBEZ3pVYlpUb1I4MmZ2Skw1TGhxZTN5ZjBhMFlsaFlCTVdVTER4eEpOUGRxQ0I3ZF9XYjN4UDZMVVNhdVpSTXF0V0RMZWdvTXdQdURuOS1qcXhTcW9DZjdPbktyNWdjck1n?oc=5",
+   "fecha": "2026-12-31T18:49",
+   "equipo": "AS Roma",
+   "tipos": []
   }
  ],
  "1570509": [
+  {
+   "titulo": "Julián Alvarez vuelve a la convocatoria del Atlético para iniciar 2027",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmZ6TjZlbWFBT2RULXRHSTExTUZsMWhkU3pVcGtGRmxYM1FmMXlGenJSR2RqY2hoMTZMWksxRjhZZEJEMHhkeUg1ZDJmbTNHeU1tdWhaN1dlTDFXWDJaX1pGX0t2SWlGUDJxQ2JhYk5IaGN6R3N1SWE5VjV6d2lja3luV3U4VEtVWlY4T3BmX0xHVHFKczA4dUR6Mk1kQlVLMWZuc2lJMkk2NDltaUVZSzJhWF9oczhmY0VzaWU2dC1GUVg4NENMcWtfX0swTkg40gHeAUFVX3lxTE9YN0lXdUpFQ0hpLVFfN0NkRkRPM0tEcHZYMzZLd0xZZmxhMFhzU1VZNlVuUm5wVUlnRHFvUVQ4V2prdnh6elk4Y2pRejI2TzVUeUNpazEzMlBIYWczOTM5SU01ZERnTHFSVGZvSUhxMWp0RzlpakRPQ3JHd0FQcTJ0Nm9vbGlNbzR1a2ZDUFlvXy1LR1JpQVA0WGJNcG5yd25hN3BzZ0NUT2hKM0FSbHlHUS01Vjlwd3lMZ1ZOc19GTjU5VEIwR2I5Y1FFTTlFcDNXSWp5OS1VNXd4VGNHZw?oc=5",
+   "fecha": "2027-01-01T20:36",
+   "equipo": "Atletico Madrid",
+   "tipos": [
+    "vuelve"
+   ]
+  },
   {
    "titulo": "El Atlético de Madrid abre 2027 con un derbi de LaLiga en casa del Rayo Vallecano",
    "fuente": "VAVEL.com",
@@ -4303,13 +4308,14 @@
    ]
   },
   {
-   "titulo": "Julián Alvarez vuelve a la convocatoria del Atlético para iniciar 2027",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmZ6TjZlbWFBT2RULXRHSTExTUZsMWhkU3pVcGtGRmxYM1FmMXlGenJSR2RqY2hoMTZMWksxRjhZZEJEMHhkeUg1ZDJmbTNHeU1tdWhaN1dlTDFXWDJaX1pGX0t2SWlGUDJxQ2JhYk5IaGN6R3N1SWE5VjV6d2lja3luV3U4VEtVWlY4T3BmX0xHVHFKczA4dUR6Mk1kQlVLMWZuc2lJMkk2NDltaUVZSzJhWF9oczhmY0VzaWU2dC1GUVg4NENMcWtfX0swTkg40gHeAUFVX3lxTE9YN0lXdUpFQ0hpLVFfN0NkRkRPM0tEcHZYMzZLd0xZZmxhMFhzU1VZNlVuUm5wVUlnRHFvUVQ4V2prdnh6elk4Y2pRejI2TzVUeUNpazEzMlBIYWczOTM5SU01ZERnTHFSVGZvSUhxMWp0RzlpakRPQ3JHd0FQcTJ0Nm9vbGlNbzR1a2ZDUFlvXy1LR1JpQVA0WGJNcG5yd25hN3BzZ0NUT2hKM0FSbHlHUS01Vjlwd3lMZ1ZOc19GTjU5VEIwR2I5Y1FFTTlFcDNXSWp5OS1VNXd4VGNHZw?oc=5",
-   "fecha": "2027-01-01T20:21",
+   "titulo": "El árbitro Carlos Muñiz Muñoz dirigirá por primera vez al Rayo Vallecano y al Atlético de Madrid en el derbi",
+   "fuente": "Tribuna.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXRuMG5ERk9JcHB6eHJWYV9iTl9na3FQMEZhZnhoN0h2U0EwZENHSWZRZkxYOHZ1V0trc0IxZ2lMVFdOVktoZnRfendMTHlNU0VIVWVqa2RCYXEtMmkzMmdBalhnT2lXSTlhMndKZlV2V01DdGhmSFpjVjdxQ1ZyYXQ5YlhPbEpmLWFab2xDbndSYjluYW5VdGJyX3JNVHZTaWwtbVljclh5NGNha1Z4bjkxQ1FiVl9WOFAxOHVDWmdtVHAtRVBPLdIBzgFBVV95cUxQSWQzUm9SUUx4eVJvbmJrUU5XeVV3Q1dKdC0wQnlpVC1LQ0NmY0UxQjN6Z1FHU1M0WkJYMHlvNV95dFc0WUpBR1JsaWJwbzY0aDRzaEhndVJld2ZYUXJSZk5rbnppTlNNejhDbXdIM3FKMXF5WlEzQjZvcFhQcWZERUxzLUsyWERIU3pqOURHcGZsemNDZWZDZ2lmQmpnRzU3Mkx5RFR2QWVYTzVqVTlzQ2Q0WGthSTREdS1nUFU5S1l3V204N2JlTVNFaF9iUQ?oc=5",
+   "fecha": "2027-01-01T17:24",
    "equipo": "Atletico Madrid",
    "tipos": [
-    "vuelve"
+    "arbitro",
+    "motivacion"
    ]
   },
   {
@@ -4334,6 +4340,38 @@
    ]
   },
   {
+   "titulo": "Julián Álvarez vuelve a ser convocado en Atlético de Madrid tras tres partidos",
+   "fuente": "https://www.noticiero9.com.ar/",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWpoTG5mMWVhc1p4M01tTEJMSU5Td1M0akVDNXYxWHBwc0xGRWxJNzFsZ09oTkd3SnlnNlJ3SGpkbVhhTEoyN2hKMmo3SUMwYWJnbllSVGQ4SGpEQzZmX0Z0aE4xRW9pRVIzS09JSXktUHdVOURPMVdtUjVWQXMwSjdJa05EdlIxaWhjVXQySlV4dEdRbDdwVGV6MEtPa3RZLUZ2MGdiNnQ0YXJkTDRxamp6QmM?oc=5",
+   "fecha": "2027-01-01T23:19",
+   "equipo": "Atletico Madrid",
+   "tipos": []
+  },
+  {
+   "titulo": "Simeone: \"A veces reforzar la plantilla puede salir mal\" antes del duelo ante Rayo Vallecano",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oeUMzZjRLZmlNZF8xUEhwNGhoak9jTzN4bVcyRXk2YWFzS090VThrQ3FYVzdfcVRWaFJHMklnaHd3bXFVaFpBdzNobW1XbnM?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Rayo Vallecano",
+   "tipos": []
+  },
+  {
+   "titulo": "Atlético de Madrid: Sorloth y Lookman entrenan, pero no van ante el Rayo; Baena ya toca balón",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UTWJoaDN4QjVWSVppUWR1NkptcXdsemtkdVh1S0RBM2tzQWZYYW1qanJWclRYT29EWkl5OU9sSFF2d185VnN3UW5EdU1wSVE?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Atletico Madrid",
+   "tipos": []
+  },
+  {
+   "titulo": "Barcelona lidera LaLiga con 51 puntos y Raphinha suma 29 goles en la temporada",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yTllITGFRdUlSdTUwcE01NUl2dUgwMDhUZUNGZUlUTHFVWmpraU9rajg5bXZYSjhHc3JxZjNLT254WTRDZURfVkIzNUtBbjQ?oc=5",
+   "fecha": "2027-01-01T22:56",
+   "equipo": "Atletico Madrid",
+   "tipos": []
+  },
+  {
    "titulo": "Sorloth y Lookman acarician el regreso; Baena acelera para lograrlo",
    "fuente": "Mundo Deportivo",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa2Q2eEhTQllFRHBmbHR6QlNYclZDODh6N3pmdFF2OC1QYklsTlEyMVpRT29WVTdRQmlWT3liYXFxWTNfeVV4VV84M3RjTnBhcXdsenVVUVlYRlM5S1hiMTVGZU5Vc01zQkcydkdjVTVhR25qY25NcEFLWFRxZWJpSjBKaG43QmxaN0Zvd25YUWJyb05XZVhYNmY0MEVKMEtkbDFtalBDVVBZOHJyb1RBbmN3SEN6eEZGTzNNbXlUcVZ1RXdRdjJpNFhmaTNway1p0gHeAUFVX3lxTE42N3k4YmZqaWc0ZGJqLWVtRlRRbnZsU2FOWEl1VUpPVVJncU8xMDllM1RxX1pNclBxVUYzcWZveGttVVlpNGZ0ZEdjQTZoRnJQa1N3SWg3TlgyNXJ2djJnWGNkVF90LXVLbk1ERkl2VTktcUlsRFE1S2piQVJVc2gyalNXaU5NbFRTWlAzNHhtUGJfZGh5bDA4MjREc0FKTHRNTXhEWU11dGlHV0FtR2NEb09wOXBuUWV0ZWl0aGZQa1c4TDNGS0R4dU5ENWxidVNvblAxWGxzeF9SUGhkdw?oc=5",
@@ -4346,6 +4384,22 @@
    "fuente": "Yahoo Sports",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMngyLUtVd2QxVEVQQjJDM240S0J2cmRCMllIZG9BZlpQZEh1RkpvNmZJa2tIS0dzNlZOZEhOTGNOY0VXcS1KbnU4OWMzQi0wREdBX2RYczVYYngxc2dhWV9BOXctVXRzQW9KN1I1UDB0UHQxYmZOODVuUTNyd0N0LUlLU1doME03MDJXUjV3?oc=5",
    "fecha": "2027-01-01T21:30",
+   "equipo": "Atletico Madrid",
+   "tipos": []
+  },
+  {
+   "titulo": "Después de tres partidos afuera, Julián Alvarez volvió a la convocatoria del Atlético de Madrid para el inicio del año",
+   "fuente": "Olé",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVmw5QnY5eW5qUDJ6T3B2am5Hb2N1NzMwQWZURDBfcVpGcU1XSTViUGtfQUFmYTg0VENBSUFfMmhZYVVUSkNBZzg1VEZPa1EyNGdmdFdFaFlHQ0NOYXdpQUFkVG05RVlDRzNnU3diR2lwZzZ3bnAtRnMyT2dzNWVYdWpRSDZ1YzQ1NEdESGpESHZHcW1ia0VIRkdFWmNudlI3QVFsQ0hNX2JuTmFTVzh5MzliMWpaRE9SbXBOT3NUdFZvVjhaeVJWeWFpcjl5RWJDUXZsVUNaU2hDZDBibkoxYnRoOU9SbnZmMVhuV1dhNzItdkp1?oc=5",
+   "fecha": "2027-01-01T21:23",
+   "equipo": "Atletico Madrid",
+   "tipos": []
+  },
+  {
+   "titulo": "El Atlético estrena 2027 preparando la visita a Vallecas",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX2dvdFA2S0NxSWVnZTBqa09GRW1jM0plX3E4N2h2aXM1Z0thSlhmWEZRakpjR2RQaHBuQTBVYUl1LXd3YzE2MDZYZmh6TU1WODZGTjNmakhLYnM5NFNoOG5oX1NmQmdCdlBNZ2xGRjZ1WGFwLVJXWjBYRFA3a0FOMkcySmFfaWFoYTVCdmVjaUZCa2VuaTdzRGRzZk94dlg2bVR1VWdBU09pNkZXV1EzM2ZtUkozR01ROFlmRnNad0hndlp6Q3fSAdMBQVVfeXFMUHUxbEUtQUVkTjJZTndadjlRbFF0UDlLTG1WeF9yVGN5NjlHY1B6Z2d5SjJSLTQxUEJ0VE1BMFRpMzdHTkNmbFJDWFZ5UFc1aWt3c2FPOVVkdjNGdm1obzlZNjF1bkppUzE2T0FEU3V5bm8wdjlmSGZLZlEtZDlrMi1ZM1N5YjFjUl9DT2lUU0ZPMFNzdUZhcDhTMlg2ckYxWjRNYjlrMEdRWUM0YjRmUEtQM082WVJnT25lbmtxcFhINC1BcU9qNmZyUEZyVW84OGFUQQ?oc=5",
+   "fecha": "2027-01-01T20:38",
    "equipo": "Atletico Madrid",
    "tipos": []
   },
@@ -4374,30 +4428,6 @@
    "tipos": []
   },
   {
-   "titulo": "El Atlético estrena 2027 preparando la visita a Vallecas",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX2dvdFA2S0NxSWVnZTBqa09GRW1jM0plX3E4N2h2aXM1Z0thSlhmWEZRakpjR2RQaHBuQTBVYUl1LXd3YzE2MDZYZmh6TU1WODZGTjNmakhLYnM5NFNoOG5oX1NmQmdCdlBNZ2xGRjZ1WGFwLVJXWjBYRFA3a0FOMkcySmFfaWFoYTVCdmVjaUZCa2VuaTdzRGRzZk94dlg2bVR1VWdBU09pNkZXV1EzM2ZtUkozR01ROFlmRnNad0hndlp6Q3fSAdMBQVVfeXFMUHUxbEUtQUVkTjJZTndadjlRbFF0UDlLTG1WeF9yVGN5NjlHY1B6Z2d5SjJSLTQxUEJ0VE1BMFRpMzdHTkNmbFJDWFZ5UFc1aWt3c2FPOVVkdjNGdm1obzlZNjF1bkppUzE2T0FEU3V5bm8wdjlmSGZLZlEtZDlrMi1ZM1N5YjFjUl9DT2lUU0ZPMFNzdUZhcDhTMlg2ckYxWjRNYjlrMEdRWUM0YjRmUEtQM082WVJnT25lbmtxcFhINC1BcU9qNmZyUEZyVW84OGFUQQ?oc=5",
-   "fecha": "2027-01-01T19:51",
-   "equipo": "Atletico Madrid",
-   "tipos": []
-  },
-  {
-   "titulo": "Simeone marca la línea de fichajes a Mateu Alemany: \"Ya lo hemos hablado\"",
-   "fuente": "Estadio Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPamdmcExTRVlybXNBaUg2RVBMcy12V0xYTG1oZ3NEdHhQLUE2dWxaR0ZtV3U3SUxWYlcxYUlHZ0Jtem5Fb3h5eEVZWEJJQlIxR0JNbW13dHlkVjNZcXhMOS1lQ0E3RTVyNmNrblBtRk5iTHNuYk1DOF9rTkJmVkJXbFJKdUtIVlN0eDBfUGtpd2EzMDVIMzhsT21GMnhDNDFRbDFMN1BfUnVBclhEUGVHSnd2eEdlcXpEMnFiN0dYMU9ZMnJob3Q1ZlUzNmZoU2NUYzM0UFZxMmt2bVNucnEyUg?oc=5",
-   "fecha": "2027-01-01T19:50",
-   "equipo": "Atletico Madrid",
-   "tipos": []
-  },
-  {
-   "titulo": "Simeone espera que el Atlético de Madrid se refuerce con \"algo importante\"",
-   "fuente": "ESPN Deportes",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGdYUHpXNzVSbmJYUHllXzAxVkRORW5rQzFIUm5KZHNzMGtzTTlZc2hnRnI4M0pWaDExeEpTMzFrbjlaNkozQjI1ajZFZXUwa0ZsLUFOYXlYY0FyNy1Sb1Y5LWRwQ20wYTRxM1dEbTE0VjVab2xSYlVjeHFGVER1cUhDal91Y21qc1l4VlJWTjR1VnJzeU90RnBpdk9yLWVtMno5UUs0cUROZw?oc=5",
-   "fecha": "2027-01-01T19:39",
-   "equipo": "Atletico Madrid",
-   "tipos": []
-  },
-  {
    "titulo": "¡Revelada la convocatoria del Atlético de Madrid para enfrentar al Rayo Vallecano por la jornada 18 de LaLiga!",
    "fuente": "Tribuna.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXBUMWF6dVhGNXVEaU5aVFBFY2dxUkhUVk9QTVU1U3c0bnZWLTZ1aGdxUDR2Nk1IeUh6a3J4bFVVMUM0cnNfV0k0SGdiNHJCWm5RUkd1YW5WOTcxR3Q1UWNRQkdnTFZwQzd4eHVEUUNKS1lka29Kc3ZZa3Q0ZTRZSDJDQVFUYzF2Z2RCRWplODQ3cE85ejVadHp0VkkxR2YwZkYtSXhQYjVoLTRXanFfWC1Iay1GX3BBaklpa1JvdkNydHZWLTJZM9IBzgFBVV95cUxQdjFyWk5XclNZa3BlMElHM0N0d3BkSUd5RDJvLWotWE9wamNjYl9NOEFma0xjRjlUanlkNWlJaUJuSnNnS0hVSTNzUDJ0akZUQ2s1QjdTMi1JdjNPVndUVi1tZXhlWGpSOTRwamViQmUtZWFDdDF2dC1VZjVldEpNSGx0Y3ItelpuVU9zdjVtSFNzbmdHZGY0R2sxU25Mam1QRUxaVGVYTzFXWUcwanFoRkMxU0gtYTdXQ3NlUTIzbWE2d1dMT1g4amZ0OVlNUQ?oc=5",
@@ -4411,30 +4441,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakxDdnBtR2tHc2daOTZpVVFmMHlXcDl4MmVvSzRLckpGc3ExMlBZd2xIVEFxREl5d0dOTXg2WVEzcDlDWi1qaHJ2ZzFBa3JuOUw3X0JzdlJZT3FIU2VtM3pESDFJS1hTNVdtN1lFYXVqTThJTU51bnNJellwMlZNLUVDcVNRa21L0gGOAUFVX3lxTFBGSnQxVmtoaGY1VTQtdXlvTU50dWtxRzhJYVlCdVc5LWhJZ3Rfdl9rNzdsYTlNR05GYXVTYnp0Q1RwN2tpVGNrYVFhVk9QVXctZ0JHdi10WmpIMHNPZVRZMkpYNFd2ekFsM0oyTjh4Tmk4ci12b0RZSlNHV3pTWVFhX0NyM0lNVkQ0RDlfYkE?oc=5",
    "fecha": "2027-01-01T19:30",
    "equipo": "Rayo Vallecano",
-   "tipos": []
-  },
-  {
-   "titulo": "¿Dejará Simeone el Atlético de Madrid? El técnico argentino aclara su postura",
-   "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDdmQkdhUFRVSzhuTkRKWFJXY1RsZmw5ZjlUOTRnSjhvQVB2T0lLNnh3M1AydHJtZFhVcm1yeUltNlpaeEpQQkNScmtadEVvb3pzVTZoWXVOS3cyb0VRY1ZPb0JvdklBMmkyN1dvTnM4VGJILTBzb2ZCZnAtbWU1VlctSUpSZmxjTHlrNVNhV3d6WUlOc0F6UTZNRS1hY2ZHMUZwRWUtREU5cTVqZ3lYaHRka0c2MkQ4dmJ6YXNtSmZEZ2pCcVA0?oc=5",
-   "fecha": "2027-01-01T19:22",
-   "equipo": "Atletico Madrid",
-   "tipos": []
-  },
-  {
-   "titulo": "«Todos soñamos con partidos como el del Atlético de Madrid»",
-   "fuente": "Hoy",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVdWUzNyWmZfYXBxQUFnQlVGV0ExdW4xQ1dMX3BlWWJhdWhxVVVlRjBxc2hJclBld25GNlN0TjNLWmVPNUJWZTE2Z3NpTXlTcFdtYmswcE45TE0yRW0xR0dFNmpFRE96TmFrcDJ6emF5WTJqNnNLenNTVDA1elRDMWFhMjFNYVNpWGNBVF81cGE1bVpha0V0VWswSC13LWQ0UkdGbDFB0gGrAUFVX3lxTFA0aENHTWhqMkhxRkZMY2FDNFlBM3FocEhDZmtmVW9McmtpeFFaVGNCZTI5SUJSSjFjdlpxVFAzWVk5ejJkRVlwZkpmZGVYNV9aVXVXOE11QXJFTkEwZzNSRnRrSUczQVQwUk8ydFJDdXplaXVvLUsyVmRuWU5uLVBTbHdPaEt2SlhZZ1A4VVhweEZGc01lcDdjeGJ0QzcxQXJlUDVOeVlhM3JKcw?oc=5",
-   "fecha": "2027-01-01T19:14",
-   "equipo": "Atletico Madrid",
-   "tipos": []
-  },
-  {
-   "titulo": "Real Madrid lidera con 18 puntos la tabla de la Champions League 2026/27",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KckIwYzVYVUoyWktzWlpLS1RES0g0WlNkSHJxd1hrdHFRdE9vdE51dU1xcnVGNlRqZjB0anNoR194TUE3V25VV0NqRkxXSnc?oc=5",
-   "fecha": "2027-01-01T19:11",
-   "equipo": "Atletico Madrid",
    "tipos": []
   },
   {
@@ -4484,17 +4490,27 @@
    "fecha": "2027-01-01T17:09",
    "equipo": "Rayo Vallecano",
    "tipos": []
-  },
-  {
-   "titulo": "Hancko vuelve a los entrenamientos con el Atlético y apunta al banquillo ante el Rayo Vallecano",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MMHdaa19wU0hMR2J3dEk2X1hsS3JXSFprSjJYRDRBQTJBY1BER1VPVlRuX2RNMkItdkVPeXZiUVhGQm1RNEtxRG41RE43Mkk?oc=5",
-   "fecha": "2027-01-01T16:56",
-   "equipo": "Rayo Vallecano",
-   "tipos": []
   }
  ],
  "1563379": [
+  {
+   "titulo": "\"No había forma de que el portero lo detuviera\": Eom Ji-sung volvió a explotar desde el Año Nuevo con un golazo de tiro curvado... La mejor valoración de ambos equipos, un 8.9; los medios británicos locales también lo elogiaron al máximo",
+   "fuente": "스타뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Lcy1qeWRIeWcwdnFhd3IzQTUyUldTd3E1UTdMNFMxYnBFVXl6MVBwQnFQaXB1OHdGeXZDVUJkSGFxRXRCZ1VvTTFOZkM3Z0VBZjZmaVh6NVlrZWVQeW5oeHN0dGNGUDlaaHVCeVhrV1pZVXdsS2ZZN1Bn?oc=5",
+   "fecha": "2027-01-01T23:26",
+   "equipo": "Swansea",
+   "tipos": [
+    "portero"
+   ]
+  },
+  {
+   "titulo": "DT del Swansea: \"La mejor forma de empezar el año; los jugadores cumplieron\"",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJZDdSNk4tOGkyOFY3bXk2T1ZLaXdzckpDLXJ0bEplTFpqdVpqNEZQS3Z0QTl0SE00LXdkYUJFRWkxVEVZQndaZmlDRG1RaERZQ3JCenc3aw?oc=5",
+   "fecha": "2027-01-01T23:37",
+   "equipo": "Swansea",
+   "tipos": []
+  },
   {
    "titulo": "Ben Brereton y Lawrence Vigouroux vieron acción en el primer día del 2027 con suerte dispar",
    "fuente": "RedGol",
@@ -4508,7 +4524,7 @@
    "fuente": "ESPN Argentina",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NMjlGS19NRUNhRHNLZzlrS2VjNjhRTnV0Q0lZekdtc0xhVmNjTVpjdGsxRk5xU05PTkpzYjJ2dlNEUU53dWh6SVlaQ0JUaGNPOENEcWg5QXNrZUlQMTAxMkY3eDVLWHAySVE?oc=5",
    "fecha": "2027-01-01T22:05",
-   "equipo": "Swansea",
+   "equipo": "Charlton",
    "tipos": []
   },
   {
@@ -4654,14 +4670,6 @@
    "fecha": "2027-01-01T03:13",
    "equipo": "Charlton",
    "tipos": []
-  },
-  {
-   "titulo": "Cómo conseguir entradas para el Blackburn Rovers-Swansea City: precios, fecha del partido, venta de última hora y más",
-   "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRFMtcnIxaXhTSlNpbTJRWnFNTTN1YkNqU1d6S0pkdGR2NmRhU2xWUTNRbVN3VWxzSWtBQkF1Y2ZBNzhNNTdXbERyaXFEUjJEUW9BanplQUN2X1RSVlFWOU9UNHNrYl84cFI5MGphcU82QkFwWHd2dHBPSnppQ0d3VDZrd0U2QnJHQjVteFhjSFNYWHFLWWtZUU0xcEJuR0h3ZXJIS1lRektLUHpHZUYtdDM0WkNZdFFtTmpsY0RRd1FCTlRNcVB4eGhBQ2lqdi1BZXpyOUFxclBQb1FUS0d4Nkkwd0JhcFliRkFhQkpaYUp0U1JnbWJoN1duQTlVNUh0NGRGWkpsQk5semR0MzJGUWtHc2NGQQ?oc=5",
-   "fecha": "2027-01-01T02:05",
-   "equipo": "Swansea",
-   "tipos": []
   }
  ],
  "1563372": [
@@ -4726,10 +4734,34 @@
    ]
   },
   {
+   "titulo": "Aaron Ramsey, de Pumas al Bristol City de Inglaterra: ¿Cuándo debutará como DT?",
+   "fuente": "Soy Futbol",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamlIVXc5ZFMyTlZ5eXNJVU1WckFIVXl0OVRTVm5oeXlnSFZmRVBoejJVV1Vwb1ZlSC1LcmMwNEQ3SUdYa0pSb3djQTEweGc5eHcxQW05bFBGVjJvM2FBWEdGeWEtN1ROVlpleG9oNnZNaXFTczlzNERVSHF3QS0wRTVVMXNNSGtVOGFnSnBPTEYwVEhaT2lTWTBlRXB4UDBFcUdFR0ljOC1yd0pMX2g3MHVLT0ZOdkNJX2MxdTZnRkl6SUVQc3Y1Ng?oc=5",
+   "fecha": "2027-01-01T23:00",
+   "equipo": "Bristol City",
+   "tipos": []
+  },
+  {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Bristol City",
+   "tipos": []
+  },
+  {
    "titulo": "El primer gol argentino del año, de Taty Castellanos en Inglaterra",
    "fuente": "TyC Sports",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTBuVzNUTEJpY3dzWGdfOUM3VWxKUHlLSGVCanNBMjJPTS1fbUlWYUVTLXp4TXk3YVF5MDBxUm5NX1pLMUpjWmFRemRmSzJpM1NwVjlKRmxldW1yXzZZdDhiVURRQnVVZXhDYUFCMDRXcHZaOVdPOWJUeFRiblA1QTdVT1hZVHpyY3NOMmt6RjNwbFJwQVRaR19ack9heE52bVZ6VGNqVzMwTlN4U19uNy1yZw?oc=5",
    "fecha": "2027-01-01T22:26",
+   "equipo": "Bristol City",
+   "tipos": []
+  },
+  {
+   "titulo": "Bristol City 1-2 West Ham (1 de Ene., 2027) Resultado Final",
+   "fuente": "ESPN Argentina",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMVltMi1yX1JKU3lBWG1FdUhZeTNuWlNGYzdpcGF5STNnUHFqQzdUU2N5eG5iZzBsb054bU85MVhFS25leGFFZ2NqMUUxSy11MFdVLUo4cjdmSjhDYWFpUWZYZWlIZXM4V0E?oc=5",
+   "fecha": "2027-01-01T22:05",
    "equipo": "Bristol City",
    "tipos": []
   },
@@ -4779,30 +4811,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0Y1V3VfdE5feXpNeGZyeG5CcHFtUzB6Nlk1c2VGSUFDalUzNnFWNm05X3RxaUczMFhMNE1DTXQwenRiRlk2bm1SMTFSYTdtUjI3S3l5a0VxdDZfVHNXZ0EySkVfNW5SU05CZGIzV0ZCb1pUVThlYnBwZmhvZDBLOFktaDQtMEV1THF0cVNFSTdkQ0hOeFNVVHF5OUNPemtXVU52MG9SbzZ2eVRxZjJtRQ?oc=5",
    "fecha": "2027-01-01T20:45",
    "equipo": "West Ham",
-   "tipos": []
-  },
-  {
-   "titulo": "Taty Castellanos marcó el primer gol argentino del 2027",
-   "fuente": "Info del Estero",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0d2S0M0Z2NXX3F6Q2xtTTNqUUsyMnBubGUxSy1HZEk0Rm5pdVZzbEo4SS1MaHo0S2R0VF9tSTRfYVpkamw3d21ZdFZjUDM5SlZYNU9YWEVmLVRrSEItaEJ4a0RMN0h0ZzVjUFF5dUdHRE9OalFVa0NNWkJ3QUExUXVIQjFZR2ZZZ1p4X2xnVVlWM2VQN1E?oc=5",
-   "fecha": "2027-01-01T19:48",
-   "equipo": "Bristol City",
-   "tipos": []
-  },
-  {
-   "titulo": "Fallece a los 82 años Steve Stacey, futbolista pionero en la liga inglesa",
-   "fuente": "Grupo Animal",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWltVXhkYWtQenNuSUVKSzhFa0pGTElJS0dfQWMyN2h4eHRaV1dPV3JfMkZPSWxTeTRnWXhxemlFcFBXNHpHa0ZYVGFxRk90bXVSd3RLLVQzVTJUbUJXUTVoUzI1Z1ZsbVowSmw2M0EwN29jRXJqQ3FyVVdBamc4eDhES25TRlhjM3kzTWl4Q0d0NnhuSUJTWlhRZlM4b3VzZk5IN2hxSlFRZUE3bUVVZzIwWW11ZDd1?oc=5",
-   "fecha": "2027-01-01T19:28",
-   "equipo": "Bristol City",
-   "tipos": []
-  },
-  {
-   "titulo": "Bristol City vs West Ham (1-2): Goles de Taty Castellanos y Mohamadou Kanté",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PRThLemlOdWY1eGJXdHBJR0dsTGFfTUl0VW9vVWc5MU1jbDdZbk8yUjVtTlFpYkFIdWpoNkVGa0x1RkNZSDVvellyUk5WMmNDOGs4?oc=5",
-   "fecha": "2027-01-01T19:15",
-   "equipo": "Bristol City",
    "tipos": []
   },
   {
@@ -4952,10 +4960,26 @@
    ]
   },
   {
+   "titulo": "Chelsea exige a Roma pagar cerca de €50 millones por Garnacho si clasifica a Europa",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wWGhEYm8xU2I5RFpoaG1xakdjeFJfTloyLW1ScFZZd1NFYkRwVlN4ZzlDb3NnLUhJNGd3SEp1dXJqRkhTSlVHdFhyd1BmUXM?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Aston Villa",
+   "tipos": []
+  },
+  {
    "titulo": "Mira los momentos más random que dejó la Liga BetPlay en 2026",
    "fuente": "Win Sports",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa25uWGUweTAxNENqbkl2QUlOQWNWZExqRklHbWtFb1E5cjFETE15TGhEYzlQelRKY3hQWDhuTHpRaUswcGg1d3l4WUxnSi00OWVrdnBBZEd5bVc5eXp5VmNKck11SGtTcUxHeDhodjFOZmRYYU9xZnpIMk9wTzNDb0xSX3pZVUpSSXVpT0pSN2ozQ2w0LXRxNFhyZEE1cUMzUXBJMFZXSVpVdHdrNXBhSklCa1ozZ1ljWjlZUg?oc=5",
    "fecha": "2027-01-01T20:56",
+   "equipo": "Bournemouth",
+   "tipos": []
+  },
+  {
+   "titulo": "Pedro Franco podría llegar a un nuevo club de la Liga BetPlay",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDlSOXBvdFd5dmhmWEhENDN5aXA0SkVjTklBQ1djNDhKUXhscEd6M1VVVWtBYmlDZE5ua2o4aE5jVW1vZ0w4ajlvMVc3clVPNi1KWHhqUUFVdWwxVEhXSkg1U0dKQi1idXZlQ09QT1pQRG1JMktYcV9QNWIzZ2FPM0puWV9WWHVZcFAzMS1NVXZjNmNLNFd0Q2ZXbEtpTzFzS2paTVRjZFVOZG9KcWxGZTRnN01TUUdCclJONw?oc=5",
+   "fecha": "2027-01-01T19:58",
    "equipo": "Bournemouth",
    "tipos": []
   },
@@ -5005,14 +5029,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNS3NFVTJYdUhKYkM2czlXMG9nMlR6Rmk4Y2NkTjF4UWc2SndGbHpramJBZ1ktSXU2NnhlX1ljOXUxMkNCZXE3d2U2NUxLUzFDN25ndXloOFQySlpFYXNEZjNBOW9tcGViWHA0NjVTbUR1ZVNpemNScGljbmtyWVRJMlhpRGtjcFRGQ21YakYxR0N2UjRZdWhhOGFnaVh2YXhIbWZnalpsZkZjVjZjRUE4SWk5OV81aGVlLUpYMHFTVTA5aVBGUEdiejJTODh3Z3A5NnZEU1ozRlI4ZjBjY05PckNKZ2tXT25VeTVkV2t6ZEtJYTJHZXIwVTZfYXA5YkJBTVlURVF3?oc=5",
    "fecha": "2027-01-01T17:35",
    "equipo": "Aston Villa",
-   "tipos": []
-  },
-  {
-   "titulo": "Atlético Nacional lanza su propia marca para 2027",
-   "fuente": "Win Sports",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeUhudGh6ZFhFTE5nSVJHM3IyQWNOY2hIVF92RnV5M1V6Tjh2dUlPZFhDZm9rc3d0dnZfWC1EU1hObHlMUDRLOFRPTnhZa3NxcUpwWGZBc2s0UjFSQTJTUHd2YmpPZ0RlaUh6NFREaVFNQVBSTWpBSGMyd1NUWk90TzNQVk1DdVlMWThTbU8yRGhRUkNCRjdtY1pBVHczcXloSzVndTAyTlQtOEdU?oc=5",
-   "fecha": "2027-01-01T16:33",
-   "equipo": "Bournemouth",
    "tipos": []
   },
   {
@@ -5070,17 +5086,17 @@
    "fecha": "2027-01-01T05:09",
    "equipo": "Aston Villa",
    "tipos": []
-  },
-  {
-   "titulo": "Szoboszlai supera a Gera Zoltán y es el máximo goleador húngaro en la historia de la Premier League",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9INjExRUgxWVFxUDJ2dTFaUDhMMjdJejZHajdHcGo1NG55NHduUFpOVWtYbWg4djRhV1JIZVZoSzF0MjRJQXE1NGRGRU1NU0k?oc=5",
-   "fecha": "2026-12-31T23:59",
-   "equipo": "Aston Villa",
-   "tipos": []
   }
  ],
  "1563382": [
+  {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Bolton",
+   "tipos": []
+  },
   {
    "titulo": "Murió Steve Stacey, pionero del fútbol británico de ascendencia afroamericana",
    "fuente": "areacucuta.com",
@@ -5114,14 +5130,6 @@
    "tipos": []
   },
   {
-   "titulo": "Alineaciones Wrexham AFC vs Bolton Wanderers, Championship Jornada 25",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVJ6dE9zeDRuVFdtQ0h0M1BUemptRTBvX096WDI4d2kzV3k5R1J0RWRBNzVSQVI3WTVjQ2dtcjdJYnVqbkZFdDVvMThTRXozYXNEVXlIRzFrWUNOWWtKYWNYQnpQb216aWFrQlNCS0ppb003cWpuV2lwRTNnU29wTEF0Z3dwVVEwanc?oc=5",
-   "fecha": "2027-01-01T18:40",
-   "equipo": "Bolton",
-   "tipos": []
-  },
-  {
    "titulo": "Previa Wrexham AFC vs Bolton Wanderers, Championship Jornada 25",
    "fuente": "BeSoccer ES",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa0lsYzJfbkpJZHBfR3VpbDBZSkMxMGtobVBkV3ZZY3FiMWQ2UlloRG9XSzZwQjFPdWhrT2lyb18tNkRzVjUyN0ZrVk1sTTlSVlA3RG9HTFVMZXdReHZsVDZHTXNSN3BWYXNUcXhaZHhHWDVUVmhJakp1UkdxS0Z6NWF3?oc=5",
@@ -5138,18 +5146,18 @@
    "tipos": []
   },
   {
-   "titulo": "Murió Steve Stacey: futbolista negro pionero en liga inglesa",
-   "fuente": "CR Hoy",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZF94eHZzRW1qbmFNR0JwaHF3SkJaQTBfelNsdk5FbE1qbnE1c0tYbHd4T0JYYnlKNG9YOVRWelpCMFBoMXNBaktyelNmU1FwTmVqRUQ2ZmRSYWtEQi0xVHFmTGJpYTJtRE14eW9JblFoXy0wbHZnbVI0UUVJMnpBa0NUUlVHdnRub0ZpZVZid0s?oc=5",
-   "fecha": "2027-01-01T16:04",
+   "titulo": "Wrexham 1-2 Bolton (1 de Ene., 2027) Estadísticas del equipo",
+   "fuente": "ESPN México",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGloYm5uRUVhRVl5N0pFdndqSURkaGx4b0RwR0JKektXMjltUHlpSllfYTVvaERMbDdNX2FraVVYMV9tbzFNai1HU2FSQkpKdXpGV0ttV0pqQ0UyOUtIdkZoRGVFMzIzclV3MzRpbWFOc0diWmpOMFhsY2dFVlJRVWhVRlNjVW1Lbnc?oc=5",
+   "fecha": "2027-01-01T16:25",
    "equipo": "Wrexham",
    "tipos": []
   },
   {
-   "titulo": "Wrexham 1-2 Bolton (1 de Ene., 2027) Estadísticas del equipo",
-   "fuente": "ESPN Argentina",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFRpREFpUy1MYTlWNTA5cDRnbGxJOXV1N0I5c1dOdl9URkFDcjQ4OFZoTVIxS3QwaUhKTHBlVjk5dXAzaVVDMGN0Y19iMk5hOXlCaFdVMGc1OGxEVmlPUUgzY2xkMHUza0k1N00xN09BWW5FY0Y0RTBFQnB5dTdEazFpOGNPd3YtZnc?oc=5",
-   "fecha": "2027-01-01T16:03",
+   "titulo": "Murió Steve Stacey: futbolista negro pionero en liga inglesa",
+   "fuente": "CR Hoy",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZF94eHZzRW1qbmFNR0JwaHF3SkJaQTBfelNsdk5FbE1qbnE1c0tYbHd4T0JYYnlKNG9YOVRWelpCMFBoMXNBaktyelNmU1FwTmVqRUQ2ZmRSYWtEQi0xVHFmTGJpYTJtRE14eW9JblFoXy0wbHZnbVI0UUVJMnpBa0NUUlVHdnRub0ZpZVZid0s?oc=5",
+   "fecha": "2027-01-01T16:04",
    "equipo": "Wrexham",
    "tipos": []
   },
@@ -5212,8 +5220,8 @@
   {
    "titulo": "Cómo conseguir entradas para el Bristol City-Bolton Wanderers: precios, fecha, ventas de última hora y más",
    "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOUFiSXpPanV5TV9ZRU12eGFoelVQZzdDaEczUkxZcTJoZ3NiYnBjd0F1cUl6MGJSbTByUHFseHZHSTJ3UmR2ZXhGZkVOdnE4ZEZWQU1TdFZaUndLMjdsWnRpUURJM3d5SHNxdDZSOGcwUkF3RU1UUXMwYVhFckZHNERrUEw2QXV1VUZBWmhpOV9nN2o5WTQ0MkQ1SjBsNE1ncjUtSlBKQ2ZLNjVxOFM1aFdONURGUjl6OWxjbVFyNndkb2NwODNnWXprMzBEckZ0RGh5TzQ5S2FXY0JxRHBrMEtfZzREaUJDc2gtSUZzNXF0X0Zpd1dQdUJ5UFRLZVJfQ2JJ?oc=5",
-   "fecha": "2027-01-01T02:27",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcWp3cGxxTWljcGFBWDZBeW5uWElwU3lzTGZ5b0RNWEszLWZuczAwNEpFVDNMZjF0RkV1ekl6SkVnU0IzX3VJaG0zZDY1YmZUSVl0OTVQQlBabDltaDNHZ0xnY0RtbXhjMTg0a05Dd2t5dnJFUGx6V1ZwU1V6bEJxeDhXN1VHcVViN3JhRzQ5Zkk1VkJjODh2c0w2T3lnXzBKdm1qWnVwQTBIMXNXcFlRRm91VUdmMTJ2a1NXQ2tjSEJBNlMzTTlVMjlBclJ2aFU1RU5EblhHay1tenRqb2lQOWtOUmxLVnlSOWlTTVNsRHI2aUE0M1VKVEU1RTUxbHFqT3l6eGY2NA?oc=5",
+   "fecha": "2027-01-01T02:24",
    "equipo": "Bolton",
    "tipos": []
   },
@@ -5228,20 +5236,10 @@
  ],
  "1552861": [
   {
-   "titulo": "El Auxerre reaparece como posible destino de Zakaria Aboukhlal",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SSDR5TnJ5S0NYd21MMnJnQ1oxUERBa1BzaE1LRm9oUnVuUm1MS0VCWFFEWkdPMEJnZTVFV2xhZzNGajBweGs3cmRyZTk?oc=5",
-   "fecha": "2027-01-01T17:45",
-   "equipo": "Toulouse",
-   "tipos": [
-    "vuelve"
-   ]
-  },
-  {
-   "titulo": "Danny Namaso, probable baja larga por su lesión de tobillo",
+   "titulo": "Toulouse-Angers, sábado: el Angers llega con cuatro bajas",
    "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3p5VUljVWp4b1RMV3ZOcXhONl9kMl85LWozT0NtbHZkMDF6TUVEa1NZeGFRckxrTlVvQUtVR2VJQmtFQUxBd05CeVRybUNOaU9ySExnMk1zYWxyX0hUOTNKYTNiNEdHaE5QamZ3REc0LUxnelNFbmN1Z2pFYW5wcUMyMm53UTU1elVka0djX3Y0MHNPUHdlbWFXUXJnWUtMTTMzOA?oc=5",
-   "fecha": "2027-01-01T14:56",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlhtRkdTVUp3RlItOENpWGRhU01obFVWQXJ1aHpNVkUwNERoNGN2UlRjcmtWekw0M1BqRDNfUUJHdTdlcDNNTzY3cWpheVNOMzdyc2pqSUNoZko2WjI5dmxlNXY0QjdiVERGR3l4b3FEa2JTNVZhLVVzQUtROERvSTJncUw0T0I1Z1JhRDFLZDI4cXlXaDI4TEtWWGNZMmhQN0E?oc=5",
+   "fecha": "2027-01-01T23:10",
    "equipo": "Toulouse",
    "tipos": [
     "baja"
@@ -5268,6 +5266,14 @@
    ]
   },
   {
+   "titulo": "Aurier asegura que no se arrepiente de su etapa parisina",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ranMyTGkyTUVoLV9tUWlUeHJfZFRfLXRoNkhBaDgtWVZXXzE2VF9lMDZBWFZBaEZmYlkxN3BOYXdpckdRdFk2QVRlQVY?oc=5",
+   "fecha": "2027-01-01T22:45",
+   "equipo": "Toulouse",
+   "tipos": []
+  },
+  {
    "titulo": "Artur Jorge teme el interés europeo por Kaio Jorge",
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zMm9jaWJfOW0weTU4ME5rZWE3dGZ3MmgxWi1lRjJacVl2UXVCOEdaTjZHNmVzVlduX1AwUDBTWE9Sd3pRNm0wSWNPRUM?oc=5",
@@ -5280,7 +5286,7 @@
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkcU85TktVQWNhekd5Q2pVQXRuRlFDb21MMnp5V3FSZ3IwSmxWQXhfTnZFa3Rqcmg0VVliUk5VbGp1TVp4TENacVVWOGQ?oc=5",
    "fecha": "2027-01-01T18:45",
-   "equipo": "Toulouse",
+   "equipo": "Angers",
    "tipos": []
   },
   {
@@ -5297,6 +5303,14 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UZ2xuMnNBaFRvTV9rcVI3U1R5VGhiLUI2Uk1FN2JpYUVhR3ZwRjBvQWloX2pJQlVsZGZGa2ZmNzFLVzA4a2stcGtqNTc?oc=5",
    "fecha": "2027-01-01T18:40",
    "equipo": "Angers",
+   "tipos": []
+  },
+  {
+   "titulo": "Luis Enrique revela el papel de su psicólogo en el vestuario del PSG",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZExycEZLdE9JV2w2MXFNcHVIak1LdGFzOWFlR09nQ281S2NJQUhWSDFiT3p0UG8wX3kxU1RpMks1NVVBS2JwUUJnbG0tUGtTUUVRMkoya0xNUXllQzV1THNCTE9na3RtY0lSYXFrcnprZFhMOVRBOFZkVXdBR1lCOUlzYk9POG5pcDE1aU8wMVllVmFIeTRWTEVJbWdrcDh3UnpZVEVOUmU?oc=5",
+   "fecha": "2027-01-01T17:25",
+   "equipo": "Toulouse",
    "tipos": []
   },
   {
@@ -5320,7 +5334,7 @@
    "fuente": "https://geniostv.pe/",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPODlTVUhrUGtDV21BMWVpd3dnM2t3U0ZkSW5JUm9pSk5VYkUwYV9iU3o5TlFBLXJrVDBFRjRLOTVLNjZneUc4Z1JNVW9QdHdZTGRGVEdTTVFvS1pqQTUzN1NOOHpzNmJHSDRSS0VhOVAwY0x0NWw1eFNHLVpGUUVvcGZMenJrc0FxTmVrM0RXeG5mamJNSHJVY2tOWEM4WHJCbkNBWWZpSGdUTmtBWnVuY1ByeE9aa0NiZTRCdmJVaDNNN0NseEl0di04UW1XcWU1V1pCOTMwVWRiVElYMTU1bFhqbXd2MHNnV2tCUUt4XzFsUQ?oc=5",
    "fecha": "2027-01-01T16:15",
-   "equipo": "Toulouse",
+   "equipo": "Angers",
    "tipos": []
   },
   {
@@ -5410,9 +5424,27 @@
    "fecha": "2026-12-31T22:07",
    "equipo": "Toulouse",
    "tipos": []
+  },
+  {
+   "titulo": "Presencia venezolana en el Top 100 2026",
+   "fuente": "El Periodiquito",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWZ6LWp2Vmc3cU42QWJPUzhCSnZCTGNMdXdicURDdW5Na3piQzVnNkl5d0UyUHZRdlZHdnllWGs1OWdrdGhMNzl5MDBRbXJwUWZiVlRTeHN0ODNjM3ByYkxHbk14NnlMSnZtVDhxa0M2N2dzYnhTSWx1Vm9CMUFCdERjLXljeG90aXBj?oc=5",
+   "fecha": "2026-12-31T19:57",
+   "equipo": "Toulouse",
+   "tipos": []
   }
  ],
  "1552862": [
+  {
+   "titulo": "Estac Troyes-Rennes: el Troyes recibe al Rennes con seis bajas",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOTl5ZFUwTmpTb01CZGlBRGNFejNwakx1NXZ5TDJGQjNDd1lmLTNmZXVINmY5ajlRM2gyNXdHTUxTTjNwaDluZ0hwdTQwN0hGdXhCOU11MHg3QmF4Ui1XZ3FCR2syLUFydHRPMW1xYUFyRk5NcldJd2pwR2w5X0Y2MUQ5U1JiTkRtS09kMHlvZFkxVGpYZ01iS1c0dk9WT1dqdGROSDd2UWU?oc=5",
+   "fecha": "2027-01-01T23:09",
+   "equipo": "Estac Troyes",
+   "tipos": [
+    "baja"
+   ]
+  },
   {
    "titulo": "El Rennes recupera a Camara y Samba adelanta plazos tras su operación de cadera",
    "fuente": "FútbolFantasy",
@@ -5434,18 +5466,28 @@
    ]
   },
   {
-   "titulo": "Carlos Andrés Gómez tendría nuevo club en Europa por cifra millonaria",
-   "fuente": "Bolavip",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMG1YMEZRODVOZFp4aTFRUER4R2lCcVB3am0xODZZWElndnlKdlVuSHFfcDYxS3R3TGFhZGJPdVdOWk8wNFRrM014Mm1fTDJVZWtYbjNOdHpUMTlnRmdxdXN6VnVDMVNxeHpnbjhRemFWcXprY0ZaejB2TEpGY18teFRGUjlCdHlPVVJVaTFjNjRuV3Nicl9pbUVvQVdIT3p0OU53Rlh3TzTSAa4BQVVfeXFMUDkyd0RUeUs3MXRpdVdHUUVnZXdWZUJjZHNsM2tkTS1lYmt2MDd4U0dYZFlkRHFfY1hYSFpld2toZ3NLdnQ4b3hNcHhKZkMwZmZoTXlfRHF6NlpiZzRydi11V3c1WXpUcGZmZ0VjTV9mWDNxT0ZidUlrWmZrTVR2YlNaREFjamFIT3FsOURaYXhScnpSbW11akhhRGtCclpON0YtWXlDUGk5alQ3UmpR?oc=5",
-   "fecha": "2027-01-01T16:35",
+   "titulo": "Santa Fe tendrá una importante baja para el juego ante Junior",
+   "fuente": "Win Sports",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmg0OGdMSmp3R0FNclBnS1FDYm5pNW9iU09PZFJXek8zNHhYTzVIaU9KTU1TQlhBZ2tvSjlHNGlzci1OQVdPcmlBU1RNQ09yZzhPbFRxcE0zM1BUY25MNVQxS1dySlJYM3RxM1owRUw4NE5FOUVNc3NzaEhTVzc2SUdldldmRG1rcUFWbWp5QXBuYTVYTUNEQ055cVdhLWV0VjBvVVhxZWJvVTRYQnR5X3B1S2ZRU2FXZXg1Xw?oc=5",
+   "fecha": "2026-12-31T16:41",
+   "equipo": "Rennes",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Auxerre, el mejor colocado para fichar a Zakaria Aboukhlal como cedido, con interés de Rennes y Cagliari",
+   "fuente": "Elbotola",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xdmhsV3c3ZzhydDJ3Si1DMWpnb2ozWmd2T0RHMlBDb2RQSnFyS0hqcUVydDZTQVdvRXlYelNRX1R1a2tRWWpiRnp3aFlpd1Zxb3h3M0sxcUVpdkZsd3BneVZENE9zTU5GN2pPR3pn?oc=5",
+   "fecha": "2027-01-01T23:17",
    "equipo": "Rennes",
    "tipos": []
   },
   {
-   "titulo": "Desconcierto en la Premier League: el entrenador del Hull City desconoce el paradero de Robinio Vaz desde hace dos semanas",
-   "fuente": "https://geniostv.pe/",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPODlTVUhrUGtDV21BMWVpd3dnM2t3U0ZkSW5JUm9pSk5VYkUwYV9iU3o5TlFBLXJrVDBFRjRLOTVLNjZneUc4Z1JNVW9QdHdZTGRGVEdTTVFvS1pqQTUzN1NOOHpzNmJHSDRSS0VhOVAwY0x0NWw1eFNHLVpGUUVvcGZMenJrc0FxTmVrM0RXeG5mamJNSHJVY2tOWEM4WHJCbkNBWWZpSGdUTmtBWnVuY1ByeE9aa0NiZTRCdmJVaDNNN0NseEl0di04UW1XcWU1V1pCOTMwVWRiVElYMTU1bFhqbXd2MHNnV2tCUUt4XzFsUQ?oc=5",
-   "fecha": "2027-01-01T16:15",
+   "titulo": "Carlos Andrés Gómez tendría nuevo club en Europa por cifra millonaria",
+   "fuente": "Bolavip",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMG1YMEZRODVOZFp4aTFRUER4R2lCcVB3am0xODZZWElndnlKdlVuSHFfcDYxS3R3TGFhZGJPdVdOWk8wNFRrM014Mm1fTDJVZWtYbjNOdHpUMTlnRmdxdXN6VnVDMVNxeHpnbjhRemFWcXprY0ZaejB2TEpGY18teFRGUjlCdHlPVVJVaTFjNjRuV3Nicl9pbUVvQVdIT3p0OU53Rlh3TzTSAa4BQVVfeXFMUDkyd0RUeUs3MXRpdVdHUUVnZXdWZUJjZHNsM2tkTS1lYmt2MDd4U0dYZFlkRHFfY1hYSFpld2toZ3NLdnQ4b3hNcHhKZkMwZmZoTXlfRHF6NlpiZzRydi11V3c1WXpUcGZmZ0VjTV9mWDNxT0ZidUlrWmZrTVR2YlNaREFjamFIT3FsOURaYXhScnpSbW11akhhRGtCclpON0YtWXlDUGk5alQ3UmpR?oc=5",
+   "fecha": "2027-01-01T16:35",
    "equipo": "Rennes",
    "tipos": []
   },
@@ -5462,14 +5504,6 @@
    "fuente": "Tu Futbolero",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRm9VaU1QYjZxaHFlZWtYWElySnEteG0yay1RRE52MWZ3OEdTaFBDV1VoNnRTaXlla0dUUTd1RGZXdk5qWXF2dllOWjdfeGlYcHZwaDdnak9kenp5TnB4RjE1aThHMjlIWE50ZHgwaldDV1FZY1g1T0NnMi1feHdaZzVGVk5HNnY0VkJPZXBGbE8yc2tQMVNoVHBTREV3WXpLN3hYS3ktdWk?oc=5",
    "fecha": "2027-01-01T14:40",
-   "equipo": "Rennes",
-   "tipos": []
-  },
-  {
-   "titulo": "Victor Boniface, con solo 12 minutos en la Bundesliga, está abierto a ir a la Eredivisie",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nZU0wVVdUdG8xQ1gybGlBOFVERlRFMkh2UnNhUWRRek1Sa0hYbXpjT3dMTmhSRF9reW50R2NtVGNIYmhiVG83bmtXY2pZWEU?oc=5",
-   "fecha": "2027-01-01T13:44",
    "equipo": "Rennes",
    "tipos": []
   },
@@ -5516,6 +5550,16 @@
  ],
  "1570505": [
   {
+   "titulo": "Espanyol calienta el derbi ante Barcelona: \"Nuestras páginas están limpias\"",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84OFlNUHJCbl82WERWSEllOVFQNlA3MDFhT2pNZEIzYU8tcXRBY0ExcTRRMHRlY21MZnBHdXBoWHExczZVeUhPUHBUTzZDNnM?oc=5",
+   "fecha": "2027-01-01T22:56",
+   "equipo": "Espanyol",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
    "titulo": "El Espanyol ya juega el derbi: \"Nuestras páginas están limpias\"",
    "fuente": "Mundo Deportivo",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamhleTVTN29VME9xYkplN3BabldzYUFWZDY1dkpaOGpzWEhvUEdaSGFTbWhfOGI0TDcySHlzTHNWQlZPSlItMUs5bVZxSDJJT052MHlJREpleXQ1RVFPem4yaXVQRDdUcjA0M1BsUFJuYmIyOXFVekRZb0JZMGtEOVJnQjdYMWFHY1ZwZW1XdUd1ZGZVZXVJUFBNQ0NVSHRrTUxjY3hwVGRDRzFZUkotWlRB0gG_AUFVX3lxTFBCRlV3a1dHVEZMXzJ5c1JtYU9IaVU4TS1BTnJndUJramlzM3RPM2xrUHRzbll5bS10bWV6ZU9yZEdlQ3pIRUtkTEo5VE00N3VrdGhuSGJkOW5vYzlYNkhCV1lpNkZJWWZxd2FFbWRkbFlpcnVReG1xU1ppbndiLVgzYnptOGx0a1UzQUlHV0pCRDFuLWp5RGRfM0ZrVTdjQjYxU2h5cm9FY1Fsd1Jka2tZMjBuS0hjdVlKdVFZTnUw?oc=5",
@@ -5546,6 +5590,16 @@
    ]
   },
   {
+   "titulo": "Vídeo perico para encender el derbi: Negreira, la mano de Messi, el Tamudazo...",
+   "fuente": "MARCA",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVV6TmF1WUE1eENRT0M2SUlzbkdmZEloRy1HcUtQN1FWTVNuVVhIUDhHZDRJZ2ZGUEVyT19EOWNEY3czc1gwYXliMDhhRUtaNEk5VEExdzl6bzVibGk5eWQwc0JCYnJySnF1cHU0TUk0TWlKSkVzMUp4d3NGakp3TFdDdExtVTZpRnhsZlU1Nkx2MFZnejBsZjRrcENXNWNfSzVWU3dqR2o0SHZBcDNj0gGvAUFVX3lxTFBqb2JPRVY0R1c0RTI4Z3pYMEQtb25iNnlpNGtKb0l6ZTBSWDd5NkFBN1BJN3hydU05NDUtN2tRM2d3NkFtSkMza25OeTNrTDl4OG94OFg4UHdnZ3UwdkJFTWFISjBUWVpZS3MxT1k1WS1aR3BPVC1BbUdOWG1uX2p5djBrWEZoSHNsNkc3djVIUDNHSm5RaHdrRVpsdXIyTExDaEMzdUF6MU9mcTJRZTA?oc=5",
+   "fecha": "2027-01-01T21:32",
+   "equipo": "Espanyol",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
    "titulo": "El Espanyol calienta el derbi con la mano de Messi y Negreira",
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xQU5ncFctQmkxRVhfOFlncktIMVdNa3BXM2xVLUdWOGFWUEw2RlQzN3puMi1CNmFtc1hLeFo1UGZoYnhLY1c3RGFsLU0?oc=5",
@@ -5570,16 +5624,6 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwSmtUUFF2QVZMU0pOOGxNQ3AxREZHbnFsTzlDOVV1UnZlQ05WbTloRjRPUGc0OFZyckRrSmE1OFRFb0h3VHZWZm5DanZBa2c?oc=5",
    "fecha": "2027-01-01T21:04",
-   "equipo": "Espanyol",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "LaLiga: Muñoz, exestrella del Barça, augura un 3-1 en el derbi; Golobart, leyenda del Espanyol, espera un 1-0",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Eb0JaQy1CNG45MktEVHhiU0ZSMmVjdnZ4S0FNR3gyQzFjeF9yay15eGF2M2hfWDNWcDlDWUt2QTVWYmFaMGUzdnJGUnVtNmxwbHRFQ3I3Zw?oc=5",
-   "fecha": "2027-01-01T20:40",
    "equipo": "Espanyol",
    "tipos": [
     "motivacion"
@@ -5666,16 +5710,6 @@
    ]
   },
   {
-   "titulo": "Hansi Flick, antes de medirse al Espanyol en el derbi: \"Conocemos la atmósfera que habrá en el estadio... estamos preparados\"",
-   "fuente": "20 Minutos",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ0MwaHlPZWNYc09SbzlMSGVIdktYaWJPS2lsSTFSOUl3YTlUMUdmS3VNYngxb1hVNzB6alhGM1VhTVNTcGFmcUpVa2VGcEQxMGlrTnhqaE1HMV9FMDBEaUVzeHFOS19DcWltTUowbE1lTmRLa2otbEN2Wi1Ja0lNN3NYVWxscHlrdV9FR0pMZ2VYSE9RdDBNZ0NPSHJuaVRtRmZpc1RWTXpXOW14a2FaLTB1b3lHZVVSbkRpbi1XV3REeTMxU3FzLTN3a2VUb2EyWEF2cWJyMFlwNERZWEluTGhEVnZpRDlH?oc=5",
-   "fecha": "2027-01-01T17:43",
-   "equipo": "Espanyol",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
    "titulo": "El Real Madrid podría utilizar la lesión de Endrick para fichar",
    "fuente": "Mundo Deportivo",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM01jN3I5Y2ktU2E4T1VyMW1UMG1id1RxdTFSUmQ0OVFTTUNzRUpzZUZBRVFQQjZuS1B1MnpFTS1xN09QZ2dfZnJ4Zm83UmtCVzZxQjhEQ2pQaGxDYmYwVnZ0RG14aTB0TGg4b3BaMUhOQnNOUnUxems2NXZFNVNVVjF2THJNXzQ0UmxrQ0RVQmhqSVYxOWlsVE02NWI4SF9IT0QxSVV2MGk0UldpTGFTbk9yVkZpajBu0gHGAUFVX3lxTE9PLWdnc2JjOEItWi12aG93VlhkV1ktZkxjOWdXenRzY3R2S2N0UzJya1lkZG5rSTZSUzdmaEtJajVISlJ3SWoxTV8xZURLNl9LZ2NWOVY5bkpFMWp3dWZDLXpNNURJZHozclFiWmYzbUtLa294WjZ2cTJpRFdaalNwd0tqRkYyV0xQMlRrc0k0Ums1eDdKTXNVQk1CMXlWX1l1UnBqWUhINVllZF9qWlpvR3V3QUxqVGU4VXcxQ0psaWZjME1qUQ?oc=5",
@@ -5727,16 +5761,6 @@
    ]
   },
   {
-   "titulo": "Flick confirma que Joan y Eric Garcia estarán disponibles para el derbi",
-   "fuente": "SPORT",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUxZMmRlMmZMVktJX3FLN3MzSWFNdUZJYVNzWG1ueTU2YWJPWmZLZHUwVHdpTjIxNDZvaXFXWmZCOEhLS2xhSkhnUFJwLU1yYlJGbE0yQ1EtT0toOEhBQnotUXdaM0NtbUhfZlY0N2I2bjViSFE1SmctallxeFVfRVEwbjByMDDSAYcBQVVfeXFMTWZQY1piUlMxQld2aUhYbldEaEgwbXVHMzZEZWlmT2xnR0Y1eWV2Tk9Pd09Hb1pRSmdJN1NjcHR3SDRMbTcwMGwzcTY3R3J5UFZMamlMMlRNcEM0bzc1RmNWcWxGWmItRHRXSGFya0JRRF9JUzMxT0txSjRCcFZ5TjVDRWV6SHZR?oc=5",
-   "fecha": "2027-01-01T14:18",
-   "equipo": "Barcelona",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
    "titulo": "Una ausencia inesperada en el Barcelona siembra dudas antes del derbi",
    "fuente": "Yahoo",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJncUVPdDZWckZraE9UTk0zQXc1Y2lKVTlQVzI4dkJYTVI3U0g5RzFtcmhIeWVOb3VxRzNqVDYxUjBUT2RfWVpSRlJFNzZpcWZIWXVQNzhLTTk4RElKekExSnRSWGVIdmxVbmtYbjJ1c01JQlV4OWZfZFJZODJlTmMwcTI2QVZfdDRhV0xoY2t5cmYtVTNLUVZKbzJrRlJPaEE?oc=5",
@@ -5754,6 +5778,16 @@
    "equipo": "Barcelona",
    "tipos": [
     "baja",
+    "motivacion"
+   ]
+  },
+  {
+   "titulo": "Hansi Flick: \"Eric, Joan y Lamine Yamal están disponibles para el derbi\"",
+   "fuente": "FC Barcelona",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOUFZSWpuTUhoeVNaSUpvRzNkX1UzVkY4VmQ2NXlleWZNdHZQLVM0UThDdDZUdjVFX0ZDNWlrbkZnaW9hMDZrQ2pxODR6V3NlWTBkb1J4Z2FkbGw4OURyVkZqUXZmMGFGTUVCSS1NZ3d5YjFPSjVWdnpISG5kNllCZ19SWEdnd3FjQ0dkcVRWTndybDlFamZ0Q3JHQnZ0SEc0alIxYjA1M1VlWllFck4tN3hOX2lPZ2h3WmtvZUdIcVlvWnM1ZENGNjdPUzU4cE9yUUE?oc=5",
+   "fecha": "2027-01-01T05:32",
+   "equipo": "Barcelona",
+   "tipos": [
     "motivacion"
    ]
   }
@@ -5810,6 +5844,14 @@
    ]
   },
   {
+   "titulo": "Arrancó el fútbol en 2027: todos los resultados de los primeros encuentros del año",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXNWZ1hMVUQ0YWJfcE9lVmFLYlFrUzNWWnFLVmFYQkE5cVlBM3piMnBzbUdTTld5RFFzRUNtTFZsM1lzdTNZTEs4WjJEYWM2Q0Z1bi1jVlJSY2s4VF9MUDdlLVBERHIzd3hvaFh3M0p5QWRvMEZhamdkNmhydXZhdERXN2xuNEVIbV9KVDJ0WktNYTdFMmlFeGhlZU4tVFRVdG1idkNiM1RTeDVIaXJRS2pINVNzTnA4bVQ1Ync2c1g2YnBZQXpYNVk1ZkNyTXFXVGMw0gHYAUFVX3lxTE96NkRyZDRaZ3ZxbW5VSXE1TDZCMzZGc0xCdVVyNjhzYWVjU0hTY3dPR295aFFxdkoxUHdpTlU0UzVBTmI1ZmplNnQ3ajB3blJmb09waHBENnJMNWF0MXd4WXYxd3RmM2pvR09hQWIyaGdpUkxUZXlpTmNfelROYmpTZ3pJUmljaGZQMzRDYTFiS3JhTFlTRWVZM0NndE1sYVdpcnFrcFJJZFpkWVVBLVFzRTZUMGxwNWdacy1HWlBKZS1EbGN1M0FLTGs0Vk50U3NwZU5MdW9Hbw?oc=5",
+   "fecha": "2027-01-01T22:59",
+   "equipo": "Southampton",
+   "tipos": []
+  },
+  {
    "titulo": "Barry-Murphy, sobre el Cardiff: \"Teníamos 12 jugadores senior, es claro que necesitamos ayuda\"",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RSDNYQWN5a2I3U3QyWGJlT0NkSDNLNzRGR1FyOEotUDhDdU9KOS03S2lOZjlVdXZvS1hXM2J6UmRKQlRYd0RuLXhsVzF3Tnc?oc=5",
@@ -5862,7 +5904,7 @@
    "fuente": "ESPN Ecuador",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41OWVpeHFYRDhDeHJTdlhJc2xlZlItNUZXMlRLN3djT2prb3VqREFTNUJvOEFWQTNqa3hBOWhmM1Z4Mjl1eU9BZVhDaDl6eTgxaGF1YTA5YnZUbEZJMnZhcU1JaUJhU1NLczFMQU40bkgxaHEzNEJ3elJaWmV1Zw?oc=5",
    "fecha": "2027-01-01T16:40",
-   "equipo": "Cardiff",
+   "equipo": "Southampton",
    "tipos": []
   },
   {
@@ -5914,22 +5956,6 @@
    "tipos": []
   },
   {
-   "titulo": "JustWatch - The Streaming Guide",
-   "fuente": "JustWatch",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEpBendZRjdDMDhJVVc3cXBJZG9wTExwRGNXdS1hYmRCb2pXSks5dHpoRGpIX2Q3cEExeXkySmNPQzEzaTNZNUlRLXdzQjVxT0hvY0I3LTlGSnpwaXMyVTdSWnFfUGZEZ0NnTkZZaUZZeEh5eHZ6T3lneUxRTFRZLXhLOWhZOGIzYWlz?oc=5",
-   "fecha": "2026-12-31T22:00",
-   "equipo": "Southampton",
-   "tipos": []
-  },
-  {
-   "titulo": "Souček celebra 300 partidos con West Ham con doblete en el 3-0 ante Southampton",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ycFlieVJ3YTY2a3htSlN0NHFvQ0pFbjZMdjY2NWw1aHhkM3k0Ujk4STVKZ1pHc2pKdHQ0NVJoSmpzWFFFWU9HazdoUU5Ua1k?oc=5",
-   "fecha": "2026-12-31T20:03",
-   "equipo": "Southampton",
-   "tipos": []
-  },
-  {
    "titulo": "UWIC Inter Cardiff vs Barry Town United (4-0): Doblete de Jasper Payne",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12dWdrUjVkOHE5S2lzbzByTnhSc3RqZDZnSFNFbHpsZVd3TThac0tWRU1QeUlTazRLZ0VWdkNuc2xPbnQ5VDJvbm1pdi14T0h6ZFYw?oc=5",
@@ -5956,6 +5982,26 @@
  ],
  "1550255": [
   {
+   "titulo": "TMW: Parma enfrenta duelos clave por el descenso en enero y cierra dos fichajes",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBckRoenFWZExLVy1YXzdQTWN5YU9GYUhhb1A2SFBYc2FhQjZlN2tZSE1SZE5jaEpXM0F6S2JsRGFZU3plbFRDWTZRWnFISWhDSWN5ZEdvMA?oc=5",
+   "fecha": "2027-01-01T23:23",
+   "equipo": "Venezia",
+   "tipos": [
+    "motivacion"
+   ]
+  },
+  {
+   "titulo": "Agenda fútbol del fin de semana del 2 al 3 de enero: así se jugará en Europa la primera jornada del 2027",
+   "fuente": "Radioacktiva.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFF4Yks2bHJzdEtIQlJzNnZfdzB0QS1hSThQbG1hakhrOW9hNTg5QkotQmVLeFVEcEFnZk9RelVRZVBfa1FiUFg5S2tfNVIwcHIxNnBWUHdPdzl0OUVNblZoTUJfbWx1SHBhXzAweXlXX1h1TzFhYS05WE9IT0wxdy1uZzNsbUhMbmFGOTlnRmtDN3dFZGE5RHJVOFpJUlM1enlBci0xZXZ3Z2ZoYS05T1Q4T1ZLUUVBVy03THFTSm5fT2NpQ1dlUWl6a3FIVGxrN1VlUzFqak1JMi1VUFFaZzZpTdIB6AFBVV95cUxOZGQ4MXU0Vk1TMjRTLTlBcmMwZGxPRzI3Q3h0cXZZeDJGTlJscTdjdWVicEtmWnNjX1VtMGdlNWJzdGp6ckJJZXRmZ29RWUdsa1VlZmdSaHFzX0w3NnRzYXF2dGxwcTA4U25kcFpnZnIxU2JkUXhreWRpbzVvSFUzamRibXFBMVYzNHBleWpfNXlzOUs0c2VDOWpzS0Q1YnFVTnNSUXN1aFdJSWplNFFxS3JoMXc3dXVkaExnME1JV1JwQVNpS3ZpZENLTUNhd3VqOHFQeXo4VThxWTZTQTY2SXktd2NkdWZ1?oc=5",
+   "fecha": "2027-01-01T21:25",
+   "equipo": "Venezia",
+   "tipos": [
+    "campo"
+   ]
+  },
+  {
    "titulo": "Di Marzio: Torino volverá a hablar con Bologna por Gvidas Gineitis y está interesado en dos de sus juveniles",
    "fuente": "AllFootball",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTGpOd1NnNFRjVEt3dmYzM05XRDNsck0xNEtPc3oybU5EUF9OM0FmdUxfYjFkcVZ0R2pEMW1OaFctcXVXZVhjRms3ZGFYRzZDcnQyODd6QXJ2TDBIN2JKUnRRRGJjUFBkTWxaWlVUUmNINWlpWXZvUmJCNXkwVW1VNmx3Qks4ZHRfUmt3d3dmWQ?oc=5",
@@ -5974,6 +6020,56 @@
    "tipos": [
     "vuelve"
    ]
+  },
+  {
+   "titulo": "Torino-Venezia, sábado en la Serie A: el Torino llega con 5 bajas",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHZaeHFlZHh1NTNPemhEMTdqdzduX2I5WXl5cVlyUmE3bW5OYjd0bm5BMkZXRVJjV0xvZ2kyd1hWTUlnb1c2VjJ5aUNKOUM5TlFjaWhUaGNObmRZb1phaGJOZWtiZ2hBX2pvR0ZZYTUtckViTkhGNE9mWmRPbmN0LUhBS25LeGJnZDlUWWVZLTFsZ3owVHptVU1uc0d0TWRyWlhHMF9DaUE?oc=5",
+   "fecha": "2027-01-01T17:10",
+   "equipo": "Torino",
+   "tipos": [
+    "baja"
+   ]
+  },
+  {
+   "titulo": "Atalanta: siete partidos en 29 días y solo 3 días de descanso ante la Roma de Gasperini",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zemxPb0J1YnVyUTJCeVNHMHJnSUF3NS1mbHpHbFd5TkFuSkQwQ0g1dW1IellrdTM5YmFRcm44UHlDaFd1b2doMWJmcnZvNms?oc=5",
+   "fecha": "2027-01-01T23:37",
+   "equipo": "Torino",
+   "tipos": []
+  },
+  {
+   "titulo": "Auxerre, el mejor colocado para fichar a Zakaria Aboukhlal como cedido, con interés de Rennes y Cagliari",
+   "fuente": "Elbotola",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xdmhsV3c3ZzhydDJ3Si1DMWpnb2ozWmd2T0RHMlBDb2RQSnFyS0hqcUVydDZTQVdvRXlYelNRX1R1a2tRWWpiRnp3aFlpd1Zxb3h3M0sxcUVpdkZsd3BneVZENE9zTU5GN2pPR3pn?oc=5",
+   "fecha": "2027-01-01T23:17",
+   "equipo": "Torino",
+   "tipos": []
+  },
+  {
+   "titulo": "La frase de Lionel Messi que define su éxito en el futbol: “Tienes que luchar para alcanzar tus sueños. Tienes que sacrificarte y trabajar duro para ello”",
+   "fuente": "TV Azteca",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWjN6WHF5RzJUSzgyV0g1ZmdST0ljNU9QQm9VMHdEX3Z6bnVqeFhqRlVoSEpXM1VqeHM4SDhUNnRFMmVRay1lNkNDczhsQ0FJeVd4cWRyLUxFcW03WFI0MXdlWmpwZ2R6QnZmXy1Tc2k0dXN2ZlNheHc4TlUwXzBBQTdWWktmVndvMnFtczlUNGZhOWZtNno0MzhXTTZJS3dnb01KVll0ZmluY3p6dlJuSlhQdG1vbmplNVBUNGpMRzBFM0VobTlnVzRySUs0My1VS3I2czNBa053SExPMHY2UGFHM25RaGF4cEdWd0libGNDY2pZVEhGbmtMaXNSbGpsV1lYZGh6ZUpGdGhRMnFWbnBfQzEzTWRIV3M0?oc=5",
+   "fecha": "2027-01-01T23:12",
+   "equipo": "Torino",
+   "tipos": []
+  },
+  {
+   "titulo": "Diez jóvenes talentos que podrían conquistar el fútbol europeo en 2027",
+   "fuente": "beIN SPORTS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2k1bm93cjREcTFUSFIxSmhCOGRZOWJnelYxa0J0V085T3VqUV9DMHBSY2lSLTJ2MkZxc1VWZHJYSGJLVS1Xb0pfaGkxR3pGY0FaMmt2c3llX3JPMjF2VHFNTmVMSUVEOWJYOTBNMGZWZWNZZzBJX2FEN3NJZ1ZxcmttbUdmalQ2UTFKS0IxVklLNGtzS2NvX1FFdnZoTlNVWkJndTNqOEM0N2o4ei1YUXZMcVVYbUtYZC1yS3E0ZUdfdDFoN2FyUGdwZXJyUDA?oc=5",
+   "fecha": "2027-01-01T22:34",
+   "equipo": "Venezia",
+   "tipos": []
+  },
+  {
+   "titulo": "Cruz Azul y todos los CLUBES de la Liga BBVA MX que tendrán partidos de Leagues Cup 2027 en México",
+   "fuente": "TV Azteca",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQanlTY2tGZTA4TzBER19mUDgzbzJTZ2ljQzY5TnMxcVVObkNhS1B1UDg5VGxlUy1Hbk5OQjBVQzhUbUZZSkJRNW92bjJTXzVaOHZIVUVhOWNzcjNPeWthUU1Tb283al82Z1hMd0xNRVhvOEZjd3dDLWpzeGUyazNBRHpudUNZRHIxRVRKcWxuSEIza1p4VUVMbUVaV3NPS0k4YnVWaWsxdG0xa0g4N3k5bnRvZlFOYXNPYV9iWmtRNDhkVGN1SjJTaFFkclVObFlwQUtISF9B?oc=5",
+   "fecha": "2027-01-01T21:57",
+   "equipo": "Torino",
+   "tipos": []
   },
   {
    "titulo": "Cinco jugadores de Real Betis y Sevilla ya pueden negociar con otro equipo | Zona Mixta",
@@ -6040,59 +6136,11 @@
    "tipos": []
   },
   {
-   "titulo": "Luca Gentili muere a los 54 años: exguardameta del Bari y antiguo compañero de Zvonimir Boban",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1BfZkZBUU92ZlZhbHpKcDc3QTNZLXR0U2dUbjN0ZjNxeGRYbkdhUkRSMmlXOEw4VjZRUUlwRXhjX2QyMGpqbV9fMXkxNWN1WER2aEQxMmphUU4wOVdqZkpsSGktTklsQlM4enhCSEhVMl8xUmZIRG1jdFBOLVRwTi1ObnlHdUJBbGpBZ0o4YmNhOEIyR2QtX2RaWFB0RWVkbENZbjdvY2FFcDFzd2R5dUs1bWl5ejBRYkJ3?oc=5",
-   "fecha": "2027-01-01T18:14",
-   "equipo": "Torino",
-   "tipos": []
-  },
-  {
    "titulo": "Di Marzio: Vicenza cierra el fichaje del mediocampista del Parma Abdou-Salam Konate",
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaM2NUbW5VS2hxdkVkeWFjMzNOZXUzN21mTXRndFREcFFINmh4UE9KRnR2ZVprMi1yZkwwUnZqTWlseWxoTlZJV2plcGp1RXdEX2hmcmpiSQ?oc=5",
    "fecha": "2027-01-01T17:47",
    "equipo": "Venezia",
-   "tipos": []
-  },
-  {
-   "titulo": "Federico Chiesa podría dejar el Liverpool en el mercado de enero",
-   "fuente": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUVY1SWZaN2JnV2dfQWw5SkNBM080VTY3azFtclNNNXpaWmxtUExUMGd6a1JNUTJjMmhDQWpQQUFXS1hxbE5RT21hdU9CVVZvc0RTY1Nnckt3ZWlyWTJ3UDZoUWJWSDN5OUdWR3BsSkhwUWVlNkprUmJROUJSWTQ2dkRaeXRqcGpneWFCV0pSQ1NMQWl3cXlqcERLbEdGWVh6QnBHelFjNWE2dGE3aWhkQ3VMdEFlRVRPLXpr?oc=5",
-   "fecha": "2027-01-01T17:09",
-   "equipo": "Torino",
-   "tipos": []
-  },
-  {
-   "titulo": "TuttoJuve: Juventus está dispuesta a dejar salir a Lloyd Kelly por menos de €40 millones",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wWW9IaDk0ZWVlV0RKOF9uWWI2Ykd0WEkzWkhKSHJTU3lpbm90dWtDMVlJNi1JblJOVHc3UUUxandUU3ZNcnFiR1hXcm9samhhb0dnMjV1Zw?oc=5",
-   "fecha": "2027-01-01T16:40",
-   "equipo": "Torino",
-   "tipos": []
-  },
-  {
-   "titulo": "Davide Nicola: Sohm vuelve al grupo del Venezia antes del Torino",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXUyNWdvRkFjbnI3YmFrRFdtRUFJWVNNSTEwZlo2Y0xNQVg4NnBZR3dRY19QUkRHTzMwdG42MFhwQnY1TVI3c0IxdklndWpXZ0lhZ3hOeUFkT1lZT0toV1lXT1NWcE92SWxMNUZwbmxtcjFaNkV5eEdxU0VwZ0JfT0pCWDNRSW54eVdvbzdDQ3YxZVRxazl0djFxTVhCanE3c2N5SWtIa00?oc=5",
-   "fecha": "2027-01-01T15:00",
-   "equipo": "Venezia",
-   "tipos": []
-  },
-  {
-   "titulo": "Di Marzio: Torino retomará charlas por Gineitis con Bologna y sigue a dos jóvenes",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SRzhmMTIzMFhlMTR6YzVjTFdIRUw5aHIzN0k0QXhLUHBFd0tZRkFST3h5a2FrZWE4NHdkX0Z2QjRNUXJuWlhmOTBweUFhdW1NaW5iRUVRcw?oc=5",
-   "fecha": "2027-01-01T14:49",
-   "equipo": "Torino",
-   "tipos": []
-  },
-  {
-   "titulo": "Cómo comprar entradas para el Lecce-Torino: precios, datos del partido, venta de última hora y más",
-   "fuente": "Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYnE3LXpRQWJCOHMzU3pZV1k3OUJPSXh6Wjhob3BHd2hFWHAyeG9pR25tZ1NwQWpUMVNZRXFlQ3hLQ2Z1SXA2b3JSY0VOWVhITEd0bFhyb3J2cXZNbEhBNmlPelhMTjdXZUJDMHdCb1FGZ1o0amRNUl9WeFcwZ3hIVTlzaFR2Ymt3YVE0MjJadFNyS3Rfd3lmMHgxbzF4U3JtZG5uM0pFdHJjVFBabTJIMnFIREkxSHVWRlpNM3BZVUo4aldUZ2JheTJTMTBqTjBldXdNSVNSWDBoVUh1V0JrdXRNVFRWYXNnYjd6N28wUEM4ZkliMWg4cQ?oc=5",
-   "fecha": "2027-01-01T14:47",
-   "equipo": "Torino",
    "tipos": []
   },
   {
@@ -6120,39 +6168,33 @@
    "tipos": []
   },
   {
-   "titulo": "CorSport: solo 12.2% de los goles de Roma son de balón parado, segundo peor de la Serie A",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PMmVBTGQ5MFAtV3RTVllubmJOLUE3cG0xd3I0RGhQbWxVWE80NVZyS25EVC1XTkswUW1WdlFyZzBONzZLZm16RFlWeUZneEEyY0FxS3M1bw?oc=5",
-   "fecha": "2027-01-01T11:00",
+   "titulo": "Monza vs. Milan, todo lo que tenés que saber del duelo",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFVZdG1uVS1qYXRZTmg3TlBidGJEQ0QzM0tJdXZ1cjJCMjFzZVNYRllhNTN6WE00NklRZTIxd1lMd01KVElWa25xZUNjY3FSZXVWX2U0NFpPNEZpMkJsaHF1TExmNWJkOFdadGpjTzlia0hOSE5Qb0xMMnd0a1RZOGp2cWxZZl8wZ0xNeUgtMmM2Ri14UzBkSUJkOUU3UlhoZWEyems5MGMxS2Vhb0400gG0AUFVX3lxTE9CUi1DNkNBUjJ1b0hXYl9OYzUwNnl3LUIyUWhRZ1lFRF9RUmFiTS1mejktWUQ2TGdhMEp5ekJIbGRoUkRIOVRlRFhVZ212aUZZM1Y0dDBROEVFdGxXWTk5Uk5tUFdxcmFVN3RCcG9UTEN1WU16QnVPdURhOFhsVUF0aDQwT243TkQ2ZW8zajc2SVMtdFFYV2hBY3JVREZzTEtZY0ZLVFdLSTV4NXh1QjQzSFF1MQ?oc=5",
+   "fecha": "2027-01-01T11:38",
    "equipo": "Venezia",
    "tipos": []
   },
   {
-   "titulo": "Atalanta 2026: Elmas marcó al Pafos en 1 minuto y Samardžić eliminó al Dortmund al 98",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlNGVDS054bXFtXzgxSHhxX2tRdUhXQm15bEJMM1VkU0pYa3BpblgyekQ4RWx3OXpOdTgtNVdrR1VZNGFYVVZabkVkNFF2cE0?oc=5",
-   "fecha": "2027-01-01T08:02",
-   "equipo": "Venezia",
-   "tipos": []
-  },
-  {
-   "titulo": "Venezia cierra 98 millones con J.P. Morgan para su nuevo estadio",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmxZTDJjaDlHMHdwSmE0ektaYjVDZlhvWkcza2VDYVJHNnVmY0lZMXJJcUN2ZXJ6M1cxVjBvTFZUeXFSUG44VHc2UXdjTS0tRDhPck5oS3VHbEZWTEV0QTVXMUpGczdNNXlQVmlMakdtV09oQlhRZlVmLUlrV3EwY3ozSk5NYy1YdzdObFBSRUtkQUNYZW1fdzFHSWd3dmk2Ym1aTEZrdHo?oc=5",
-   "fecha": "2026-12-31T23:27",
-   "equipo": "Venezia",
-   "tipos": []
-  },
-  {
-   "titulo": "Medios italianos: Samuele Ricci, cedido por el Milan, nunca ha jugado un partido completo esta temporada en el Como",
-   "fuente": "AllFootball",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1Q2SldKWHl2WFF3QVpYOUxXYmxPUmFnZWxENWYwVENGd1MtUkZsMWF0T1JGZWh0ejZkLVlKY2NTNmNLdWtZYXVEQ1VxbWJScWhCSGU4U1hWOW91aWZGb1hOWmREdGkxMzlWamZRNWpuUzFRZ1kwMm4xMkczT0ZNbkNxaG5OcmpSLUZpMDZIakRXd09vNVM0?oc=5",
-   "fecha": "2026-12-31T23:09",
+   "titulo": "Roma vs. Frosinone, todo lo que tenés que saber del duelo",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFVfbk0xU2U2VlBHaXpVNUg0WXFCa29lUEY3UmNoN1kyQXkwMFhXQzNTNXlIMjRGVVk4eTZSZEdFTnFRT3VGNWZvOHhOQ01iNml5Y1lMdXpRWHFJSG9LSGd0LWF1S3JFU1pSNHk3eWZhZ0J3SGtzM2JadVFkTzBva1FPRzF0a3J2UGJuWDZFbWg2MVZ6aDNlQnZ0aEFMUTE4LWkwOTg1a2xqNTZINGVRc3JxNNIBuAFBVV95cUxOREZuTDY3RS1HRWlxQlJiQXQwTDdCSXpJOHZfRmIyRFQzM1NtMmlNN1h2VGJoam5fZ2NoMmxNMVhSeGo3Rm9zOExMVmI3NzlIT3pJVUU0RkVzUURwell3YUxjSm5YQ0FOa0R6ekdxaXViS3gxSDVHZGxZdmIwMlVNV0pYNDhFbGNCNlFQakJuSnlJT1BSOTVYRDJaM3pQbTdLOUlteUZySEc2TjV2YzVCZkd6cXZMUDBV?oc=5",
+   "fecha": "2027-01-01T11:28",
    "equipo": "Venezia",
    "tipos": []
   }
  ],
  "1552858": [
+  {
+   "titulo": "Lorient-Auxerre, sábado en la Ligue 1: el Auxerre tiene cuatro bajas",
+   "fuente": "Tu Futbolero",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX2FDdm02VmNYLVlVQjlodUlaUlhCSG5RNTdBbDdvV3pvUWQxcGFuOXZzbmpSZFVqTlZRSndVMkk4WlVjSkN0SmdzbWt3LTRqUzNZRFpkNnFLeDhqeE41eFFPZXJkeEw0anFWWUJzdTJTcHAyTXpMUDlhS3RmcGp4VnlxWmU3QUZiTHdCOGdQc0x4T2xnbE1VNnBWSTZ0cHZZYnRlaFd1ZDc?oc=5",
+   "fecha": "2027-01-01T23:08",
+   "equipo": "Lorient",
+   "tipos": [
+    "baja"
+   ]
+  },
   {
    "titulo": "Bryan Okoh vuelve tras su segunda rotura de ligamento cruzado",
    "fuente": "Tu Futbolero",
@@ -6184,11 +6226,11 @@
    ]
   },
   {
-   "titulo": "Los 10 jugadores más valiosos que pueden firmar con cualquier equipo a partir de hoy",
-   "fuente": "Fichajes.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQREZ0NjNkTndqeVp5VWoxQk4yeDZvNThxeWVhQnhtcjVYdVQ3YkREUHN6VndDUDFBeDhfZUFkRlE5c3dEQlZxSVJzM0xrNmNpSGdlWERZQU5lTlVINTBiblJELUJoU3A3U0Jndm1BVkFxZC1YMDIxVldjYXVFWExiRFJnNkVtdWhnQy10djlQUHJxLXNqN2VTc0l4VVNkUG1OTXVZNXZYQjE3RVBnR3N5ZlJIQ1EweDg4VjZFNWFBSGpYbHU0MXc1SA?oc=5",
-   "fecha": "2027-01-01T22:14",
-   "equipo": "Lorient",
+   "titulo": "Auxerre, el mejor colocado para fichar a Zakaria Aboukhlal como cedido, con interés de Rennes y Cagliari",
+   "fuente": "Elbotola",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xdmhsV3c3ZzhydDJ3Si1DMWpnb2ozWmd2T0RHMlBDb2RQSnFyS0hqcUVydDZTQVdvRXlYelNRX1R1a2tRWWpiRnp3aFlpd1Zxb3h3M0sxcUVpdkZsd3BneVZENE9zTU5GN2pPR3pn?oc=5",
+   "fecha": "2027-01-01T23:17",
+   "equipo": "Auxerre",
    "tipos": []
   },
   {
@@ -6204,14 +6246,6 @@
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ObVNGYTB5NGh5OVE4dnFEeFFtQ0FBTDBvTFE5bzBtYmE1LUFWM2dXNjd4LWh4VEp4cUd0bFUydUhIcHFVZ1FsSms4MTc?oc=5",
    "fecha": "2027-01-01T17:56",
-   "equipo": "Auxerre",
-   "tipos": []
-  },
-  {
-   "titulo": "Matarazzo pide a la Real Sociedad dar un paso adelante en 2027",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yYllQVGF0QjNWMTFCX011MDE4c1VyS0pQOTF5Z2g5d3ZQbDQ1Nl96Y2xORHBXeEpCQzhGaXR6YUxwaTFtT3hTQ1R2RGI?oc=5",
-   "fecha": "2027-01-01T17:51",
    "equipo": "Auxerre",
    "tipos": []
   },
@@ -6256,14 +6290,6 @@
    "tipos": []
   },
   {
-   "titulo": "Pogba se entrena con Choupo-Moting a la espera de un nuevo destino en 2027",
-   "fuente": "jadwallive.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CVDh1eFdlNE1EejJhdV9pTGpldXFDMlI5VXhtcGt5eDA3ZXI3YVRvNWxRcHhlRHVSYWYyc2UwUlVJMzFwQ18xLWtINEc?oc=5",
-   "fecha": "2027-01-01T17:21",
-   "equipo": "Auxerre",
-   "tipos": []
-  },
-  {
    "titulo": "Monfils rompe su silencio tras separarse de Svitolina",
    "fuente": "jadwallive.com",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Ma3kzODYyR2hLb2tEY0M2UkNDcGdwcFFiTGJmV2tkZl90T2tKZTJiVF9iTmtKMTZ3M0pWLUpmZkJBbjItQ0YwT0ZfaEU?oc=5",
@@ -6288,10 +6314,18 @@
    "tipos": []
   },
   {
-   "titulo": "Liga de Francia: Por la fecha 15, Mónaco recibirá a Nice",
-   "fuente": "RPP Noticias",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkRKRkQyV21rVWZHMmNUR1RsLTNEV0pBZ2lSakppQkR6Y3VsdmdZRmc1UkRmQ0JGdGtRQ0Nua3pNdlNOU0x3UEdCamo5Z0lHN3lJd0tiMVlzQXBpM3hQZGthNlBHY2d4VUo4MU5LMnd6SUsxY0JQdUpReUo3NHJxRG1wWFhhX2FzNmFvQnRtMzFOdHREQUd3U3BMcWEzeU5qQjRfYUM5SUhZdS1PZWg4MFJkeFY?oc=5",
-   "fecha": "2027-01-01T16:09",
+   "titulo": "El ataque del Al Hilal trae malos recuerdos a Postecoglou",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAydjEzLWl1Vm04bHlKWlZDT2FKMFpwVGtaRlFFdnVLWGNNNG1KdllCQW1BT0pUZ2Myc09DUnlEZ1ZWVXFtU3g4RnZwV18?oc=5",
+   "fecha": "2027-01-01T14:07",
+   "equipo": "Auxerre",
+   "tipos": []
+  },
+  {
+   "titulo": "Bengals remontan a Ravens en la prórroga y ganan su división",
+   "fuente": "jadwallive.com",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RdWF6b1lMeTFSc1NHQ2dtaDFnUU1ZbmQwTEVkWFpXb3NEOWlCTlJ3OWRxdEFyd3VvSmktY1U5SlpoSEJfajNjcFpnamk?oc=5",
+   "fecha": "2027-01-01T13:54",
    "equipo": "Auxerre",
    "tipos": []
   },
@@ -6316,6 +6350,14 @@
    "fuente": "懂球帝",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSeFp2OWF2NkJfSDhURUdoYU9YdmFvN2tyVDYySTdZRkZ6dThYSlNtck4tTktYbFI2c3hWcEc2QWtvbHRYbldhQWtoYl9kTnhYZUhjMnJJUQ?oc=5",
    "fecha": "2026-12-31T23:09",
+   "equipo": "Lorient",
+   "tipos": []
+  },
+  {
+   "titulo": "Ligue 1 2026/2027 ⚽ Tabla ▹ Partidos ▹ Resultados ▹ Noticias",
+   "fuente": "Tribuna.com",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90eVdwUFV3UDQ5TlExazNoSjRuZHpSTzNKM3JFaEctc093UDBrRVpCX29rQkdNckp3VFc4ejM0MmhpNVYzMEZjMWROcVYyZmc?oc=5",
+   "fecha": "2026-12-31T21:57",
    "equipo": "Lorient",
    "tipos": []
   },
