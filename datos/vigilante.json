@@ -105,7 +105,8 @@
   "bucle-avisos-2027010105": "2027-01-01T05:08",
   "bucle-avisos-2027010106": "2027-01-01T06:01",
   "bucle-avisos-2027010107": "2027-01-01T07:00",
-  "prohibido-2027-01-01-pick-seguro": "2027-01-01T07:11"
+  "prohibido-2027-01-01-pick-seguro": "2027-01-01T07:11",
+  "bucle-avisos-2027010108": "2027-01-01T08:02"
  },
  "abiertos": [
   {
@@ -113,8 +114,8 @@
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 6.5): Pick que nos gusta mucho para hoy 👀"
   },
   {
-   "clave": "bucle-avisos-2027010107",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2027010108",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "escalon-2026-12-28",
@@ -125,8 +126,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-01T07:51",
+ "revisado": "2027-01-01T08:02",
  "historial": [
+  {
+   "hora": "2027-01-01T08:02",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2027010108"
+  },
   {
    "hora": "2027-01-01T07:11",
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 6.5): Pick que nos gusta mucho para hoy 👀",
@@ -421,11 +427,6 @@
    "hora": "2026-12-30T04:03",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026123004"
-  },
-  {
-   "hora": "2026-12-30T03:53",
-   "t": "🪜 El escalón del 28/12 lleva más de 30 h sin resultado de alguna pata: hay que mirarlo a mano (datos/escalera.json)",
-   "k": "escalon-2026-12-28"
   }
  ]
 }
