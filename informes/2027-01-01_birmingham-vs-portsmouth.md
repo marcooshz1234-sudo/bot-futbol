@@ -1,10 +1,90 @@
 # Birmingham – Portsmouth
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** X **3.86**  ·  1 **1.74**  ·  2 **5.05**
+- **Doble oportunidad:** 12 **1.25**  ·  X2 **2.10**  ·  1X **1.18**
+- **Ambos marcan:** Sí **1.90**  ·  No **1.80**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.33** · menos **3.40**
+    - 2,5: más **2.00** · menos **1.80**
+    - 3,5: más **3.50** · menos **1.30**
+    - 4,5: más **6.50** · menos **1.11**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Goles del visitante:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **4.00** · menos **1.22**
+    - 2,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.05** · menos **11.00**
+    - 6,5: más **1.11** · menos **6.50**
+    - 7,5: más **1.22** · menos **4.00**
+    - 8,5: más **1.40** · menos **2.75**
+    - 9,5: más **1.66** · menos **2.10**
+    - 10: más **1.93** · menos **1.88**
+    - 10,5: más **2.10** · menos **1.66**
+    - 11,5: más **2.75** · menos **1.40**
+    - 12,5: más **3.75** · menos **1.25**
+    - 13,5: más **5.50** · menos **1.14**
+    - 14,5: más **8.00** · menos **1.08**
+    - 15,5: más **12.00** · menos **1.04**
+- **Córners 1X2:** 2 **2.75**  ·  X **8.50**  ·  1 **1.57**
+- **1X2 descanso:** 2 **5.00**  ·  1 **2.30**  ·  X **2.20**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.16**
+- **Both Teams To Score - Second Half:** No **1.25**  ·  Sí **3.75**
+- **To Win Either Half:** 2 **2.75**  ·  1 **1.40**
+- **To Score In Both Halves By Teams:** 2 **6.50**  ·  1 **2.75**
+- **Win Both Halves:** 1 **5.00**  ·  2 **21.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.06** · menos **8.00**
+    - 3,5: más **1.20** · menos **4.00**
+    - 4,5: más **1.44** · menos **2.62**
+    - 5,5: más **1.83** · menos **1.83**
+    - 6,5: más **2.50** · menos **1.50**
+    - 7,5: más **3.60** · menos **1.25**
+    - 8,5: más **5.50** · menos **1.12**
+    - 9,5: más **8.50** · menos **1.06**
+    - 12,5: más **26.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.05** · menos **8.50**
+    - 2,5: más **1.22** · menos **3.75**
+    - 3,5: más **1.57** · menos **2.30**
+    - 4,5: más **2.10** · menos **1.66**
+    - 5,5: más **3.25** · menos **1.33**
+    - 6,5: más **4.75** · menos **1.16**
+    - 7,5: más **8.00** · menos **1.06**
+    - 9,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.36** · menos **3.00**
+    - 4,5: más **1.82** · menos **1.98**
+    - 5,5: más **2.62** · menos **1.44**
+    - 6,5: más **4.00** · menos **1.22**
+    - 7,5: más **7.00** · menos **1.08**
+    - 8,5: más **12.00** · menos **1.04**
+    - 10,5: más **29.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Birmingham (total) | Birmingham en casa | Portsmouth (total) | Portsmouth fuera |

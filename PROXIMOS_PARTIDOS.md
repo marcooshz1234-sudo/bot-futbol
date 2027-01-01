@@ -1,22 +1,22 @@
 # Próximos partidos
 
-_Actualizado el 01/01/2027 07:01 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 01/01/2027 07:46 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Viernes 01/01
 - 13:30 · Championship · [Millwall – Wolves](informes/2027-01-01_millwall-vs-wolves.md)
 - 16:00 · Championship · [Watford – QPR](informes/2027-01-01_watford-vs-qpr.md)
-- 16:00 · Championship · [Southampton – Cardiff](informes/2027-01-01_southampton-vs-cardiff.md)
-- 16:00 · Championship · [Birmingham – Portsmouth](informes/2027-01-01_birmingham-vs-portsmouth.md)
-- 16:00 · Championship · [Bristol City – West Ham](informes/2027-01-01_bristol-city-vs-west-ham.md)
-- 16:00 · Championship · [West Brom – Stoke City](informes/2027-01-01_west-brom-vs-stoke-city.md)
-- 16:00 · Championship · [Derby – Blackburn](informes/2027-01-01_derby-vs-blackburn.md)
-- 16:00 · Championship · [Middlesbrough – Preston](informes/2027-01-01_middlesbrough-vs-preston.md)
-- 16:00 · Championship · [Norwich – Lincoln](informes/2027-01-01_norwich-vs-lincoln.md)
-- 16:00 · Championship · [Swansea – Charlton](informes/2027-01-01_swansea-vs-charlton.md)
-- 16:00 · Championship · [Wrexham – Bolton](informes/2027-01-01_wrexham-vs-bolton.md)
-- 18:30 · Championship · [Burnley – Sheffield Utd](informes/2027-01-01_burnley-vs-sheffield-utd.md)
-- 21:00 · Premier League · [Leeds – Everton](informes/2027-01-01_leeds-vs-everton.md)
+- 16:00 · Championship · [Southampton – Cardiff](informes/2027-01-01_southampton-vs-cardiff.md) · 1X2: 4.10 / 1.95 / 3.54
+- 16:00 · Championship · [Birmingham – Portsmouth](informes/2027-01-01_birmingham-vs-portsmouth.md) · 1X2: 3.86 / 1.74 / 5.05
+- 16:00 · Championship · [Bristol City – West Ham](informes/2027-01-01_bristol-city-vs-west-ham.md) · 1X2: 1.67 / 5.70 / 3.86
+- 16:00 · Championship · [West Brom – Stoke City](informes/2027-01-01_west-brom-vs-stoke-city.md) · 1X2: 2.25 / 3.40 / 3.42
+- 16:00 · Championship · [Derby – Blackburn](informes/2027-01-01_derby-vs-blackburn.md) · 1X2: 3.42 / 2.41 / 3.08
+- 16:00 · Championship · [Middlesbrough – Preston](informes/2027-01-01_middlesbrough-vs-preston.md) · 1X2: 5.60 / 9.80 / 1.33
+- 16:00 · Championship · [Norwich – Lincoln](informes/2027-01-01_norwich-vs-lincoln.md) · 1X2: 1.65 / 5.50 / 4.15
+- 16:00 · Championship · [Swansea – Charlton](informes/2027-01-01_swansea-vs-charlton.md) · 1X2: 6.40 / 1.56 / 4.25
+- 16:00 · Championship · [Wrexham – Bolton](informes/2027-01-01_wrexham-vs-bolton.md) · 1X2: 4.20 / 3.52 / 1.96
+- 18:30 · Championship · [Burnley – Sheffield Utd](informes/2027-01-01_burnley-vs-sheffield-utd.md) · 1X2: 2.29 / 3.42 / 3.32
+- 21:00 · Premier League · [Leeds – Everton](informes/2027-01-01_leeds-vs-everton.md) · 1X2: 5.05 / 1.84 / 3.54
 
 ## Sábado 02/01
 - 12:30 · Serie A · [Cagliari – Genoa](informes/2027-01-02_cagliari-vs-genoa.md)

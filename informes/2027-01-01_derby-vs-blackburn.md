@@ -1,10 +1,58 @@
 # Derby – Blackburn
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España) · Pride Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** X **3.42**  ·  1 **2.41**  ·  2 **3.08**
+- **Doble oportunidad:** 1X **1.36**  ·  X2 **1.57**  ·  12 **1.30**
+- **Ambos marcan:** Sí **1.72**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.28** · menos **3.75**
+    - 2,5: más **1.90** · menos **1.90**
+    - 3,5: más **3.40** · menos **1.33**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Córners más/menos:**
+    - 10: más **1.80** · menos **2.00**
+    - 10,5: más **2.00** · menos **1.72**
+- **Córners 1X2:** 1 **1.80**  ·  2 **2.37**  ·  X **8.00**
+- **1X2 descanso:** 2 **3.50**  ·  1 **3.00**  ·  X **2.20**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 2 **1.90**  ·  1 **1.72**
+- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **4.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.72**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):**
+    - 3,5: más **–** · menos **3.00**
+    - 4,5: más **1.80** · menos **2.00**
+    - 8,5: más **12.00** · menos **–**
+    - 10,5: más **29.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Derby (total) | Derby en casa | Blackburn (total) | Blackburn fuera |

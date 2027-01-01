@@ -1,7 +1,7 @@
 # Genoa – Monza
 **Serie A** · Regular Season - 18 · 05/01/2027 18:30 (hora España) · Stadio Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

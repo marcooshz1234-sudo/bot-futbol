@@ -1,7 +1,7 @@
 # Chelsea – Newcastle
 **Premier League** · Regular Season - 19 · 03/01/2027 15:00 (hora España) · Stamford Bridge
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

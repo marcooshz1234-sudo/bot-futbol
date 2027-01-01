@@ -1,10 +1,54 @@
 # Wrexham – Bolton
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España) · Racecourse Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** 2 **4.20**  ·  X **3.52**  ·  1 **1.96**
+- **Doble oportunidad:** 12 **1.28**  ·  1X **1.25**  ·  X2 **1.83**
+- **Ambos marcan:** No **1.90**  ·  Sí **1.80**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.30** · menos **3.50**
+    - 2,5: más **2.00** · menos **1.80**
+    - 3,5: más **3.50** · menos **1.30**
+    - 4,5: más **6.50** · menos **1.11**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.72**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 9,5: más **1.80** · menos **–**
+- **Córners 1X2:** 2 **2.62**  ·  1 **1.61**  ·  X **8.00**
+- **1X2 descanso:** X **2.20**  ·  2 **4.33**  ·  1 **2.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 2 **2.37**  ·  1 **1.53**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **5.50**
+- **Win Both Halves:** 1 **6.00**  ·  2 **15.00**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.72**
+- **Away Corners Over/Under:**
+    - 4,5: más **2.20** · menos **1.61**
+- **Total Corners (1st Half):**
+    - 4,5: más **1.95** · menos **1.85**
+    - 5,5: más **2.87** · menos **–**
 
 ## Estadísticas de equipo
 | | Wrexham (total) | Wrexham en casa | Bolton (total) | Bolton fuera |

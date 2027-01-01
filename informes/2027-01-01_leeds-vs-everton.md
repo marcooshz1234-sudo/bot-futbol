@@ -1,10 +1,87 @@
 # Leeds – Everton
 **Premier League** · Regular Season - 19 · 01/01/2027 21:00 (hora España) · Elland Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** 2 **5.05**  ·  1 **1.84**  ·  X **3.54**
+- **Doble oportunidad:** 12 **1.28**  ·  1X **1.18**  ·  X2 **1.95**
+- **Ambos marcan:** No **1.80**  ·  Sí **1.95**
+- **Goles más/menos:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.20** · menos **1.66**
+    - 3,5: más **4.00** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.90** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.06** · menos **10.00**
+    - 6,5: más **1.12** · menos **6.00**
+    - 7,5: más **1.25** · menos **3.75**
+    - 8,5: más **1.44** · menos **2.62**
+    - 9,5: más **1.80** · menos **1.90**
+    - 10,5: más **2.25** · menos **1.57**
+    - 11,5: más **3.00** · menos **1.36**
+    - 12,5: más **4.33** · menos **1.20**
+    - 13,5: más **6.00** · menos **1.12**
+    - 14,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** X **8.50**  ·  2 **3.00**  ·  1 **1.50**
+- **1X2 descanso:** 1 **2.50**  ·  X **2.10**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** No **1.14**  ·  Sí **5.50**
+- **Both Teams To Score - Second Half:** No **1.25**  ·  Sí **3.75**
+- **To Win Either Half:** 1 **1.50**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **7.00**
+- **Win Both Halves:** 2 **19.00**  ·  1 **5.50**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.06** · menos **8.00**
+    - 3,5: más **1.22** · menos **4.00**
+    - 4,5: más **1.44** · menos **2.62**
+    - 5,5: más **1.83** · menos **1.83**
+    - 6,5: más **2.50** · menos **1.50**
+    - 7,5: más **3.60** · menos **1.25**
+    - 8,5: más **5.50** · menos **1.12**
+    - 9,5: más **8.50** · menos **1.06**
+    - 12,5: más **26.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **21.00**
+    - 1,5: más **1.07** · menos **7.00**
+    - 2,5: más **1.28** · menos **3.40**
+    - 3,5: más **1.66** · menos **2.10**
+    - 4,5: más **2.37** · menos **1.53**
+    - 5,5: más **3.50** · menos **1.28**
+    - 6,5: más **5.50** · menos **1.12**
+    - 7,5: más **9.50** · menos **1.05**
+    - 9,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.40** · menos **2.75**
+    - 4,5: más **1.95** · menos **1.85**
+    - 5,5: más **2.75** · menos **1.40**
+    - 6,5: más **4.50** · menos **1.18**
+    - 7,5: más **7.50** · menos **1.07**
+    - 9,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Leeds (total) | Leeds en casa | Everton (total) | Everton fuera |

@@ -1,10 +1,76 @@
 # Southampton – Cardiff
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** X **4.10**  ·  1 **1.95**  ·  2 **3.54**
+- **Doble oportunidad:** 1X **1.33**  ·  X2 **1.80**  ·  12 **1.22**
+- **Ambos marcan:** No **3.40**  ·  Sí **1.30**
+- **Goles más/menos:**
+    - 1,5: más **1.08** · menos **8.00**
+    - 2,5: más **1.33** · menos **3.40**
+    - 3,5: más **1.80** · menos **2.00**
+    - 4,5: más **2.75** · menos **1.44**
+    - 5,5: más **4.50** · menos **1.20**
+    - 6,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.16**
+    - 4,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.90** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 10,5: más **1.82** · menos **–**
+- **Córners 1X2:** 1 **1.57**  ·  2 **2.75**  ·  X **8.50**
+- **1X2 descanso:** X **2.75**  ·  1 **2.37**  ·  2 **3.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.16**
+    - 4,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **2.75**  ·  No **1.40**
+- **Both Teams To Score - Second Half:** No **1.61**  ·  Sí **2.20**
+- **To Win Either Half:** 1 **1.44**  ·  2 **1.90**
+- **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **2.75**
+- **Win Both Halves:** 2 **11.00**  ·  1 **5.50**
+- **Home Corners Over/Under:**
+    - 1,5: más **–** · menos **21.00**
+    - 2,5: más **1.05** · menos **9.00**
+    - 3,5: más **1.16** · menos **4.75**
+    - 4,5: más **1.36** · menos **3.00**
+    - 5,5: más **1.72** · menos **2.00**
+    - 6,5: más **2.25** · menos **1.57**
+    - 7,5: más **3.10** · menos **1.33**
+    - 8,5: más **4.50** · menos **1.18**
+    - 9,5: más **7.00** · menos **1.08**
+    - 10,5: más **11.00** · menos **1.04**
+    - 12,5: más **21.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **26.00**
+    - 1,5: más **1.04** · menos **10.00**
+    - 2,5: más **1.18** · menos **4.50**
+    - 3,5: más **1.44** · menos **2.62**
+    - 4,5: más **1.83** · menos **1.83**
+    - 5,5: más **2.62** · menos **1.44**
+    - 6,5: más **4.00** · menos **1.22**
+    - 7,5: más **6.50** · menos **1.10**
+    - 8,5: más **10.00** · menos **1.04**
+- **Total Corners (1st Half):**
+    - 4,5: más **1.66** · menos **2.10**
 
 ## Estadísticas de equipo
 | | Southampton (total) | Southampton en casa | Cardiff (total) | Cardiff fuera |

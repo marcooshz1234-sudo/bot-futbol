@@ -1,10 +1,88 @@
 # West Brom – Stoke City
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España) · The Hawthorns
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** 1 **2.25**  ·  2 **3.40**  ·  X **3.42**
+- **Doble oportunidad:** 12 **1.30**  ·  X2 **1.66**  ·  1X **1.36**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **8.50**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.20** · menos **1.66**
+    - 3,5: más **4.00** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.05** · menos **11.00**
+    - 6,5: más **1.11** · menos **6.50**
+    - 7,5: más **1.22** · menos **4.00**
+    - 8,5: más **1.40** · menos **2.75**
+    - 9,5: más **1.72** · menos **2.00**
+    - 10: más **1.95** · menos **1.85**
+    - 10,5: más **2.10** · menos **1.66**
+    - 11,5: más **2.75** · menos **1.40**
+    - 12,5: más **3.75** · menos **1.25**
+    - 13,5: más **5.50** · menos **1.14**
+    - 14,5: más **8.00** · menos **1.08**
+    - 15,5: más **12.00** · menos **1.04**
+- **Córners 1X2:** 1 **1.50**  ·  2 **3.10**  ·  X **8.50**
+- **1X2 descanso:** X **2.10**  ·  1 **2.87**  ·  2 **4.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.16**
+- **Both Teams To Score - Second Half:** No **1.25**  ·  Sí **3.75**
+- **To Win Either Half:** 1 **1.66**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **5.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
+- **Home Corners Over/Under:**
+    - 1,5: más **–** · menos **19.00**
+    - 2,5: más **1.05** · menos **9.00**
+    - 3,5: más **1.18** · menos **4.50**
+    - 4,5: más **1.40** · menos **2.75**
+    - 5,5: más **1.80** · menos **1.90**
+    - 6,5: más **2.37** · menos **1.53**
+    - 7,5: más **3.25** · menos **1.30**
+    - 8,5: más **5.00** · menos **1.16**
+    - 9,5: más **7.50** · menos **1.07**
+    - 10,5: más **12.00** · menos **1.04**
+    - 12,5: más **23.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **21.00**
+    - 1,5: más **1.07** · menos **7.00**
+    - 2,5: más **1.28** · menos **3.40**
+    - 3,5: más **1.66** · menos **2.10**
+    - 4,5: más **2.37** · menos **1.53**
+    - 5,5: más **3.50** · menos **1.28**
+    - 6,5: más **5.50** · menos **1.12**
+    - 7,5: más **9.50** · menos **1.05**
+    - 9,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.40** · menos **2.87**
+    - 4,5: más **1.88** · menos **1.93**
+    - 5,5: más **2.75** · menos **1.44**
+    - 6,5: más **4.33** · menos **1.20**
+    - 7,5: más **7.00** · menos **1.08**
+    - 9,5: más **19.00** · menos **–**
 
 ## Estadísticas de equipo
 | | West Brom (total) | West Brom en casa | Stoke City (total) | Stoke City fuera |

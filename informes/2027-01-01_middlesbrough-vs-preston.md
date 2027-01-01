@@ -1,10 +1,79 @@
 # Middlesbrough – Preston
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España) · Riverside Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** X **5.60**  ·  2 **9.80**  ·  1 **1.33**
+- **Doble oportunidad:** 1X **1.07**  ·  X2 **3.40**  ·  12 **1.14**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 1,5: más **1.16** · menos **5.00**
+    - 2,5: más **1.50** · menos **2.62**
+    - 3,5: más **2.30** · menos **1.61**
+    - 4,5: más **4.00** · menos **1.25**
+    - 5,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.00** · menos **1.72**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.72** · menos **2.00**
+    - 1,5: más **4.50** · menos **1.18**
+- **Córners más/menos:**
+    - 9,5: más **1.50** · menos **2.50**
+    - 10,5: más **1.88** · menos **–**
+    - 18,5: más **23.00** · menos **–**
+- **Córners 1X2:** 1 **1.16**  ·  X **12.00**  ·  2 **6.00**
+- **1X2 descanso:** 2 **7.50**  ·  1 **1.72**  ·  X **2.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 2 **4.00**  ·  1 **1.16**
+- **To Score In Both Halves By Teams:** 1 **1.83**  ·  2 **8.00**
+- **Win Both Halves:** 1 **2.75**  ·  2 **34.00**
+- **Home Corners Over/Under:**
+    - 1,5: más **–** · menos **34.00**
+    - 3,5: más **1.06** · menos **10.00**
+    - 4,5: más **1.16** · menos **5.00**
+    - 5,5: más **1.33** · menos **3.25**
+    - 6,5: más **1.57** · menos **2.25**
+    - 7,5: más **2.00** · menos **1.72**
+    - 8,5: más **2.62** · menos **1.44**
+    - 9,5: más **3.60** · menos **1.25**
+    - 10,5: más **5.00** · menos **1.14**
+    - 11,5: más **7.50** · menos **1.07**
+    - 12,5: más **11.00** · menos **1.04**
+    - 14,5: más **21.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.18** · menos **4.33**
+    - 2,5: más **1.57** · menos **2.25**
+    - 3,5: más **2.25** · menos **1.57**
+    - 4,5: más **3.75** · menos **1.25**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **11.00** · menos **1.05**
+    - 8,5: más **26.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 3,5: más **1.28** · menos **3.50**
+    - 4,5: más **–** · menos **2.20**
+    - 5,5: más **2.25** · menos **1.61**
+    - 7,5: más **5.50** · menos **–**
+    - 8,5: más **9.00** · menos **1.05**
+    - 9,5: más **15.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Middlesbrough (total) | Middlesbrough en casa | Preston (total) | Preston fuera |

@@ -1,10 +1,89 @@
 # Swansea – Charlton
 **Championship** · Regular Season - 25 · 01/01/2027 16:00 (hora España) · Swansea.com Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/01 07:01_
+
+- **1X2:** 2 **6.40**  ·  1 **1.56**  ·  X **4.25**
+- **Doble oportunidad:** X2 **2.50**  ·  12 **1.22**  ·  1X **1.12**
+- **Ambos marcan:** Sí **1.72**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **–** · menos **13.00**
+    - 1,5: más **1.20** · menos **4.50**
+    - 2,5: más **1.66** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **81.00**
+    - 6,5: más **1.08** · menos **8.00**
+    - 7,5: más **1.16** · menos **5.00**
+    - 8,5: más **1.33** · menos **3.25**
+    - 9,5: más **1.53** · menos **2.37**
+    - 10,5: más **1.83** · menos **1.85**
+    - 11,5: más **2.37** · menos **1.53**
+    - 12,5: más **3.25** · menos **1.33**
+    - 13,5: más **4.33** · menos **1.20**
+    - 14,5: más **6.50** · menos **1.11**
+    - 15,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** X **10.00**  ·  1 **1.33**  ·  2 **3.75**
+- **1X2 descanso:** 1 **2.05**  ·  2 **5.50**  ·  X **2.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.30**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **6.50**
+- **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
+- **Home Corners Over/Under:**
+    - 1,5: más **–** · menos **26.00**
+    - 3,5: más **1.11** · menos **6.50**
+    - 4,5: más **1.25** · menos **3.75**
+    - 5,5: más **1.50** · menos **2.50**
+    - 6,5: más **1.83** · menos **1.83**
+    - 7,5: más **2.50** · menos **1.50**
+    - 8,5: más **3.50** · menos **1.28**
+    - 9,5: más **5.00** · menos **1.14**
+    - 10,5: más **7.50** · menos **1.07**
+    - 11,5: más **12.00** · menos **1.04**
+    - 13,5: más **21.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 1,5: más **1.09** · menos **6.50**
+    - 2,5: más **1.33** · menos **3.10**
+    - 3,5: más **1.80** · menos **1.90**
+    - 4,5: más **2.62** · menos **1.44**
+    - 5,5: más **4.00** · menos **1.22**
+    - 6,5: más **6.50** · menos **1.11**
+    - 7,5: más **11.00** · menos **1.04**
+    - 9,5: más **23.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.09** · menos **6.50**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.66** · menos **2.10**
+    - 5,5: más **2.37** · menos **1.53**
+    - 6,5: más **3.60** · menos **1.28**
+    - 7,5: más **6.00** · menos **1.12**
+    - 8,5: más **10.00** · menos **1.05**
+    - 10,5: más **23.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Swansea (total) | Swansea en casa | Charlton (total) | Charlton fuera |
