@@ -1,7 +1,6 @@
 {
  "informe": "2027-01-01",
  "vistos": {
-  "redes-2026-12-29-loca-th-2000-x50-threads": "2026-12-29T20:24",
   "bucle-avisos-2026122921": "2026-12-29T21:06",
   "bucle-avisos-2026122922": "2026-12-29T22:06",
   "bucle-avisos-2026122923": "2026-12-29T23:08",
@@ -102,7 +101,7 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2027-01-01T20:15",
+ "revisado": "2027-01-01T20:25",
  "historial": [
   {
    "hora": "2027-01-01T20:05",
