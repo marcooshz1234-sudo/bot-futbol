@@ -1491,20 +1491,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48346",
-   "fecha": "2026-12-19T18:43",
-   "texto": "🔥… ¡RACHA DE 11 EDICIONES SEGUIDAS!",
-   "foto": false,
-   "visto": "2026-12-19T18:45"
-  },
-  {
-   "id": "-1001468963672/48347",
-   "fecha": "2026-12-19T21:59",
-   "texto": "🔐 La pagan entera al descanso. \n¡VAMOS, JODER! ✅",
-   "foto": false,
-   "visto": "2026-12-19T22:01"
-  },
-  {
    "id": "-1001468963672/48349",
    "fecha": "2026-12-19T22:28",
    "texto": "",
@@ -2973,6 +2959,22 @@
    "texto": "",
    "foto": false,
    "visto": "2027-01-01T00:10"
+  },
+  {
+   "id": "-1001468963672/48556",
+   "fecha": "2027-01-01T12:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2027-01-01T12:25",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48556.jpg"
+  },
+  {
+   "id": "-1001468963672/48555",
+   "fecha": "2027-01-01T12:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2027-01-01T12:25",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48555.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
