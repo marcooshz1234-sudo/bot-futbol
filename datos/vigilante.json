@@ -1,9 +1,6 @@
 {
  "informe": "2027-01-01",
  "vistos": {
-  "redes-2026-12-29-combi-larga-b-threads-instagram": "2026-12-29T12:56",
-  "redes-2026-12-29-loca-th-1230-x50-threads": "2026-12-29T12:56",
-  "bucle-avisos-2026122913": "2026-12-29T13:06",
   "redes-2026-12-29-combi-tres-threads-instagram": "2026-12-29T13:57",
   "bucle-avisos-2026122914": "2026-12-29T14:08",
   "redes-2026-12-29-loca-th-1400-x50-threads": "2026-12-29T14:26",
@@ -95,11 +92,12 @@
   "bucle-avisos-2027010110": "2027-01-01T10:05",
   "bucle-avisos-2027010111": "2027-01-01T11:05",
   "bucle-avisos-2027010112": "2027-01-01T12:06",
-  "escalera-2027-01-01": "2027-01-01T12:06"
+  "escalera-2027-01-01": "2027-01-01T12:06",
+  "bucle-avisos-2027010113": "2027-01-01T13:07"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2027010112",
+   "clave": "bucle-avisos-2027010113",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -115,8 +113,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2027-01-01T12:56",
+ "revisado": "2027-01-01T13:07",
  "historial": [
+  {
+   "hora": "2027-01-01T13:07",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2027010113"
+  },
   {
    "hora": "2027-01-01T12:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -411,11 +414,6 @@
    "hora": "2026-12-30T10:10",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026123010"
-  },
-  {
-   "hora": "2026-12-30T09:09",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026123009"
   }
  ]
 }
