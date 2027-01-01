@@ -20366,5 +20366,27 @@
   "ventaja": 0.233,
   "prob_aprendida": 0.582,
   "acierto": null
+ },
+ "1563378|Home Corners Over/Under|Over 5.5": {
+  "partido_id": 1563378,
+  "fecha": "2027-01-01T16:00",
+  "competicion": "Championship",
+  "local": "Southampton",
+  "visitante": "Cardiff",
+  "mercado": "Home Corners Over/Under",
+  "opcion": "Over 5.5",
+  "tipo": "corners",
+  "texto": "Southampton hace más de 5,5 córners",
+  "cuota": 1.72,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": null,
+  "movimiento": null,
+  "ventaja": 0.169,
+  "prob_aprendida": 0.595,
+  "acierto": null
  }
 }

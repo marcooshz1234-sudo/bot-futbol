@@ -1,7 +1,7 @@
 # Borussia Dortmund – FSV Mainz 05
 **Bundesliga** · Regular Season - 15 · 08/01/2027 20:30 (hora España) · Signal Iduna Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 00:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

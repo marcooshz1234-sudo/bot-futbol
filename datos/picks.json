@@ -1,10 +1,71 @@
 {
- "generado": "2027-01-01 00:35",
+ "generado": "2027-01-01 07:04",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
   "frecuencia_equipo_min": 0.7,
   "ultimos_partidos": 10
  },
- "dias": {}
+ "dias": {
+  "2027-01-01": {
+   "picks": [
+    {
+     "partido_id": 1563378,
+     "fecha": "2027-01-01T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Southampton",
+     "visitante": "Cardiff",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 5.5",
+     "tipo": "corners",
+     "texto": "Southampton hace más de 5,5 córners",
+     "cuota": 1.72,
+     "frecuencia": 0.75,
+     "ventaja": 0.169,
+     "detalle": "Southampton 8/10 · Cardiff (en contra) 7/10",
+     "posiciones": [
+      5,
+      16,
+      24
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.595
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1563378,
+     "fecha": "2027-01-01T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Southampton",
+     "visitante": "Cardiff",
+     "mercado": "Home Corners Over/Under",
+     "opcion": "Over 5.5",
+     "tipo": "corners",
+     "texto": "Southampton hace más de 5,5 córners",
+     "cuota": 1.72,
+     "frecuencia": 0.75,
+     "ventaja": 0.169,
+     "detalle": "Southampton 8/10 · Cardiff (en contra) 7/10",
+     "posiciones": [
+      5,
+      16,
+      24
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.595
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {},
+   "combis_partido": []
+  }
+ }
 }

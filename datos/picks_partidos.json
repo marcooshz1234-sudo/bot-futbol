@@ -1,6 +1,370 @@
 {
  "2026-12-31": [],
- "2027-01-01": [],
+ "2027-01-01": [
+  {
+   "partido_id": 1563374,
+   "fecha": "2027-01-01T16:00",
+   "local": "Derby",
+   "visitante": "Blackburn",
+   "liga": "Championship",
+   "datos": [
+    "El Derby no ha perdido en 6 de sus últimos 10.",
+    "El Blackburn solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Derby llevan 2,1 goles de media (últimos 8).",
+    "Los partidos del Blackburn llevan 2,9 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563374|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Derby–Blackburn",
+     "cuota": 1.8,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563374|Double Chance|Home/Draw",
+     "texto": "Derby o empate",
+     "cuota": 1.36,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563374|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Derby–Blackburn",
+     "cuota": 1.72,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1563375,
+   "fecha": "2027-01-01T16:00",
+   "local": "Middlesbrough",
+   "visitante": "Preston",
+   "liga": "Championship",
+   "datos": [
+    "El Preston ha marcado en 8 de sus últimos 10.",
+    "El Middlesbrough ha encajado en 5 de sus últimos 10.",
+    "Los partidos del Middlesbrough llevan 2,0 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563375|Away Corners Over/Under|Over 2.5",
+     "texto": "Preston hace más de 2,5 córners",
+     "cuota": 1.57,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563375|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Middlesbrough–Preston",
+     "cuota": 1.5,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563375|Total - Away|Over 0.5",
+     "texto": "Preston marca",
+     "cuota": 1.72,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563377,
+   "fecha": "2027-01-01T16:00",
+   "local": "Norwich",
+   "visitante": "Lincoln",
+   "liga": "Championship",
+   "datos": [
+    "El Lincoln no ha ganado fuera en sus últimos 6 partidos.",
+    "El Lincoln solo ha ganado 1 de sus últimos 5.",
+    "El Norwich ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Lincoln ha encajado 2 o más en 5 de sus últimos 10.",
+    "Los partidos del Norwich llevan 3,2 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563377|To Win Either Half|Home",
+     "texto": "Norwich gana alguna de las dos partes",
+     "cuota": 1.36,
+     "prob": 0.55
+    },
+    {
+     "sel": "1563377|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Norwich–Lincoln",
+     "cuota": 1.36,
+     "prob": 0.54
+    },
+    {
+     "sel": "1563377|Total - Home|Over 1.5",
+     "texto": "Norwich marca 2 o más",
+     "cuota": 1.66,
+     "prob": 0.53
+    },
+    {
+     "sel": "1563377|Match Winner|Home",
+     "texto": "Gana el Norwich",
+     "cuota": 1.65,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563377|Total - Away|Over 0.5",
+     "texto": "Lincoln marca",
+     "cuota": 1.53,
+     "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1563381,
+   "fecha": "2027-01-01T16:00",
+   "local": "West Brom",
+   "visitante": "Stoke City",
+   "liga": "Championship",
+   "datos": [
+    "El West Brom no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
+    "El West Brom ha ganado 3 de sus últimos 5 partidos.",
+    "El Stoke City ha marcado en 8 de sus últimos 10.",
+    "El West Brom ha encajado en 6 de sus últimos 10.",
+    "Los partidos del West Brom llevan 2,4 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563381|Corners 1x2|Home",
+     "texto": "West Brom hace más córners",
+     "cuota": 1.5,
+     "prob": 0.59
+    },
+    {
+     "sel": "1563381|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en West Brom–Stoke City",
+     "cuota": 1.4,
+     "prob": 0.55
+    },
+    {
+     "sel": "1563381|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en West Brom–Stoke City",
+     "cuota": 1.4,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563381|Total - Away|Over 0.5",
+     "texto": "Stoke City marca",
+     "cuota": 1.44,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563381|Double Chance|Draw/Away",
+     "texto": "Stoke City o empate",
+     "cuota": 1.66,
+     "prob": 0.38
+    }
+   ]
+  },
+  {
+   "partido_id": 1563371,
+   "fecha": "2027-01-01T16:00",
+   "local": "Birmingham",
+   "visitante": "Portsmouth",
+   "liga": "Championship",
+   "datos": [
+    "El Portsmouth solo ha ganado 1 de sus últimos 5.",
+    "El Birmingham ha ganado 5 de sus últimos 10.",
+    "El Portsmouth no ha ganado en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563371|Total Corners (1st Half)|Over 3.5",
+     "texto": "Más de 3,5 córners en la 1ª parte en Birmingham–Portsmouth",
+     "cuota": 1.36,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563371|To Win Either Half|Home",
+     "texto": "Birmingham gana alguna de las dos partes",
+     "cuota": 1.4,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563371|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Birmingham–Portsmouth",
+     "cuota": 1.4,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563371|Match Winner|Home",
+     "texto": "Gana el Birmingham",
+     "cuota": 1.74,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563371|Total - Away|Over 0.5",
+     "texto": "Portsmouth marca",
+     "cuota": 1.57,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1563379,
+   "fecha": "2027-01-01T16:00",
+   "local": "Swansea",
+   "visitante": "Charlton",
+   "liga": "Championship",
+   "datos": [
+    "El Charlton ha marcado en 6 de sus últimos 10.",
+    "El Swansea ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Swansea llevan 3,2 goles de media (últimos 8).",
+    "Los partidos del Charlton llevan 2,5 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563379|Total - Away|Over 0.5",
+     "texto": "Charlton marca",
+     "cuota": 1.57,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563379|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Swansea–Charlton",
+     "cuota": 1.72,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1563372,
+   "fecha": "2027-01-01T16:00",
+   "local": "Bristol City",
+   "visitante": "West Ham",
+   "liga": "Championship",
+   "datos": [
+    "El Bristol City ha marcado en 5 de sus últimos 10.",
+    "El West Ham ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Bristol City llevan 3,2 goles de media (últimos 8).",
+    "El Bristol City no ha ganado en casa en sus últimos 6 partidos.",
+    "Aaron Ramsey, nuevo entrenador del Bristol City: contrato de tres años y medio (eltiempomx.com)"
+   ],
+   "picks": [
+    {
+     "sel": "1563372|Total - Home|Over 0.5",
+     "texto": "Bristol City marca",
+     "cuota": 1.57,
+     "prob": 0.61
+    },
+    {
+     "sel": "1563372|Corners 1x2|Away",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.4,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563372|To Win Either Half|Away",
+     "texto": "West Ham gana alguna de las dos partes",
+     "cuota": 1.4,
+     "prob": 0.45
+    },
+    {
+     "sel": "1563372|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Bristol City–West Ham",
+     "cuota": 1.8,
+     "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1563382,
+   "fecha": "2027-01-01T16:00",
+   "local": "Wrexham",
+   "visitante": "Bolton",
+   "liga": "Championship",
+   "datos": [
+    "El Bolton ha marcado en sus 10 últimos.",
+    "El Wrexham ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Wrexham llevan 1,8 goles de media (últimos 8).",
+    "Los partidos del Bolton llevan 3,6 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563382|Total - Away|Over 0.5",
+     "texto": "Bolton marca",
+     "cuota": 1.44,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563382|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Wrexham–Bolton",
+     "cuota": 1.8,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563378,
+   "fecha": "2027-01-01T16:00",
+   "local": "Southampton",
+   "visitante": "Cardiff",
+   "liga": "Championship",
+   "datos": [
+    "El Southampton no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
+    "Aaron Ramsey, nuevo entrenador del Bristol City: contrato de tres años y medio (eltiempomx.com)",
+    "Aaron Ramsey, nuevo entrenador del Bristol City: firma tres años y medio (Betsuites)",
+    "El Southampton ha marcado 2 o más en 4 de sus últimos 10.",
+    "El Cardiff ha encajado 2 o más en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563378|Corners 1x2|Home",
+     "texto": "Southampton hace más córners",
+     "cuota": 1.57,
+     "prob": 0.57
+    },
+    {
+     "sel": "1563378|Total - Home|Over 1.5",
+     "texto": "Southampton marca 2 o más",
+     "cuota": 1.5,
+     "prob": 0.54
+    },
+    {
+     "sel": "1563378|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Southampton–Cardiff",
+     "cuota": 1.66,
+     "prob": 0.53
+    },
+    {
+     "sel": "1563378|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Southampton–Cardiff",
+     "cuota": 1.5,
+     "prob": 0.53
+    }
+   ]
+  },
+  {
+   "partido_id": 1557552,
+   "fecha": "2027-01-01T21:00",
+   "local": "Leeds",
+   "visitante": "Everton",
+   "liga": "Premier",
+   "datos": [
+    "El Leeds no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
+    "El Leeds ha ganado 3 de sus últimos 5 partidos.",
+    "El Everton solo ha ganado 1 de sus últimos 5.",
+    "El Everton ha marcado en 9 de sus últimos 10.",
+    "El Leeds ha encajado en 5 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1557552|Corners 1x2|Home",
+     "texto": "Leeds hace más córners",
+     "cuota": 1.5,
+     "prob": 0.56
+    },
+    {
+     "sel": "1557552|Total - Away|Over 0.5",
+     "texto": "Everton marca",
+     "cuota": 1.57,
+     "prob": 0.47
+    }
+   ]
+  }
+ ],
  "2027-01-02": [],
  "2027-01-03": [
   {
