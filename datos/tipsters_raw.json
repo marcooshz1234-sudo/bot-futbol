@@ -13426,21 +13426,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17273",
-   "fecha": "2026-12-19T21:50",
-   "texto": "BELGRANO VS RIVER PLATE 🇦🇷",
-   "foto": false,
-   "visto": "2026-12-19T21:50"
-  },
-  {
-   "id": "-1001393609245/17272",
-   "fecha": "2026-12-19T21:50",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T21:50",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17272.jpg"
-  },
-  {
    "id": "-1001393609245/17275",
    "fecha": "2026-12-19T22:40",
    "texto": "",
@@ -14907,6 +14892,21 @@
    "texto": "",
    "foto": false,
    "visto": "2027-01-01T19:10"
+  },
+  {
+   "id": "-1001393609245/17474",
+   "fecha": "2027-01-01T21:48",
+   "texto": "",
+   "foto": true,
+   "visto": "2027-01-01T21:55",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17474.jpg"
+  },
+  {
+   "id": "-1001393609245/17473",
+   "fecha": "2027-01-01T21:48",
+   "texto": "✅",
+   "foto": false,
+   "visto": "2027-01-01T21:55"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
