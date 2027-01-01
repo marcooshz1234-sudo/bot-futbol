@@ -1,4 +1,6 @@
 {
-  "comprobado": "2027-01-01 03:13",
-  "error": "Telegram 502: Bad Gateway"
+  "comprobado": "2027-01-01 03:14",
+  "bot": "@combilocas_publica_bot",
+  "rol": "administrator",
+  "puede_publicar": true
 }
