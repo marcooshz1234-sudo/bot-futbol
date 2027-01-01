@@ -1,7 +1,6 @@
 {
- "informe": "2026-12-31",
+ "informe": "2027-01-01",
  "vistos": {
-  "bucle-avisos-2026122909": "2026-12-29T09:02",
   "redes-2026-12-29-loca-th-0900-x50-threads": "2026-12-29T09:21",
   "redes-2026-12-29-loca-th-0930-x50-threads": "2026-12-29T09:52",
   "bucle-avisos-2026122910": "2026-12-29T10:02",
@@ -100,7 +99,8 @@
   "bucle-avisos-2027010106": "2027-01-01T06:01",
   "bucle-avisos-2027010107": "2027-01-01T07:00",
   "prohibido-2027-01-01-pick-seguro": "2027-01-01T07:11",
-  "bucle-avisos-2027010108": "2027-01-01T08:02"
+  "bucle-avisos-2027010108": "2027-01-01T08:02",
+  "bucle-avisos-2027010109": "2027-01-01T09:03"
  },
  "abiertos": [
   {
@@ -108,7 +108,7 @@
    "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 6.5): Pick que nos gusta mucho para hoy 👀"
   },
   {
-   "clave": "bucle-avisos-2027010108",
+   "clave": "bucle-avisos-2027010109",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -120,8 +120,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-01T08:52",
+ "revisado": "2027-01-01T09:03",
  "historial": [
+  {
+   "hora": "2027-01-01T09:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2027010109"
+  },
   {
    "hora": "2027-01-01T08:02",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
@@ -416,11 +421,6 @@
    "hora": "2026-12-30T05:05",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
    "k": "bucle-avisos-2026123005"
-  },
-  {
-   "hora": "2026-12-30T04:03",
-   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
-   "k": "bucle-avisos-2026123004"
   }
  ]
 }
