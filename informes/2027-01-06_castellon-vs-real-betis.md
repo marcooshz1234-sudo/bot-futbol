@@ -1,7 +1,7 @@
 # Castellón – Real Betis
 **Copa del Rey** · Round of 16 · 06/01/2027 21:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 07:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 13:48._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

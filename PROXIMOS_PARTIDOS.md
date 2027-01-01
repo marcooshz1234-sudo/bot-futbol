@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 01/01/2027 07:46 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 01/01/2027 13:48 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Viernes 01/01
@@ -133,3 +133,11 @@ _Actualizado el 01/01/2027 07:46 (hora España). Partidos guardados en la base d
 - 20:45 · FA Cup · [Bradford – Arsenal](informes/2027-01-08_bradford-vs-arsenal.md)
 - 21:00 · LaLiga · [Elche – Getafe](informes/2027-01-08_elche-vs-getafe.md)
 - 21:15 · Segunda Liga · [Academica – Farense](informes/2027-01-08_academica-vs-farense.md)
+
+## Sábado 09/01
+- 12:00 · Segunda Liga · [FC Porto B – Benfica B](informes/2027-01-09_fc-porto-b-vs-benfica-b.md)
+- 12:00 · Segunda Liga · [Torreense – AVS](informes/2027-01-09_torreense-vs-avs.md)
+- 13:15 · FA Cup · [Bolton – Burnley](informes/2027-01-09_bolton-vs-burnley.md)
+- 13:15 · FA Cup · [Sunderland – Middlesbrough](informes/2027-01-09_sunderland-vs-middlesbrough.md)
+- 13:15 · FA Cup · [Shrewsbury – Birmingham](informes/2027-01-09_shrewsbury-vs-birmingham.md)
+- 13:15 · FA Cup · [Newport County – Swansea](informes/2027-01-09_newport-county-vs-swansea.md)
