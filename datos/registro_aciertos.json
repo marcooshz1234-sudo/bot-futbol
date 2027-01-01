@@ -20387,6 +20387,7 @@
   "movimiento": null,
   "ventaja": 0.169,
   "prob_aprendida": 0.595,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-1"
  }
 }

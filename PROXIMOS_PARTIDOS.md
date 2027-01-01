@@ -1,20 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 01/01/2027 13:48 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 01/01/2027 20:36 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Viernes 01/01
-- 13:30 · Championship · [Millwall – Wolves](informes/2027-01-01_millwall-vs-wolves.md)
-- 16:00 · Championship · [Watford – QPR](informes/2027-01-01_watford-vs-qpr.md)
-- 16:00 · Championship · [Southampton – Cardiff](informes/2027-01-01_southampton-vs-cardiff.md) · 1X2: 4.10 / 1.95 / 3.54
-- 16:00 · Championship · [Birmingham – Portsmouth](informes/2027-01-01_birmingham-vs-portsmouth.md) · 1X2: 3.86 / 1.74 / 5.05
-- 16:00 · Championship · [Bristol City – West Ham](informes/2027-01-01_bristol-city-vs-west-ham.md) · 1X2: 1.67 / 5.70 / 3.86
-- 16:00 · Championship · [West Brom – Stoke City](informes/2027-01-01_west-brom-vs-stoke-city.md) · 1X2: 2.25 / 3.40 / 3.42
-- 16:00 · Championship · [Derby – Blackburn](informes/2027-01-01_derby-vs-blackburn.md) · 1X2: 3.42 / 2.41 / 3.08
-- 16:00 · Championship · [Middlesbrough – Preston](informes/2027-01-01_middlesbrough-vs-preston.md) · 1X2: 5.60 / 9.80 / 1.33
-- 16:00 · Championship · [Norwich – Lincoln](informes/2027-01-01_norwich-vs-lincoln.md) · 1X2: 1.65 / 5.50 / 4.15
-- 16:00 · Championship · [Swansea – Charlton](informes/2027-01-01_swansea-vs-charlton.md) · 1X2: 6.40 / 1.56 / 4.25
-- 16:00 · Championship · [Wrexham – Bolton](informes/2027-01-01_wrexham-vs-bolton.md) · 1X2: 4.20 / 3.52 / 1.96
 - 18:30 · Championship · [Burnley – Sheffield Utd](informes/2027-01-01_burnley-vs-sheffield-utd.md) · 1X2: 2.29 / 3.42 / 3.32
 - 21:00 · Premier League · [Leeds – Everton](informes/2027-01-01_leeds-vs-everton.md) · 1X2: 5.05 / 1.84 / 3.54
 
@@ -141,3 +130,46 @@ _Actualizado el 01/01/2027 13:48 (hora España). Partidos guardados en la base d
 - 13:15 · FA Cup · [Sunderland – Middlesbrough](informes/2027-01-09_sunderland-vs-middlesbrough.md)
 - 13:15 · FA Cup · [Shrewsbury – Birmingham](informes/2027-01-09_shrewsbury-vs-birmingham.md)
 - 13:15 · FA Cup · [Newport County – Swansea](informes/2027-01-09_newport-county-vs-swansea.md)
+- 14:00 · LaLiga · [Atletico Madrid – Racing Santander](informes/2027-01-09_atletico-madrid-vs-racing-santander.md)
+- 14:00 · Coupe de France · [Lille – Estac Troyes](informes/2027-01-09_lille-vs-estac-troyes.md)
+- 14:00 · Coupe de France · [Strasbourg – Le Havre](informes/2027-01-09_strasbourg-vs-le-havre.md)
+- 14:00 · Coupe de France · [Clermont Foot – Le Mans](informes/2027-01-09_clermont-foot-vs-le-mans.md)
+- 14:00 · Coupe de France · [Stade Brestois 29 – Rennes](informes/2027-01-09_stade-brestois-29-vs-rennes.md)
+- 14:00 · Coupe de France · [Lens – Auxerre](informes/2027-01-09_lens-vs-auxerre.md)
+- 14:00 · Coupe de France · [Chambly Thelle FC – Monaco](informes/2027-01-09_chambly-thelle-fc-vs-monaco.md)
+- 14:00 · Coupe de France · [Concarneau – Paris Saint Germain](informes/2027-01-09_concarneau-vs-paris-saint-germain.md)
+- 14:00 · Coupe de France · [Thaon – Marseille](informes/2027-01-09_thaon-vs-marseille.md)
+- 14:00 · Coupe de France · [Les Ulis – Lorient](informes/2027-01-09_les-ulis-vs-lorient.md)
+- 14:00 · Coupe de France · [Marseille Endoume – Lyon](informes/2027-01-09_marseille-endoume-vs-lyon.md)
+- 14:00 · Coupe de France · [Bayonne – Nice](informes/2027-01-09_bayonne-vs-nice.md)
+- 14:30 · Serie C · [Cittadella – Renate](informes/2027-01-09_cittadella-vs-renate.md)
+- 14:30 · Serie C · [Juventus U23 – Athletic Carpi](informes/2027-01-09_juventus-u23-vs-athletic-carpi.md)
+- 14:30 · Serie C · [Folgore Caratese – Novara](informes/2027-01-09_folgore-caratese-vs-novara.md)
+- 14:30 · Serie C · [Trento – Desenzano Calvina](informes/2027-01-09_trento-vs-desenzano-calvina.md)
+- 15:00 · Serie A · [Monza – Frosinone](informes/2027-01-09_monza-vs-frosinone.md)
+- 15:30 · Bundesliga · [1899 Hoffenheim – SV Elversberg](informes/2027-01-09_1899-hoffenheim-vs-sv-elversberg.md)
+- 15:30 · Bundesliga · [Eintracht Frankfurt – FC Schalke 04](informes/2027-01-09_eintracht-frankfurt-vs-fc-schalke-04.md)
+- 15:30 · Bundesliga · [VfB Stuttgart – FC Augsburg](informes/2027-01-09_vfb-stuttgart-vs-fc-augsburg.md)
+- 15:30 · Bundesliga · [SC Paderborn 07 – RB Leipzig](informes/2027-01-09_sc-paderborn-07-vs-rb-leipzig.md)
+- 15:30 · Bundesliga · [1. FC Köln – SC Freiburg](informes/2027-01-09_1-fc-koln-vs-sc-freiburg.md)
+- 16:00 · FA Cup · [Fulham – Brighton](informes/2027-01-09_fulham-vs-brighton.md)
+- 16:00 · FA Cup · [Ipswich – Bournemouth](informes/2027-01-09_ipswich-vs-bournemouth.md)
+- 16:00 · FA Cup · [Sheffield Utd – Lincoln](informes/2027-01-09_sheffield-utd-vs-lincoln.md)
+- 16:00 · FA Cup · [Charlton – Rotherham](informes/2027-01-09_charlton-vs-rotherham.md)
+- 16:00 · FA Cup · [Milton Keynes Dons – Cardiff](informes/2027-01-09_milton-keynes-dons-vs-cardiff.md)
+- 16:00 · FA Cup · [Blackpool – QPR](informes/2027-01-09_blackpool-vs-qpr.md)
+- 16:00 · FA Cup · [Luton – Portsmouth](informes/2027-01-09_luton-vs-portsmouth.md)
+- 16:15 · LaLiga · [Deportivo La Coruna – Rayo Vallecano](informes/2027-01-09_deportivo-la-coruna-vs-rayo-vallecano.md)
+- 16:30 · Eredivisie · [Sparta Rotterdam – Excelsior](informes/2027-01-09_sparta-rotterdam-vs-excelsior.md)
+- 17:30 · Serie C · [PRO Vercelli – Arzignano Valchiampo](informes/2027-01-09_pro-vercelli-vs-arzignano-valchiampo.md)
+- 17:30 · Serie C · [Giana Erminio – Lumezzane](informes/2027-01-09_giana-erminio-vs-lumezzane.md)
+- 17:30 · Serie C · [Lecco – Treviso](informes/2027-01-09_lecco-vs-treviso.md)
+- 18:00 · Serie A · [AS Roma – AC Milan](informes/2027-01-09_as-roma-vs-ac-milan.md)
+- 18:15 · FA Cup · [Nottingham Forest – Liverpool](informes/2027-01-09_nottingham-forest-vs-liverpool.md)
+- 18:15 · FA Cup · [Wrexham – Watford](informes/2027-01-09_wrexham-vs-watford.md)
+- 18:30 · LaLiga · [Valencia – Malaga](informes/2027-01-09_valencia-vs-malaga.md)
+- 18:30 · Bundesliga · [Borussia Mönchengladbach – Bayern München](informes/2027-01-09_borussia-monchengladbach-vs-bayern-munchen.md)
+- 18:45 · Eredivisie · [PEC Zwolle – Utrecht](informes/2027-01-09_pec-zwolle-vs-utrecht.md)
+- 18:45 · FA Cup · [Leeds – Crystal Palace](informes/2027-01-09_leeds-vs-crystal-palace.md)
+- 18:45 · FA Cup · [Aston Villa – Bristol City](informes/2027-01-09_aston-villa-vs-bristol-city.md)
+- 20:00 · Eredivisie · [Willem II – Ajax](informes/2027-01-09_willem-ii-vs-ajax.md)

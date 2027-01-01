@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 878 · aciertos: 542 (62%) · beneficio a 1 € por pick: -78.63 €
+Picks ya jugados: 879 · aciertos: 542 (62%) · beneficio a 1 € por pick: -79.63 €
 
 ## Por tipo
 
@@ -8,8 +8,8 @@ Picks ya jugados: 878 · aciertos: 542 (62%) · beneficio a 1 € por pick: -78.
 |---|---|---|---|---|
 | jugador | 167 | 259 | 64% | -28.82 € |
 | goles | 177 | 280 | 63% | -24.48 € |
-| corners | 47 | 77 | 61% | +0.65 € |
 | tarjetas | 35 | 58 | 60% | -2.20 € |
+| corners | 47 | 78 | 60% | -0.35 € |
 | tiros | 10 | 17 | 59% | -1.06 € |
 | resultado | 102 | 175 | 58% | -16.70 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
@@ -66,6 +66,9 @@ Picks ya jugados: 878 · aciertos: 542 (62%) · beneficio a 1 € por pick: -78.
 
 ## Últimos días
 
+### 2027-01-01 · 0/1
+- ❌ Southampton hace más de 5,5 córners · 1.72 (2-1)
+
 ### 2026-12-29 · 0/1
 - ❌ Más de 1,5 goles en la 2ª parte del Everton–Manchester City · 1.80 (0-0)
 
@@ -110,8 +113,4 @@ Picks ya jugados: 878 · aciertos: 542 (62%) · beneficio a 1 € por pick: -78.
 ### 2026-12-18 · 0/2
 - ❌ Más de 10 córners en Frosinone–Lazio · 1.78 (2-6)
 - ❌ Más de 10,5 córners en Frosinone–Lazio · 1.80 (2-6)
-
-### 2026-12-17 · 1/2
-- ❌ Inter Club d'Escaldes marca · 1.62 (0-0)
-- ✅ Más de 8,5 córners en SC Braga–Egnatia Rrogozhinë · 1.67 (4-2)
 

@@ -1,5 +1,21 @@
 # Lecciones del bot
 
+## 2027-01-01
+
+```
+🧠 LECCIONES DEL 01/01
+Picks del bot: 0 ✅ · 1 ❌
+
+❌ Fallos de los picks del bot y por qué:
+• Southampton hace más de 5,5 córners — no llegó a la línea (?)
+
+📐 Modelo: 542/879 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 68% de la cuota.
+Peso de la estadística frente a la cuota: 0.29 (antes 0.30)
+Ajustes nuevos:
+⬇️ castigo mercado Home Corners Over/Under|Over 5.5: 0/1 (-4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-29
 
 ```
