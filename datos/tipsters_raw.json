@@ -13425,14 +13425,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/17261",
-   "fecha": "2026-12-19T03:35",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-19T03:38",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17261.jpg"
-  },
-  {
    "id": "-1001393609245/17260",
    "fecha": "2026-12-19T03:35",
    "texto": "",
@@ -14907,6 +14899,13 @@
    "foto": true,
    "visto": "2027-01-01T15:08",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17460.jpg"
+  },
+  {
+   "id": "-1001393609245/17462",
+   "fecha": "2027-01-01T15:28",
+   "texto": "",
+   "foto": false,
+   "visto": "2027-01-01T15:29"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -26639,14 +26638,6 @@
  ],
  "ICARDI | PICKS": [
   {
-   "id": "-1002192352571/5480",
-   "fecha": "2026-11-29T19:02",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T19:11",
-   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5480.jpg"
-  },
-  {
    "id": "-1002192352571/5479",
    "fecha": "2026-11-29T19:02",
    "texto": "Como-Juventus\n\nCuota 3.75 y 26\n\nLa Cuota 3.75 se dio tanto en el último partido que ambos fueron titulares como en el último H2H\n\nLa Cuota 26 se dio en el último H2H",
@@ -28166,6 +28157,13 @@
    "foto": true,
    "visto": "2027-01-01T12:12",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5684.jpg"
+  },
+  {
+   "id": "-1002192352571/5685",
+   "fecha": "2027-01-01T15:23",
+   "texto": "Aún siendo el mejor del equipo, 0 tiros y nos falla en la combinada también X",
+   "foto": false,
+   "visto": "2027-01-01T15:29"
   }
  ],
  "Messi apuestas": [
