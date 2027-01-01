@@ -1,11 +1,6 @@
 {
  "informe": "2026-12-31",
  "vistos": {
-  "repe-2026-12-29-1557540|Home Corners Over/Under|Over 3.5": "2026-12-29T08:30",
-  "repe-2026-12-29-1557546|Double Chance|Home/Draw": "2026-12-29T08:30",
-  "repe-2026-12-29-1557542|Match Winner|Home": "2026-12-29T08:30",
-  "repe-2026-12-29-1557540|Both Teams Score|Yes": "2026-12-29T08:30",
-  "repe-2026-12-29-1557546|Away Corners Over/Under|Over 3.5": "2026-12-29T08:30",
   "bucle-avisos-2026122909": "2026-12-29T09:02",
   "redes-2026-12-29-loca-th-0900-x50-threads": "2026-12-29T09:21",
   "redes-2026-12-29-loca-th-0930-x50-threads": "2026-12-29T09:52",
@@ -125,7 +120,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-01T08:23",
+ "revisado": "2027-01-01T08:34",
  "historial": [
   {
    "hora": "2027-01-01T08:02",
