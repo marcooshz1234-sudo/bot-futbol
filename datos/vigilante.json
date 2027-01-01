@@ -1,7 +1,6 @@
 {
  "informe": "2027-01-01",
  "vistos": {
-  "redes-2026-12-29-loca-th-0900-x50-threads": "2026-12-29T09:21",
   "redes-2026-12-29-loca-th-0930-x50-threads": "2026-12-29T09:52",
   "bucle-avisos-2026122910": "2026-12-29T10:02",
   "bucle-avisos-2026122911": "2026-12-29T11:02",
@@ -109,7 +108,7 @@
   },
   {
    "clave": "bucle-avisos-2027010109",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "escalon-2026-12-28",
@@ -120,7 +119,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-01T09:13",
+ "revisado": "2027-01-01T09:23",
  "historial": [
   {
    "hora": "2027-01-01T09:03",
