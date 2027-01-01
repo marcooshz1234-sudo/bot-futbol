@@ -249,11 +249,7 @@
    "puesto": 19,
    "de": 20
   },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 11.5,
-   "temperatura": 5.2
-  }
+  "tiempo": null
  },
  "1557552": {
   "local": {

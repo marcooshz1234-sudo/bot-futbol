@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 01/01/2027 20:36 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 01/01/2027 20:48 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Viernes 01/01
@@ -173,3 +173,4 @@ _Actualizado el 01/01/2027 20:36 (hora España). Partidos guardados en la base d
 - 18:45 · FA Cup · [Leeds – Crystal Palace](informes/2027-01-09_leeds-vs-crystal-palace.md)
 - 18:45 · FA Cup · [Aston Villa – Bristol City](informes/2027-01-09_aston-villa-vs-bristol-city.md)
 - 20:00 · Eredivisie · [Willem II – Ajax](informes/2027-01-09_willem-ii-vs-ajax.md)
+- 20:45 · Serie A · [Bologna – Genoa](informes/2027-01-09_bologna-vs-genoa.md)

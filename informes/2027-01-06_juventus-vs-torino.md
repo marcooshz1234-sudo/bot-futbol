@@ -1,7 +1,7 @@
 # Juventus – Torino
 **Serie A** · Regular Season - 18 · 06/01/2027 12:30 (hora España) · Allianz Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 20:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 20:48._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

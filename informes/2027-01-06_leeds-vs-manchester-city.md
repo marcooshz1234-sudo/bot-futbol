@@ -1,7 +1,7 @@
 # Leeds – Manchester City
 **Premier League** · Regular Season - 20 · 06/01/2027 21:15 (hora España) · Elland Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 20:36._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/01 20:48._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
