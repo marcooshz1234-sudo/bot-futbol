@@ -81,11 +81,12 @@
   "bucle-avisos-2027010119": "2027-01-01T19:04",
   "bucle-avisos-2027010120": "2027-01-01T20:05",
   "bucle-avisos-2027010121": "2027-01-01T21:06",
-  "bucle-avisos-2027010122": "2027-01-01T22:08"
+  "bucle-avisos-2027010122": "2027-01-01T22:08",
+  "bucle-avisos-2027010123": "2027-01-01T23:08"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2027010122",
+   "clave": "bucle-avisos-2027010123",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -101,8 +102,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2027-01-01T22:59",
+ "revisado": "2027-01-01T23:08",
  "historial": [
+  {
+   "hora": "2027-01-01T23:08",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2027010123"
+  },
   {
    "hora": "2027-01-01T22:08",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
@@ -397,11 +403,6 @@
    "hora": "2026-12-30T16:05",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026123016"
-  },
-  {
-   "hora": "2026-12-30T15:05",
-   "t": "📰 Aston Villa–Liverpool: «Liverpool pierde a Alisson por lesión» (TUDN) · tenemos 1 post(s) de este partido: escalera",
-   "k": "prensa-1557537-75962e0c"
   }
  ]
 }
