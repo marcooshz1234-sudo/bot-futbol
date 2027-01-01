@@ -1,7 +1,6 @@
 {
  "informe": "2027-01-01",
  "vistos": {
-  "bucle-avisos-2026122922": "2026-12-29T22:06",
   "bucle-avisos-2026122923": "2026-12-29T23:08",
   "bucle-avisos-2026123000": "2026-12-30T00:09",
   "bucle-avisos-2026123001": "2026-12-30T01:00",
@@ -81,12 +80,13 @@
   "bucle-avisos-2027010118": "2027-01-01T18:02",
   "bucle-avisos-2027010119": "2027-01-01T19:04",
   "bucle-avisos-2027010120": "2027-01-01T20:05",
-  "bucle-avisos-2027010121": "2027-01-01T21:06"
+  "bucle-avisos-2027010121": "2027-01-01T21:06",
+  "bucle-avisos-2027010122": "2027-01-01T22:08"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2027010121",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2027010122",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "escalon-2026-12-28",
@@ -101,8 +101,13 @@
    "t": "🪜 Son más de las 12:00 y no hay escalera de hoy"
   }
  ],
- "revisado": "2027-01-01T21:58",
+ "revisado": "2027-01-01T22:08",
  "historial": [
+  {
+   "hora": "2027-01-01T22:08",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2027010122"
+  },
   {
    "hora": "2027-01-01T21:06",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
@@ -397,11 +402,6 @@
    "hora": "2026-12-30T15:05",
    "t": "📰 Aston Villa–Liverpool: «Liverpool pierde a Alisson por lesión» (TUDN) · tenemos 1 post(s) de este partido: escalera",
    "k": "prensa-1557537-75962e0c"
-  },
-  {
-   "hora": "2026-12-30T15:05",
-   "t": "📰 Ipswich–Chelsea: «Joao Pedro evita una lesión grave, pero es duda ante el Ipswich» (jadwallive.com) · tenemos 1 post(s) de este partido: pick-claude-ipswich-marca",
-   "k": "prensa-1557543-6d88a14f"
   }
  ]
 }
