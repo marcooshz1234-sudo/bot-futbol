@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-31",
  "vistos": {
-  "bucle-avisos-2026122901": "2026-12-29T01:02",
-  "claves-2026-12-20": "2026-12-29T01:02",
   "bucle-avisos-2026122902": "2026-12-29T02:04",
   "bucle-avisos-2026122903": "2026-12-29T03:05",
   "redes-2026-12-29-loca-th-0300-x50-threads": "2026-12-29T03:25",
@@ -106,11 +104,12 @@
   "bucle-avisos-2026123121": "2026-12-31T21:00",
   "bucle-avisos-2026123122": "2026-12-31T22:00",
   "bucle-avisos-2026123123": "2026-12-31T23:02",
-  "bucle-avisos-2027010100": "2027-01-01T00:04"
+  "bucle-avisos-2027010100": "2027-01-01T00:04",
+  "bucle-avisos-2027010101": "2027-01-01T01:04"
  },
  "abiertos": [
   {
-   "clave": "bucle-avisos-2027010100",
+   "clave": "bucle-avisos-2027010101",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -122,8 +121,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-01T00:56",
+ "revisado": "2027-01-01T01:04",
  "historial": [
+  {
+   "hora": "2027-01-01T01:04",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2027010101"
+  },
   {
    "hora": "2027-01-01T00:04",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -418,11 +422,6 @@
    "hora": "2026-12-29T20:24",
    "t": "⏰ No ha salido en threads (20:00): 💰🚀 COMBI x44,46 💰🚀 · error: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 0",
    "k": "redes-2026-12-29-loca-th-2000-x50-threads"
-  },
-  {
-   "hora": "2026-12-29T20:05",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026122920"
   }
  ]
 }
