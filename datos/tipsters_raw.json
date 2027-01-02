@@ -1493,13 +1493,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48373",
-   "fecha": "2026-12-20T19:53",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-20T20:04"
-  },
-  {
    "id": "-1001468963672/48372",
    "fecha": "2026-12-20T19:53",
    "texto": "",
@@ -2976,6 +2969,13 @@
    "foto": true,
    "visto": "2027-01-02T13:06",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48578.jpg"
+  },
+  {
+   "id": "-1001468963672/48579",
+   "fecha": "2027-01-02T13:14",
+   "texto": "⏰… ¡En menos una hora comienza nuestra apuesta!",
+   "foto": false,
+   "visto": "2027-01-02T13:16"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [

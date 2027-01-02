@@ -1,80 +1,11 @@
 {
  "dia": "2027-01-02",
- "generado": "2027-01-02T12:44+01:00",
+ "generado": "2027-01-02T13:16+01:00",
  "rango": [
   "2027-01-02",
   "2027-01-05"
  ],
- "combis": [
-  {
-   "liga": "Premier League",
-   "patas": [
-    {
-     "sel": "1557550|To Win Either Half|Home",
-     "texto": "Brighton gana alguna de las dos partes",
-     "cuota": 1.4,
-     "p": 0.905,
-     "dato": "Brighton: VVEDV en sus últimos 5",
-     "nota": 1.0185933725799234,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
-     "sel": "1557553|Away Corners Over/Under|Over 2.5",
-     "texto": "Coventry: más de 2,5 córners",
-     "cuota": 1.66,
-     "p": 0.754,
-     "dato": "Coventry saca 3,2 córners y el rival concede 4,7",
-     "nota": 0.8486956256954733,
-     "partido": "Liverpool–Coventry",
-     "hora": "2027-01-02T16:00",
-     "logo_l": "https://media.api-sports.io/football/teams/40.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1346.png"
-    },
-    {
-     "sel": "1557556|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners",
-     "cuota": 1.5,
-     "p": 0.7,
-     "dato": "10,3 córners de media en los partidos de los dos",
-     "nota": 0.7248748085716563,
-     "partido": "Sunderland–Hull City",
-     "hora": "2027-01-02T16:00",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
-    },
-    {
-     "sel": "1557549|Away Corners Over/Under|Over 2.5",
-     "texto": "Crystal Palace: más de 2,5 córners",
-     "cuota": 1.44,
-     "p": 0.715,
-     "dato": "Crystal Palace saca 2,0 córners y el rival concede 5,4",
-     "nota": 0.7170550454678826,
-     "partido": "Brentford–Crystal Palace",
-     "hora": "2027-01-02T16:00",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
-     "sel": "1557548|Corners 1x2|Home",
-     "texto": "Bournemouth saca más córners",
-     "cuota": 1.72,
-     "p": 0.741,
-     "dato": "6,1 córners de Bournemouth contra 3,5 del rival",
-     "nota": 0.834694272556596,
-     "partido": "Bournemouth–Aston Villa",
-     "hora": "2027-01-02T18:30",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png"
-    }
-   ],
-   "cuota": 8.63,
-   "media": 0.8287826249743062,
-   "dia": "2027-01-02"
-  }
- ],
+ "combis": [],
  "equipos": [
   {
    "equipo": "Rayo Vallecano",
@@ -105,36 +36,6 @@
     }
    ],
    "cuota": 2.1
-  },
-  {
-   "equipo": "Brighton",
-   "liga": "Premier League",
-   "partido": "Brighton–Manchester United",
-   "hora": "2027-01-02T13:30",
-   "logo": "https://media.api-sports.io/football/teams/51.png",
-   "patas": [
-    {
-     "sel": "1557550|To Win Either Half|Home",
-     "texto": "Brighton gana alguna de las dos partes",
-     "cuota": 1.4,
-     "p": 0.905,
-     "dato": "Brighton: VVEDV en sus últimos 5",
-     "nota": 1.0185933725799234,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30"
-    },
-    {
-     "sel": "1557550|Total - Home|Over 1.5",
-     "texto": "Brighton marca 2 o más",
-     "cuota": 1.57,
-     "p": 0.73,
-     "dato": "marca 2,9 por partido y el rival encaja 2,2",
-     "nota": 0.7885235225144731,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30"
-    }
-   ],
-   "cuota": 2.2
   }
  ],
  "destacadas": [
@@ -144,19 +45,6 @@
    "expl": "Una pata de cada partido del sábado 2 (opción 1 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1557550|To Win Either Half|Home",
-     "texto": "Brighton gana alguna de las dos partes",
-     "cuota": 1.4,
-     "p": 0.905,
-     "dato": "Brighton: VVEDV en sus últimos 5",
-     "nota": 1.0185933725799234,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
     {
      "sel": "1570509|Home Corners Over/Under|Over 3.5",
      "texto": "Rayo Vallecano: más de 3,5 córners",
@@ -325,26 +213,27 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/91.png",
      "logo_v": "https://media.api-sports.io/football/teams/84.png"
+    },
+    {
+     "sel": "1570505|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Espanyol–Barcelona)",
+     "cuota": 1.7,
+     "p": 0.566,
+     "dato": "marcan los dos en el 50% y el 67% de sus partidos",
+     "nota": 0.566,
+     "partido": "Espanyol–Barcelona",
+     "hora": "2027-01-02T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/540.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 351.81,
-   "prob": 0.025
+   "cuota": 427.2,
+   "prob": 0.016
   },
   {
    "patas": [
-    {
-     "sel": "1557550|Total - Home|Over 1.5",
-     "texto": "Brighton marca 2 o más",
-     "cuota": 1.57,
-     "p": 0.73,
-     "dato": "marca 2,9 por partido y el rival encaja 2,2",
-     "nota": 0.7885235225144731,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
     {
      "sel": "1570509|Home Corners Over/Under|Over 3.5",
      "texto": "Rayo Vallecano: más de 3,5 córners",
@@ -370,6 +259,19 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/502.png",
      "logo_v": "https://media.api-sports.io/football/teams/487.png"
+    },
+    {
+     "sel": "1557549|Away Corners Over/Under|Over 2.5",
+     "texto": "Crystal Palace: más de 2,5 córners",
+     "cuota": 1.44,
+     "p": 0.715,
+     "dato": "Crystal Palace saca 2,0 córners y el rival concede 5,4",
+     "nota": 0.7170550454678826,
+     "partido": "Brentford–Crystal Palace",
+     "hora": "2027-01-02T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/55.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1570506|Goals Over/Under First Half|Over 0.5",
@@ -450,8 +352,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/84.png"
     }
    ],
-   "cuota": 33.11,
-   "prob": 0.089,
+   "cuota": 30.37,
+   "prob": 0.087,
    "clave": "dia-2027-01-02-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -460,25 +362,25 @@
   {
    "patas": [
     {
-     "sel": "1557550|To Win Either Half|Home",
-     "texto": "Brighton gana alguna de las dos partes",
-     "cuota": 1.4,
-     "p": 0.905,
-     "dato": "Brighton: VVEDV en sus últimos 5",
-     "nota": 1.0185933725799234,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
      "sel": "1570509|Total - Home|Over 0.5",
      "texto": "Rayo Vallecano marca",
      "cuota": 1.5,
      "p": 0.691,
      "dato": "marca 1,6 por partido y el rival encaja 0,9",
      "nota": 0.709301705385576,
+     "partido": "Rayo Vallecano–Atletico Madrid",
+     "hora": "2027-01-02T14:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/728.png",
+     "logo_v": "https://media.api-sports.io/football/teams/530.png"
+    },
+    {
+     "sel": "1570509|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners",
+     "cuota": 1.5,
+     "p": 0.681,
+     "dato": "11,2 córners de media en los partidos de los dos",
+     "nota": 0.6913898264248227,
      "partido": "Rayo Vallecano–Atletico Madrid",
      "hora": "2027-01-02T14:00",
      "liga": "LaLiga",
@@ -511,19 +413,6 @@
      "logo_l": "https://media.api-sports.io/football/teams/502.png",
      "logo_v": "https://media.api-sports.io/football/teams/487.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1557549|Away Corners Over/Under|Over 2.5",
-     "texto": "Crystal Palace: más de 2,5 córners",
-     "cuota": 1.44,
-     "p": 0.715,
-     "dato": "Crystal Palace saca 2,0 córners y el rival concede 5,4",
-     "nota": 0.7170550454678826,
-     "partido": "Brentford–Crystal Palace",
-     "hora": "2027-01-02T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1557556|Corners Over Under|Over 8.5",
@@ -576,10 +465,23 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/548.png",
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
+    },
+    {
+     "sel": "1570511|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.57,
+     "p": 0.683,
+     "dato": "más de 2,5 goles en el 67% y el 82% de sus partidos",
+     "nota": 0.7046896881575615,
+     "partido": "Real Sociedad–Osasuna",
+     "hora": "2027-01-02T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 33.45,
-   "prob": 0.054,
+   "cuota": 39.07,
+   "prob": 0.039,
    "clave": "dia-2027-01-02-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -591,19 +493,6 @@
    "expl": "Una pata de cada partido del sábado 2 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1557550|Total - Home|Over 1.5",
-     "texto": "Brighton marca 2 o más",
-     "cuota": 1.57,
-     "p": 0.73,
-     "dato": "marca 2,9 por partido y el rival encaja 2,2",
-     "nota": 0.7885235225144731,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
     {
      "sel": "1570509|Total - Home|Over 0.5",
      "texto": "Rayo Vallecano marca",
@@ -737,6 +626,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/66.png"
     },
     {
+     "sel": "1550253|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Monza–AC Milan)",
+     "cuota": 1.7,
+     "p": 0.558,
+     "dato": "marcan los dos en el 38% y el 64% de sus partidos",
+     "nota": 0.558,
+     "partido": "Monza–AC Milan",
+     "hora": "2027-01-02T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1552859|Away Corners Over/Under|Over 3.5",
      "texto": "Nice: más de 3,5 córners",
      "cuota": 1.72,
@@ -777,8 +680,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 546.64,
-   "prob": 0.006
+   "cuota": 591.9,
+   "prob": 0.005
   },
   {
    "clave": "todo-2027-01-02-3",
@@ -786,19 +689,6 @@
    "expl": "Una pata de cada partido del sábado 2 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1557550|Match Winner|Home",
-     "texto": "Gana Brighton",
-     "cuota": 1.78,
-     "p": 0.693,
-     "dato": "Brighton: VVEDV en sus últimos 5",
-     "nota": 0.7528769041694281,
-     "partido": "Brighton–Manchester United",
-     "hora": "2027-01-02T13:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
     {
      "sel": "1570509|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners",
@@ -932,6 +822,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
+     "sel": "1550253|Total - Home|Over 0.5",
+     "texto": "Monza marca",
+     "cuota": 1.44,
+     "p": 0.84,
+     "dato": "marca 2,1 por partido y el rival encaja 1,1",
+     "nota": 0.9320349827772003,
+     "partido": "Monza–AC Milan",
+     "hora": "2027-01-02T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
+    },
+    {
      "sel": "1552858|Total - Away|Over 0.5",
      "texto": "Auxerre marca",
      "cuota": 1.72,
@@ -972,8 +875,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 701.15,
-   "prob": 0.006
+   "cuota": 567.22,
+   "prob": 0.007
   }
  ],
  "otras_ligas": false,
