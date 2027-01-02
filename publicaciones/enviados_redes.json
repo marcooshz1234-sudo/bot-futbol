@@ -12969,8 +12969,8 @@
    "instagram_reel": null
   },
   "errores_redes": {
-   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 03:30:34 PST.",
-   "instagram": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:34:55 PST. The current time is Saturday, 02-Jan-27 03:30:35 PST."
+   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 03:31:24 PST.",
+   "instagram": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:34:55 PST. The current time is Saturday, 02-Jan-27 03:31:24 PST."
   }
  },
  "2027-01-02-loca-th-1220-x100": {
@@ -12981,7 +12981,7 @@
    "facebook": null
   },
   "errores_redes": {
-   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 03:30:35 PST."
+   "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 03:31:25 PST."
   }
  }
 }
