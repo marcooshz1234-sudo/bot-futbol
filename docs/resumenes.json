@@ -1,138 +1,4 @@
 {
-  "2026-11-30": {
-    "dia": "2026-11-30",
-    "total": 19,
-    "cuentas": {
-      "verde": 2,
-      "rojo": 17,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-30-ganadores-resto",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-0030-x100",
-        "titulo": "💰🚀 LA CENTENARIA x73,18 💰🚀",
-        "estado": "rojo",
-        "cuota": 73.18
-      },
-      {
-        "id": "2026-11-30-loca-th-0100-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-0200-x50",
-        "titulo": "🧨 LA DE x34,01 🧨",
-        "estado": "rojo",
-        "cuota": 34.01
-      },
-      {
-        "id": "2026-11-30-loca-th-0300-x500",
-        "titulo": "🤑 COMBI x549 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-0400-reto",
-        "titulo": "💶 RETO: DE 1€ A 744€ 💶",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-0500-x100",
-        "titulo": "🧨 LA CENTENARIA x60,64 🧨",
-        "estado": "rojo",
-        "cuota": 60.64
-      },
-      {
-        "id": "2026-11-30-loca-th-0600-x50",
-        "titulo": "🎰 LA DE x104 🎰",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-escalera",
-        "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-loca-th-1730-x500",
-        "titulo": "🤑 LA LOCURA DE x661 🤑",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-estrella-1550212",
-        "titulo": "Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-30-pick-extra-benfica",
-        "titulo": "Otro que nos gusta 🔥",
-        "estado": "verde",
-        "cuota": 1.44
-      },
-      {
-        "id": "2026-11-30-pick-extra-espanyol-remates",
-        "titulo": "El Espanyol remata más que el Getafe",
-        "estado": "verde",
-        "cuota": 1.44
-      },
-      {
-        "id": "2026-12-01-loca-th-noche-2100-x100",
-        "titulo": "🤑💸 LA CENTENARIA x90,97 🤑💸",
-        "estado": "rojo",
-        "cuota": 90.97
-      },
-      {
-        "id": "2026-12-01-loca-th-noche-2130-x50",
-        "titulo": "🎰 LA DE x106 🎰",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-12-01-loca-th-noche-2200-x500",
-        "titulo": "🧨 COMBI x1.310 🧨",
-        "estado": "rojo",
-        "cuota": 1.31
-      },
-      {
-        "id": "2026-12-01-loca-th-noche-2230-reto",
-        "titulo": "💶 RETO: DE 1€ A 5.901€ 💶",
-        "estado": "rojo",
-        "cuota": 5.901
-      },
-      {
-        "id": "2026-12-01-loca-th-noche-2300-x100",
-        "titulo": "🧨 COMBI POR 162 🧨",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-12-01-loca-th-noche-2330-escudos",
-        "titulo": "🔥 COMBI COVENTRY – IPSWICH 🔥",
-        "estado": "rojo",
-        "cuota": 4.02
-      }
-    ],
-    "picks": {
-      "verde": 24,
-      "rojo": 30,
-      "total": 57
-    },
-    "texto": "📊 BALANCE DEL LUNES: 2 DE 19 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n❌ 💶 RETO: DE 1€ A 744€ 💶\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n❌ 🎰 LA DE x104 🎰\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🤑 LA LOCURA DE x661 🤑\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n✅ Otro que nos gusta 🔥 · 1,44\n✅ El Espanyol remata más que el Getafe · 1,44\n❌ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97\n❌ 🎰 LA DE x106 🎰\n❌ 🧨 COMBI x1.310 🧨 · 1,31\n❌ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90\n❌ 🧨 COMBI POR 162 🧨\n❌ 🔥 COMBI COVENTRY – IPSWICH 🔥 · 4,02\n\n✅ 2 acertadas · ❌ 17 falladas · ⏳ 0 sin resolver"
-  },
   "2026-12-01": {
     "dia": "2026-12-01",
     "total": 24,
@@ -5548,5 +5414,31 @@
       "total": 5
     },
     "texto": "📊 BALANCE DEL MIÉRCOLES: 2 DE 4 EN VERDE 📊\n\n✅ 🪜 Reto escalera · Día 1/7\n❌ Pick de la tarde ⚽🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 1,62\n❌ Marca el Ipswich · 1,53\n✅ Uno más para la noche 🌙 · 1,70\n\n✅ 2 acertadas · ❌ 2 falladas · ⏳ 0 sin resolver"
+  },
+  "2027-01-02": {
+    "dia": "2027-01-02",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2027-01-02-loca-th-0400-x100",
+        "titulo": "💰🚀 LA CENTENARIA x35,74 💰🚀",
+        "estado": "pendiente",
+        "cuota": 35.74
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 7
+    },
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
