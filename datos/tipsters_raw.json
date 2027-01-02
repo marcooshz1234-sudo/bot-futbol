@@ -5955,14 +5955,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/103190",
-   "fecha": "2026-12-29T16:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-29T16:13",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__103190.jpg"
-  },
-  {
    "id": "-1001550157115/103189",
    "fecha": "2026-12-29T16:07",
    "texto": "",
@@ -7442,6 +7434,13 @@
    "foto": true,
    "visto": "2027-01-02T10:38",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__103391.jpg"
+  },
+  {
+   "id": "-1001550157115/103392",
+   "fecha": "2027-01-02T10:50",
+   "texto": "",
+   "foto": false,
+   "visto": "2027-01-02T10:51"
   }
  ],
  "MisterBasquet 🏀": [
