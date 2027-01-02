@@ -5417,14 +5417,14 @@
   },
   "2027-01-02": {
     "dia": "2027-01-02",
-    "total": 9,
+    "total": 11,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 9,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -5480,13 +5480,25 @@
         "titulo": "⚽ AMBOS MARCAN HOY ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2027-01-02-pick-seguro",
+        "titulo": "Coventry saca 3 o más córners",
+        "estado": "pendiente",
+        "cuota": 1.66
+      },
+      {
+        "id": "2027-01-02-ganadores-premier",
+        "titulo": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 22
+      "total": 30
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,86 · pendiente\n⏳ 🎰 COMBI x151 🎰 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,86 · pendiente\n⏳ 🎰 COMBI x151 🎰 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ Coventry saca 3 o más córners · 1,66 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
