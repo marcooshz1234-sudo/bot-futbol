@@ -5417,14 +5417,14 @@
   },
   "2027-01-02": {
     "dia": "2027-01-02",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5456,13 +5456,19 @@
         "titulo": "🚨 COMBI CAGLIARI – GENOA 🚨",
         "estado": "pendiente",
         "cuota": 2.59
+      },
+      {
+        "id": "2027-01-02-ganadores-laliga",
+        "titulo": "🏆 SÁBADO | LALIGA - GANADORES ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 3
+      "total": 6
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
