@@ -161,28 +161,32 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Vamos con el pick de hoy familia 🔥"
   },
   {
-   "clave": "repe-2027-01-02-1570511|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1540-x100, loca-th-1620-x50)"
+   "clave": "repe-2027-01-02-1552859|Match Winner|Home",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1540-x100)"
   },
   {
    "clave": "repe-2027-01-02-1557548|To Win Either Half|Away",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1620-x50)"
   },
   {
+   "clave": "repe-2027-01-02-1552861|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1540-x100, loca-th-1620-x50)"
+  },
+  {
    "clave": "repe-2027-01-02-1552861|Corners Over Under|Over 9.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1640-hora, loca-th-1740-lista-corners)"
   },
   {
-   "clave": "repe-2027-01-02-1552859|Match Winner|Home",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1540-x100)"
-  },
-  {
-   "clave": "repe-2027-01-02-1552861|Goals Over/Under - Second Half|Over 1.5",
+   "clave": "repe-2027-01-02-1570511|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1540-x100, loca-th-1620-x50)"
   },
   {
    "clave": "repe-2027-01-02-1557553|Away Corners Over/Under|Over 2.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (pick-seguro, combi-tres, loca-th-1420-lista-corners)"
+  },
+  {
+   "clave": "repe-2027-01-02-1552859|To Win Either Half|Away",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1120-reto, loca-th-1500-x1000, loca-th-1820-hora)"
   },
   {
    "clave": "repe-2027-01-02-1552858|Double Chance|Draw/Away",
@@ -193,16 +197,12 @@
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1120-reto, loca-th-1500-x1000, loca-th-1720-x500)"
   },
   {
-   "clave": "repe-2027-01-02-1552859|To Win Either Half|Away",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1120-reto, loca-th-1500-x1000, loca-th-1820-hora)"
+   "clave": "repe-2027-01-02-1570505|Total - Home|Over 0.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1220-x100, combi-tres, loca-th-1540-x100)"
   },
   {
    "clave": "repe-2027-01-02-1557553|Total - Away|Over 0.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1220-x100, loca-th-1240-hora, loca-th-1520-picks)"
-  },
-  {
-   "clave": "repe-2027-01-02-1570505|Total - Home|Over 0.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1220-x100, combi-tres, loca-th-1540-x100)"
   },
   {
    "clave": "repe-2027-01-02-1557556|Corners Over Under|Over 8.5",
@@ -217,11 +217,11 @@
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1440-x500, loca-th-1640-hora, loca-th-1820-hora)"
   },
   {
-   "clave": "repe-2027-01-02-1557548|Total - Away|Over 1.5",
+   "clave": "repe-2027-01-02-1550253|To Win Either Half|Home",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1500-x1000, loca-th-1720-x500, loca-th-1800-reto)"
   },
   {
-   "clave": "repe-2027-01-02-1550253|To Win Either Half|Home",
+   "clave": "repe-2027-01-02-1557548|Total - Away|Over 1.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1500-x1000, loca-th-1720-x500, loca-th-1800-reto)"
   },
   {
@@ -229,12 +229,12 @@
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1520-picks, loca-th-1600-picks, loca-th-1640-hora)"
   },
   {
-   "clave": "repe-2027-01-02-1557548|Corners Over Under|Over 8.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1520-picks, loca-th-1600-picks, pick-seguro-7)"
-  },
-  {
    "clave": "repe-2027-01-02-1570505|Home Corners Over/Under|Over 2.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1520-picks, loca-th-1600-picks, pick-seguro-2)"
+  },
+  {
+   "clave": "repe-2027-01-02-1557548|Corners Over Under|Over 8.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1520-picks, loca-th-1600-picks, pick-seguro-7)"
   },
   {
    "clave": "repe-2027-01-02-1552859|Away Corners Over/Under|Over 3.5",
@@ -245,12 +245,12 @@
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1620-x50, loca-th-1720-x500, loca-th-1800-reto)"
   },
   {
-   "clave": "repe-2027-01-02-1552861|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1720-x500, loca-th-1820-hora, loca-th-1900-x50)"
-  },
-  {
    "clave": "repe-2027-01-02-1552858|Away Corners Over/Under|Over 3.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1720-x500, loca-th-1740-lista-corners, loca-th-1820-hora)"
+  },
+  {
+   "clave": "repe-2027-01-02-1552861|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1720-x500, loca-th-1820-hora, loca-th-1900-x50)"
   },
   {
    "clave": "prensa-1550249-fa054141",
@@ -309,7 +309,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-02T07:26",
+ "revisado": "2027-01-02T07:35",
  "historial": [
   {
    "hora": "2027-01-02T07:06",
