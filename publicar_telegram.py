@@ -169,7 +169,10 @@ def pausa_contenido(p, control):
     ni el directo de lo ya publicado. A diferencia de «pausa», no toca Threads/Instagram (van aparte)."""
     if control.get("pausa_telegram_total"):   # 22/12 (Marcos: «pausa todas las publicaciones de Telegram» hasta que vuelva
         # la liga): no sale NADA (ni verdes ni resúmenes) salvo lo que esté en «permitidos_en_pausa» (p. ej. el aviso)
-        return p.get("id") not in set(control.get("permitidos_en_pausa") or [])
+        # 02/01 (Marcos: «revisa que luego el bot suba solo cuando acierte»): el verde de un post que él dejó salir,
+        # también sale solo
+        dejar = set(control.get("permitidos_en_pausa") or [])
+        return p.get("id") not in dejar and not (p.get("verde_de") and p["verde_de"] in dejar)
     return bool(control.get("pausa_telegram")) and not ES_RESULTADO.search(p.get("id", "")) and not p.get("verde_de") \
         and not p.get("ok_marcos") \
         and not (control.get("aprobados") or {}).get(p.get("id"))   # lo que Marcos aprueba (chat o ✅) sí sale (17/12)

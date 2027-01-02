@@ -13,6 +13,12 @@ class PausaTotalTelegram(unittest.TestCase):
         c = {"pausa_telegram_total": True, "permitidos_en_pausa": ["2026-12-22-aviso-parada"]}
         self.assertFalse(P.pausa_contenido({"id": "2026-12-22-aviso-parada"}, c))
 
+    def test_verde_de_lo_permitido_sale_solo(self):
+        c = {"pausa_telegram_total": True, "permitidos_en_pausa": ["2027-01-02-escalera"]}
+        self.assertFalse(P.pausa_contenido({"id": "2027-01-02-verde-auto-2027-01-02-escalera",
+                                            "verde_de": "2027-01-02-escalera"}, c))
+        self.assertTrue(P.pausa_contenido({"id": "2027-01-02-verde-auto-otro", "verde_de": "2027-01-02-otro"}, c))
+
     def test_sin_pausa_total_igual_que_antes(self):
         self.assertFalse(P.pausa_contenido({"id": "a", "ok_marcos": True}, {"pausa_telegram": True}))
 
