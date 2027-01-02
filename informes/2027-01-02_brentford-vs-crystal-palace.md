@@ -1,7 +1,7 @@
 # Brentford – Crystal Palace
 **Premier League** · Regular Season - 19 · 02/01/2027 16:00 (hora España) · Brentford Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 13:34._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 14:37._
 
 ## Cuotas Bet365
 _Actualizadas: 02/01 03:22_

@@ -1,7 +1,7 @@
 # AS Roma – Frosinone
 **Serie A** · Regular Season - 17 · 02/01/2027 18:00 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 13:34._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 14:37._
 
 ## Cuotas Bet365
 _Actualizadas: 02/01 03:22_

@@ -547,9 +547,9 @@
    "visitante": "Venezia",
    "liga": "Serie A",
    "datos": [
-    "Agenda fútbol del fin de semana del 2 al 3 de enero: así se jugará en Europa la primera jornada del 2027 (Radioacktiva.com)",
     "El Venezia ha marcado en 4 de sus últimos 10.",
-    "El Torino ha encajado en 8 de sus últimos 10."
+    "El Torino ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Torino llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -692,7 +692,7 @@
     "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).",
     "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
     "Rafa Benítez vuelve a la Premier League: fue anunciado como nuevo técnico de Ipswich Town (RPP Noticias)",
-    "Español Rafa Benítez es nuevo entrenador del Ipswich de Julio Enciso (ABC Color)"
+    "Español Rafa Benítez es nuevo entrenador del Ipswich de Julio Enciso - Fútbol Internacional (ABC Color)"
    ],
    "picks": [
     {
@@ -755,7 +755,7 @@
    "visitante": "Valencia",
    "liga": "LaLiga",
    "datos": [
-    "Rafa Benítez adelanta a Corberán: nuevo entrenador del Ipswich Town de Van Oevelen (Superdeporte)",
+    "Rafa Benítez, nuevo entrenador del Ipswich Town de Van Oevelen (Superdeporte)",
     "El Valencia no ha perdido en 8 de sus últimos 10.",
     "El Valencia no ha perdido fuera en sus últimos 6 partidos (5V 1E)."
    ],
@@ -1060,9 +1060,7 @@
    "local": "Racing Santander",
    "visitante": "Athletic Club",
    "liga": "LaLiga",
-   "datos": [
-    "Agenda fútbol del fin de semana del 2 al 3 de enero: así se jugará en Europa la primera jornada del 2027 (Radioacktiva.com)"
-   ],
+   "datos": [],
    "picks": [
     {
      "sel": "1570508|Home Corners Over/Under|Over 2.5",

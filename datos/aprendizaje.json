@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02 13:34",
+ "generado": "2027-01-02 14:37",
  "picks_usados": 879,
  "aciertos": 542,
  "prometido_medio": 0.706,
@@ -981,10 +981,10 @@
    "cuota_implicita": 0.629
   },
   "Goals Over/Under First Half|Over 0.5": {
-   "ajuste": 0.0065,
-   "n": 33,
-   "aciertos": 24,
-   "cuota_implicita": 0.757
+   "ajuste": 0.0202,
+   "n": 34,
+   "aciertos": 25,
+   "cuota_implicita": 0.755
   },
   "Goals Over/Under|Over 3.5": {
    "ajuste": -0.0541,

@@ -1,7 +1,7 @@
 # Fulham – Brighton
 **FA Cup** · Round of 64 · 09/01/2027 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 13:34._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 14:37._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
