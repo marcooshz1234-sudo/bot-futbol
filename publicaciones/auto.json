@@ -44364,5 +44364,193 @@
     "cuotas": [
       1.66
     ]
+  },
+  {
+    "id": "2027-01-02-loca-th-1840-x100",
+    "fecha": "2027-01-02T18:40",
+    "texto": "🎰 LA CENTENARIA x66,88 🎰\n\n🇮🇹 MONZA – AC MILAN · 20:45\n✅ Gana el AC Milan\n\n🇫🇷 LORIENT – AUXERRE · 21:00\n✅ +9 córners\n✅ Auxerre o empate\n\n🇫🇷 MONACO – NICE · 21:00\n✅ Gana el Monaco\n\n🇫🇷 TOULOUSE – ANGERS · 21:00\n✅ Angers marca\n✅ +9,5 córners\n\n🇪🇸 ESPANYOL – BARCELONA · 21:00\n✅ Espanyol marca\n\n💰 CUOTA 66,88 aprox. · 10€ → 669€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550253|Match Winner|Away",
+      "1552858|Corners Over Under|Over 9",
+      "1552858|Double Chance|Draw/Away",
+      "1552859|Match Winner|Home",
+      "1552861|Total - Away|Over 0.5",
+      "1552861|Corners Over Under|Over 9.5",
+      "1570505|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.85,
+      1.85,
+      2.3,
+      1.96,
+      1.57,
+      1.85,
+      1.61
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 66.88,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2027-01-02-loca-th-1920-x50",
+    "fecha": "2027-01-02T19:20",
+    "texto": "🧨 LA DE x34,63 🧨\n\n🇮🇹 MONZA – AC MILAN · 20:45\n➡️ Gana el AC Milan\n\n🇫🇷 LORIENT – AUXERRE · 21:00\n➡️ Lorient +4,5 córners\n\n🇫🇷 MONACO – NICE · 21:00\n➡️ Gana el Monaco\n\n🇫🇷 TOULOUSE – ANGERS · 21:00\n➡️ Angers marca\n➡️ +1,5 goles en la 2ª parte\n\n🇪🇸 ESPANYOL – BARCELONA · 21:00\n➡️ +9,5 córners\n➡️ Espanyol marca\n\n💰 CUOTA 34,63 aprox. · 10€ → 346€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550253|Match Winner|Away",
+      "1552858|Home Corners Over/Under|Over 4.5",
+      "1552859|Match Winner|Home",
+      "1552861|Total - Away|Over 0.5",
+      "1552861|Goals Over/Under - Second Half|Over 1.5",
+      "1570505|Corners Over Under|Over 9.5",
+      "1570505|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.85,
+      1.61,
+      1.96,
+      1.57,
+      1.83,
+      1.53,
+      1.61
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 34.63,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2027-01-02-loca-th-1940-hora",
+    "fecha": "2027-01-02T19:40",
+    "texto": "🕘 TODO A LAS 21:00 🕘\n\n🇫🇷 MONACO – NICE · 21:00\n✅ Nice +3,5 córners\n\n🇫🇷 TOULOUSE – ANGERS · 21:00\n✅ Angers marca\n\n🇪🇸 ESPANYOL – BARCELONA · 21:00\n✅ Espanyol +2,5 córners\n\n🇫🇷 LORIENT – AUXERRE · 21:00\n✅ Lorient +4,5 córners\n\n💰 CUOTA 6,26 · 10€ → 62,60€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1552858|Home Corners Over/Under|Over 4.5",
+      "1552859|Away Corners Over/Under|Over 3.5",
+      "1552861|Total - Away|Over 0.5",
+      "1570505|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.61,
+      1.72,
+      1.57,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 6.26,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2027-01-02-loca-th-2000-x500",
+    "fecha": "2027-01-02T20:00",
+    "texto": "🤑 COMBI x265 🤑\n\n🇮🇹 MONZA – AC MILAN · 20:45\n➡️ Gana el AC Milan\n\n🇫🇷 LORIENT – AUXERRE · 21:00\n➡️ Auxerre +3,5 córners\n➡️ +1,5 goles en la 2ª parte\n➡️ Auxerre o empate\n\n🇫🇷 MONACO – NICE · 21:00\n➡️ Nice gana una parte\n➡️ Nice marca 2+\n\n🇫🇷 TOULOUSE – ANGERS · 21:00\n➡️ +9,5 córners\n➡️ +1,5 goles en la 2ª parte\n\n💰 CUOTA 265 aprox. · 10€ → 2.647€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550253|Match Winner|Away",
+      "1552858|Away Corners Over/Under|Over 3.5",
+      "1552858|Goals Over/Under - Second Half|Over 1.5",
+      "1552858|Double Chance|Draw/Away",
+      "1552859|To Win Either Half|Away",
+      "1552859|Total - Away|Over 1.5",
+      "1552861|Corners Over Under|Over 9.5",
+      "1552861|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.85,
+      1.8,
+      2.2,
+      2.3,
+      2.2,
+      2.62,
+      1.85,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 265.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2027-01-02-loca-th-2020-lista-corners",
+    "fecha": "2027-01-02T20:20",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇫🇷 MONACO – NICE · 21:00\n✅ Nice +3,5 córners @1,72\n\n🇫🇷 TOULOUSE – ANGERS · 21:00\n✅ +9,5 córners @1,85\n\n🇪🇸 ESPANYOL – BARCELONA · 21:00\n✅ Espanyol +2,5 córners @1,44\n\n🇫🇷 LORIENT – AUXERRE · 21:00\n✅ Lorient +4,5 córners @1,61\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1552858|Home Corners Over/Under|Over 4.5",
+      "1552859|Away Corners Over/Under|Over 3.5",
+      "1552861|Corners Over Under|Over 9.5",
+      "1570505|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.61,
+      1.72,
+      1.85,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2027-01-02-loca-th-2040-reto",
+    "fecha": "2027-01-02T20:40",
+    "texto": "💶 RETO: DE 1€ A 471€ 💶\n\n🇫🇷 LORIENT – AUXERRE · 21:00\n➡️ Lorient +5,5 córners\n➡️ +1,5 goles en la 2ª parte\n➡️ Auxerre o empate\n\n🇫🇷 MONACO – NICE · 21:00\n➡️ Nice gana una parte\n➡️ Nice más córners\n➡️ Nice marca 2+\n\n🇫🇷 TOULOUSE – ANGERS · 21:00\n➡️ Angers marca 2+\n\n💰 CUOTA 471 aprox. · 1€ → 471€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1552858|Home Corners Over/Under|Over 5.5",
+      "1552858|Goals Over/Under - Second Half|Over 1.5",
+      "1552858|Double Chance|Draw/Away",
+      "1552859|To Win Either Half|Away",
+      "1552859|Corners 1x2|Away",
+      "1552859|Total - Away|Over 1.5",
+      "1552861|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      2.1,
+      2.2,
+      2.3,
+      2.2,
+      2.75,
+      2.62,
+      4.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 471.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
