@@ -1,43 +1,12 @@
 {
  "dia": "2027-01-02",
- "generado": "2027-01-02T13:16+01:00",
+ "generado": "2027-01-02T13:47+01:00",
  "rango": [
   "2027-01-02",
   "2027-01-05"
  ],
  "combis": [],
- "equipos": [
-  {
-   "equipo": "Rayo Vallecano",
-   "liga": "LaLiga",
-   "partido": "Rayo Vallecano–Atletico Madrid",
-   "hora": "2027-01-02T14:00",
-   "logo": "https://media.api-sports.io/football/teams/728.png",
-   "patas": [
-    {
-     "sel": "1570509|Home Corners Over/Under|Over 3.5",
-     "texto": "Rayo Vallecano: más de 3,5 córners",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "Rayo Vallecano saca 6,8 córners y el rival concede 4,6",
-     "nota": 0.8739182737762612,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00"
-    },
-    {
-     "sel": "1570509|Total - Home|Over 0.5",
-     "texto": "Rayo Vallecano marca",
-     "cuota": 1.5,
-     "p": 0.691,
-     "dato": "marca 1,6 por partido y el rival encaja 0,9",
-     "nota": 0.709301705385576,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00"
-    }
-   ],
-   "cuota": 2.1
-  }
- ],
+ "equipos": [],
  "destacadas": [
   {
    "clave": "todo-2027-01-02",
@@ -45,19 +14,6 @@
    "expl": "Una pata de cada partido del sábado 2 (opción 1 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570509|Home Corners Over/Under|Over 3.5",
-     "texto": "Rayo Vallecano: más de 3,5 córners",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "Rayo Vallecano saca 6,8 córners y el rival concede 4,6",
-     "nota": 0.8739182737762612,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    },
     {
      "sel": "1550251|To Win Either Half|Away",
      "texto": "Lazio gana alguna de las dos partes",
@@ -229,24 +185,11 @@
      "solo_todo": true
     }
    ],
-   "cuota": 427.2,
-   "prob": 0.016
+   "cuota": 305.14,
+   "prob": 0.019
   },
   {
    "patas": [
-    {
-     "sel": "1570509|Home Corners Over/Under|Over 3.5",
-     "texto": "Rayo Vallecano: más de 3,5 córners",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "Rayo Vallecano saca 6,8 córners y el rival concede 4,6",
-     "nota": 0.8739182737762612,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    },
     {
      "sel": "1550251|To Win Either Half|Away",
      "texto": "Lazio gana alguna de las dos partes",
@@ -259,6 +202,19 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/502.png",
      "logo_v": "https://media.api-sports.io/football/teams/487.png"
+    },
+    {
+     "sel": "1550255|Away Corners Over/Under|Over 3.5",
+     "texto": "Venezia: más de 3,5 córners",
+     "cuota": 1.53,
+     "p": 0.706,
+     "dato": "Venezia saca 4,1 córners y el rival concede 5,5",
+     "nota": 0.7396841973835645,
+     "partido": "Torino–Venezia",
+     "hora": "2027-01-02T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/503.png",
+     "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
      "sel": "1557549|Away Corners Over/Under|Over 2.5",
@@ -352,139 +308,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/84.png"
     }
    ],
-   "cuota": 30.37,
-   "prob": 0.087,
+   "cuota": 33.19,
+   "prob": 0.075,
    "clave": "dia-2027-01-02-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570509|Total - Home|Over 0.5",
-     "texto": "Rayo Vallecano marca",
-     "cuota": 1.5,
-     "p": 0.691,
-     "dato": "marca 1,6 por partido y el rival encaja 0,9",
-     "nota": 0.709301705385576,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    },
-    {
-     "sel": "1570509|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.5,
-     "p": 0.681,
-     "dato": "11,2 córners de media en los partidos de los dos",
-     "nota": 0.6913898264248227,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    },
-    {
-     "sel": "1550255|Away Corners Over/Under|Over 3.5",
-     "texto": "Venezia: más de 3,5 córners",
-     "cuota": 1.53,
-     "p": 0.706,
-     "dato": "Venezia saca 4,1 córners y el rival concede 5,5",
-     "nota": 0.7396841973835645,
-     "partido": "Torino–Venezia",
-     "hora": "2027-01-02T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/503.png",
-     "logo_v": "https://media.api-sports.io/football/teams/517.png"
-    },
-    {
-     "sel": "1550251|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Fiorentina–Lazio)",
-     "cuota": 1.53,
-     "p": 0.651,
-     "dato": "marcan los dos en el 80% y el 62% de sus partidos",
-     "nota": 0.651,
-     "partido": "Fiorentina–Lazio",
-     "hora": "2027-01-02T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/502.png",
-     "logo_v": "https://media.api-sports.io/football/teams/487.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1557556|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners",
-     "cuota": 1.5,
-     "p": 0.7,
-     "dato": "10,3 córners de media en los partidos de los dos",
-     "nota": 0.7248748085716563,
-     "partido": "Sunderland–Hull City",
-     "hora": "2027-01-02T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
-    },
-    {
-     "sel": "1557556|Home Corners Over/Under|Over 4.5",
-     "texto": "Sunderland: más de 4,5 córners",
-     "cuota": 1.5,
-     "p": 0.687,
-     "dato": "Sunderland saca 4,8 córners y el rival concede 6,8",
-     "nota": 0.7027428877508078,
-     "partido": "Sunderland–Hull City",
-     "hora": "2027-01-02T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
-    },
-    {
-     "sel": "1570506|Double Chance|Draw/Away",
-     "texto": "Valencia o empate",
-     "cuota": 1.5,
-     "p": 0.725,
-     "dato": "Valencia: VEVVV en sus últimos 5",
-     "nota": 0.7678898879188142,
-     "partido": "Levante–Valencia",
-     "hora": "2027-01-02T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/532.png"
-    },
-    {
-     "sel": "1570511|Corners 1x2|Home",
-     "texto": "Real Sociedad saca más córners",
-     "cuota": 1.4,
-     "p": 0.748,
-     "dato": "6,5 córners de Real Sociedad contra 3,9 del rival",
-     "nota": 0.7509858294408572,
-     "partido": "Real Sociedad–Osasuna",
-     "hora": "2027-01-02T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    },
-    {
-     "sel": "1570511|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.57,
-     "p": 0.683,
-     "dato": "más de 2,5 goles en el 67% y el 82% de sus partidos",
-     "nota": 0.7046896881575615,
-     "partido": "Real Sociedad–Osasuna",
-     "hora": "2027-01-02T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    }
-   ],
-   "cuota": 39.07,
-   "prob": 0.039,
-   "clave": "dia-2027-01-02-b",
-   "titulo": "📅 La del sábado · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -493,19 +321,6 @@
    "expl": "Una pata de cada partido del sábado 2 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570509|Total - Home|Over 0.5",
-     "texto": "Rayo Vallecano marca",
-     "cuota": 1.5,
-     "p": 0.691,
-     "dato": "marca 1,6 por partido y el rival encaja 0,9",
-     "nota": 0.709301705385576,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    },
     {
      "sel": "1550255|Away Corners Over/Under|Over 3.5",
      "texto": "Venezia: más de 3,5 córners",
@@ -680,8 +495,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 591.9,
-   "prob": 0.005
+   "cuota": 394.6,
+   "prob": 0.007
   },
   {
    "clave": "todo-2027-01-02-3",
@@ -689,19 +504,6 @@
    "expl": "Una pata de cada partido del sábado 2 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570509|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.5,
-     "p": 0.681,
-     "dato": "11,2 córners de media en los partidos de los dos",
-     "nota": 0.6913898264248227,
-     "partido": "Rayo Vallecano–Atletico Madrid",
-     "hora": "2027-01-02T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    },
     {
      "sel": "1550251|To Win Either Half|Away",
      "texto": "Lazio gana alguna de las dos partes",
@@ -875,8 +677,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 567.22,
-   "prob": 0.007
+   "cuota": 378.15,
+   "prob": 0.011
   }
  ],
  "otras_ligas": false,
