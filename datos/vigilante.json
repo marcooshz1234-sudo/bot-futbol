@@ -1,5 +1,5 @@
 {
- "informe": "2027-01-01",
+ "informe": "2027-01-02",
  "vistos": {
   "bucle-avisos-2026123009": "2026-12-30T09:09",
   "bucle-avisos-2026123010": "2026-12-30T10:10",
@@ -156,7 +156,8 @@
   "prensa-1557553-1b4b9b87": "2027-01-02T08:17",
   "redes-2027-01-02-loca-th-0800-escudos-threads-instagram": "2027-01-02T08:26",
   "prensa-1550255-afc8736a": "2027-01-02T08:58",
-  "prensa-1552861-9d9c4f7f": "2027-01-02T08:58"
+  "prensa-1552861-9d9c4f7f": "2027-01-02T08:58",
+  "bucle-avisos-2027010209": "2027-01-02T09:09"
  },
  "abiertos": [
   {
@@ -172,40 +173,40 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Vamos con el pick de hoy familia 🔥"
   },
   {
-   "clave": "repe-2027-01-02-1552861|Corners Over Under|Over 9.5",
-   "t": "🔁 02/01: el mismo pronóstico en 6 posts (loca-th-0940-x500, loca-th-1640-hora, loca-th-1740-lista-corners, loca-th-1840-x100, loca-th-2000-x500, loca-th-2020-lista-corners)"
+   "clave": "repe-2027-01-02-1552859|Match Winner|Home",
+   "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1540-x100, loca-th-1840-x100, loca-th-1920-x50)"
   },
   {
    "clave": "repe-2027-01-02-1552861|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-0940-x500, loca-th-1540-x100, loca-th-1620-x50, loca-th-1920-x50, loca-th-2000-x500)"
   },
   {
-   "clave": "repe-2027-01-02-1557548|To Win Either Half|Away",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1620-x50)"
-  },
-  {
    "clave": "repe-2027-01-02-1570511|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1540-x100, loca-th-1620-x50)"
   },
   {
-   "clave": "repe-2027-01-02-1552859|Match Winner|Home",
-   "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1540-x100, loca-th-1840-x100, loca-th-1920-x50)"
+   "clave": "repe-2027-01-02-1552861|Corners Over Under|Over 9.5",
+   "t": "🔁 02/01: el mismo pronóstico en 6 posts (loca-th-0940-x500, loca-th-1640-hora, loca-th-1740-lista-corners, loca-th-1840-x100, loca-th-2000-x500, loca-th-2020-lista-corners)"
+  },
+  {
+   "clave": "repe-2027-01-02-1557548|To Win Either Half|Away",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-0940-x500, loca-th-1440-x500, loca-th-1620-x50)"
   },
   {
    "clave": "repe-2027-01-02-1557553|Away Corners Over/Under|Over 2.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (pick-seguro, combi-tres, loca-th-1420-lista-corners)"
   },
   {
-   "clave": "repe-2027-01-02-1552858|Double Chance|Draw/Away",
-   "t": "🔁 02/01: el mismo pronóstico en 6 posts (loca-th-1120-reto, loca-th-1700-tapados, loca-th-1720-x500, loca-th-1840-x100, loca-th-2000-x500, loca-th-2040-reto)"
+   "clave": "repe-2027-01-02-1550247|Total - Away|Over 1.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1120-reto, loca-th-1500-x1000, loca-th-1720-x500)"
   },
   {
    "clave": "repe-2027-01-02-1552859|To Win Either Half|Away",
    "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-1120-reto, loca-th-1500-x1000, loca-th-1820-hora, loca-th-2000-x500, loca-th-2040-reto)"
   },
   {
-   "clave": "repe-2027-01-02-1550247|Total - Away|Over 1.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1120-reto, loca-th-1500-x1000, loca-th-1720-x500)"
+   "clave": "repe-2027-01-02-1552858|Double Chance|Draw/Away",
+   "t": "🔁 02/01: el mismo pronóstico en 6 posts (loca-th-1120-reto, loca-th-1700-tapados, loca-th-1720-x500, loca-th-1840-x100, loca-th-2000-x500, loca-th-2040-reto)"
   },
   {
    "clave": "repe-2027-01-02-1557553|Total - Away|Over 0.5",
@@ -220,24 +221,24 @@
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1240-hora, loca-th-1420-lista-corners, loca-th-1520-picks)"
   },
   {
-   "clave": "repe-2027-01-02-1570505|Corners Over Under|Over 9.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1300-x50, loca-th-1620-x50, loca-th-1920-x50)"
-  },
-  {
    "clave": "repe-2027-01-02-1552861|Total - Away|Over 0.5",
    "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-1300-x50, loca-th-1520-picks, loca-th-1840-x100, loca-th-1920-x50, loca-th-1940-hora)"
+  },
+  {
+   "clave": "repe-2027-01-02-1570505|Corners Over Under|Over 9.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1300-x50, loca-th-1620-x50, loca-th-1920-x50)"
   },
   {
    "clave": "repe-2027-01-02-1570511|Double Chance|Draw/Away",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1400-tapados, loca-th-1700-tapados, loca-th-1800-reto)"
   },
   {
-   "clave": "repe-2027-01-02-1570505|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1440-x500, loca-th-1640-hora, loca-th-1820-hora)"
-  },
-  {
    "clave": "repe-2027-01-02-1552858|Corners Over Under|Over 9",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1440-x500, loca-th-1900-x50, loca-th-1840-x100)"
+  },
+  {
+   "clave": "repe-2027-01-02-1570505|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1440-x500, loca-th-1640-hora, loca-th-1820-hora)"
   },
   {
    "clave": "repe-2027-01-02-1550253|Match Winner|Away",
@@ -256,12 +257,12 @@
    "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-1520-picks, loca-th-1600-picks, pick-seguro-2, loca-th-1940-hora, loca-th-2020-lista-corners)"
   },
   {
-   "clave": "repe-2027-01-02-1557548|Corners Over Under|Over 8.5",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1520-picks, loca-th-1600-picks, pick-seguro-7)"
-  },
-  {
    "clave": "repe-2027-01-02-1552858|Home Corners Over/Under|Over 4.5",
    "t": "🔁 02/01: el mismo pronóstico en 6 posts (loca-th-1520-picks, loca-th-1600-picks, loca-th-1640-hora, loca-th-1920-x50, loca-th-1940-hora, loca-th-2020-lista-corners)"
+  },
+  {
+   "clave": "repe-2027-01-02-1557548|Corners Over Under|Over 8.5",
+   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1520-picks, loca-th-1600-picks, pick-seguro-7)"
   },
   {
    "clave": "repe-2027-01-02-1552859|Away Corners Over/Under|Over 3.5",
@@ -272,24 +273,16 @@
    "t": "🔁 02/01: el mismo pronóstico en 5 posts (loca-th-1620-x50, loca-th-1720-x500, loca-th-1800-reto, loca-th-2000-x500, loca-th-2040-reto)"
   },
   {
-   "clave": "repe-2027-01-02-1552858|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 02/01: el mismo pronóstico en 4 posts (loca-th-1720-x500, loca-th-1740-lista-corners, loca-th-1820-hora, loca-th-2000-x500)"
-  },
-  {
    "clave": "repe-2027-01-02-1552861|Away Corners Over/Under|Over 3.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1720-x500, loca-th-1820-hora, loca-th-1900-x50)"
   },
   {
+   "clave": "repe-2027-01-02-1552858|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 02/01: el mismo pronóstico en 4 posts (loca-th-1720-x500, loca-th-1740-lista-corners, loca-th-1820-hora, loca-th-2000-x500)"
+  },
+  {
    "clave": "repe-2027-01-02-1552859|Total - Away|Over 1.5",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1900-x50, loca-th-2000-x500, loca-th-2040-reto)"
-  },
-  {
-   "clave": "prensa-1570511-e0c211ef",
-   "t": "📰 Real Sociedad–Osasuna: «Real Sociedad vs. Osasuna: Soler se suma a las bajas y Gorrotxategi jugará con máscara» (懂球帝) · tenemos 12 post(s) de este partido: ganadores-laliga, loca-th-0940-x500, loca-th-1140-picks, loca-th-1400-tapados, loca-th-1520-picks, loca-th-1540-x100, loca-th-1600-picks, loca-th-1620-x50, pick-seguro-6, loca-th-1700-tapados, loca-th-1720-x500, loca-th-1800-reto"
-  },
-  {
-   "clave": "prensa-1550255-afc8736a",
-   "t": "📰 Torino–Venezia: «Torino-Venezia, sábado en la Serie A: el Torino llega con 5 bajas» (Tu Futbolero) · tenemos 7 post(s) de este partido: loca-th-0920-tapados, loca-th-0940-x500, loca-th-1140-picks, ganadores-resto, loca-th-1220-x100, loca-th-1300-x50, loca-th-1420-lista-corners"
   },
   {
    "clave": "prensa-1557548-ce0c360c",
@@ -304,8 +297,8 @@
    "t": "📰 Levante–Valencia: «Diakhaby, baja de última hora en el Valencia para el derbi ante el Levante» (Onda Cero) · tenemos 4 post(s) de este partido: loca-th-0940-x500, pick-seguro-4, loca-th-1440-x500, loca-th-1500-x1000"
   },
   {
-   "clave": "prensa-1552861-9d9c4f7f",
-   "t": "📰 Toulouse–Angers: «Toulouse vs Angers: Nicolaisen, en duda, y McKenzie se va al Philadelphia Union» (懂球帝) · tenemos 17 post(s) de este partido: loca-th-0940-x500, ganadores-resto, loca-th-1300-x50, loca-th-1520-picks, loca-th-1540-x100, loca-th-1620-x50, loca-th-1640-hora, loca-th-1720-x500, loca-th-1740-lista-corners, loca-th-1820-hora, loca-th-1900-x50, loca-th-1840-x100, loca-th-1920-x50, loca-th-1940-hora, loca-th-2000-x500, loca-th-2020-lista-corners, loca-th-2040-reto"
+   "clave": "prensa-1570511-e0c211ef",
+   "t": "📰 Real Sociedad–Osasuna: «Real Sociedad vs. Osasuna: Soler se suma a las bajas y Gorrotxategi jugará con máscara» (懂球帝) · tenemos 11 post(s) de este partido: loca-th-0940-x500, loca-th-1140-picks, loca-th-1400-tapados, loca-th-1520-picks, loca-th-1540-x100, loca-th-1600-picks, loca-th-1620-x50, pick-seguro-6, loca-th-1700-tapados, loca-th-1720-x500, loca-th-1800-reto"
   },
   {
    "clave": "prensa-1557550-cf775433",
@@ -324,8 +317,8 @@
    "t": "📰 Lorient–Auxerre: «Lorient-Auxerre, sábado en la Ligue 1: el Auxerre tiene cuatro bajas» (Tu Futbolero) · tenemos 20 post(s) de este partido: loca-th-1120-reto, ganadores-resto, loca-th-1440-x500, loca-th-1520-picks, loca-th-1600-picks, loca-th-1620-x50, loca-th-1640-hora, loca-th-1700-tapados, loca-th-1720-x500, loca-th-1740-lista-corners, loca-th-1800-reto, loca-th-1820-hora, pick-seguro-8, loca-th-1900-x50, loca-th-1840-x100, loca-th-1920-x50, loca-th-1940-hora, loca-th-2000-x500, loca-th-2020-lista-corners, loca-th-2040-reto"
   },
   {
-   "clave": "bucle-avisos-2027010208",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-avisos-2027010209",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "escalon-2026-12-28",
@@ -336,8 +329,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2027-01-02T08:58",
+ "revisado": "2027-01-02T09:09",
  "historial": [
+  {
+   "hora": "2027-01-02T09:09",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2027010209"
+  },
   {
    "hora": "2027-01-02T08:58",
    "t": "📰 Torino–Venezia: «Torino-Venezia, sábado en la Serie A: el Torino llega con 5 bajas» (Tu Futbolero) · tenemos 7 post(s) de este partido: loca-th-0920-tapados, loca-th-0940-x500, loca-th-1140-picks, ganadores-resto, loca-th-1220-x100, loca-th-1300-x50, loca-th-1420-lista-corners",
@@ -632,11 +630,6 @@
    "hora": "2027-01-02T03:32",
    "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1500-x1000, loca-th-1720-x500, loca-th-1800-reto)",
    "k": "repe-2027-01-02-1557548|Total - Away|Over 1.5"
-  },
-  {
-   "hora": "2027-01-02T03:32",
-   "t": "🔁 02/01: el mismo pronóstico en 3 posts (loca-th-1500-x1000, loca-th-1720-x500, loca-th-1800-reto)",
-   "k": "repe-2027-01-02-1550253|To Win Either Half|Home"
   }
  ]
 }
