@@ -14334,7 +14334,16 @@
       1.78
     ],
     "prob_estimada": 0.68,
-    "texto": "🪜 Reto escalera · Día 2/7\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton – Manchester United · 13:30 (Premier)\n🍀 Gana el Brighton\n\n🔎 Por qué: el Brighton ha ganado 7 de sus 10 últimos en casa (27 goles a favor y 5 en contra). El United no ha ganado ninguno de sus 10 últimos fuera (7 derrotas) y llega con 7 bajas.\n\n📈 Cuota @1,78\n💶 41,40€ → 73,69€\n\n🔔 Activad las notificaciones 👀"
+    "texto": "🪜 Reto escalera · Día 2/7\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton – Manchester United · 13:30 (Premier)\n🍀 Gana el Brighton\n\n🔎 Por qué: el Brighton ha ganado 7 de sus 10 últimos en casa (27 goles a favor y 5 en contra). El United no ha ganado ninguno de sus 10 últimos fuera (7 derrotas) y llega con 7 bajas.\n\n📈 Cuota @1,78\n💶 41,40€ → 73,69€\n\n🔔 Activad las notificaciones 👀",
+    "enviado": "2027-01-02T12:45",
+    "mensaje_id": 982,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "origen": "claude",
@@ -14514,8 +14523,8 @@
       "facebook": null
     },
     "errores_redes": {
-      "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 03:39:38 PST.",
-      "instagram": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:34:55 PST. The current time is Saturday, 02-Jan-27 03:39:39 PST."
+      "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 03:45:11 PST.",
+      "instagram": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:34:55 PST. The current time is Saturday, 02-Jan-27 03:45:11 PST."
     }
   }
 ]
