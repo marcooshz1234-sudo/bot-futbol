@@ -12594,5 +12594,43 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2027-01-02-loca-th-0800-escudos",
+  "fecha": "2027-01-02T08:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550249|Total - Away|Over 0.5",
+   "1550249|Goals Over/Under|Over 1.5",
+   "1550249|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   2.0
+  ],
+  "real": 2.59,
+  "multiplicando": 4.032,
+  "aj": 0.5589176060462173,
+  "parejas": []
+ },
+ {
+  "id": "2027-01-02-loca-th-1100-escudos",
+  "fecha": "2027-01-02T11:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550251|To Win Either Half|Away",
+   "1550251|Both Teams Score|Yes",
+   "1550251|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.53,
+   1.53,
+   1.8
+  ],
+  "real": 3.3,
+  "multiplicando": 4.214,
+  "aj": 0.7254011072589251,
+  "parejas": []
  }
 ]

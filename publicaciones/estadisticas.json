@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02 03:21",
+ "actualizado": "2027-01-02 03:31",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -33,7 +33,11 @@
  "total": 571,
  "total_hoy": -1,
  "likes_hoy": 0,
- "proximo": null,
+ "proximo": {
+  "hora": "09:00",
+  "dia": "2027-01-02",
+  "titulo": "Sábado | laliga - ganadores"
+ },
  "ayer": {
   "aciertos": 0,
   "total": 1
