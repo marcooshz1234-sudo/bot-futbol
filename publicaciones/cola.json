@@ -14199,7 +14199,8 @@
     "verde_de": "2026-12-30-pick-claude-fulham-marca",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-30-verde-auto-2026-12-30-escalera",
@@ -14213,7 +14214,8 @@
     "verde_de": "2026-12-30-escalera",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-30-balance-auto",
@@ -14250,8 +14252,8 @@
       "facebook": null
     },
     "errores_redes": {
-      "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 02:59:06 PST.",
-      "instagram": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:34:55 PST. The current time is Saturday, 02-Jan-27 02:59:06 PST."
+      "threads": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:30:15 PST. The current time is Saturday, 02-Jan-27 02:59:59 PST.",
+      "instagram": "400: Error validating access token: Session has expired on Thursday, 24-Dec-26 06:34:55 PST. The current time is Saturday, 02-Jan-27 03:00:00 PST."
     }
   },
   {
@@ -14267,7 +14269,16 @@
     "nota": "Marcos 02/01 11:57: «vamos hoy con lo fuerte y ya subes estas a lo largo del día»",
     "id": "2027-01-02-aviso-feliz-ano",
     "fecha": "2027-01-02T11:58",
-    "texto": "🎉 ¡Feliz año nuevo, familia! 🥂\n\nCerramos 2026 como tocaba: el último día acertamos la 🪜 escalera ✅\n✔️ Marcó el Forest (2-2 en Newcastle)\n✔️ 14 córners en el Villa–Liverpool\nY también entró el gol del Fulham ante el Arsenal ✅\n\nHoy volvemos y vamos fuerte 💪 Vuelve LaLiga y hay Premier, Serie A y Ligue 1 🔥\n\nDurante el día iremos soltando los picks uno a uno, con sus datos 📊\n\n🔔 Activad las notificaciones 👀"
+    "texto": "🎉 ¡Feliz año nuevo, familia! 🥂\n\nCerramos 2026 como tocaba: el último día acertamos la 🪜 escalera ✅\n✔️ Marcó el Forest (2-2 en Newcastle)\n✔️ 14 córners en el Villa–Liverpool\nY también entró el gol del Fulham ante el Arsenal ✅\n\nHoy volvemos y vamos fuerte 💪 Vuelve LaLiga y hay Premier, Serie A y Ligue 1 🔥\n\nDurante el día iremos soltando los picks uno a uno, con sus datos 📊\n\n🔔 Activad las notificaciones 👀",
+    "enviado": "2027-01-02T11:59",
+    "mensaje_id": 980,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "origen": "claude",
