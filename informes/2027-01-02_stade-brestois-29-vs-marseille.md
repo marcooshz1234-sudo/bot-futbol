@@ -1,10 +1,54 @@
 # Stade Brestois 29 – Marseille
 **Ligue 1** · Regular Season - 15 · 02/01/2027 17:00 (hora España) · Stade Francis-Le-Blé
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** X **3.62**  ·  2 **2.54**  ·  1 **2.84**
+- **Doble oportunidad:** 12 **1.28**  ·  1X **1.53**  ·  X2 **1.44**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.33**
+    - 2,5: más **1.66** · menos **2.20**
+    - 3,5: más **2.75** · menos **1.44**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9: más **1.85** · menos **1.95**
+    - 9,5: más **2.10** · menos **1.66**
+- **Córners 1X2:** 1 **2.50**  ·  2 **1.72**  ·  X **8.00**
+- **1X2 descanso:** 1 **3.20**  ·  2 **3.00**  ·  X **2.30**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** No **1.40**  ·  Sí **2.75**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.72**
+- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **3.25**
+- **Win Both Halves:** 1 **9.00**  ·  2 **8.00**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.61** · menos **2.20**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.72** · menos **2.00**
+- **Total Corners (1st Half):**
+    - 4,5: más **2.10** · menos **1.66**
 
 ## Estadísticas de equipo
 | | Stade Brestois 29 (total) | Stade Brestois 29 en casa | Marseille (total) | Marseille fuera |

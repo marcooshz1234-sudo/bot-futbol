@@ -1,10 +1,61 @@
 # Lorient – Auxerre
 **Ligue 1** · Regular Season - 15 · 02/01/2027 21:00 (hora España) · Stade du Moustoir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** X **3.92**  ·  1 **1.60**  ·  2 **6.90**
+- **Doble oportunidad:** 12 **1.25**  ·  1X **1.12**  ·  X2 **2.30**
+- **Ambos marcan:** Sí **2.05**  ·  No **1.70**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 2,5: más **2.00** · menos **1.80**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.72** · menos **2.00**
+    - 1,5: más **5.00** · menos **1.16**
+- **Córners más/menos:**
+    - 6,5: más **1.20** · menos **4.33**
+    - 9: más **1.85** · menos **1.95**
+    - 9,5: más **2.10** · menos **1.66**
+- **Córners 1X2:** 1 **1.57**  ·  2 **2.87**  ·  X **8.00**
+- **1X2 descanso:** 1 **2.10**  ·  2 **6.50**  ·  X **2.20**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** No **1.22**  ·  Sí **4.00**
+- **To Win Either Half:** 1 **1.33**  ·  2 **3.25**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **9.00**
+- **Win Both Halves:** 1 **4.00**  ·  2 **26.00**
+- **Home Corners Over/Under:**
+    - 2,5: más **1.10** · menos **–**
+    - 4,5: más **1.61** · menos **2.20**
+    - 5,5: más **2.10** · menos **1.66**
+    - 7,5: más **4.50** · menos **–**
+    - 9,5: más **–** · menos **1.04**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.80** · menos **1.90**
+    - 6,5: más **–** · menos **1.10**
+    - 7,5: más **–** · menos **1.04**
+    - 9,5: más **23.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 2,5: más **–** · menos **4.50**
+    - 4,5: más **2.10** · menos **1.66**
+    - 5,5: más **3.20** · menos **–**
+    - 7,5: más **–** · menos **1.05**
 
 ## Estadísticas de equipo
 | | Lorient (total) | Lorient en casa | Auxerre (total) | Auxerre fuera |

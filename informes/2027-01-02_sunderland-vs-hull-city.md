@@ -1,10 +1,84 @@
 # Sunderland – Hull City
 **Premier League** · Regular Season - 19 · 02/01/2027 16:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** 2 **4.55**  ·  1 **2.03**  ·  X **3.24**
+- **Doble oportunidad:** 12 **1.36**  ·  X2 **1.80**  ·  1X **1.22**
+- **Ambos marcan:** Sí **2.05**  ·  No **1.70**
+- **Goles más/menos:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.44** · menos **2.75**
+    - 2,5: más **2.50** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.37** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.61** · menos **2.20**
+    - 1,5: más **4.00** · menos **1.22**
+    - 2,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.06** · menos **10.00**
+    - 6,5: más **1.14** · menos **5.50**
+    - 7,5: más **1.28** · menos **3.50**
+    - 8,5: más **1.50** · menos **2.50**
+    - 9,5: más **1.90** · menos **1.83**
+    - 10,5: más **2.37** · menos **1.53**
+    - 11,5: más **3.40** · menos **1.30**
+    - 12,5: más **4.50** · menos **1.18**
+    - 13,5: más **7.00** · menos **1.10**
+    - 14,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** X **8.50**  ·  1 **1.50**  ·  2 **3.00**
+- **1X2 descanso:** X **2.00**  ·  2 **4.75**  ·  1 **2.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
+- **Both Teams To Score - Second Half:** No **1.20**  ·  Sí **4.33**
+- **To Win Either Half:** 2 **2.50**  ·  1 **1.61**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **7.00**
+- **Win Both Halves:** 1 **6.50**  ·  2 **17.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.07** · menos **7.50**
+    - 3,5: más **1.22** · menos **4.00**
+    - 4,5: más **1.50** · menos **2.50**
+    - 5,5: más **1.90** · menos **1.80**
+    - 6,5: más **2.62** · menos **1.44**
+    - 7,5: más **3.75** · menos **1.25**
+    - 8,5: más **6.00** · menos **1.12**
+    - 9,5: más **9.00** · menos **1.05**
+    - 11,5: más **19.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 1,5: más **1.08** · menos **7.00**
+    - 2,5: más **1.30** · menos **3.25**
+    - 3,5: más **1.72** · menos **2.00**
+    - 4,5: más **2.50** · menos **1.50**
+    - 5,5: más **3.75** · menos **1.25**
+    - 6,5: más **6.00** · menos **1.11**
+    - 7,5: más **10.00** · menos **1.04**
+    - 9,5: más **23.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.16** · menos **4.75**
+    - 3,5: más **1.44** · menos **2.62**
+    - 4,5: más **2.00** · menos **1.80**
+    - 5,5: más **3.00** · menos **1.36**
+    - 6,5: más **4.75** · menos **1.16**
+    - 7,5: más **8.00** · menos **1.06**
+    - 9,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Sunderland (total) | Sunderland en casa | Hull City (total) | Hull City fuera |

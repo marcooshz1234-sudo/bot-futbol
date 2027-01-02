@@ -1,10 +1,88 @@
 # Brighton – Manchester United
 **Premier League** · Regular Season - 19 · 02/01/2027 13:30 (hora España) · Amex Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** X **4.15**  ·  2 **4.50**  ·  1 **1.78**
+- **Doble oportunidad:** 1X **1.22**  ·  X2 **1.95**  ·  12 **1.22**
+- **Ambos marcan:** No **2.37**  ·  Sí **1.53**
+- **Goles más/menos:**
+    - 1,5: más **1.16** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.50**
+    - 3,5: más **2.30** · menos **1.61**
+    - 4,5: más **4.00** · menos **1.25**
+    - 5,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **67.00**
+    - 5,5: más **1.06** · menos **10.00**
+    - 6,5: más **1.14** · menos **5.50**
+    - 7,5: más **1.25** · menos **3.75**
+    - 8,5: más **1.50** · menos **2.50**
+    - 9,5: más **1.82** · menos **1.90**
+    - 10,5: más **2.25** · menos **1.57**
+    - 11,5: más **3.25** · menos **1.33**
+    - 12,5: más **4.33** · menos **1.20**
+    - 13,5: más **6.50** · menos **1.11**
+    - 14,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** 2 **2.60**  ·  X **8.00**  ·  1 **1.61**
+- **1X2 descanso:** 1 **2.25**  ·  2 **4.33**  ·  X **2.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** No **1.28**  ·  Sí **3.50**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **To Win Either Half:** 2 **2.25**  ·  1 **1.40**
+- **To Score In Both Halves By Teams:** 2 **4.00**  ·  1 **2.37**
+- **Win Both Halves:** 1 **4.50**  ·  2 **15.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.08** · menos **6.50**
+    - 3,5: más **1.25** · menos **3.60**
+    - 4,5: más **1.53** · menos **2.37**
+    - 5,5: más **2.00** · menos **1.72**
+    - 6,5: más **2.87** · menos **1.40**
+    - 7,5: más **4.00** · menos **1.20**
+    - 8,5: más **6.50** · menos **1.10**
+    - 9,5: más **10.00** · menos **1.05**
+    - 11,5: más **21.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.06** · menos **8.00**
+    - 2,5: más **1.25** · menos **3.75**
+    - 3,5: más **1.57** · menos **2.30**
+    - 4,5: más **2.20** · menos **1.61**
+    - 5,5: más **3.25** · menos **1.33**
+    - 6,5: más **5.00** · menos **1.16**
+    - 7,5: más **8.00** · menos **1.06**
+    - 9,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.40** · menos **2.75**
+    - 4,5: más **1.98** · menos **1.82**
+    - 5,5: más **2.87** · menos **1.40**
+    - 6,5: más **4.50** · menos **1.18**
+    - 7,5: más **7.50** · menos **1.06**
+    - 9,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Brighton (total) | Brighton en casa | Manchester United (total) | Manchester United fuera |

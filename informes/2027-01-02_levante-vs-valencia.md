@@ -1,10 +1,87 @@
 # Levante – Valencia
 **LaLiga** · Regular Season - 18 · 02/01/2027 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** X **3.30**  ·  1 **2.68**  ·  2 **2.90**
+- **Doble oportunidad:** X2 **1.50**  ·  1X **1.40**  ·  12 **1.33**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.33** · menos **3.40**
+    - 2,5: más **2.10** · menos **1.72**
+    - 3,5: más **3.75** · menos **1.28**
+    - 4,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del visitante:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 0,5: más **–** · menos **101.00**
+    - 5,5: más **1.08** · menos **8.00**
+    - 6,5: más **1.18** · menos **4.50**
+    - 7,5: más **1.33** · menos **3.25**
+    - 8,5: más **1.61** · menos **2.20**
+    - 9: más **1.80** · menos **2.00**
+    - 9,5: más **2.00** · menos **1.72**
+    - 10,5: más **2.62** · menos **1.44**
+    - 11,5: más **3.75** · menos **1.25**
+    - 12,5: más **5.50** · menos **1.14**
+    - 13,5: más **8.00** · menos **1.08**
+    - 14,5: más **13.00** · menos **1.04**
+- **Córners 1X2:** 2 **2.50**  ·  X **8.00**  ·  1 **1.72**
+- **1X2 descanso:** X **2.10**  ·  1 **3.20**  ·  2 **3.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.61**
+    - 2,5: más **5.00** · menos **1.16**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.16**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.33**
+- **Win Both Halves:** 1 **10.00**  ·  2 **10.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.33** · menos **3.25**
+    - 4,5: más **1.66** · menos **2.10**
+    - 5,5: más **2.30** · menos **1.57**
+    - 6,5: más **3.25** · menos **1.30**
+    - 7,5: más **5.00** · menos **1.14**
+    - 8,5: más **8.00** · menos **1.06**
+    - 11,5: más **26.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.06** · menos **7.50**
+    - 2,5: más **1.25** · menos **3.60**
+    - 3,5: más **1.61** · menos **2.20**
+    - 4,5: más **2.25** · menos **1.57**
+    - 5,5: más **3.40** · menos **1.30**
+    - 6,5: más **5.50** · menos **1.14**
+    - 7,5: más **9.00** · menos **1.05**
+    - 9,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **29.00**
+    - 1,5: más **1.04** · menos **10.00**
+    - 2,5: más **1.18** · menos **4.33**
+    - 3,5: más **1.50** · menos **2.50**
+    - 4,5: más **2.10** · menos **1.66**
+    - 5,5: más **3.25** · menos **1.33**
+    - 6,5: más **5.50** · menos **1.14**
+    - 7,5: más **9.50** · menos **1.05**
+    - 9,5: más **23.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Levante (total) | Levante en casa | Valencia (total) | Valencia fuera |

@@ -1,10 +1,51 @@
 # Toulouse – Angers
 **Ligue 1** · Regular Season - 15 · 02/01/2027 21:00 (hora España) · Stadium de Toulouse
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** 2 **7.00**  ·  X **4.40**  ·  1 **1.52**
+- **Doble oportunidad:** 1X **1.11**  ·  X2 **2.50**  ·  12 **1.20**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 2,5: más **1.66** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.50**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.37** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **4.00** · menos **1.22**
+    - 2,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9,5: más **1.85** · menos **–**
+- **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.60**
+- **1X2 descanso:** 1 **1.95**  ·  2 **6.00**  ·  X **2.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** No **1.20**  ·  Sí **4.33**
+- **Both Teams To Score - Second Half:** No **1.33**  ·  Sí **3.25**
+- **To Win Either Half:** 1 **1.25**  ·  2 **3.25**
+- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **6.50**
+- **Win Both Halves:** 1 **3.50**  ·  2 **26.00**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.72** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.90** · menos **1.80**
+- **Total Corners (1st Half):**
+    - 4,5: más **1.95** · menos **1.85**
 
 ## Estadísticas de equipo
 | | Toulouse (total) | Toulouse en casa | Angers (total) | Angers fuera |

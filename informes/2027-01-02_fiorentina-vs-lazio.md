@@ -1,10 +1,87 @@
 # Fiorentina – Lazio
 **Serie A** · Regular Season - 17 · 02/01/2027 15:00 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** X **3.88**  ·  2 **2.01**  ·  1 **3.64**
+- **Doble oportunidad:** 12 **1.25**  ·  1X **1.80**  ·  X2 **1.30**
+- **Ambos marcan:** No **2.37**  ·  Sí **1.53**
+- **Goles más/menos:**
+    - 2,5: más **1.61** · menos **2.30**
+    - 3,5: más **2.37** · menos **1.57**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.37** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.72** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **81.00**
+    - 5,5: más **1.04** · menos **13.00**
+    - 6,5: más **1.10** · menos **7.00**
+    - 7,5: más **1.20** · menos **4.33**
+    - 8,5: más **1.36** · menos **3.00**
+    - 9,5: más **1.61** · menos **2.20**
+    - 10: más **1.82** · menos **1.98**
+    - 10,5: más **2.00** · menos **1.72**
+    - 11,5: más **2.62** · menos **1.44**
+    - 12,5: más **3.50** · menos **1.28**
+    - 13,5: más **5.00** · menos **1.16**
+    - 14,5: más **8.00** · menos **1.08**
+    - 15,5: más **11.00** · menos **1.05**
+- **Córners 1X2:** 1 **1.90**  ·  X **8.00**  ·  2 **2.10**
+- **1X2 descanso:** 1 **3.75**  ·  X **2.40**  ·  2 **2.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.16** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.90**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** No **1.44**  ·  Sí **2.62**
+- **To Win Either Half:** 2 **1.53**  ·  1 **2.00**
+- **To Score In Both Halves By Teams:** 2 **2.62**  ·  1 **3.75**
+- **Win Both Halves:** 2 **6.00**  ·  1 **13.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.10** · menos **6.00**
+    - 3,5: más **1.30** · menos **3.40**
+    - 4,5: más **1.61** · menos **2.20**
+    - 5,5: más **2.20** · menos **1.61**
+    - 6,5: más **3.10** · menos **1.33**
+    - 7,5: más **4.50** · menos **1.18**
+    - 8,5: más **7.00** · menos **1.08**
+    - 9,5: más **11.00** · menos **1.04**
+    - 11,5: más **23.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **29.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.36** · menos **3.00**
+    - 4,5: más **1.72** · menos **2.00**
+    - 5,5: más **2.37** · menos **1.53**
+    - 6,5: más **3.40** · menos **1.28**
+    - 7,5: más **5.00** · menos **1.14**
+    - 8,5: más **8.50** · menos **1.06**
+    - 11,5: más **26.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **34.00**
+    - 2,5: más **1.12** · menos **5.50**
+    - 3,5: más **1.36** · menos **3.00**
+    - 4,5: más **1.80** · menos **2.00**
+    - 5,5: más **2.60** · menos **1.44**
+    - 6,5: más **4.00** · menos **1.22**
+    - 7,5: más **6.50** · menos **1.09**
+    - 8,5: más **12.00** · menos **1.04**
+    - 10,5: más **29.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Fiorentina (total) | Fiorentina en casa | Lazio (total) | Lazio fuera |

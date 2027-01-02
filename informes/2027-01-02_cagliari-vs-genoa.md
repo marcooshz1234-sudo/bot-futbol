@@ -1,10 +1,87 @@
 # Cagliari – Genoa
 **Serie A** · Regular Season - 17 · 02/01/2027 12:30 (hora España) · Unipol Domus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** 2 **2.94**  ·  1 **2.81**  ·  X **3.04**
+- **Doble oportunidad:** X2 **1.44**  ·  12 **1.36**  ·  1X **1.40**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.75**
+- **Goles más/menos:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.44** · menos **2.75**
+    - 2,5: más **2.50** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 0,5: más **–** · menos **101.00**
+    - 4,5: más **1.04** · menos **13.00**
+    - 5,5: más **1.10** · menos **7.00**
+    - 6,5: más **1.22** · menos **4.00**
+    - 7,5: más **1.40** · menos **2.75**
+    - 8,5: más **1.72** · menos **2.00**
+    - 9: más **1.98** · menos **1.82**
+    - 9,5: más **2.20** · menos **1.61**
+    - 10,5: más **3.00** · menos **1.36**
+    - 11,5: más **4.00** · menos **1.22**
+    - 12,5: más **6.00** · menos **1.12**
+    - 13,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** 2 **2.20**  ·  X **7.50**  ·  1 **1.90**
+- **1X2 descanso:** 1 **3.40**  ·  X **2.00**  ·  2 **3.60**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
+- **Both Teams To Score - Second Half:** No **1.22**  ·  Sí **4.00**
+- **To Win Either Half:** 1 **1.83**  ·  2 **2.00**
+- **To Score In Both Halves By Teams:** 2 **5.00**  ·  1 **4.50**
+- **Win Both Halves:** 2 **11.00**  ·  1 **10.00**
+- **Home Corners Over/Under:**
+    - 0,5: más **–** · menos **26.00**
+    - 1,5: más **1.04** · menos **10.00**
+    - 2,5: más **1.16** · menos **4.50**
+    - 3,5: más **1.44** · menos **2.62**
+    - 4,5: más **1.83** · menos **1.83**
+    - 5,5: más **2.75** · menos **1.44**
+    - 6,5: más **4.00** · menos **1.22**
+    - 7,5: más **6.50** · menos **1.10**
+    - 8,5: más **11.00** · menos **1.04**
+    - 10,5: más **23.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **–** · menos **23.00**
+    - 1,5: más **1.05** · menos **8.50**
+    - 2,5: más **1.22** · menos **3.75**
+    - 3,5: más **1.57** · menos **2.25**
+    - 4,5: más **2.10** · menos **1.66**
+    - 5,5: más **3.20** · menos **1.33**
+    - 6,5: más **5.00** · menos **1.16**
+    - 7,5: más **8.00** · menos **1.06**
+    - 9,5: más **19.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **29.00**
+    - 1,5: más **1.05** · menos **9.50**
+    - 2,5: más **1.20** · menos **4.00**
+    - 3,5: más **1.57** · menos **2.30**
+    - 4,5: más **2.25** · menos **1.61**
+    - 5,5: más **3.50** · menos **1.28**
+    - 6,5: más **6.00** · menos **1.11**
+    - 7,5: más **11.00** · menos **1.04**
+    - 9,5: más **26.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Cagliari (total) | Cagliari en casa | Genoa (total) | Genoa fuera |

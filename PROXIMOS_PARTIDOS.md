@@ -1,30 +1,30 @@
 # Próximos partidos
 
-_Actualizado el 02/01/2027 03:22 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 02/01/2027 07:02 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 02/01
-- 12:30 · Serie A · [Cagliari – Genoa](informes/2027-01-02_cagliari-vs-genoa.md)
-- 13:30 · Premier League · [Brighton – Manchester United](informes/2027-01-02_brighton-vs-manchester-united.md)
-- 14:00 · LaLiga · [Rayo Vallecano – Atletico Madrid](informes/2027-01-02_rayo-vallecano-vs-atletico-madrid.md)
+- 12:30 · Serie A · [Cagliari – Genoa](informes/2027-01-02_cagliari-vs-genoa.md) · 1X2: 2.94 / 2.81 / 3.04
+- 13:30 · Premier League · [Brighton – Manchester United](informes/2027-01-02_brighton-vs-manchester-united.md) · 1X2: 4.15 / 4.50 / 1.78
+- 14:00 · LaLiga · [Rayo Vallecano – Atletico Madrid](informes/2027-01-02_rayo-vallecano-vs-atletico-madrid.md) · 1X2: 5.55 / 1.68 / 4.10
 - 14:30 · Serie C · [Novara – Juventus U23](informes/2027-01-02_novara-vs-juventus-u23.md)
-- 15:00 · Serie A · [Fiorentina – Lazio](informes/2027-01-02_fiorentina-vs-lazio.md)
-- 15:00 · Serie A · [Torino – Venezia](informes/2027-01-02_torino-vs-venezia.md)
-- 16:00 · Premier League · [Liverpool – Coventry](informes/2027-01-02_liverpool-vs-coventry.md)
-- 16:00 · Premier League · [Arsenal – Ipswich](informes/2027-01-02_arsenal-vs-ipswich.md)
-- 16:00 · Premier League · [Brentford – Crystal Palace](informes/2027-01-02_brentford-vs-crystal-palace.md)
-- 16:00 · Premier League · [Nottingham Forest – Fulham](informes/2027-01-02_nottingham-forest-vs-fulham.md)
-- 16:00 · Premier League · [Sunderland – Hull City](informes/2027-01-02_sunderland-vs-hull-city.md)
-- 16:15 · LaLiga · [Levante – Valencia](informes/2027-01-02_levante-vs-valencia.md)
-- 17:00 · Ligue 1 · [Stade Brestois 29 – Marseille](informes/2027-01-02_stade-brestois-29-vs-marseille.md)
-- 18:00 · Serie A · [AS Roma – Frosinone](informes/2027-01-02_as-roma-vs-frosinone.md)
-- 18:30 · LaLiga · [Real Sociedad – Osasuna](informes/2027-01-02_real-sociedad-vs-osasuna.md)
-- 18:30 · Premier League · [Bournemouth – Aston Villa](informes/2027-01-02_bournemouth-vs-aston-villa.md)
-- 20:45 · Serie A · [Monza – AC Milan](informes/2027-01-02_monza-vs-ac-milan.md)
-- 21:00 · LaLiga · [Espanyol – Barcelona](informes/2027-01-02_espanyol-vs-barcelona.md)
-- 21:00 · Ligue 1 · [Monaco – Nice](informes/2027-01-02_monaco-vs-nice.md)
-- 21:00 · Ligue 1 · [Toulouse – Angers](informes/2027-01-02_toulouse-vs-angers.md)
-- 21:00 · Ligue 1 · [Lorient – Auxerre](informes/2027-01-02_lorient-vs-auxerre.md)
+- 15:00 · Serie A · [Fiorentina – Lazio](informes/2027-01-02_fiorentina-vs-lazio.md) · 1X2: 3.88 / 2.01 / 3.64
+- 15:00 · Serie A · [Torino – Venezia](informes/2027-01-02_torino-vs-venezia.md) · 1X2: 3.54 / 3.30 / 2.29
+- 16:00 · Premier League · [Liverpool – Coventry](informes/2027-01-02_liverpool-vs-coventry.md) · 1X2: 7.10 / 12.50 / 1.24
+- 16:00 · Premier League · [Arsenal – Ipswich](informes/2027-01-02_arsenal-vs-ipswich.md) · 1X2: 21.00 / 9.00 / 1.16
+- 16:00 · Premier League · [Brentford – Crystal Palace](informes/2027-01-02_brentford-vs-crystal-palace.md) · 1X2: 4.35 / 1.57 / 6.20
+- 16:00 · Premier League · [Nottingham Forest – Fulham](informes/2027-01-02_nottingham-forest-vs-fulham.md) · 1X2: 1.89 / 3.62 / 4.70
+- 16:00 · Premier League · [Sunderland – Hull City](informes/2027-01-02_sunderland-vs-hull-city.md) · 1X2: 4.55 / 2.03 / 3.24
+- 16:15 · LaLiga · [Levante – Valencia](informes/2027-01-02_levante-vs-valencia.md) · 1X2: 3.30 / 2.68 / 2.90
+- 17:00 · Ligue 1 · [Stade Brestois 29 – Marseille](informes/2027-01-02_stade-brestois-29-vs-marseille.md) · 1X2: 3.62 / 2.54 / 2.84
+- 18:00 · Serie A · [AS Roma – Frosinone](informes/2027-01-02_as-roma-vs-frosinone.md) · 1X2: 6.10 / 5.70 / 1.46
+- 18:30 · LaLiga · [Real Sociedad – Osasuna](informes/2027-01-02_real-sociedad-vs-osasuna.md) · 1X2: 1.66 / 5.20 / 4.35
+- 18:30 · Premier League · [Bournemouth – Aston Villa](informes/2027-01-02_bournemouth-vs-aston-villa.md) · 1X2: 3.25 / 3.75 / 2.24
+- 20:45 · Serie A · [Monza – AC Milan](informes/2027-01-02_monza-vs-ac-milan.md) · 1X2: 1.85 / 3.90 / 4.40
+- 21:00 · LaLiga · [Espanyol – Barcelona](informes/2027-01-02_espanyol-vs-barcelona.md) · 1X2: 13.50 / 9.20 / 1.19
+- 21:00 · Ligue 1 · [Monaco – Nice](informes/2027-01-02_monaco-vs-nice.md) · 1X2: 1.96 / 3.74 / 4.10
+- 21:00 · Ligue 1 · [Toulouse – Angers](informes/2027-01-02_toulouse-vs-angers.md) · 1X2: 7.00 / 4.40 / 1.52
+- 21:00 · Ligue 1 · [Lorient – Auxerre](informes/2027-01-02_lorient-vs-auxerre.md) · 1X2: 3.92 / 1.60 / 6.90
 - 21:00 · Ligue 1 · [Estac Troyes – Rennes](informes/2027-01-02_estac-troyes-vs-rennes.md)
 - 21:30 · Primeira Liga · [Sporting CP – Santa Clara](informes/2027-01-02_sporting-cp-vs-santa-clara.md)
 

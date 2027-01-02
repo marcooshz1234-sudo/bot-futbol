@@ -1,10 +1,96 @@
 # AS Roma – Frosinone
 **Serie A** · Regular Season - 17 · 02/01/2027 18:00 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** 2 **6.10**  ·  X **5.70**  ·  1 **1.46**
+- **Doble oportunidad:** 12 **1.14**  ·  1X **1.14**  ·  X2 **2.62**
+- **Ambos marcan:** Sí **1.28**  ·  No **3.50**
+- **Goles más/menos:**
+    - 1,5: más **1.04** · menos **13.00**
+    - 2,5: más **1.16** · menos **5.00**
+    - 3,5: más **1.44** · menos **2.75**
+    - 4,5: más **2.00** · menos **1.80**
+    - 5,5: más **3.20** · menos **1.36**
+    - 6,5: más **5.00** · menos **1.16**
+    - 7,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.61** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.66** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.16**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.66**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 2,5: más **–** · menos **51.00**
+    - 6,5: más **1.06** · menos **10.00**
+    - 7,5: más **1.14** · menos **5.50**
+    - 8,5: más **1.25** · menos **3.75**
+    - 9,5: más **1.44** · menos **2.62**
+    - 10,5: más **1.72** · menos **2.00**
+    - 11: más **1.98** · menos **1.82**
+    - 11,5: más **2.20** · menos **1.61**
+    - 12,5: más **2.75** · menos **1.40**
+    - 13,5: más **3.75** · menos **1.25**
+    - 14,5: más **5.50** · menos **1.14**
+    - 15,5: más **8.00** · menos **1.08**
+    - 16,5: más **11.00** · menos **1.05**
+- **Córners 1X2:** X **10.00**  ·  2 **3.75**  ·  1 **1.33**
+- **1X2 descanso:** X **3.20**  ·  2 **4.75**  ·  1 **1.80**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.00** · menos **1.72**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** No **1.44**  ·  Sí **2.62**
+- **Both Teams To Score - Second Half:** No **1.72**  ·  Sí **2.00**
+- **To Win Either Half:** 1 **1.22**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 2 **3.40**  ·  1 **1.61**
+- **Win Both Halves:** 2 **19.00**  ·  1 **3.25**
+- **Home Corners Over/Under:**
+    - 1,5: más **–** · menos **26.00**
+    - 3,5: más **1.10** · menos **7.00**
+    - 4,5: más **1.22** · menos **4.00**
+    - 5,5: más **1.44** · menos **2.62**
+    - 6,5: más **1.80** · menos **1.90**
+    - 7,5: más **2.37** · menos **1.53**
+    - 8,5: más **3.20** · menos **1.33**
+    - 9,5: más **4.50** · menos **1.18**
+    - 10,5: más **6.50** · menos **1.09**
+    - 11,5: más **10.00** · menos **1.04**
+    - 13,5: más **19.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 1,5: más **1.07** · menos **7.00**
+    - 2,5: más **1.30** · menos **3.40**
+    - 3,5: más **1.66** · menos **2.10**
+    - 4,5: más **2.37** · menos **1.53**
+    - 5,5: más **3.75** · menos **1.25**
+    - 6,5: más **6.00** · menos **1.12**
+    - 7,5: más **9.50** · menos **1.05**
+    - 9,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 1,5: más **–** · menos **17.00**
+    - 2,5: más **1.07** · menos **7.00**
+    - 3,5: más **1.25** · menos **3.60**
+    - 4,5: más **1.61** · menos **2.25**
+    - 5,5: más **2.20** · menos **1.61**
+    - 6,5: más **3.25** · menos **1.30**
+    - 7,5: más **5.00** · menos **1.14**
+    - 8,5: más **8.50** · menos **1.05**
+    - 10,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | AS Roma (total) | AS Roma en casa | Frosinone (total) | Frosinone fuera |

@@ -1,10 +1,93 @@
 # Liverpool – Coventry
 **Premier League** · Regular Season - 19 · 02/01/2027 16:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 03:22._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/01 03:22_
+
+- **1X2:** X **7.10**  ·  2 **12.50**  ·  1 **1.24**
+- **Doble oportunidad:** 1X **1.05**  ·  X2 **4.00**  ·  12 **1.10**
+- **Ambos marcan:** No **1.95**  ·  Sí **1.80**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **7.00**
+    - 2,5: más **1.36** · menos **3.20**
+    - 3,5: más **1.93** · menos **1.93**
+    - 4,5: más **3.00** · menos **1.40**
+    - 5,5: más **5.00** · menos **1.16**
+    - 6,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del local:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.72** · menos **2.00**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.66** · menos **2.10**
+    - 1,5: más **4.50** · menos **1.18**
+- **Córners más/menos:**
+    - 1,5: más **–** · menos **81.00**
+    - 5,5: más **1.04** · menos **13.00**
+    - 6,5: más **1.08** · menos **8.00**
+    - 7,5: más **1.18** · menos **4.50**
+    - 8,5: más **1.33** · menos **3.25**
+    - 9,5: más **1.57** · menos **2.25**
+    - 10,5: más **1.90** · menos **1.82**
+    - 11,5: más **2.50** · menos **1.50**
+    - 12,5: más **3.40** · menos **1.30**
+    - 13,5: más **4.50** · menos **1.18**
+    - 14,5: más **6.50** · menos **1.11**
+    - 15,5: más **10.00** · menos **1.06**
+- **Córners 1X2:** 2 **6.00**  ·  1 **1.14**  ·  X **12.00**
+- **1X2 descanso:** X **3.10**  ·  1 **1.53**  ·  2 **9.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.11**  ·  2 **4.50**
+- **To Score In Both Halves By Teams:** 1 **1.61**  ·  2 **8.00**
+- **Win Both Halves:** 2 **51.00**  ·  1 **2.25**
+- **Home Corners Over/Under:**
+    - 1,5: más **–** · menos **34.00**
+    - 3,5: más **1.07** · menos **9.00**
+    - 4,5: más **1.16** · menos **5.00**
+    - 5,5: más **1.33** · menos **3.25**
+    - 6,5: más **1.61** · menos **2.20**
+    - 7,5: más **2.00** · menos **1.72**
+    - 8,5: más **2.75** · menos **1.44**
+    - 9,5: más **3.75** · menos **1.25**
+    - 10,5: más **5.50** · menos **1.12**
+    - 11,5: más **8.00** · menos **1.06**
+    - 12,5: más **12.00** · menos **1.04**
+    - 14,5: más **21.00** · menos **–**
+- **Away Corners Over/Under:**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.22** · menos **3.75**
+    - 2,5: más **1.66** · menos **2.10**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **7.00** · menos **1.10**
+    - 6,5: más **13.00** · menos **1.04**
+    - 7,5: más **21.00** · menos **–**
+- **Total Corners (1st Half):**
+    - 0,5: más **–** · menos **41.00**
+    - 2,5: más **1.09** · menos **6.50**
+    - 3,5: más **1.28** · menos **3.40**
+    - 4,5: más **1.66** · menos **2.20**
+    - 5,5: más **2.30** · menos **1.57**
+    - 6,5: más **3.40** · menos **1.28**
+    - 7,5: más **5.50** · menos **1.12**
+    - 8,5: más **9.00** · menos **1.05**
+    - 10,5: más **21.00** · menos **–**
 
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Coventry (total) | Coventry fuera |
