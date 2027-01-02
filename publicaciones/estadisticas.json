@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02 11:50",
+ "actualizado": "2027-01-02 12:01",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -34,9 +34,9 @@
  "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:00",
+  "hora": "12:05",
   "dia": "2027-01-02",
-  "titulo": "Sábado | partidos de hoy - ganadores"
+  "titulo": "Arrancamos el año con la serie a"
  },
  "ayer": {
   "aciertos": 0,
@@ -45,9 +45,9 @@
  "escalera": {
   "dia": 2,
   "de": 7,
-  "stake": 36.0,
-  "objetivo": 71.28,
-  "fecha": "2026-12-28"
+  "stake": 41.4,
+  "objetivo": 73.69,
+  "fecha": "2027-01-02"
  },
  "historial": {
   "2026-10-23": {
