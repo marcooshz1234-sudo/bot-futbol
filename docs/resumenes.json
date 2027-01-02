@@ -5417,14 +5417,14 @@
   },
   "2027-01-02": {
     "dia": "2027-01-02",
-    "total": 14,
+    "total": 15,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 14,
+      "pendiente": 15,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 14
+      "sin_resolver": 15
     },
     "combis": [
       {
@@ -5510,13 +5510,19 @@
         "titulo": "🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2027-01-02-pick-claude-cagliari-gol1t",
+        "titulo": "Gol en la primera parte",
+        "estado": "pendiente",
+        "cuota": 1.5
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 54
+      "total": 55
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,86 · pendiente\n⏳ 🎰 COMBI x151 🎰 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ Coventry saca 3 o más córners · 1,66 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🔥 COMBI FIORENTINA – LAZIO 🔥 · 3,30 · pendiente\n⏳ 💶 RETO: DE 1€ A 432€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,86 · pendiente\n⏳ 🎰 COMBI x151 🎰 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ Coventry saca 3 o más córners · 1,66 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🔥 COMBI FIORENTINA – LAZIO 🔥 · 3,30 · pendiente\n⏳ 💶 RETO: DE 1€ A 432€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ Gol en la primera parte · 1,50 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 15 sin resolver"
   }
 }
