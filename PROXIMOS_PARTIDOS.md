@@ -1,11 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 01/01/2027 20:48 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 02/01/2027 03:22 (hora España). Partidos guardados en la base de datos: 3541._
 
-
-## Viernes 01/01
-- 18:30 · Championship · [Burnley – Sheffield Utd](informes/2027-01-01_burnley-vs-sheffield-utd.md) · 1X2: 2.29 / 3.42 / 3.32
-- 21:00 · Premier League · [Leeds – Everton](informes/2027-01-01_leeds-vs-everton.md) · 1X2: 5.05 / 1.84 / 3.54
 
 ## Sábado 02/01
 - 12:30 · Serie A · [Cagliari – Genoa](informes/2027-01-02_cagliari-vs-genoa.md)
@@ -174,3 +170,6 @@ _Actualizado el 01/01/2027 20:48 (hora España). Partidos guardados en la base d
 - 18:45 · FA Cup · [Aston Villa – Bristol City](informes/2027-01-09_aston-villa-vs-bristol-city.md)
 - 20:00 · Eredivisie · [Willem II – Ajax](informes/2027-01-09_willem-ii-vs-ajax.md)
 - 20:45 · Serie A · [Bologna – Genoa](informes/2027-01-09_bologna-vs-genoa.md)
+- 21:00 · LaLiga · [Real Madrid – Levante](informes/2027-01-09_real-madrid-vs-levante.md)
+- 21:00 · Eredivisie · [AZ Alkmaar – Heerenveen](informes/2027-01-09_az-alkmaar-vs-heerenveen.md)
+- 21:00 · FA Cup · [Exeter City – Manchester City](informes/2027-01-09_exeter-city-vs-manchester-city.md)
