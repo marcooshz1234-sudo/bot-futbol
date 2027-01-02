@@ -54,6 +54,15 @@
    "resueltos_con_cuota": 30,
    "prob_cuota": 14.468
   },
+  "TipsPro🤙": {
+   "n": 26,
+   "verdes": 14,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": 2.78,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 9.209
+  },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
    "n": 26,
    "verdes": 19,
@@ -71,15 +80,6 @@
    "unidades": 1.93,
    "resueltos_con_cuota": 14,
    "prob_cuota": 8.034
-  },
-  "TipsPro🤙": {
-   "n": 25,
-   "verdes": 14,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": 2.78,
-   "resueltos_con_cuota": 13,
-   "prob_cuota": 9.209
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -303,7 +303,7 @@
    "prob_cuota": 16.445
   },
   "Double Chance Home/Draw": {
-   "n": 29,
+   "n": 30,
    "verdes": 22,
    "rojos": 7,
    "nulos": 0,
@@ -1861,6 +1861,15 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.744
   },
+  "Brighton": {
+   "n": 3,
+   "verdes": 2,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.85,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.039
+  },
   "Arsenal": {
    "n": 3,
    "verdes": 3,
@@ -2038,15 +2047,6 @@
    "unidades": -1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.741
-  },
-  "Brighton": {
-   "n": 2,
-   "verdes": 2,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.85,
-   "resueltos_con_cuota": 2,
-   "prob_cuota": 1.039
   },
   "Aston Villa": {
    "n": 2,
@@ -2538,7 +2538,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 296,
+   "n": 297,
    "verdes": 136,
    "rojos": 66,
    "nulos": 0,
@@ -2612,7 +2612,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 173,
+   "n": 174,
    "verdes": 63,
    "rojos": 34,
    "nulos": 0,
@@ -2693,7 +2693,7 @@
    "prob_cuota": 15.066
   },
   "Premier League": {
-   "n": 46,
+   "n": 47,
    "verdes": 18,
    "rojos": 6,
    "nulos": 0,
@@ -2864,7 +2864,7 @@
    "prob_cuota": 45.513
   },
   "local": {
-   "n": 130,
+   "n": 131,
    "verdes": 84,
    "rojos": 37,
    "nulos": 0,
@@ -2884,7 +2884,7 @@
  },
  "por_que": {
   "—": {
-   "n": 401,
+   "n": 402,
    "verdes": 139,
    "rojos": 79,
    "nulos": 0,
@@ -2958,7 +2958,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 458,
+   "n": 459,
    "verdes": 171,
    "rojos": 86,
    "nulos": 0,
