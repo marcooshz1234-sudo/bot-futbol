@@ -5417,14 +5417,14 @@
   },
   "2027-01-02": {
     "dia": "2027-01-02",
-    "total": 20,
+    "total": 21,
     "cuentas": {
       "verde": 1,
       "rojo": 0,
-      "pendiente": 19,
+      "pendiente": 20,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 19
+      "sin_resolver": 20
     },
     "combis": [
       {
@@ -5546,13 +5546,19 @@
         "titulo": "💰🚀 COMBI x35,86 💰🚀",
         "estado": "pendiente",
         "cuota": 35.86
+      },
+      {
+        "id": "2027-01-02-loca-th-1400-tapados",
+        "titulo": "🃏 LA DE LOS TAPADOS 🃏",
+        "estado": "pendiente",
+        "cuota": 12.39
       }
     ],
     "picks": {
       "verde": 1,
       "rojo": 0,
-      "total": 3
+      "total": 7
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 1 DE 1 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,86 · pendiente\n⏳ 🎰 COMBI x151 🎰 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ Coventry saca 3 o más córners · 1,66 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🔥 COMBI FIORENTINA – LAZIO 🔥 · 3,30 · pendiente\n⏳ 💶 RETO: DE 1€ A 432€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n✅ Gol en la primera parte · 1,50\n⏳ 💰🚀 LA CENTENARIA x33,01 💰🚀 · 33,01 · pendiente\n⏳ Brighton o empate · 1,54 · pendiente\n⏳ ⏰ TODO A LAS 16:00 ⏰ · 11,29 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 💰🚀 COMBI x35,86 💰🚀 · 35,86 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 1 DE 1 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n⏳ 🤑💸 LA DE x41,50 🤑💸 · 41,50 · pendiente\n⏳ ⏳ TODO A LAS 16:00 ⏳ · 6,84 · pendiente\n⏳ 🚨 COMBI CAGLIARI – GENOA 🚨 · 2,59 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,86 · pendiente\n⏳ 🎰 COMBI x151 🎰 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ Coventry saca 3 o más córners · 1,66 · pendiente\n⏳ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🔥 COMBI FIORENTINA – LAZIO 🔥 · 3,30 · pendiente\n⏳ 💶 RETO: DE 1€ A 432€ 💶 · pendiente\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n✅ Gol en la primera parte · 1,50\n⏳ 💰🚀 LA CENTENARIA x33,01 💰🚀 · 33,01 · pendiente\n⏳ Brighton o empate · 1,54 · pendiente\n⏳ ⏰ TODO A LAS 16:00 ⏰ · 11,29 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 💰🚀 COMBI x35,86 💰🚀 · 35,86 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 12,39 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
   }
 }
