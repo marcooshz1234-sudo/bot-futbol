@@ -11934,20 +11934,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45360",
-   "fecha": "2026-12-12T19:08",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-12T19:15"
-  },
-  {
-   "id": "-1001299202120/45358",
-   "fecha": "2026-12-12T19:08",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-12T19:15"
-  },
-  {
    "id": "-1001299202120/45362",
    "fecha": "2026-12-12T19:25",
    "texto": "",
@@ -13417,6 +13403,22 @@
    "texto": "Rápido INSIDERS hoy 😆 muchos de resaca pero el finde llega y hay que seguir ganando ¡ CIERRO EN 45 MINUTOS ! 👀",
    "foto": false,
    "visto": "2027-01-01T21:18"
+  },
+  {
+   "id": "-1001299202120/45574",
+   "fecha": "2027-01-02T09:14",
+   "texto": "Sydney 🇦🇺 Tengo allí mi contacto \nEmpieza partido chulo 😍  Atentos",
+   "foto": true,
+   "visto": "2027-01-02T09:23",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45574.jpg"
+  },
+  {
+   "id": "-1001299202120/45573",
+   "fecha": "2027-01-02T09:14",
+   "texto": "",
+   "foto": true,
+   "visto": "2027-01-02T09:23",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45573.jpg"
   }
  ],
  "PABLO ANALISTA": [
