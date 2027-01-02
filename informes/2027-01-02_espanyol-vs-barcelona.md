@@ -1,7 +1,7 @@
 # Espanyol – Barcelona
 **LaLiga** · Regular Season - 18 · 02/01/2027 21:00 (hora España) · RCDE Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 13:34._
 
 ## Cuotas Bet365
 _Actualizadas: 02/01 03:22_

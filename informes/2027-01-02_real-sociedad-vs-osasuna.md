@@ -1,7 +1,7 @@
 # Real Sociedad – Osasuna
 **LaLiga** · Regular Season - 18 · 02/01/2027 18:30 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 13:34._
 
 ## Cuotas Bet365
 _Actualizadas: 02/01 03:22_

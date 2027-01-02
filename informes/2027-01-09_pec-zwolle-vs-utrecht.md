@@ -1,7 +1,7 @@
 # PEC Zwolle – Utrecht
 **Eredivisie** · Regular Season - 18 · 09/01/2027 18:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 07:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/01 13:34._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 02/01/2027 07:02 (hora España). Partidos guardados en la base de datos: 3541._
+_Actualizado el 02/01/2027 13:34 (hora España). Partidos guardados en la base de datos: 3541._
 
 
 ## Sábado 02/01
@@ -173,3 +173,11 @@ _Actualizado el 02/01/2027 07:02 (hora España). Partidos guardados en la base d
 - 21:00 · LaLiga · [Real Madrid – Levante](informes/2027-01-09_real-madrid-vs-levante.md)
 - 21:00 · Eredivisie · [AZ Alkmaar – Heerenveen](informes/2027-01-09_az-alkmaar-vs-heerenveen.md)
 - 21:00 · FA Cup · [Exeter City – Manchester City](informes/2027-01-09_exeter-city-vs-manchester-city.md)
+
+## Domingo 10/01
+- 12:00 · Segunda Liga · [Portimonense – Chaves](informes/2027-01-10_portimonense-vs-chaves.md)
+- 12:00 · Segunda Liga · [Tondela – Vizela](informes/2027-01-10_tondela-vs-vizela.md)
+- 12:15 · Eredivisie · [NEC Nijmegen – Cambuur](informes/2027-01-10_nec-nijmegen-vs-cambuur.md)
+- 12:30 · Serie A · [Como – Lazio](informes/2027-01-10_como-vs-lazio.md)
+- 12:30 · Serie C · [Alcione – Dolomiti Bellunesi](informes/2027-01-10_alcione-vs-dolomiti-bellunesi.md)
+- 13:00 · FA Cup · [Coventry – Barrow](informes/2027-01-10_coventry-vs-barrow.md)

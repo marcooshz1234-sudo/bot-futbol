@@ -504,8 +504,8 @@
    "liga": "Serie A",
    "datos": [
     "Fiorentina: protesta de la afición y crisis en la Serie A (KarloBag.eu)",
-    "Fiorentina sufre protestas de aficionados: lanzan excrementos a la base y cuelgan pancarta de \"Feliz Año, conejos\" (AllFootball)",
-    "Los partidos del Fiorentina llevan 3,1 goles de media (últimos 8)."
+    "Los partidos del Fiorentina llevan 3,1 goles de media (últimos 8).",
+    "Los partidos del Lazio llevan 4,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -690,7 +690,9 @@
    "datos": [
     "El Ipswich no ha ganado fuera en sus últimos 6 partidos.",
     "Los partidos del Arsenal llevan 3,8 goles de media (últimos 8).",
-    "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8)."
+    "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
+    "Rafa Benítez vuelve a la Premier League: fue anunciado como nuevo técnico de Ipswich Town (RPP Noticias)",
+    "Español Rafa Benítez es nuevo entrenador del Ipswich de Julio Enciso (ABC Color)"
    ],
    "picks": [
     {
@@ -753,9 +755,9 @@
    "visitante": "Valencia",
    "liga": "LaLiga",
    "datos": [
+    "Rafa Benítez adelanta a Corberán: nuevo entrenador del Ipswich Town de Van Oevelen (Superdeporte)",
     "El Valencia no ha perdido en 8 de sus últimos 10.",
-    "El Valencia no ha perdido fuera en sus últimos 6 partidos (5V 1E).",
-    "El Levante no ha ganado ninguno de sus últimos 5."
+    "El Valencia no ha perdido fuera en sus últimos 6 partidos (5V 1E)."
    ],
    "picks": [
     {
@@ -990,7 +992,6 @@
    "visitante": "Barcelona",
    "liga": "LaLiga",
    "datos": [
-    "Paolo Galbiati, nuevo entrenador del Barcelona (MARCA)",
     "El Espanyol ha marcado en 7 de sus últimos 10.",
     "El Barcelona ha encajado en 7 de sus últimos 10.",
     "Los partidos del Espanyol llevan 1,8 goles de media (últimos 8).",
