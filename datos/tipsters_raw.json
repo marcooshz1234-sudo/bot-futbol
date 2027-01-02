@@ -1493,13 +1493,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/48371",
-   "fecha": "2026-12-20T19:28",
-   "texto": "3 Tarjetas al descanso, nos quedan 2 en la segunda mitad y verde otra vez.",
-   "foto": false,
-   "visto": "2026-12-20T19:29"
-  },
-  {
    "id": "-1001468963672/48373",
    "fecha": "2026-12-20T19:53",
    "texto": "",
@@ -2975,6 +2968,14 @@
    "texto": "🔓 ¡ÚLTIMAS 6 PLAZAS! \n🛍️: https://tipsterperez.tipsterpage.com/nHWW2kI9",
    "foto": false,
    "visto": "2027-01-02T11:22"
+  },
+  {
+   "id": "-1001468963672/48578",
+   "fecha": "2027-01-02T12:59",
+   "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
+   "foto": true,
+   "visto": "2027-01-02T13:06",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48578.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
