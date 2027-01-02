@@ -5417,14 +5417,14 @@
   },
   "2027-01-02": {
     "dia": "2027-01-02",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5432,13 +5432,19 @@
         "titulo": "💰🚀 LA CENTENARIA x35,74 💰🚀",
         "estado": "pendiente",
         "cuota": 35.74
+      },
+      {
+        "id": "2027-01-02-loca-th-0500-picks",
+        "titulo": "🔥 PICKS DE COMBILOCAS | SÁBADO ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 7
+      "total": 20
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x35,74 💰🚀 · 35,74 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | SÁBADO ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
