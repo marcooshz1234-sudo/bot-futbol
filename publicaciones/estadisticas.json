@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02 12:22",
+ "actualizado": "2027-01-02 12:33",
  "redes": {
   "instagram": {
    "seguidores": null,
@@ -17,8 +17,8 @@
    "serie": []
   },
   "telegram": {
-   "seguidores": 571,
-   "hoy": -1,
+   "seguidores": 570,
+   "hoy": -2,
    "serie": [
     582,
     577,
@@ -26,17 +26,17 @@
     574,
     573,
     572,
-    571
+    570
    ]
   }
  },
- "total": 571,
- "total_hoy": -1,
+ "total": 570,
+ "total_hoy": -2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:24",
+  "hora": "12:40",
   "dia": "2027-01-02",
-  "titulo": "Pick que no podía faltar hoy"
+  "titulo": "Todo a las 1600"
  },
  "ayer": {
   "aciertos": 0,
@@ -441,7 +441,7 @@
    "telegram": 572
   },
   "2027-01-02": {
-   "telegram": 571
+   "telegram": 570
   }
  },
  "tipos_instagram": {}
